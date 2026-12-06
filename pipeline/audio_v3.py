@@ -351,11 +351,11 @@ def synth_sfx_track(duration: float, aligned_beats: list[dict[str, Any]], is_sle
             continue
         t0 = float(b["startSec"])
         scene = b.get("scene", "")
-        if idx > 0 and (scene == "ChapterCoverV3" or b.get("shot") == "chapter_cover"):
+        if idx > 0 and (scene in ("ChapterCoverV3", "TwistMoment") or b.get("shot") == "chapter_cover"):
             _add_stereo(sfx, paper_flip(), t0, pan=0.0, gain=level, sr=sr)
-        elif scene == "PaperHighlightV3":
+        elif scene in ("PaperHighlightV3", "QuoteCard"):
             _add_stereo(sfx, highlighter(), t0 + 0.25, pan=0.1, gain=level, sr=sr)
-        elif scene in ("MetricChartV3", "ExperimentStageV3") and idx > 0:
+        elif scene in ("MetricChartV3", "ExperimentStageV3", "DataStory", "StoryWorld", "SplitCompare") and idx > 0:
             _add_stereo(sfx, soft_pop(), t0 + 0.08, pan=-0.1, gain=level * 0.85, sr=sr)
         if b.get("stamp"):
             t_stamp = t0 + (float(b["endSec"]) - t0) * 0.42

@@ -20,8 +20,8 @@ create table if not exists public.channels (
 
 insert into public.channels (id, name, language, studio_engine, format_mix, drive_root_folder_id, default_lufs, config)
 values
-  ('bhtl', 'Bò Học Tâm Lý', 'vi', 'studio-zine', '12 Long + 84 Shorts', '1om9KqEZx3oDT8n5fHDmf20kJm59ehjVS', -14.0, '{"longform_lufs": -15.5, "short_lufs": -14.0, "voice": "BoHocTamLy", "music_preset": "zine_documentary"}'::jsonb),
-  ('mindbull', 'MindBull EN', 'en', 'studio-zine', '24 Long + 48 Derived Shorts', null, -15.5, '{"longform_lufs": -16.0, "short_lufs": -14.0, "voice": "kokoro_am_michael", "music_preset": "mindbull_sleep"}'::jsonb),
+  ('bhtl', 'Bò Học Tâm Lý', 'vi', 'studio-zine', '12 Long + 84 Shorts', '1om9KqEZx3oDT8n5fHDmf20kJm59ehjVS', -14.5, '{"longform_lufs": -14.5, "short_lufs": -14.5, "voice": "BoHocTamLy", "precision": "fp32", "pace": 1.0, "mascot": "bull_1c_wax_pencil", "music_preset": "zine_documentary"}'::jsonb),
+  ('mindbull', 'MindBull EN', 'en', 'studio-zine', '24 Long + 48 Derived Shorts', null, -15.5, '{"longform_lufs": -15.5, "short_lufs": -14.5, "voice": "kokoro_am_michael", "mascot": "bull_1c_wax_pencil", "music_preset": "mindbull_sleep"}'::jsonb),
   ('loccao', 'Loc Cao', 'vi', 'studio-editorial', '84 Shorts (100%)', null, -14.0, '{"short_lufs": -14.0, "voice": "LocCao", "music_preset": "cinematic_piano"}'::jsonb)
 on conflict (id) do update set
   name = excluded.name,

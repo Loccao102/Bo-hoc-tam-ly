@@ -10,7 +10,7 @@
     "longforms": 36,
     "shorts": 216,
     "duplicate_blocked": 13,
-    "shared_research_packs": 13
+    "shared_research_packs": 14
   },
   "research_packs": [
     {
@@ -22,6 +22,8 @@
         "BHTL-L04",
         "MB-L07"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-obedience/pack.json"
     },
@@ -34,6 +36,8 @@
         "BHTL-L05",
         "MB-L09"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-loneliness/pack.json"
     },
@@ -46,6 +50,8 @@
         "BHTL-L06",
         "MB-L12"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-procrastination/pack.json"
     },
@@ -58,6 +64,8 @@
         "BHTL-L07",
         "MB-L13"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-persuasion/pack.json"
     },
@@ -70,6 +78,8 @@
         "BHTL-L08",
         "MB-L10"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-attention/pack.json"
     },
@@ -82,6 +92,8 @@
         "BHTL-L09",
         "MB-L17"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-negativity/pack.json"
     },
@@ -94,6 +106,8 @@
         "BHTL-L10",
         "MB-L19"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-attachment/pack.json"
     },
@@ -106,6 +120,8 @@
         "BHTL-L11",
         "MB-L23"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-motivation/pack.json"
     },
@@ -118,6 +134,8 @@
         "BHTL-L12",
         "MB-L21"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-false-memory/pack.json"
     },
@@ -129,9 +147,43 @@
       "linked_episodes": [
         "BHTL-S02",
         "BHTL-S03",
-        "MB-L02"
+        "MB-L02",
+        "BHTL-ASCH-V3"
       ],
-      "rights_verified": false,
+      "studies": [
+        {
+          "citation": "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied, 70(9), 1–70.",
+          "evidence_level": 1,
+          "sample": "N = 123 male college students (Swarthmore / US universities), 18 trials per subject (12 critical confederate-wrong trials)",
+          "key_findings": [
+            "Control group answering alone: < 1% error rate (0.7%)",
+            "Critical trials under unanimous wrong majority (7–9 confederates): 36.8% mean error rate",
+            "75% of participants conformed to an obviously wrong majority at least once",
+            "25% never conformed across all 12 critical trials"
+          ],
+          "limitations_and_replications": "Original 1951–1956 sample consisted of US male college students during the 1950s; meta-analysis by Bond & Smith (1996, Psychological Bulletin, 133 studies across 17 countries) confirmed conformity persists globally but varies with cultural collectivism and era."
+        },
+        {
+          "citation": "Asch, S. E. (1955). Opinions and social pressure. Scientific American, 193(5), 31–35.",
+          "evidence_level": 1,
+          "sample": "Partner / dissenter variation",
+          "key_findings": [
+            "Presence of just ONE truthful ally / dissenter reduced conformity errors from 36.8% down to 5.5% (an ~85% relative drop)."
+          ]
+        }
+      ],
+      "media_kit": [
+        {
+          "id": "asch_card",
+          "photo": "art/experiments/asch_experiment.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asch_experiment.png",
+          "credit": "Wikimedia Commons · File:Asch_experiment.png",
+          "rights": "CC BY-SA 3.0",
+          "provenance": "Minh họa thẻ thử gốc · không phải footage quay thật",
+          "cleared": true
+        }
+      ],
+      "rights_verified": true,
       "git_path": "content/research-packs/rp-conformity/pack.json"
     },
     {
@@ -145,6 +197,8 @@
         "BHTL-S10",
         "MB-L03"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-algorithms/pack.json"
     },
@@ -158,6 +212,8 @@
         "BHTL-S13",
         "MB-L05"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-us-vs-them/pack.json"
     },
@@ -172,8 +228,47 @@
         "BHTL-S16",
         "MB-L06"
       ],
+      "studies": [],
+      "media_kit": [],
       "rights_verified": false,
       "git_path": "content/research-packs/rp-comparison/pack.json"
+    },
+    {
+      "id": "rp-echo-chamber",
+      "topic_slug": "rp-echo-chamber",
+      "title": "Buồng vang thuật toán & Tự cô lập thông tin (Echo Chambers on Social Media)",
+      "lane": "modern_soc_psych",
+      "linked_episodes": [
+        "BHTL-S04",
+        "MB-L03",
+        "MB-S05"
+      ],
+      "studies": [
+        {
+          "citation": "Cinelli, M., De Francisci Morales, G., Galeazzi, A., Quattrociocchi, W., & Starnini, M. (2021). The echo chamber effect on social media. Proceedings of the National Academy of Sciences (PNAS), 118(9), e2023301118.",
+          "evidence_level": 1,
+          "sample": "> 100 million pieces of content across 4 platforms (Facebook, Twitter, Reddit, Gab) spanning 2010–2018 on polarized topics (vaccination, gun control, abortion).",
+          "key_findings": [
+            "Homophilic clusters of like-minded users strongly dominate interactions on Facebook and Twitter.",
+            "News consumption segregation is significantly higher on Facebook than on Reddit.",
+            "Platform architecture (algorithmic newsfeeds vs topic-moderated forums) strongly shapes echo chamber formation."
+          ],
+          "limitations_and_replications": "Data mostly reflects US/English-language controversial topics from 2010–2018; echo chamber strength varies across platform designs and non-political topics."
+        },
+        {
+          "citation": "Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. Science, 348(6239), 1130–1132.",
+          "evidence_level": 1,
+          "sample": "10.1 million U.S. Facebook users sharing or interacting with hard news.",
+          "key_findings": [
+            "Algorithmic News Feed ranking reduced exposure to ideologically cross-cutting content by ~15% compared to a chronological feed.",
+            "Individual user click choices played a much larger role, reducing click-through to cross-cutting news by roughly 70% compared to ideologically aligned news."
+          ],
+          "limitations_and_replications": "Conducted on Facebook's 2014–2015 News Feed ranking prior to short-form recommendation algorithms (TikTok/Reels); subsequent research confirms both algorithmic curation and human confirmation bias reinforce each other."
+        }
+      ],
+      "media_kit": [],
+      "rights_verified": true,
+      "git_path": "content/research-packs/rp-echo-chamber/pack.json"
     }
   ],
   "episodes": [
@@ -505,7 +600,7 @@
       "format": "short",
       "source_type": "independent",
       "parent_episode_id": null,
-      "research_pack_id": "rp-algorithms",
+      "research_pack_id": "rp-echo-chamber",
       "month_bucket": "Tháng 1 (12/2026)",
       "week_label": null,
       "pillar": "Tâm lý xã hội hiện đại",
@@ -516,11 +611,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "517a0cd79d36",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s04.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s04-echo-chamber.md"
     },
     {
       "id": "BHTL-S05",
@@ -3817,7 +3912,7 @@
       "format": "longform",
       "source_type": "original",
       "parent_episode_id": null,
-      "research_pack_id": "rp-algorithms",
+      "research_pack_id": "rp-echo-chamber",
       "month_bucket": "Month 2 (01/2027)",
       "week_label": null,
       "pillar": "Modern Digital & Social Psychology",
@@ -4967,7 +5062,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "MB-L03",
-      "research_pack_id": null,
+      "research_pack_id": "rp-echo-chamber",
       "month_bucket": "Month 2 (01/2027)",
       "week_label": null,
       "pillar": "Modern Digital & Social Psychology",

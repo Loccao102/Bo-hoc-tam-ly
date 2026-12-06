@@ -28,6 +28,7 @@ worker.local.json
 episodes/*/audio/
 episodes/*/exports/
 episodes/*/generated/
+episodes/demos/
 studio/public/audio/
 studio/src/episodes/activeBundle.json
 qa_temp/

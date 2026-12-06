@@ -25,6 +25,151 @@ export const DataStory: React.FC<{
   const variant = props.variant || "jam_study_bars";
 
   const renderChart = () => {
+    // 0. Zero-Hardcode Generic Paper Zine Bar Chart (for all 252 episodes via sceneProps.bars)
+    if (Array.isArray(props.bars) && props.bars.length > 0) {
+      const maxVal = Number(props.maxValue || 100);
+      const toneColor = (t?: string) =>
+        t === "red" || t === "coral"
+          ? PALETTE.sketchRed
+          : t === "gold" || t === "mustard"
+          ? PALETTE.mustard
+          : t === "sage" || t === "green"
+          ? PALETTE.sage
+          : PALETTE.teal;
+
+      return (
+        <div style={{ width: "100%", marginTop: props.photo ? 18 : 6, fontFamily: FONT_FAMILY }}>
+          {(props.chartTitle || props.title) && (
+            <div
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                gap: 12,
+                marginBottom: 16,
+              }}
+            >
+              <div style={{ fontSize: 22, fontWeight: 800, color: th.secondary, lineHeight: 1.25 }}>
+                {props.chartTitle || props.title}
+              </div>
+              {props.sampleBadge && (
+                <div
+                  style={{
+                    flexShrink: 0,
+                    padding: "4px 12px",
+                    backgroundColor: "#FAF0D7",
+                    border: `2px solid ${PALETTE.ink}`,
+                    borderRadius: 6,
+                    fontSize: 16,
+                    fontWeight: 800,
+                    color: PALETTE.ink,
+                  }}
+                >
+                  {props.sampleBadge}
+                </div>
+              )}
+            </div>
+          )}
+
+          {props.heroStat && (
+            <div
+              style={{
+                display: "flex",
+                alignItems: "baseline",
+                gap: 16,
+                marginBottom: 18,
+                padding: "12px 18px",
+                backgroundColor: "#FAF4E6",
+                border: `2.4px dashed ${PALETTE.sketchRed}`,
+                borderRadius: 8,
+              }}
+            >
+              <span
+                style={{
+                  fontSize: 54,
+                  fontWeight: 800,
+                  color: PALETTE.sketchRed,
+                  lineHeight: 1,
+                }}
+              >
+                {props.heroStat}
+              </span>
+              {props.heroLabel && (
+                <span style={{ fontSize: 21, fontWeight: 700, color: PALETTE.ink, lineHeight: 1.25 }}>
+                  {props.heroLabel}
+                </span>
+              )}
+            </div>
+          )}
+
+          {props.bars.map(
+            (
+              b: { label: string; value: number; valueText?: string; tone?: string },
+              idx: number
+            ) => {
+              const barColor = toneColor(b.tone);
+              const pct = Math.max(5, Math.min(100, (Number(b.value || 0) / maxVal) * 100));
+              return (
+                <div key={idx} style={{ marginBottom: 18 }}>
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "baseline",
+                      fontSize: 22,
+                      fontWeight: 800,
+                      marginBottom: 7,
+                      gap: 12,
+                    }}
+                  >
+                    <span style={{ color: PALETTE.ink, lineHeight: 1.2 }}>{b.label}</span>
+                    <span style={{ color: barColor, flexShrink: 0 }}>
+                      {b.valueText || `${b.value}%`}
+                    </span>
+                  </div>
+                  <div
+                    style={{
+                      height: 36,
+                      backgroundColor: "#E4DDD0",
+                      border: `2.6px solid ${PALETTE.ink}`,
+                      borderRadius: 7,
+                      overflow: "hidden",
+                      position: "relative",
+                    }}
+                  >
+                    <div
+                      style={{
+                        width: `${pct * barProg}%`,
+                        height: "100%",
+                        backgroundColor: barColor,
+                        backgroundImage:
+                          "repeating-linear-gradient(-45deg, rgba(255,255,255,0.16) 0px, rgba(255,255,255,0.16) 6px, transparent 6px, transparent 14px)",
+                      }}
+                    />
+                  </div>
+                </div>
+              );
+            }
+          )}
+
+          {props.source && (
+            <div
+              style={{
+                marginTop: 10,
+                paddingTop: 10,
+                borderTop: "1.8px dashed #C7BEAD",
+                fontSize: 17,
+                fontWeight: 700,
+                color: PALETTE.inkSoft,
+              }}
+            >
+              Nguồn: {props.source}
+            </div>
+          )}
+        </div>
+      );
+    }
+
     // Tập 08: Iyengar & Lepper (2000) Jam Study — 24 jams (3% buy) vs 6 jams (30% buy = 10x!)
     if (variant === "jam_study_bars") {
       return (

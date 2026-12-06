@@ -1,18 +1,16 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { BullHost } from "./components/BullHost";
-import { FontStyles, ScribbleDefs } from "./components/PaperElements";
-import { FONT_FAMILY, PALETTE } from "./theme";
+import { FontStyles, PaperBackground, PaperNote, ScribbleDefs } from "./components/PaperElements";
+import { FONT_FAMILY, PALETTE, THEMES } from "./theme";
 import { ActiveEpisodeBundle, BullMood } from "./types";
-import { PaperCanvasV3, V3_COLORS } from "./v3/EditorialChrome";
 
 /**
- * High-CTR Vertical 9:16 Cover v3 (1080x1920)
- * Eliminates the 35% dead center whitespace from the old cover by making the
- * archival visual + BullHost a cohesive, high-impact magazine composition!
+ * Authentic Paper Zine 9:16 Cover (1080x1920) featuring the rigged 1C Wax-Pencil Professor Bull.
  */
 export const CoverStill: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundle }) => {
   const m = bundle.meta;
+  const th = THEMES[bundle.theme] || THEMES["mind-lab"];
   const photo = m.coverPhoto ? staticFile(m.coverPhoto) : null;
   const headline = (m.coverTitle || m.title || "BÒ HỌC TÂM LÝ").toUpperCase();
   const highlight = (m.coverHighlight || "").toUpperCase();
@@ -21,206 +19,258 @@ export const CoverStill: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundle }
     <AbsoluteFill>
       <FontStyles />
       <ScribbleDefs />
-      <PaperCanvasV3 theme={bundle.theme} isPortrait />
+      <PaperBackground theme={bundle.theme} />
 
-      {/* Top Series Pill */}
+      {/* Top Series Badge — exact tap08 hand-outlined zine tag */}
       <div
         style={{
           position: "absolute",
-          top: 120,
+          top: 112,
           left: 0,
           right: 0,
           display: "flex",
           justifyContent: "center",
-        }}
-      >
-        <div
-          style={{
-            padding: "12px 30px",
-            borderRadius: 999,
-            background: V3_COLORS.paperCard,
-            border: `3.5px solid ${V3_COLORS.ink}`,
-            boxShadow: "5px 6px 0 rgba(27,26,24,0.16)",
-            fontFamily: FONT_FAMILY,
-            fontSize: 28,
-            fontWeight: 900,
-            color: V3_COLORS.ink,
-            letterSpacing: 1.5,
-          }}
-        >
-          ● {m.brand.toUpperCase()} · {m.episodeLabel || "SHORT"}
-        </div>
-      </div>
-
-      {/* Main Bold Headline Card */}
-      <div
-        style={{
-          position: "absolute",
-          top: 235,
-          left: 52,
-          right: 52,
-          padding: "36px 34px 32px",
-          background: V3_COLORS.paperCard,
-          border: `4.5px solid ${V3_COLORS.ink}`,
-          borderRadius: 16,
-          boxShadow: "12px 15px 0 rgba(27,26,24,0.16)",
-          textAlign: "center",
-          transform: "rotate(-0.8deg)",
-        }}
-      >
-        <div
-          style={{
-            position: "absolute",
-            top: -16,
-            left: "50%",
-            width: 140,
-            height: 30,
-            transform: "translateX(-50%) rotate(1.5deg)",
-            background: PALETTE.tape,
-          }}
-        />
-        {highlight && (
-          <div
-            style={{
-              display: "inline-block",
-              padding: "6px 22px",
-              marginBottom: 14,
-              background: V3_COLORS.highlight,
-              border: `3.5px solid ${V3_COLORS.ink}`,
-              borderRadius: 10,
-              fontFamily: FONT_FAMILY,
-              fontSize: 66,
-              fontWeight: 900,
-              color: V3_COLORS.red,
-              lineHeight: 1.05,
-            }}
-          >
-            {highlight}
-          </div>
-        )}
-        <div
-          style={{
-            fontFamily: FONT_FAMILY,
-            fontSize: highlight ? 66 : 74,
-            fontWeight: 900,
-            color: V3_COLORS.ink,
-            lineHeight: 1.08,
-          }}
-        >
-          {headline}
-        </div>
-        {m.subtitle && (
-          <div
-            style={{
-              marginTop: 18,
-              display: "inline-block",
-              padding: "8px 22px",
-              borderRadius: 8,
-              background: V3_COLORS.teal,
-              color: "#FFF",
-              fontFamily: FONT_FAMILY,
-              fontSize: 26,
-              fontWeight: 800,
-            }}
-          >
-            {m.subtitle}
-          </div>
-        )}
-      </div>
-
-      {/* Center-Stage Large Evidence Polaroid — clear of BullHost! */}
-      {photo && (
-        <div
-          style={{
-            position: "absolute",
-            top: 710,
-            right: 52,
-            width: 540,
-            background: "#FFF",
-            padding: "16px 16px 50px",
-            border: `4.5px solid ${V3_COLORS.ink}`,
-            boxShadow: "12px 16px 0 rgba(27,26,24,0.18)",
-            transform: "rotate(2.2deg)",
-            zIndex: 10,
-          }}
-        >
-          <div
-            style={{
-              position: "absolute",
-              top: -14,
-              left: "50%",
-              width: 120,
-              height: 28,
-              transform: "translateX(-50%) rotate(-3deg)",
-              background: PALETTE.tape,
-            }}
-          />
-          <Img
-            src={photo}
-            style={{
-              width: "100%",
-              height: 410,
-              objectFit: "contain",
-              background: "#F5F2EA",
-            }}
-          />
-          <div
-            style={{
-              position: "absolute",
-              bottom: 10,
-              left: 16,
-              right: 16,
-              textAlign: "center",
-              fontFamily: FONT_FAMILY,
-              fontSize: 21,
-              fontWeight: 900,
-              color: V3_COLORS.ink,
-            }}
-          >
-            {m.coverPhotoCaption || m.subtitle || "THÍ NGHIỆM THẬT"}
-          </div>
-        </div>
-      )}
-
-      {/* Oversized BullHost Interacting with Evidence — cleanly bottom-left */}
-      <div
-        style={{
-          position: "absolute",
-          left: 24,
-          bottom: 185,
           zIndex: 20,
         }}
       >
-        <BullHost
-          mood={(m.coverMood || "shocked") as BullMood}
-          pose="point_up"
-          prop="magnifying_glass"
-          outfit={bundle.outfit}
-          lookAt="right"
-          mouthOpen={0.45}
-          scale={2.0}
-        />
+        <div
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 12,
+            padding: "12px 28px",
+            borderRadius: 12,
+            backgroundColor: PALETTE.card,
+            border: `3.4px solid ${PALETTE.ink}`,
+            boxShadow: "5px 6px 0 rgba(35,33,31,0.16)",
+            fontFamily: FONT_FAMILY,
+            fontSize: 27,
+            fontWeight: 800,
+            color: PALETTE.ink,
+            letterSpacing: "0.03em",
+          }}
+        >
+          <span
+            style={{
+              width: 14,
+              height: 14,
+              borderRadius: "50%",
+              backgroundColor: PALETTE.coral,
+              display: "inline-block",
+            }}
+          />
+          {m.brand.toUpperCase()} · {m.episodeLabel || "SHORT"}
+        </div>
       </div>
 
-      {/* Rubber Stamp */}
+      {/* Main Bold Taped Paper Note Headline */}
+      <div
+        style={{
+          position: "absolute",
+          top: 222,
+          left: 52,
+          right: 52,
+          zIndex: 18,
+        }}
+      >
+        <PaperNote
+          topRuleColor={PALETTE.mustard}
+          pinStyle="tape"
+          rotateDeg={-0.9}
+          style={{
+            padding: "40px 38px 34px",
+            textAlign: "center",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+          }}
+        >
+          {highlight && (
+            <div
+              style={{
+                display: "inline-block",
+                padding: "8px 26px",
+                marginBottom: 16,
+                backgroundColor: PALETTE.goldPop,
+                border: `3.4px solid ${PALETTE.ink}`,
+                borderRadius: 10,
+                fontFamily: FONT_FAMILY,
+                fontSize: 64,
+                fontWeight: 800,
+                color: PALETTE.sketchRed,
+                lineHeight: 1.05,
+                transform: "rotate(-1.2deg)",
+              }}
+            >
+              {highlight}
+            </div>
+          )}
+          <div
+            style={{
+              fontFamily: FONT_FAMILY,
+              fontSize: highlight ? 64 : 74,
+              fontWeight: 800,
+              color: PALETTE.ink,
+              lineHeight: 1.1,
+              letterSpacing: "-0.015em",
+            }}
+          >
+            {headline}
+          </div>
+          <svg width="280" height="22" viewBox="0 0 280 22" style={{ marginTop: 14 }}>
+            <path
+              d="M 8 12 Q 74 5 142 12 T 272 10"
+              fill="none"
+              stroke={PALETTE.coral}
+              strokeWidth="5.5"
+              strokeLinecap="round"
+              filter="url(#scribble-soft)"
+            />
+          </svg>
+          {m.subtitle && (
+            <div
+              style={{
+                marginTop: 14,
+                display: "inline-block",
+                padding: "8px 22px",
+                borderRadius: 8,
+                backgroundColor: th.secondary,
+                color: "#FFF",
+                fontFamily: FONT_FAMILY,
+                fontSize: 25,
+                fontWeight: 800,
+              }}
+            >
+              {m.subtitle}
+            </div>
+          )}
+        </PaperNote>
+      </div>
+
+      {/* Center Stage: Either Archival Photo + Side Bull OR Centered Giant 1C Wax-Pencil Bull with Blush Sunburst */}
+      {photo ? (
+        <>
+          <div
+            style={{
+              position: "absolute",
+              top: 720,
+              right: 52,
+              width: 520,
+              background: "#FFF",
+              padding: "16px 16px 50px",
+              border: `4px solid ${PALETTE.ink}`,
+              boxShadow: "10px 14px 0 rgba(35,33,31,0.16)",
+              transform: "rotate(2.2deg)",
+              zIndex: 10,
+            }}
+          >
+            <Img
+              src={photo}
+              style={{ width: "100%", height: 390, objectFit: "contain", background: "#F5F2EA" }}
+            />
+            <div
+              style={{
+                position: "absolute",
+                bottom: 10,
+                left: 16,
+                right: 16,
+                textAlign: "center",
+                fontFamily: FONT_FAMILY,
+                fontSize: 20,
+                fontWeight: 800,
+                color: PALETTE.ink,
+              }}
+            >
+              {m.coverPhotoCaption || m.subtitle || "TƯ LIỆU THẬT"}
+            </div>
+          </div>
+          <div style={{ position: "absolute", left: 16, bottom: 205, zIndex: 20 }}>
+            <BullHost
+              mood={(m.coverMood || "shocked") as BullMood}
+              pose="point_up"
+              prop="magnifying_glass"
+              outfit={bundle.outfit}
+              lookAt="right"
+              mouthOpen={0.42}
+              scale={1.82}
+            />
+          </div>
+        </>
+      ) : (
+        <div
+          style={{
+            position: "absolute",
+            top: 750,
+            left: 0,
+            right: 0,
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+            zIndex: 16,
+          }}
+        >
+          {/* Warm blush editorial circle + sunburst behind giant 1C Bull */}
+          <svg
+            width="860"
+            height="860"
+            viewBox="-430 -430 860 860"
+            style={{ position: "absolute", pointerEvents: "none" }}
+          >
+            <circle
+              cx="0"
+              cy="10"
+              r="308"
+              fill="#F5E1D6"
+              stroke="#C2B8A9"
+              strokeWidth="4.5"
+              strokeDasharray="16 14"
+            />
+            <g stroke="#EBB12E" strokeWidth="7.5" strokeLinecap="round">
+              {Array.from({ length: 12 }).map((_, i) => {
+                const rad = ((i * 30 - 15) * Math.PI) / 180;
+                return (
+                  <line
+                    key={i}
+                    x1={Math.cos(rad) * 324}
+                    y1={10 + Math.sin(rad) * 324}
+                    x2={Math.cos(rad) * 378}
+                    y2={10 + Math.sin(rad) * 378}
+                  />
+                );
+              })}
+            </g>
+          </svg>
+          <BullHost
+            mood={(m.coverMood || "curious") as BullMood}
+            pose="point_up"
+            prop="lightbulb"
+            outfit={bundle.outfit}
+            lookAt="audience"
+            mouthOpen={0.36}
+            scale={2.05}
+          />
+        </div>
+      )}
+
+      {/* Hand-inked Rubber Stamp */}
       {m.coverStamp && (
         <div
           style={{
             position: "absolute",
-            right: 56,
-            bottom: 240,
+            right: 58,
+            bottom: 196,
             zIndex: 25,
-            padding: "14px 26px",
-            border: `5px solid ${V3_COLORS.red}`,
+            padding: "12px 24px",
+            border: `4.5px solid ${PALETTE.sketchRed}`,
             borderRadius: 10,
-            background: "rgba(252,251,247,0.96)",
-            color: V3_COLORS.red,
+            backgroundColor: "rgba(252,251,247,0.96)",
+            color: PALETTE.sketchRed,
             fontFamily: FONT_FAMILY,
-            fontSize: 32,
-            fontWeight: 900,
-            letterSpacing: 2,
+            fontSize: 30,
+            fontWeight: 800,
+            letterSpacing: "0.05em",
             transform: "rotate(-6deg)",
-            boxShadow: "6px 8px 0 rgba(27,26,24,0.2)",
+            boxShadow: "5px 6px 0 rgba(35,33,31,0.16)",
           }}
         >
           {m.coverStamp}

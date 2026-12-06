@@ -192,7 +192,11 @@ export const EpisodeVideo: React.FC<{
   bundle: ActiveEpisodeBundle;
   noMusic?: boolean;
 }> = (props) => {
-  if (props.bundle.schemaVersion === "3.0") {
+  // Always use the authentic Paper Zine engine when beats use Zine scenes (HostStage/StoryWorld/DataStory/SplitCompare/QuoteCard/TwistMoment/ConceptDiagram/TimelineJourney)
+  const usesLegacyV3Cards =
+    props.bundle.schemaVersion === "3.0" &&
+    props.bundle.beats.some((b) => String(b.scene || "").endsWith("V3"));
+  if (usesLegacyV3Cards) {
     return <PortraitVideoV3 bundle={props.bundle} noMusic={props.noMusic} />;
   }
   return <LegacyEpisodeVideo {...props} />;

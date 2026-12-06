@@ -18,7 +18,8 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_XLSX = Path(r"C:\Users\Admin\Downloads\Ke_hoach_noi_dung_3_thang_DA_DOI_CHIEU.xlsx")
+REPO_XLSX = ROOT / "content" / "Ke_hoach_noi_dung_3_thang_DA_DOI_CHIEU.xlsx"
+DEFAULT_XLSX = REPO_XLSX if REPO_XLSX.is_file() else Path(r"C:\Users\Admin\Downloads\Ke_hoach_noi_dung_3_thang_DA_DOI_CHIEU.xlsx")
 NS = {"main": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
 
@@ -109,18 +110,63 @@ def build_backlog(xlsx_path: Path) -> dict:
     sheets = read_xlsx_sheets(xlsx_path)
     ep_to_pack = {}
     research_packs = []
+    pack_by_id: dict[str, dict] = {}
     for pack_id, (title, lane, ep_ids) in SHARED_PACK_MAP.items():
-        research_packs.append({
+        rp = {
             "id": pack_id,
             "topic_slug": pack_id,
             "title": title,
             "lane": lane,
-            "linked_episodes": ep_ids,
+            "linked_episodes": list(ep_ids),
+            "studies": [],
+            "media_kit": [],
             "rights_verified": False,
             "git_path": f"content/research-packs/{pack_id}/pack.json",
-        })
+        }
+        research_packs.append(rp)
+        pack_by_id[pack_id] = rp
         for eid in ep_ids:
             ep_to_pack[eid] = pack_id
+
+    # Hydrate real verified research packs from content/research-packs/*/pack.json
+    rp_root = ROOT / "content" / "research-packs"
+    if rp_root.is_dir():
+        for pfile in sorted(rp_root.glob("*/pack.json")):
+            pj = json.loads(pfile.read_text(encoding="utf-8"))
+            pid = str(pj.get("id") or pfile.parent.name)
+            rel_path = pfile.relative_to(ROOT).as_posix()
+            entry = {
+                "id": pid,
+                "topic_slug": str(pj.get("topic_slug") or pid),
+                "title": str(pj.get("title") or pid),
+                "lane": str(pj.get("lane") or "classic_soc_psych"),
+                "linked_episodes": list(pj.get("linked_episodes") or []),
+                "studies": list(pj.get("studies") or []),
+                "media_kit": list(pj.get("media_kit") or []),
+                "rights_verified": bool(pj.get("rights_verified", False)),
+                "git_path": rel_path,
+            }
+            if pid in pack_by_id:
+                pack_by_id[pid].update(entry)
+            else:
+                research_packs.append(entry)
+                pack_by_id[pid] = entry
+            for eid in entry["linked_episodes"]:
+                ep_to_pack[str(eid).upper()] = pid
+
+    # Scan real episode scripts under content/episodes/<channel>/*.md
+    script_by_id: dict[str, tuple[str, str]] = {}
+    ep_scripts_root = ROOT / "content" / "episodes"
+    if ep_scripts_root.is_dir():
+        for md in sorted(ep_scripts_root.glob("*/*.md")):
+            txt = md.read_text(encoding="utf-8", errors="ignore")
+            m_id = re.search(r"^id:\s*([A-Za-z0-9\-_]+)\s*$", txt, re.MULTILINE)
+            m_slug = re.search(r"^slug:\s*([A-Za-z0-9\-_]+)\s*$", txt, re.MULTILINE)
+            if m_id:
+                script_by_id[m_id.group(1).strip().upper()] = (
+                    md.relative_to(ROOT).as_posix(),
+                    m_slug.group(1).strip() if m_slug else md.stem,
+                )
 
     episodes: list[dict] = []
 
@@ -240,6 +286,16 @@ def build_backlog(xlsx_path: Path) -> dict:
             "script_git_path": f"content/episodes/mindbull/{eid.lower()}.md",
         })
 
+    # Attach real script_git_path & upgrade status when script / QA exports exist
+    for ep in episodes:
+        if ep["id"] in script_by_id:
+            rel_md, slug = script_by_id[ep["id"]]
+            ep["script_git_path"] = rel_md
+            if ep["status"] == "idea":
+                qa_json = ROOT / "episodes" / slug / "exports" / f"{slug}-qa.json"
+                has_mp4 = any((ROOT / "episodes" / slug / "exports").glob("*.mp4")) if (ROOT / "episodes" / slug / "exports").is_dir() else False
+                ep["status"] = "qa_review" if (qa_json.is_file() or has_mp4) else "scripted"
+
     # Ensure parents appear before children for SQL foreign keys
     episodes.sort(key=lambda e: (0 if e["parent_episode_id"] is None else 1, e["channel_id"], e["id"]))
 
@@ -267,6 +323,10 @@ def sql_str(v: str | None) -> str:
     return "'" + v.replace("'", "''") + "'"
 
 
+def sql_json(v: object) -> str:
+    return "'" + json.dumps(v, ensure_ascii=False).replace("'", "''") + "'::jsonb"
+
+
 def write_sql_seed(data: dict, out_path: Path) -> None:
     lines = [
         "-- Auto-generated idempotent seed for 252 episodes & shared research packs",
@@ -276,9 +336,13 @@ def write_sql_seed(data: dict, out_path: Path) -> None:
     ]
     for rp in data["research_packs"]:
         lines.append(
-            f"insert into public.research_packs (id, topic_slug, title, lane, git_path) values ("
-            f"{sql_str(rp['id'])}, {sql_str(rp['topic_slug'])}, {sql_str(rp['title'])}, {sql_str(rp['lane'])}, {sql_str(rp['git_path'])}) "
-            f"on conflict (id) do update set title = excluded.title, lane = excluded.lane;"
+            f"insert into public.research_packs (id, topic_slug, title, lane, studies, media_kit, rights_verified, git_path) values ("
+            f"{sql_str(rp['id'])}, {sql_str(rp['topic_slug'])}, {sql_str(rp['title'])}, {sql_str(rp['lane'])}, "
+            f"{sql_json(rp.get('studies', []))}, {sql_json(rp.get('media_kit', []))}, "
+            f"{'true' if rp.get('rights_verified') else 'false'}, {sql_str(rp['git_path'])}) "
+            f"on conflict (id) do update set title = excluded.title, lane = excluded.lane, "
+            f"studies = excluded.studies, media_kit = excluded.media_kit, rights_verified = excluded.rights_verified, "
+            f"git_path = excluded.git_path, updated_at = now();"
         )
     lines.append("")
     for ep in data["episodes"]:
@@ -298,20 +362,33 @@ def write_sql_seed(data: dict, out_path: Path) -> None:
             f"{sql_str(ep['script_git_path'])}"
             ") on conflict (id) do update set "
             "title = excluded.title, status = excluded.status, overlap_note = excluded.overlap_note, "
-            "research_pack_id = excluded.research_pack_id, updated_at = now();"
+            "research_pack_id = excluded.research_pack_id, script_git_path = excluded.script_git_path, updated_at = now();"
         )
     lines.append("\ncommit;\n")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text("\n".join(lines), encoding="utf-8")
 
 
+def _load_dotenv() -> None:
+    for env_path in (ROOT / ".env", ROOT / "apps" / "dashboard" / ".env.local"):
+        if not env_path.is_file():
+            continue
+        for raw in env_path.read_text(encoding="utf-8").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
 def push_to_supabase(data: dict) -> None:
     import requests
 
+    _load_dotenv()
     url = os.environ.get("SUPABASE_URL") or os.environ.get("NEXT_PUBLIC_SUPABASE_URL")
     key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY") or os.environ.get("NEXT_PUBLIC_SUPABASE_ANON_KEY")
     if not url or not key:
-        raise SystemExit("Missing SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY in environment.")
+        raise SystemExit("Missing SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY in environment or .env.")
     headers = {
         "apikey": key,
         "Authorization": f"Bearer {key}",
@@ -319,11 +396,21 @@ def push_to_supabase(data: dict) -> None:
         "Prefer": "resolution=merge-duplicates",
     }
     rp_rows = [
-        {k: rp[k] for k in ("id", "topic_slug", "title", "lane", "git_path")}
+        {
+            "id": rp["id"],
+            "topic_slug": rp["topic_slug"],
+            "title": rp["title"],
+            "lane": rp["lane"],
+            "studies": rp.get("studies", []),
+            "media_kit": rp.get("media_kit", []),
+            "rights_verified": bool(rp.get("rights_verified", False)),
+            "git_path": rp["git_path"],
+        }
         for rp in data["research_packs"]
     ]
     r1 = requests.post(f"{url.rstrip('/')}/rest/v1/research_packs", headers=headers, json=rp_rows, timeout=30)
     r1.raise_for_status()
+    print(f"Upserted {len(rp_rows)} research_packs to Supabase.")
 
     # Upsert parents first, then children
     parents = [e for e in data["episodes"] if not e["parent_episode_id"]]
@@ -346,7 +433,13 @@ def main() -> None:
     data = build_backlog(args.xlsx)
     content_dir = ROOT / "content"
     content_dir.mkdir(parents=True, exist_ok=True)
-    (content_dir / "backlog.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    backlog_text = json.dumps(data, ensure_ascii=False, indent=2)
+    (content_dir / "backlog.json").write_text(backlog_text, encoding="utf-8")
+
+    # Sync bundled fallback for Vercel Next.js dashboard
+    dash_data = ROOT / "apps" / "dashboard" / "src" / "data" / "backlog.json"
+    if dash_data.parent.is_dir():
+        dash_data.write_text(backlog_text, encoding="utf-8")
 
     # Also write JSONL ledger for cross-skill deduplication
     with (content_dir / "content-ledger.jsonl").open("w", encoding="utf-8") as f:
@@ -367,7 +460,22 @@ def main() -> None:
                 "overlap_note": ep["overlap_note"],
             }, ensure_ascii=False) + "\n")
 
-    write_sql_seed(data, ROOT / "supabase" / "seed_episodes.sql")
+    seed_sql = ROOT / "supabase" / "seed_episodes.sql"
+    write_sql_seed(data, seed_sql)
+
+    # Also emit one-shot deploy bundle (schema + seed combined, 100% idempotent!)
+    schema_sql = ROOT / "supabase" / "migrations" / "001_media_factory.sql"
+    if schema_sql.is_file():
+        one_shot = ROOT / "supabase" / "DEPLOY_ALL_ONE_SHOT.sql"
+        one_shot.write_text(
+            schema_sql.read_text(encoding="utf-8").rstrip()
+            + "\n\n-- ============================================================================\n"
+            + "-- SEED: 252 EPISODES + RESEARCH PACKS\n"
+            + "-- ============================================================================\n\n"
+            + seed_sql.read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
+
     print(json.dumps(data["summary"], ensure_ascii=False, indent=2))
     if args.push_supabase:
         push_to_supabase(data)

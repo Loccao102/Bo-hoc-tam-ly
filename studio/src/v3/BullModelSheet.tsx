@@ -38,11 +38,11 @@ export const BullModelSheet: React.FC = () => {
       <ScribbleDefs />
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 24 }}>
-        <div style={{ fontSize: 36, fontWeight: 800, color: PALETTE.ink }}>
-          MODEL SHEET · BÒ HỌC TÂM LÝ v2.5 (VẼ LẠI THEO MẪU)
+        <div style={{ fontSize: 34, fontWeight: 800, color: PALETTE.ink }}>
+          MODEL SHEET · BÒ HỌC TÂM LÝ v3 (1C CHÌ SÁP NGUỆCH NGOẠC)
         </div>
-        <div style={{ padding: "8px 18px", borderRadius: 10, background: PALETTE.card, border: `2.4px solid ${PALETTE.ink}`, fontSize: 20, fontWeight: 800, color: PALETTE.teal }}>
-          Có lông mày biểu cảm · Mõm bo mềm · Tay đốm · Tròng kính mờ
+        <div style={{ padding: "8px 18px", borderRadius: 10, background: PALETTE.card, border: `2.4px solid ${PALETTE.ink}`, fontSize: 19, fontWeight: 800, color: PALETTE.teal }}>
+          Rig 2D đa lớp từ bản 1C · Lip-sync 30fps · Line-Boil 6fps · Bảng phấn
         </div>
       </div>
 

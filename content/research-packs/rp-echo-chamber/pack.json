@@ -1,0 +1,32 @@
+{
+  "id": "rp-echo-chamber",
+  "topic_slug": "rp-echo-chamber",
+  "title": "Buồng vang thuật toán & Tự cô lập thông tin (Echo Chambers on Social Media)",
+  "lane": "modern_soc_psych",
+  "linked_episodes": ["BHTL-S04", "MB-L03", "MB-S05"],
+  "rights_verified": true,
+  "studies": [
+    {
+      "citation": "Cinelli, M., De Francisci Morales, G., Galeazzi, A., Quattrociocchi, W., & Starnini, M. (2021). The echo chamber effect on social media. Proceedings of the National Academy of Sciences (PNAS), 118(9), e2023301118.",
+      "evidence_level": 1,
+      "sample": "> 100 million pieces of content across 4 platforms (Facebook, Twitter, Reddit, Gab) spanning 2010–2018 on polarized topics (vaccination, gun control, abortion).",
+      "key_findings": [
+        "Homophilic clusters of like-minded users strongly dominate interactions on Facebook and Twitter.",
+        "News consumption segregation is significantly higher on Facebook than on Reddit.",
+        "Platform architecture (algorithmic newsfeeds vs topic-moderated forums) strongly shapes echo chamber formation."
+      ],
+      "limitations_and_replications": "Data mostly reflects US/English-language controversial topics from 2010–2018; echo chamber strength varies across platform designs and non-political topics."
+    },
+    {
+      "citation": "Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. Science, 348(6239), 1130–1132.",
+      "evidence_level": 1,
+      "sample": "10.1 million U.S. Facebook users sharing or interacting with hard news.",
+      "key_findings": [
+        "Algorithmic News Feed ranking reduced exposure to ideologically cross-cutting content by ~15% compared to a chronological feed.",
+        "Individual user click choices played a much larger role, reducing click-through to cross-cutting news by roughly 70% compared to ideologically aligned news."
+      ],
+      "limitations_and_replications": "Conducted on Facebook's 2014–2015 News Feed ranking prior to short-form recommendation algorithms (TikTok/Reels); subsequent research confirms both algorithmic curation and human confirmation bias reinforce each other."
+    }
+  ],
+  "media_kit": []
+}

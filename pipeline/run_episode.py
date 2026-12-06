@@ -124,7 +124,7 @@ def main() -> None:
     clips = bundle.get("shortClips", [])
     if args.mode == "short_only" and not clips:
         clips = [{
-            "id": f"{slug}-9x16",
+            "id": slug,
             "title": bundle["meta"]["title"],
             "beatIds": [b["id"] for b in bundle["beats"]],
             "parent_episode_id": None,

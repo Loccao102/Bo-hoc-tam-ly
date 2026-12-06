@@ -19,6 +19,226 @@ export const StoryWorld: React.FC<{
   const world = props.world || "choice_overload_scroll";
 
   const renderWorldSvg = () => {
+    // 0A. Modern Digital Psych: Echo Chamber Feed (scrolling phone builds a paper wall of matching likes!)
+    if (world === "echo_chamber_feed") {
+      const wave = (frame * 2.2) % 76;
+      const heartPulse = 1 + 0.1 * Math.sin(frame * 0.28);
+      const cardPop1 = interpolate(frame, [6, 20], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+      const cardPop2 = interpolate(frame, [16, 30], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+      const cardPop3 = interpolate(frame, [26, 42], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+      const bounceX = Math.sin(frame * 0.18) * 8;
+      return (
+        <svg width="880" height="392" viewBox="0 0 880 392">
+          {/* Left Zine Sketch Panel: Stick-figure scrolling & building paper wall */}
+          <g transform="translate(18, 14)">
+            <rect
+              x="0"
+              y="0"
+              width="412"
+              height="286"
+              rx="10"
+              fill="#FAF5EA"
+              stroke={PALETTE.ink}
+              strokeWidth="3.6"
+              filter="url(#scribble-soft)"
+            />
+            <text x="18" y="34" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="18" fontWeight="800">
+              1. BẠN DỪNG LẠI 3 GIÂY & THẢ TIM
+            </text>
+
+            {/* Cute hand-drawn boiling-ink stick figure holding smartphone */}
+            <g transform="translate(96, 152)" filter="url(#scribble-boil)">
+              <circle cx="0" cy="-42" r="24" fill="#FCFBF7" stroke={PALETTE.ink} strokeWidth="3.8" />
+              {/* Eyes glancing right at phone */}
+              <circle cx="5" cy="-45" r="3.2" fill={PALETTE.ink} />
+              <circle cx="15" cy="-45" r="3.2" fill={PALETTE.ink} />
+              <path d="M 2 -32 Q 10 -27 16 -33" fill="none" stroke={PALETTE.ink} strokeWidth="3" strokeLinecap="round" />
+              {/* Body + arms holding phone */}
+              <path d="M 0 -18 L -4 44" stroke={PALETTE.ink} strokeWidth="4.2" strokeLinecap="round" />
+              <path d="M -2 0 L 34 8 L 52 -6" fill="none" stroke={PALETTE.ink} strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M -4 44 L -22 86 M -4 44 L 18 86" stroke={PALETTE.ink} strokeWidth="4" strokeLinecap="round" />
+              {/* Glowing phone */}
+              <rect x="48" y="-34" width="32" height="54" rx="5" fill="#DCEFF5" stroke={PALETTE.ink} strokeWidth="3.2" />
+              <line x1="56" y1="-20" x2="72" y2="-20" stroke={PALETTE.coral} strokeWidth="3" />
+              <line x1="56" y1="-10" x2="70" y2="-10" stroke={PALETTE.teal} strokeWidth="3" />
+              <g transform={`translate(64, -46) scale(${heartPulse})`}>
+                <text x="0" y="0" textAnchor="middle" fill={PALETTE.coral} fontSize="22" fontWeight="800">♥</text>
+              </g>
+            </g>
+
+            {/* Stacked echoing feed cards building a wall right next to user */}
+            <g transform={`translate(194, 58) scale(${0.85 + 0.15 * cardPop1})`} opacity={cardPop1}>
+              <rect width="198" height="52" rx="8" fill="#FCE2DC" stroke={PALETTE.ink} strokeWidth="2.8" />
+              <text x="14" y="24" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">♥ “Chuẩn không cần chỉnh!”</text>
+              <text x="14" y="43" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="13" fontWeight="700">Gợi ý giống hệt ý bạn</text>
+            </g>
+            <g transform={`translate(194, 122) scale(${0.85 + 0.15 * cardPop2})`} opacity={cardPop2}>
+              <rect width="198" height="52" rx="8" fill="#FCE2DC" stroke={PALETTE.ink} strokeWidth="2.8" />
+              <text x="14" y="24" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">♥ “Ai cũng đồng ý thế!”</text>
+              <text x="14" y="43" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="13" fontWeight="700">Lặp lại lần thứ 24</text>
+            </g>
+            <g transform={`translate(194, 186) scale(${0.85 + 0.15 * cardPop3})`} opacity={cardPop3}>
+              <rect width="198" height="52" rx="8" fill="#FCE2DC" stroke={PALETTE.ink} strokeWidth="2.8" />
+              <text x="14" y="24" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">♥ “Chân lý 100% rồi!”</text>
+              <text x="14" y="43" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="13" fontWeight="700">Thuật toán đẩy tiếp →</text>
+            </g>
+            <text x="206" y="268" textAnchor="middle" fill={PALETTE.teal} fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">
+              Feed biến thành tấm gương phản chiếu chính bạn
+            </text>
+          </g>
+
+          {/* Right Zine Sketch Panel: Echo Chamber Wall bouncing sound waves inside */}
+          <g transform="translate(450, 14)">
+            <rect
+              x="0"
+              y="0"
+              width="412"
+              height="286"
+              rx="10"
+              fill="#FAF5EA"
+              stroke={PALETTE.ink}
+              strokeWidth="3.6"
+              filter="url(#scribble-soft)"
+            />
+            <text x="18" y="34" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="18" fontWeight="800">
+              2. BUỒNG VANG (ECHO CHAMBER)
+            </text>
+
+            {/* Thick pencil-drawn chamber dome enclosing echoing sound waves */}
+            <g transform="translate(155, 160)">
+              <circle
+                cx="0"
+                cy="0"
+                r="88"
+                fill="#FCE8DF"
+                stroke={PALETTE.ink}
+                strokeWidth="5"
+                strokeDasharray="16 6"
+                filter="url(#scribble-boil)"
+              />
+              {/* Animated concentric echo ripples */}
+              <circle cx="0" cy="0" r={18 + wave * 0.72} fill="none" stroke={PALETTE.coral} strokeWidth="3.2" opacity={Math.max(0.15, 1 - wave / 76)} />
+              <circle cx="0" cy="0" r={18 + ((wave + 38) % 76) * 0.72} fill="none" stroke={PALETTE.coral} strokeWidth="3.2" opacity={Math.max(0.15, 1 - ((wave + 38) % 76) / 76)} />
+              <circle cx="0" cy="0" r="22" fill="#FFFDF7" stroke={PALETTE.ink} strokeWidth="3.2" />
+              <text x="0" y="6" textAnchor="middle" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">
+                BẠN
+              </text>
+              <text x="0" y="-44" textAnchor="middle" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="14" fontWeight="800">
+                “Đúng! Đúng!”
+              </text>
+              <text x="0" y="58" textAnchor="middle" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="14" fontWeight="800">
+                “Chuẩn luôn!”
+              </text>
+            </g>
+
+            {/* Outside opposing opinion bouncing off the chamber wall */}
+            <g transform={`translate(${322 + bounceX}, 136)`}>
+              <rect x="-56" y="-26" width="124" height="52" rx="8" fill="#E3F0EE" stroke={PALETTE.teal} strokeWidth="2.6" strokeDasharray="5 4" />
+              <text x="6" y="-4" textAnchor="middle" fill={PALETTE.teal} fontFamily={FONT_FAMILY} fontSize="14" fontWeight="800">Góc nhìn khác</text>
+              <text x="6" y="15" textAnchor="middle" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="12" fontWeight="700">Bị bật ra ngoài ✕</text>
+            </g>
+            <path d="M 264 136 L 245 136 M 252 128 L 244 136 L 252 144" fill="none" stroke={PALETTE.teal} strokeWidth="3.2" strokeLinecap="round" />
+
+            <text x="206" y="268" textAnchor="middle" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">
+              Càng nghe lặp lại → Não càng tưởng là sự thật!
+            </text>
+          </g>
+
+          {/* Bottom Taped Ribbon Summary */}
+          <rect
+            x="44"
+            y="320"
+            width="792"
+            height="52"
+            rx="9"
+            fill={PALETTE.mustard}
+            stroke={PALETTE.ink}
+            strokeWidth="3.2"
+            filter="url(#scribble-soft)"
+          />
+          <text x="440" y="353" textAnchor="middle" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="20" fontWeight="800">
+            {props.subNote || "MẠNG XÃ HỘI KHÔNG PHẢN ÁNH CẢ THẾ GIỚI — CHỈ PHẢN ÁNH BẠN!"}
+          </text>
+        </svg>
+      );
+    }
+
+    // 0B. Modern Digital Psych: Polarized Homophilic Clusters (Cinelli et al., 2021 PNAS)
+    if (world === "echo_bubble_network") {
+      const pulse = Math.sin(frame * 0.2) * 4;
+      const leftNodes = [
+        [150, 120], [225, 92], [270, 152], [202, 206], [126, 186], [195, 148],
+      ];
+      const rightNodes = [
+        [630, 112], [712, 96], [748, 166], [682, 212], [608, 178], [674, 150],
+      ];
+      return (
+        <svg width="880" height="392" viewBox="0 0 880 392">
+          <rect
+            x="16"
+            y="14"
+            width="848"
+            height="288"
+            rx="10"
+            fill="#FAF5EA"
+            stroke={PALETTE.ink}
+            strokeWidth="3.6"
+            filter="url(#scribble-soft)"
+          />
+          <text x="440" y="46" textAnchor="middle" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="20" fontWeight="800">
+            BẢN ĐỒ TƯƠNG TÁC MẠNG XÃ HỘI · CINELLI & CS. (2021, PNAS · &gt;100 TRIỆU BÀI)
+          </text>
+
+          {/* Left Echo Bubble (Phe A) */}
+          <circle cx="198" cy="152" r={96 + pulse * 0.4} fill="rgba(212, 82, 67, 0.14)" stroke={PALETTE.sketchRed} strokeWidth="3.4" strokeDasharray="10 7" filter="url(#scribble-boil)" />
+          {leftNodes.map(([x1, y1], i) =>
+            leftNodes.slice(i + 1).map(([x2, y2], j) => (
+              <line key={`l-${i}-${j}`} x1={x1} y1={y1} x2={x2} y2={y2} stroke={PALETTE.sketchRed} strokeWidth="2.4" opacity={0.6} />
+            ))
+          )}
+          {leftNodes.map(([nx, ny], i) => (
+            <circle key={`ln-${i}`} cx={nx} cy={ny} r="13" fill={PALETTE.coral} stroke={PALETTE.ink} strokeWidth="2.8" />
+          ))}
+          <text x="198" y="276" textAnchor="middle" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="18" fontWeight="800">
+            CỤM PHE A (Chỉ like & share Phe A)
+          </text>
+
+          {/* Center Broken Bridge */}
+          <g transform="translate(440, 152)">
+            <line x1="-115" y1="0" x2="-24" y2="0" stroke="#9B9285" strokeWidth="3.5" strokeDasharray="8 6" />
+            <line x1="24" y1="0" x2="115" y2="0" stroke="#9B9285" strokeWidth="3.5" strokeDasharray="8 6" />
+            <circle cx="0" cy="0" r="24" fill="#FCFBF7" stroke={PALETTE.sketchRed} strokeWidth="3.5" />
+            <path d="M -9 -9 L 9 9 M 9 -9 L -9 9" stroke={PALETTE.sketchRed} strokeWidth="4.2" strokeLinecap="round" />
+            <text x="0" y="54" textAnchor="middle" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">
+              CÔ LẬP CAO TRÊN
+            </text>
+            <text x="0" y="75" textAnchor="middle" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="16" fontWeight="800">
+              FACEBOOK &amp; TWITTER
+            </text>
+          </g>
+
+          {/* Right Echo Bubble (Phe B) */}
+          <circle cx="676" cy="152" r={96 - pulse * 0.4} fill="rgba(43, 110, 117, 0.14)" stroke={PALETTE.teal} strokeWidth="3.4" strokeDasharray="10 7" filter="url(#scribble-boil)" />
+          {rightNodes.map(([x1, y1], i) =>
+            rightNodes.slice(i + 1).map(([x2, y2], j) => (
+              <line key={`r-${i}-${j}`} x1={x1} y1={y1} x2={x2} y2={y2} stroke={PALETTE.teal} strokeWidth="2.4" opacity={0.6} />
+            ))
+          )}
+          {rightNodes.map(([nx, ny], i) => (
+            <circle key={`rn-${i}`} cx={nx} cy={ny} r="13" fill={PALETTE.teal} stroke={PALETTE.ink} strokeWidth="2.8" />
+          ))}
+          <text x="676" y="276" textAnchor="middle" fill={PALETTE.teal} fontFamily={FONT_FAMILY} fontSize="18" fontWeight="800">
+            CỤM PHE B (Chỉ like & share Phe B)
+          </text>
+
+          <rect x="44" y="320" width="792" height="52" rx="9" fill={PALETTE.teal} stroke={PALETTE.ink} strokeWidth="3.2" filter="url(#scribble-soft)" />
+          <text x="440" y="353" textAnchor="middle" fill="#FFFFFF" fontFamily={FONT_FAMILY} fontSize="20" fontWeight="800">
+            {props.subNote || "HAI THẾ GIỚI SONG SONG — AI CŨNG TƯỞNG MÌNH LÀ SỐ ĐÔNG!"}
+          </text>
+        </svg>
+      );
+    }
+
     // 1. Tập 08: Choice Overload (Netflix endless posters + Shopee 99+ tabs + Brain Frozen)
     if (world === "choice_overload_scroll") {
       const scrollY = (frame * 2.2) % 60;
