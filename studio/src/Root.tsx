@@ -4,6 +4,7 @@ import { CoverStill } from "./CoverStill";
 import { EpisodeVideo } from "./EpisodeVideo";
 import { LongformCover } from "./LongformCover";
 import { LongformBundle, LongformVideo } from "./LongformVideo";
+import { ZineShowcase16x9 } from "./v3/ZineShowcase16x9";
 import rawBundle from "./episodes/activeBundle.json";
 import { ActiveEpisodeBundle } from "./types";
 
@@ -69,6 +70,14 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{ bundle }}
+      />
+      <Composition
+        id="ZineShowcase-16x9"
+        component={ZineShowcase16x9}
+        durationInFrames={720}
+        fps={30}
+        width={1920}
+        height={1080}
       />
     </>
   );
