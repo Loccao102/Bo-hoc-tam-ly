@@ -1,0 +1,41 @@
+{
+  "id": "rp-conformity",
+  "topic_slug": "rp-conformity",
+  "title": "Áp lực Đồng thuận & Hiệu ứng Đứng xem (Asch / Darley-Latané)",
+  "lane": "classic_soc_psych",
+  "linked_episodes": ["BHTL-S02", "BHTL-S03", "MB-L02", "BHTL-ASCH-V3"],
+  "rights_verified": true,
+  "studies": [
+    {
+      "citation": "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied, 70(9), 1–70.",
+      "evidence_level": 1,
+      "sample": "N = 123 male college students (Swarthmore / US universities), 18 trials per subject (12 critical confederate-wrong trials)",
+      "key_findings": [
+        "Control group answering alone: < 1% error rate (0.7%)",
+        "Critical trials under unanimous wrong majority (7–9 confederates): 36.8% mean error rate",
+        "75% of participants conformed to an obviously wrong majority at least once",
+        "25% never conformed across all 12 critical trials"
+      ],
+      "limitations_and_replications": "Original 1951–1956 sample consisted of US male college students during the 1950s; meta-analysis by Bond & Smith (1996, Psychological Bulletin, 133 studies across 17 countries) confirmed conformity persists globally but varies with cultural collectivism and era."
+    },
+    {
+      "citation": "Asch, S. E. (1955). Opinions and social pressure. Scientific American, 193(5), 31–35.",
+      "evidence_level": 1,
+      "sample": "Partner / dissenter variation",
+      "key_findings": [
+        "Presence of just ONE truthful ally / dissenter reduced conformity errors from 36.8% down to 5.5% (an ~85% relative drop)."
+      ]
+    }
+  ],
+  "media_kit": [
+    {
+      "id": "asch_card",
+      "photo": "art/experiments/asch_experiment.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asch_experiment.png",
+      "credit": "Wikimedia Commons · File:Asch_experiment.png",
+      "rights": "CC BY-SA 3.0",
+      "provenance": "Minh họa thẻ thử gốc · không phải footage quay thật",
+      "cleared": true
+    }
+  ]
+}

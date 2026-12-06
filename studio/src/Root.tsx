@@ -1,0 +1,75 @@
+import React from "react";
+import { Composition } from "remotion";
+import { CoverStill } from "./CoverStill";
+import { EpisodeVideo } from "./EpisodeVideo";
+import { LongformCover } from "./LongformCover";
+import { LongformBundle, LongformVideo } from "./LongformVideo";
+import rawBundle from "./episodes/activeBundle.json";
+import { ActiveEpisodeBundle } from "./types";
+
+const bundle = rawBundle as unknown as ActiveEpisodeBundle;
+const longformBundle = rawBundle as unknown as LongformBundle;
+
+export const RemotionRoot: React.FC = () => {
+  const fps = bundle.fps || 30;
+  const durationInFrames = Math.max(30, bundle.totalFrames || 90);
+
+  return (
+    <>
+      <Composition
+        id="Longform-16x9"
+        component={LongformVideo}
+        durationInFrames={durationInFrames}
+        fps={fps}
+        width={1920}
+        height={1080}
+        defaultProps={{ bundle: longformBundle, noMusic: false }}
+      />
+      <Composition
+        id="Longform-16x9-NoMusic"
+        component={LongformVideo}
+        durationInFrames={durationInFrames}
+        fps={fps}
+        width={1920}
+        height={1080}
+        defaultProps={{ bundle: longformBundle, noMusic: true }}
+      />
+      <Composition
+        id="Longform-Cover-16x9"
+        component={LongformCover}
+        durationInFrames={1}
+        fps={fps}
+        width={1920}
+        height={1080}
+        defaultProps={{ bundle: longformBundle }}
+      />
+      <Composition
+        id="Episode-9x16"
+        component={EpisodeVideo}
+        durationInFrames={durationInFrames}
+        fps={fps}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle, noMusic: false }}
+      />
+      <Composition
+        id="Episode-9x16-NoMusic"
+        component={EpisodeVideo}
+        durationInFrames={durationInFrames}
+        fps={fps}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle, noMusic: true }}
+      />
+      <Composition
+        id="Episode-Cover-9x16"
+        component={CoverStill}
+        durationInFrames={1}
+        fps={fps}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle }}
+      />
+    </>
+  );
+};

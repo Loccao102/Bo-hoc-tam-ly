@@ -1,0 +1,2870 @@
+{
+  "slug": "bhtl-l01",
+  "content_id": "bhtl-l01",
+  "lang": "vi",
+  "theme": "mind-lab",
+  "outfit": "mind",
+  "audioStyle": "calm",
+  "fps": 30,
+  "audio": {
+    "voice": "BoHocTamLy",
+    "temperature": 0.66,
+    "sampleRate": 48000,
+    "targetLufs": -16.0
+  },
+  "meta": {
+    "title": "Vì sao kế hoạch đầu tháng hừng hực, cuối tháng lại mất hút? 5 cái bẫy tâm lý khiến mục tiêu trật đường ray",
+    "coverTitle": "“LẠI BỎ CUỘC?”",
+    "coverLine": "“5 BẪY CỦA MỤC TIÊU”",
+    "coverKicker": "MỤC TIÊU · KẾ HOẠCH · THÓI QUEN",
+    "subtitle": "Dai · Milkman · Riis · Kahneman · Buehler · Gollwitzer · Harkin",
+    "brand": "Bò Học Tâm Lý",
+    "series": "TÂM LÝ HỌC HÀNH VI",
+    "episodeLabel": "BHTL-L01",
+    "nextTeaser": "Làm sao biết một kế hoạch có hợp với đời sống thật của mình?"
+  },
+  "chapters": [
+    {
+      "id": "ch00",
+      "title": "Cold open: “Tháng này mình làm lại từ đầu”",
+      "chapterNumber": 0,
+      "mood": "calm",
+      "skipShort": true,
+      "visualBrief": "Lịch lật sang ngày 1; tờ giấy zine viết “tập thể dục / học ngoại ngữ / ngủ sớm”. Mascot bò đóng dấu “LẦN NÀY CHẮC CHẮN”. Cut sang tờ lịch cuối tháng, phần lớn ô còn trống. Chuyển động nhẹ, giấy và bút là minh họa chứ không phải tư liệu nghiên cứu.",
+      "beats": [
+        {
+          "id": "c00-01",
+          "chapterId": "ch00",
+          "say": "Đầu tháng, mình mở app ghi mục tiêu như chuẩn bị đổi đời. Tập thể dục, học thêm, ngủ sớm, bớt lướt điện thoại. Nhìn cái list thôi đã thấy phiên bản mới của mình xuất hiện rồi.",
+          "sayTts": "Đầu tháng, mình mở app ghi mục tiêu như chuẩn bị đổi đời. Tập thể dục, học thêm, ngủ sớm, bớt lướt điện thoại. Nhìn cái list thôi đã thấy phiên bản mới của mình xuất hiện rồi.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Đầu tháng, mình mở app ghi mục tiêu như chuẩn bị đổi đời.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Cold open: “Tháng này mình làm lại từ đầu”",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c00-02",
+          "chapterId": "ch00",
+          "say": "Rồi tới ngày mười hai: lịch vẫn đẹp, chỉ có mình là… chưa gặp lại cái list đó.",
+          "sayTts": "Rồi tới ngày mười hai: lịch vẫn đẹp, chỉ có mình là… chưa gặp lại cái list đó.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Rồi tới ngày mười hai: lịch vẫn đẹp, chỉ có mình là… chưa…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Cold open: “Tháng này mình làm lại từ đầu”",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c00-03",
+          "chapterId": "ch00",
+          "say": "Nếu chuyện này quen quen, khoan tự chốt một câu “tại mình lười”. Có vài cái bẫy trong cách não mình dự báo, bắt đầu và theo dõi mục tiêu. Mình sẽ nhìn từng cái qua nghiên cứu, rồi ráp lại thành một kế hoạch nhỏ hơn, thực tế hơn.",
+          "sayTts": "Nếu chuyện này quen quen, khoan tự chốt một câu “tại mình lười”. Có vài cái bẫy trong cách não mình dự báo, bắt đầu và theo dõi mục tiêu. Mình sẽ nhìn từng cái qua nghiên cứu, rồi ráp lại thành một kế hoạch nhỏ hơn, thực tế hơn.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Nếu chuyện này quen quen, khoan tự chốt một câu tại mình lười.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Cold open: “Tháng này mình làm lại từ đầu”",
+            "longformVisual": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch01",
+      "title": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+      "chapterNumber": 1,
+      "mood": "calm",
+      "skipShort": false,
+      "visualBrief": "Vòng lịch tuần/tháng/năm hiện các mốc Thứ Hai, đầu tháng, sinh nhật, năm mới. Một trang “quá khứ” khép lại; trang mới mở ra. Biểu đồ tìm kiếm “diet” và lượt tới phòng gym được vẽ như đồ thị biên tập có nguồn chú thích, không làm giả screenshot.",
+      "beats": [
+        {
+          "id": "c01-01",
+          "chapterId": "ch01",
+          "say": "Ngày đầu tháng có một năng lượng rất lạ. Mua cuốn sổ mới cũng thấy mình có kỷ luật hơn khoảng… ba phút.",
+          "sayTts": "Ngày đầu tháng có một năng lượng rất lạ. Mua cuốn sổ mới cũng thấy mình có kỷ luật hơn khoảng… ba phút.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Ngày đầu tháng có một năng lượng rất lạ.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c01-02",
+          "chapterId": "ch01",
+          "say": "Đổi lịch nền điện thoại xong, mục tiêu vẫn chưa tự chạy đâu nha. Mốc đầu tháng có thể tạo cảm giác được reset, nhưng cảm giác bắt đầu chưa phải tiến độ.",
+          "sayTts": "Đổi lịch nền điện thoại xong, mục tiêu vẫn chưa tự chạy đâu nha. Mốc đầu tháng có thể tạo cảm giác được reset, nhưng cảm giác bắt đầu chưa phải tiến độ.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Đổi lịch nền điện thoại xong, mục tiêu vẫn chưa tự chạy…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "casual",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c01-03",
+          "chapterId": "ch01",
+          "say": "Năm 2014, Dai, Milkman và Riis ghi nhận trong ba nghiên cứu dữ liệu thực địa rằng một số hành vi hướng tới mục tiêu tăng quanh các mốc như đầu tuần, đầu tháng, năm mới và sinh nhật.",
+          "sayTts": "Năm 2014, Dai, Milkman và Riis ghi nhận trong ba nghiên cứu dữ liệu thực địa rằng một số hành vi hướng tới mục tiêu tăng quanh các mốc như đầu tuần, đầu tháng, năm mới và sinh nhật.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Năm 2014, Dai, Milkman và Riis ghi nhận trong ba nghiên…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "research",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true,
+            "source": "Dai, Milkman & Riis (2014) · Management Science",
+            "visualLabel": "MỐC THỜI GIAN · MINH HỌA"
+          }
+        },
+        {
+          "id": "c01-04",
+          "chapterId": "ch01",
+          "say": "Điều đó không có nghĩa ai cũng tự nhiên có động lực hay chắc chắn hoàn thành mục tiêu.",
+          "sayTts": "Điều đó không có nghĩa ai cũng tự nhiên có động lực hay chắc chắn hoàn thành mục tiêu.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Điều đó không có nghĩa ai cũng tự nhiên có động lực hay…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "research",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true,
+            "source": "Dai, Milkman & Riis (2014) · Management Science",
+            "visualLabel": "MỐC THỜI GIAN · MINH HỌA"
+          }
+        },
+        {
+          "id": "c01-05",
+          "chapterId": "ch01",
+          "say": "Mốc mới có thể hữu ích, miễn là mình không nhầm cảm giác hừng hực với tiến độ. Chọn một hành động nhỏ làm ngay hôm nay. Mốc thời gian mở cửa; bước chân mới đưa mình qua cửa.",
+          "sayTts": "Mốc mới có thể hữu ích, miễn là mình không nhầm cảm giác hừng hực với tiến độ. Chọn một hành động nhỏ làm ngay hôm nay. Mốc thời gian mở cửa; bước chân mới đưa mình qua cửa.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Mốc mới có thể hữu ích, miễn là mình không nhầm cảm giác…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "casual",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c01-06",
+          "chapterId": "ch01",
+          "say": "Năm 2014, Hengchen Dai, Katherine Milkman và Jason Riis công bố nghiên cứu về “fresh start effect”, tạm dịch là hiệu ứng khởi đầu mới. Trong ba nghiên cứu dữ liệu thực địa, họ quan sát thấy những mốc thời gian nổi bật đi cùng mức tăng trong một số hành vi hướng tới mục tiêu. Cụ thể, họ phân tích lượt tìm kiếm về ăn kiêng, lượt đến phòng tập và cam kết theo đuổi mục tiêu quanh đầu tuần, đầu tháng, năm mới, sinh nhật và những mốc khác.",
+          "sayTts": "Năm 2014, <en>Hengchen Dai</en>, <en>Katherine Milkman</en> và <en>Jason Riis</en> công bố nghiên cứu về “<en>fresh start effect</en>”, tạm dịch là hiệu ứng khởi đầu mới. Trong ba nghiên cứu dữ liệu thực địa, họ quan sát thấy những mốc thời gian nổi bật đi cùng mức tăng trong một số hành vi hướng tới mục tiêu. Cụ thể, họ phân tích lượt tìm kiếm về ăn kiêng, lượt đến phòng tập và cam kết theo đuổi mục tiêu quanh đầu tuần, đầu tháng, năm mới, sinh nhật và những mốc khác.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Năm 2014, Hengchen Dai, Katherine Milkman và Jason Riis…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true,
+            "source": "Dai, Milkman & Riis (2014) · Management Science",
+            "visualLabel": "MỐC THỜI GIAN · MINH HỌA"
+          }
+        },
+        {
+          "id": "c01-07",
+          "chapterId": "ch01",
+          "say": "Điểm cần nói chính xác là: nghiên cứu ghi nhận các hành vi tăng quanh một số mốc thời gian trong những bộ dữ liệu cụ thể. Nó không chứng minh rằng qua ngày đầu tháng, ai cũng tự nhiên có động lực, cũng không bảo đảm mục tiêu sẽ hoàn thành.",
+          "sayTts": "Điểm cần nói chính xác là: nghiên cứu ghi nhận các hành vi tăng quanh một số mốc thời gian trong những bộ dữ liệu cụ thể. Nó không chứng minh rằng qua ngày đầu tháng, ai cũng tự nhiên có động lực, cũng không bảo đảm mục tiêu sẽ hoàn thành.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Điểm cần nói chính xác là: nghiên cứu ghi nhận các hành vi…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true,
+            "source": "Dai, Milkman & Riis (2014) · Management Science",
+            "visualLabel": "MỐC THỜI GIAN · MINH HỌA"
+          }
+        },
+        {
+          "id": "c01-08",
+          "chapterId": "ch01",
+          "say": "Vậy cái bẫy không nằm ở chuyện dùng ngày đầu tháng để khởi động. Mốc mới có thể hữu ích. Cái bẫy là coi cảm giác hừng hực lúc bắt đầu như thể nó đã là tiến độ.",
+          "sayTts": "Vậy cái bẫy không nằm ở chuyện dùng ngày đầu tháng để khởi động. Mốc mới có thể hữu ích. Cái bẫy là coi cảm giác hừng hực lúc bắt đầu như thể nó đã là tiến độ.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Vậy cái bẫy không nằm ở chuyện dùng ngày đầu tháng để khởi…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c01-09",
+          "chapterId": "ch01",
+          "say": "Hãy dùng ngày mới để chọn một hành động nhỏ diễn ra ngay trong ngày đó. Không phải “tháng này sống lành mạnh”, mà là “tối nay sau khi ăn, mình đi bộ mười phút”. Mốc thời gian mở cửa; bước chân mới đưa mình qua cửa.",
+          "sayTts": "Hãy dùng ngày mới để chọn một hành động nhỏ diễn ra ngay trong ngày đó. Không phải “tháng này sống lành mạnh”, mà là “tối nay sau khi ăn, mình đi bộ mười phút”. Mốc thời gian mở cửa; bước chân mới đưa mình qua cửa.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Hãy dùng ngày mới để chọn một hành động nhỏ diễn ra ngay…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c01-10",
+          "chapterId": "ch01",
+          "say": "Tức là không cần đợi tới đầu tháng sau mới làm lại. Dùng mốc mới như lời nhắc, còn hành động nhỏ mới là thứ giúp mình bắt đầu thật.",
+          "sayTts": "Tức là không cần đợi tới đầu tháng sau mới làm lại. Dùng mốc mới như lời nhắc, còn hành động nhỏ mới là thứ giúp mình bắt đầu thật.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Tức là không cần đợi tới đầu tháng sau mới làm lại.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "calendar",
+            "dates": [
+              "THỨ HAI",
+              "ĐẦU THÁNG",
+              "NĂM MỚI",
+              "SINH NHẬT"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+            "longformVisual": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+      "chapterNumber": 2,
+      "mood": "calm",
+      "skipShort": false,
+      "visualBrief": "Bàn làm việc hiện kế hoạch “xong trong tối nay”. Máy quay giấy chạy qua các cảnh lý tưởng: không tin nhắn, không mệt, không việc chen ngang. Sau đó lớp giấy kéo ra để lộ dữ liệu lần trước: dự tính 2 giờ, thực tế 6 giờ. Kế tiếp, hai khung so sánh “inside view” và “outside view”; ở ngoài view là một dải các lần trước, không phải một con số thống kê bịa đặt.",
+      "beats": [
+        {
+          "id": "c02-01",
+          "chapterId": "ch02",
+          "say": "Bạn có một việc cần hai tiếng. Trong đầu, timeline mượt như trailer phim: mở laptop, tập trung cao độ, làm một lèo, xong trước bữa tối. Không tin nhắn. Không mệt. Không phải tìm lại file. Không có câu “để mình pha ly cà phê đã”.",
+          "sayTts": "Bạn có một việc cần hai tiếng. Trong đầu, timeline mượt như trailer phim: mở laptop, tập trung cao độ, làm một lèo, xong trước bữa tối. Không tin nhắn. Không mệt. Không phải tìm lại file. Không có câu “để mình pha ly cà phê đã”.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Bạn có một việc cần hai tiếng.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "comparison",
+            "columns": [
+              {
+                "title": "GÓC NHÌN BÊN TRONG",
+                "items": [
+                  "Kịch bản sắp tới",
+                  "Kế hoạch mình tin",
+                  "Trở ngại mình nhớ"
+                ]
+              },
+              {
+                "title": "GÓC NHÌN BÊN NGOÀI",
+                "items": [
+                  "Việc tương tự đã làm",
+                  "Thời gian thực tế",
+                  "Gián đoạn từng gặp"
+                ]
+              }
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c02-02",
+          "chapterId": "ch02",
+          "say": "Đời thật thì file nằm đâu không nhớ, một việc nhỏ kéo theo ba việc khác, rồi tự nhiên trời tối. Đây không hẳn là bạn không biết lập kế hoạch. Có thể bạn đang lập kế hoạch cho một ngày không có thật.",
+          "sayTts": "Đời thật thì file nằm đâu không nhớ, một việc nhỏ kéo theo ba việc khác, rồi tự nhiên trời tối. Đây không hẳn là bạn không biết lập kế hoạch. Có thể bạn đang lập kế hoạch cho một ngày không có thật.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Đời thật thì file nằm đâu không nhớ, một việc nhỏ kéo theo…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "comparison",
+            "columns": [
+              {
+                "title": "GÓC NHÌN BÊN TRONG",
+                "items": [
+                  "Kịch bản sắp tới",
+                  "Kế hoạch mình tin",
+                  "Trở ngại mình nhớ"
+                ]
+              },
+              {
+                "title": "GÓC NHÌN BÊN NGOÀI",
+                "items": [
+                  "Việc tương tự đã làm",
+                  "Thời gian thực tế",
+                  "Gián đoạn từng gặp"
+                ]
+              }
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c02-03",
+          "chapterId": "ch02",
+          "say": "Daniel Kahneman và Dan Lovallo mô tả hai góc nhìn khi dự báo. “Góc nhìn bên trong” tập trung vào trường hợp đang làm: kế hoạch, các bước dự kiến và câu chuyện mình tin là sẽ diễn ra. “Góc nhìn bên ngoài” đặt trường hợp ấy cạnh những trường hợp tương tự trong quá khứ.",
+          "sayTts": "<en>Daniel Kahneman</en> và <en>Dan Lovallo</en> mô tả hai góc nhìn khi dự báo. “Góc nhìn bên trong” tập trung vào trường hợp đang làm: kế hoạch, các bước dự kiến và câu chuyện mình tin là sẽ diễn ra. “Góc nhìn bên ngoài” đặt trường hợp ấy cạnh những trường hợp tương tự trong quá khứ.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Daniel Kahneman và Dan Lovallo mô tả hai góc nhìn khi dự báo.",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "comparison",
+            "columns": [
+              {
+                "title": "GÓC NHÌN BÊN TRONG",
+                "items": [
+                  "Kịch bản sắp tới",
+                  "Kế hoạch mình tin",
+                  "Trở ngại mình nhớ"
+                ]
+              },
+              {
+                "title": "GÓC NHÌN BÊN NGOÀI",
+                "items": [
+                  "Việc tương tự đã làm",
+                  "Thời gian thực tế",
+                  "Gián đoạn từng gặp"
+                ]
+              }
+            ],
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+            "longformVisual": true,
+            "source": "Kahneman & Lovallo (1993); Buehler, Griffin & Ross (1994)"
+          }
+        },
+        {
+          "id": "c02-04",
+          "chapterId": "ch02",
+          "say": "Trong nghiên cứu năm 1994, Roger Buehler, Dale Griffin và Michael Ross ghi nhận người tham gia thường dự đoán thời gian hoàn thành việc của chính mình quá lạc quan. Khi dự đoán, họ chủ yếu hình dung các bước sắp tới thay vì dựa vào những lần trước.",
+          "sayTts": "Trong nghiên cứu năm 1994, <en>Roger Buehler</en>, <en>Dale Griffin</en> và <en>Michael Ross</en> ghi nhận người tham gia thường dự đoán thời gian hoàn thành việc của chính mình quá lạc quan. Khi dự đoán, họ chủ yếu hình dung các bước sắp tới thay vì dựa vào những lần trước.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Trong nghiên cứu năm 1994, Roger Buehler, Dale Griffin và…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "comparison",
+            "columns": [
+              {
+                "title": "GÓC NHÌN BÊN TRONG",
+                "items": [
+                  "Kịch bản sắp tới",
+                  "Kế hoạch mình tin",
+                  "Trở ngại mình nhớ"
+                ]
+              },
+              {
+                "title": "GÓC NHÌN BÊN NGOÀI",
+                "items": [
+                  "Việc tương tự đã làm",
+                  "Thời gian thực tế",
+                  "Gián đoạn từng gặp"
+                ]
+              }
+            ],
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "research",
+            "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+            "longformVisual": true,
+            "source": "Kahneman & Lovallo (1993); Buehler, Griffin & Ross (1994)"
+          }
+        },
+        {
+          "id": "c02-05",
+          "chapterId": "ch02",
+          "say": "Trước khi chốt deadline, viết dự đoán ban đầu. Sau đó tìm ba việc gần giống nhất mình từng làm: mỗi việc mất bao lâu, thứ gì chen ngang, phần nào mình hay đánh giá thiếu? Lấy lịch sử làm điểm xuất phát rồi mới điều chỉnh cho trường hợp hiện tại.",
+          "sayTts": "Trước khi chốt deadline, viết dự đoán ban đầu. Sau đó tìm ba việc gần giống nhất mình từng làm: mỗi việc mất bao lâu, thứ gì chen ngang, phần nào mình hay đánh giá thiếu? Lấy lịch sử làm điểm xuất phát rồi mới điều chỉnh cho trường hợp hiện tại.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Trước khi chốt deadline, viết dự đoán ban đầu.",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "comparison",
+            "columns": [
+              {
+                "title": "GÓC NHÌN BÊN TRONG",
+                "items": [
+                  "Kịch bản sắp tới",
+                  "Kế hoạch mình tin",
+                  "Trở ngại mình nhớ"
+                ]
+              },
+              {
+                "title": "GÓC NHÌN BÊN NGOÀI",
+                "items": [
+                  "Việc tương tự đã làm",
+                  "Thời gian thực tế",
+                  "Gián đoạn từng gặp"
+                ]
+              }
+            ],
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "research",
+            "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+            "longformVisual": true,
+            "source": "Kahneman & Lovallo (1993); Buehler, Griffin & Ross (1994)"
+          }
+        },
+        {
+          "id": "c02-06",
+          "chapterId": "ch02",
+          "say": "Đừng lấy ngày tệ nhất để dọa mình, cũng đừng lấy ngày hoàn hảo nhất để tự ru. Cần một dự báo có căn cứ. Nếu ba lần gần đây đều mất cả tuần, kế hoạch “tối nay xử lý” nghe có vẻ hơi… muốn đời chiều mình quá.",
+          "sayTts": "Đừng lấy ngày tệ nhất để dọa mình, cũng đừng lấy ngày hoàn hảo nhất để tự ru. Cần một dự báo có căn cứ. Nếu ba lần gần đây đều mất cả tuần, kế hoạch “tối nay xử lý” nghe có vẻ hơi… muốn đời chiều mình quá.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Đừng lấy ngày tệ nhất để dọa mình, cũng đừng lấy ngày hoàn…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "comparison",
+            "columns": [
+              {
+                "title": "GÓC NHÌN BÊN TRONG",
+                "items": [
+                  "Kịch bản sắp tới",
+                  "Kế hoạch mình tin",
+                  "Trở ngại mình nhớ"
+                ]
+              },
+              {
+                "title": "GÓC NHÌN BÊN NGOÀI",
+                "items": [
+                  "Việc tương tự đã làm",
+                  "Thời gian thực tế",
+                  "Gián đoạn từng gặp"
+                ]
+              }
+            ],
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "research",
+            "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+            "longformVisual": true,
+            "source": "Kahneman & Lovallo (1993); Buehler, Griffin & Ross (1994)"
+          }
+        },
+        {
+          "id": "c02-07",
+          "chapterId": "ch02",
+          "say": "Đây là hai cái bẫy liên quan nhưng khác nhau. Một: mình nhìn bộ phim tương lai quá đẹp nên quên những lần bị trễ. Hai: mình bỏ qua “tỉ lệ nền” — những việc tương tự trước đây thật sự tốn bao lâu.",
+          "sayTts": "Đây là hai cái bẫy liên quan nhưng khác nhau. Một: mình nhìn bộ phim tương lai quá đẹp nên quên những lần bị trễ. Hai: mình bỏ qua “tỉ lệ nền” — những việc tương tự trước đây thật sự tốn bao lâu.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Đây là hai cái bẫy liên quan nhưng khác nhau.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "comparison",
+            "columns": [
+              {
+                "title": "GÓC NHÌN BÊN TRONG",
+                "items": [
+                  "Kịch bản sắp tới",
+                  "Kế hoạch mình tin",
+                  "Trở ngại mình nhớ"
+                ]
+              },
+              {
+                "title": "GÓC NHÌN BÊN NGOÀI",
+                "items": [
+                  "Việc tương tự đã làm",
+                  "Thời gian thực tế",
+                  "Gián đoạn từng gặp"
+                ]
+              }
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+            "longformVisual": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+      "chapterNumber": 3,
+      "mood": "calm",
+      "skipShort": false,
+      "visualBrief": "Một tờ giấy ghi “mình sẽ học tiếng Anh” nằm lơ lửng; bên cạnh là lịch trống. Tờ thứ hai viết “Nếu 8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn, mình mở bài học 15 phút”. Một tín hiệu đồng hồ kéo hành động bắt đầu. Không dùng đồng hồ báo thức giật mình.",
+      "beats": [
+        {
+          "id": "c03-01",
+          "chapterId": "ch03",
+          "say": "“Mình sẽ học tiếng Anh chăm hơn.” Nghe rất có quyết tâm. Nhưng đến tối thứ Ba, sau một ngày dài, não hỏi: học lúc nào, ở đâu, mở bài gì, học bao lâu? Bốn câu hỏi nhỏ mà lúc mệt thì câu trả lời thường là: thôi mai.",
+          "sayTts": "“Mình sẽ học tiếng Anh chăm hơn.” Nghe rất có quyết tâm. Nhưng đến tối thứ Ba, sau một ngày dài, não hỏi: học lúc nào, ở đâu, mở bài gì, học bao lâu? Bốn câu hỏi nhỏ mà lúc mệt thì câu trả lời thường là: thôi mai.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Mình sẽ học tiếng Anh chăm hơn. Nghe rất có quyết tâm.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "ifThen",
+            "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+            "action": "Mở bài học số một và học 15 phút",
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "casual",
+            "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c03-02",
+          "chapterId": "ch03",
+          "say": "Peter Gollwitzer gọi cách này là “implementation intention”: xác định trước tình huống và hành động theo dạng “nếu… thì…”. Một phân tích gộp năm 2025 của Sheeran, Listrom và Gollwitzer tổng hợp 642 kiểm định và ghi nhận hiệu ứng trên nhiều loại kết quả; độ lớn thay đổi tùy kết quả và cách thiết kế kế hoạch.",
+          "sayTts": "<en>Peter Gollwitzer</en> gọi cách này là “<en>implementation intention</en>”: xác định trước tình huống và hành động theo dạng “nếu… thì…”. Một phân tích gộp năm 2025 của Sheeran, Listrom và Gollwitzer tổng hợp 642 kiểm định và ghi nhận hiệu ứng trên nhiều loại kết quả; độ lớn thay đổi tùy kết quả và cách thiết kế kế hoạch.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Peter Gollwitzer gọi cách này là implementation intention:…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+            "action": "Mở bài học số một và học 15 phút",
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "research",
+            "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+            "longformVisual": true,
+            "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+          }
+        },
+        {
+          "id": "c03-03",
+          "chapterId": "ch03",
+          "say": "Đây là bằng chứng về xu hướng trung bình, không phải nút thần kỳ.",
+          "sayTts": "Đây là bằng chứng về xu hướng trung bình, không phải nút thần kỳ.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Đây là bằng chứng về xu hướng trung bình, không phải nút…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+            "action": "Mở bài học số một và học 15 phút",
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "research",
+            "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+            "longformVisual": true,
+            "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+          }
+        },
+        {
+          "id": "c03-04",
+          "chapterId": "ch03",
+          "say": "Thay câu “mình sẽ học chăm hơn” bằng một câu đủ cụ thể để não khỏi họp nội bộ lại từ đầu: “Nếu là 8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn, mình mở bài học số một và học 15 phút.” Mục tiêu nói hướng đi. Kế hoạch nếu–thì gắn hướng đi vào một tình huống thật, cụ thể và dễ nhận ra.",
+          "sayTts": "Thay câu “mình sẽ học chăm hơn” bằng một câu đủ cụ thể để não khỏi họp nội bộ lại từ đầu: “Nếu là 8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn, mình mở bài học số một và học 15 phút.” Mục tiêu nói hướng đi. Kế hoạch nếu–thì gắn hướng đi vào một tình huống thật, cụ thể và dễ nhận ra.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Thay câu mình sẽ học chăm hơn bằng một câu đủ cụ thể để…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "ifThen",
+            "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+            "action": "Mở bài học số một và học 15 phút",
+            "provenance": "minh họa",
+            "shortWindow": true,
+            "register": "casual",
+            "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c03-05",
+          "chapterId": "ch03",
+          "say": "Ý tưởng này đã được Gollwitzer phát triển trong công trình năm 1999. Năm 2006, Gollwitzer và Paschal Sheeran tổng hợp 94 kiểm định độc lập về hiệu quả của implementation intentions. Các con số từ một phân tích gộp phản ánh mức trung bình giữa nhiều nghiên cứu, không dự đoán chính xác kết quả của riêng một người.",
+          "sayTts": "Ý tưởng này đã được Gollwitzer phát triển trong công trình năm 1999. Năm 2006, Gollwitzer và <en>Paschal Sheeran</en> tổng hợp 94 kiểm định độc lập về hiệu quả của <en>implementation intentions</en>. Các con số từ một phân tích gộp phản ánh mức trung bình giữa nhiều nghiên cứu, không dự đoán chính xác kết quả của riêng một người.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Ý tưởng này đã được Gollwitzer phát triển trong công trình…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+            "action": "Mở bài học số một và học 15 phút",
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+            "longformVisual": true,
+            "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+          }
+        },
+        {
+          "id": "c03-06",
+          "chapterId": "ch03",
+          "say": "Nhớ có cả phương án cho lúc vướng: “Nếu tối đó bận đột xuất, sáng hôm sau trên xe buýt mình nghe lại phần từ vựng 10 phút.” Kế hoạch dự phòng không phải cho phép mình lười. Nó là cách để một cú lệch lịch không biến thành bỏ luôn cả mục tiêu.",
+          "sayTts": "Nhớ có cả phương án cho lúc vướng: “Nếu tối đó bận đột xuất, sáng hôm sau trên xe buýt mình nghe lại phần từ vựng 10 phút.” Kế hoạch dự phòng không phải cho phép mình lười. Nó là cách để một cú lệch lịch không biến thành bỏ luôn cả mục tiêu.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Nhớ có cả phương án cho lúc vướng: Nếu tối đó bận đột…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+            "action": "Mở bài học số một và học 15 phút",
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+            "longformVisual": true,
+            "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+          }
+        },
+        {
+          "id": "c03-07",
+          "chapterId": "ch03",
+          "say": "Kế hoạch cụ thể không thay thế việc mục tiêu có ý nghĩa, nguồn lực, thời gian hay điều kiện phù hợp.",
+          "sayTts": "Kế hoạch cụ thể không thay thế việc mục tiêu có ý nghĩa, nguồn lực, thời gian hay điều kiện phù hợp.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Kế hoạch cụ thể không thay thế việc mục tiêu có ý nghĩa,…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+            "action": "Mở bài học số một và học 15 phút",
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+            "longformVisual": true,
+            "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+      "chapterNumber": 4,
+      "mood": "calm",
+      "skipShort": false,
+      "visualBrief": "Một mục tiêu lớn được chia thành các ô tuần. Mỗi ô được tô bằng dấu chấm nhỏ sau khi làm. Một đường tiến độ không hoàn hảo nhưng có dữ liệu. Bên cạnh, hai phiên bản: “mình thấy chẳng đi tới đâu” và bảng ghi thật “3 buổi trong 4 tuần”.",
+      "beats": [
+        {
+          "id": "c04-01",
+          "chapterId": "ch04",
+          "say": "Có những tuần bạn làm được vài bước mà vẫn thấy mình chẳng tiến lên bao nhiêu. Cũng có tuần bận quá, bỏ lỡ hai ngày, rồi kết luận luôn: “Thôi, hỏng kế hoạch rồi.” Không có dữ liệu thì cảm giác thường cầm mic.",
+          "sayTts": "Có những tuần bạn làm được vài bước mà vẫn thấy mình chẳng tiến lên bao nhiêu. Cũng có tuần bận quá, bỏ lỡ hai ngày, rồi kết luận luôn: “Thôi, hỏng kế hoạch rồi.” Không có dữ liệu thì cảm giác thường cầm mic.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Có những tuần bạn làm được vài bước mà vẫn thấy mình chẳng…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "progress",
+            "steps": [
+              "BẮT ĐẦU",
+              "THỬ",
+              "NHÌN LẠI",
+              "ĐIỀU CHỈNH"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c04-02",
+          "chapterId": "ch04",
+          "say": "Benjamin Harkin và các cộng sự công bố năm 2016 một phân tích gộp gồm 138 nghiên cứu với tổng cộng 19.951 người tham gia. Các nghiên cứu xem xét những can thiệp khuyến khích người tham gia theo dõi tiến độ mục tiêu. Trung bình, các can thiệp này vừa làm tăng mức theo dõi, vừa cải thiện mức đạt mục tiêu ở mức hiệu ứng nhỏ đến vừa; hiệu quả lớn hơn khi tiến độ được ghi lại hoặc báo cáo.",
+          "sayTts": "<en>Benjamin Harkin</en> và các cộng sự công bố năm 2016 một phân tích gộp gồm 138 nghiên cứu với tổng cộng 19.951 người tham gia. Các nghiên cứu xem xét những can thiệp khuyến khích người tham gia theo dõi tiến độ mục tiêu. Trung bình, các can thiệp này vừa làm tăng mức theo dõi, vừa cải thiện mức đạt mục tiêu ở mức hiệu ứng nhỏ đến vừa; hiệu quả lớn hơn khi tiến độ được ghi lại hoặc báo cáo.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Benjamin Harkin và các cộng sự công bố năm 2016 một phân…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "progress",
+            "steps": [
+              "BẮT ĐẦU",
+              "THỬ",
+              "NHÌN LẠI",
+              "ĐIỀU CHỈNH"
+            ],
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+            "longformVisual": true,
+            "source": "Harkin et al. (2016) · Psychological Bulletin"
+          }
+        },
+        {
+          "id": "c04-03",
+          "chapterId": "ch04",
+          "say": "Phân tích gộp cho thấy một xu hướng trung bình trên nhiều mục tiêu và can thiệp. Nó không chứng minh rằng ghi chép tự nó đủ để đạt mọi mục tiêu, cũng không bảo mọi người cần công khai mục tiêu cá nhân.",
+          "sayTts": "Phân tích gộp cho thấy một xu hướng trung bình trên nhiều mục tiêu và can thiệp. Nó không chứng minh rằng ghi chép tự nó đủ để đạt mọi mục tiêu, cũng không bảo mọi người cần công khai mục tiêu cá nhân.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Phân tích gộp cho thấy một xu hướng trung bình trên nhiều…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "progress",
+            "steps": [
+              "BẮT ĐẦU",
+              "THỬ",
+              "NHÌN LẠI",
+              "ĐIỀU CHỈNH"
+            ],
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+            "longformVisual": true,
+            "source": "Harkin et al. (2016) · Psychological Bulletin"
+          }
+        },
+        {
+          "id": "c04-04",
+          "chapterId": "ch04",
+          "say": "Thử một bảng theo dõi thật gọn: hành động mình đã làm, thời lượng, điều gì giúp hoặc cản trở. Mỗi tuần nhìn lại một lần và hỏi ba câu: việc nào diễn ra được, việc nào vướng, tuần tới chỉnh một thứ gì?",
+          "sayTts": "Thử một bảng theo dõi thật gọn: hành động mình đã làm, thời lượng, điều gì giúp hoặc cản trở. Mỗi tuần nhìn lại một lần và hỏi ba câu: việc nào diễn ra được, việc nào vướng, tuần tới chỉnh một thứ gì?",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Thử một bảng theo dõi thật gọn: hành động mình đã làm,…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "progress",
+            "steps": [
+              "BẮT ĐẦU",
+              "THỬ",
+              "NHÌN LẠI",
+              "ĐIỀU CHỈNH"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c04-05",
+          "chapterId": "ch04",
+          "say": "Nếu bỏ lỡ một ngày, ghi nhận nó rồi quay lại bước nhỏ tiếp theo. Một ngày trượt lịch là thông tin để chỉnh kế hoạch, không phải kết luận về tính cách của bạn.",
+          "sayTts": "Nếu bỏ lỡ một ngày, ghi nhận nó rồi quay lại bước nhỏ tiếp theo. Một ngày trượt lịch là thông tin để chỉnh kế hoạch, không phải kết luận về tính cách của bạn.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Nếu bỏ lỡ một ngày, ghi nhận nó rồi quay lại bước nhỏ tiếp…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "progress",
+            "steps": [
+              "BẮT ĐẦU",
+              "THỬ",
+              "NHÌN LẠI",
+              "ĐIỀU CHỈNH"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c04-06",
+          "chapterId": "ch04",
+          "say": "Đừng biến bảng theo dõi thành một cái bảng điểm để tự mắng. Nó là bản đồ: giúp mình thấy đang ở đâu và nên đổi đường nào.",
+          "sayTts": "Đừng biến bảng theo dõi thành một cái bảng điểm để tự mắng. Nó là bản đồ: giúp mình thấy đang ở đâu và nên đổi đường nào.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Đừng biến bảng theo dõi thành một cái bảng điểm để tự mắng.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "curious",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "progress",
+            "steps": [
+              "BẮT ĐẦU",
+              "THỬ",
+              "NHÌN LẠI",
+              "ĐIỀU CHỈNH"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+            "longformVisual": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+      "chapterNumber": 5,
+      "mood": "calm",
+      "skipShort": true,
+      "visualBrief": "Năm mảnh giấy dán thành quy trình: Mốc bắt đầu → Dữ liệu quá khứ → Dự báo thực tế → Nếu–thì → Theo dõi và chỉnh. Mascot bò dùng bút đánh dấu một bước tuần này, không đóng dấu “thành công 100%”.",
+      "beats": [
+        {
+          "id": "c05-01",
+          "chapterId": "ch05",
+          "say": "Vậy nếu tháng này kế hoạch đang trật ray, mình không cần chờ tới đầu tháng sau để “tái sinh”. Có thể bắt đầu bằng một việc nhỏ hôm nay.",
+          "sayTts": "Vậy nếu tháng này kế hoạch đang trật ray, mình không cần chờ tới đầu tháng sau để “tái sinh”. Có thể bắt đầu bằng một việc nhỏ hôm nay.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Vậy nếu tháng này kế hoạch đang trật ray, mình không cần…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "confident",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "summary",
+            "points": [
+              "MỐC MỚI",
+              "DỮ LIỆU CŨ",
+              "DỰ BÁO THỰC",
+              "TÍN HIỆU RÕ",
+              "THEO DÕI"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c05-02",
+          "chapterId": "ch05",
+          "say": "Các nghiên cứu trong tập này gợi ý năm điểm để xem lại: mốc khởi đầu có thể tạo động lực nhưng không phải tiến độ; dự báo nên tính đến những lần tương tự trong quá khứ; kế hoạch cần dựa trên dữ liệu thay vì kịch bản lý tưởng; ý định có thể cụ thể hóa thành tín hiệu và hành động; việc theo dõi giúp nhận ra khi nào cần điều chỉnh.",
+          "sayTts": "Các nghiên cứu trong tập này gợi ý năm điểm để xem lại: mốc khởi đầu có thể tạo động lực nhưng không phải tiến độ; dự báo nên tính đến những lần tương tự trong quá khứ; kế hoạch cần dựa trên dữ liệu thay vì kịch bản lý tưởng; ý định có thể cụ thể hóa thành tín hiệu và hành động; việc theo dõi giúp nhận ra khi nào cần điều chỉnh.",
+          "voiceRegister": "research",
+          "delivery": {
+            "intent": "precise evidence",
+            "pace": "measured",
+            "emotion": "calm and exact"
+          },
+          "scene": "DataStory",
+          "headline": "Các nghiên cứu trong tập này gợi ý năm điểm để xem lại:…",
+          "kicker": "HỒ SƠ NGHIÊN CỨU",
+          "mood": "thinking",
+          "pose": "think_chin",
+          "prop": "magnifying_glass",
+          "lookAt": "right",
+          "camera": "push_in",
+          "pauseAfter": 0.58,
+          "sceneProps": {
+            "visualKind": "editorial",
+            "points": [
+              "MỐC MỚI",
+              "DỮ LIỆU CŨ",
+              "DỰ BÁO THỰC",
+              "TÍN HIỆU RÕ",
+              "THEO DÕI"
+            ],
+            "provenance": "minh họa",
+            "register": "research",
+            "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c05-03",
+          "chapterId": "ch05",
+          "say": "Chọn một mục tiêu thôi. Viết nó thành một hành động có thời điểm. Ước lượng dựa trên lần trước. Và cuối tuần nhìn lại bằng dữ liệu, không bằng lời kết tội.",
+          "sayTts": "Chọn một mục tiêu thôi. Viết nó thành một hành động có thời điểm. Ước lượng dựa trên lần trước. Và cuối tuần nhìn lại bằng dữ liệu, không bằng lời kết tội.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Chọn một mục tiêu thôi.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "confident",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "summary",
+            "points": [
+              "MỐC MỚI",
+              "DỮ LIỆU CŨ",
+              "DỰ BÁO THỰC",
+              "TÍN HIỆU RÕ",
+              "THEO DÕI"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c05-04",
+          "chapterId": "ch05",
+          "say": "Không cần biến thành một con người hoàn toàn khác trước thứ Hai. Chỉ cần làm cho bước kế tiếp đủ rõ để mình bắt đầu được — rồi đủ dễ nhìn lại để biết nên tiếp tục hay chỉnh.",
+          "sayTts": "Không cần biến thành một con người hoàn toàn khác trước thứ Hai. Chỉ cần làm cho bước kế tiếp đủ rõ để mình bắt đầu được — rồi đủ dễ nhìn lại để biết nên tiếp tục hay chỉnh.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Không cần biến thành một con người hoàn toàn khác trước…",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "confident",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "summary",
+            "points": [
+              "MỐC MỚI",
+              "DỮ LIỆU CŨ",
+              "DỰ BÁO THỰC",
+              "TÍN HIỆU RÕ",
+              "THEO DÕI"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+            "longformVisual": true
+          }
+        },
+        {
+          "id": "c05-05",
+          "chapterId": "ch05",
+          "say": "Nếu muốn, để lại một mục tiêu bạn đang muốn làm lại. Thử viết nó thành câu “Nếu… thì…” ngay dưới bình luận. Còn tập sau, mình sẽ đi sâu vào một cái bẫy khiến kế hoạch phình to hơn thời gian mình thật sự có.",
+          "sayTts": "Nếu muốn, để lại một mục tiêu bạn đang muốn làm lại. Thử viết nó thành câu “Nếu… thì…” ngay dưới bình luận. Còn tập sau, mình sẽ đi sâu vào một cái bẫy khiến kế hoạch phình to hơn thời gian mình thật sự có.",
+          "voiceRegister": "casual",
+          "delivery": {
+            "intent": "relatable narration",
+            "pace": "natural",
+            "emotion": "warm, lightly playful"
+          },
+          "scene": "ConceptDiagram",
+          "headline": "Nếu muốn, để lại một mục tiêu bạn đang muốn làm lại.",
+          "kicker": "CHUYỆN ĐỜI THƯỜNG",
+          "mood": "confident",
+          "pose": "talk",
+          "prop": "clipboard",
+          "lookAt": "right",
+          "camera": "pan_slow",
+          "pauseAfter": 0.42,
+          "sceneProps": {
+            "visualKind": "summary",
+            "points": [
+              "MỐC MỚI",
+              "DỮ LIỆU CŨ",
+              "DỰ BÁO THỰC",
+              "TÍN HIỆU RÕ",
+              "THEO DÕI"
+            ],
+            "provenance": "minh họa",
+            "register": "casual",
+            "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+            "longformVisual": true
+          }
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "c00-01",
+      "chapterId": "ch00",
+      "say": "Đầu tháng, mình mở app ghi mục tiêu như chuẩn bị đổi đời. Tập thể dục, học thêm, ngủ sớm, bớt lướt điện thoại. Nhìn cái list thôi đã thấy phiên bản mới của mình xuất hiện rồi.",
+      "sayTts": "Đầu tháng, mình mở app ghi mục tiêu như chuẩn bị đổi đời. Tập thể dục, học thêm, ngủ sớm, bớt lướt điện thoại. Nhìn cái list thôi đã thấy phiên bản mới của mình xuất hiện rồi.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Đầu tháng, mình mở app ghi mục tiêu như chuẩn bị đổi đời.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Cold open: “Tháng này mình làm lại từ đầu”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c00-02",
+      "chapterId": "ch00",
+      "say": "Rồi tới ngày mười hai: lịch vẫn đẹp, chỉ có mình là… chưa gặp lại cái list đó.",
+      "sayTts": "Rồi tới ngày mười hai: lịch vẫn đẹp, chỉ có mình là… chưa gặp lại cái list đó.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Rồi tới ngày mười hai: lịch vẫn đẹp, chỉ có mình là… chưa…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Cold open: “Tháng này mình làm lại từ đầu”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c00-03",
+      "chapterId": "ch00",
+      "say": "Nếu chuyện này quen quen, khoan tự chốt một câu “tại mình lười”. Có vài cái bẫy trong cách não mình dự báo, bắt đầu và theo dõi mục tiêu. Mình sẽ nhìn từng cái qua nghiên cứu, rồi ráp lại thành một kế hoạch nhỏ hơn, thực tế hơn.",
+      "sayTts": "Nếu chuyện này quen quen, khoan tự chốt một câu “tại mình lười”. Có vài cái bẫy trong cách não mình dự báo, bắt đầu và theo dõi mục tiêu. Mình sẽ nhìn từng cái qua nghiên cứu, rồi ráp lại thành một kế hoạch nhỏ hơn, thực tế hơn.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Nếu chuyện này quen quen, khoan tự chốt một câu tại mình lười.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Cold open: “Tháng này mình làm lại từ đầu”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c01-01",
+      "chapterId": "ch01",
+      "say": "Ngày đầu tháng có một năng lượng rất lạ. Mua cuốn sổ mới cũng thấy mình có kỷ luật hơn khoảng… ba phút.",
+      "sayTts": "Ngày đầu tháng có một năng lượng rất lạ. Mua cuốn sổ mới cũng thấy mình có kỷ luật hơn khoảng… ba phút.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Ngày đầu tháng có một năng lượng rất lạ.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c01-02",
+      "chapterId": "ch01",
+      "say": "Đổi lịch nền điện thoại xong, mục tiêu vẫn chưa tự chạy đâu nha. Mốc đầu tháng có thể tạo cảm giác được reset, nhưng cảm giác bắt đầu chưa phải tiến độ.",
+      "sayTts": "Đổi lịch nền điện thoại xong, mục tiêu vẫn chưa tự chạy đâu nha. Mốc đầu tháng có thể tạo cảm giác được reset, nhưng cảm giác bắt đầu chưa phải tiến độ.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Đổi lịch nền điện thoại xong, mục tiêu vẫn chưa tự chạy…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "casual",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c01-03",
+      "chapterId": "ch01",
+      "say": "Năm 2014, Dai, Milkman và Riis ghi nhận trong ba nghiên cứu dữ liệu thực địa rằng một số hành vi hướng tới mục tiêu tăng quanh các mốc như đầu tuần, đầu tháng, năm mới và sinh nhật.",
+      "sayTts": "Năm 2014, Dai, Milkman và Riis ghi nhận trong ba nghiên cứu dữ liệu thực địa rằng một số hành vi hướng tới mục tiêu tăng quanh các mốc như đầu tuần, đầu tháng, năm mới và sinh nhật.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Năm 2014, Dai, Milkman và Riis ghi nhận trong ba nghiên…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "research",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true,
+        "source": "Dai, Milkman & Riis (2014) · Management Science",
+        "visualLabel": "MỐC THỜI GIAN · MINH HỌA"
+      }
+    },
+    {
+      "id": "c01-04",
+      "chapterId": "ch01",
+      "say": "Điều đó không có nghĩa ai cũng tự nhiên có động lực hay chắc chắn hoàn thành mục tiêu.",
+      "sayTts": "Điều đó không có nghĩa ai cũng tự nhiên có động lực hay chắc chắn hoàn thành mục tiêu.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Điều đó không có nghĩa ai cũng tự nhiên có động lực hay…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "research",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true,
+        "source": "Dai, Milkman & Riis (2014) · Management Science",
+        "visualLabel": "MỐC THỜI GIAN · MINH HỌA"
+      }
+    },
+    {
+      "id": "c01-05",
+      "chapterId": "ch01",
+      "say": "Mốc mới có thể hữu ích, miễn là mình không nhầm cảm giác hừng hực với tiến độ. Chọn một hành động nhỏ làm ngay hôm nay. Mốc thời gian mở cửa; bước chân mới đưa mình qua cửa.",
+      "sayTts": "Mốc mới có thể hữu ích, miễn là mình không nhầm cảm giác hừng hực với tiến độ. Chọn một hành động nhỏ làm ngay hôm nay. Mốc thời gian mở cửa; bước chân mới đưa mình qua cửa.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Mốc mới có thể hữu ích, miễn là mình không nhầm cảm giác…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "casual",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c01-06",
+      "chapterId": "ch01",
+      "say": "Năm 2014, Hengchen Dai, Katherine Milkman và Jason Riis công bố nghiên cứu về “fresh start effect”, tạm dịch là hiệu ứng khởi đầu mới. Trong ba nghiên cứu dữ liệu thực địa, họ quan sát thấy những mốc thời gian nổi bật đi cùng mức tăng trong một số hành vi hướng tới mục tiêu. Cụ thể, họ phân tích lượt tìm kiếm về ăn kiêng, lượt đến phòng tập và cam kết theo đuổi mục tiêu quanh đầu tuần, đầu tháng, năm mới, sinh nhật và những mốc khác.",
+      "sayTts": "Năm 2014, <en>Hengchen Dai</en>, <en>Katherine Milkman</en> và <en>Jason Riis</en> công bố nghiên cứu về “<en>fresh start effect</en>”, tạm dịch là hiệu ứng khởi đầu mới. Trong ba nghiên cứu dữ liệu thực địa, họ quan sát thấy những mốc thời gian nổi bật đi cùng mức tăng trong một số hành vi hướng tới mục tiêu. Cụ thể, họ phân tích lượt tìm kiếm về ăn kiêng, lượt đến phòng tập và cam kết theo đuổi mục tiêu quanh đầu tuần, đầu tháng, năm mới, sinh nhật và những mốc khác.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Năm 2014, Hengchen Dai, Katherine Milkman và Jason Riis…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true,
+        "source": "Dai, Milkman & Riis (2014) · Management Science",
+        "visualLabel": "MỐC THỜI GIAN · MINH HỌA"
+      }
+    },
+    {
+      "id": "c01-07",
+      "chapterId": "ch01",
+      "say": "Điểm cần nói chính xác là: nghiên cứu ghi nhận các hành vi tăng quanh một số mốc thời gian trong những bộ dữ liệu cụ thể. Nó không chứng minh rằng qua ngày đầu tháng, ai cũng tự nhiên có động lực, cũng không bảo đảm mục tiêu sẽ hoàn thành.",
+      "sayTts": "Điểm cần nói chính xác là: nghiên cứu ghi nhận các hành vi tăng quanh một số mốc thời gian trong những bộ dữ liệu cụ thể. Nó không chứng minh rằng qua ngày đầu tháng, ai cũng tự nhiên có động lực, cũng không bảo đảm mục tiêu sẽ hoàn thành.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Điểm cần nói chính xác là: nghiên cứu ghi nhận các hành vi…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true,
+        "source": "Dai, Milkman & Riis (2014) · Management Science",
+        "visualLabel": "MỐC THỜI GIAN · MINH HỌA"
+      }
+    },
+    {
+      "id": "c01-08",
+      "chapterId": "ch01",
+      "say": "Vậy cái bẫy không nằm ở chuyện dùng ngày đầu tháng để khởi động. Mốc mới có thể hữu ích. Cái bẫy là coi cảm giác hừng hực lúc bắt đầu như thể nó đã là tiến độ.",
+      "sayTts": "Vậy cái bẫy không nằm ở chuyện dùng ngày đầu tháng để khởi động. Mốc mới có thể hữu ích. Cái bẫy là coi cảm giác hừng hực lúc bắt đầu như thể nó đã là tiến độ.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Vậy cái bẫy không nằm ở chuyện dùng ngày đầu tháng để khởi…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c01-09",
+      "chapterId": "ch01",
+      "say": "Hãy dùng ngày mới để chọn một hành động nhỏ diễn ra ngay trong ngày đó. Không phải “tháng này sống lành mạnh”, mà là “tối nay sau khi ăn, mình đi bộ mười phút”. Mốc thời gian mở cửa; bước chân mới đưa mình qua cửa.",
+      "sayTts": "Hãy dùng ngày mới để chọn một hành động nhỏ diễn ra ngay trong ngày đó. Không phải “tháng này sống lành mạnh”, mà là “tối nay sau khi ăn, mình đi bộ mười phút”. Mốc thời gian mở cửa; bước chân mới đưa mình qua cửa.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Hãy dùng ngày mới để chọn một hành động nhỏ diễn ra ngay…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c01-10",
+      "chapterId": "ch01",
+      "say": "Tức là không cần đợi tới đầu tháng sau mới làm lại. Dùng mốc mới như lời nhắc, còn hành động nhỏ mới là thứ giúp mình bắt đầu thật.",
+      "sayTts": "Tức là không cần đợi tới đầu tháng sau mới làm lại. Dùng mốc mới như lời nhắc, còn hành động nhỏ mới là thứ giúp mình bắt đầu thật.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Tức là không cần đợi tới đầu tháng sau mới làm lại.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "calendar",
+        "dates": [
+          "THỨ HAI",
+          "ĐẦU THÁNG",
+          "NĂM MỚI",
+          "SINH NHẬT"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 1: Ngày bắt đầu tạo cảm giác “đã tiến lên”",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c02-01",
+      "chapterId": "ch02",
+      "say": "Bạn có một việc cần hai tiếng. Trong đầu, timeline mượt như trailer phim: mở laptop, tập trung cao độ, làm một lèo, xong trước bữa tối. Không tin nhắn. Không mệt. Không phải tìm lại file. Không có câu “để mình pha ly cà phê đã”.",
+      "sayTts": "Bạn có một việc cần hai tiếng. Trong đầu, timeline mượt như trailer phim: mở laptop, tập trung cao độ, làm một lèo, xong trước bữa tối. Không tin nhắn. Không mệt. Không phải tìm lại file. Không có câu “để mình pha ly cà phê đã”.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Bạn có một việc cần hai tiếng.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "comparison",
+        "columns": [
+          {
+            "title": "GÓC NHÌN BÊN TRONG",
+            "items": [
+              "Kịch bản sắp tới",
+              "Kế hoạch mình tin",
+              "Trở ngại mình nhớ"
+            ]
+          },
+          {
+            "title": "GÓC NHÌN BÊN NGOÀI",
+            "items": [
+              "Việc tương tự đã làm",
+              "Thời gian thực tế",
+              "Gián đoạn từng gặp"
+            ]
+          }
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c02-02",
+      "chapterId": "ch02",
+      "say": "Đời thật thì file nằm đâu không nhớ, một việc nhỏ kéo theo ba việc khác, rồi tự nhiên trời tối. Đây không hẳn là bạn không biết lập kế hoạch. Có thể bạn đang lập kế hoạch cho một ngày không có thật.",
+      "sayTts": "Đời thật thì file nằm đâu không nhớ, một việc nhỏ kéo theo ba việc khác, rồi tự nhiên trời tối. Đây không hẳn là bạn không biết lập kế hoạch. Có thể bạn đang lập kế hoạch cho một ngày không có thật.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Đời thật thì file nằm đâu không nhớ, một việc nhỏ kéo theo…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "comparison",
+        "columns": [
+          {
+            "title": "GÓC NHÌN BÊN TRONG",
+            "items": [
+              "Kịch bản sắp tới",
+              "Kế hoạch mình tin",
+              "Trở ngại mình nhớ"
+            ]
+          },
+          {
+            "title": "GÓC NHÌN BÊN NGOÀI",
+            "items": [
+              "Việc tương tự đã làm",
+              "Thời gian thực tế",
+              "Gián đoạn từng gặp"
+            ]
+          }
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c02-03",
+      "chapterId": "ch02",
+      "say": "Daniel Kahneman và Dan Lovallo mô tả hai góc nhìn khi dự báo. “Góc nhìn bên trong” tập trung vào trường hợp đang làm: kế hoạch, các bước dự kiến và câu chuyện mình tin là sẽ diễn ra. “Góc nhìn bên ngoài” đặt trường hợp ấy cạnh những trường hợp tương tự trong quá khứ.",
+      "sayTts": "<en>Daniel Kahneman</en> và <en>Dan Lovallo</en> mô tả hai góc nhìn khi dự báo. “Góc nhìn bên trong” tập trung vào trường hợp đang làm: kế hoạch, các bước dự kiến và câu chuyện mình tin là sẽ diễn ra. “Góc nhìn bên ngoài” đặt trường hợp ấy cạnh những trường hợp tương tự trong quá khứ.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Daniel Kahneman và Dan Lovallo mô tả hai góc nhìn khi dự báo.",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "comparison",
+        "columns": [
+          {
+            "title": "GÓC NHÌN BÊN TRONG",
+            "items": [
+              "Kịch bản sắp tới",
+              "Kế hoạch mình tin",
+              "Trở ngại mình nhớ"
+            ]
+          },
+          {
+            "title": "GÓC NHÌN BÊN NGOÀI",
+            "items": [
+              "Việc tương tự đã làm",
+              "Thời gian thực tế",
+              "Gián đoạn từng gặp"
+            ]
+          }
+        ],
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+        "longformVisual": true,
+        "source": "Kahneman & Lovallo (1993); Buehler, Griffin & Ross (1994)"
+      }
+    },
+    {
+      "id": "c02-04",
+      "chapterId": "ch02",
+      "say": "Trong nghiên cứu năm 1994, Roger Buehler, Dale Griffin và Michael Ross ghi nhận người tham gia thường dự đoán thời gian hoàn thành việc của chính mình quá lạc quan. Khi dự đoán, họ chủ yếu hình dung các bước sắp tới thay vì dựa vào những lần trước.",
+      "sayTts": "Trong nghiên cứu năm 1994, <en>Roger Buehler</en>, <en>Dale Griffin</en> và <en>Michael Ross</en> ghi nhận người tham gia thường dự đoán thời gian hoàn thành việc của chính mình quá lạc quan. Khi dự đoán, họ chủ yếu hình dung các bước sắp tới thay vì dựa vào những lần trước.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Trong nghiên cứu năm 1994, Roger Buehler, Dale Griffin và…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "comparison",
+        "columns": [
+          {
+            "title": "GÓC NHÌN BÊN TRONG",
+            "items": [
+              "Kịch bản sắp tới",
+              "Kế hoạch mình tin",
+              "Trở ngại mình nhớ"
+            ]
+          },
+          {
+            "title": "GÓC NHÌN BÊN NGOÀI",
+            "items": [
+              "Việc tương tự đã làm",
+              "Thời gian thực tế",
+              "Gián đoạn từng gặp"
+            ]
+          }
+        ],
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "research",
+        "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+        "longformVisual": true,
+        "source": "Kahneman & Lovallo (1993); Buehler, Griffin & Ross (1994)"
+      }
+    },
+    {
+      "id": "c02-05",
+      "chapterId": "ch02",
+      "say": "Trước khi chốt deadline, viết dự đoán ban đầu. Sau đó tìm ba việc gần giống nhất mình từng làm: mỗi việc mất bao lâu, thứ gì chen ngang, phần nào mình hay đánh giá thiếu? Lấy lịch sử làm điểm xuất phát rồi mới điều chỉnh cho trường hợp hiện tại.",
+      "sayTts": "Trước khi chốt deadline, viết dự đoán ban đầu. Sau đó tìm ba việc gần giống nhất mình từng làm: mỗi việc mất bao lâu, thứ gì chen ngang, phần nào mình hay đánh giá thiếu? Lấy lịch sử làm điểm xuất phát rồi mới điều chỉnh cho trường hợp hiện tại.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Trước khi chốt deadline, viết dự đoán ban đầu.",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "comparison",
+        "columns": [
+          {
+            "title": "GÓC NHÌN BÊN TRONG",
+            "items": [
+              "Kịch bản sắp tới",
+              "Kế hoạch mình tin",
+              "Trở ngại mình nhớ"
+            ]
+          },
+          {
+            "title": "GÓC NHÌN BÊN NGOÀI",
+            "items": [
+              "Việc tương tự đã làm",
+              "Thời gian thực tế",
+              "Gián đoạn từng gặp"
+            ]
+          }
+        ],
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "research",
+        "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+        "longformVisual": true,
+        "source": "Kahneman & Lovallo (1993); Buehler, Griffin & Ross (1994)"
+      }
+    },
+    {
+      "id": "c02-06",
+      "chapterId": "ch02",
+      "say": "Đừng lấy ngày tệ nhất để dọa mình, cũng đừng lấy ngày hoàn hảo nhất để tự ru. Cần một dự báo có căn cứ. Nếu ba lần gần đây đều mất cả tuần, kế hoạch “tối nay xử lý” nghe có vẻ hơi… muốn đời chiều mình quá.",
+      "sayTts": "Đừng lấy ngày tệ nhất để dọa mình, cũng đừng lấy ngày hoàn hảo nhất để tự ru. Cần một dự báo có căn cứ. Nếu ba lần gần đây đều mất cả tuần, kế hoạch “tối nay xử lý” nghe có vẻ hơi… muốn đời chiều mình quá.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Đừng lấy ngày tệ nhất để dọa mình, cũng đừng lấy ngày hoàn…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "comparison",
+        "columns": [
+          {
+            "title": "GÓC NHÌN BÊN TRONG",
+            "items": [
+              "Kịch bản sắp tới",
+              "Kế hoạch mình tin",
+              "Trở ngại mình nhớ"
+            ]
+          },
+          {
+            "title": "GÓC NHÌN BÊN NGOÀI",
+            "items": [
+              "Việc tương tự đã làm",
+              "Thời gian thực tế",
+              "Gián đoạn từng gặp"
+            ]
+          }
+        ],
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "research",
+        "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+        "longformVisual": true,
+        "source": "Kahneman & Lovallo (1993); Buehler, Griffin & Ross (1994)"
+      }
+    },
+    {
+      "id": "c02-07",
+      "chapterId": "ch02",
+      "say": "Đây là hai cái bẫy liên quan nhưng khác nhau. Một: mình nhìn bộ phim tương lai quá đẹp nên quên những lần bị trễ. Hai: mình bỏ qua “tỉ lệ nền” — những việc tương tự trước đây thật sự tốn bao lâu.",
+      "sayTts": "Đây là hai cái bẫy liên quan nhưng khác nhau. Một: mình nhìn bộ phim tương lai quá đẹp nên quên những lần bị trễ. Hai: mình bỏ qua “tỉ lệ nền” — những việc tương tự trước đây thật sự tốn bao lâu.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Đây là hai cái bẫy liên quan nhưng khác nhau.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "comparison",
+        "columns": [
+          {
+            "title": "GÓC NHÌN BÊN TRONG",
+            "items": [
+              "Kịch bản sắp tới",
+              "Kế hoạch mình tin",
+              "Trở ngại mình nhớ"
+            ]
+          },
+          {
+            "title": "GÓC NHÌN BÊN NGOÀI",
+            "items": [
+              "Việc tương tự đã làm",
+              "Thời gian thực tế",
+              "Gián đoạn từng gặp"
+            ]
+          }
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 2 và 3: Tưởng kế hoạch của mình là phim trailer",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c03-01",
+      "chapterId": "ch03",
+      "say": "“Mình sẽ học tiếng Anh chăm hơn.” Nghe rất có quyết tâm. Nhưng đến tối thứ Ba, sau một ngày dài, não hỏi: học lúc nào, ở đâu, mở bài gì, học bao lâu? Bốn câu hỏi nhỏ mà lúc mệt thì câu trả lời thường là: thôi mai.",
+      "sayTts": "“Mình sẽ học tiếng Anh chăm hơn.” Nghe rất có quyết tâm. Nhưng đến tối thứ Ba, sau một ngày dài, não hỏi: học lúc nào, ở đâu, mở bài gì, học bao lâu? Bốn câu hỏi nhỏ mà lúc mệt thì câu trả lời thường là: thôi mai.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Mình sẽ học tiếng Anh chăm hơn. Nghe rất có quyết tâm.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "ifThen",
+        "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+        "action": "Mở bài học số một và học 15 phút",
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "casual",
+        "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c03-02",
+      "chapterId": "ch03",
+      "say": "Peter Gollwitzer gọi cách này là “implementation intention”: xác định trước tình huống và hành động theo dạng “nếu… thì…”. Một phân tích gộp năm 2025 của Sheeran, Listrom và Gollwitzer tổng hợp 642 kiểm định và ghi nhận hiệu ứng trên nhiều loại kết quả; độ lớn thay đổi tùy kết quả và cách thiết kế kế hoạch.",
+      "sayTts": "<en>Peter Gollwitzer</en> gọi cách này là “<en>implementation intention</en>”: xác định trước tình huống và hành động theo dạng “nếu… thì…”. Một phân tích gộp năm 2025 của Sheeran, Listrom và Gollwitzer tổng hợp 642 kiểm định và ghi nhận hiệu ứng trên nhiều loại kết quả; độ lớn thay đổi tùy kết quả và cách thiết kế kế hoạch.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Peter Gollwitzer gọi cách này là implementation intention:…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+        "action": "Mở bài học số một và học 15 phút",
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "research",
+        "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+        "longformVisual": true,
+        "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+      }
+    },
+    {
+      "id": "c03-03",
+      "chapterId": "ch03",
+      "say": "Đây là bằng chứng về xu hướng trung bình, không phải nút thần kỳ.",
+      "sayTts": "Đây là bằng chứng về xu hướng trung bình, không phải nút thần kỳ.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Đây là bằng chứng về xu hướng trung bình, không phải nút…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+        "action": "Mở bài học số một và học 15 phút",
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "research",
+        "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+        "longformVisual": true,
+        "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+      }
+    },
+    {
+      "id": "c03-04",
+      "chapterId": "ch03",
+      "say": "Thay câu “mình sẽ học chăm hơn” bằng một câu đủ cụ thể để não khỏi họp nội bộ lại từ đầu: “Nếu là 8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn, mình mở bài học số một và học 15 phút.” Mục tiêu nói hướng đi. Kế hoạch nếu–thì gắn hướng đi vào một tình huống thật, cụ thể và dễ nhận ra.",
+      "sayTts": "Thay câu “mình sẽ học chăm hơn” bằng một câu đủ cụ thể để não khỏi họp nội bộ lại từ đầu: “Nếu là 8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn, mình mở bài học số một và học 15 phút.” Mục tiêu nói hướng đi. Kế hoạch nếu–thì gắn hướng đi vào một tình huống thật, cụ thể và dễ nhận ra.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Thay câu mình sẽ học chăm hơn bằng một câu đủ cụ thể để…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "ifThen",
+        "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+        "action": "Mở bài học số một và học 15 phút",
+        "provenance": "minh họa",
+        "shortWindow": true,
+        "register": "casual",
+        "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c03-05",
+      "chapterId": "ch03",
+      "say": "Ý tưởng này đã được Gollwitzer phát triển trong công trình năm 1999. Năm 2006, Gollwitzer và Paschal Sheeran tổng hợp 94 kiểm định độc lập về hiệu quả của implementation intentions. Các con số từ một phân tích gộp phản ánh mức trung bình giữa nhiều nghiên cứu, không dự đoán chính xác kết quả của riêng một người.",
+      "sayTts": "Ý tưởng này đã được Gollwitzer phát triển trong công trình năm 1999. Năm 2006, Gollwitzer và <en>Paschal Sheeran</en> tổng hợp 94 kiểm định độc lập về hiệu quả của <en>implementation intentions</en>. Các con số từ một phân tích gộp phản ánh mức trung bình giữa nhiều nghiên cứu, không dự đoán chính xác kết quả của riêng một người.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Ý tưởng này đã được Gollwitzer phát triển trong công trình…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+        "action": "Mở bài học số một và học 15 phút",
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+        "longformVisual": true,
+        "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+      }
+    },
+    {
+      "id": "c03-06",
+      "chapterId": "ch03",
+      "say": "Nhớ có cả phương án cho lúc vướng: “Nếu tối đó bận đột xuất, sáng hôm sau trên xe buýt mình nghe lại phần từ vựng 10 phút.” Kế hoạch dự phòng không phải cho phép mình lười. Nó là cách để một cú lệch lịch không biến thành bỏ luôn cả mục tiêu.",
+      "sayTts": "Nhớ có cả phương án cho lúc vướng: “Nếu tối đó bận đột xuất, sáng hôm sau trên xe buýt mình nghe lại phần từ vựng 10 phút.” Kế hoạch dự phòng không phải cho phép mình lười. Nó là cách để một cú lệch lịch không biến thành bỏ luôn cả mục tiêu.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Nhớ có cả phương án cho lúc vướng: Nếu tối đó bận đột…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+        "action": "Mở bài học số một và học 15 phút",
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+        "longformVisual": true,
+        "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+      }
+    },
+    {
+      "id": "c03-07",
+      "chapterId": "ch03",
+      "say": "Kế hoạch cụ thể không thay thế việc mục tiêu có ý nghĩa, nguồn lực, thời gian hay điều kiện phù hợp.",
+      "sayTts": "Kế hoạch cụ thể không thay thế việc mục tiêu có ý nghĩa, nguồn lực, thời gian hay điều kiện phù hợp.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Kế hoạch cụ thể không thay thế việc mục tiêu có ý nghĩa,…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "cue": "8 giờ tối thứ Ba và thứ Năm, sau khi dọn bàn",
+        "action": "Mở bài học số một và học 15 phút",
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Bẫy 4: Mục tiêu có tên, nhưng hành động chưa có lịch",
+        "longformVisual": true,
+        "source": "Gollwitzer (1999); Sheeran, Listrom & Gollwitzer (2025)"
+      }
+    },
+    {
+      "id": "c04-01",
+      "chapterId": "ch04",
+      "say": "Có những tuần bạn làm được vài bước mà vẫn thấy mình chẳng tiến lên bao nhiêu. Cũng có tuần bận quá, bỏ lỡ hai ngày, rồi kết luận luôn: “Thôi, hỏng kế hoạch rồi.” Không có dữ liệu thì cảm giác thường cầm mic.",
+      "sayTts": "Có những tuần bạn làm được vài bước mà vẫn thấy mình chẳng tiến lên bao nhiêu. Cũng có tuần bận quá, bỏ lỡ hai ngày, rồi kết luận luôn: “Thôi, hỏng kế hoạch rồi.” Không có dữ liệu thì cảm giác thường cầm mic.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Có những tuần bạn làm được vài bước mà vẫn thấy mình chẳng…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "progress",
+        "steps": [
+          "BẮT ĐẦU",
+          "THỬ",
+          "NHÌN LẠI",
+          "ĐIỀU CHỈNH"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c04-02",
+      "chapterId": "ch04",
+      "say": "Benjamin Harkin và các cộng sự công bố năm 2016 một phân tích gộp gồm 138 nghiên cứu với tổng cộng 19.951 người tham gia. Các nghiên cứu xem xét những can thiệp khuyến khích người tham gia theo dõi tiến độ mục tiêu. Trung bình, các can thiệp này vừa làm tăng mức theo dõi, vừa cải thiện mức đạt mục tiêu ở mức hiệu ứng nhỏ đến vừa; hiệu quả lớn hơn khi tiến độ được ghi lại hoặc báo cáo.",
+      "sayTts": "<en>Benjamin Harkin</en> và các cộng sự công bố năm 2016 một phân tích gộp gồm 138 nghiên cứu với tổng cộng 19.951 người tham gia. Các nghiên cứu xem xét những can thiệp khuyến khích người tham gia theo dõi tiến độ mục tiêu. Trung bình, các can thiệp này vừa làm tăng mức theo dõi, vừa cải thiện mức đạt mục tiêu ở mức hiệu ứng nhỏ đến vừa; hiệu quả lớn hơn khi tiến độ được ghi lại hoặc báo cáo.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Benjamin Harkin và các cộng sự công bố năm 2016 một phân…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "progress",
+        "steps": [
+          "BẮT ĐẦU",
+          "THỬ",
+          "NHÌN LẠI",
+          "ĐIỀU CHỈNH"
+        ],
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+        "longformVisual": true,
+        "source": "Harkin et al. (2016) · Psychological Bulletin"
+      }
+    },
+    {
+      "id": "c04-03",
+      "chapterId": "ch04",
+      "say": "Phân tích gộp cho thấy một xu hướng trung bình trên nhiều mục tiêu và can thiệp. Nó không chứng minh rằng ghi chép tự nó đủ để đạt mọi mục tiêu, cũng không bảo mọi người cần công khai mục tiêu cá nhân.",
+      "sayTts": "Phân tích gộp cho thấy một xu hướng trung bình trên nhiều mục tiêu và can thiệp. Nó không chứng minh rằng ghi chép tự nó đủ để đạt mọi mục tiêu, cũng không bảo mọi người cần công khai mục tiêu cá nhân.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Phân tích gộp cho thấy một xu hướng trung bình trên nhiều…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "progress",
+        "steps": [
+          "BẮT ĐẦU",
+          "THỬ",
+          "NHÌN LẠI",
+          "ĐIỀU CHỈNH"
+        ],
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+        "longformVisual": true,
+        "source": "Harkin et al. (2016) · Psychological Bulletin"
+      }
+    },
+    {
+      "id": "c04-04",
+      "chapterId": "ch04",
+      "say": "Thử một bảng theo dõi thật gọn: hành động mình đã làm, thời lượng, điều gì giúp hoặc cản trở. Mỗi tuần nhìn lại một lần và hỏi ba câu: việc nào diễn ra được, việc nào vướng, tuần tới chỉnh một thứ gì?",
+      "sayTts": "Thử một bảng theo dõi thật gọn: hành động mình đã làm, thời lượng, điều gì giúp hoặc cản trở. Mỗi tuần nhìn lại một lần và hỏi ba câu: việc nào diễn ra được, việc nào vướng, tuần tới chỉnh một thứ gì?",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Thử một bảng theo dõi thật gọn: hành động mình đã làm,…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "progress",
+        "steps": [
+          "BẮT ĐẦU",
+          "THỬ",
+          "NHÌN LẠI",
+          "ĐIỀU CHỈNH"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c04-05",
+      "chapterId": "ch04",
+      "say": "Nếu bỏ lỡ một ngày, ghi nhận nó rồi quay lại bước nhỏ tiếp theo. Một ngày trượt lịch là thông tin để chỉnh kế hoạch, không phải kết luận về tính cách của bạn.",
+      "sayTts": "Nếu bỏ lỡ một ngày, ghi nhận nó rồi quay lại bước nhỏ tiếp theo. Một ngày trượt lịch là thông tin để chỉnh kế hoạch, không phải kết luận về tính cách của bạn.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Nếu bỏ lỡ một ngày, ghi nhận nó rồi quay lại bước nhỏ tiếp…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "progress",
+        "steps": [
+          "BẮT ĐẦU",
+          "THỬ",
+          "NHÌN LẠI",
+          "ĐIỀU CHỈNH"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c04-06",
+      "chapterId": "ch04",
+      "say": "Đừng biến bảng theo dõi thành một cái bảng điểm để tự mắng. Nó là bản đồ: giúp mình thấy đang ở đâu và nên đổi đường nào.",
+      "sayTts": "Đừng biến bảng theo dõi thành một cái bảng điểm để tự mắng. Nó là bản đồ: giúp mình thấy đang ở đâu và nên đổi đường nào.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Đừng biến bảng theo dõi thành một cái bảng điểm để tự mắng.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "curious",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "progress",
+        "steps": [
+          "BẮT ĐẦU",
+          "THỬ",
+          "NHÌN LẠI",
+          "ĐIỀU CHỈNH"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Bẫy 5: Không nhìn tiến độ, chỉ nhìn cảm giác",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c05-01",
+      "chapterId": "ch05",
+      "say": "Vậy nếu tháng này kế hoạch đang trật ray, mình không cần chờ tới đầu tháng sau để “tái sinh”. Có thể bắt đầu bằng một việc nhỏ hôm nay.",
+      "sayTts": "Vậy nếu tháng này kế hoạch đang trật ray, mình không cần chờ tới đầu tháng sau để “tái sinh”. Có thể bắt đầu bằng một việc nhỏ hôm nay.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Vậy nếu tháng này kế hoạch đang trật ray, mình không cần…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "confident",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "summary",
+        "points": [
+          "MỐC MỚI",
+          "DỮ LIỆU CŨ",
+          "DỰ BÁO THỰC",
+          "TÍN HIỆU RÕ",
+          "THEO DÕI"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c05-02",
+      "chapterId": "ch05",
+      "say": "Các nghiên cứu trong tập này gợi ý năm điểm để xem lại: mốc khởi đầu có thể tạo động lực nhưng không phải tiến độ; dự báo nên tính đến những lần tương tự trong quá khứ; kế hoạch cần dựa trên dữ liệu thay vì kịch bản lý tưởng; ý định có thể cụ thể hóa thành tín hiệu và hành động; việc theo dõi giúp nhận ra khi nào cần điều chỉnh.",
+      "sayTts": "Các nghiên cứu trong tập này gợi ý năm điểm để xem lại: mốc khởi đầu có thể tạo động lực nhưng không phải tiến độ; dự báo nên tính đến những lần tương tự trong quá khứ; kế hoạch cần dựa trên dữ liệu thay vì kịch bản lý tưởng; ý định có thể cụ thể hóa thành tín hiệu và hành động; việc theo dõi giúp nhận ra khi nào cần điều chỉnh.",
+      "voiceRegister": "research",
+      "delivery": {
+        "intent": "precise evidence",
+        "pace": "measured",
+        "emotion": "calm and exact"
+      },
+      "scene": "DataStory",
+      "headline": "Các nghiên cứu trong tập này gợi ý năm điểm để xem lại:…",
+      "kicker": "HỒ SƠ NGHIÊN CỨU",
+      "mood": "thinking",
+      "pose": "think_chin",
+      "prop": "magnifying_glass",
+      "lookAt": "right",
+      "camera": "push_in",
+      "pauseAfter": 0.58,
+      "sceneProps": {
+        "visualKind": "editorial",
+        "points": [
+          "MỐC MỚI",
+          "DỮ LIỆU CŨ",
+          "DỰ BÁO THỰC",
+          "TÍN HIỆU RÕ",
+          "THEO DÕI"
+        ],
+        "provenance": "minh họa",
+        "register": "research",
+        "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c05-03",
+      "chapterId": "ch05",
+      "say": "Chọn một mục tiêu thôi. Viết nó thành một hành động có thời điểm. Ước lượng dựa trên lần trước. Và cuối tuần nhìn lại bằng dữ liệu, không bằng lời kết tội.",
+      "sayTts": "Chọn một mục tiêu thôi. Viết nó thành một hành động có thời điểm. Ước lượng dựa trên lần trước. Và cuối tuần nhìn lại bằng dữ liệu, không bằng lời kết tội.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Chọn một mục tiêu thôi.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "confident",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "summary",
+        "points": [
+          "MỐC MỚI",
+          "DỮ LIỆU CŨ",
+          "DỰ BÁO THỰC",
+          "TÍN HIỆU RÕ",
+          "THEO DÕI"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c05-04",
+      "chapterId": "ch05",
+      "say": "Không cần biến thành một con người hoàn toàn khác trước thứ Hai. Chỉ cần làm cho bước kế tiếp đủ rõ để mình bắt đầu được — rồi đủ dễ nhìn lại để biết nên tiếp tục hay chỉnh.",
+      "sayTts": "Không cần biến thành một con người hoàn toàn khác trước thứ Hai. Chỉ cần làm cho bước kế tiếp đủ rõ để mình bắt đầu được — rồi đủ dễ nhìn lại để biết nên tiếp tục hay chỉnh.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Không cần biến thành một con người hoàn toàn khác trước…",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "confident",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "summary",
+        "points": [
+          "MỐC MỚI",
+          "DỮ LIỆU CŨ",
+          "DỰ BÁO THỰC",
+          "TÍN HIỆU RÕ",
+          "THEO DÕI"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+        "longformVisual": true
+      }
+    },
+    {
+      "id": "c05-05",
+      "chapterId": "ch05",
+      "say": "Nếu muốn, để lại một mục tiêu bạn đang muốn làm lại. Thử viết nó thành câu “Nếu… thì…” ngay dưới bình luận. Còn tập sau, mình sẽ đi sâu vào một cái bẫy khiến kế hoạch phình to hơn thời gian mình thật sự có.",
+      "sayTts": "Nếu muốn, để lại một mục tiêu bạn đang muốn làm lại. Thử viết nó thành câu “Nếu… thì…” ngay dưới bình luận. Còn tập sau, mình sẽ đi sâu vào một cái bẫy khiến kế hoạch phình to hơn thời gian mình thật sự có.",
+      "voiceRegister": "casual",
+      "delivery": {
+        "intent": "relatable narration",
+        "pace": "natural",
+        "emotion": "warm, lightly playful"
+      },
+      "scene": "ConceptDiagram",
+      "headline": "Nếu muốn, để lại một mục tiêu bạn đang muốn làm lại.",
+      "kicker": "CHUYỆN ĐỜI THƯỜNG",
+      "mood": "confident",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "right",
+      "camera": "pan_slow",
+      "pauseAfter": 0.42,
+      "sceneProps": {
+        "visualKind": "summary",
+        "points": [
+          "MỐC MỚI",
+          "DỮ LIỆU CŨ",
+          "DỰ BÁO THỰC",
+          "TÍN HIỆU RÕ",
+          "THEO DÕI"
+        ],
+        "provenance": "minh họa",
+        "register": "casual",
+        "chapterTitle": "Tổng hợp: Mục tiêu cần hệ thống, không cần một phiên bản “mới toanh” của bạn",
+        "longformVisual": true
+      }
+    }
+  ],
+  "shortClips": [
+    {
+      "id": "bhtl-l01-s01-fresh-start",
+      "title": "Ngày đầu tháng không phải tiến độ",
+      "coverTitle": "NGÀY MỚI ≠ TIẾN ĐỘ",
+      "sliceFromChapter": "ch01",
+      "beatIds": [
+        "c01-02",
+        "c01-03",
+        "c01-04",
+        "c01-05"
+      ],
+      "coverPhoto": "",
+      "episodeLabel": "BHTL-L01 · SHORT",
+      "source_type": "longform_derived",
+      "parent_episode_id": "bhtl-l01"
+    },
+    {
+      "id": "bhtl-l01-s02-planning-fallacy",
+      "title": "Lập kế hoạch cho một ngày không có thật",
+      "coverTitle": "ĐỪNG LẬP KẾ HOẠCH CHO NGÀY ẢO",
+      "sliceFromChapter": "ch02",
+      "beatIds": [
+        "c02-04",
+        "c02-05",
+        "c02-06"
+      ],
+      "coverPhoto": "",
+      "episodeLabel": "BHTL-L01 · SHORT",
+      "source_type": "longform_derived",
+      "parent_episode_id": "bhtl-l01"
+    },
+    {
+      "id": "bhtl-l01-s03-if-then",
+      "title": "Đừng chỉ đặt mục tiêu, hãy đặt tín hiệu",
+      "coverTitle": "ĐẶT TÍN HIỆU, ĐỪNG CHỈ ĐẶT MỤC TIÊU",
+      "sliceFromChapter": "ch03",
+      "beatIds": [
+        "c03-01",
+        "c03-02",
+        "c03-03",
+        "c03-04"
+      ],
+      "coverPhoto": "",
+      "episodeLabel": "BHTL-L01 · SHORT",
+      "source_type": "longform_derived",
+      "parent_episode_id": "bhtl-l01"
+    }
+  ],
+  "mediaAssets": []
+}

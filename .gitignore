@@ -1,0 +1,43 @@
+# Dependencies & build artifacts
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+.turbo/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local machine config
+.env
+.env.local
+.env.*.local
+worker.local.json
+
+# Heavy rendered media (stored on Google Drive, never in Git)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.flac
+episodes/*/audio/
+episodes/*/exports/
+episodes/*/generated/
+studio/public/audio/
+studio/src/episodes/activeBundle.json
+qa_temp/
+
+# Keep small voice reference WAVs (<2MB) for multi-machine consistency
+*.wav
+!assets/voice_ref/*.wav
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

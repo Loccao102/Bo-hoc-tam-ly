@@ -1,0 +1,357 @@
+#!/usr/bin/env python3
+"""Zero-hardcode Episode Script DSL parser (Markdown + YAML frontmatter -> episode.json).
+
+Supports Bò Học Tâm Lý (VI), MindBull (EN), and Loc Cao (VI) across 16:9 Long-form
+and 9:16 Shorts with strict subtitle hygiene, rights-cleared media validation,
+and Zero-re-TTS SHORT_START / SHORT_END window extraction.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import shutil
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+
+_RE_FRONTMATTER = re.compile(r"^---\s*\n(.*?)\n---\s*\n(.*)$", re.DOTALL)
+_RE_CHAPTER = re.compile(r"^##\s+(ch\d+)\s*\|\s*(.+)$")
+_RE_BEAT = re.compile(r"^###\s+beat\s+([\w\-]+)(?:\s*\|\s*(.*))?$")
+_RE_VISUAL_FENCE = re.compile(r"```visual\s*\n(.*?)\n```", re.DOTALL)
+_RE_SHORT_START = re.compile(r"<!--\s*SHORT_START\s+(.*?)\s*-->")
+_RE_SHORT_END = re.compile(r"<!--\s*SHORT_END\s*-->")
+_RE_XML_TAGS = re.compile(r"</?en\b[^>]*>", re.IGNORECASE)
+
+
+def parse_kv_pairs(raw: str) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    if not raw:
+        return out
+    for part in raw.split("|"):
+        part = part.strip()
+        if not part:
+            continue
+        if ":" in part:
+            k, v = part.split(":", 1)
+        elif "=" in part:
+            k, v = part.split("=", 1)
+        else:
+            continue
+        k = k.strip()
+        v = v.strip().strip('"').strip("'")
+        if v.lower() == "true":
+            out[k] = True
+        elif v.lower() == "false":
+            out[k] = False
+        else:
+            try:
+                out[k] = float(v) if "." in v else int(v)
+            except ValueError:
+                out[k] = v
+    return out
+
+
+def parse_html_attrs(raw: str) -> dict[str, str]:
+    return {
+        m.group(1): m.group(2)
+        for m in re.finditer(r'([\w\-]+)="([^"]*)"', raw)
+    }
+
+
+def sanitize_spoken_text(text: str) -> str:
+    """Clean spoken text for on-screen subtitles: NEVER allow raw <en> tags or merged spaces."""
+    text = _RE_XML_TAGS.sub("", text)
+    text = text.replace("||", " ")
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
+
+
+def build_tts_text(raw_text: str, english_terms: list[str], lang: str) -> str:
+    """Build TTS-optimized text (preserving inline || pauses and wrapping EN terms in <en> for VI)."""
+    txt = re.sub(r"\s+", " ", raw_text).strip()
+    if lang != "vi" or not english_terms:
+        return txt
+    # Preserve existing <en> tags while wrapping listed terms cleanly
+    parts = re.split(r"(<en>.*?</en>)", txt, flags=re.IGNORECASE | re.DOTALL)
+    terms_sorted = sorted({t.strip() for t in english_terms if t.strip()}, key=len, reverse=True)
+    pattern = re.compile(
+        r"(?<!\w)(?:" + "|".join(re.escape(t) for t in terms_sorted) + r")(?!\w)",
+        re.IGNORECASE,
+    )
+    out = []
+    for i, part in enumerate(parts):
+        if i % 2 == 1:
+            out.append(part)
+        else:
+            out.append(pattern.sub(lambda m: f"<en>{m.group(0)}</en>", part))
+    return "".join(out)
+
+
+def validate_media_registry(media_map: dict[str, Any]) -> dict[str, Any]:
+    public_root = (ROOT / "studio" / "public").resolve()
+    validated: dict[str, Any] = {}
+    for mid, item in (media_map or {}).items():
+        if not isinstance(item, dict):
+            raise ValueError(f"Media entry '{mid}' must be an object.")
+        if item.get("cleared") is not True:
+            raise ValueError(f"Media '{mid}' is not marked cleared: true.")
+        for req in ("credit", "rights", "provenance"):
+            if not item.get(req):
+                raise ValueError(f"Media '{mid}' missing required field '{req}'.")
+        rel = item.get("photo") or item.get("video")
+        if not rel:
+            raise ValueError(f"Media '{mid}' must declare 'photo' or 'video'.")
+        full = (public_root / rel).resolve()
+        if public_root not in full.parents or not full.is_file():
+            raise ValueError(f"Media '{mid}' file not found under studio/public/: {rel}")
+        validated[mid] = item
+    return validated
+
+
+def parse_dsl(script_path: Path) -> dict[str, Any]:
+    raw = script_path.read_text(encoding="utf-8")
+    m = _RE_FRONTMATTER.match(raw)
+    if not m:
+        raise ValueError(f"Missing YAML frontmatter (--- ... ---) in {script_path}")
+
+    fm = yaml.safe_load(m.group(1)) or {}
+    body = m.group(2)
+
+    slug = str(fm.get("slug") or script_path.stem).strip()
+    episode_id = str(fm.get("id") or slug.upper()).strip()
+    channel = str(fm.get("channel") or "bhtl").strip()
+    lang = str(fm.get("lang") or ("en" if channel == "mindbull" else "vi")).strip()
+    fmt = str(fm.get("format") or "longform").strip()
+    english_terms = list(fm.get("english_terms") or [])
+    media_registry = validate_media_registry(fm.get("media") or {})
+
+    chapters: list[dict[str, Any]] = []
+    beats: list[dict[str, Any]] = []
+    short_clips: list[dict[str, Any]] = []
+
+    current_chapter: dict[str, Any] | None = None
+    active_short: dict[str, Any] | None = None
+
+    # Split body by lines and group beats cleanly
+    lines = body.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i].strip()
+
+        # Short start/end markers
+        ms = _RE_SHORT_START.match(line)
+        if ms:
+            attrs = parse_html_attrs(ms.group(1))
+            active_short = {
+                "id": attrs.get("id") or f"{slug}-short-{len(short_clips) + 1:02d}",
+                "title": attrs.get("title") or fm.get("meta", {}).get("title", slug),
+                "coverTitle": attrs.get("cover_title") or attrs.get("title") or "",
+                "coverHighlight": attrs.get("cover_highlight") or "",
+                "subtitle": attrs.get("subtitle") or "",
+                "episodeLabel": attrs.get("episode_label") or f"{episode_id} · SHORT {len(short_clips) + 1:02d}",
+                "coverPhoto": attrs.get("cover_photo") or "",
+                "sliceFromChapter": current_chapter["id"] if current_chapter else "ch01",
+                "beatIds": [],
+                "source_type": "longform_derived",
+                "parent_episode_id": episode_id,
+            }
+            i += 1
+            continue
+
+        if _RE_SHORT_END.match(line):
+            if active_short and active_short["beatIds"]:
+                short_clips.append(active_short)
+            active_short = None
+            i += 1
+            continue
+
+        mc = _RE_CHAPTER.match(line)
+        if mc:
+            ch_id = mc.group(1).strip()
+            rest = mc.group(2).strip()
+            parts = [p.strip() for p in rest.split("|")]
+            ch_title = parts[0]
+            ch_kv = parse_kv_pairs(" | ".join(parts[1:])) if len(parts) > 1 else {}
+            current_chapter = {
+                "id": ch_id,
+                "title": ch_title,
+                "chapterNumber": int(ch_id[2:]),
+                "skipShort": bool(ch_kv.get("skip_short", ch_id in ("ch00", "ch99"))),
+                "accent": ch_kv.get("accent", "coral"),
+            }
+            chapters.append(current_chapter)
+            i += 1
+            continue
+
+        mb = _RE_BEAT.match(line)
+        if mb:
+            beat_id = mb.group(1).strip()
+            b_attrs = parse_kv_pairs(mb.group(2) or "")
+            i += 1
+            block_lines: list[str] = []
+            while i < len(lines):
+                nxt = lines[i].strip()
+                if (
+                    _RE_CHAPTER.match(nxt)
+                    or _RE_BEAT.match(nxt)
+                    or _RE_SHORT_START.match(nxt)
+                    or _RE_SHORT_END.match(nxt)
+                ):
+                    break
+                block_lines.append(lines[i])
+                i += 1
+
+            block_text = "\n".join(block_lines).strip()
+            visual_cfg: dict[str, Any] = {}
+            mv = _RE_VISUAL_FENCE.search(block_text)
+            if mv:
+                visual_cfg = yaml.safe_load(mv.group(1)) or {}
+                block_text = _RE_VISUAL_FENCE.sub("", block_text).strip()
+
+            # Parse header key: value lines at top of beat block until blank line or prose
+            beat_meta: dict[str, str] = {}
+            prose_lines: list[str] = []
+            in_prose = False
+            for bl in block_text.splitlines():
+                s = bl.strip()
+                if not s:
+                    if prose_lines:
+                        prose_lines.append("")
+                    continue
+                if not in_prose and re.match(r"^(headline|kicker|stamp|stamp_tone|sfx|pause_after|min_dur|say_tts)\s*:", s):
+                    k, v = s.split(":", 1)
+                    beat_meta[k.strip()] = v.strip().strip('"').strip("'")
+                else:
+                    in_prose = True
+                    prose_lines.append(s)
+
+            raw_spoken = " ".join(p for p in prose_lines if p).strip()
+            clean_say = sanitize_spoken_text(raw_spoken)
+            say_tts = beat_meta.get("say_tts") or build_tts_text(raw_spoken, english_terms, lang)
+
+            # Resolve media reference if specified in visual_cfg
+            if "media" in visual_cfg:
+                mid = str(visual_cfg["media"])
+                if mid not in media_registry:
+                    raise ValueError(f"Beat '{beat_id}' references unknown media id '{mid}'")
+                media_item = media_registry[mid]
+                for k, v in media_item.items():
+                    if k != "cleared" and k not in visual_cfg:
+                        visual_cfg[k] = v
+
+            scene = str(visual_cfg.pop("scene", b_attrs.get("scene") or "EditorialCardV3"))
+            register = str(b_attrs.get("register") or "casual")
+            shot = str(b_attrs.get("shot") or ("evidence_fullscreen" if scene in ("ExperimentStageV3", "MetricChartV3", "PaperHighlightV3", "ArchivalEvidenceV3") else "host_editorial"))
+            headline = beat_meta.get("headline") or ""
+            if not headline and not b_attrs.get("twist_silence"):
+                raise ValueError(f"Beat '{beat_id}' is missing an explicit short 'headline:' (no auto-truncation allowed!).")
+
+            visual_cfg["register"] = register
+            visual_cfg["chapterTitle"] = current_chapter["title"] if current_chapter else ""
+            visual_cfg["chapterNumber"] = current_chapter["chapterNumber"] if current_chapter else 0
+            visual_cfg["v3"] = True
+
+            sfx_list = [x.strip() for x in beat_meta.get("sfx", "").split(",") if x.strip()]
+            beat_obj: dict[str, Any] = {
+                "id": beat_id,
+                "chapterId": current_chapter["id"] if current_chapter else "ch00",
+                "scene": scene,
+                "shot": shot,
+                "register": register,
+                "say": clean_say,
+                "sayTts": say_tts,
+                "headline": headline,
+                "kicker": beat_meta.get("kicker") or (
+                    "HỒ SƠ NGHIÊN CỨU" if register == "research" else "CHUYỆN ĐỜI THƯỜNG"
+                ),
+                "stamp": beat_meta.get("stamp") or None,
+                "stampTone": beat_meta.get("stamp_tone") or ("teal" if register == "research" else "red"),
+                "mood": str(b_attrs.get("mood") or ("thinking" if register == "research" else "curious")),
+                "pose": str(b_attrs.get("pose") or ("think_chin" if register == "research" else "talk")),
+                "prop": str(b_attrs.get("prop") or ("magnifying_glass" if register == "research" else "none")),
+                "lookAt": str(b_attrs.get("look_at") or "right"),
+                "camera": str(b_attrs.get("camera") or "push_in"),
+                "trans": str(b_attrs.get("trans") or "fade"),
+                "twistSilence": bool(b_attrs.get("twist_silence", False)),
+                "pauseAfter": float(beat_meta["pause_after"]) if "pause_after" in beat_meta else (0.55 if register == "research" else 0.38),
+                "minDur": float(beat_meta["min_dur"]) if "min_dur" in beat_meta else (1.35 if b_attrs.get("twist_silence") else 0.0),
+                "sfx": sfx_list,
+                "sceneProps": visual_cfg,
+            }
+            beats.append(beat_obj)
+            if active_short is not None:
+                active_short["beatIds"].append(beat_id)
+            continue
+
+        i += 1
+
+    if not beats:
+        raise ValueError(f"No beats parsed from {script_path}")
+
+    meta = fm.get("meta") or {}
+    # Resolve coverPhoto via media registry if needed
+    cover_photo = str(meta.get("cover_photo") or "")
+    if cover_photo in media_registry:
+        cover_photo = str(media_registry[cover_photo].get("photo") or "")
+    for sc in short_clips:
+        cp = sc.get("coverPhoto") or ""
+        if cp in media_registry:
+            sc["coverPhoto"] = str(media_registry[cp].get("photo") or "")
+
+    episode = {
+        "schemaVersion": "3.0",
+        "id": episode_id,
+        "slug": slug,
+        "channel": channel,
+        "lang": lang,
+        "format": fmt,
+        "theme": str(fm.get("theme") or "mind-lab"),
+        "outfit": str(fm.get("outfit") or "mind"),
+        "audioStyle": str(fm.get("audio_style") or ("sleep" if channel == "mindbull" else "documentary")),
+        "musicPreset": str(fm.get("music_preset") or ("mindbull_sleep" if channel == "mindbull" else "zine_documentary")),
+        "targetLufs": float(fm.get("target_lufs") or (-15.5 if fmt == "longform" else -14.0)),
+        "fps": int(fm.get("fps") or 30),
+        "meta": {
+            "title": str(meta.get("title") or slug),
+            "coverTitle": str(meta.get("cover_title") or meta.get("title") or slug),
+            "coverHighlight": str(meta.get("cover_highlight") or ""),
+            "coverKicker": str(meta.get("cover_kicker") or "TÂM LÝ HỌC THỰC NGHIỆM"),
+            "coverSub": str(meta.get("cover_sub") or ""),
+            "coverPhoto": cover_photo,
+            "coverMood": str(meta.get("cover_mood") or "shocked"),
+            "coverStamp": str(meta.get("cover_stamp") or ""),
+            "subtitle": str(meta.get("subtitle") or ""),
+            "brand": str(meta.get("brand") or ("MindBull" if channel == "mindbull" else "Bò Học Tâm Lý")),
+            "series": str(meta.get("series") or "TÂM LÝ HỌC XÃ HỘI"),
+            "episodeLabel": str(meta.get("episode_label") or episode_id),
+            "nextTeaser": str(meta.get("next_teaser") or ""),
+        },
+        "chapters": chapters,
+        "beats": beats,
+        "shortClips": short_clips,
+        "mediaAssets": media_registry,
+    }
+    return episode
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("script", type=Path, help="Episode Script DSL (.md)")
+    ap.add_argument("--out-dir", type=Path, default=None)
+    args = ap.parse_args()
+
+    ep = parse_dsl(args.script.resolve())
+    out_dir = args.out_dir or (ROOT / "episodes" / ep["slug"])
+    out_dir.mkdir(parents=True, exist_ok=True)
+    if args.script.resolve() != (out_dir / "script.md").resolve():
+        shutil.copy2(args.script, out_dir / "script.md")
+    (out_dir / "episode.json").write_text(json.dumps(ep, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[dsl] Parsed {ep['slug']} ({ep['channel']}/{ep['lang']}) -> {len(ep['chapters'])} chapters, {len(ep['beats'])} beats, {len(ep['shortClips'])} derived shorts")
+
+
+if __name__ == "__main__":
+    main()

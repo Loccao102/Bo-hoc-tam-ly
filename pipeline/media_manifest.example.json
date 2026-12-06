@@ -1,0 +1,26 @@
+{
+  "beats": {
+    "c1-06": {
+      "photo": "art/scientists/researcher-portrait.jpg",
+      "photoCaption": "Chân dung tư liệu; không phải người tham gia nghiên cứu",
+      "source": "Institution or archive item title",
+      "sourceUrl": "https://example.org/item-page",
+      "credit": "Photographer / holding institution",
+      "rights": "CC BY 4.0",
+      "provenance": "Ảnh tư liệu; không phải footage thí nghiệm",
+      "cleared": true
+    },
+    "c2-04": {
+      "video": "art/experiments/study-demonstration.mp4",
+      "videoStartSec": 0,
+      "videoEndSec": 14,
+      "videoCaption": "Bản ghi thí nghiệm gốc, thời điểm và bối cảnh đã xác minh",
+      "source": "Original archive item title",
+      "sourceUrl": "https://example.org/item-page",
+      "credit": "Archive / creator",
+      "rights": "Licensed for online video; written permission on file",
+      "provenance": "Tư liệu gốc",
+      "cleared": true
+    }
+  }
+}
