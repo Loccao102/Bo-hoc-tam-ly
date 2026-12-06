@@ -199,7 +199,7 @@ def main():
     ap.add_argument("--out", help="Output filename inside episodes/<slug>/audio/ (default: voice_<slug>.wav)")
     ap.add_argument("--ref", default=DEFAULT_REF, help="Reference voice WAV for cloning")
     ap.add_argument("--voice", help="Optional built-in VieNeu preset voice")
-    ap.add_argument("--temperature", type=float, default=0.62)
+    ap.add_argument("--temperature", type=float, default=0.48)
     ap.add_argument("--precision", default="fp32", choices=("fp32", "int8"))
     ap.add_argument("--audit-only", action="store_true")
     args = ap.parse_args()

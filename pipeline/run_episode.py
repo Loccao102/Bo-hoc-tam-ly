@@ -43,8 +43,8 @@ def run(cmd: list[str], cwd: Path | None = None) -> None:
 def safe_episode_filename(ep_id: str, title: str, max_len: int = 92) -> str:
     """Create a clean Windows/Drive-safe readable Vietnamese filename from episode ID & title."""
     t = (title or ep_id or "episode").strip()
-    t = t.replace(":", " -").replace("—", "-").replace("–", "-")
-    t = re.sub(r'[\\/*?"<>|]', "", t)
+    t = t.replace(":", " -").replace("—", "-").replace("–", "-").replace("/", "-").replace("\\", "-")
+    t = re.sub(r'[*?"<>|]', "", t)
     t = re.sub(r"\s+", " ", t).strip(" .-")
     prefix = (ep_id or "").strip()
     if prefix and not t.upper().startswith(prefix.upper()):
@@ -84,8 +84,9 @@ def main() -> None:
     if not args.skip_tts and args.mode != "re_slice_shorts":
         emit_progress("tts", 18, f"Synthesizing voice ({episode['lang']})")
         if episode.get("lang") == "en":
-            raise SystemExit("English Kokoro ONNX model not yet configured on this node. Install kokoro_onnx + models first.")
-        run([sys.executable, ROOT / "pipeline" / "tts_vieneu.py", slug, "--precision", args.precision])
+            run([sys.executable, ROOT / "pipeline" / "tts_kokoro.py", slug])
+        else:
+            run([sys.executable, ROOT / "pipeline" / "tts_vieneu.py", slug, "--precision", args.precision])
 
     emit_progress("asr_align", 34, "Running ASR word-sync, gentle Felt Piano bed & LUFS mix")
     run([sys.executable, ROOT / "pipeline" / "audio_v3.py", slug, "--pace", str(args.pace)])

@@ -1,0 +1,117 @@
+{
+  "id": "rp-obedience",
+  "topic_slug": "rp-obedience",
+  "title": "Quyền lực & Sự phục tùng (Milgram 1963 · Hofling 1966 · Zimbardo 1971 & Le Texier 2019 · Arendt 1963)",
+  "lane": "classic_soc_psych",
+  "linked_episodes": ["BHTL-L04", "BHTL-S18", "BHTL-S19", "MB-L07", "MB-S10", "MB-S11"],
+  "rights_verified": true,
+  "studies": [
+    {
+      "citation": "Milgram, S. (1963). Behavioral Study of Obedience. Journal of Abnormal and Social Psychology, 67(4), 371–378.",
+      "evidence_level": 1,
+      "sample": "N = 40 male participants (aged 20–50) recruited from New Haven, CT via newspaper ad ($4.00 + 50c carfare) at Yale University.",
+      "key_findings": [
+        "30 shock switches from 15V ('Slight Shock') to 450V ('XXX / Danger: Severe Shock').",
+        "Psychiatrists & Yale students predicted only ~1.2% (~1 in 1,000) would reach 450V.",
+        "100% continued to at least 300V; 65% (26 of 40) obeyed all the way to the maximum 450V despite intense visible distress.",
+        "Explained via 'Agentic State' — individuals shift moral agency upward to an authority figure."
+      ],
+      "limitations_and_replications": "Original 1963 baseline used US adult men in New Haven; Burger (2009, American Psychologist) partially replicated up to 150V with 70% obedience (compared to 82.5% in Milgram's baseline up to 150V), confirming core mechanisms persist across decades."
+    },
+    {
+      "citation": "Hofling, C. K., Brotzman, E., Dalrymple, S., Graves, N., & Pierce, C. M. (1966). An Experimental Study in Nurse-Physician Relationships. Journal of Nervous and Mental Disease, 143(2), 171–180.",
+      "evidence_level": 1,
+      "sample": "22 real hospital night-duty nurses working alone on wards (+ 33 nurses/students in questionnaire control).",
+      "key_findings": [
+        "An unfamiliar voice posing as 'Dr. Smith' phoned nurses ordering 20 mg of an unauthorized drug ('Astroten', actually harmless sugar pills) whose bottle explicitly read 'Maximum daily dose: 10 mg'.",
+        "Violated 4 hospital safety protocols simultaneously (unauthorized drug, phone order, unfamiliar doctor, 2x overdose).",
+        "21 out of 22 nurses (95.5%) prepared the dose and walked toward the patient before observers intervened — while 31 of 33 questionnaire nurses (94%) claimed they would refuse."
+      ],
+      "limitations_and_replications": "Later replication by Rank & Jacobson (1977) using a real familiar drug (Valium) with colleague consultation dropped compliance sharply to 11% (2/18), proving peer consultation and transparent procedures dramatically reduce blind obedience."
+    },
+    {
+      "citation": "Haney, C., Banks, W. C., & Zimbardo, P. G. (1973). Interpersonal dynamics in a simulated prison. International Journal of Criminology and Penology, 1, 69–97; critiqued by Le Texier, T. (2019). Debunking the Stanford Prison Experiment. American Psychologist, 74(7), 823–839.",
+      "evidence_level": 2,
+      "sample": "24 screened male college students randomly assigned guards vs prisoners at Stanford (August 1971); planned 14 days, stopped after 6 days.",
+      "key_findings": [
+        "Guard cruelty and prisoner breakdown escalated rapidly, forcing termination after 6 days.",
+        "Crucial 2019 archival audit (Le Texier, American Psychologist) revealed guards were actively coached and encouraged by experimenters — showing cruelty was not automatic magic from uniforms alone, but required active institutional leadership & legitimation."
+      ],
+      "limitations_and_replications": "Haslam & Reicher (BBC Prison Study, 2006) & Le Texier (2019) proved institutional cruelty depends on 'engaged followership' and explicit leadership sanction, not mindless role conformity alone."
+    },
+    {
+      "citation": "Arendt, H. (1963). Eichmann in Jerusalem: A Report on the Banality of Evil. Viking Press.",
+      "evidence_level": 3,
+      "sample": "Historical philosophical report on the 1961 Jerusalem trial of Adolf Eichmann.",
+      "key_findings": [
+        "Coined 'the banality of evil': catastrophic harm is often administered not by sadistic monsters, but by ordinary career bureaucrats who surrender critical moral judgment to routine and authority."
+      ],
+      "limitations_and_replications": "Historical-philosophical framework complemented by modern empirical psychology (Milgram, Hofling, Haslam & Reicher)."
+    }
+  ],
+  "media_kit": [
+    {
+      "id": "yale_old_campus",
+      "photo": "art/experiments/yale_old_campus.jpg",
+      "photoCaption": "Khuôn viên cổ ĐH Yale — nơi đặt phòng thí nghiệm Milgram (1961)",
+      "credit": "Wikimedia Commons · File:YaleOldCAmpus4936.JPG",
+      "rights": "CC BY-SA 3.0",
+      "provenance": "Ảnh khuôn viên thật ĐH Yale",
+      "cleared": true
+    },
+    {
+      "id": "milgram_ad",
+      "photo": "art/experiments/milgram_ad_1961.png",
+      "photoCaption": "Tờ quảng cáo tuyển người thật năm 1961 của GS. Stanley Milgram tại ĐH Yale ($4.00)",
+      "credit": "Wikimedia Commons · File:Milgram_Experiment_advertising.png",
+      "rights": "Public Domain",
+      "provenance": "Tư liệu tờ rơi tuyển mẫu gốc năm 1961",
+      "cleared": true
+    },
+    {
+      "id": "stanford_jordan_hall",
+      "photo": "art/experiments/stanford_jordan_hall.jpg",
+      "photoCaption": "Tòa nhà Jordan Hall (ĐH Stanford) — tầng hầm nơi dựng Nhà tù Stanford 1971",
+      "credit": "Wikimedia Commons · File:Jordan_Hall_Stanford.jpg",
+      "rights": "CC BY-SA 4.0",
+      "provenance": "Ảnh thật Khoa Tâm lý ĐH Stanford",
+      "cleared": true
+    },
+    {
+      "id": "zimbardo_portrait",
+      "photo": "art/experiments/philip_zimbardo.jpg",
+      "photoCaption": "GS. Philip Zimbardo — Thí nghiệm Nhà tù Stanford (1971)",
+      "credit": "Wikimedia Commons · File:Philip_Zimbardo_(cropped).jpg",
+      "rights": "CC BY-SA 4.0",
+      "provenance": "Ảnh chân dung nhà tâm lý học",
+      "cleared": true
+    },
+    {
+      "id": "eichmann_trial",
+      "photo": "art/experiments/eichmann_trial_1961.jpg",
+      "photoCaption": "Ảnh thật phiên tòa Jerusalem năm 1961 — Adolf Eichmann trong lồng kính",
+      "credit": "Wikimedia Commons · Israel Government Press Office",
+      "rights": "Public Domain",
+      "provenance": "Ảnh tư liệu lịch sử 1961",
+      "cleared": true
+    },
+    {
+      "id": "arendt_jerusalem",
+      "photo": "art/experiments/arendt_jerusalem_1961.jpg",
+      "photoCaption": "Triết gia Hannah Arendt trực tiếp theo dõi phiên tòa năm 1961 tại Jerusalem",
+      "credit": "Wikimedia Commons · File:Arendt_in_Jerusalem_during_Adolf_Eichmann_trial.jpg",
+      "rights": "Public Domain",
+      "provenance": "Ảnh tư liệu phiên tòa 1961",
+      "cleared": true
+    },
+    {
+      "id": "arendt_portrait",
+      "photo": "art/experiments/hannah_arendt.jpg",
+      "photoCaption": "Triết gia Hannah Arendt (1906–1975) — Tác giả 'Sự tầm thường của cái ác'",
+      "credit": "Wikimedia Commons · Barbara Niggl Radloff (FM-2019-1-5-9-16)",
+      "rights": "CC BY-SA 4.0",
+      "provenance": "Ảnh chân dung lưu trữ",
+      "cleared": true
+    }
+  ]
+}

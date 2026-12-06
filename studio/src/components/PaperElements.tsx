@@ -489,8 +489,9 @@ export const ArchivalPortrait: React.FC<{
           style={{
             width: "100%",
             height: "100%",
-            objectFit: "cover",
+            objectFit: src.includes("_ad_") || src.includes("experiment") ? "contain" : "cover",
             objectPosition,
+            backgroundColor: "#FAF7F0",
             filter: "contrast(1.03) sepia(0.08)",
           }}
         />

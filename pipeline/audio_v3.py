@@ -427,14 +427,16 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     if not raw_wav.is_file():
         raise FileNotFoundError(f"Voice WAV not found: {raw_wav}")
 
-    # Locked Audio 01/02 standard: pure 1.0x native voice (ZERO atempo distortion) + warm broadcast EQ
+    # Locked Velvet Professor EQ (calibrated to ORIGINAL tap08: warm ~1630Hz centroid, ~2.2% softness, ZERO harshness!)
     pace = float(np.clip(pace, 0.94, 1.04))
     polished_wav = ep_dir / "audio" / f"voice_{slug}_polished.wav"
     af_chain = (
-        "highpass=f=70,"
-        "equalizer=f=180:width_type=o:width=1.2:g=1.8,"
-        "equalizer=f=3200:width_type=o:width=1.4:g=1.2,"
-        "acompressor=threshold=-20dB:ratio=2.0:attack=8:release=140:makeup=1.5,"
+        "highpass=f=65,"
+        "equalizer=f=165:width_type=o:width=1.4:g=2.4,"
+        "equalizer=f=3200:width_type=o:width=1.5:g=-3.4,"
+        "equalizer=f=5800:width_type=o:width=1.2:g=-3.0,"
+        "lowpass=f=7600,"
+        "acompressor=threshold=-22dB:ratio=1.55:attack=22:release=260:makeup=1.0,"
         "alimiter=limit=0.92"
     )
     if abs(pace - 1.0) > 0.005:
@@ -560,11 +562,13 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     tmp_mix.unlink(missing_ok=True)
     tmp_nm.unlink(missing_ok=True)
 
-    # Copy to studio/public/audio/
+    # Copy active mix WAV to studio/public/audio/ (prune stale episode WAVs so Remotion bundling stays fast!)
     pub_audio = ROOT / "studio" / "public" / "audio"
     pub_audio.mkdir(parents=True, exist_ok=True)
+    for old_wav in pub_audio.glob("master_*.wav"):
+        if old_wav.name != master_mix.name:
+            old_wav.unlink(missing_ok=True)
     shutil.copy2(master_mix, pub_audio / master_mix.name)
-    shutil.copy2(master_nm, pub_audio / master_nm.name)
 
     # Real ASR clarity check
     asr_pct, asr_text = (None, "")

@@ -1,90 +1,105 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { BullHost } from "./components/BullHost";
-import { FontStyles, ScribbleDefs } from "./components/PaperElements";
-import { FONT_FAMILY, PALETTE } from "./theme";
+import { FontStyles, PaperNote, ScribbleDefs } from "./components/PaperElements";
+import { FONT_FAMILY, PALETTE, THEMES } from "./theme";
 import { ActiveEpisodeBundle, BullMood } from "./types";
-import { PaperCanvasV3, V3_COLORS } from "./v3/EditorialChrome";
 
 /**
- * High-CTR YouTube 16:9 Thumbnail v3 (1920x1080)
- * Replaces the empty beige box with Rule-of-Thirds bold typography +
- * expressive BullHost + pinned archival visual + detective red arrow!
+ * Authentic Paper Zine 16:9 YouTube Thumbnail (1920x1080) with razor-sharp 1C v4.5 Professor Bull
+ * + pinned authentic archival Polaroid + bold high-CTR typography!
  */
 export const LongformCover: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundle }) => {
   const m = bundle.meta;
+  const th = THEMES[bundle.theme] || THEMES["mind-lab"];
   const photo = m.coverPhoto ? staticFile(m.coverPhoto) : null;
   const headline = (m.coverTitle || m.title || "BÒ HỌC TÂM LÝ").toUpperCase();
   const highlight = (m.coverHighlight || "").toUpperCase();
 
   return (
-    <AbsoluteFill>
+    <AbsoluteFill
+      style={{
+        backgroundColor: PALETTE.paper,
+        backgroundImage: `radial-gradient(${PALETTE.paperDot} 1.6px, transparent 1.6px)`,
+        backgroundSize: "38px 38px",
+        overflow: "hidden",
+      }}
+    >
       <FontStyles />
       <ScribbleDefs />
-      <PaperCanvasV3 theme={bundle.theme} isPortrait={false} />
 
-      {/* Left 56%: High-Contrast Hook Typography */}
+      {/* Organic Paper Zine corner sweeps & crisp ink frame */}
+      <svg width="1920" height="1080" style={{ position: "absolute", inset: 0, pointerEvents: "none" }}>
+        <path d="M 0 0 L 460 0 Q 280 210 0 340 Z" fill={th.blobTopLeft} opacity={0.88} />
+        <circle cx="1760" cy="180" r="110" fill={th.blobTopRight} opacity={0.9} />
+        <path d="M 1920 680 Q 1630 855 1400 1080 L 1920 1080 Z" fill={th.blobBottomRight} opacity={0.88} />
+        <path
+          d="M 22 22 Q 960 18 1898 22 Q 1901 540 1898 1058 Q 960 1062 22 1058 Q 19 540 22 22 Z"
+          fill="none"
+          stroke={PALETTE.ink}
+          strokeWidth="3.2"
+        />
+      </svg>
+
+      {/* Left 55%: Bold Taped Paper Note Headline Stack */}
       <div
         style={{
           position: "absolute",
-          left: 78,
-          top: 76,
-          bottom: 76,
+          left: 68,
+          top: 66,
+          bottom: 66,
           width: 1020,
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          zIndex: 10,
+          zIndex: 12,
         }}
       >
-        {/* Brand & Series Badge */}
+        {/* Top Brand & Kicker Strip */}
         <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
           <div
             style={{
-              padding: "12px 24px",
-              borderRadius: 10,
-              background: V3_COLORS.red,
-              color: "#FFF",
+              display: "inline-flex",
+              alignItems: "center",
+              gap: 12,
+              padding: "12px 26px",
+              borderRadius: 12,
+              backgroundColor: PALETTE.card,
+              border: `3.4px solid ${PALETTE.ink}`,
+              boxShadow: "5px 6px 0 rgba(35,33,31,0.16)",
               fontFamily: FONT_FAMILY,
               fontSize: 26,
-              fontWeight: 900,
-              letterSpacing: 2,
-              border: `3.5px solid ${V3_COLORS.ink}`,
-              boxShadow: "5px 6px 0 rgba(27,26,24,0.2)",
-            }}
-          >
-            {m.episodeLabel || "BHTL"} · {m.brand.toUpperCase()}
-          </div>
-          <div
-            style={{
-              fontFamily: FONT_FAMILY,
-              fontSize: 24,
               fontWeight: 800,
-              color: V3_COLORS.teal,
-              letterSpacing: 1.8,
+              color: PALETTE.ink,
             }}
           >
-            {m.coverKicker || m.series}
+            <span style={{ width: 13, height: 13, borderRadius: "50%", backgroundColor: PALETTE.coral, display: "inline-block" }} />
+            {m.brand.toUpperCase()}
           </div>
+          {m.coverKicker && (
+            <div style={{ fontFamily: FONT_FAMILY, fontSize: 24, fontWeight: 800, color: th.secondary, letterSpacing: "0.03em" }}>
+              {m.coverKicker}
+            </div>
+          )}
         </div>
 
-        {/* Giant 2-3 Line Clickable Hook */}
-        <div>
+        {/* Center Hero Paper Note */}
+        <PaperNote topRuleColor={PALETTE.mustard} pinStyle="tape" rotateDeg={-0.8} style={{ padding: "40px 44px 36px" }}>
           {highlight && (
             <div
               style={{
                 display: "inline-block",
-                padding: "8px 24px",
+                padding: "8px 26px",
                 marginBottom: 18,
-                background: V3_COLORS.highlight,
-                border: `4px solid ${V3_COLORS.ink}`,
-                borderRadius: 12,
-                boxShadow: "7px 8px 0 rgba(27,26,24,0.18)",
+                backgroundColor: PALETTE.goldPop,
+                border: `3.6px solid ${PALETTE.ink}`,
+                borderRadius: 10,
+                boxShadow: "6px 7px 0 rgba(35,33,31,0.16)",
                 fontFamily: FONT_FAMILY,
-                fontSize: 82,
-                fontWeight: 900,
-                color: V3_COLORS.red,
-                lineHeight: 1.02,
+                fontSize: 74,
+                fontWeight: 800,
+                color: PALETTE.sketchRed,
+                lineHeight: 1.04,
                 transform: "rotate(-1.2deg)",
               }}
             >
@@ -94,172 +109,105 @@ export const LongformCover: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundl
           <div
             style={{
               fontFamily: FONT_FAMILY,
-              fontSize: highlight ? 86 : 104,
-              fontWeight: 900,
-              color: V3_COLORS.ink,
-              lineHeight: 1.05,
-              letterSpacing: -1,
+              fontSize: highlight ? 74 : 88,
+              fontWeight: 800,
+              color: PALETTE.ink,
+              lineHeight: 1.08,
+              letterSpacing: "-0.02em",
             }}
           >
             {headline}
           </div>
-        </div>
+          <svg width="320" height="24" viewBox="0 0 320 24" style={{ marginTop: 18 }}>
+            <path d="M 8 13 Q 88 5 168 13 T 312 11" fill="none" stroke={PALETTE.coral} strokeWidth="6" strokeLinecap="round" />
+          </svg>
+        </PaperNote>
 
         {/* Bottom Credibility Strip */}
         <div
           style={{
             display: "inline-flex",
             alignItems: "center",
-            gap: 16,
-            padding: "14px 24px",
+            gap: 14,
+            padding: "14px 26px",
             borderRadius: 12,
-            background: V3_COLORS.paperCard,
-            border: `3.5px solid ${V3_COLORS.ink}`,
-            boxShadow: "6px 8px 0 rgba(27,26,24,0.14)",
+            backgroundColor: PALETTE.card,
+            border: `3.2px solid ${PALETTE.ink}`,
+            boxShadow: "5px 6px 0 rgba(35,33,31,0.14)",
             width: "fit-content",
+            fontFamily: FONT_FAMILY,
+            fontSize: 25,
+            fontWeight: 800,
+            color: PALETTE.ink,
           }}
         >
-          <span style={{ width: 16, height: 16, borderRadius: 20, background: V3_COLORS.teal }} />
-          <span
-            style={{
-              fontFamily: FONT_FAMILY,
-              fontSize: 26,
-              fontWeight: 800,
-              color: V3_COLORS.ink,
-            }}
-          >
-            {m.coverSub || m.subtitle || "Tâm lý học thực nghiệm & ảnh tư liệu gốc"}
-          </span>
+          <span style={{ width: 14, height: 14, borderRadius: "50%", backgroundColor: th.secondary, display: "inline-block" }} />
+          {m.coverSub || m.subtitle}
         </div>
       </div>
 
-      {/* Right 44%: Archival Visual Card + Oversized Expressive BullHost (ZERO overlap!) */}
-      <div
-        style={{
-          position: "absolute",
-          right: 54,
-          top: 56,
-          bottom: 54,
-          width: 820,
-        }}
-      >
-        {/* Pinned Evidence Polaroid — fully visible top-right */}
+      {/* Right 45%: Pinned Archival Evidence Polaroid + Giant Razor-Sharp 1C v4.5 Bull */}
+      <div style={{ position: "absolute", right: 52, top: 48, bottom: 48, width: 790 }}>
         {photo && (
           <div
             style={{
               position: "absolute",
               right: 8,
-              top: 14,
-              width: 440,
-              background: "#FFF",
-              padding: "16px 16px 48px",
-              border: `4.5px solid ${V3_COLORS.ink}`,
-              boxShadow: "12px 16px 0 rgba(27,26,24,0.18)",
-              transform: "rotate(2.6deg)",
-              zIndex: 10,
+              top: 12,
+              width: 400,
+              background: "#FFFDF9",
+              padding: "16px 16px 50px",
+              border: `4px solid ${PALETTE.ink}`,
+              boxShadow: "10px 14px 0 rgba(35,33,31,0.16)",
+              transform: "rotate(2.8deg)",
+              zIndex: 8,
             }}
           >
-            <div
-              style={{
-                position: "absolute",
-                top: -15,
-                left: "50%",
-                width: 118,
-                height: 30,
-                transform: "translateX(-50%) rotate(-3deg)",
-                background: PALETTE.tape,
-              }}
-            />
-            <Img
-              src={photo}
-              style={{
-                width: "100%",
-                height: 340,
-                objectFit: "contain",
-                background: "#F5F2EA",
-              }}
-            />
-            <div
-              style={{
-                position: "absolute",
-                bottom: 10,
-                left: 14,
-                right: 14,
-                textAlign: "center",
-                fontFamily: FONT_FAMILY,
-                fontSize: 20,
-                fontWeight: 900,
-                color: V3_COLORS.ink,
-              }}
-            >
-              {m.coverPhotoCaption || "THÍ NGHIỆM THẬT"}
+            <div style={{ position: "absolute", top: -14, left: "50%", width: 112, height: 28, transform: "translateX(-50%) rotate(-3deg)", background: PALETTE.tape }} />
+            <Img src={photo} style={{ width: "100%", height: 390, objectFit: "contain", background: "#F5F2EA" }} />
+            <div style={{ position: "absolute", bottom: 10, left: 14, right: 14, textAlign: "center", fontFamily: FONT_FAMILY, fontSize: 19, fontWeight: 800, color: PALETTE.ink }}>
+              {m.coverPhotoCaption || (bundle.lang === "en" ? "ARCHIVAL RECORD" : "TƯ LIỆU LƯU TRỮ")}
             </div>
           </div>
         )}
 
-        {/* Red Hand-Drawn Arrow pointing cleanly from Bull to Polaroid */}
-        <svg
-          width="170"
-          height="120"
-          viewBox="0 0 170 120"
-          style={{ position: "absolute", left: 215, top: 185, zIndex: 15 }}
-        >
-          <path
-            d="M 12 96 Q 70 28 148 34"
-            fill="none"
-            stroke={V3_COLORS.red}
-            strokeWidth="10"
-            strokeLinecap="round"
-          />
-          <path
-            d="M 124 14 L 154 35 L 125 58"
-            fill="none"
-            stroke={V3_COLORS.red}
-            strokeWidth="10"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </svg>
-
-        {/* Expressive Oversized BullHost — cleanly positioned bottom-left of right pane */}
-        <div
-          style={{
-            position: "absolute",
-            left: -10,
-            bottom: 12,
-            zIndex: 20,
-          }}
-        >
-          <BullHost
-            mood={(m.coverMood || "shocked") as BullMood}
-            pose="point_up"
-            prop="magnifying_glass"
-            outfit={bundle.outfit}
-            lookAt="right"
-            mouthOpen={0.45}
-            scale={2.15}
-          />
+        {/* Warm Blush Halo behind giant 1C v4.5 Bull */}
+        <div style={{ position: "absolute", left: photo ? -18 : 110, bottom: 26, zIndex: 14 }}>
+          <svg width="560" height="560" viewBox="-280 -280 560 560" style={{ position: "absolute", left: -45, top: -20, zIndex: 1, pointerEvents: "none" }}>
+            <circle cx="0" cy="0" r="220" fill="#F5E1D6" stroke="#C2B8A9" strokeWidth="4" strokeDasharray="14 12" />
+          </svg>
+          <div style={{ position: "relative", zIndex: 2 }}>
+            <BullHost
+              mood={(m.coverMood || "shocked") as BullMood}
+              pose="point_up"
+              prop="magnifying_glass"
+              outfit={bundle.outfit}
+              lookAt="right"
+              mouthOpen={0.42}
+              scale={1.65}
+            />
+          </div>
         </div>
 
-        {/* Rubber Stamp — bottom-right below Polaroid */}
+        {/* Red Rubber Stamp */}
         {m.coverStamp && (
           <div
             style={{
               position: "absolute",
-              right: 22,
-              bottom: 68,
-              zIndex: 25,
+              right: 28,
+              bottom: 34,
+              zIndex: 20,
               padding: "12px 24px",
-              border: `5px solid ${V3_COLORS.red}`,
+              border: `4.5px solid ${PALETTE.sketchRed}`,
               borderRadius: 10,
-              background: "rgba(252,251,247,0.96)",
-              color: V3_COLORS.red,
+              backgroundColor: "rgba(252,251,247,0.96)",
+              color: PALETTE.sketchRed,
               fontFamily: FONT_FAMILY,
               fontSize: 28,
-              fontWeight: 900,
-              letterSpacing: 2,
+              fontWeight: 800,
+              letterSpacing: "0.05em",
               transform: "rotate(-6deg)",
-              boxShadow: "6px 8px 0 rgba(27,26,24,0.2)",
+              boxShadow: "5px 6px 0 rgba(35,33,31,0.16)",
             }}
           >
             {m.coverStamp}

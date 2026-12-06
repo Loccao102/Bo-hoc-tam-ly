@@ -16,6 +16,7 @@ import { FontStyles, ScribbleDefs } from "./components/PaperElements";
 import { FONT_FAMILY, PALETTE, THEMES } from "./theme";
 import { ActiveEpisodeBundle, AlignedBeat, BullMood, BullPose, BullProp } from "./types";
 import { LongformVideoV3 } from "./v3/StudioV3Videos";
+import { PaperZineLongform16x9 } from "./v3/PaperZineLongform16x9";
 
 type Chapter = {
   id: string;
@@ -257,8 +258,13 @@ const LegacyLongformVideo: React.FC<{ bundle: LongformBundle; noMusic?: boolean 
 };
 
 export const LongformVideo: React.FC<{ bundle: LongformBundle; noMusic?: boolean }> = (props) => {
-  if ((props.bundle as ActiveEpisodeBundle).schemaVersion === "3.0") {
-    return <LongformVideoV3 bundle={props.bundle as ActiveEpisodeBundle} noMusic={props.noMusic} />;
+  const b = props.bundle as ActiveEpisodeBundle;
+  if (b.schemaVersion === "3.0") {
+    const usesLegacyV3Cards = b.beats.some((bt) => String(bt.scene || "").endsWith("V3"));
+    if (usesLegacyV3Cards) {
+      return <LongformVideoV3 bundle={b} noMusic={props.noMusic} />;
+    }
+    return <PaperZineLongform16x9 bundle={b} noMusic={props.noMusic} />;
   }
   return <LegacyLongformVideo {...props} />;
 };
