@@ -11,16 +11,18 @@ const CELLS: {
   pose: BullPose;
   prop: BullProp;
   closeup?: boolean;
-  pip?: boolean;
   chalkMode?: boolean;
   mouthOpen: number;
 }[] = [
-  { title: "01 · CLOSEUP CHỈ TAY (ĐÚNG MẪU)", mood: "curious", pose: "point_up", prop: "none", closeup: true, mouthOpen: 0.55 },
-  { title: "02 · TOÀN THÂN TƯƠI CƯỜI", mood: "confident", pose: "present", prop: "coffee", mouthOpen: 0.04 },
-  { title: "03 · NHÚN VAI NGHI NGỜ", mood: "skeptical", pose: "shrug", prop: "none", mouthOpen: 0.35 },
-  { title: "04 · SUY TƯ CẦM KÍNH LÚP", mood: "thinking", pose: "think_chin", prop: "magnifying_glass", mouthOpen: 0.04 },
-  { title: "05 · HÁO HỨC BÓNG ĐÈN", mood: "excited", pose: "point_up", prop: "lightbulb", mouthOpen: 0.45 },
-  { title: "06 · PIP GÓC & BẢNG PHẤN", mood: "curious", pose: "talk", prop: "none", pip: true, mouthOpen: 0.32 },
+  { title: "01 · GIÁO SƯ TÂM SỰ (ẤM ÁP)", mood: "confident", pose: "present", prop: "coffee", mouthOpen: 0.04 },
+  { title: "02 · TÒ MÒ GỢI MỞ (CLOSEUP)", mood: "curious", pose: "point_up", prop: "none", closeup: true, mouthOpen: 0.42 },
+  { title: "03 · SUY TƯ CHIÊM NGHIỆM", mood: "thinking", pose: "think_chin", prop: "magnifying_glass", mouthOpen: 0.04 },
+  { title: "04 · NGHI NGỜ DÍ DỎM", mood: "skeptical", pose: "shrug", prop: "none", mouthOpen: 0.25 },
+  { title: "05 · GIẬT MÌNH VỠ LẼ", mood: "shocked", pose: "point_up", prop: "lightbulb", mouthOpen: 0.58 },
+  { title: "06 · ĐỒNG CẢM / LO LẮNG", mood: "worried", pose: "talk", prop: "brain", mouthOpen: 0.12 },
+  { title: "07 · HÀO HỨNG CƯỜI TÍT MẮT", mood: "excited", pose: "point_up", prop: "lightbulb", mouthOpen: 0.46 },
+  { title: "08 · MỆT MỎI / THƯƠNG CẢM", mood: "exhausted", pose: "exhausted", prop: "none", mouthOpen: 0.04 },
+  { title: "09 · NGHIÊM TÚC CẢNH BÁO & PHẤN", mood: "angry", pose: "point_up", prop: "clipboard", mouthOpen: 0.34 },
 ];
 
 export const BullModelSheet: React.FC = () => {
@@ -30,63 +32,76 @@ export const BullModelSheet: React.FC = () => {
         backgroundColor: PALETTE.paper,
         backgroundImage: `radial-gradient(${PALETTE.paperDot} 1.6px, transparent 1.6px)`,
         backgroundSize: "38px 38px",
-        padding: "40px 56px",
+        padding: "26px 40px",
         fontFamily: FONT_FAMILY,
       }}
     >
       <FontStyles />
       <ScribbleDefs />
 
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 24 }}>
-        <div style={{ fontSize: 34, fontWeight: 800, color: PALETTE.ink }}>
-          MODEL SHEET · BÒ HỌC TÂM LÝ v3 (1C CHÌ SÁP NGUỆCH NGOẠC)
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }}>
+        <div style={{ fontSize: 30, fontWeight: 800, color: PALETTE.ink }}>
+          MODEL SHEET · GIÁO SƯ BÒ 1C v4.5 — 9 BIỂU CẢM &amp; NÉT MẮT CÓ HỒN
         </div>
-        <div style={{ padding: "8px 18px", borderRadius: 10, background: PALETTE.card, border: `2.4px solid ${PALETTE.ink}`, fontSize: 19, fontWeight: 800, color: PALETTE.teal }}>
-          Rig 2D đa lớp từ bản 1C · Lip-sync 30fps · Line-Boil 6fps · Bảng phấn
+        <div style={{ padding: "7px 16px", borderRadius: 10, background: PALETTE.card, border: `2.4px solid ${PALETTE.ink}`, fontSize: 17, fontWeight: 800, color: PALETTE.teal }}>
+          Mí mắt trên đậm · Nếp cười · 2 đốm sáng mắt · Chì sáp sắc nét
         </div>
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gridTemplateRows: "repeat(2, 1fr)", gap: 28, flex: 1 }}>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gridTemplateRows: "repeat(3, 1fr)", gap: 18, flex: 1 }}>
         {CELLS.map((c, idx) => (
           <PaperNote
             key={c.title}
             pinStyle={idx % 2 === 0 ? "tape" : "pin"}
             pinColor={PALETTE.coral}
-            rotateDeg={idx % 2 === 0 ? -0.4 : 0.4}
+            rotateDeg={idx % 2 === 0 ? -0.35 : 0.35}
             style={{
-              padding: "20px 22px",
+              padding: "12px 16px 8px",
               display: "flex",
               flexDirection: "column",
               alignItems: "center",
               justifyContent: "space-between",
+              overflow: "hidden",
             }}
           >
-            <div style={{ fontSize: 20, fontWeight: 800, color: PALETTE.teal, letterSpacing: "0.02em" }}>
+            <div style={{ fontSize: 17, fontWeight: 800, color: PALETTE.teal, letterSpacing: "0.02em" }}>
               {c.title}
             </div>
-            <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", gap: 28 }}>
-              <BullHost
-                mood={c.mood}
-                pose={c.pose}
-                prop={c.prop}
-                outfit="mind"
-                lookAt="right"
-                mouthOpen={c.mouthOpen}
-                closeup={c.closeup}
-                pip={c.pip}
-                scale={c.closeup ? 0.82 : 0.84}
-              />
-              {c.pip && (
-                <div style={{ padding: 18, borderRadius: 16, background: PALETTE.chalkBg, border: `2.5px solid ${PALETTE.ink}` }}>
+            <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", gap: 16 }}>
+              {c.closeup ? (
+                <div style={{ transform: "scale(0.56)", transformOrigin: "center center", height: 220, display: "flex", alignItems: "center" }}>
                   <BullHost
-                    mood="curious"
-                    pose="talk"
+                    mood={c.mood}
+                    pose={c.pose}
+                    prop={c.prop}
+                    outfit="mind"
+                    lookAt="audience"
+                    mouthOpen={c.mouthOpen}
+                    closeup
+                  />
+                </div>
+              ) : (
+                <BullHost
+                  mood={c.mood}
+                  pose={c.pose}
+                  prop={c.prop}
+                  outfit="mind"
+                  lookAt="audience"
+                  mouthOpen={c.mouthOpen}
+                  scale={0.68}
+                />
+              )}
+              {idx === 8 && (
+                <div style={{ padding: "8px 10px", borderRadius: 12, background: PALETTE.chalkBg, border: `2.2px solid ${PALETTE.ink}` }}>
+                  <BullHost
+                    mood="thinking"
+                    pose="think_chin"
                     prop="none"
                     outfit="mind"
                     lookAt="audience"
                     mouthOpen={0.04}
                     chalkMode
-                    scale={0.62}
+                    scale={0.54}
                   />
                 </div>
               )}

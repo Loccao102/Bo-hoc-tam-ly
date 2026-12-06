@@ -1,14 +1,23 @@
 #!/usr/bin/env python3
-"""Unified Media Factory v3 Episode Runner (zero hardcode, 16:9 + Direct-Sliced 9:16 + QA Gate).
+"""Unified Media Factory v3 Episode Runner (zero hardcode, descriptive filename exports, QA Gate).
 
-Called both directly on CLI and by the multi-machine `worker/media_worker.py`.
-Emits structured `[PROGRESS stage=<name> pct=<0..100>]` lines so the distributed
-worker can stream live progress straight to Supabase Realtime -> Vercel Dashboard!
+User-locked export bundle rules (named by descriptive episode title so you know the caption at a glance):
+  - Short-form (`--mode short_only`):
+      1. `<Tên tập>.mp4`            (9:16 video with gentle background music under Audio 01 voice)
+      2. `<Tên tập>.wav`            (clean 48kHz Audio 01 voice WAV)
+      3. `<Tên tập> - thumb.png`    (9:16 cover thumbnail)
+  - Long-form (`--mode full_pipeline`):
+      1. `<Tên tập Long>.mp4`       (16:9 video with gentle background music)
+      2. `<Tên tập Long>.wav`       (clean 48kHz voice WAV)
+      3. `<Tên tập Long>.srt`       (subtitles + chapters.txt)
+      4. `<Tên tập Long> - thumb.png` (16:9 cover thumbnail)
+      5. 1..3 Derived Shorts (Zero-re-TTS), each exporting `<Tên Short>.mp4`, `<Tên Short>.wav`, `<Tên Short> - thumb.png`
 """
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -31,6 +40,22 @@ def run(cmd: list[str], cwd: Path | None = None) -> None:
     subprocess.run([str(x) for x in cmd], cwd=str(cwd or ROOT), env=env, check=True)
 
 
+def safe_episode_filename(ep_id: str, title: str, max_len: int = 92) -> str:
+    """Create a clean Windows/Drive-safe readable Vietnamese filename from episode ID & title."""
+    t = (title or ep_id or "episode").strip()
+    t = t.replace(":", " -").replace("—", "-").replace("–", "-")
+    t = re.sub(r'[\\/*?"<>|]', "", t)
+    t = re.sub(r"\s+", " ", t).strip(" .-")
+    prefix = (ep_id or "").strip()
+    if prefix and not t.upper().startswith(prefix.upper()):
+        full = f"{prefix} - {t}"
+    else:
+        full = t
+    if len(full) > max_len:
+        full = full[:max_len].rsplit(" ", 1)[0].rstrip(" .-")
+    return full
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("script", type=Path, help="Episode Script DSL (.md)")
@@ -49,8 +74,7 @@ def main() -> None:
     emit_progress("import_dsl", 8, f"Parsing {script.name}")
     run([sys.executable, ROOT / "pipeline" / "import_episode_dsl.py", script])
 
-    # Determine slug from parsed frontmatter
-    import yaml, re
+    import yaml
     raw = script.read_text(encoding="utf-8")
     fm = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.DOTALL).group(1))
     slug = str(fm.get("slug") or script.stem)
@@ -63,7 +87,7 @@ def main() -> None:
             raise SystemExit("English Kokoro ONNX model not yet configured on this node. Install kokoro_onnx + models first.")
         run([sys.executable, ROOT / "pipeline" / "tts_vieneu.py", slug, "--precision", args.precision])
 
-    emit_progress("asr_align", 34, "Running ASR word-sync, procedural music/SFX & LUFS mix")
+    emit_progress("asr_align", 34, "Running ASR word-sync, gentle Felt Piano bed & LUFS mix")
     run([sys.executable, ROOT / "pipeline" / "audio_v3.py", slug, "--pace", str(args.pace)])
 
     if args.mode == "audio_only":
@@ -72,66 +96,95 @@ def main() -> None:
 
     bundle = json.loads((ep_dir / "generated" / "timeline.json").read_text(encoding="utf-8"))
     exports = ep_dir / "exports"
+    qa_dir = exports / "qa"
     exports.mkdir(parents=True, exist_ok=True)
+    qa_dir.mkdir(parents=True, exist_ok=True)
+
+    ep_id = str(episode.get("id") or slug).upper()
+    ep_title = str(bundle["meta"].get("title") or slug)
+    base_name = safe_episode_filename(ep_id, ep_title)
 
     remotion = ["node", STUDIO / "node_modules" / "@remotion" / "cli" / "remotion-cli.js"]
     run(["node", STUDIO / "node_modules" / "typescript" / "bin" / "tsc", "--noEmit"], cwd=STUDIO)
 
-    # Always render covers first (fast!)
-    cover_16 = exports / f"{slug}-cover-16x9.png"
-    cover_9 = exports / f"{slug}-cover-9x16.png"
-    emit_progress("render_master", 44, "Rendering High-CTR 16:9 & 9:16 covers")
-    run([*remotion, "still", "src/index.ts", "Longform-Cover-16x9", cover_16, "--scale", args.scale], cwd=STUDIO)
-    run([*remotion, "still", "src/index.ts", "Episode-Cover-9x16", cover_9, "--scale", args.scale], cwd=STUDIO)
+    ffmpeg = shutil.which("ffmpeg") or "ffmpeg"
+    mix_wav = ep_dir / "audio" / f"master_{slug}_mix.wav"
+    nomusic_wav = ep_dir / "audio" / f"master_{slug}_nomusic.wav"
+    qa_outputs: list[dict] = []
+
+    cover_16: Path | None = None
+    cover_9: Path | None = None
 
     if args.mode == "stills_qa":
-        # Render 3 sample stills across timeline
+        cover_16 = qa_dir / f"{base_name} - thumb-16x9.png"
+        cover_9 = qa_dir / f"{base_name} - thumb-9x16.png"
+        run([*remotion, "still", "src/index.ts", "Longform-Cover-16x9", cover_16, "--scale", str(args.scale)], cwd=STUDIO)
+        run([*remotion, "still", "src/index.ts", "Episode-Cover-9x16", cover_9, "--scale", str(args.scale)], cwd=STUDIO)
         for frac, tag in ((0.08, "open"), (0.48, "mid"), (0.85, "close")):
             fnum = max(0, min(bundle["totalFrames"] - 1, int(bundle["totalFrames"] * frac)))
-            run([*remotion, "still", "src/index.ts", "Longform-16x9", exports / f"{slug}-still-{tag}-16x9.png", "--frame", str(fnum)], cwd=STUDIO)
+            comp = "Longform-16x9" if episode.get("format") == "longform" else "Episode-9x16"
+            run([*remotion, "still", "src/index.ts", comp, qa_dir / f"{slug}-still-{tag}.png", "--frame", str(fnum)], cwd=STUDIO)
         emit_progress("completed", 100, "Stills QA complete")
         return
 
-    master_mp4 = exports / f"{slug}-16x9.mp4"
-    master_nm_mp4 = exports / f"{slug}-16x9-khong-nhac.mp4"
-    qa_outputs: list[dict] = []
-
+    # -------------------------------------------------------------------------
+    # LONG-FORM MASTER BUNDLE: <Tên tập>.mp4 (16:9) + .wav + .srt + - thumb.png
+    # -------------------------------------------------------------------------
+    master_mp4: Path | None = None
     if args.mode == "full_pipeline":
+        cover_16 = exports / f"{base_name} - thumb.png"
+        master_mp4 = exports / f"{base_name}.mp4"
+        master_wav_out = exports / f"{base_name}.wav"
+        master_srt_out = exports / f"{base_name}.srt"
+        chapters_out = exports / f"{base_name} - chapters.txt"
+
+        emit_progress("render_master", 44, f"Rendering 16:9 thumb: {cover_16.name}")
+        run([*remotion, "still", "src/index.ts", "Longform-Cover-16x9", cover_16, "--scale", str(args.scale)], cwd=STUDIO)
+
         emit_progress("render_master", 52, f"Rendering 16:9 master ({bundle['totalFrames']} frames)")
         run([
             *remotion, "render", "src/index.ts", "Longform-16x9", master_mp4,
             "--concurrency", str(args.concurrency), "--scale", str(args.scale),
             "--codec", "h264", "--crf", "18",
         ], cwd=STUDIO)
-        # Fast mux no-music master without re-rendering video frames!
-        nomusic_wav = ep_dir / "audio" / f"master_{slug}_nomusic.wav"
-        ffmpeg = shutil.which("ffmpeg") or "ffmpeg"
-        run([
-            ffmpeg, "-y", "-loglevel", "error",
-            "-i", master_mp4, "-i", nomusic_wav,
-            "-map", "0:v:0", "-map", "1:a:0",
-            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-            master_nm_mp4,
-        ])
 
-    # Render Direct-Sliced Derived Shorts (Zero-re-TTS & Zero-re-ASR!) or standalone 9:16
-    emit_progress("slice_shorts", 76, "Rendering 9:16 vertical Shorts (Zero-re-TTS)")
+        # Clean WAV + SRT + Chapters named by episode title
+        shutil.copy2(nomusic_wav, master_wav_out)
+        all_long_chunks = [c for b in bundle["beats"] for c in b.get("chunksLong", [])]
+        write_srt(all_long_chunks, master_srt_out, offset=0.0)
+        chap_lines = [
+            f"{int(ch['startSec'] // 60):02d}:{int(ch['startSec'] % 60):02d} {ch['title']}"
+            for ch in bundle.get("chapters", [])
+        ]
+        chapters_out.write_text("\n".join(chap_lines) + "\n", encoding="utf-8")
+
+    # -------------------------------------------------------------------------
+    # SHORT-FORM BUNDLE (Standalone OR 1..3 Derived Shorts from Long-form):
+    #   1. <Tên tập>.mp4        (9:16 có lớp nhạc nhẹ)
+    #   2. <Tên tập>.wav        (WAV giọng đọc chuẩn)
+    #   3. <Tên tập> - thumb.png (Ảnh bìa 9:16)
+    # -------------------------------------------------------------------------
+    emit_progress("slice_shorts", 72, "Rendering 9:16 Shorts (MP4 + WAV + Thumb)")
     aligned = {b["id"]: b for b in bundle["beats"]}
-    mix_wav = ep_dir / "audio" / f"master_{slug}_mix.wav"
-    nomusic_wav = ep_dir / "audio" / f"master_{slug}_nomusic.wav"
-    ffmpeg = shutil.which("ffmpeg") or "ffmpeg"
-
-    clips = bundle.get("shortClips", [])
+    clips = list(bundle.get("shortClips", []))
     if args.mode == "short_only" and not clips:
         clips = [{
-            "id": slug,
-            "title": bundle["meta"]["title"],
+            "id": ep_id,
+            "title": ep_title,
             "beatIds": [b["id"] for b in bundle["beats"]],
             "parent_episode_id": None,
             "source_type": "independent",
         }]
+    elif args.mode in ("full_pipeline", "re_slice_shorts"):
+        # Enforce 1..3 derived shorts per Long-form
+        clips = clips[:3]
 
     shorts_manifest = []
+    shorts_out_dir = exports if args.mode == "short_only" else (exports / "shorts")
+    shorts_out_dir.mkdir(parents=True, exist_ok=True)
+    active_bundle_path = STUDIO / "src" / "episodes" / "activeBundle.json"
+    orig_bundle_text = active_bundle_path.read_text(encoding="utf-8") if active_bundle_path.is_file() else ""
+
     for c_idx, clip in enumerate(clips):
         c_beats = [aligned[bid] for bid in clip.get("beatIds", []) if bid in aligned]
         if not c_beats:
@@ -141,10 +194,34 @@ def main() -> None:
         start_s = sf / bundle["fps"]
         dur_s = (ef - sf + 1) / bundle["fps"]
 
-        pic = exports / f"{clip['id']}-pic.mp4"
-        out_mix = exports / f"{clip['id']}-9x16.mp4"
-        out_nm = exports / f"{clip['id']}-9x16-khong-nhac.mp4"
+        clip_prefix = ep_id if args.mode == "short_only" else f"{ep_id}-S{c_idx + 1:02d}"
+        clip_base = safe_episode_filename(clip_prefix, str(clip.get("title") or ep_title))
+        pic = qa_dir / f"tmp-{c_idx}-pic.mp4"
+        out_mix = shorts_out_dir / f"{clip_base}.mp4"
+        out_wav = shorts_out_dir / f"{clip_base}.wav"
+        out_thumb = shorts_out_dir / f"{clip_base} - thumb.png"
 
+        # Render dedicated 9:16 thumbnail for this Short
+        if clip.get("coverTitle") or clip.get("coverHighlight"):
+            tmp_bundle = json.loads(json.dumps(bundle))
+            if clip.get("coverTitle"):
+                tmp_bundle["meta"]["coverTitle"] = clip["coverTitle"]
+            if clip.get("coverHighlight"):
+                tmp_bundle["meta"]["coverHighlight"] = clip["coverHighlight"]
+            if clip.get("subtitle"):
+                tmp_bundle["meta"]["subtitle"] = clip["subtitle"]
+            if clip.get("episodeLabel"):
+                tmp_bundle["meta"]["episodeLabel"] = clip["episodeLabel"]
+            if clip.get("coverPhoto"):
+                tmp_bundle["meta"]["coverPhoto"] = clip["coverPhoto"]
+            active_bundle_path.write_text(json.dumps(tmp_bundle, ensure_ascii=False), encoding="utf-8")
+        run([*remotion, "still", "src/index.ts", "Episode-Cover-9x16", out_thumb, "--scale", str(args.scale)], cwd=STUDIO)
+        if orig_bundle_text:
+            active_bundle_path.write_text(orig_bundle_text, encoding="utf-8")
+        if cover_9 is None:
+            cover_9 = out_thumb
+
+        # Render 9:16 frames
         run([
             *remotion, "render", "src/index.ts", "Episode-9x16", pic,
             "--frames", f"{sf}-{ef}",
@@ -152,20 +229,23 @@ def main() -> None:
             "--muted", "--codec", "h264", "--crf", "18",
         ], cwd=STUDIO)
 
-        # Mux already two-pass linear normalized (-14.5 LUFS) Audio 01 + gentle music directly — ZERO double-loudnorm pumping!
-        for wav_src, out_mp4 in ((mix_wav, out_mix), (nomusic_wav, out_nm)):
-            run([
-                ffmpeg, "-y", "-loglevel", "error",
-                "-i", pic, "-ss", f"{start_s:.4f}", "-i", wav_src, "-t", f"{dur_s:.4f}",
-                "-map", "0:v:0", "-map", "1:a:0",
-                "-c:v", "copy",
-                "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-                out_mp4,
-            ])
+        # Mux 9:16 with already linear-normalized Audio 01 + gentle Felt Piano (ZERO double-loudnorm!)
+        run([
+            ffmpeg, "-y", "-loglevel", "error",
+            "-i", pic, "-ss", f"{start_s:.4f}", "-i", mix_wav, "-t", f"{dur_s:.4f}",
+            "-map", "0:v:0", "-map", "1:a:0",
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+            out_mix,
+        ])
+        # Slice clean 48kHz WAV voice deliverable for this Short
+        run([
+            ffmpeg, "-y", "-loglevel", "error",
+            "-ss", f"{start_s:.4f}", "-i", nomusic_wav, "-t", f"{dur_s:.4f}",
+            "-c:a", "pcm_s16le", "-ar", "48000",
+            out_wav,
+        ])
         pic.unlink(missing_ok=True)
 
-        clip_chunks = [ch for b in c_beats for ch in b.get("chunks", [])]
-        write_srt(clip_chunks, exports / f"{clip['id']}-9x16.srt", offset=start_s)
         shorts_manifest.append({
             "id": clip["id"],
             "title": clip.get("title", ""),
@@ -173,32 +253,40 @@ def main() -> None:
             "source_type": clip.get("source_type", "longform_derived"),
             "startSec": round(start_s, 3),
             "durationSec": round(dur_s, 3),
-            "fileMix": out_mix.name,
-            "fileNoMusic": out_nm.name,
+            "fileVideo": out_mix.name,
+            "fileWav": out_wav.name,
+            "fileThumb": out_thumb.name,
         })
 
-    (exports / "shorts_manifest.json").write_text(json.dumps(shorts_manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    (qa_dir / "shorts_manifest.json").write_text(json.dumps(shorts_manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Automated QA Gate + Contact Sheets
+    # Automated QA Gate + Contact Sheets (stored cleanly inside exports/qa/)
     emit_progress("qa_gate", 90, "Running automated QA gate and generating contact sheets")
     tl_path = ep_dir / "generated" / "timeline.json"
-    if master_mp4.is_file():
-        qa_outputs.append(run_qa(master_mp4, tl_path, target_lufs=float(episode.get("targetLufs", -15.5)), is_short=False))
+    if master_mp4 and master_mp4.is_file():
+        qa_outputs.append(run_qa(master_mp4, tl_path, target_lufs=float(episode.get("targetLufs", -14.5)), is_short=False))
     for sm in shorts_manifest:
-        sp = exports / sm["fileMix"]
+        sp = shorts_out_dir / sm["fileVideo"]
         if sp.is_file():
-            qa_outputs.append(run_qa(sp, tl_path, target_lufs=float(episode.get("targetLufs", -14.5)), is_short=True))
+            q = run_qa(sp, tl_path, target_lufs=float(episode.get("targetLufs", -14.5)), is_short=True)
+            # Move generated QA contact sheet into exports/qa/ so exports/ stays spotless!
+            if q.get("contact_sheet") and Path(q["contact_sheet"]).is_file():
+                dst_cs = qa_dir / Path(q["contact_sheet"]).name
+                shutil.move(q["contact_sheet"], dst_cs)
+                q["contact_sheet"] = str(dst_cs)
+            qa_outputs.append(q)
 
     qa_summary = {
         "slug": slug,
-        "episode_id": episode.get("id", slug),
+        "episode_id": ep_id,
+        "base_name": base_name,
         "passed": all(q["passed"] for q in qa_outputs) if qa_outputs else False,
-        "cover_16x9": str(cover_16) if cover_16.is_file() else None,
-        "cover_9x16": str(cover_9) if cover_9.is_file() else None,
+        "cover_16x9": str(cover_16) if cover_16 and cover_16.is_file() else None,
+        "cover_9x16": str(cover_9) if cover_9 and cover_9.is_file() else None,
         "reports": qa_outputs,
     }
-    (exports / "qa_summary.json").write_text(json.dumps(qa_summary, ensure_ascii=False, indent=2), encoding="utf-8")
-    emit_progress("completed", 100, f"Finished {slug} (QA passed={qa_summary['passed']})")
+    (qa_dir / "qa_summary.json").write_text(json.dumps(qa_summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    emit_progress("completed", 100, f"Finished {base_name} (QA passed={qa_summary['passed']})")
 
 
 if __name__ == "__main__":

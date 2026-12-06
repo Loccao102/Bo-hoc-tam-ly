@@ -233,96 +233,232 @@ export const BullHost: React.FC<BullHostProps> = ({
   const snoutHatch = chalkMode ? "rgba(237,241,246,0.3)" : "#DE8F84";
   const patchFill = chalkMode ? "rgba(237,241,246,0.16)" : "#45423E";
 
-  // Expressive Eyes & Eyebrows inside round spectacles (L: -26, -64; R: +27, -66)
+  // Soulful Hand-Inked Eyes & 9 Expressive Professor Moods inside spectacles (L: -26, -64; R: +27, -66)
   const renderEyesAndBrows = () => {
     const lx = -26;
     const ly = -64;
     const rx = 27;
     const ry = -66;
+    const scleraFill = chalkMode ? PALETTE.chalkBg : "#FFFDF8";
+    const catchFill = chalkMode ? PALETTE.chalkBg : "#FFFFFF";
 
-    // Eyebrows above glasses
+    // Expressive eyebrows above round glasses
     let browEl: React.ReactNode = (
-      <g stroke={ink} strokeWidth="3.2" strokeLinecap="round" fill="none">
-        <path d={`M ${lx - 13} ${ly - 27} Q ${lx - 2} ${ly - 34} ${lx + 9} ${ly - 29}`} />
-        <path d={`M ${rx - 10} ${ry - 29} Q ${rx + 2} ${ry - 34} ${rx + 12} ${ry - 27}`} />
+      <g stroke={ink} strokeWidth="3.4" strokeLinecap="round" fill="none">
+        <path d={`M ${lx - 13} ${ly - 27} Q ${lx - 1} ${ly - 34} ${lx + 10} ${ly - 29}`} />
+        <path d={`M ${rx - 10} ${ry - 29} Q ${rx + 1} ${ry - 34} ${rx + 13} ${ry - 27}`} />
       </g>
     );
-    if (mood === "curious" || mood === "thinking") {
-      browEl = (
-        <g stroke={ink} strokeWidth="3.3" strokeLinecap="round" fill="none">
-          <path d={`M ${lx - 13} ${ly - 30} Q ${lx - 1} ${ly - 39} ${lx + 10} ${ly - 31}`} />
-          <path d={`M ${rx - 10} ${ry - 25} Q ${rx + 2} ${ry - 28} ${rx + 12} ${ry - 23}`} />
-        </g>
-      );
-    } else if (mood === "skeptical" || mood === "angry") {
+    if (mood === "curious") {
       browEl = (
         <g stroke={ink} strokeWidth="3.5" strokeLinecap="round" fill="none">
-          <path d={`M ${lx - 13} ${ly - 28} L ${lx + 10} ${ly - 23}`} />
-          <path d={`M ${rx - 10} ${ry - 23} L ${rx + 13} ${ry - 29}`} />
+          <path d={`M ${lx - 14} ${ly - 31} Q ${lx - 1} ${ly - 41} ${lx + 11} ${ly - 32}`} />
+          <path d={`M ${rx - 10} ${ry - 26} Q ${rx + 2} ${ry - 30} ${rx + 13} ${ry - 24}`} />
         </g>
       );
-    } else if (mood === "worried" || mood === "sad") {
+    } else if (mood === "thinking") {
       browEl = (
-        <g stroke={ink} strokeWidth="3.2" strokeLinecap="round" fill="none">
-          <path d={`M ${lx - 14} ${ly - 23} Q ${lx - 2} ${ly - 27} ${lx + 9} ${ly - 33}`} />
-          <path d={`M ${rx - 9} ${ry - 33} Q ${rx + 2} ${ry - 27} ${rx + 14} ${ry - 23}`} />
+        <g stroke={ink} strokeWidth="3.5" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 14} ${ly - 26} Q ${lx - 2} ${ly - 31} ${lx + 10} ${ly - 25}`} />
+          <path d={`M ${rx - 10} ${ry - 29} Q ${rx + 2} ${ry - 36} ${rx + 13} ${ry - 28}`} />
+        </g>
+      );
+    } else if (mood === "skeptical") {
+      browEl = (
+        <g stroke={ink} strokeWidth="3.6" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 14} ${ly - 26} L ${lx + 11} ${ly - 24}`} />
+          <path d={`M ${rx - 11} ${ry - 28} Q ${rx + 2} ${ry - 38} ${rx + 14} ${ry - 28}`} />
+        </g>
+      );
+    } else if (mood === "angry") {
+      browEl = (
+        <g stroke={ink} strokeWidth="3.8" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 14} ${ly - 31} L ${lx + 11} ${ly - 21}`} />
+          <path d={`M ${rx - 11} ${ry - 21} L ${rx + 14} ${ry - 31}`} />
+        </g>
+      );
+    } else if (mood === "worried" || mood === "sad" || mood === "exhausted") {
+      browEl = (
+        <g stroke={ink} strokeWidth="3.4" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 15} ${ly - 22} Q ${lx - 2} ${ly - 26} ${lx + 10} ${ly - 34}`} />
+          <path d={`M ${rx - 10} ${ry - 34} Q ${rx + 2} ${ry - 26} ${rx + 15} ${ry - 22}`} />
         </g>
       );
     } else if (mood === "shocked") {
       browEl = (
-        <g stroke={ink} strokeWidth="3.4" strokeLinecap="round" fill="none">
-          <path d={`M ${lx - 13} ${ly - 33} Q ${lx} ${ly - 42} ${lx + 11} ${ly - 34}`} />
-          <path d={`M ${rx - 11} ${ry - 34} Q ${rx} ${ry - 42} ${rx + 13} ${ry - 33}`} />
+        <g stroke={ink} strokeWidth="3.6" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 14} ${ly - 34} Q ${lx} ${ly - 44} ${lx + 12} ${ly - 34}`} />
+          <path d={`M ${rx - 12} ${ry - 34} Q ${rx} ${ry - 44} ${rx + 14} ${ry - 34}`} />
+        </g>
+      );
+    } else if (mood === "excited") {
+      browEl = (
+        <g stroke={ink} strokeWidth="3.5" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 14} ${ly - 31} Q ${lx} ${ly - 40} ${lx + 11} ${ly - 31}`} />
+          <path d={`M ${rx - 11} ${ry - 31} Q ${rx} ${ry - 40} ${rx + 14} ${ry - 31}`} />
         </g>
       );
     }
 
+    // Natural gentle blink
     if (isBlinking) {
       return (
         <g>
           {browEl}
-          <g stroke={ink} strokeWidth="3.6" strokeLinecap="round" fill="none">
-            <path d={`M ${lx - 9} ${ly + 2} Q ${lx} ${ly - 6} ${lx + 9} ${ly + 2}`} />
-            <path d={`M ${rx - 9} ${ry + 2} Q ${rx} ${ry - 6} ${rx + 9} ${ry + 2}`} />
+          <g stroke={ink} strokeWidth="4.0" strokeLinecap="round" fill="none">
+            <path d={`M ${lx - 12} ${ly + 2} Q ${lx} ${ly - 8} ${lx + 12} ${ly + 2}`} />
+            <path d={`M ${rx - 12} ${ry + 2} Q ${rx} ${ry - 8} ${rx + 12} ${ry + 2}`} />
           </g>
         </g>
       );
     }
 
-    if (mood === "excited" && mouthClamp > 0.56) {
+    // Joyful laughing crescent eyes (^ ^) for excited!
+    if (mood === "excited") {
       return (
         <g>
           {browEl}
-          <g stroke={ink} strokeWidth="3.8" strokeLinecap="round" fill="none">
-            <path d={`M ${lx - 10} ${ly + 4} Q ${lx} ${ly - 9} ${lx + 10} ${ly + 4}`} />
-            <path d={`M ${rx - 10} ${ry + 4} Q ${rx} ${ry - 9} ${rx + 10} ${ry + 4}`} />
+          {/* Warm white backing inside right dark patch so crescent eye pops sharply! */}
+          <circle cx={rx} cy={ry} r="13.5" fill={scleraFill} stroke={ink} strokeWidth="2.0" />
+          <g stroke={ink} strokeWidth="4.4" strokeLinecap="round" fill="none">
+            <path d={`M ${lx - 12} ${ly + 4} Q ${lx} ${ly - 11} ${lx + 12} ${ly + 4}`} />
+            <path d={`M ${rx - 11} ${ry + 4} Q ${rx} ${ry - 11} ${rx + 11} ${ry + 4}`} />
+          </g>
+          {/* Cute delicate laugh crinkles at outer eye corners */}
+          <g stroke={ink} strokeWidth="2.0" strokeLinecap="round" opacity={0.65}>
+            <path d={`M ${lx - 15} ${ly + 3} L ${lx - 19} ${ly + 1} M ${lx - 14} ${ly + 7} L ${lx - 18} ${ly + 8}`} />
+            <path d={`M ${rx + 14} ${ry + 3} L ${rx + 18} ${ry + 1} M ${rx + 13} ${ry + 7} L ${rx + 17} ${ry + 8}`} />
           </g>
         </g>
       );
     }
 
-    const pupilR = mood === "shocked" ? 4.4 : 6.4;
-    const halfLid = mood === "skeptical" || mood === "exhausted" || mood === "angry";
+    // Soulful hand-inked eye builder (rich upper lash arch + crease + warm iris + dual catchlights + lower lid!)
+    const drawSoulfulEye = (cx: number, cy: number, isRightPatch: boolean) => {
+      const eyeGx = mood === "thinking" ? -3.5 : gx;
+      const eyeGy = mood === "thinking" ? -3.8 : mood === "sad" || mood === "exhausted" ? 2.5 : gy;
+      const pR = mood === "shocked" ? 4.6 : mood === "curious" ? 8.0 : 7.4;
+
+      // Upper lid geometry varies expressively per mood
+      let lidPath = `M ${cx - 13.5} ${cy - 2} C ${cx - 10} ${cy - 14.5} ${cx + 10} ${cy - 14.5} ${cx + 13.5} ${cy - 2}`;
+      let creasePath = `M ${cx - 9} ${cy - 14.5} Q ${cx} ${cy - 18} ${cx + 9} ${cy - 14.5}`;
+      let lowerLidPath = `M ${cx - 10} ${cy + 10.5} Q ${cx} ${cy + 13.5} ${cx + 10} ${cy + 10.5}`;
+      let clipLidY: number | null = null;
+      let lidTilt = 0;
+
+      if (mood === "confident" || mood === "neutral") {
+        // Warm gentle professor eyes: arched upper lash + soft smiling cheek lift underneath!
+        lowerLidPath = `M ${cx - 11} ${cy + 9.5} Q ${cx} ${cy + 6.5} ${cx + 11} ${cy + 9.5}`;
+      } else if (mood === "skeptical") {
+        // Classic asymmetric professor eyebrow raise: left eye half-lidded, right eye knowing glance
+        clipLidY = isRightPatch ? cy - 6 : cy - 3.5;
+        lidPath = `M ${cx - 14} ${clipLidY} Q ${cx} ${clipLidY - (isRightPatch ? 4 : 1)} ${cx + 14} ${clipLidY}`;
+      } else if (mood === "thinking") {
+        clipLidY = cy - 6.5;
+        lidPath = `M ${cx - 13.5} ${cy - 5} Q ${cx} ${cy - 10.5} ${cx + 13.5} ${cy - 5}`;
+      } else if (mood === "sad" || mood === "exhausted") {
+        clipLidY = cy - 3.0;
+        lidTilt = isRightPatch ? 14 : -14;
+        lidPath = `M ${cx - 14} ${cy - 4 + (isRightPatch ? -3 : 3)} Q ${cx} ${cy - 5} ${cx + 14} ${cy - 4 + (isRightPatch ? 3 : -3)}`;
+        lowerLidPath = `M ${cx - 10} ${cy + 12} Q ${cx} ${cy + 15.5} ${cx + 10} ${cy + 12}`;
+      } else if (mood === "worried") {
+        lidPath = `M ${cx - 13.5} ${cy - 1 + (isRightPatch ? -3 : 2)} C ${cx - 9} ${cy - 13} ${cx + 9} ${cy - 13} ${cx + 13.5} ${cy - 1 + (isRightPatch ? 2 : -3)}`;
+      } else if (mood === "angry") {
+        clipLidY = cy - 4.0;
+        lidPath = `M ${cx - 14} ${cy - (isRightPatch ? 1 : 7)} L ${cx + 14} ${cy - (isRightPatch ? 7 : 1)}`;
+      }
+
+      const clipId = `eye-clip-${isRightPatch ? "r" : "l"}`;
+
+      return (
+        <g>
+          {/* Warm white sclera */}
+          <ellipse
+            cx={cx}
+            cy={cy}
+            rx={isRightPatch ? 13.4 : 13.8}
+            ry={mood === "shocked" ? 14.5 : 13.2}
+            fill={scleraFill}
+            stroke={ink}
+            strokeWidth={isRightPatch ? 2.2 : 1.9}
+          />
+
+          {/* Clip pupil inside eye bounds & eyelid if hooded */}
+          <clipPath id={clipId}>
+            <ellipse cx={cx} cy={cy} rx="12.8" ry={mood === "shocked" ? 13.8 : 12.4} />
+          </clipPath>
+          <g clipPath={`url(#${clipId})`}>
+            {/* Expressive dark charcoal pupil + soft iris depth */}
+            <circle cx={cx + eyeGx} cy={cy + eyeGy} r={pR} fill={ink} />
+            {/* Big soulful primary catchlight + tiny secondary sparkle */}
+            <circle
+              cx={cx + eyeGx - pR * 0.34}
+              cy={cy + eyeGy - pR * 0.34}
+              r={mood === "shocked" ? 1.8 : 2.7}
+              fill={catchFill}
+            />
+            {mood !== "shocked" && (
+              <circle
+                cx={cx + eyeGx + pR * 0.32}
+                cy={cy + eyeGy + pR * 0.34}
+                r={mood === "worried" || mood === "curious" ? 1.6 : 1.2}
+                fill={catchFill}
+                opacity={0.92}
+              />
+            )}
+            {/* Hooded skin/fur eyelid fill for skeptical / exhausted / thinking / angry */}
+            {clipLidY !== null && !chalkMode && (
+              <rect
+                x={cx - 18}
+                y={cy - 22}
+                width="36"
+                height={Math.max(4, clipLidY - (cy - 22))}
+                fill={isRightPatch ? "#595550" : "#EFE9DC"}
+                transform={lidTilt ? `rotate(${lidTilt} ${cx} ${cy})` : undefined}
+              />
+            )}
+          </g>
+
+          {/* Rich hand-inked upper eyelid & lash contour (gives the eyes REAL character & crispness!) */}
+          <path d={lidPath} fill="none" stroke={ink} strokeWidth="4.3" strokeLinecap="round" />
+          {/* Delicate outer lash flick */}
+          <path
+            d={
+              isRightPatch
+                ? `M ${cx + 12.5} ${cy - 3} L ${cx + 16.5} ${cy - 6}`
+                : `M ${cx - 12.5} ${cy - 3} L ${cx - 16.5} ${cy - 6}`
+            }
+            fill="none"
+            stroke={ink}
+            strokeWidth="2.6"
+            strokeLinecap="round"
+          />
+          {/* Subtle upper eyelid fold crease */}
+          {mood !== "angry" && (
+            <path d={creasePath} fill="none" stroke={ink} strokeWidth="1.6" strokeLinecap="round" opacity={0.55} />
+          )}
+          {/* Soft expressive lower eyelid / gentle smile crinkle */}
+          <path d={lowerLidPath} fill="none" stroke={ink} strokeWidth="2.0" strokeLinecap="round" opacity={0.62} />
+
+          {/* Dramatic professor glasses shine glint on angry / serious */}
+          {mood === "angry" && !chalkMode && (
+            <path
+              d={`M ${cx - 13} ${cy + 10} L ${cx + 9} ${cy - 12} M ${cx - 6} ${cy + 13} L ${cx + 13} ${cy - 6}`}
+              stroke="#FFFFFF"
+              strokeWidth="3.2"
+              strokeLinecap="round"
+              opacity={0.75}
+            />
+          )}
+        </g>
+      );
+    };
 
     return (
       <g>
         {browEl}
-        {/* Left eye white + subtle sketchy iris arc + dark pupil */}
-        <circle cx={lx} cy={ly} r="12.5" fill={chalkMode ? "none" : "#FFFDF8"} stroke={ink} strokeWidth="1.9" opacity={0.85} />
-        <circle cx={lx + gx} cy={ly + gy} r={pupilR} fill={ink} />
-        <circle cx={lx + gx - 2.1} cy={ly + gy - 2.2} r={mood === "shocked" ? 1.5 : 2.3} fill={chalkMode ? PALETTE.chalkBg : "#FFF"} />
-
-        {/* Right eye crisp white sclera contrasting cleanly against dark charcoal eye patch! */}
-        <circle cx={rx} cy={ry} r="13.0" fill={chalkMode ? PALETTE.chalkBg : "#FFFDF8"} stroke={ink} strokeWidth="2.1" />
-        <circle cx={rx + gx} cy={ry + gy} r={pupilR} fill={ink} />
-        <circle cx={rx + gx - 2.0} cy={ry + gy - 2.1} r={mood === "shocked" ? 1.5 : 2.3} fill={chalkMode ? PALETTE.chalkBg : "#FFF"} />
-
-        {halfLid && (
-          <g stroke={ink} strokeWidth="3.5" strokeLinecap="round">
-            <line x1={lx - 12} y1={ly - 5} x2={lx + 12} y2={ly - (mood === "angry" ? 1 : 5)} />
-            <line x1={rx - 11} y1={ry - (mood === "angry" ? 1 : 5)} x2={rx + 11} y2={ry - 5} />
-          </g>
-        )}
+        {drawSoulfulEye(lx, ly, false)}
+        {drawSoulfulEye(rx, ry, true)}
       </g>
     );
   };

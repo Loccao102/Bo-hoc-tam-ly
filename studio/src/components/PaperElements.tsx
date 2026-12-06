@@ -197,6 +197,7 @@ export const TopHud: React.FC<{
   meta: EpisodeMeta;
   chalkMode?: boolean;
 }> = ({ meta, chalkMode = false }) => {
+  const leftLabel = (meta.hudTitle || "").trim();
   return (
     <div
       style={{
@@ -205,55 +206,64 @@ export const TopHud: React.FC<{
         left: 44,
         right: 44,
         display: "flex",
-        justifyContent: "space-between",
+        justifyContent: leftLabel ? "space-between" : "flex-end",
         alignItems: "center",
+        gap: 16,
         zIndex: 30,
         fontFamily: FONT_FAMILY,
       }}
     >
-      {/* Left Series + Episode pill */}
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          gap: 10,
-          backgroundColor: PALETTE.card,
-          border: `2.4px solid ${PALETTE.ink}`,
-          borderRadius: 10,
-          padding: "8px 18px",
-          boxShadow: chalkMode
-            ? "0 3px 10px rgba(0,0,0,0.35)"
-            : "3px 4px 0px rgba(35,33,31,0.14)",
-        }}
-      >
-        <span
+      {/* Left Episode Name pill — optional (hidden cleanly when hudTitle is omitted!) */}
+      {leftLabel && (
+        <div
           style={{
-            width: 11,
-            height: 11,
-            borderRadius: "50%",
-            backgroundColor: PALETTE.coral,
-            display: "inline-block",
-          }}
-        />
-        <span
-          style={{
-            fontSize: 22,
-            fontWeight: 800,
-            color: PALETTE.ink,
-            letterSpacing: "0.02em",
+            display: "flex",
+            alignItems: "center",
+            gap: 10,
+            maxWidth: 650,
+            backgroundColor: chalkMode ? "#2A2D33" : PALETTE.card,
+            border: `2.4px solid ${chalkMode ? "rgba(220,224,232,0.45)" : PALETTE.ink}`,
+            borderRadius: 10,
+            padding: "8px 18px",
+            boxShadow: chalkMode
+              ? "0 3px 10px rgba(0,0,0,0.35)"
+              : "3px 4px 0px rgba(35,33,31,0.14)",
           }}
         >
-          {meta.series} · {meta.episodeLabel}
-        </span>
-      </div>
+          <span
+            style={{
+              width: 11,
+              height: 11,
+              borderRadius: "50%",
+              backgroundColor: PALETTE.coral,
+              display: "inline-block",
+              flexShrink: 0,
+            }}
+          />
+          <span
+            style={{
+              fontSize: 21,
+              fontWeight: 800,
+              color: chalkMode ? "#F2F4F8" : PALETTE.ink,
+              letterSpacing: "0.015em",
+              whiteSpace: "nowrap",
+              overflow: "hidden",
+              textOverflow: "ellipsis",
+            }}
+          >
+            {leftLabel}
+          </span>
+        </div>
+      )}
 
-      {/* Right Brand pill */}
+      {/* Right Brand pill — always pinned top-right */}
       <div
         style={{
           backgroundColor: chalkMode ? "#2A2D33" : PALETTE.card,
           border: `2.4px solid ${chalkMode ? "rgba(220,224,232,0.45)" : PALETTE.ink}`,
           borderRadius: 10,
           padding: "8px 20px",
+          flexShrink: 0,
           boxShadow: chalkMode
             ? "0 3px 10px rgba(0,0,0,0.35)"
             : "3px 4px 0px rgba(35,33,31,0.14)",

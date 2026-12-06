@@ -23,6 +23,7 @@ english_terms:
   - Gordon Pennycook
 meta:
   title: "Buồng vang thuật toán (Echo Chamber): Mạng xã hội biến định kiến thành chân lý thế nào?"
+  hud_title: "Buồng Vang Thuật Toán"
   cover_title: "2 NGƯỜI CẠNH NHAU · 2 VŨ TRỤ MẠNG!"
   cover_highlight: "CÁI BẪY BUỒNG VANG"
   cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S04"

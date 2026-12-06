@@ -80,6 +80,7 @@ export interface CaptionChunk {
 
 export interface EpisodeMeta {
   title: string;
+  hudTitle?: string;
   coverTitle?: string;
   coverHighlight?: string;
   coverKicker?: string;

@@ -8,12 +8,18 @@ description: Unified v3 production skill for Bò Học Tâm Lý (VI) and MindBul
 Replaces legacy v1/v2 workflows with one **zero-hardcode Paper Zine Media Factory** in `https://github.com/Loccao102/Bo-hoc-tam-ly`.
 
 ## Non-Negotiable Visual, Audio & Content Standards (User-Locked)
-1. **Flagship Mascot — Razor-Sharp Hand-Inked Scribbly `1C` Professor Bull (`studio/src/components/BullHost.tsx` v4)**:
-   - Pure infinitely crisp vector fineliner ink (`#1E1D1B`), matching the Paper Zine world 100% — **ZERO blurry raster PNGs and ZERO full-screen pixel `feTurbulence` filters** (which both blur artwork and slow renders 5x!).
-   - Genuine hand-drawn imperfection: double sketchy contours, asymmetric horns/ears, curly spiral hair tuft, diagonal wax-crayon scribble hatching across the teal sweater vest & pink snout, tiny wooden pencil in left hoof, full dynamic arm poses/props, 30fps ASR lip-sync, 3-frame true vector 6fps Line-Boil, Closeup halo, PiP badge, and crisp white Chalkboard mode.
-2. **Authentic Paper Zine Engine (Zero-Hardcode)**:
+1. **Flagship Mascot — Razor-Sharp Hand-Inked Scribbly `1C` Professor Bull (`studio/src/components/BullHost.tsx` v4.5)**:
+   - Pure infinitely crisp vector fineliner ink (`#1E1D1B`), matching the Paper Zine world 100% — **ZERO blurry raster PNGs and ZERO full-screen pixel `feTurbulence` filters**.
+   - Soulful hand-inked eyes (rich arched upper lash contour, eyelid crease, dual catchlights, smile cheek-crinkles) across **9 expressive professor moods** (`confident`, `curious`, `thinking`, `skeptical`, `shocked`, `worried`, `excited`, `exhausted`, `angry`) + diagonal wax-crayon hatching, tiny wooden pencil in left hoof, 30fps ASR lip-sync, 3-frame vector Line-Boil, Closeup halo, PiP badge, and crisp white Chalkboard mode.
+2. **Top HUD & Authentic Paper Zine Engine (Zero-Hardcode)**:
+   - Top-right badge = channel brand (`Bò Học Tâm Lý` / `MindBull`). Top-left badge = concise episode title (`meta.hud_title`) or hidden cleanly when empty.
    - Everything lives in `content/episodes/<channel>/<slug>.md` (YAML frontmatter + `### beat` blocks + ` ```visual ` YAML).
-   - Use warm Paper Zine scenes (`HostStage`, `StoryWorld`, zero-hardcode `DataStory` with `bars:`, `SplitCompare`, `QuoteCard`, `TwistMoment` chalkboard silence + sunburst bloom, `ConceptDiagram`, `TimelineJourney`) over `#F6F0E4` dot-grid paper + taped `PaperNote`.
+   - Use warm Paper Zine scenes (`HostStage`, `StoryWorld`, zero-hardcode `DataStory` with `bars:`, `SplitCompare`, `QuoteCard`, `TwistMoment` chalkboard silence + sunburst bloom, `ConceptDiagram`, `TimelineJourney`).
+3. **Locked Export Deliverables & Descriptive Naming Convention (by Episode Title)**:
+   - Always name exported files after the readable episode title (`<Mã tập> - <Tên tập>`) so you recognize the caption immediately!
+   - **Short-form default (`--mode short_only`)**: `<Tên tập>.mp4` (9:16 có nhạc nhẹ), `<Tên tập>.wav` (48 kHz voice WAV), `<Tên tập> - thumb.png` (ảnh bìa 9:16).
+   - **Long-form default (`--mode full_pipeline`)**: `<Tên tập>.mp4` (16:9 có nhạc nhẹ), `<Tên tập>.wav`, `<Tên tập>.srt` (+ chapters), `<Tên tập> - thumb.png`, plus **1 → 3 Derived Shorts** (`Zero-re-TTS`) each exporting `<Tên Short>.mp4`, `<Tên Short>.wav`, `<Tên Short> - thumb.png`.
+   - Internal QA sheets & manifests stay neatly inside `exports/qa/`.
 3. **Locked Audio Standard — Audio 01 + 1 Gentle Felt Piano Layer Underneath**:
    - `VieNeu-TTS v3 Turbo` **`--precision fp32`**, cloned `BoHocTamLy` (`assets/voice_ref/bo_hoc_tam_ly_ref.wav`), **`--pace 1.0`** (ZERO `atempo` distortion!), warm broadcast EQ, Sherpa-ONNX VI ASR word-sync.
    - Always layer **1 gentle, unobtrusive warm Felt Piano bed underneath** (`low-pass 2000 Hz`, sidechain ducked `0.095..0.20`, mutes cleanly to `0.000` on `twistSilence`, **ZERO harsh beep/pop SFX**).

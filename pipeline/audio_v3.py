@@ -603,16 +603,14 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     active_bundle.parent.mkdir(parents=True, exist_ok=True)
     active_bundle.write_text(json.dumps(bundle, ensure_ascii=False), encoding="utf-8")
 
-    # Export clean SRTs + YouTube Chapters
-    exports = ep_dir / "exports"
-    exports.mkdir(parents=True, exist_ok=True)
+    # Export SRTs + YouTube Chapters into generated/ (run_episode.py places cleanly named deliverables in exports/)
     all_long_chunks = [c for b in aligned_beats for c in b.get("chunksLong", [])]
-    write_srt(all_long_chunks, exports / f"{slug}-16x9.srt", offset=0.0)
+    write_srt(all_long_chunks, ep_dir / "generated" / f"{slug}.srt", offset=0.0)
     chap_lines = [
         f"{int(ch['startSec'] // 60):02d}:{int(ch['startSec'] % 60):02d} {ch['title']}"
         for ch in chapters
     ]
-    (exports / f"{slug}-youtube-chapters.txt").write_text("\n".join(chap_lines) + "\n", encoding="utf-8")
+    (ep_dir / "generated" / f"{slug}-chapters.txt").write_text("\n".join(chap_lines) + "\n", encoding="utf-8")
 
     print(f"[audio_v3] Ready: {duration:.2f}s ({total_frames} frames) | Mix LUFS target={target_lufs} | ASR={asr_pct}%")
     return bundle

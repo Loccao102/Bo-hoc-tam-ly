@@ -317,6 +317,7 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
         "fps": int(fm.get("fps") or 30),
         "meta": {
             "title": str(meta.get("title") or slug),
+            "hudTitle": str(meta.get("hud_title") or ""),
             "coverTitle": str(meta.get("cover_title") or meta.get("title") or slug),
             "coverHighlight": str(meta.get("cover_highlight") or ""),
             "coverKicker": str(meta.get("cover_kicker") or "TÂM LÝ HỌC THỰC NGHIỆM"),
