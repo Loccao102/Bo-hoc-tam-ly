@@ -11,20 +11,25 @@ music_preset: zine_documentary
 target_lufs: -14.5
 fps: 30
 english_terms:
+  - Echo Chamber
+  - Matteo Cinelli
   - Facebook
   - Twitter
   - Reddit
   - Gab
   - Science
+  - Bakshy
+  - Leon Festinger
+  - Gordon Pennycook
 meta:
   title: "Buồng vang thuật toán (Echo Chamber): Mạng xã hội biến định kiến thành chân lý thế nào?"
-  cover_title: "AI CŨNG ĐỒNG Ý VỚI BẠN?"
-  cover_highlight: "CẨN THẬN BUỒNG VANG!"
+  cover_title: "2 NGƯỜI CẠNH NHAU · 2 VŨ TRỤ MẠNG!"
+  cover_highlight: "CÁI BẪY BUỒNG VANG"
   cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S04"
-  cover_sub: "Cinelli et al. (2021, PNAS) · Bakshy et al. (2015, Science)"
+  cover_sub: "Cinelli (2021, PNAS) · Bakshy (2015, Science) · Pennycook (2018)"
   cover_mood: curious
   cover_stamp: "PNAS + SCIENCE"
-  subtitle: "10,1 triệu người dùng · Science & PNAS"
+  subtitle: "100 triệu bài đăng · 10,1 triệu người dùng"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   episode_label: "TẬP S04"
@@ -33,47 +38,58 @@ meta:
 ## ch01 | Buồng vang thuật toán (Echo Chamber)
 
 ### beat b01 | register: casual | shot: closeup | mood: curious | pose: point_up | prop: none | camera: push_in
-headline: SAO LƯỚT MẠNG AI CŨNG ĐỒNG Ý VỚI BẠN?
-kicker: CÂU HỎI MỞ ĐẦU · BHTL-S04
-pause_after: 0.36
+headline: CÙNG 1 VỤ DRAMA · SAO 2 BẢNG TIN KHÁC HẲN?
+kicker: NGHỊCH LÝ MẠNG XÃ HỘI · BHTL-S04
+pause_after: 0.28
 ```visual
 scene: HostStage
 ```
-Có bao giờ bạn thấy lạ không: sao lướt mạng ai cũng đồng ý với mình, mà bước ra đời thật lại khác hẳn?
+Bạn có để ý một chuyện cực kỳ đáng sợ trên mạng không? Cùng một vụ drama, cùng một bài báo, nhưng bảng tin của bạn thì chín mươi phần trăm bình luận chửi nhân vật A.
 
-### beat b02 | register: casual | shot: standard | mood: thinking | pose: present | prop: none | camera: static
-headline: CHIẾC TƯỜNG VÔ HÌNH QUANH MÀN HÌNH
-kicker: CƠ CHẾ BUỒNG VANG
+### beat b02 | register: casual | shot: standard | mood: shocked | pose: present | prop: none | camera: static
+headline: NGỒI CHUNG QUÁN CÀ PHÊ · SỐNG 2 VŨ TRỤ
+kicker: HIỆN TƯỢNG BUỒNG VANG
+pause_after: 0.36
+```visual
+scene: StoryWorld
+world: coffee_two_universes
+subNote: "CÙNG 1 VỤ VIỆC — NHƯNG HAI BẢNG TIN LÀ HAI THẾ GIỚI TRÁI NGƯỢC!"
+```
+Còn bảng tin của đứa bạn ngồi ngay bên cạnh lại toàn người bênh vực nhân vật A! Hai người ngồi chung một quán cà phê, nhưng đang sống trong hai vũ trụ thông tin hoàn toàn trái ngược.
+
+### beat b03 | register: casual | shot: standard | mood: thinking | pose: point_up | prop: none | camera: pan_slow
+headline: CÁI LỒNG VÔ HÌNH MANG TÊN BUỒNG VANG
+kicker: CƠ CHẾ ECHO CHAMBER
 stamp: "BUỒNG VANG"
 stamp_tone: red
 pause_after: 0.38
 ```visual
 scene: StoryWorld
 world: echo_chamber_feed
-subNote: "MỖI LẦN THẢ TIM = THÊM 1 VIÊN GẠCH XÂY TƯỜNG ĐỒNG THUẬN!"
+subNote: "MỖI LẦN DỪNG 3 GIÂY & THẢ PHẪN NỘ = XÂY THÊM 1 VIÊN GẠCH!"
 ```
-Mỗi lần bạn dừng lại ba giây hay thả tim một bài viết, thuật toán lập tức đẩy thêm hàng chục bài y hệt, nhốt bạn vào một buồng vang thông tin.
+Trong tâm lý học xã hội, hiện tượng đó gọi là Buồng Vang, Echo Chamber. Chỉ cần bạn dừng lại ba giây đọc bình luận cãi nhau hay thả một nút phẫn nộ, thuật toán lập tức gom thêm hàng chục bài y hệt, xây dần một bức tường kín quanh màn hình của bạn.
 
-### beat b03 | register: research | shot: standard | mood: worried | pose: point_up | prop: magnifying_glass | camera: pan_slow
-headline: PHÂN TÍCH HƠN 100 TRIỆU BÀI ĐĂNG
+### beat b04 | register: research | shot: standard | mood: worried | pose: point_up | prop: magnifying_glass | camera: pan_slow
+headline: SOI HƠN 100 TRIỆU BÀI ĐĂNG SUỐT 8 NĂM
 kicker: CINELLI & CS. (2021 · PNAS)
-pause_after: 0.36
+pause_after: 0.34
 ```visual
 scene: StoryWorld
 world: echo_bubble_network
-subNote: "FACEBOOK & TWITTER TẠO CỤM CÔ LẬP MẠNH HƠN HẲN REDDIT"
+subNote: "HAI CỤM ĐỒNG THUẬN KHÉP KÍN — GẦN NHƯ ĐỨT GÃY KẾT NỐI!"
 ```
-Nghiên cứu đăng trên tạp chí P N A S năm hai nghìn không trăm hai mươi mốt đã phân tích hơn một trăm triệu bài đăng trên Facebook, Twitter, Reddit và Gab.
+Năm hai nghìn không trăm hai mươi mốt, nhóm của Matteo Cinelli công bố nghiên cứu chấn động trên tạp chí P N A S, phân tích hơn một trăm triệu bài đăng suốt tám năm trên Facebook, Twitter, Reddit và Gab.
 
-### beat b04 | register: research | shot: cutaway | mood: curious | pose: talk | prop: clipboard | camera: push_in
-headline: NHỮNG HÒN ĐẢO ĐỒNG THUẬN KHÉP KÍN
+### beat b05 | register: research | shot: cutaway | mood: curious | pose: talk | prop: clipboard | camera: push_in
+headline: FACEBOOK & TWITTER TÁCH THÀNH 2 HÒN ĐẢO
 kicker: DỮ LIỆU THỰC CHỨNG · PNAS (2021)
 stamp: "PNAS 2021"
 stamp_tone: teal
 pause_after: 0.34
 ```visual
 scene: DataStory
-chartTitle: "MỨC ĐỘ TẠO BUỒNG VANG THEO THIẾT KẾ NỀN TẢNG"
+chartTitle: "MỨC ĐỘ CÔ LẬP THÔNG TIN THEO THIẾT KẾ NỀN TẢNG"
 sampleBadge: "> 100 TRIỆU BÀI"
 heroStat: "100M+"
 heroLabel: "Bài đăng trên 4 nền tảng (2010–2018)"
@@ -83,75 +99,124 @@ bars:
     value: 86
     valueText: "CÔ LẬP RẤT CAO"
     tone: red
-  - label: "Reddit (diễn đàn theo chủ đề, ít chia 2 cực hơn)"
+  - label: "Reddit (diễn đàn mở theo chủ đề)"
     value: 38
     valueText: "THẤP HƠN RÕ RỆT"
     tone: teal
 source: "Cinelli et al. (2021), PNAS, 118(9), e2023301118"
 ```
-Kết quả cho thấy người dùng Facebook và Twitter co cụm thành những hòn đảo khép kín, nơi hai phe gần như không bao giờ nghe thấy nhau.
+Kết quả cực rõ: trên Facebook và Twitter, người dùng co cụm thành những hòn đảo đồng thuận khép kín. Phe nào chỉ chia sẻ và tung hô nguồn tin của phe đó, cô lập cao hơn hẳn mô hình diễn đàn theo chủ đề như Reddit.
 
-### beat b05 | register: casual | shot: standard | mood: thinking | pose: think_chin | prop: none | twist_silence: true | min_dur: 1.38
+### beat b06 | register: casual | shot: standard | mood: thinking | pose: think_chin | prop: none | twist_silence: true | min_dur: 1.38
 headline: NHƯNG KHOAN ĐÃ...
 kicker: SỰ THẬT BẤT NGỜ
 ```visual
 scene: TwistMoment
 ```
 
-### beat b06 | register: casual | shot: standard | mood: shocked | pose: point_up | prop: lightbulb | camera: shake
-headline: THỦ PHẠM LỚN NHẤT KHÔNG CHỈ LÀ THUẬT TOÁN!
-kicker: CÚ BẺ LÁI TÂM LÝ
+### beat b07 | register: casual | shot: standard | mood: shocked | pose: point_up | prop: lightbulb | camera: shake
+headline: KHOAN ĐỔ HẾT TỘI CHO THUẬT TOÁN!
+kicker: CÚ BẺ LÁI KHOA HỌC
 stamp: "CÚ BẺ LÁI!"
 stamp_tone: gold
-pause_after: 0.38
+pause_after: 0.36
 ```visual
 scene: TwistMoment
 ```
-Nhưng cú bẻ lái gây sốc lại nằm ở đây: thủ phạm lớn nhất không hẳn là thuật toán!
+Nhưng khoan đổ hết tội cho thuật toán! Một nghiên cứu khác trên tạp chí Science đã tung ra cú bẻ lái khiến chính giới khoa học phải giật mình.
 
-### beat b07 | register: research | shot: cutaway | mood: skeptical | pose: shrug | prop: clipboard | camera: focus_close
-headline: THUẬT TOÁN 15% · CHÍNH BẠN 70%
+### beat b08 | register: research | shot: cutaway | mood: skeptical | pose: shrug | prop: clipboard | camera: focus_close
+headline: PHỄU 3 TẦNG · 10,1 TRIỆU NGƯỜI DÙNG
 kicker: BAKSHY, MESSING & ADAMIC (2015 · SCIENCE)
 stamp: "SCIENCE 2015"
 stamp_tone: red
-pause_after: 0.42
+pause_after: 0.40
 ```visual
 scene: DataStory
-chartTitle: "AI ĐANG LỌC BỚT QUAN ĐIỂM TRÁI CHIỀU?"
+chartTitle: "PHỄU LỌC QUAN ĐIỂM TRÁI CHIỀU TRÊN FACEBOOK"
 sampleBadge: "N = 10,1 TRIỆU NGƯỜI"
 heroStat: "70%"
-heroLabel: "Tin trái chiều bị chính ngón tay bạn tự bỏ qua!"
+heroLabel: "Tỷ lệ tin trái chiều bị CHÍNH NGÓN TAY BẠN tự bỏ qua!"
 maxValue: 100
 bars:
-  - label: "Thuật toán bảng tin cắt giảm tin trái chiều"
+  - label: "Tầng 1: Bạn bè chia sẻ tin trái chiều (vẫn có sẵn!)"
+    value: 30
+    valueText: "24% – 35%"
+    tone: gold
+  - label: "Tầng 2: Thuật toán News Feed lọc bớt"
     value: 15
-    valueText: "~15%"
+    valueText: "Giảm ~15%"
     tone: teal
-  - label: "Chính người dùng tự lướt qua, không bấm đọc"
+  - label: "Tầng 3: Chính người dùng tự lướt qua, không bấm"
     value: 70
-    valueText: "~70% (GẤP GẦN 5×!)"
+    valueText: "Giảm ~70% (GẤP 5×!)"
     tone: red
-source: "Bakshy, Messing & Adamic (2015), Science, 348(6239)"
+source: "Bakshy, Messing & Adamic (2015), Science, 348(6239), 1130–1132"
 ```
-Khi soi dữ liệu mười phẩy một triệu người dùng trên tạp chí Science, các nhà khoa học thấy thuật toán chỉ lọc bớt mười lăm phần trăm tin trái chiều. Còn chính ngón tay của bạn mới tự gạt đi tới bảy mươi phần trăm!
+Khi theo dõi mười phẩy một triệu người dùng Facebook, Bakshy và cộng sự thấy tin trái chiều do bạn bè chia sẻ vẫn chiếm hai mươi tư đến ba mươi lăm phần trăm. Thuật toán chỉ lọc bớt khoảng mười lăm phần trăm thôi, còn chính ngón tay của bạn mới tự bỏ qua tới bảy mươi phần trăm quan điểm trái chiều!
 
-### beat b08 | register: casual | shot: standard | mood: thinking | pose: present | prop: none | camera: static
-headline: NÃO NHẦM "QUEN THUỘC" THÀNH "CHÂN LÝ"
-kicker: THIÊN KIẾN XÁC NHẬN
-pause_after: 0.38
+### beat b09 | register: research | shot: cutaway | mood: confident | pose: present | prop: none | camera: push_in
+headline: AI MỚI LÀ NGƯỜI KHÓA CHỐT CỬA?
+kicker: CỐT LÕI VẤN ĐỀ
+pause_after: 0.40
+```visual
+scene: QuoteCard
+quote: "Thuật toán chỉ dựng sẵn cánh cửa — còn chính bộ não của chúng ta mới là người tự tay khóa chốt từ bên trong."
+highlight: "tự tay khóa chốt từ bên trong"
+author: "Tổng hợp thực chứng: Bakshy et al. (2015) & Cinelli et al. (2021)"
+journal: "Science (Vol. 348) · PNAS (Vol. 118)"
+```
+Nói thẳng ra: thuật toán chỉ dựng sẵn cánh cửa, còn chính bộ não của chúng ta mới là người tự tay khóa chốt từ bên trong.
+
+### beat b10a | register: research | shot: standard | mood: thinking | pose: think_chin | prop: brain | camera: static
+headline: LỖI 1 · BẤT HÒA NHẬN THỨC (FESTINGER, 1957)
+kicker: TẠI SAO NÃO THÍCH TỰ NHỐT MÌNH?
+pause_after: 0.36
+```visual
+scene: ConceptDiagram
+variant: negative
+nodes:
+  - label: "Gặp quan điểm trái ngược niềm tin cũ"
+    sub: "Não phát tín hiệu bức bối như cái tôi đang bị tấn công"
+    tone: coral
+  - label: "Phản xạ né tránh tức thì"
+    sub: "Lướt qua thật nhanh là cách rẻ nhất để cảm thấy dễ chịu trở lại"
+    tone: gold
+```
+Tại sao não ta lại thích tự nhốt mình? Lỗi thứ nhất là Bất hòa nhận thức mà Leon Festinger chỉ ra: đọc một ý kiến trái chiều làm cái tôi khó chịu như bị tấn công, nên lướt qua là cách tự vệ rẻ nhất.
+
+### beat b10b | register: research | shot: cutaway | mood: worried | pose: point_up | prop: magnifying_glass | camera: push_in
+headline: LỖI 2 · HIỆU ỨNG SỰ THẬT ẢO (2018)
+kicker: PENNYCOOK, CANNON & RAND (2018 · JEP: GENERAL)
+stamp: "LẶP LẠI = TIN!"
+stamp_tone: red
+pause_after: 0.40
+```visual
+scene: QuoteCard
+quote: "Chỉ cần nhìn thấy một tiêu đề sai lặp lại, não tự động đánh giá nó đáng tin hơn — kể cả khi đã bị gắn nhãn cảnh báo tranh cãi!"
+highlight: "kể cả khi đã bị gắn nhãn cảnh báo"
+author: "Gordon Pennycook, Tyrone D. Cannon & David G. Rand (2018)"
+journal: "Journal of Experimental Psychology: General, 147(12)"
+```
+Lỗi thứ hai đáng sợ hơn nhiều: Hiệu ứng Sự thật Ảo do Gordon Pennycook chứng minh năm hai nghìn không trăm mười tám. Chỉ cần thấy một tiêu đề sai lặp đi lặp lại trong buồng vang, não tự nhầm sự quen thuộc thành sự thật, kể cả khi bài đó đã bị gắn nhãn cảnh báo tranh cãi!
+
+### beat b11 | register: casual | shot: standard | mood: skeptical | pose: shrug | prop: none | camera: static
+headline: SỰ QUEN THUỘC KHÔNG PHẢI LÀ SỰ THẬT
+kicker: BÁO ĐỘNG ĐỎ TRÊN BẢNG TIN
+pause_after: 0.36
 ```visual
 scene: SplitCompare
-leftTitle: "“Ai cũng nói thế chắc chắn đúng!”"
-leftSub: "Nghe lặp lại 20 lần trong buồng vang"
+leftTitle: "“20 bình luận đầu đều đồng ý!”"
+leftSub: "Não tưởng cả xã hội đang nghĩ y hệt mình"
 leftBad: true
-rightBadge: "SỰ THẬT TÂM LÝ"
-rightTitle: "Chỉ là tiếng vọng của chính bạn"
-rightSub: "Não ưu tiên cảm giác được công nhận hơn sự thật"
+rightBadge: "TÍN HIỆU ĐÈN ĐỎ"
+rightTitle: "Bạn đang đứng giữa Buồng Vang"
+rightSub: "Cảm giác quen thuộc không hề chứng minh độ đúng"
 ```
-Bởi não ta cực kỳ thích cảm giác được công nhận. Nghe cùng một ý kiến lặp đi lặp lại, não tự nhầm sự quen thuộc thành chân lý.
+Hễ bạn thấy một bài đăng mà hai mươi bình luận đầu tiên đều đồng thanh một kiểu, đừng vội tin cả xã hội nghĩ vậy. Hãy coi đó là đèn đỏ báo bạn đang đứng giữa buồng vang.
 
-### beat b09 | register: casual | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in
-headline: 3 BƯỚC NHỎ THOÁT KHỎI BUỒNG VANG
+### beat b12 | register: casual | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in
+headline: 3 PHÉP THỬ "ĐẬP KÍNH" BUỒNG VANG
 kicker: THỰC HÀNH NGAY HÔM NAY
 stamp: "LƯU LẠI DÙNG"
 stamp_tone: teal
@@ -160,23 +225,36 @@ pause_after: 0.40
 scene: ConceptDiagram
 variant: positive
 nodes:
-  - label: "Theo dõi thêm 2 góc nhìn trái chiều"
-    sub: "Chọn nguồn điềm tĩnh, có số liệu và dẫn chứng thật"
+  - label: "Phép thử “Đổi vai 30 giây” (Steelman)"
+    sub: "Trước khi chê một phe là ngốc, thử diễn đạt lại lý lẽ mạnh nhất của họ"
     tone: mint
-  - label: "Dừng 5 giây trước khi bấm chia sẻ lúc giận"
-    sub: "Đừng để cơn phẫn nộ nuôi thuật toán cực đoan"
+  - label: "Soi nguồn gốc thay vì đếm số lượt tim"
+    sub: "10.000 người lặp lại cùng một tiếng vọng không biến tin đồn thành sự thật"
     tone: gold
-  - label: "Hỏi ngược: “Mình có thể sai ở điểm nào?”"
-    sub: "Một câu hỏi nhỏ đủ mở cửa sổ cho tư duy phản biện"
+  - label: "Giữ 2–3 kênh phản biện điềm tĩnh có dữ liệu"
+    sub: "Buộc thuật toán không bao giờ đóng kín vòng lặp thông tin của bạn"
     tone: mint
 ```
-Muốn thoát khỏi buồng vang, đừng vội xóa mạng xã hội. Chỉ cần theo dõi thêm hai góc nhìn trái chiều nhưng điềm tĩnh, và dừng năm giây trước khi bấm chia sẻ lúc đang giận.
+Muốn đập vỡ lớp kính đó, hãy thử ba phép kiểm tra này: trước khi chê một phe là ngốc, thử đổi vai ba mươi giây xem lập luận mạnh nhất của họ là gì; nhìn vào bằng chứng gốc thay vì đếm số lượt tim; và chủ động giữ hai đến ba kênh phản biện điềm tĩnh có dữ liệu thật để thuật toán không bao giờ đóng kín vòng lặp của bạn.
 
-### beat b10 | register: casual | shot: standard | mood: excited | pose: present | prop: coffee | camera: static
-headline: BẢNG TIN CỦA BẠN CÓ ĐANG QUÁ MỘT CHIỀU?
-kicker: BÒ HỌC TÂM LÝ · BÌNH LUẬN NHÉ!
+### beat b13 | register: casual | shot: cutaway | mood: thinking | pose: present | prop: none | camera: push_in
+headline: ĐIỀU NGUY HIỂM NHẤT CỦA BUỒNG VANG
+kicker: LỜI KẾT ĐÁNG SUY NGẪM
+pause_after: 0.42
+```visual
+scene: QuoteCard
+quote: "Nguy hiểm nhất của buồng vang không phải là bạn bị sai — mà là bạn sai trong cảm giác cực kỳ chắc chắn rằng cả thế giới đang đứng về phía mình."
+highlight: "sai trong cảm giác cực kỳ chắc chắn"
+author: "Bò Học Tâm Lý · Tâm lý xã hội hiện đại"
+journal: "Series 2026–2027 · BHTL-S04"
+```
+Vì nguy hiểm nhất của buồng vang không phải là bạn bị sai, mà là bạn sai trong cảm giác cực kỳ chắc chắn rằng cả thế giới đang đứng về phía mình.
+
+### beat b14 | register: casual | shot: standard | mood: excited | pose: present | prop: coffee | camera: static
+headline: BẠN TỪNG "VỠ LẼ" CHUYỆN GÌ TRÊN MẠNG?
+kicker: BÒ HỌC TÂM LÝ · CHIA SẺ NHÉ!
 pause_after: 0.45
 ```visual
 scene: HostStage
 ```
-Theo bạn, bảng tin của mình có đang quá một chiều không? Bình luận bên dưới cho Bò biết nhé!
+Lần gần nhất bạn từng tin sái cổ một chuyện trên mạng rồi mới vỡ lẽ sự thật khác hẳn là chuyện gì? Kể bên dưới cho Bò và mọi người cùng tỉnh táo nhé!

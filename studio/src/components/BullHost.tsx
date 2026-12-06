@@ -1,6 +1,6 @@
 import React from "react";
-import { Img, staticFile, useCurrentFrame } from "remotion";
-import { PALETTE } from "../theme";
+import { useCurrentFrame } from "remotion";
+import { OUTFITS, PALETTE } from "../theme";
 import { BullMood, BullPose, BullProp, LookAt, OutfitId } from "../types";
 
 export interface BullHostProps {
@@ -16,122 +16,134 @@ export interface BullHostProps {
   pip?: boolean;
 }
 
-// Shared cropped sprite canvas dimensions from scripts/rig_bull_1c.py
-// Original 1024x1024 cropped at X0=150, Y0=100 -> 740x890
-const RIG_W = 740;
-const RIG_H = 890;
+/**
+ * Razor-Sharp Hand-Inked Scribbly Professor Bull (v4 — Modeled directly on Concept 1C).
+ * Zero raster blur, zero pixel-displacement haze: uses crisp fineliner ink double-contours,
+ * slightly asymmetric sketchbook geometry, off-register watercolor washes, genuine diagonal
+ * wax-pencil scribble hatching, and 3-frame true vector 6fps Line-Boil micro-jitter.
+ */
+const BOIL_OFFSETS: ReadonlyArray<{ dx: number; dy: number; rot: number; sk: number }> = [
+  { dx: 0, dy: 0, rot: 0, sk: 0 },
+  { dx: 0.65, dy: -0.45, rot: 0.38, sk: 0.25 },
+  { dx: -0.55, dy: 0.5, rot: -0.35, sk: -0.22 },
+];
 
-const renderFloatingProp = (prop: BullProp | undefined, chalkMode: boolean, bob: number) => {
+const renderProp = (prop: BullProp | undefined, chalkMode: boolean, ink: string) => {
   if (!prop || prop === "none") return null;
-  const stroke = chalkMode ? PALETTE.chalkStroke : "#2D2A26";
-  const tx = 612;
-  const ty = 310 + bob * 1.1;
-
   switch (prop) {
     case "lightbulb":
       return (
-        <g transform={`translate(${tx}, ${ty - 24}) scale(1.85)`} filter="url(#scribble-soft)">
+        <g transform="translate(116, -22) rotate(6)">
+          {/* Off-register glow fill */}
+          {!chalkMode && (
+            <path
+              d="M 2 -23 C -14 -23 -18 -7 -10 4 C -7 8 -6 12 -6 16 L 8 16 C 8 12 9 8 12 4 C 20 -7 16 -23 2 -23 Z"
+              fill="#F5C94C"
+              opacity={0.92}
+            />
+          )}
+          {/* Crisp hand-inked double contour */}
           <path
-            d="M 0 -24 C -15 -24 -19 -8 -11 3 C -8 7 -7 11 -7 15 L 7 15 C 7 11 8 7 11 3 C 19 -8 15 -24 0 -24 Z"
-            fill={chalkMode ? "none" : "#F3C44E"}
-            stroke={stroke}
-            strokeWidth="3.2"
+            d="M 0 -24 C -16 -24 -20 -8 -11 3 C -8 7 -7 12 -7 16 L 7 16 C 7 12 8 7 11 3 C 20 -8 16 -24 0 -24 Z"
+            fill="none"
+            stroke={ink}
+            strokeWidth="3.4"
+            strokeLinecap="round"
+            strokeLinejoin="round"
           />
-          <rect x="-6" y="15" width="12" height="7" rx="2" fill={stroke} />
-          <g stroke={PALETTE.coral} strokeWidth="3" strokeLinecap="round">
-            <line x1="0" y1="-36" x2="0" y2="-29" />
-            <line x1="-24" y1="-24" x2="-18" y2="-19" />
-            <line x1="24" y1="-24" x2="18" y2="-19" />
-            <line x1="-27" y1="-4" x2="-20" y2="-4" />
-            <line x1="27" y1="-4" x2="20" y2="-4" />
+          <path
+            d="M -5 4 L -2 -9 L 3 -5 L 6 -12"
+            fill="none"
+            stroke={ink}
+            strokeWidth="2.1"
+            strokeLinecap="round"
+          />
+          <rect x="-6.5" y="16" width="13" height="8" rx="2" fill={chalkMode ? "none" : "#5A5650"} stroke={ink} strokeWidth="2.8" />
+          <g stroke={chalkMode ? "#F2CE6B" : PALETTE.coral} strokeWidth="3.2" strokeLinecap="round">
+            <line x1="0" y1="-37" x2="1" y2="-30" />
+            <line x1="-25" y1="-25" x2="-19" y2="-20" />
+            <line x1="26" y1="-24" x2="19" y2="-19" />
+            <line x1="-29" y1="-3" x2="-21" y2="-4" />
+            <line x1="29" y1="-4" x2="21" y2="-4" />
           </g>
         </g>
       );
     case "magnifying_glass":
       return (
-        <g transform={`translate(${tx + 8}, ${ty - 6}) rotate(14) scale(1.75)`} filter="url(#scribble-soft)">
+        <g transform="translate(118, -6) rotate(14)">
           <circle
-            cx="0"
-            cy="-6"
-            r="17"
-            fill={chalkMode ? "none" : "rgba(182, 224, 228, 0.55)"}
-            stroke={stroke}
-            strokeWidth="3.6"
+            cx="1"
+            cy="-5"
+            r="18"
+            fill={chalkMode ? "none" : "rgba(176, 222, 228, 0.58)"}
+            stroke={ink}
+            strokeWidth="3.8"
           />
-          <path d="M -8 -12 Q -2 -17 5 -13" fill="none" stroke="#FFF" strokeWidth="2.4" strokeLinecap="round" />
-          <line x1="12" y1="8" x2="27" y2="25" stroke={stroke} strokeWidth="5.2" strokeLinecap="round" />
+          <circle cx="0" cy="-6" r="18.6" fill="none" stroke={ink} strokeWidth="1.4" opacity={0.45} />
+          <path d="M -9 -12 Q -3 -18 5 -13" fill="none" stroke="#FFF" strokeWidth="2.8" strokeLinecap="round" />
+          <path d="M 12 9 L 28 28" stroke={ink} strokeWidth="6.2" strokeLinecap="round" />
+          <path d="M 13 10 L 27 26" stroke={chalkMode ? "#D8DFE8" : "#C68B4B"} strokeWidth="2.4" strokeLinecap="round" />
         </g>
       );
     case "clipboard":
       return (
-        <g transform={`translate(${tx + 12}, ${ty + 10}) rotate(-7) scale(1.7)`} filter="url(#scribble-soft)">
+        <g transform="translate(116, 4) rotate(-8)">
           <rect
             x="-17"
             y="-22"
-            width="34"
-            height="44"
+            width="36"
+            height="46"
             rx="4"
-            fill={chalkMode ? "none" : "#FCFBF7"}
-            stroke={stroke}
-            strokeWidth="3.2"
+            fill={chalkMode ? "none" : "#FCF8EE"}
+            stroke={ink}
+            strokeWidth="3.4"
           />
           <rect
-            x="-8"
-            y="-26"
-            width="16"
-            height="8"
+            x="-9"
+            y="-27"
+            width="18"
+            height="9"
             rx="2"
-            fill={chalkMode ? "none" : "#EBB334"}
-            stroke={stroke}
-            strokeWidth="2.4"
+            fill={chalkMode ? "none" : "#EAB63A"}
+            stroke={ink}
+            strokeWidth="2.8"
           />
-          <line x1="-10" y1="-8" x2="10" y2="-8" stroke={stroke} strokeWidth="2.4" />
-          <line x1="-10" y1="2" x2="10" y2="2" stroke={stroke} strokeWidth="2.4" />
-          <line x1="-10" y1="12" x2="5" y2="12" stroke={stroke} strokeWidth="2.4" />
-        </g>
-      );
-    case "brain":
-      return (
-        <g transform={`translate(${tx + 10}, ${ty}) scale(1.75)`} filter="url(#scribble-soft)">
-          <path
-            d="M -14 4 C -22 4 -22 -12 -11 -13 C -9 -22 9 -22 11 -13 C 22 -12 22 4 14 4 C 14 14 -14 14 -14 4 Z"
-            fill={chalkMode ? "none" : "#F1A7B1"}
-            stroke={stroke}
-            strokeWidth="3.2"
-          />
-          <path
-            d="M 0 -18 L 0 9 M -10 -4 Q -4 -8 0 -3 M 10 -4 Q 4 -8 0 -3"
-            fill="none"
-            stroke={stroke}
-            strokeWidth="2.2"
-            strokeLinecap="round"
-          />
+          <path d="M -10 -8 L 11 -9 M -10 2 L 10 1 M -10 12 L 5 11" stroke={ink} strokeWidth="2.6" strokeLinecap="round" />
         </g>
       );
     case "coffee":
       return (
-        <g transform={`translate(${tx + 8}, ${ty + 18}) scale(1.7)`} filter="url(#scribble-soft)">
-          <rect
-            x="-14"
-            y="-12"
-            width="28"
-            height="30"
-            rx="5"
+        <g transform="translate(116, 12) rotate(5)">
+          <path
+            d="M -14 -12 L 14 -12 L 12 18 C 12 20 -12 20 -12 18 Z"
             fill={chalkMode ? "none" : "#EBB334"}
-            stroke={stroke}
+            stroke={ink}
+            strokeWidth="3.5"
+            strokeLinejoin="round"
+          />
+          <path d="M 14 -6 Q 26 -6 25 3 Q 24 11 13 11" fill="none" stroke={ink} strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M -5 -22 Q -1 -31 -6 -38 M 5 -20 Q 10 -29 5 -36" fill="none" stroke={ink} strokeWidth="2.4" strokeLinecap="round" opacity={0.75} />
+        </g>
+      );
+    case "brain":
+      return (
+        <g transform="translate(116, -2)">
+          <path
+            d="M -14 5 C -23 5 -23 -12 -11 -13 C -9 -23 9 -23 11 -13 C 23 -12 23 5 14 5 C 14 15 -14 15 -14 5 Z"
+            fill={chalkMode ? "none" : "#F3A3AE"}
+            stroke={ink}
             strokeWidth="3.4"
           />
-          <path d="M 14 -6 Q 25 -6 25 2 Q 25 10 14 10" fill="none" stroke={stroke} strokeWidth="3.4" />
-          <path d="M -5 -22 Q -1 -30 -5 -36 M 5 -20 Q 9 -28 5 -35" fill="none" stroke={stroke} strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M 0 -18 L 0 9 M -10 -4 Q -4 -9 0 -3 M 10 -4 Q 4 -9 0 -3" fill="none" stroke={ink} strokeWidth="2.3" strokeLinecap="round" />
         </g>
       );
     case "stopwatch":
       return (
-        <g transform={`translate(${tx + 10}, ${ty + 4}) scale(1.7)`} filter="url(#scribble-soft)">
-          <circle cx="0" cy="0" r="18" fill={chalkMode ? "none" : "#FCFBF7"} stroke={stroke} strokeWidth="3.4" />
-          <rect x="-5" y="-24" width="10" height="6" rx="2" fill={stroke} />
-          <line x1="0" y1="0" x2="0" y2="-10" stroke={stroke} strokeWidth="3" strokeLinecap="round" />
-          <line x1="0" y1="0" x2="9" y2="5" stroke={PALETTE.coral} strokeWidth="3" strokeLinecap="round" />
+        <g transform="translate(116, 0)">
+          <circle cx="0" cy="0" r="19" fill={chalkMode ? "none" : "#FCFBF7"} stroke={ink} strokeWidth="3.5" />
+          <rect x="-5" y="-25" width="10" height="6" rx="2" fill={ink} />
+          <line x1="0" y1="0" x2="0" y2="-11" stroke={ink} strokeWidth="3" strokeLinecap="round" />
+          <line x1="0" y1="0" x2="9" y2="6" stroke={PALETTE.coral} strokeWidth="3" strokeLinecap="round" />
         </g>
       );
     default:
@@ -143,6 +155,7 @@ export const BullHost: React.FC<BullHostProps> = ({
   mood = "neutral",
   pose = "talk",
   prop = "none",
+  outfit = "mind",
   lookAt = "audience",
   mouthOpen = 0,
   chalkMode = false,
@@ -151,492 +164,732 @@ export const BullHost: React.FC<BullHostProps> = ({
   pip = false,
 }) => {
   const frame = useCurrentFrame();
+  const outfitCfg = OUTFITS[outfit] || OUTFITS.mind;
 
-  // Gentle organic breathing & voice-reactive micro motion
+  // Authentic 6fps crisp vector line-boil (ZERO blur filter!)
+  const boil = BOIL_OFFSETS[Math.floor(frame / 5) % BOIL_OFFSETS.length];
+
+  // Organic breathing + ASR voice-reactive bounce
+  const mouthClamp = Math.max(0, Math.min(1, mouthOpen));
   const breathe = Math.sin(frame * 0.09);
-  const talkBounce = mouthOpen * 6.5;
-  const bodyY = breathe * 3.5 - talkBounce;
-  const bodyScaleX = 1 + breathe * 0.008 + mouthOpen * 0.012;
-  const bodyScaleY = 1 - breathe * 0.008 + mouthOpen * 0.014;
+  const bodyY = breathe * 2.2 - mouthClamp * 4.2;
+  const bodySx = 1 + breathe * 0.008 + mouthClamp * 0.012;
+  const bodySy = 1 - breathe * 0.008 + mouthClamp * 0.015;
 
-  // Tail wag around hip pivot (212, 694)
-  const tailSpeed = mood === "excited" ? 0.28 : 0.14;
-  const tailAmp = mood === "excited" ? 13 : 6.5;
-  const tailRot = Math.sin(frame * tailSpeed) * tailAmp;
-
-  // Waving/pointing right arm around shoulder pivot (515, 495)
-  let armRot = Math.sin(frame * 0.15) * 4.5 - mouthOpen * 7;
-  if (pose === "point_up") {
-    armRot = -15 + Math.sin(frame * 0.22) * 5;
-  } else if (pose === "present" || pose === "point_side") {
-    armRot = 10 + Math.sin(frame * 0.18) * 5;
-  } else if (pose === "shrug") {
-    armRot = -8 + Math.sin(frame * 0.14) * 3;
-  } else if (pose === "think_chin" || pose === "exhausted") {
-    armRot = 22 + Math.sin(frame * 0.09) * 2.5;
-  } else if (mood === "excited") {
-    armRot = -10 + Math.sin(frame * 0.32) * 11;
-  }
-
-  // Head tilt & nod around neck pivot (378, 445)
-  let headRot = Math.sin(frame * 0.08) * 2.1;
-  let headDy = -mouthOpen * 4.5;
-  if (mood === "curious") headRot = -4.5 + Math.sin(frame * 0.1) * 1.8;
-  else if (mood === "thinking") headRot = -5.2 + Math.sin(frame * 0.07) * 1.4;
-  else if (mood === "skeptical") headRot = 3.6 + Math.sin(frame * 0.08) * 1.2;
-  else if (mood === "excited") headRot = Math.sin(frame * 0.24) * 4.2;
-  else if (mood === "shocked") headRot = -2.2;
+  // Dynamic head tilt & nod
+  let headRot = Math.sin(frame * 0.08) * 2.2 + boil.rot * 0.6;
+  let headY = -mouthClamp * 2.8;
+  if (mood === "curious") headRot = -5.2 + Math.sin(frame * 0.1) * 1.8;
+  else if (mood === "thinking") headRot = -6.0 + Math.sin(frame * 0.07) * 1.4;
+  else if (mood === "skeptical") headRot = 4.2 + Math.sin(frame * 0.08) * 1.2;
+  else if (mood === "excited") headRot = Math.sin(frame * 0.24) * 4.5;
+  else if (mood === "shocked") headRot = -2.4;
   else if (mood === "sad" || mood === "exhausted") {
-    headRot = 4.2;
-    headDy += 4;
+    headRot = 4.8;
+    headY += 2.5;
   }
 
-  // Gaze offset for pupils
+  // Dynamic waving/pointing right arm (viewer's right)
+  let rightArmRot = Math.sin(frame * 0.16) * 5 - mouthClamp * 9;
+  if (pose === "point_up") rightArmRot = -18 + Math.sin(frame * 0.22) * 5.5;
+  else if (pose === "present" || pose === "point_side") rightArmRot = 12 + Math.sin(frame * 0.18) * 5;
+  else if (pose === "shrug") rightArmRot = -10 + Math.sin(frame * 0.14) * 3.5;
+  else if (pose === "think_chin") rightArmRot = 26 + Math.sin(frame * 0.08) * 2;
+  else if (pose === "exhausted") rightArmRot = 34;
+  else if (mood === "excited") rightArmRot = -14 + Math.sin(frame * 0.34) * 12;
+
+  // Pencil-holding left arm micro wiggle (viewer's left)
+  const leftArmRot =
+    pose === "shrug"
+      ? 14 + Math.sin(frame * 0.14) * 3
+      : Math.sin(frame * 0.14 + 1.2) * 3.2 + mouthClamp * 4.5;
+
+  // Tail wag
+  const tailRot = Math.sin(frame * (mood === "excited" ? 0.3 : 0.15)) * (mood === "excited" ? 14 : 7.5);
+
+  // Gaze offset
   let gx = 0;
   let gy = 0;
-  if (lookAt === "left") gx = -6.5;
-  else if (lookAt === "right") gx = 6.5;
-  else if (lookAt === "up") gy = -6.5;
-  else if (lookAt === "down") gy = 6.5;
-  else {
-    gx = Math.sin(frame * 0.045) * 1.8;
-  }
+  if (lookAt === "left") gx = -4.2;
+  else if (lookAt === "right") gx = 4.2;
+  else if (lookAt === "up") gy = -4.2;
+  else if (lookAt === "down") gy = 4.2;
+  else gx = Math.sin(frame * 0.045) * 1.4;
 
-  // Natural blink every ~108 frames (~3.6s)
+  // Natural blink every ~3.6s
   const blinkCycle = frame % 108;
-  const isBlinking =
-    mood !== "shocked" && (blinkCycle === 96 || blinkCycle === 97 || blinkCycle === 98);
+  const isBlinking = mood !== "shocked" && blinkCycle >= 96 && blinkCycle <= 98;
 
-  const ink = "#2C2925";
-  const mouthClamp = Math.max(0, Math.min(1, mouthOpen));
+  // Palette (razor-sharp charcoal-ink matching Paper Zine #1E1D1B, or crisp chalk!)
+  const ink = chalkMode ? "#EDF1F6" : "#1E1D1B";
+  const inkSoft = chalkMode ? "rgba(237,241,246,0.58)" : "rgba(30,29,27,0.44)";
+  const furFill = chalkMode ? "none" : "#FCFBF6";
+  const vestBase = chalkMode ? "none" : outfitCfg.vest || "#3D8086";
+  const vestStroke = chalkMode ? "rgba(237,241,246,0.38)" : "#285E64";
+  const vestLight = chalkMode ? "rgba(237,241,246,0.2)" : "#78B2B6";
+  const bowtieFill = chalkMode ? "none" : outfitCfg.bowtie || "#E9B236";
+  const hornFill = chalkMode ? "none" : "#EBB338";
+  const snoutFill = chalkMode ? "none" : "#F3BCB3";
+  const snoutHatch = chalkMode ? "rgba(237,241,246,0.3)" : "#DE8F84";
+  const patchFill = chalkMode ? "rgba(237,241,246,0.16)" : "#45423E";
 
-  // Hand-drawn charcoal eyes inside exact lens coordinates (304, 253) and (444, 245)
-  const renderEyes = () => {
-    const leftX = 304;
-    const leftY = 253;
-    const rightX = 444;
-    const rightY = 245;
+  // Expressive Eyes & Eyebrows inside round spectacles (L: -26, -64; R: +27, -66)
+  const renderEyesAndBrows = () => {
+    const lx = -26;
+    const ly = -64;
+    const rx = 27;
+    const ry = -66;
+
+    // Eyebrows above glasses
+    let browEl: React.ReactNode = (
+      <g stroke={ink} strokeWidth="3.2" strokeLinecap="round" fill="none">
+        <path d={`M ${lx - 13} ${ly - 27} Q ${lx - 2} ${ly - 34} ${lx + 9} ${ly - 29}`} />
+        <path d={`M ${rx - 10} ${ry - 29} Q ${rx + 2} ${ry - 34} ${rx + 12} ${ry - 27}`} />
+      </g>
+    );
+    if (mood === "curious" || mood === "thinking") {
+      browEl = (
+        <g stroke={ink} strokeWidth="3.3" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 13} ${ly - 30} Q ${lx - 1} ${ly - 39} ${lx + 10} ${ly - 31}`} />
+          <path d={`M ${rx - 10} ${ry - 25} Q ${rx + 2} ${ry - 28} ${rx + 12} ${ry - 23}`} />
+        </g>
+      );
+    } else if (mood === "skeptical" || mood === "angry") {
+      browEl = (
+        <g stroke={ink} strokeWidth="3.5" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 13} ${ly - 28} L ${lx + 10} ${ly - 23}`} />
+          <path d={`M ${rx - 10} ${ry - 23} L ${rx + 13} ${ry - 29}`} />
+        </g>
+      );
+    } else if (mood === "worried" || mood === "sad") {
+      browEl = (
+        <g stroke={ink} strokeWidth="3.2" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 14} ${ly - 23} Q ${lx - 2} ${ly - 27} ${lx + 9} ${ly - 33}`} />
+          <path d={`M ${rx - 9} ${ry - 33} Q ${rx + 2} ${ry - 27} ${rx + 14} ${ry - 23}`} />
+        </g>
+      );
+    } else if (mood === "shocked") {
+      browEl = (
+        <g stroke={ink} strokeWidth="3.4" strokeLinecap="round" fill="none">
+          <path d={`M ${lx - 13} ${ly - 33} Q ${lx} ${ly - 42} ${lx + 11} ${ly - 34}`} />
+          <path d={`M ${rx - 11} ${ry - 34} Q ${rx} ${ry - 42} ${rx + 13} ${ry - 33}`} />
+        </g>
+      );
+    }
 
     if (isBlinking) {
       return (
-        <g stroke={ink} strokeWidth="5.2" strokeLinecap="round" fill="none" filter="url(#scribble-soft)">
-          <path d={`M ${leftX - 18} ${leftY + 2} Q ${leftX} ${leftY - 12} ${leftX + 18} ${leftY + 2}`} />
-          <path d={`M ${rightX - 16} ${rightY + 2} Q ${rightX} ${rightY - 12} ${rightX + 16} ${rightY + 2}`} />
+        <g>
+          {browEl}
+          <g stroke={ink} strokeWidth="3.6" strokeLinecap="round" fill="none">
+            <path d={`M ${lx - 9} ${ly + 2} Q ${lx} ${ly - 6} ${lx + 9} ${ly + 2}`} />
+            <path d={`M ${rx - 9} ${ry + 2} Q ${rx} ${ry - 6} ${rx + 9} ${ry + 2}`} />
+          </g>
         </g>
       );
     }
 
-    if (mood === "excited" && mouthClamp > 0.58) {
+    if (mood === "excited" && mouthClamp > 0.56) {
       return (
-        <g stroke={ink} strokeWidth="5.5" strokeLinecap="round" fill="none" filter="url(#scribble-soft)">
-          <path d={`M ${leftX - 17} ${leftY + 6} Q ${leftX} ${leftY - 14} ${leftX + 17} ${leftY + 6}`} />
-          <path d={`M ${rightX - 15} ${rightY + 6} Q ${rightX} ${rightY - 14} ${rightX + 15} ${rightY + 6}`} />
+        <g>
+          {browEl}
+          <g stroke={ink} strokeWidth="3.8" strokeLinecap="round" fill="none">
+            <path d={`M ${lx - 10} ${ly + 4} Q ${lx} ${ly - 9} ${lx + 10} ${ly + 4}`} />
+            <path d={`M ${rx - 10} ${ry + 4} Q ${rx} ${ry - 9} ${rx + 10} ${ry + 4}`} />
+          </g>
         </g>
       );
     }
 
-    const pupilR = mood === "shocked" ? 8.2 : 12.2;
+    const pupilR = mood === "shocked" ? 4.4 : 6.4;
     const halfLid = mood === "skeptical" || mood === "exhausted" || mood === "angry";
 
     return (
-      <g filter="url(#scribble-soft)">
-        {/* Subtle left iris arc matching 1C's original hand-sketched inner ring */}
-        <path
-          d={`M ${leftX - 16} ${leftY + 8} A 19 19 0 1 1 ${leftX + 15} ${leftY - 12}`}
-          fill="none"
-          stroke={ink}
-          strokeWidth="2.6"
-          opacity={0.7}
-          strokeLinecap="round"
-        />
-        {/* Left pupil */}
-        <circle cx={leftX + gx} cy={leftY + gy} r={pupilR} fill={ink} />
-        <circle cx={leftX + gx - 3.6} cy={leftY + gy - 4.2} r={mood === "shocked" ? 3.0 : 4.2} fill="#FFFDF8" />
+      <g>
+        {browEl}
+        {/* Left eye white + subtle sketchy iris arc + dark pupil */}
+        <circle cx={lx} cy={ly} r="12.5" fill={chalkMode ? "none" : "#FFFDF8"} stroke={ink} strokeWidth="1.9" opacity={0.85} />
+        <circle cx={lx + gx} cy={ly + gy} r={pupilR} fill={ink} />
+        <circle cx={lx + gx - 2.1} cy={ly + gy - 2.2} r={mood === "shocked" ? 1.5 : 2.3} fill={chalkMode ? PALETTE.chalkBg : "#FFF"} />
 
-        {/* Right pupil inside dark patch */}
-        <circle cx={rightX + gx} cy={rightY + gy} r={pupilR} fill={ink} />
-        <circle cx={rightX + gx - 3.4} cy={rightY + gy - 4.0} r={mood === "shocked" ? 3.0 : 4.2} fill="#FFFDF8" />
+        {/* Right eye crisp white sclera contrasting cleanly against dark charcoal eye patch! */}
+        <circle cx={rx} cy={ry} r="13.0" fill={chalkMode ? PALETTE.chalkBg : "#FFFDF8"} stroke={ink} strokeWidth="2.1" />
+        <circle cx={rx + gx} cy={ry + gy} r={pupilR} fill={ink} />
+        <circle cx={rx + gx - 2.0} cy={ry + gy - 2.1} r={mood === "shocked" ? 1.5 : 2.3} fill={chalkMode ? PALETTE.chalkBg : "#FFF"} />
 
-        {/* Expressive half-lids for skeptical / exhausted / angry */}
         {halfLid && (
-          <g>
-            <path
-              d={`M ${leftX - 24} ${leftY - 10} L ${leftX + 24} ${leftY - (mood === "angry" ? 3 : 10)}`}
-              stroke={ink}
-              strokeWidth="5.2"
-              strokeLinecap="round"
-            />
-            <path
-              d={`M ${rightX - 20} ${rightY - (mood === "angry" ? 3 : 10)} L ${rightX + 20} ${rightY - 10}`}
-              stroke={ink}
-              strokeWidth="5.2"
-              strokeLinecap="round"
-            />
+          <g stroke={ink} strokeWidth="3.5" strokeLinecap="round">
+            <line x1={lx - 12} y1={ly - 5} x2={lx + 12} y2={ly - (mood === "angry" ? 1 : 5)} />
+            <line x1={rx - 11} y1={ry - (mood === "angry" ? 1 : 5)} x2={rx + 11} y2={ry - 5} />
           </g>
         )}
       </g>
     );
   };
 
-  // Hand-drawn charcoal lip-sync mouth centered on snout (380, 376)
+  // Animated 30fps hand-inked lip-sync mouth centered on snout (0, -14)
   const renderMouth = () => {
-    const mx = 380;
-    const my = 374;
-
+    const my = -13;
     if (mouthClamp < 0.14) {
       if (mood === "shocked") {
-        return (
-          <ellipse
-            cx={mx}
-            cy={my + 4}
-            rx="15"
-            ry="19"
-            fill="#4B1F22"
-            stroke={ink}
-            strokeWidth="5.2"
-            filter="url(#scribble-soft)"
-          />
-        );
+        return <ellipse cx="0" cy={my + 2} rx="7.5" ry="10.5" fill={chalkMode ? "none" : "#4A1E22"} stroke={ink} strokeWidth="3.2" />;
       }
       if (mood === "worried" || mood === "sad" || mood === "exhausted") {
-        return (
-          <path
-            d={`M ${mx - 28} ${my + 12} Q ${mx} ${my - 4} ${mx + 28} ${my + 12}`}
-            fill="none"
-            stroke={ink}
-            strokeWidth="5.6"
-            strokeLinecap="round"
-            filter="url(#scribble-soft)"
-          />
-        );
+        return <path d={`M -13 ${my + 6} Q 0 ${my - 3} 14 ${my + 6}`} fill="none" stroke={ink} strokeWidth="3.3" strokeLinecap="round" />;
       }
       if (mood === "skeptical" || mood === "thinking") {
-        return (
-          <path
-            d={`M ${mx - 28} ${my + 4} Q ${mx + 2} ${my + 10} ${mx + 30} ${my - 1}`}
-            fill="none"
-            stroke={ink}
-            strokeWidth="5.6"
-            strokeLinecap="round"
-            filter="url(#scribble-soft)"
-          />
-        );
+        return <path d={`M -14 ${my + 2} Q 2 ${my + 5} 15 ${my - 2}`} fill="none" stroke={ink} strokeWidth="3.3" strokeLinecap="round" />;
       }
-      // Classic warm 1C wax-pencil smile
-      return (
-        <path
-          d={`M ${mx - 36} ${my - 4} Q ${mx} ${my + 26} ${mx + 38} ${my - 5}`}
-          fill="none"
-          stroke={ink}
-          strokeWidth="5.8"
-          strokeLinecap="round"
-          filter="url(#scribble-soft)"
-        />
-      );
+      // Signature 1C warm smile
+      return <path d={`M -16 ${my - 2} Q 0 ${my + 12} 17 ${my - 3}`} fill="none" stroke={ink} strokeWidth="3.4" strokeLinecap="round" />;
     }
 
-    // Open talking mouth driven by ASR/RMS mouthOpen
-    const openH = 12 + mouthClamp * 26;
-    const openW = mood === "shocked" ? 18 + mouthClamp * 8 : 26 + mouthClamp * 13;
-
+    const openH = 7 + mouthClamp * 13;
+    const openW = mood === "shocked" ? 9 + mouthClamp * 4 : 13 + mouthClamp * 6;
     if (mood === "shocked" || mood === "curious") {
       return (
-        <g filter="url(#scribble-soft)">
-          <ellipse
-            cx={mx}
-            cy={my + 5}
-            rx={openW * 0.78}
-            ry={openH * 0.72}
-            fill="#4A1E22"
-            stroke={ink}
-            strokeWidth="5.4"
-          />
-          <ellipse cx={mx} cy={my + 5 + openH * 0.3} rx={openW * 0.42} ry={openH * 0.24} fill="#C96A6E" />
+        <g>
+          <ellipse cx="0" cy={my + 2} rx={openW * 0.72} ry={openH * 0.7} fill={chalkMode ? "none" : "#4A1E22"} stroke={ink} strokeWidth="3.2" />
+          {!chalkMode && <ellipse cx="0" cy={my + 2 + openH * 0.3} rx={openW * 0.38} ry={openH * 0.22} fill="#CC6E72" />}
         </g>
       );
     }
-
     return (
-      <g filter="url(#scribble-soft)">
+      <g>
         <path
-          d={`M ${mx - openW} ${my - 2} Q ${mx} ${my + 3} ${mx + openW} ${my - 2} Q ${mx + openW * 0.75} ${my + openH} ${mx} ${my + openH + 3} Q ${mx - openW * 0.75} ${my + openH} ${mx - openW} ${my - 2} Z`}
-          fill="#4A1E22"
+          d={`M ${-openW} ${my - 1} Q 0 ${my + 2} ${openW} ${my - 1} Q ${openW * 0.72} ${my + openH} 0 ${my + openH + 1.5} Q ${-openW * 0.72} ${my + openH} ${-openW} ${my - 1} Z`}
+          fill={chalkMode ? "none" : "#4A1E22"}
           stroke={ink}
-          strokeWidth="5.4"
+          strokeWidth="3.2"
           strokeLinejoin="round"
         />
-        {openH > 20 && (
-          <ellipse cx={mx} cy={my + openH * 0.72} rx={openW * 0.46} ry={openH * 0.24} fill="#C96A6E" />
-        )}
+        {!chalkMode && openH > 11 && <ellipse cx="0" cy={my + openH * 0.7} rx={openW * 0.45} ry={openH * 0.22} fill="#CC6E72" />}
       </g>
     );
   };
 
-  // Authentic tap08 floating hand-drawn emotion stickers
+  // Signature tap08 / 1C floating hand-inked emotion stickers
   const renderSticker = () => {
-    const floatY = Math.sin(frame * 0.16) * 5;
+    const floatY = Math.sin(frame * 0.16) * 3;
     if (mood === "curious" || mood === "thinking") {
       return (
-        <g transform={`translate(585, ${118 + floatY}) rotate(9)`} filter="url(#scribble-soft)">
-          <path
-            d="M -14 -24 C -14 -48 22 -48 22 -24 C 22 -8 4 -6 4 10"
-            fill="none"
-            stroke={ink}
-            strokeWidth="12"
-            strokeLinecap="round"
-          />
-          <path
-            d="M -14 -24 C -14 -48 22 -48 22 -24 C 22 -8 4 -6 4 10"
-            fill="none"
-            stroke="#EBB434"
-            strokeWidth="6.2"
-            strokeLinecap="round"
-          />
-          <circle cx="4" cy="27" r="7.5" fill="#EBB434" stroke={ink} strokeWidth="3.6" />
+        <g transform={`translate(78, ${-116 + floatY}) rotate(9)`}>
+          <path d="M -7 -12 C -7 -25 12 -25 12 -12 C 12 -3 2 -2 2 6" fill="none" stroke={ink} strokeWidth="6.8" strokeLinecap="round" />
+          <path d="M -7 -12 C -7 -25 12 -25 12 -12 C 12 -3 2 -2 2 6" fill="none" stroke="#EBB434" strokeWidth="3.4" strokeLinecap="round" />
+          <circle cx="2" cy="14" r="4" fill="#EBB434" stroke={ink} strokeWidth="2.2" />
         </g>
       );
     }
     if (mood === "shocked" || mood === "angry") {
       return (
-        <g transform={`translate(586, ${114 + floatY}) rotate(8)`} filter="url(#scribble-soft)">
-          <line x1="0" y1="-44" x2="0" y2="8" stroke={ink} strokeWidth="14" strokeLinecap="round" />
-          <line x1="0" y1="-44" x2="0" y2="8" stroke={PALETTE.coral} strokeWidth="7.5" strokeLinecap="round" />
-          <circle cx="0" cy="26" r="8" fill={PALETTE.coral} stroke={ink} strokeWidth="3.8" />
+        <g transform={`translate(80, ${-114 + floatY}) rotate(8)`}>
+          <line x1="0" y1="-24" x2="0" y2="4" stroke={ink} strokeWidth="8" strokeLinecap="round" />
+          <line x1="0" y1="-24" x2="0" y2="4" stroke={PALETTE.coral} strokeWidth="4.2" strokeLinecap="round" />
+          <circle cx="0" cy="13" r="4.4" fill={PALETTE.coral} stroke={ink} strokeWidth="2.2" />
         </g>
       );
     }
     if (mood === "worried" || mood === "skeptical" || mood === "exhausted") {
       return (
-        <g transform={`translate(546, ${204 + floatY * 0.7})`} filter="url(#scribble-soft)">
-          <path
-            d="M 0 -22 C 14 -2 18 14 0 22 C -18 14 -14 -2 0 -22 Z"
-            fill="#88C8DC"
-            stroke={ink}
-            strokeWidth="4.2"
-          />
-          <circle cx="-4" cy="4" r="3.2" fill="#FFF" opacity={0.85} />
+        <g transform={`translate(66, ${-82 + floatY * 0.7})`}>
+          <path d="M 0 -11 C 8 -1 10 8 0 12 C -10 8 -8 -1 0 -11 Z" fill={chalkMode ? "none" : "#89C9DE"} stroke={ink} strokeWidth="2.6" />
+          {!chalkMode && <circle cx="-2" cy="2" r="1.8" fill="#FFF" />}
         </g>
       );
     }
     if (mood === "excited") {
       return (
-        <g transform={`translate(588, ${122 + floatY})`} stroke="#EBB434" strokeWidth="5.5" strokeLinecap="round" filter="url(#scribble-soft)">
-          <line x1="0" y1="-22" x2="0" y2="22" />
-          <line x1="-22" y1="0" x2="22" y2="0" />
-          <line x1="-13" y1="-13" x2="13" y2="13" />
-          <line x1="13" y1="-13" x2="-13" y2="13" />
+        <g transform={`translate(82, ${-114 + floatY})`} stroke={chalkMode ? "#F2CE6B" : "#EBB434"} strokeWidth="3.4" strokeLinecap="round">
+          <line x1="0" y1="-12" x2="0" y2="12" />
+          <line x1="-12" y1="0" x2="12" y2="0" />
+          <line x1="-7" y1="-7" x2="7" y2="7" />
+          <line x1="7" y1="-7" x2="-7" y2="7" />
         </g>
       );
     }
     return null;
   };
 
-  // Core layered 1C puppet stage (740 x 890 native space)
-  const renderRigStage = () => {
-    if (chalkMode) {
-      return (
-        <div
-          style={{
-            position: "relative",
-            width: RIG_W,
-            height: RIG_H,
-            transform: `translateY(${bodyY * 0.8}px) scale(${bodyScaleX}, ${bodyScaleY})`,
-            transformOrigin: "375px 815px",
-            filter: "url(#scribble-soft)",
-          }}
-        >
-          <Img
-            src={staticFile("art/mascot/bull_1c/chalk_full.png")}
-            style={{ position: "absolute", inset: 0, width: RIG_W, height: RIG_H }}
+  // Complete Razor-Sharp Hand-Inked Scribbly 1C Character (viewBox centered around origin!)
+  const bullSvg = (
+    <g>
+      {/* Crisp scribbled horizontal graphite ground shadow (stays planted!) */}
+      {!closeup && (
+        <g opacity={chalkMode ? 0.35 : 0.72} transform={`scale(${1 - mouthClamp * 0.03}, 1)`}>
+          <path
+            d="M -68 148 Q -18 145 64 147 M -56 152 Q 8 150 74 151 M -78 155 Q -2 156 58 154 M -36 159 Q 12 158 48 158"
+            fill="none"
+            stroke={chalkMode ? "#AEB8C4" : "#6D675F"}
+            strokeWidth="2.6"
+            strokeLinecap="round"
           />
-        </div>
-      );
-    }
+        </g>
+      )}
 
-    return (
-      <div
-        style={{
-          position: "relative",
-          width: RIG_W,
-          height: RIG_H,
-        }}
+      {/* Breathing + 6fps crisp vector boil character root */}
+      <g
+        transform={`translate(${boil.dx}, ${bodyY + boil.dy}) scale(${bodySx}, ${bodySy})`}
+        style={{ transformOrigin: "0px 145px" }}
       >
-        {/* Ground pencil shadow stays planted while character bounces above */}
-        <Img
-          src={staticFile("art/mascot/bull_1c/shadow.png")}
-          style={{
-            position: "absolute",
-            inset: 0,
-            width: RIG_W,
-            height: RIG_H,
-            transform: `scaleX(${1 - mouthClamp * 0.04})`,
-            transformOrigin: "375px 840px",
-            opacity: 0.9,
-          }}
-        />
+        {/* 1. EXPRESSIVE THIN INK TAIL (hidden in closeup) */}
+        {!closeup && (
+          <g transform={`translate(-62, 86) rotate(${tailRot})`}>
+            <path
+              d="M 0 0 C -26 10 -46 -4 -48 -30 C -49 -37 -47 -44 -44 -48"
+              fill="none"
+              stroke={ink}
+              strokeWidth="3.2"
+              strokeLinecap="round"
+            />
+            <path
+              d="M -2 2 C -25 12 -44 -2 -47 -28"
+              fill="none"
+              stroke={inkSoft}
+              strokeWidth="1.4"
+              strokeLinecap="round"
+            />
+            {/* Messy scribbled tail tuft */}
+            <path
+              d="M -45 -44 C -58 -48 -60 -62 -52 -72 C -46 -64 -38 -56 -42 -44 Z"
+              fill={chalkMode ? "none" : "#3E3B37"}
+              stroke={ink}
+              strokeWidth="2.8"
+              strokeLinejoin="round"
+            />
+            <path d="M -52 -66 L -46 -50 M -55 -58 L -44 -48" stroke={ink} strokeWidth="1.8" strokeLinecap="round" />
+          </g>
+        )}
 
-        {/* Animated character body group */}
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            width: RIG_W,
-            height: RIG_H,
-            transform: `translateY(${bodyY}px) scale(${bodyScaleX}, ${bodyScaleY})`,
-            transformOrigin: "375px 825px",
-            filter: "url(#scribble-soft)",
-          }}
-        >
-          {/* 1. Wagging tail behind hip (hidden in closeup bust crop) */}
-          {!closeup && (
-            <Img
-              src={staticFile("art/mascot/bull_1c/tail.png")}
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: RIG_W,
-                height: RIG_H,
-                transform: `rotate(${tailRot}deg)`,
-                transformOrigin: "212px 694px",
-              }}
+        {/* 2. RIGHT WAVING / POINTING SPOTTED ARM (viewer's right — behind vest seam) */}
+        <g transform={`translate(56, 26) rotate(${rightArmRot})`}>
+          {/* Arm white fill + subtle off-register */}
+          <path
+            d="M -10 -12 C 18 -8 38 -20 52 -46 C 58 -52 70 -46 66 -34 C 54 -4 34 18 -6 24 Z"
+            fill={furFill}
+            stroke={ink}
+            strokeWidth="3.6"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M 2 21 C 32 16 52 -3 64 -31"
+            fill="none"
+            stroke={inkSoft}
+            strokeWidth="1.5"
+            strokeLinecap="round"
+          />
+          {/* Cute cow spots on arm */}
+          {!chalkMode && (
+            <g fill="#4A4743" opacity={0.88}>
+              <path d="M 10 -6 C 18 -8 24 -2 20 5 C 14 9 7 4 10 -6 Z" />
+              <path d="M 32 -2 C 40 -7 48 -1 44 7 C 37 11 29 5 32 -2 Z" />
+            </g>
+          )}
+          {/* Cloven dark hoof tip */}
+          <path
+            d="M 46 -36 C 52 -49 60 -55 63 -44 C 66 -53 73 -48 70 -36 L 65 -26 C 58 -24 51 -27 46 -36 Z"
+            fill={chalkMode ? "none" : "#383531"}
+            stroke={ink}
+            strokeWidth="3.4"
+            strokeLinejoin="round"
+          />
+          {/* Hoof crayon hatching */}
+          <path d="M 52 -35 L 62 -41 M 54 -30 L 66 -36" stroke={chalkMode ? ink : "#222"} strokeWidth="1.8" strokeLinecap="round" />
+        </g>
+
+        {/* 3. STUBBY LEGS & DARK CLOVEN HOOVES (hidden in closeup) */}
+        {!closeup && (
+          <g>
+            {/* Lower white cow belly */}
+            <path
+              d="M -58 84 C -46 112 -32 126 0 126 C 32 126 48 112 58 84 Z"
+              fill={furFill}
+              stroke={ink}
+              strokeWidth="3.6"
+              strokeLinejoin="round"
+            />
+            {/* Hip cow spot */}
+            {!chalkMode && (
+              <path d="M -52 90 C -40 88 -32 98 -38 106 C -48 106 -54 98 -52 90 Z" fill="#4C4844" opacity={0.85} />
+            )}
+            {/* Left leg & hoof */}
+            <path
+              d="M -42 108 L -34 144 C -28 148 -12 148 -8 142 L -4 118"
+              fill={furFill}
+              stroke={ink}
+              strokeWidth="3.6"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M -35 132 C -24 130 -13 131 -7 134 L -9 144 C -15 147 -21 142 -22 145 C -27 148 -33 145 -35 132 Z"
+              fill={chalkMode ? "none" : "#35322E"}
+              stroke={ink}
+              strokeWidth="3.2"
+              strokeLinejoin="round"
+            />
+            {/* Right leg & hoof */}
+            <path
+              d="M 10 118 L 14 143 C 20 148 34 148 40 142 L 46 108"
+              fill={furFill}
+              stroke={ink}
+              strokeWidth="3.6"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M 13 133 C 22 130 33 130 41 132 L 38 144 C 33 147 28 142 26 146 C 20 148 15 145 13 133 Z"
+              fill={chalkMode ? "none" : "#35322E"}
+              stroke={ink}
+              strokeWidth="3.2"
+              strokeLinejoin="round"
+            />
+          </g>
+        )}
+
+        {/* 4. SCHOLARLY TEAL WAX-PENCIL HATCHED SWEATER VEST (EXACT 1C TEXTURE!) */}
+        <g>
+          {/* Off-register soft teal zine color wash slightly spilling past bottom-right ink contour! */}
+          {!chalkMode && (
+            <path
+              d="M -52 10 C -66 36 -70 76 -58 94 C -36 102 38 102 64 92 C 74 72 68 34 54 10 C 36 4 22 14 2 22 C -18 14 -34 4 -52 10 Z"
+              fill={vestBase}
+              opacity={0.86}
+              transform="translate(2.5, 2.5)"
             />
           )}
 
-          {/* 2. Waving / pointing right arm behind vest seam */}
-          <Img
-            src={staticFile("art/mascot/bull_1c/arm_right.png")}
-            style={{
-              position: "absolute",
-              inset: 0,
-              width: RIG_W,
-              height: RIG_H,
-              transform: `rotate(${armRot}deg)`,
-              transformOrigin: "515px 495px",
-            }}
-          />
-
-          {/* 3. Torso + teal wax-pencil vest + pencil-holding left arm + legs */}
-          <Img
-            src={staticFile("art/mascot/bull_1c/body.png")}
-            style={{ position: "absolute", inset: 0, width: RIG_W, height: RIG_H }}
-          />
-
-          {/* 4. Head + animated eyes + lip-sync mouth + emotion stickers */}
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              width: RIG_W,
-              height: RIG_H,
-              transform: `translateY(${headDy}px) rotate(${headRot}deg)`,
-              transformOrigin: "378px 445px",
-            }}
-          >
-            <Img
-              src={staticFile("art/mascot/bull_1c/head_nopupils.png")}
-              style={{ position: "absolute", inset: 0, width: RIG_W, height: RIG_H }}
-            />
-            <svg
-              width={RIG_W}
-              height={RIG_H}
-              viewBox={`0 0 ${RIG_W} ${RIG_H}`}
-              style={{ position: "absolute", inset: 0, overflow: "visible", pointerEvents: "none" }}
-            >
-              {renderEyes()}
-              {renderMouth()}
-              {renderSticker()}
-            </svg>
-          </div>
-
-          {/* 5. Mustard bow tie neatly masking neck joint */}
-          <Img
-            src={staticFile("art/mascot/bull_1c/bowtie.png")}
-            style={{ position: "absolute", inset: 0, width: RIG_W, height: RIG_H }}
-          />
-
-          {/* 6. Optional hand-drawn floating prop */}
-          <svg
-            width={RIG_W}
-            height={RIG_H}
-            viewBox={`0 0 ${RIG_W} ${RIG_H}`}
-            style={{ position: "absolute", inset: 0, overflow: "visible", pointerEvents: "none" }}
-          >
-            {renderFloatingProp(prop, chalkMode, breathe * 5)}
-          </svg>
-        </div>
-      </div>
-    );
-  };
-
-  // Closeup bust mode — matching tap08 signature blush halo + dashed circle + golden rays!
-  if (closeup) {
-    const bustScale = 0.68;
-    return (
-      <div
-        style={{
-          position: "relative",
-          width: 520,
-          height: 470,
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-        }}
-      >
-        <svg
-          width={520}
-          height={470}
-          viewBox="-190 -185 380 345"
-          style={{ position: "absolute", inset: 0, overflow: "visible", pointerEvents: "none" }}
-        >
-          <circle
-            cx="0"
-            cy="-20"
-            r="138"
-            fill="#F5E1D6"
-            stroke="#C2B8A9"
+          {/* Crisp white shirt V-collar inside vest */}
+          <path
+            d="M -26 6 L 0 42 L 26 6 Z"
+            fill={furFill}
+            stroke={ink}
             strokeWidth="3.2"
-            strokeDasharray="11 10"
+            strokeLinejoin="round"
           />
-          <g stroke="#EBB12E" strokeWidth="5.2" strokeLinecap="round">
-            {[-125, -90, -52, -16, 18, 55, 130, 165, 200].map((deg) => {
-              const rad = (deg * Math.PI) / 180;
-              return (
-                <line
-                  key={deg}
-                  x1={Math.cos(rad) * 146}
-                  y1={-20 + Math.sin(rad) * 146}
-                  x2={Math.cos(rad) * 172}
-                  y2={-20 + Math.sin(rad) * 172}
-                />
-              );
-            })}
+          <line x1="0" y1="22" x2="0" y2="41" stroke={ink} strokeWidth="2.4" strokeLinecap="round" />
+
+          {/* GENUINE 1C DIAGONAL WAX-PENCIL SCRIBBLE HATCHING ACROSS VEST! */}
+          <clipPath id="vest-hatch-clip">
+            <path d="M -53 9 C -68 36 -72 74 -60 92 C -38 100 36 100 62 90 C 72 70 66 34 52 9 C 38 5 26 8 22 14 L 0 43 L -22 14 C -26 8 -39 5 -53 9 Z" />
+          </clipPath>
+          <g clipPath="url(#vest-hatch-clip)">
+            {/* Organic hurried diagonal wax-crayon strokes (deliberately varied angles & spacing!) */}
+            <g stroke={vestStroke} strokeWidth="3.0" strokeLinecap="round" opacity={0.82}>
+              <path d="M -74 33 L -34 6 M -73 50 L -18 11 M -71 68 L -4 20 M -67 84 L 28 12 M -55 96 L 54 11 M -36 99 L 67 22 M -16 101 L 73 37 M 5 101 L 74 52 M 24 98 L 71 69 M 45 96 L 69 81" />
+              {/* Loose counter-scribble knit texture for authentic hurried sketchbook feel */}
+              <path d="M -62 24 L -36 46 M -54 58 L -18 82 M -20 42 L 22 78 M 20 26 L 58 64 M 34 62 L 62 84" strokeWidth="1.7" opacity={0.46} />
+            </g>
+            {/* Bright airy diagonal wax highlight gaps (exact 1C colored-pencil paper grain!) */}
+            <g stroke={vestLight} strokeWidth="2.3" strokeLinecap="round" opacity={0.65}>
+              <path d="M -69 42 L -26 9 M -69 60 L -10 17 M -63 78 L 14 19 M -45 91 L 44 17 M -25 96 L 63 29 M -5 98 L 69 45 M 17 96 L 69 61 M 37 94 L 67 75" />
+            </g>
+            {/* Ribbed knit bottom waistband */}
+            <path d="M -64 81 Q 0 88 64 80" fill="none" stroke={ink} strokeWidth="2.8" />
+            <g stroke={ink} strokeWidth="1.9" opacity={0.72}>
+              {[-52, -40, -28, -16, -4, 8, 20, 32, 44, 54].map((x) => (
+                <line key={x} x1={x} y1={83} x2={x - 1} y2={95} />
+              ))}
+            </g>
           </g>
-        </svg>
-        {/* Clipped upper bust of 1C */}
-        <div
-          style={{
-            position: "relative",
-            width: 490,
-            height: 405,
-            overflow: "hidden",
-            display: "flex",
-            justifyContent: "center",
-            alignItems: "flex-start",
-            marginTop: 10,
-          }}
-        >
-          <div
-            style={{
-              width: RIG_W,
-              height: RIG_H,
-              transform: `translateY(10px) scale(${bustScale})`,
-              transformOrigin: "top center",
-            }}
-          >
-            {renderRigStage()}
-          </div>
-        </div>
-      </div>
+
+          {/* Crisp double-sketched outer vest ink contour */}
+          <path
+            d="M -53 9 C -68 36 -72 74 -60 92 C -38 100 36 100 62 90 C 72 70 66 34 52 9 C 38 5 26 8 22 14 L 0 43 L -22 14 C -26 8 -39 5 -53 9 Z"
+            fill="none"
+            stroke={ink}
+            strokeWidth="3.8"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M -56 14 C -70 39 -73 74 -61 93 C -36 102 36 101 63 91"
+            fill="none"
+            stroke={inkSoft}
+            strokeWidth="1.6"
+            strokeLinecap="round"
+          />
+        </g>
+
+        {/* 5. LEFT SPOTTED ARM HOLDING SIGNATURE 1C WOODEN PENCIL (viewer's left!) */}
+        <g transform={`translate(-54, 24) rotate(${leftArmRot})`}>
+          {/* Curved spotted cow arm */}
+          <path
+            d="M 4 -10 C -18 2 -28 24 -22 44 C -16 58 2 64 20 62 C 26 56 26 42 18 38 C 4 38 -2 28 4 14 Z"
+            fill={furFill}
+            stroke={ink}
+            strokeWidth="3.6"
+            strokeLinejoin="round"
+          />
+          {!chalkMode && (
+            <g fill="#4A4743" opacity={0.86}>
+              <ellipse cx="-14" cy="18" rx="6.5" ry="9" transform="rotate(14 -14 18)" />
+              <circle cx="-13" cy="40" r="5" />
+            </g>
+          )}
+          {/* Tiny wooden professor pencil tucked in hoof! */}
+          <g transform="translate(22, 46) rotate(18)">
+            <rect x="-4.5" y="-22" width="9" height="36" rx="1.5" fill={chalkMode ? "none" : "#EAB844"} stroke={ink} strokeWidth="2.6" />
+            {/* Wood tip + graphite */}
+            <polygon points="-4.5,-22 4.5,-22 0,-34" fill={chalkMode ? "none" : "#F3D9B1"} stroke={ink} strokeWidth="2.4" strokeLinejoin="round" />
+            <polygon points="-2,-29 2,-29 0,-34" fill={ink} />
+            {/* Pink eraser */}
+            <rect x="-4.5" y="14" width="9" height="7" rx="1.5" fill={chalkMode ? "none" : "#E78C86"} stroke={ink} strokeWidth="2.4" />
+          </g>
+          {/* Dark hoof gripping the pencil */}
+          <path
+            d="M 14 38 C 24 36 30 44 28 54 C 24 62 14 63 10 56 C 10 48 12 42 14 38 Z"
+            fill={chalkMode ? "none" : "#35322E"}
+            stroke={ink}
+            strokeWidth="3.2"
+            strokeLinejoin="round"
+          />
+        </g>
+
+        {/* 6. EXPRESSIVE HEAD GROUP (pivots cleanly at neck joint 0, 8!) */}
+        <g transform={`translate(0, ${headY}) rotate(${headRot})`} style={{ transformOrigin: "0px 8px" }}>
+          {/* Curved Mustard-Yellow Horns (slightly asymmetrical sketchbook charm!) */}
+          <g>
+            {/* Left horn */}
+            <path
+              d="M -46 -98 C -64 -116 -62 -140 -50 -150 C -45 -136 -43 -120 -30 -108 Z"
+              fill={hornFill}
+              stroke={ink}
+              strokeWidth="3.6"
+              strokeLinejoin="round"
+            />
+            <path d="M -52 -132 L -42 -124 M -54 -120 L -40 -113" stroke={chalkMode ? ink : "#B57B1A"} strokeWidth="2.1" strokeLinecap="round" />
+            {/* Right horn (slightly taller & perkier) */}
+            <path
+              d="M 32 -108 C 46 -122 48 -140 52 -153 C 66 -140 66 -115 48 -98 Z"
+              fill={hornFill}
+              stroke={ink}
+              strokeWidth="3.6"
+              strokeLinejoin="round"
+            />
+            <path d="M 44 -125 L 55 -132 M 41 -113 L 55 -121" stroke={chalkMode ? ink : "#B57B1A"} strokeWidth="2.1" strokeLinecap="round" />
+          </g>
+
+          {/* Asymmetric Ears */}
+          {/* Left floppy dark cow ear with charcoal crayon hatching */}
+          <g transform="rotate(-8 -62 -76)">
+            <path
+              d="M -60 -82 C -84 -78 -106 -68 -105 -56 C -103 -46 -80 -48 -62 -62 Z"
+              fill={chalkMode ? "none" : "#43403C"}
+              stroke={ink}
+              strokeWidth="3.6"
+              strokeLinejoin="round"
+            />
+            <path d="M -96 -60 L -72 -68 M -94 -54 L -68 -62" stroke={ink} strokeWidth="2.1" strokeLinecap="round" opacity={0.75} />
+          </g>
+          {/* Right white & rosy inner ear */}
+          <g transform="rotate(6 62 -76)">
+            <path
+              d="M 62 -82 C 86 -82 104 -74 102 -62 C 100 -52 80 -52 64 -66 Z"
+              fill={furFill}
+              stroke={ink}
+              strokeWidth="3.6"
+              strokeLinejoin="round"
+            />
+            {!chalkMode && (
+              <path d="M 70 -73 C 84 -74 94 -69 92 -63 C 88 -59 76 -61 70 -67 Z" fill="#F0B1A8" />
+            )}
+          </g>
+
+          {/* Main Head Shape — organically slightly wider & hand-sketched (NOT a sterile circle!) */}
+          <path
+            d="M 0 -116 C -44 -116 -70 -88 -69 -46 C -68 -8 -40 14 0 14 C 42 14 69 -8 68 -48 C 67 -88 43 -116 0 -116 Z"
+            fill={furFill}
+            stroke={ink}
+            strokeWidth="4.0"
+            strokeLinejoin="round"
+          />
+          {/* Secondary sketchy pencil double-line on jaw & cheek */}
+          <path
+            d="M -67 -34 C -64 1 -36 17 2 16 C 42 15 68 -4 69 -40"
+            fill="none"
+            stroke={inkSoft}
+            strokeWidth="1.6"
+            strokeLinecap="round"
+          />
+
+          {/* Left cheek cow spots */}
+          {!chalkMode && (
+            <g fill="#45423E" opacity={0.9}>
+              <path d="M -67 -54 C -56 -52 -52 -36 -58 -24 C -66 -26 -69 -40 -67 -54 Z" />
+              <circle cx="-54" cy="-12" r="4.5" />
+            </g>
+          )}
+
+          {/* Right-Eye Dark Charcoal-Hatched Cow Patch (EXACT 1C character!) */}
+          <g>
+            <path
+              d="M 10 -94 C 24 -105 49 -98 55 -77 C 60 -56 46 -42 26 -44 C 10 -46 3 -64 6 -82 C 7 -88 8 -92 10 -94 Z"
+              fill={patchFill}
+              stroke={ink}
+              strokeWidth="2.6"
+            />
+            {/* Rough diagonal charcoal pencil strokes inside eye patch */}
+            <g stroke={ink} strokeWidth="1.9" strokeLinecap="round" opacity={0.58}>
+              <path d="M 14 -88 L 36 -96 M 10 -77 L 48 -90 M 10 -66 L 52 -80 M 14 -55 L 52 -68 M 24 -47 L 48 -56" />
+            </g>
+          </g>
+
+          {/* Messy Scribbled Curly Dark Hair Tuft on Top (1C signature!) */}
+          <g>
+            <path
+              d="M -24 -108 C -30 -122 -14 -130 -6 -120 C -2 -136 18 -134 18 -118 C 30 -124 34 -106 20 -100 C 12 -94 -8 -94 -18 -100 C -24 -102 -26 -105 -24 -108 Z"
+              fill={chalkMode ? "none" : "#34312E"}
+              stroke={ink}
+              strokeWidth="3.2"
+              strokeLinejoin="round"
+            />
+            {/* Loose hand-drawn curly spiral scribbles inside hair tuft */}
+            <path
+              d="M -14 -111 C -18 -119 -6 -121 -8 -111 C -10 -105 2 -106 3 -116 C 4 -125 14 -124 12 -113 C 10 -104 20 -105 21 -112"
+              fill="none"
+              stroke={chalkMode ? ink : "#151412"}
+              strokeWidth="2.2"
+              strokeLinecap="round"
+            />
+          </g>
+
+          {/* Rosy Wax-Crayon Cheek Blushes */}
+          {!chalkMode && (
+            <g opacity={0.72}>
+              <ellipse cx="-44" cy="-35" rx="10" ry="5" fill="#F0A59D" transform="rotate(-6 -44 -35)" />
+              <path d="M -51 -34 L -44 -38 M -46 -32 L -38 -37" stroke="#DF8177" strokeWidth="1.7" strokeLinecap="round" />
+              <ellipse cx="47" cy="-37" rx="9.5" ry="4.8" fill="#F0A59D" transform="rotate(5 47 -37)" />
+              <path d="M 41 -36 L 48 -40 M 46 -34 L 53 -39" stroke="#DF8177" strokeWidth="1.7" strokeLinecap="round" />
+            </g>
+          )}
+
+          {/* Expressive Eyes & Eyebrows */}
+          {renderEyesAndBrows()}
+
+          {/* Slightly Quirky Hand-Sketched Wire-Rimmed Round Glasses */}
+          <g fill="none" stroke={ink} strokeLinecap="round">
+            {/* Left lens (slightly hand-wobbled) */}
+            <path
+              d="M -26 -84 C -13 -84 -5 -75 -5 -63 C -5 -51 -14 -43 -26 -43 C -38 -43 -46 -52 -46 -64 C -46 -76 -38 -84 -26 -84 Z"
+              strokeWidth="3.2"
+            />
+            <path
+              d="M -25 -85 C -12 -85 -4 -76 -4 -63 C -4 -50 -14 -42 -26 -42"
+              strokeWidth="1.3"
+              opacity={0.45}
+            />
+            {/* Right lens */}
+            <path
+              d="M 27 -86 C 39 -86 47 -77 47 -65 C 47 -53 39 -45 27 -45 C 15 -45 7 -54 7 -66 C 7 -78 15 -86 27 -86 Z"
+              strokeWidth="3.2"
+            />
+            {/* Bridge + temples */}
+            <path d="M -5 -65 Q 1 -71 7 -66" strokeWidth="3.0" />
+            <path d="M -46 -65 L -65 -70 M 47 -67 L 64 -75" strokeWidth="2.8" />
+          </g>
+
+          {/* Broad Cute Pink Wax-Pencil Hatched Snout! */}
+          <g>
+            {/* Off-register soft pink wash */}
+            {!chalkMode && (
+              <path
+                d="M 1 -43 C -26 -43 -41 -31 -40 -14 C -39 3 -22 10 1 10 C 24 10 41 2 41 -15 C 41 -32 27 -43 1 -43 Z"
+                fill={snoutFill}
+                transform="translate(1.8, 1.5)"
+              />
+            )}
+            {/* Diagonal pink wax-pencil hatching across snout */}
+            <clipPath id="snout-hatch-clip">
+              <path d="M 0 -44 C -27 -44 -42 -32 -41 -15 C -40 2 -23 9 0 9 C 23 9 40 1 40 -16 C 40 -33 26 -44 0 -44 Z" />
+            </clipPath>
+            <g clipPath="url(#snout-hatch-clip)" stroke={snoutHatch} strokeWidth="2.2" strokeLinecap="round" opacity={0.55}>
+              <path d="M -44 -24 L -18 -44 M -42 -10 L -2 -42 M -36 4 L 14 -40 M -22 10 L 30 -36 M -4 10 L 40 -26 M 14 9 L 42 -14" />
+            </g>
+            {/* Crisp double-sketched snout ink border */}
+            <path
+              d="M 0 -44 C -27 -44 -42 -32 -41 -15 C -40 2 -23 9 0 9 C 23 9 40 1 40 -16 C 40 -33 26 -44 0 -44 Z"
+              fill="none"
+              stroke={ink}
+              strokeWidth="3.5"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M -38 -12 C -36 4 -18 11 2 10 C 24 9 39 1 41 -14"
+              fill="none"
+              stroke={inkSoft}
+              strokeWidth="1.4"
+              strokeLinecap="round"
+            />
+            {/* Cute slanted ink nostrils */}
+            <ellipse cx="-14" cy="-27" rx="4.2" ry="3.1" fill={ink} transform="rotate(-18 -14 -27)" />
+            <ellipse cx="15" cy="-28" rx="4.2" ry="3.1" fill={ink} transform="rotate(18 15 -28)" />
+            {/* 30fps Lip-Sync Mouth */}
+            {renderMouth()}
+          </g>
+
+          {/* Floating hand-inked emotion sticker */}
+          {renderSticker()}
+        </g>
+
+        {/* 7. MUSTARD BOW TIE cleanly masking neck seam! */}
+        <g transform="translate(0, 15) rotate(-2)">
+          <path
+            d="M -4 -2 L -24 -12 C -28 -5 -28 6 -23 13 L -4 4 Z"
+            fill={bowtieFill}
+            stroke={ink}
+            strokeWidth="3.2"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M 4 -2 L 24 -12 C 28 -5 28 6 23 13 L 4 4 Z"
+            fill={bowtieFill}
+            stroke={ink}
+            strokeWidth="3.2"
+            strokeLinejoin="round"
+          />
+          <path d="M -18 -4 L -9 0 M 18 -4 L 9 0" stroke={ink} strokeWidth="2.0" strokeLinecap="round" />
+          <rect x="-6.5" y="-6" width="13" height="13" rx="4" fill={bowtieFill} stroke={ink} strokeWidth="3.2" />
+        </g>
+
+        {/* 8. Optional crisp hand-drawn floating prop */}
+        {renderProp(prop, chalkMode, ink)}
+      </g>
+    </g>
+  );
+
+  // Closeup bust mode — signature blush halo + dashed circle + golden sunburst rays!
+  if (closeup) {
+    return (
+      <svg width={520} height={470} viewBox="-195 -185 390 345" style={{ overflow: "visible" }}>
+        <circle
+          cx="0"
+          cy="-28"
+          r="138"
+          fill="#F5E1D6"
+          stroke="#C2B8A9"
+          strokeWidth="3.2"
+          strokeDasharray="11 10"
+        />
+        <g stroke="#EBB12E" strokeWidth="5.4" strokeLinecap="round">
+          {[-125, -90, -52, -16, 18, 55, 130, 165, 200].map((deg) => {
+            const rad = (deg * Math.PI) / 180;
+            return (
+              <line
+                key={deg}
+                x1={Math.cos(rad) * 146}
+                y1={-28 + Math.sin(rad) * 146}
+                x2={Math.cos(rad) * 172}
+                y2={-28 + Math.sin(rad) * 172}
+              />
+            );
+          })}
+        </g>
+        <clipPath id="closeup-bust-clip">
+          <rect x="-190" y="-185" width="380" height="275" />
+        </clipPath>
+        <g clipPath="url(#closeup-bust-clip)" transform="scale(1.16) translate(0, 16)">
+          {bullSvg}
+        </g>
+      </svg>
     );
   }
 
@@ -653,21 +906,11 @@ export const BullHost: React.FC<BullHostProps> = ({
           boxShadow: "4px 5px 0 rgba(35,33,31,0.18)",
           overflow: "hidden",
           display: "flex",
-          alignItems: "flex-start",
+          alignItems: "center",
           justifyContent: "center",
           position: "relative",
         }}
       >
-        <div
-          style={{
-            width: RIG_W,
-            height: RIG_H,
-            transform: "translateY(8px) scale(0.305)",
-            transformOrigin: "top center",
-          }}
-        >
-          {renderRigStage()}
-        </div>
         <div
           style={{
             position: "absolute",
@@ -677,37 +920,22 @@ export const BullHost: React.FC<BullHostProps> = ({
             pointerEvents: "none",
           }}
         />
+        <svg width={182} height={182} viewBox="-126 -152 252 240">
+          {bullSvg}
+        </svg>
       </div>
     );
   }
 
-  // Standard full-body standing 1C mascot (compact exact footprint so hooves never clip!)
-  const outW = Math.round(318 * scale);
-  const outH = Math.round(382 * scale);
-  const rigScale = outW / RIG_W;
-
+  // Standard Full-Body Standing Model (100% crisp SVG at any zoom!)
   return (
-    <div
-      style={{
-        position: "relative",
-        width: outW,
-        height: outH,
-        display: "flex",
-        justifyContent: "center",
-        alignItems: "flex-start",
-        overflow: "visible",
-      }}
+    <svg
+      width={Math.round(335 * scale)}
+      height={Math.round(355 * scale)}
+      viewBox="-155 -168 310 340"
+      style={{ overflow: "visible" }}
     >
-      <div
-        style={{
-          width: RIG_W,
-          height: RIG_H,
-          transform: `scale(${rigScale})`,
-          transformOrigin: "top center",
-        }}
-      >
-        {renderRigStage()}
-      </div>
-    </div>
+      {bullSvg}
+    </svg>
   );
 };

@@ -1,7 +1,7 @@
 {
   "id": "rp-echo-chamber",
   "topic_slug": "rp-echo-chamber",
-  "title": "Buồng vang thuật toán & Tự cô lập thông tin (Echo Chambers on Social Media)",
+  "title": "Buồng vang thuật toán, Tự chọn lọc & Hiệu ứng Sự thật Ảo (Echo Chambers on Social Media)",
   "lane": "modern_soc_psych",
   "linked_episodes": ["BHTL-S04", "MB-L03", "MB-S05"],
   "rights_verified": true,
@@ -15,17 +15,37 @@
         "News consumption segregation is significantly higher on Facebook than on Reddit.",
         "Platform architecture (algorithmic newsfeeds vs topic-moderated forums) strongly shapes echo chamber formation."
       ],
-      "limitations_and_replications": "Data mostly reflects US/English-language controversial topics from 2010–2018; echo chamber strength varies across platform designs and non-political topics."
+      "limitations_and_replications": "Data reflects English-language polarized topics from 2010–2018; echo chamber intensity varies across platform design and non-political domains."
     },
     {
       "citation": "Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. Science, 348(6239), 1130–1132.",
       "evidence_level": 1,
       "sample": "10.1 million U.S. Facebook users sharing or interacting with hard news.",
       "key_findings": [
-        "Algorithmic News Feed ranking reduced exposure to ideologically cross-cutting content by ~15% compared to a chronological feed.",
-        "Individual user click choices played a much larger role, reducing click-through to cross-cutting news by roughly 70% compared to ideologically aligned news."
+        "Potential cross-cutting news shared by friends was roughly 24% (conservatives) to 35% (liberals).",
+        "Algorithmic News Feed ranking reduced cross-cutting exposure by ~15% compared to a chronological feed.",
+        "Individual user click choices reduced click-through to cross-cutting content by roughly 70% compared to ideologically aligned news."
       ],
-      "limitations_and_replications": "Conducted on Facebook's 2014–2015 News Feed ranking prior to short-form recommendation algorithms (TikTok/Reels); subsequent research confirms both algorithmic curation and human confirmation bias reinforce each other."
+      "limitations_and_replications": "Measured Facebook's 2014–2015 News Feed prior to TikTok/Reels short-form recommendation algorithms; later work confirms algorithmic ranking and human self-selection amplify each other."
+    },
+    {
+      "citation": "Pennycook, G., Cannon, T. D., & Rand, D. G. (2018). Prior exposure increases perceived accuracy of fake news. Journal of Experimental Psychology: General, 147(12), 1865–1880.",
+      "evidence_level": 1,
+      "sample": "Multiple randomized U.S. experiments testing repeated exposure to fabricated social media headlines.",
+      "key_findings": [
+        "Even a single prior exposure significantly increases perceived accuracy of fake news headlines both immediately and one week later (Illusory Truth Effect).",
+        "The repetition effect persists even when headlines carry explicit 'disputed' fact-checker warning labels and across political lines."
+      ],
+      "limitations_and_replications": "Does not operate on absurdly implausible claims, but requires only minimal plausibility for processing fluency to feel like truth."
+    },
+    {
+      "citation": "Festinger, L. (1957). A Theory of Cognitive Dissonance. Stanford University Press.",
+      "evidence_level": 1,
+      "sample": "Foundational social psychology framework explaining avoidance of belief-disconfirming information.",
+      "key_findings": [
+        "Encountering information that contradicts existing beliefs creates psychological discomfort (cognitive dissonance), motivating selective exposure to affirming viewpoints."
+      ],
+      "limitations_and_replications": "Replicated extensively across decades of selective-exposure and confirmation-bias research."
     }
   ],
   "media_kit": []

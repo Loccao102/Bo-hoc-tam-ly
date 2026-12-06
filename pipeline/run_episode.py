@@ -152,13 +152,13 @@ def main() -> None:
             "--muted", "--codec", "h264", "--crf", "18",
         ], cwd=STUDIO)
 
-        # Direct FFmpeg audio slice + re-normalize Short audio to -14.0 LUFS for TikTok/Shorts punch
+        # Mux already two-pass linear normalized (-14.5 LUFS) Audio 01 + gentle music directly — ZERO double-loudnorm pumping!
         for wav_src, out_mp4 in ((mix_wav, out_mix), (nomusic_wav, out_nm)):
             run([
                 ffmpeg, "-y", "-loglevel", "error",
                 "-i", pic, "-ss", f"{start_s:.4f}", "-i", wav_src, "-t", f"{dur_s:.4f}",
                 "-map", "0:v:0", "-map", "1:a:0",
-                "-c:v", "copy", "-af", "loudnorm=I=-14.0:TP=-1.5:LRA=6",
+                "-c:v", "copy",
                 "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
                 out_mp4,
             ])
@@ -187,7 +187,7 @@ def main() -> None:
     for sm in shorts_manifest:
         sp = exports / sm["fileMix"]
         if sp.is_file():
-            qa_outputs.append(run_qa(sp, tl_path, target_lufs=-14.0, is_short=True))
+            qa_outputs.append(run_qa(sp, tl_path, target_lufs=float(episode.get("targetLufs", -14.5)), is_short=True))
 
     qa_summary = {
         "slug": slug,

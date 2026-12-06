@@ -108,21 +108,17 @@ export const PaperBackground: React.FC<{
               "radial-gradient(circle at 50% 44%, rgba(255,255,255,0.05) 0%, rgba(0,0,0,0.22) 78%)",
           }}
         />
-        {/* Hand-drawn chalk border */}
+        {/* Hand-drawn chalk border (pure crisp path — 5x faster than full-screen SVG feTurbulence!) */}
         <svg
           width="1080"
           height="1920"
           style={{ position: "absolute", inset: 0, pointerEvents: "none" }}
         >
-          <rect
-            x="18"
-            y="18"
-            width="1044"
-            height="1884"
+          <path
+            d="M 18 20 Q 540 16 1062 19 Q 1064 960 1061 1901 Q 540 1904 19 1901 Q 16 960 18 20 Z"
             fill="none"
-            stroke="rgba(220,224,232,0.5)"
-            strokeWidth="2.4"
-            filter="url(#scribble-soft)"
+            stroke="rgba(220,224,232,0.52)"
+            strokeWidth="2.6"
           />
         </svg>
       </div>
@@ -178,16 +174,19 @@ export const PaperBackground: React.FC<{
           <circle cx="80" cy="1405" r="8" strokeDasharray="3 3" />
         </g>
 
-        {/* Outer editorial ink frame */}
-        <rect
-          x="18"
-          y="18"
-          width="1044"
-          height="1884"
+        {/* Outer editorial ink frame (crisp hand-wobbled path — zero 2MP feTurbulence lag!) */}
+        <path
+          d="M 18 19 Q 540 16 1062 19 Q 1064 960 1061 1901 Q 540 1904 19 1901 Q 16 960 18 19 Z"
           fill="none"
           stroke={PALETTE.ink}
-          strokeWidth="2.6"
-          filter="url(#scribble-soft)"
+          strokeWidth="2.8"
+        />
+        <path
+          d="M 22 22 Q 540 20 1058 22"
+          fill="none"
+          stroke={PALETTE.ink}
+          strokeWidth="1.0"
+          opacity={0.35}
         />
       </svg>
     </div>

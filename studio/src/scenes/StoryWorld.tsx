@@ -19,6 +19,107 @@ export const StoryWorld: React.FC<{
   const world = props.world || "choice_overload_scroll";
 
   const renderWorldSvg = () => {
+    // 00. Modern Digital Psych Hook: Same Coffee Table, Two Completely Different Algorithmic Universes!
+    if (world === "coffee_two_universes") {
+      const steam = Math.sin(frame * 0.2) * 3;
+      const popL = interpolate(frame, [4, 18], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+      const popR = interpolate(frame, [14, 28], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+      return (
+        <svg width="880" height="392" viewBox="0 0 880 392">
+          {/* Left Universe (Coral / Anti-A) */}
+          <g transform="translate(18, 14)">
+            <rect x="0" y="0" width="406" height="288" rx="10" fill="#FDF2EE" stroke={PALETTE.ink} strokeWidth="3.6" />
+            {/* Diagonal coral crayon hatching accents in corner */}
+            <path d="M 10 26 L 34 6 M 10 44 L 52 6 M 10 62 L 68 6" stroke="#E8A297" strokeWidth="2.4" strokeLinecap="round" opacity={0.65} />
+            <text x="203" y="34" textAnchor="middle" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="19" fontWeight="800">
+              BẢNG TIN CỦA BẠN
+            </text>
+            {/* Stick figure 1 */}
+            <g transform="translate(92, 168)">
+              <circle cx="0" cy="-42" r="23" fill="#FCFBF7" stroke={PALETTE.ink} strokeWidth="3.6" />
+              <path d="M -9 -46 L -3 -43 M 9 -46 L 3 -43" stroke={PALETTE.ink} strokeWidth="2.8" strokeLinecap="round" />
+              <circle cx="-6" cy="-38" r="2.8" fill={PALETTE.ink} />
+              <circle cx="6" cy="-38" r="2.8" fill={PALETTE.ink} />
+              <path d="M -8 -28 Q 0 -33 8 -28" fill="none" stroke={PALETTE.ink} strokeWidth="2.8" strokeLinecap="round" />
+              <path d="M 0 -19 L -2 40 M -2 4 L 34 10 L 48 -4 M -2 40 L -18 82 M -2 40 L 18 82" fill="none" stroke={PALETTE.ink} strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" />
+              <rect x="44" y="-32" width="30" height="52" rx="5" fill="#FBE0DA" stroke={PALETTE.ink} strokeWidth="3" />
+              <text x="59" y="-1" textAnchor="middle" fill={PALETTE.sketchRed} fontSize="18" fontWeight="800">!</text>
+            </g>
+            {/* Angry echo cards */}
+            <g transform={`translate(182, 58) scale(${0.86 + 0.14 * popL})`} opacity={popL}>
+              <rect width="206" height="58" rx="8" fill="#FCE0D9" stroke={PALETTE.ink} strokeWidth="2.8" />
+              <text x="14" y="25" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="16" fontWeight="800">“90% chửi nhân vật A!”</text>
+              <text x="14" y="46" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="13" fontWeight="700">12,4K phẫn nộ · Top bình luận</text>
+            </g>
+            <g transform={`translate(182, 130) scale(${0.86 + 0.14 * popL})`} opacity={popL}>
+              <rect width="206" height="58" rx="8" fill="#FCE0D9" stroke={PALETTE.ink} strokeWidth="2.8" />
+              <text x="14" y="25" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="16" fontWeight="800">“Không thể bênh nổi!”</text>
+              <text x="14" y="46" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="13" fontWeight="700">Ai cũng nghĩ giống bạn!</text>
+            </g>
+            <rect x="182" y="206" width="206" height="36" rx="7" fill={PALETTE.sketchRed} />
+            <text x="285" y="230" textAnchor="middle" fill="#FFF" fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">
+              VŨ TRỤ A: TOÀN PHÊ PHÁN
+            </text>
+          </g>
+
+          {/* Center Coffee Table Divider */}
+          <g transform="translate(440, 154)">
+            <circle cx="0" cy="0" r="30" fill="#FCF8EE" stroke={PALETTE.ink} strokeWidth="3.4" />
+            {/* Tiny steaming coffee cup */}
+            <rect x="-11" y="-5" width="20" height="18" rx="3" fill="#E9B236" stroke={PALETTE.ink} strokeWidth="2.6" />
+            <path d="M 9 -2 Q 16 -2 16 4 Q 16 10 9 10" fill="none" stroke={PALETTE.ink} strokeWidth="2.4" />
+            <path d={`M -5 -12 Q ${-2 + steam * 0.5} -18 -5 -22 M 3 -12 Q ${6 - steam * 0.5} -18 3 -22`} fill="none" stroke={PALETTE.inkSoft} strokeWidth="2.2" strokeLinecap="round" />
+            <text x="0" y="50" textAnchor="middle" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="14" fontWeight="800">
+              NGỒI CẠNH
+            </text>
+            <text x="0" y="68" textAnchor="middle" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="14" fontWeight="800">
+              NHAU!
+            </text>
+          </g>
+
+          {/* Right Universe (Teal / Pro-A) */}
+          <g transform="translate(456, 14)">
+            <rect x="0" y="0" width="406" height="288" rx="10" fill="#EFF7F6" stroke={PALETTE.ink} strokeWidth="3.6" />
+            <path d="M 338 6 L 396 62 M 356 6 L 396 44 M 374 6 L 396 26" stroke="#96C5C8" strokeWidth="2.4" strokeLinecap="round" opacity={0.65} />
+            <text x="203" y="34" textAnchor="middle" fill={PALETTE.teal} fontFamily={FONT_FAMILY} fontSize="19" fontWeight="800">
+              BẢNG TIN ĐỨA BẠN BÊN CẠNH
+            </text>
+            {/* Stick figure 2 */}
+            <g transform="translate(314, 168)">
+              <circle cx="0" cy="-42" r="23" fill="#FCFBF7" stroke={PALETTE.ink} strokeWidth="3.6" />
+              <circle cx="-6" cy="-42" r="2.8" fill={PALETTE.ink} />
+              <circle cx="6" cy="-42" r="2.8" fill={PALETTE.ink} />
+              <path d="M -8 -31 Q 0 -24 8 -31" fill="none" stroke={PALETTE.ink} strokeWidth="2.8" strokeLinecap="round" />
+              <path d="M 0 -19 L 2 40 M 2 4 L -34 10 L -48 -4 M 2 40 L -18 82 M 2 40 L 18 82" fill="none" stroke={PALETTE.ink} strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" />
+              <rect x="-74" y="-32" width="30" height="52" rx="5" fill="#D5ECEE" stroke={PALETTE.ink} strokeWidth="3" />
+              <text x="-59" y="-1" textAnchor="middle" fill={PALETTE.teal} fontSize="18" fontWeight="800">♥</text>
+            </g>
+            {/* Supportive echo cards */}
+            <g transform={`translate(18, 58) scale(${0.86 + 0.14 * popR})`} opacity={popR}>
+              <rect width="206" height="58" rx="8" fill="#D9EFEF" stroke={PALETTE.ink} strokeWidth="2.8" />
+              <text x="14" y="25" fill={PALETTE.teal} fontFamily={FONT_FAMILY} fontSize="16" fontWeight="800">“90% bênh vực A!”</text>
+              <text x="14" y="46" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="13" fontWeight="700">15K thả tim · “A bị oan!”</text>
+            </g>
+            <g transform={`translate(18, 130) scale(${0.86 + 0.14 * popR})`} opacity={popR}>
+              <rect width="206" height="58" rx="8" fill="#D9EFEF" stroke={PALETTE.ink} strokeWidth="2.8" />
+              <text x="14" y="25" fill={PALETTE.teal} fontFamily={FONT_FAMILY} fontSize="16" fontWeight="800">“Cả mạng đều thương A”</text>
+              <text x="14" y="46" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontSize="13" fontWeight="700">Bình luận 100% cùng phe</text>
+            </g>
+            <rect x="18" y="206" width="206" height="36" rx="7" fill={PALETTE.teal} />
+            <text x="121" y="230" textAnchor="middle" fill="#FFF" fontFamily={FONT_FAMILY} fontSize="15" fontWeight="800">
+              VŨ TRỤ B: TOÀN BÊNH VỰC
+            </text>
+          </g>
+
+          {/* Bottom Taped Summary Ribbon */}
+          <rect x="44" y="320" width="792" height="52" rx="9" fill={PALETTE.mustard} stroke={PALETTE.ink} strokeWidth="3.2" />
+          <text x="440" y="353" textAnchor="middle" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="20" fontWeight="800">
+            {props.subNote || "CÙNG 1 VỤ VIỆC — NHƯNG HAI BẢNG TIN LÀ HAI THẾ GIỚI TRÁI NGƯỢC!"}
+          </text>
+        </svg>
+      );
+    }
+
     // 0A. Modern Digital Psych: Echo Chamber Feed (scrolling phone builds a paper wall of matching likes!)
     if (world === "echo_chamber_feed") {
       const wave = (frame * 2.2) % 76;
@@ -40,14 +141,13 @@ export const StoryWorld: React.FC<{
               fill="#FAF5EA"
               stroke={PALETTE.ink}
               strokeWidth="3.6"
-              filter="url(#scribble-soft)"
             />
             <text x="18" y="34" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="18" fontWeight="800">
               1. BẠN DỪNG LẠI 3 GIÂY & THẢ TIM
             </text>
 
             {/* Cute hand-drawn boiling-ink stick figure holding smartphone */}
-            <g transform="translate(96, 152)" filter="url(#scribble-boil)">
+            <g transform="translate(96, 152)">
               <circle cx="0" cy="-42" r="24" fill="#FCFBF7" stroke={PALETTE.ink} strokeWidth="3.8" />
               {/* Eyes glancing right at phone */}
               <circle cx="5" cy="-45" r="3.2" fill={PALETTE.ink} />
@@ -98,7 +198,6 @@ export const StoryWorld: React.FC<{
               fill="#FAF5EA"
               stroke={PALETTE.ink}
               strokeWidth="3.6"
-              filter="url(#scribble-soft)"
             />
             <text x="18" y="34" fill={PALETTE.sketchRed} fontFamily={FONT_FAMILY} fontSize="18" fontWeight="800">
               2. BUỒNG VANG (ECHO CHAMBER)
@@ -114,7 +213,6 @@ export const StoryWorld: React.FC<{
                 stroke={PALETTE.ink}
                 strokeWidth="5"
                 strokeDasharray="16 6"
-                filter="url(#scribble-boil)"
               />
               {/* Animated concentric echo ripples */}
               <circle cx="0" cy="0" r={18 + wave * 0.72} fill="none" stroke={PALETTE.coral} strokeWidth="3.2" opacity={Math.max(0.15, 1 - wave / 76)} />
@@ -154,7 +252,6 @@ export const StoryWorld: React.FC<{
             fill={PALETTE.mustard}
             stroke={PALETTE.ink}
             strokeWidth="3.2"
-            filter="url(#scribble-soft)"
           />
           <text x="440" y="353" textAnchor="middle" fill={PALETTE.ink} fontFamily={FONT_FAMILY} fontSize="20" fontWeight="800">
             {props.subNote || "MẠNG XÃ HỘI KHÔNG PHẢN ÁNH CẢ THẾ GIỚI — CHỈ PHẢN ÁNH BẠN!"}
@@ -190,7 +287,7 @@ export const StoryWorld: React.FC<{
           </text>
 
           {/* Left Echo Bubble (Phe A) */}
-          <circle cx="198" cy="152" r={96 + pulse * 0.4} fill="rgba(212, 82, 67, 0.14)" stroke={PALETTE.sketchRed} strokeWidth="3.4" strokeDasharray="10 7" filter="url(#scribble-boil)" />
+          <circle cx="198" cy="152" r={96 + pulse * 0.4} fill="rgba(212, 82, 67, 0.14)" stroke={PALETTE.sketchRed} strokeWidth="3.4" strokeDasharray="10 7" />
           {leftNodes.map(([x1, y1], i) =>
             leftNodes.slice(i + 1).map(([x2, y2], j) => (
               <line key={`l-${i}-${j}`} x1={x1} y1={y1} x2={x2} y2={y2} stroke={PALETTE.sketchRed} strokeWidth="2.4" opacity={0.6} />
@@ -218,7 +315,7 @@ export const StoryWorld: React.FC<{
           </g>
 
           {/* Right Echo Bubble (Phe B) */}
-          <circle cx="676" cy="152" r={96 - pulse * 0.4} fill="rgba(43, 110, 117, 0.14)" stroke={PALETTE.teal} strokeWidth="3.4" strokeDasharray="10 7" filter="url(#scribble-boil)" />
+          <circle cx="676" cy="152" r={96 - pulse * 0.4} fill="rgba(43, 110, 117, 0.14)" stroke={PALETTE.teal} strokeWidth="3.4" strokeDasharray="10 7" />
           {rightNodes.map(([x1, y1], i) =>
             rightNodes.slice(i + 1).map(([x2, y2], j) => (
               <line key={`r-${i}-${j}`} x1={x1} y1={y1} x2={x2} y2={y2} stroke={PALETTE.teal} strokeWidth="2.4" opacity={0.6} />

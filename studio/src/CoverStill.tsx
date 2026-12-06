@@ -214,7 +214,7 @@ export const CoverStill: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundle }
             width="860"
             height="860"
             viewBox="-430 -430 860 860"
-            style={{ position: "absolute", pointerEvents: "none" }}
+            style={{ position: "absolute", zIndex: 1, pointerEvents: "none" }}
           >
             <circle
               cx="0"
@@ -240,15 +240,17 @@ export const CoverStill: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundle }
               })}
             </g>
           </svg>
-          <BullHost
-            mood={(m.coverMood || "curious") as BullMood}
-            pose="point_up"
-            prop="lightbulb"
-            outfit={bundle.outfit}
-            lookAt="audience"
-            mouthOpen={0.36}
-            scale={2.05}
-          />
+          <div style={{ position: "relative", zIndex: 2 }}>
+            <BullHost
+              mood={(m.coverMood || "curious") as BullMood}
+              pose="point_up"
+              prop="lightbulb"
+              outfit={bundle.outfit}
+              lookAt="audience"
+              mouthOpen={0.36}
+              scale={1.98}
+            />
+          </div>
         </div>
       )}
 

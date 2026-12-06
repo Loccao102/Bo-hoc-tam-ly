@@ -529,22 +529,23 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
                 "startSec": bs[0]["startSec"],
             })
 
-    # Procedural Music + SFX + Sidechain Ducking + LUFS
+    # Locked Audio 01 + Gentle Background Music Layer underneath (soft Felt Piano, zero harsh SFX!)
     is_sleep = episode.get("audioStyle") == "sleep" or episode.get("musicPreset") == "mindbull_sleep"
     bed = synth_music_bed(duration, episode.get("musicPreset", "zine_documentary"), twist_windows, sr=sr)
-    sfx = synth_sfx_track(duration, aligned_beats, is_sleep=is_sleep, sr=sr)
+    # Extra warm gentle low-pass so background piano stays silky beneath Audio 01 voice
+    bed = _lp(bed, 1600.0 if is_sleep else 2000.0, sr=sr, order=2)
 
-    # Smooth sidechain ducking envelope from speech RMS
+    # Smooth sidechain ducking envelope from speech RMS (gentle bed underneath Audio 01!)
     n = len(bed)
     voice_pad = np.zeros(n, dtype=np.float64)
     voice_pad[:min(n, len(voice))] = voice[:n]
-    speech_env = _lp(np.abs(voice_pad), 4.5, sr=sr, order=2)
-    speaking = np.clip((speech_env - 0.008) / 0.035, 0.0, 1.0)
-    duck_gain = (0.11 if is_sleep else 0.12) + (1.0 - speaking) * (0.12 if is_sleep else 0.14)
+    speech_env = _lp(np.abs(voice_pad), 4.0, sr=sr, order=2)
+    speaking = np.clip((speech_env - 0.008) / 0.032, 0.0, 1.0)
+    duck_gain = (0.085 if is_sleep else 0.095) + (1.0 - speaking) * (0.085 if is_sleep else 0.105)
 
     voice_st = np.column_stack([voice_pad, voice_pad])
-    raw_mix = voice_st + bed * duck_gain[:, None] + sfx
-    raw_nomusic = voice_st + sfx * 0.35
+    raw_mix = voice_st + bed * duck_gain[:, None]
+    raw_nomusic = voice_st
 
     tmp_mix = ep_dir / "audio" / f"{slug}_raw_mix.wav"
     tmp_nm = ep_dir / "audio" / f"{slug}_raw_nomusic.wav"
