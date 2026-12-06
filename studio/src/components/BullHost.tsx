@@ -17,58 +17,58 @@ export interface BullHostProps {
 }
 
 const renderProp = (prop: BullProp, chalkMode: boolean) => {
-  const stroke = chalkMode ? PALETTE.chalkStroke : PALETTE.ink;
+  const stroke = chalkMode ? PALETTE.chalkStroke : "#1E1D1B";
   switch (prop) {
     case "coffee":
       return (
-        <g transform="translate(86, 46)">
+        <g transform="translate(94, 48)">
           <rect
             x="-15"
             y="-14"
             width="30"
             height="32"
-            rx="4"
-            fill={chalkMode ? "none" : "#EAB132"}
+            rx="5"
+            fill={chalkMode ? "none" : "#EBB334"}
             stroke={stroke}
-            strokeWidth="3.5"
+            strokeWidth="3.8"
           />
           <path
-            d="M 15 -7 Q 26 -7 26 2 Q 26 11 15 11"
+            d="M 15 -7 Q 27 -7 27 2 Q 27 11 15 11"
             fill="none"
             stroke={stroke}
-            strokeWidth="3.5"
+            strokeWidth="3.8"
           />
           <path
-            d="M -6 -24 Q -2 -32 -6 -39 M 5 -22 Q 9 -30 5 -38"
+            d="M -6 -24 Q -2 -33 -6 -40 M 5 -22 Q 9 -31 5 -39"
             fill="none"
             stroke={chalkMode ? PALETTE.chalkStroke : "#7A746B"}
-            strokeWidth="2.6"
+            strokeWidth="2.8"
             strokeLinecap="round"
           />
         </g>
       );
     case "lightbulb":
       return (
-        <g transform="translate(88, 34)">
+        <g transform="translate(94, 24)">
           <path
-            d="M 0 -22 C -14 -22 -18 -8 -11 2 C -8 6 -7 10 -7 14 L 7 14 C 7 10 8 6 11 2 C 18 -8 14 -22 0 -22 Z"
+            d="M 0 -24 C -15 -24 -19 -8 -11 3 C -8 7 -7 11 -7 15 L 7 15 C 7 11 8 7 11 3 C 19 -8 15 -24 0 -24 Z"
             fill={chalkMode ? "none" : "#F6C945"}
             stroke={stroke}
-            strokeWidth="3.2"
+            strokeWidth="3.5"
           />
-          <rect x="-6" y="14" width="12" height="7" rx="2" fill={stroke} />
-          <g stroke={PALETTE.coral} strokeWidth="2.8" strokeLinecap="round">
-            <line x1="0" y1="-34" x2="0" y2="-28" />
-            <line x1="-22" y1="-22" x2="-17" y2="-18" />
-            <line x1="22" y1="-22" x2="17" y2="-18" />
-            <line x1="-26" y1="-4" x2="-20" y2="-4" />
-            <line x1="26" y1="-4" x2="20" y2="-4" />
+          <rect x="-6" y="15" width="12" height="7" rx="2" fill={stroke} />
+          <g stroke={PALETTE.coral} strokeWidth="3" strokeLinecap="round">
+            <line x1="0" y1="-36" x2="0" y2="-29" />
+            <line x1="-24" y1="-24" x2="-18" y2="-19" />
+            <line x1="24" y1="-24" x2="18" y2="-19" />
+            <line x1="-27" y1="-4" x2="-20" y2="-4" />
+            <line x1="27" y1="-4" x2="20" y2="-4" />
           </g>
         </g>
       );
     case "clipboard":
       return (
-        <g transform="translate(84, 34) rotate(-6)">
+        <g transform="translate(94, 34) rotate(-6)">
           <rect
             x="-17"
             y="-22"
@@ -77,7 +77,7 @@ const renderProp = (prop: BullProp, chalkMode: boolean) => {
             rx="4"
             fill={chalkMode ? "none" : "#FCFBF7"}
             stroke={stroke}
-            strokeWidth="3.2"
+            strokeWidth="3.5"
           />
           <rect
             x="-8"
@@ -85,57 +85,65 @@ const renderProp = (prop: BullProp, chalkMode: boolean) => {
             width="16"
             height="8"
             rx="2"
-            fill={chalkMode ? "none" : "#E8B130"}
+            fill={chalkMode ? "none" : "#EBB334"}
             stroke={stroke}
-            strokeWidth="2.5"
+            strokeWidth="2.6"
           />
-          <line x1="-10" y1="-8" x2="10" y2="-8" stroke={stroke} strokeWidth="2.5" />
-          <line x1="-10" y1="2" x2="10" y2="2" stroke={stroke} strokeWidth="2.5" />
-          <line x1="-10" y1="12" x2="5" y2="12" stroke={stroke} strokeWidth="2.5" />
+          <line x1="-10" y1="-8" x2="10" y2="-8" stroke={stroke} strokeWidth="2.6" />
+          <line x1="-10" y1="2" x2="10" y2="2" stroke={stroke} strokeWidth="2.6" />
+          <line x1="-10" y1="12" x2="5" y2="12" stroke={stroke} strokeWidth="2.6" />
         </g>
       );
     case "brain":
       return (
-        <g transform="translate(86, 40)">
+        <g transform="translate(92, 34)">
           <path
             d="M -14 4 C -22 4 -22 -12 -11 -13 C -9 -22 9 -22 11 -13 C 22 -12 22 4 14 4 C 14 14 -14 14 -14 4 Z"
             fill={chalkMode ? "none" : "#F3A3AE"}
             stroke={stroke}
-            strokeWidth="3.2"
+            strokeWidth="3.4"
           />
           <path
             d="M 0 -18 L 0 9 M -10 -4 Q -4 -8 0 -3 M 10 -4 Q 4 -8 0 -3"
             fill="none"
             stroke={stroke}
-            strokeWidth="2.2"
+            strokeWidth="2.3"
             strokeLinecap="round"
           />
         </g>
       );
     case "magnifying_glass":
       return (
-        <g transform="translate(86, 36) rotate(12)">
+        <g transform="translate(94, 28) rotate(12)">
           <circle
             cx="0"
             cy="-6"
-            r="15"
+            r="16"
             fill={chalkMode ? "none" : "#DDF0F4"}
             stroke={stroke}
-            strokeWidth="3.5"
+            strokeWidth="3.8"
           />
-          <line x1="10" y1="6" x2="22" y2="20" stroke={stroke} strokeWidth="5" strokeLinecap="round" />
+          <line
+            x1="11"
+            y1="6"
+            x2="23"
+            y2="21"
+            stroke={stroke}
+            strokeWidth="5.2"
+            strokeLinecap="round"
+          />
         </g>
       );
     case "stopwatch":
       return (
-        <g transform="translate(86, 42)">
+        <g transform="translate(92, 38)">
           <circle
             cx="0"
             cy="0"
             r="16"
             fill={chalkMode ? "none" : "#FCFBF7"}
             stroke={stroke}
-            strokeWidth="3.2"
+            strokeWidth="3.5"
           />
           <line x1="0" y1="-16" x2="0" y2="-22" stroke={stroke} strokeWidth="3.5" />
           <line x1="-5" y1="-22" x2="5" y2="-22" stroke={stroke} strokeWidth="3.5" />
@@ -145,17 +153,17 @@ const renderProp = (prop: BullProp, chalkMode: boolean) => {
       );
     case "mic":
       return (
-        <g transform="translate(84, 42) rotate(-14)">
-          <rect x="-8" y="-22" width="16" height="24" rx="8" fill={chalkMode ? "none" : "#444"} stroke={stroke} strokeWidth="3" />
+        <g transform="translate(92, 38) rotate(-14)">
+          <rect x="-8" y="-22" width="16" height="24" rx="8" fill={chalkMode ? "none" : "#444"} stroke={stroke} strokeWidth="3.2" />
           <line x1="0" y1="2" x2="0" y2="18" stroke={stroke} strokeWidth="4" />
         </g>
       );
     case "rocket":
       return (
-        <g transform="translate(86, 36) rotate(24)">
-          <path d="M 0 -22 C 10 -10 10 8 8 16 L -8 16 C -10 8 -10 -10 0 -22 Z" fill={chalkMode ? "none" : "#FCFBF7"} stroke={stroke} strokeWidth="3" />
+        <g transform="translate(92, 32) rotate(24)">
+          <path d="M 0 -22 C 10 -10 10 8 8 16 L -8 16 C -10 8 -10 -10 0 -22 Z" fill={chalkMode ? "none" : "#FCFBF7"} stroke={stroke} strokeWidth="3.2" />
           <circle cx="0" cy="-2" r="4" fill={PALETTE.teal} />
-          <path d="M -8 8 L -16 18 L -6 16 Z M 8 8 L 16 18 L 6 16 Z" fill={PALETTE.coral} stroke={stroke} strokeWidth="2.2" />
+          <path d="M -8 8 L -16 18 L -6 16 Z M 8 8 L 16 18 L 6 16 Z" fill={PALETTE.coral} stroke={stroke} strokeWidth="2.4" />
         </g>
       );
     default:
@@ -163,6 +171,14 @@ const renderProp = (prop: BullProp, chalkMode: boolean) => {
   }
 };
 
+/**
+ * Redrawn BullHost (v2.5) — Faithful hand-drawn proportions matching the approved
+ * adorable dairy-bull mascot: soft pear/round head, expressive eyebrows above round
+ * glasses, translucent right lens over the dark cow eye-patch, soft rounded-trapezoid
+ * pink snout with angled nostrils, drooping organic ears, curved tapered golden horns,
+ * fluffy 3-curl hair tuft, tailored teal sweater vest with puffy golden bowtie, and
+ * organic spotted forearm + black hoof tip.
+ */
 export const BullHost: React.FC<BullHostProps> = ({
   mood,
   pose,
@@ -176,24 +192,69 @@ export const BullHost: React.FC<BullHostProps> = ({
   pip = false,
 }) => {
   const frame = useCurrentFrame();
-  const colors = OUTFITS[outfit];
+  const colors = OUTFITS[outfit] || OUTFITS.mind;
 
-  // Living micro-motion
-  const breathe = Math.sin(frame * 0.11) * 2.2;
-  const earWiggle = Math.sin(frame * 0.25) * (2.5 + mouthOpen * 6);
-  const tailWag = Math.sin(frame * 0.17) * (8 + mouthOpen * 9);
-  const isBlinking = frame % 115 >= 111 && mood !== "shocked" && mood !== "excited";
+  // Living organic micro-motion
+  const breathe = Math.sin(frame * 0.105) * 2.0;
+  const headTilt = Math.sin(frame * 0.055) * 1.4;
+  const earWiggle = Math.sin(frame * 0.22) * (2.2 + mouthOpen * 5.2);
+  const tailWag = Math.sin(frame * 0.16) * (7 + mouthOpen * 8.5);
+  const isBlinking = frame % 112 >= 108 && mood !== "shocked" && mood !== "excited";
 
-  // Eye gaze shift
-  const gazeX = lookAt === "left" ? -3.5 : lookAt === "right" ? 3.5 : 0;
-  const gazeY = lookAt === "up" ? -3 : lookAt === "down" ? 3 : 0;
+  const gazeX = lookAt === "left" ? -3.0 : lookAt === "right" ? 3.0 : 0;
+  const gazeY = lookAt === "up" ? -2.6 : lookAt === "down" ? 2.6 : 0;
 
-  const stroke = chalkMode ? PALETTE.chalkStroke : PALETTE.ink;
+  const stroke = chalkMode ? PALETTE.chalkStroke : "#1E1D1B";
   const headFill = chalkMode ? "rgba(255,255,255,0.04)" : "#FFFFFF";
-  const snoutFill = chalkMode ? "rgba(248,184,184,0.22)" : "#F8B8B8";
-  const hornFill = chalkMode ? "rgba(242,184,48,0.68)" : "#F2B830";
-  const spotFill = chalkMode ? "rgba(200,205,215,0.28)" : "#2D2A28";
-  const vestFill = chalkMode ? "rgba(71,111,149,0.42)" : colors.vest;
+  const snoutFill = chalkMode ? "rgba(247,187,181,0.22)" : "#F7BDB6";
+  const hornFill = chalkMode ? "rgba(242,181,52,0.72)" : "#F2B634";
+  const spotFill = chalkMode ? "rgba(200,205,215,0.28)" : "#2F2E2D";
+  const hairFill = chalkMode ? "rgba(210,214,224,0.38)" : "#1F1E1D";
+  const vestFill = chalkMode ? "rgba(62,126,132,0.45)" : colors.vest;
+
+  // Expressive Eyebrows (key to warmth & cuteness!)
+  const browsEl = (() => {
+    const rightCol = chalkMode ? PALETTE.chalkStroke : "#1E1D1B";
+    if (mood === "worried" || mood === "sad" || mood === "exhausted") {
+      return (
+        <g fill="none" strokeWidth="4.4" strokeLinecap="round">
+          <path d="M -42 -60 Q -28 -68 -14 -64" stroke={stroke} />
+          <path d="M 16 -64 Q 30 -68 44 -60" stroke={rightCol} />
+        </g>
+      );
+    }
+    if (mood === "skeptical" || mood === "thinking") {
+      return (
+        <g fill="none" strokeWidth="4.4" strokeLinecap="round">
+          <path d="M -42 -62 Q -27 -68 -12 -63" stroke={stroke} />
+          <path d="M 16 -68 Q 31 -76 46 -67" stroke={rightCol} />
+        </g>
+      );
+    }
+    if (mood === "angry") {
+      return (
+        <g fill="none" strokeWidth="4.8" strokeLinecap="round">
+          <path d="M -42 -65 L -12 -57" stroke={stroke} />
+          <path d="M 46 -65 L 16 -57" stroke={rightCol} />
+        </g>
+      );
+    }
+    if (mood === "excited" || mood === "shocked") {
+      return (
+        <g fill="none" strokeWidth="4.4" strokeLinecap="round">
+          <path d="M -42 -66 Q -27 -76 -12 -67" stroke={stroke} />
+          <path d="M 16 -67 Q 31 -76 46 -66" stroke={rightCol} />
+        </g>
+      );
+    }
+    // Warm gentle curious / neutral / confident brows (matches user reference!)
+    return (
+      <g fill="none" strokeWidth="4.5" strokeLinecap="round">
+        <path d="M -42 -63 Q -27 -70 -12 -64" stroke={stroke} />
+        <path d="M 16 -65 Q 31 -71 45 -64" stroke={rightCol} />
+      </g>
+    );
+  })();
 
   // Mouth animation driven by 30fps RMS envelope
   const m = Math.max(0, Math.min(1, mouthOpen));
@@ -201,10 +262,10 @@ export const BullHost: React.FC<BullHostProps> = ({
     if (chalkMode || (m < 0.08 && (mood === "confident" || mood === "excited"))) {
       return (
         <path
-          d="M -14 14 Q 0 26 14 14"
+          d="M -14 15 Q 0 28 14 15"
           fill="none"
           stroke={stroke}
-          strokeWidth="3.6"
+          strokeWidth="3.8"
           strokeLinecap="round"
         />
       );
@@ -212,10 +273,10 @@ export const BullHost: React.FC<BullHostProps> = ({
     if (m < 0.08 && (mood === "sad" || mood === "worried" || mood === "exhausted")) {
       return (
         <path
-          d="M -12 22 Q 0 14 12 22"
+          d="M -12 24 Q 0 16 12 24"
           fill="none"
           stroke={stroke}
-          strokeWidth="3.4"
+          strokeWidth="3.6"
           strokeLinecap="round"
         />
       );
@@ -223,30 +284,36 @@ export const BullHost: React.FC<BullHostProps> = ({
     if (m < 0.08) {
       return (
         <path
-          d="M -11 17 Q 0 23 11 17"
+          d="M -11 18 Q 0 25 11 18"
           fill="none"
           stroke={stroke}
-          strokeWidth="3.4"
+          strokeWidth="3.6"
           strokeLinecap="round"
         />
       );
     }
-    // Talking mouth (oval / D-shape proportional to m)
-    const rx = 10 + m * 6;
-    const ry = 6 + m * 11;
+    // Soft expressive talking oval (matches reference proportions — taller soft oval!)
+    const rx = 8.5 + m * 5.0;
+    const ry = 7.5 + m * 9.5;
     return (
       <g>
         <ellipse
           cx="0"
-          cy="17"
+          cy="19"
           rx={rx}
           ry={ry}
-          fill={chalkMode ? "rgba(255,255,255,0.25)" : "#4A181B"}
+          fill={chalkMode ? "rgba(255,255,255,0.24)" : "#4C1519"}
           stroke={stroke}
-          strokeWidth="3.2"
+          strokeWidth="3.6"
         />
-        {m > 0.35 && !chalkMode && (
-          <ellipse cx="0" cy={17 + ry * 0.45} rx={rx * 0.55} ry={ry * 0.32} fill="#E5727B" />
+        {m > 0.25 && !chalkMode && (
+          <ellipse
+            cx="0"
+            cy={19 + ry * 0.42}
+            rx={rx * 0.56}
+            ry={ry * 0.34}
+            fill="#DF6B74"
+          />
         )}
       </g>
     );
@@ -254,33 +321,33 @@ export const BullHost: React.FC<BullHostProps> = ({
 
   // Emotion comic sticker near upper right/left of head
   const stickerEl = (() => {
-    const bob = Math.sin(frame * 0.18) * 3;
+    const bob = Math.sin(frame * 0.16) * 3;
     if (mood === "curious" || mood === "thinking" || mood === "skeptical") {
       return (
-        <g transform={`translate(92, ${-98 + bob}) rotate(10)`}>
+        <g transform={`translate(96, ${-98 + bob}) rotate(10)`}>
           <path
-            d="M -8 -16 C -8 -28 14 -28 14 -14 C 14 -4 2 -2 2 6"
+            d="M -9 -18 C -9 -31 15 -31 15 -15 C 15 -4 2 -2 2 7"
             fill="none"
-            stroke="#DF9E23"
-            strokeWidth="6.5"
+            stroke="#F2B634"
+            strokeWidth="7.5"
             strokeLinecap="round"
           />
           <path
-            d="M -8 -16 C -8 -28 14 -28 14 -14 C 14 -4 2 -2 2 6"
+            d="M -9 -18 C -9 -31 15 -31 15 -15 C 15 -4 2 -2 2 7"
             fill="none"
             stroke={stroke}
-            strokeWidth="2.5"
+            strokeWidth="2.6"
             strokeLinecap="round"
           />
-          <circle cx="2" cy="17" r="4.5" fill="#DF9E23" stroke={stroke} strokeWidth="2.2" />
+          <circle cx="2" cy="19" r="5" fill="#F2B634" stroke={stroke} strokeWidth="2.4" />
         </g>
       );
     }
     if (mood === "shocked" || mood === "angry") {
       return (
-        <g transform={`translate(-96, ${-92 + bob}) rotate(-18)`} stroke={PALETTE.coral} strokeWidth="6" strokeLinecap="round">
+        <g transform={`translate(-100, ${-94 + bob}) rotate(-18)`} stroke={PALETTE.coral} strokeWidth="6" strokeLinecap="round">
           <line x1="0" y1="-16" x2="0" y2="6" />
-          <circle cx="0" cy="18" r="3.2" fill={PALETTE.coral} stroke="none" />
+          <circle cx="0" cy="18" r="3.4" fill={PALETTE.coral} stroke="none" />
           <line x1="-18" y1="-6" x2="-12" y2="10" strokeWidth="4.2" />
           <line x1="16" y1="-10" x2="12" y2="8" strokeWidth="4.2" />
         </g>
@@ -288,7 +355,7 @@ export const BullHost: React.FC<BullHostProps> = ({
     }
     if (mood === "exhausted" || mood === "worried" || mood === "sad") {
       return (
-        <g transform={`translate(-76, ${-102 + bob})`}>
+        <g transform={`translate(-80, ${-104 + bob})`}>
           <path
             d="M 0 0 C 8 -8 18 2 10 12 C 0 22 -14 10 -8 -4 C -2 -16 18 -14 20 2"
             fill="none"
@@ -297,19 +364,19 @@ export const BullHost: React.FC<BullHostProps> = ({
             strokeLinecap="round"
           />
           <path
-            d="M 142 36 Q 150 48 144 56 Q 136 56 142 36 Z"
+            d="M 148 34 Q 156 46 150 54 Q 142 54 148 34 Z"
             fill="#88C8E8"
             stroke={stroke}
-            strokeWidth="2.2"
+            strokeWidth="2.3"
           />
         </g>
       );
     }
     if (mood === "excited") {
       return (
-        <g transform={`translate(94, ${-94 + bob})`}>
+        <g transform={`translate(98, ${-94 + bob})`}>
           <path
-            d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z"
+            d="M 0 -19 L 5 -5 L 19 0 L 5 5 L 0 19 L -5 5 L -19 0 L -5 -5 Z"
             fill="#F4B63A"
             stroke={stroke}
             strokeWidth="2.8"
@@ -321,20 +388,20 @@ export const BullHost: React.FC<BullHostProps> = ({
     return null;
   })();
 
-  // Arms based on pose
+  // Organic cow arms with dark cow spot & rounded hoof tip (exact match to reference!)
   const armsEl = (() => {
     if (pose === "shrug") {
       return (
         <g>
-          {/* Left arm out */}
-          <g transform="translate(-62, 58) rotate(-28)">
-            <rect x="-46" y="-11" width="52" height="22" rx="11" fill={headFill} stroke={stroke} strokeWidth="4" />
-            <circle cx="-38" cy="0" r="8" fill={spotFill} />
+          <g transform="translate(-62, 62) rotate(-26)">
+            <path d="M 4 -11 L -40 -10 C -50 -10 -52 10 -40 10 L 4 11 Z" fill={headFill} stroke={stroke} strokeWidth="4.4" strokeLinejoin="round" />
+            <ellipse cx="-20" cy="0" rx="5.5" ry="4" fill={spotFill} />
+            <circle cx="-42" cy="0" r="9.5" fill={hairFill} stroke={stroke} strokeWidth="3.5" />
           </g>
-          {/* Right arm out */}
-          <g transform="translate(62, 58) rotate(28)">
-            <rect x="-6" y="-11" width="52" height="22" rx="11" fill={headFill} stroke={stroke} strokeWidth="4" />
-            <circle cx="38" cy="0" r="8" fill={spotFill} />
+          <g transform="translate(62, 62) rotate(26)">
+            <path d="M -4 -11 L 40 -10 C 50 -10 52 10 40 10 L -4 11 Z" fill={headFill} stroke={stroke} strokeWidth="4.4" strokeLinejoin="round" />
+            <ellipse cx="20" cy="0" rx="5.5" ry="4" fill={spotFill} />
+            <circle cx="42" cy="0" r="9.5" fill={hairFill} stroke={stroke} strokeWidth="3.5" />
           </g>
         </g>
       );
@@ -342,48 +409,46 @@ export const BullHost: React.FC<BullHostProps> = ({
     if (pose === "think_chin") {
       return (
         <g>
-          <g transform="translate(-58, 72) rotate(14)">
-            <rect x="-12" y="0" width="22" height="44" rx="11" fill={headFill} stroke={stroke} strokeWidth="4" />
+          <g transform="translate(-60, 72) rotate(14)">
+            <rect x="-11" y="0" width="22" height="44" rx="11" fill={headFill} stroke={stroke} strokeWidth="4.2" />
+            <circle cx="0" cy="40" r="8.5" fill={hairFill} />
           </g>
-          {/* Right arm raised to chin */}
-          <path
-            d="M 56 76 Q 76 58 26 24"
-            fill="none"
-            stroke={stroke}
-            strokeWidth="20"
-            strokeLinecap="round"
-          />
-          <path
-            d="M 56 76 Q 76 58 26 24"
-            fill="none"
-            stroke={chalkMode ? PALETTE.chalkBg : "#FFFFFF"}
-            strokeWidth="12"
-            strokeLinecap="round"
-          />
+          <path d="M 56 76 Q 78 58 26 26" fill="none" stroke={stroke} strokeWidth="21" strokeLinecap="round" />
+          <path d="M 56 76 Q 78 58 26 26" fill="none" stroke={chalkMode ? PALETTE.chalkBg : "#FFFFFF"} strokeWidth="12.5" strokeLinecap="round" />
         </g>
       );
     }
-    if (pose === "point_up" || pose === "hold_prop" || pose === "present") {
+    if (pose === "point_up" || pose === "hold_prop" || pose === "present" || pose === "point_side") {
+      // Exact spotted upward-pointing cow arm from user's uploaded reference!
       return (
         <g>
-          <g transform="translate(-60, 68) rotate(12)">
-            <rect x="-10" y="0" width="22" height="42" rx="11" fill={headFill} stroke={stroke} strokeWidth="4" />
+          <g transform="translate(-60, 70) rotate(14)">
+            <rect x="-11" y="0" width="22" height="44" rx="11" fill={headFill} stroke={stroke} strokeWidth="4.2" />
+            <circle cx="0" cy="40" r="8.5" fill={hairFill} />
           </g>
-          {/* Right arm lifted holding prop or pointing */}
-          <g transform="translate(56, 66) rotate(-38)">
-            <rect x="-6" y="-11" width="56" height="22" rx="11" fill={headFill} stroke={stroke} strokeWidth="4" />
-            <circle cx="42" cy="0" r="8" fill={spotFill} />
+          <g transform="translate(60, 82) rotate(-46)">
+            <path
+              d="M -8 -12 L 56 -11 C 66 -11 66 11 56 11 L -8 12 Z"
+              fill={headFill}
+              stroke={stroke}
+              strokeWidth="4.5"
+              strokeLinejoin="round"
+            />
+            <ellipse cx="26" cy="1" rx="6.5" ry="4.8" fill={spotFill} />
+            <circle cx="56" cy="0" r="10.5" fill={hairFill} stroke={stroke} strokeWidth="3.5" />
           </g>
         </g>
       );
     }
     return (
       <g>
-        <g transform="translate(-60, 66) rotate(16)">
-          <rect x="-10" y="0" width="22" height="44" rx="11" fill={headFill} stroke={stroke} strokeWidth="4" />
+        <g transform="translate(-60, 68) rotate(16)">
+          <rect x="-11" y="0" width="22" height="44" rx="11" fill={headFill} stroke={stroke} strokeWidth="4.2" />
+          <circle cx="0" cy="40" r="8.5" fill={hairFill} />
         </g>
-        <g transform="translate(60, 66) rotate(-16)">
-          <rect x="-12" y="0" width="22" height="44" rx="11" fill={headFill} stroke={stroke} strokeWidth="4" />
+        <g transform="translate(60, 68) rotate(-16)">
+          <rect x="-11" y="0" width="22" height="44" rx="11" fill={headFill} stroke={stroke} strokeWidth="4.2" />
+          <circle cx="0" cy="40" r="8.5" fill={hairFill} />
         </g>
       </g>
     );
@@ -395,7 +460,7 @@ export const BullHost: React.FC<BullHostProps> = ({
       {!closeup && !pip && (
         <ellipse
           cx="0"
-          cy="146"
+          cy="164"
           rx="68"
           ry="9"
           fill={chalkMode ? "rgba(0,0,0,0.28)" : "rgba(35,33,31,0.14)"}
@@ -404,193 +469,246 @@ export const BullHost: React.FC<BullHostProps> = ({
 
       {/* Wagging cow tail */}
       {!closeup && !pip && (
-        <g transform={`translate(-66, 98) rotate(${tailWag})`}>
-          <path
-            d="M 0 0 Q -34 -8 -28 -40"
-            fill="none"
-            stroke={stroke}
-            strokeWidth="4.2"
-            strokeLinecap="round"
-          />
-          <ellipse cx="-28" cy="-46" rx="7" ry="11" fill={spotFill} stroke={stroke} strokeWidth="3" />
+        <g transform={`translate(-66, 112) rotate(${tailWag})`}>
+          <path d="M 0 0 Q -34 -8 -28 -40" fill="none" stroke={stroke} strokeWidth="4.4" strokeLinecap="round" />
+          <ellipse cx="-28" cy="-46" rx="7.5" ry="11.5" fill={hairFill} stroke={stroke} strokeWidth="3.2" />
         </g>
       )}
 
-      {/* Legs & Hooves */}
+      {/* Cute stubby cow legs & black hooves */}
       {!closeup && !pip && (
-        <g>
-          <rect x="-38" y="118" width="24" height="26" rx="4" fill={headFill} stroke={stroke} strokeWidth="4" />
-          <rect x="-38" y="132" width="24" height="12" rx="2" fill={spotFill} />
-          <rect x="14" y="118" width="24" height="26" rx="4" fill={headFill} stroke={stroke} strokeWidth="4" />
-          <rect x="14" y="132" width="24" height="12" rx="2" fill={spotFill} />
+        <g transform="translate(0, 14)">
+          <rect x="-38" y="120" width="24" height="28" rx="5" fill={headFill} stroke={stroke} strokeWidth="4.2" />
+          <rect x="-38" y="135" width="24" height="13" rx="3" fill={hairFill} />
+          <rect x="14" y="120" width="24" height="28" rx="5" fill={headFill} stroke={stroke} strokeWidth="4.2" />
+          <rect x="14" y="135" width="24" height="13" rx="3" fill={hairFill} />
         </g>
       )}
 
-      {/* Chubby Sweater Vest Body (with slight zine off-register fill!) */}
-      <g>
-        <ellipse cx="4" cy="86" rx="68" ry="54" fill={vestFill} opacity={0.94} />
-        <ellipse cx="0" cy="84" rx="68" ry="54" fill="none" stroke={stroke} strokeWidth="4.5" />
+      {/* Tailored Chubby Sweater Vest Body (positioned cleanly below chin so bowtie is 100% visible!) */}
+      <g transform="translate(0, 14)">
+        <path
+          d="M -62 70 C -68 42 -42 36 0 36 C 42 36 68 42 62 70 C 74 106 58 134 0 134 C -58 134 -74 106 -62 70 Z"
+          fill={vestFill}
+          stroke={stroke}
+          strokeWidth="4.8"
+          strokeLinejoin="round"
+        />
         {/* Dashed knitted hem */}
         <path
-          d="M -54 114 Q 0 122 54 114"
+          d="M -52 116 Q 0 125 52 116"
           fill="none"
           stroke={chalkMode ? PALETTE.chalkStroke : colors.vestShadow}
-          strokeWidth="3.2"
+          strokeWidth="3.4"
           strokeDasharray="8 6"
         />
-        {/* White collar triangle + bowtie */}
-        <polygon points="-18,34 18,34 0,58" fill={chalkMode ? "none" : "#FFFFFF"} stroke={stroke} strokeWidth="3.2" />
-        <g transform="translate(0, 42)">
-          <polygon points="0,0 -20,-10 -20,10" fill={colors.bowtie} stroke={stroke} strokeWidth="3.2" strokeLinejoin="round" />
-          <polygon points="0,0 20,-10 20,10" fill={colors.bowtie} stroke={stroke} strokeWidth="3.2" strokeLinejoin="round" />
-          <circle cx="0" cy="0" r="6" fill={colors.bowtie} stroke={stroke} strokeWidth="3.2" />
+        {/* Crisp white shirt V-collar */}
+        <path
+          d="M -24 38 L 0 68 L 24 38 Z"
+          fill={chalkMode ? "none" : "#FFFFFF"}
+          stroke={stroke}
+          strokeWidth="3.8"
+          strokeLinejoin="round"
+        />
+        {/* Puffy cute golden bowtie — 100% unobstructed below chin! */}
+        <g transform="translate(0, 50)">
+          <path
+            d="M -3 0 L -25 -12 C -29 -4 -29 4 -25 12 Z"
+            fill={colors.bowtie}
+            stroke={stroke}
+            strokeWidth="3.8"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M 3 0 L 25 -12 C 29 -4 29 4 25 12 Z"
+            fill={colors.bowtie}
+            stroke={stroke}
+            strokeWidth="3.8"
+            strokeLinejoin="round"
+          />
+          <circle cx="0" cy="0" r="7.5" fill={colors.bowtie} stroke={stroke} strokeWidth="3.8" />
         </g>
       </g>
 
-      {/* Arms */}
-      {!pip && armsEl}
-      {!pip && prop !== "none" && renderProp(prop, chalkMode)}
-
-      {/* Ears */}
-      <g transform={`translate(-76, -36) rotate(${-10 + earWiggle})`}>
-        <ellipse cx="-16" cy="0" rx="22" ry="12" fill={spotFill} stroke={stroke} strokeWidth="4.2" />
-      </g>
-      <g transform={`translate(76, -36) rotate(${10 - earWiggle})`}>
-        <ellipse cx="16" cy="0" rx="22" ry="12" fill={headFill} stroke={stroke} strokeWidth="4.2" />
-        <ellipse cx="16" cy="2" rx="12" ry="6" fill={snoutFill} />
+      {/* Arms & Props */}
+      <g transform="translate(0, 12)">
+        {!pip && armsEl}
+        {!pip && prop !== "none" && renderProp(prop, chalkMode)}
       </g>
 
-      {/* Curved Golden Horns */}
-      <path
-        d="M -50 -78 Q -68 -108 -54 -128 Q -38 -116 -34 -88 Z"
-        fill={hornFill}
-        stroke={stroke}
-        strokeWidth="4.2"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M 50 -78 Q 68 -108 54 -128 Q 38 -116 34 -88 Z"
-        fill={hornFill}
-        stroke={stroke}
-        strokeWidth="4.2"
-        strokeLinejoin="round"
-      />
+      {/* Head Group with Gentle Tilt */}
+      <g transform={`rotate(${headTilt * 0.45})`}>
+        {/* Organic Gently Drooping Ears */}
+        <g transform={`translate(-76, -24) rotate(${-6 + earWiggle})`}>
+          <path
+            d="M 2 -8 C -20 -15 -42 -5 -44 7 C -45 18 -22 22 2 10 Z"
+            fill={spotFill}
+            stroke={stroke}
+            strokeWidth="4.8"
+            strokeLinejoin="round"
+          />
+        </g>
+        <g transform={`translate(76, -25) rotate(${6 - earWiggle})`}>
+          <path
+            d="M -2 -8 C 20 -15 41 -6 43 6 C 44 17 22 20 -2 9 Z"
+            fill={headFill}
+            stroke={stroke}
+            strokeWidth="4.8"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M 6 -2 C 19 -6 31 -1 32 5 C 32 10 19 12 6 5 Z"
+            fill={snoutFill}
+          />
+        </g>
 
-      {/* Fluffy Hair Tuft */}
-      <path
-        d="M -26 -90 C -26 -108 -10 -112 -4 -98 C 2 -114 20 -110 18 -96 C 28 -102 34 -90 22 -84 Z"
-        fill={spotFill}
-        stroke={stroke}
-        strokeWidth="3.5"
-      />
-
-      {/* Big Round Dairy Bull Head */}
-      <ellipse cx="0" cy="-32" rx="78" ry="68" fill={headFill} stroke={stroke} strokeWidth="4.8" />
-
-      {/* Cow Spots on Head */}
-      <path
-        d="M 6 -74 C 34 -80 62 -60 56 -32 C 50 -10 20 -10 12 -26 C 4 -42 -4 -68 6 -74 Z"
-        fill={spotFill}
-      />
-      <ellipse cx="-58" cy="-8" rx="11" ry="16" fill={spotFill} transform="rotate(-14 -58 -8)" />
-
-      {/* Nerd Glasses & Eyes */}
-      <g>
-        {/* Left lens */}
-        <circle cx="-26" cy="-36" r="22" fill={chalkMode ? "none" : "#FFFFFF"} stroke={stroke} strokeWidth="4.2" />
-        {/* Right lens */}
-        <circle cx="28" cy="-36" r="22" fill="none" stroke={stroke} strokeWidth="4.2" />
-        {/* Bridge & temples */}
-        <line x1="-4" y1="-36" x2="6" y2="-36" stroke={stroke} strokeWidth="4.2" />
-        <line x1="-48" y1="-36" x2="-74" y2="-38" stroke={stroke} strokeWidth="3.5" />
-        <line x1="50" y1="-36" x2="74" y2="-38" stroke={stroke} strokeWidth="3.5" />
-
-        {/* Eyes inside glasses */}
-        {isBlinking || mood === "confident" ? (
-          <g stroke={stroke} strokeWidth="4" fill="none" strokeLinecap="round">
-            <path d="M -37 -36 Q -26 -46 -15 -36" />
-            <path d="M 17 -36 Q 28 -46 39 -36" stroke={chalkMode ? PALETTE.chalkStroke : "#FFFFFF"} />
-          </g>
-        ) : mood === "shocked" ? (
-          <g>
-            <circle cx={-26 + gazeX} cy={-36 + gazeY} r="13" fill="none" stroke={stroke} strokeWidth="3.2" />
-            <circle cx={-26 + gazeX} cy={-36 + gazeY} r="5" fill={stroke} />
-            <circle cx={28 + gazeX} cy={-36 + gazeY} r="13" fill="#FFFFFF" stroke={stroke} strokeWidth="3" />
-            <circle cx={28 + gazeX} cy={-36 + gazeY} r="5" fill={stroke} />
-          </g>
-        ) : (
-          <g>
-            <circle cx={-26 + gazeX} cy={-36 + gazeY} r="12" fill="none" stroke={stroke} strokeWidth="3" />
-            <circle cx={-26 + gazeX} cy={-36 + gazeY} r="4.5" fill={stroke} />
-            <circle cx={28 + gazeX} cy={-36 + gazeY} r="11" fill="#FFFFFF" />
-            <circle cx={28 + gazeX} cy={-36 + gazeY} r="4.8" fill={stroke} />
-          </g>
-        )}
-      </g>
-
-      {/* Big Pink Cow Snout */}
-      <g transform="translate(0, -4)">
-        <rect
-          x="-46"
-          y="-10"
-          width="92"
-          height="50"
-          rx="22"
-          fill={snoutFill}
+        {/* Curved Tapered Golden Horns (exact graceful inward curve!) */}
+        <path
+          d="M -52 -82 C -70 -100 -74 -128 -60 -142 C -46 -130 -38 -110 -33 -92 Z"
+          fill={hornFill}
           stroke={stroke}
-          strokeWidth="4.2"
+          strokeWidth="4.8"
+          strokeLinejoin="round"
         />
-        {/* Nostrils */}
-        <circle cx="-18" cy="4" r="4.2" fill={stroke} />
-        <circle cx="18" cy="4" r="4.2" fill={stroke} />
-        {/* Lip-sync Mouth */}
-        {mouthEl}
-      </g>
+        <path
+          d="M 52 -82 C 70 -100 74 -128 60 -142 C 46 -130 38 -110 33 -92 Z"
+          fill={hornFill}
+          stroke={stroke}
+          strokeWidth="4.8"
+          strokeLinejoin="round"
+        />
 
-      {/* Emotion Sticker */}
-      {stickerEl}
+        {/* Fluffy 3-Curl Hair Tuft */}
+        <path
+          d="M -28 -95 C -31 -114 -12 -120 -4 -105 C 2 -124 22 -120 20 -103 C 31 -111 36 -96 24 -89 C 8 -86 -12 -86 -28 -95 Z"
+          fill={hairFill}
+          stroke={stroke}
+          strokeWidth="4"
+          strokeLinejoin="round"
+        />
+
+        {/* Soft Chubby Pear-Round Dairy Bull Head */}
+        <path
+          d="M -68 -60 C -74 -92 -40 -102 0 -102 C 40 -102 74 -92 68 -60 C 83 -28 80 20 56 40 C 34 55 -34 55 -56 40 C -80 20 -83 -28 -68 -60 Z"
+          fill={headFill}
+          stroke={stroke}
+          strokeWidth="5.2"
+          strokeLinejoin="round"
+        />
+
+        {/* Cow Spots on Head (matching user reference — keeps right eyebrow crisp & legible!) */}
+        <path
+          d="M 10 -66 C 36 -74 68 -58 65 -32 C 62 -8 34 -4 16 -16 C 2 -26 2 -58 10 -66 Z"
+          fill={spotFill}
+        />
+        <path
+          d="M -69 -4 C -56 -12 -50 6 -58 20 C -65 25 -74 12 -69 -4 Z"
+          fill={spotFill}
+        />
+
+        {/* Expressive Eyebrows */}
+        <g transform="translate(0, -6)">{browsEl}</g>
+
+        {/* Round Nerd Glasses & Expressive Eyes */}
+        <g>
+          {/* Left lens */}
+          <circle cx="-27" cy="-37" r="23.5" fill={chalkMode ? "none" : "#FFFFFF"} stroke={stroke} strokeWidth="4.6" />
+          {/* Right lens (translucent glass over dark eye-patch!) */}
+          <circle
+            cx="29"
+            cy="-37"
+            r="23.5"
+            fill={chalkMode ? "none" : "rgba(235,238,242,0.22)"}
+            stroke={stroke}
+            strokeWidth="4.6"
+          />
+          {/* Curved glasses bridge & temples */}
+          <path d="M -3 -37 Q 1 -43 5 -37" fill="none" stroke={stroke} strokeWidth="4.6" strokeLinecap="round" />
+          <line x1="-50" y1="-38" x2="-74" y2="-40" stroke={stroke} strokeWidth="4" strokeLinecap="round" />
+          <line x1="52" y1="-38" x2="74" y2="-40" stroke={stroke} strokeWidth="4" strokeLinecap="round" />
+
+          {/* Eyes inside glasses */}
+          {isBlinking || mood === "confident" ? (
+            <g fill="none" strokeWidth="4.4" strokeLinecap="round">
+              <path d="M -38 -36 Q -27 -47 -16 -36" stroke={stroke} />
+              <path d="M 18 -36 Q 29 -47 40 -36" stroke={chalkMode ? PALETTE.chalkStroke : "#FFFFFF"} />
+            </g>
+          ) : (
+            <g>
+              {/* Left eye: soft friendly nerd concentric ring + bright pupil */}
+              <circle cx={-27 + gazeX} cy={-37 + gazeY} r="13.5" fill="none" stroke={stroke} strokeWidth="3.6" />
+              <circle cx={-27 + gazeX} cy={-37 + gazeY} r="5.2" fill={stroke} />
+              {!chalkMode && <circle cx={-25 + gazeX} cy={-39 + gazeY} r="1.8" fill="#FFFFFF" />}
+
+              {/* Right eye on dark cow patch: warm white eyeball + dark pupil */}
+              <circle cx={29 + gazeX} cy={-37 + gazeY} r="13" fill="#FFFFFF" stroke={stroke} strokeWidth="2.8" />
+              <circle cx={29 + gazeX} cy={-37 + gazeY} r="5.4" fill={stroke} />
+              {!chalkMode && <circle cx={31 + gazeX} cy={-39 + gazeY} r="1.9" fill="#FFFFFF" />}
+            </g>
+          )}
+        </g>
+
+        {/* Soft Rounded-Trapezoid Pink Snout (EXACT match to reference!) */}
+        <g transform="translate(0, -1)">
+          <path
+            d="M -45 -8 C -46 -17 46 -17 45 -8 C 48 16 40 44 0 46 C -40 44 -48 16 -45 -8 Z"
+            fill={snoutFill}
+            stroke={stroke}
+            strokeWidth="4.6"
+            strokeLinejoin="round"
+          />
+          {/* Cute slightly slanted organic nostrils */}
+          <ellipse cx="-18" cy="3" rx="5.2" ry="3.8" fill={stroke} transform="rotate(-16 -18 3)" />
+          <ellipse cx="18" cy="3" rx="5.2" ry="3.8" fill={stroke} transform="rotate(16 18 3)" />
+          {/* Lip-sync Mouth */}
+          {mouthEl}
+        </g>
+
+        {/* Emotion Sticker */}
+        {stickerEl}
+      </g>
     </g>
   );
 
-  // Closeup bust mode (Beat 0 Hook & CTA)
+  // Closeup bust mode — EXACT match to user's uploaded reference crop!
   if (closeup) {
     return (
       <svg width={520} height={470} viewBox="-190 -185 380 345" style={{ overflow: "visible" }}>
-        {/* Dashed blush halo + golden burst rays */}
+        {/* Soft blush halo + dashed outline + golden sunburst ticks */}
         <circle
           cx="0"
           cy="-26"
-          r="130"
+          r="134"
           fill="#F5E1D6"
           stroke="#C2B8A9"
           strokeWidth="3.2"
           strokeDasharray="11 10"
         />
-        <g stroke="#EBB12E" strokeWidth="5" strokeLinecap="round">
+        <g stroke="#EBB12E" strokeWidth="5.2" strokeLinecap="round">
           {[-125, -90, -52, -16, 18, 55, 130, 165, 200].map((deg) => {
             const rad = (deg * Math.PI) / 180;
             return (
               <line
                 key={deg}
-                x1={Math.cos(rad) * 138}
-                y1={-26 + Math.sin(rad) * 138}
-                x2={Math.cos(rad) * 162}
-                y2={-26 + Math.sin(rad) * 162}
+                x1={Math.cos(rad) * 142}
+                y1={-26 + Math.sin(rad) * 142}
+                x2={Math.cos(rad) * 168}
+                y2={-26 + Math.sin(rad) * 168}
               />
             );
           })}
         </g>
         <clipPath id="closeup-clip">
-          <rect x="-175" y="-175" width="350" height="248" />
+          <rect x="-185" y="-185" width="370" height="282" />
         </clipPath>
-        <g clipPath="url(#closeup-clip)" transform="scale(1.18) translate(0, 14)">
+        <g clipPath="url(#closeup-clip)" transform="scale(1.12) translate(0, 8)">
           {bullBodySvg}
         </g>
       </svg>
     );
   }
 
-  // Cutaway corner PiP badge mode
+  // Native Cutaway PiP Badge
   if (pip) {
     return (
       <div
@@ -599,7 +717,7 @@ export const BullHost: React.FC<BullHostProps> = ({
           height: 196,
           borderRadius: "50%",
           backgroundColor: PALETTE.card,
-          border: `3.2px solid ${PALETTE.ink}`,
+          border: `3.4px solid ${PALETTE.ink}`,
           boxShadow: "4px 5px 0 rgba(35,33,31,0.18)",
           overflow: "hidden",
           display: "flex",
@@ -617,7 +735,7 @@ export const BullHost: React.FC<BullHostProps> = ({
             pointerEvents: "none",
           }}
         />
-        <svg width={180} height={180} viewBox="-125 -135 250 220">
+        <svg width={182} height={182} viewBox="-128 -142 256 244">
           {bullBodySvg}
         </svg>
       </div>
@@ -628,7 +746,7 @@ export const BullHost: React.FC<BullHostProps> = ({
     <svg
       width={340 * scale}
       height={340 * scale}
-      viewBox="-150 -150 300 315"
+      viewBox="-155 -158 310 342"
       style={{ overflow: "visible" }}
     >
       {bullBodySvg}

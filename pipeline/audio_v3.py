@@ -419,7 +419,7 @@ def write_srt(chunks: list[dict[str, Any]], out_path: Path, offset: float = 0.0)
     out_path.write_text("\n".join(lines), encoding="utf-8")
 
 
-def process_episode_audio(slug: str, pace: float = 0.96, skip_asr: bool = False) -> dict[str, Any]:
+def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) -> dict[str, Any]:
     ep_dir = ROOT / "episodes" / slug
     episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
     segs = json.loads((ep_dir / "generated" / "tts_segments.json").read_text(encoding="utf-8"))
@@ -427,10 +427,16 @@ def process_episode_audio(slug: str, pace: float = 0.96, skip_asr: bool = False)
     if not raw_wav.is_file():
         raise FileNotFoundError(f"Voice WAV not found: {raw_wav}")
 
-    # Gentle natural speech polish (NO destructive 0.67x stretch! Clamp pace to 0.90..1.05)
-    pace = float(np.clip(pace, 0.90, 1.05))
+    # Locked Audio 01/02 standard: pure 1.0x native voice (ZERO atempo distortion) + warm broadcast EQ
+    pace = float(np.clip(pace, 0.94, 1.04))
     polished_wav = ep_dir / "audio" / f"voice_{slug}_polished.wav"
-    af_chain = "highpass=f=75,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=140:makeup=2,alimiter=limit=0.92"
+    af_chain = (
+        "highpass=f=70,"
+        "equalizer=f=180:width_type=o:width=1.2:g=1.8,"
+        "equalizer=f=3200:width_type=o:width=1.4:g=1.2,"
+        "acompressor=threshold=-20dB:ratio=2.0:attack=8:release=140:makeup=1.5,"
+        "alimiter=limit=0.92"
+    )
     if abs(pace - 1.0) > 0.005:
         af_chain = f"atempo={pace:.4f}," + af_chain
     subprocess.run(
@@ -534,18 +540,18 @@ def process_episode_audio(slug: str, pace: float = 0.96, skip_asr: bool = False)
     voice_pad[:min(n, len(voice))] = voice[:n]
     speech_env = _lp(np.abs(voice_pad), 4.5, sr=sr, order=2)
     speaking = np.clip((speech_env - 0.008) / 0.035, 0.0, 1.0)
-    duck_gain = (0.14 if is_sleep else 0.17) + (1.0 - speaking) * (0.14 if is_sleep else 0.18)
+    duck_gain = (0.11 if is_sleep else 0.12) + (1.0 - speaking) * (0.12 if is_sleep else 0.14)
 
     voice_st = np.column_stack([voice_pad, voice_pad])
     raw_mix = voice_st + bed * duck_gain[:, None] + sfx
-    raw_nomusic = voice_st + sfx * 0.75
+    raw_nomusic = voice_st + sfx * 0.35
 
     tmp_mix = ep_dir / "audio" / f"{slug}_raw_mix.wav"
     tmp_nm = ep_dir / "audio" / f"{slug}_raw_nomusic.wav"
     write_wav_stereo(tmp_mix, raw_mix, sr=sr)
     write_wav_stereo(tmp_nm, raw_nomusic, sr=sr)
 
-    target_lufs = float(episode.get("targetLufs") or (-15.5 if is_longform else -14.0))
+    target_lufs = float(episode.get("targetLufs") or (-14.5))
     master_mix = ep_dir / "audio" / f"master_{slug}_mix.wav"
     master_nm = ep_dir / "audio" / f"master_{slug}_nomusic.wav"
     loudnorm_wav(tmp_mix, master_mix, target_lufs=target_lufs, tp=-1.5)
@@ -614,7 +620,7 @@ def process_episode_audio(slug: str, pace: float = 0.96, skip_asr: bool = False)
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("slug")
-    ap.add_argument("--pace", type=float, default=0.96, help="Natural pace factor 0.90..1.05 (no 0.67x distortion)")
+    ap.add_argument("--pace", type=float, default=1.0, help="Natural pace factor 0.94..1.04 (default 1.0 = pure native voice)")
     ap.add_argument("--skip-asr", action="store_true")
     args = ap.parse_args()
     process_episode_audio(args.slug, pace=args.pace, skip_asr=args.skip_asr)

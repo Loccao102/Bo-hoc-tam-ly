@@ -37,7 +37,7 @@ def main() -> None:
     ap.add_argument("--mode", choices=("full_pipeline", "short_only", "stills_qa", "re_slice_shorts", "audio_only"), default="full_pipeline")
     ap.add_argument("--skip-tts", action="store_true")
     ap.add_argument("--precision", choices=("fp32", "int8"), default="fp32")
-    ap.add_argument("--pace", type=float, default=0.96)
+    ap.add_argument("--pace", type=float, default=1.0)
     ap.add_argument("--concurrency", type=int, default=8)
     ap.add_argument("--scale", type=float, default=1.0)
     args = ap.parse_args()

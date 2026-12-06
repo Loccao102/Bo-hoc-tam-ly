@@ -320,12 +320,12 @@ const Demo1HostHook: React.FC = () => {
           gap: 56,
         }}
       >
-        {/* Left: Authentic tap08 Closeup Cute BullHost (smiling & animated!) */}
+        {/* Left: Authentic tap08 Closeup Cute BullHost (exact reference pose: point_up!) */}
         <div style={{ flex: 0.85, display: "flex", justifyContent: "center", transform: `scale(${0.92 + 0.08 * enter})` }}>
           <BullHost
             mood="curious"
-            pose="talk"
-            prop="coffee"
+            pose="point_up"
+            prop="none"
             outfit="mind"
             lookAt="right"
             mouthOpen={mouth}
