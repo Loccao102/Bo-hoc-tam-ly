@@ -190,7 +190,7 @@ def build_backlog(xlsx_path: Path) -> dict:
             "format": "short",
             "source_type": "independent",
             "parent_episode_id": None,
-            "research_pack_id": None,
+            "research_pack_id": ep_to_pack.get(eid),
             "month_bucket": g(row, 2),
             "week_label": g(row, 3),
             "pillar": g(row, 4),
@@ -293,8 +293,9 @@ def build_backlog(xlsx_path: Path) -> dict:
             ep["script_git_path"] = rel_md
             if ep["status"] == "idea":
                 qa_json = ROOT / "episodes" / slug / "exports" / f"{slug}-qa.json"
+                qa_summary_json = ROOT / "episodes" / slug / "exports" / "qa" / "qa_summary.json"
                 has_mp4 = any((ROOT / "episodes" / slug / "exports").glob("*.mp4")) if (ROOT / "episodes" / slug / "exports").is_dir() else False
-                ep["status"] = "qa_review" if (qa_json.is_file() or has_mp4) else "scripted"
+                ep["status"] = "qa_review" if (qa_json.is_file() or qa_summary_json.is_file() or has_mp4) else "scripted"
 
     # Ensure parents appear before children for SQL foreign keys
     episodes.sort(key=lambda e: (0 if e["parent_episode_id"] is None else 1, e["channel_id"], e["id"]))

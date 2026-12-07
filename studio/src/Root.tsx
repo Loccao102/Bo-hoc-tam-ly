@@ -8,6 +8,7 @@ import { BullModelSheet } from "./v3/BullModelSheet";
 import { LongformYoutubeOutro } from "./v3/LongformYoutubeOutro";
 import { ShortYoutubeOutro } from "./v3/ShortYoutubeOutro";
 import { ZineShowcase16x9 } from "./v3/ZineShowcase16x9";
+import { BaoModelSheet, LocCaoCover, LocCaoOutro, LocCaoVideo } from "./loccao";
 import rawBundle from "./episodes/activeBundle.json";
 import { ActiveEpisodeBundle } from "./types";
 
@@ -103,6 +104,50 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="BullModelSheet"
         component={BullModelSheet}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="LocCao-9x16"
+        component={LocCaoVideo as React.ComponentType<any>}
+        durationInFrames={durationInFrames}
+        fps={fps}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle, noMusic: false }}
+      />
+      <Composition
+        id="LocCao-9x16-NoMusic"
+        component={LocCaoVideo as React.ComponentType<any>}
+        durationInFrames={durationInFrames}
+        fps={fps}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle, noMusic: true }}
+      />
+      <Composition
+        id="LocCao-Cover-9x16"
+        component={LocCaoCover as React.ComponentType<any>}
+        durationInFrames={1}
+        fps={fps}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle }}
+      />
+      <Composition
+        id="LocCaoOutro-9x16"
+        component={LocCaoOutro as React.ComponentType<any>}
+        durationInFrames={105}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle }}
+      />
+      <Composition
+        id="BaoModelSheet"
+        component={BaoModelSheet}
         durationInFrames={1}
         fps={30}
         width={1920}

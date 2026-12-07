@@ -1,0 +1,117 @@
+{
+  "id": "rp-lc-s3-01",
+  "topic_slug": "rp-lc-s3-01",
+  "title": "Họp quá tải & Quy trình AI nén buổi họp 60 phút thành 2 phút (HBR 2017 · Atlassian 2024 · Microsoft 2025 · Parkinson 1957 · Whisper & NotebookLM)",
+  "lane": "practical_ai_productivity",
+  "linked_episodes": ["LC-01"],
+  "rights_verified": true,
+  "studies": [
+    {
+      "citation": "Perlow, L. A., Hadley, C. N., & Eun, E. (2017). Stop the Meeting Madness: How to Free Up Time for Meaningful Work. Harvard Business Review, 95(4), 62–69 (July–August 2017).",
+      "evidence_level": 1,
+      "sample": "N = 182 senior managers surveyed across a range of industries, paired with multi-year field interventions.",
+      "key_findings": [
+        "71% of senior managers said meetings are unproductive and inefficient.",
+        "65% said meetings keep them from completing their own work.",
+        "64% said meetings come at the expense of deep thinking.",
+        "62% said meetings miss opportunities to bring the team closer together."
+      ],
+      "source_url": "https://hbr.org/2017/07/stop-the-meeting-madness"
+    },
+    {
+      "citation": "Atlassian (2024). State of Teams 2024: Meeting Effectiveness & Workplace Overload Report.",
+      "evidence_level": 2,
+      "sample": "N = 5,000 knowledge workers surveyed across 4 continents.",
+      "key_findings": [
+        "78% of knowledge workers say they are expected to attend so many meetings it is hard to get their actual work done.",
+        "72% of meetings are considered ineffective at accomplishing their goals.",
+        "77% frequently attend meetings whose only concrete outcome is scheduling another follow-up meeting.",
+        "54% frequently leave meetings without clarity on next steps or task ownership."
+      ],
+      "source_url": "https://www.atlassian.com/teams/resources/state-of-teams-2024"
+    },
+    {
+      "citation": "Microsoft (2023 & June 2025). Work Trend Index Annual Report ('Will AI Fix Work?', 2023) & Work Trend Index Special Report ('Breaking Down the Infinite Workday', June 2025).",
+      "evidence_level": 2,
+      "sample": "Global survey of N = 31,000 workers across 31 countries combined with trillions of anonymized Microsoft 365 productivity telemetry signals.",
+      "key_findings": [
+        "Inefficient meetings rank as the #1 workplace productivity disruptor (2023), with 55% citing unclear next steps after meetings.",
+        "Employees spend 57% of their Microsoft 365 time communicating (meetings, email, chat) vs. 43% creating.",
+        "In the June 2025 'Infinite Workday' report, workers are interrupted 275 times per day — roughly once every 2 minutes during core work hours — by meetings, emails, and chats."
+      ],
+      "source_url": "https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-the-infinite-workday"
+    },
+    {
+      "citation": "Parkinson, C. N. (1957). Parkinson's Law: The Pursuit of Progress (Chapter on the Law of Triviality / 'Bike-shedding'). Houghton Mifflin / John Murray.",
+      "evidence_level": 3,
+      "sample": "Historical management satire & institutional observation (Wikipedia: Law of triviality).",
+      "key_findings": [
+        "Parkinson's Law of Triviality states that the time spent on any agenda item is inversely proportional to the sum of money or complexity involved.",
+        "Fictional committee example: approves a £10 million nuclear reactor in minutes because few understand it, then debates a £350 bicycle shed for nearly an hour because everyone feels qualified to offer an opinion ('bike-shedding')."
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Law_of_triviality"
+    },
+    {
+      "citation": "OpenAI Whisper (2022–2025, MIT License ASR) & Google NotebookLM (2023–2025, Source-Grounded AI Research Assistant).",
+      "evidence_level": 3,
+      "sample": "Verifiable real-world software tools widely used for multilingual speech-to-text transcription (including Vietnamese) and source-grounded synthesis.",
+      "key_findings": [
+        "OpenAI Whisper converts raw meeting audio recordings into clean searchable transcripts without manual note-taking.",
+        "Google NotebookLM grounds summaries strictly in uploaded user sources (transcripts/docs) so structured prompts can extract Decisions, Owners, Deadlines, and draft a concise follow-up email in ~2 minutes."
+      ],
+      "source_url": "https://notebooklm.google.com/"
+    }
+  ],
+  "media_kit": [
+    {
+      "id": "office_meeting_room",
+      "photo": "art/loccao/office_meeting_room.jpg",
+      "photoCaption": "Phòng họp văn phòng hiện đại với bàn dài và bảng trắng (Nguồn: Breather / Wikimedia Commons)",
+      "credit": "Wikimedia Commons · File:Conference_room_table_(Unsplash).jpg (CC0)",
+      "rights": "CC0",
+      "provenance": "Real-world office conference room photograph (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conference_room_table_(Unsplash).jpg",
+      "cleared": true
+    },
+    {
+      "id": "office_notes_desk",
+      "photo": "art/loccao/office_notes_desk.jpg",
+      "photoCaption": "Nhân sự ghi chép tay biên bản trong cuộc họp bên laptop (Nguồn: Shixart1985 / Wikimedia Commons)",
+      "credit": "Wikimedia Commons · Shixart1985 (CC BY 2.0)",
+      "rights": "CC BY 2.0",
+      "provenance": "Real-world office note-taking photograph (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_note-taking_during_a_meeting_at_a_modern_office_desk.jpg",
+      "cleared": true
+    },
+    {
+      "id": "parkinson_1961",
+      "photo": "art/loccao/parkinson_1961.jpg",
+      "photoCaption": "Chân dung sử gia Cyril Northcote Parkinson tại sân bay Schiphol năm 1961 (Nguồn: Wim van Rossem / Anefo, Wikimedia Commons)",
+      "credit": "Wikimedia Commons · Wim van Rossem / Anefo 1961 (CC BY-SA 3.0 nl)",
+      "rights": "CC BY-SA 3.0 nl",
+      "provenance": "Archival press photograph from Dutch National Archives (1961)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyril_Northcote_Parkinson_(1961).jpg",
+      "cleared": true
+    },
+    {
+      "id": "audio_mic_desk",
+      "photo": "art/loccao/audio_mic_desk.jpg",
+      "photoCaption": "Micro thu âm cận cảnh — đầu vào cho quy trình tách chữ tự động bằng Whisper (Nguồn: Shixart1985 / Wikimedia Commons)",
+      "credit": "Wikimedia Commons · Shixart1985 (CC BY 2.0)",
+      "rights": "CC BY 2.0",
+      "provenance": "Real-world recording microphone photograph (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg",
+      "cleared": true
+    },
+    {
+      "id": "workspace_laptop_notes",
+      "photo": "art/loccao/workspace_laptop_notes.jpg",
+      "photoCaption": "Góc làm việc gọn gàng với laptop và cà phê sau khi nén biên bản họp trong 2 phút (Nguồn: Pixel.la / Wikimedia Commons)",
+      "credit": "Wikimedia Commons · Pixel.la (CC0)",
+      "rights": "CC0",
+      "provenance": "Real-world laptop workspace photograph (Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee-desk-laptop-notebook_(24244320481).jpg",
+      "cleared": true
+    }
+  ]
+}

@@ -40,18 +40,19 @@ def run(cmd: list[str], cwd: Path | None = None) -> None:
     subprocess.run([str(x) for x in cmd], cwd=str(cwd or ROOT), env=env, check=True)
 
 
-def render_outro_piano_wav(dest: Path, dur_s: float = 4.0, is_sleep: bool = False) -> None:
-    """Synthesize a clean warm Felt Piano arpeggio fadeout (ZERO stray voice!) for Short (4s) or Long-form (10s) Outros."""
+def render_outro_piano_wav(dest: Path, dur_s: float = 4.0, is_sleep: bool = False, is_loccao: bool = False) -> None:
+    """Synthesize a clean warm Felt Piano / Rhodes arpeggio fadeout (ZERO stray voice!) for Short or Long-form Outros."""
     import numpy as np
     from audio_v3 import SR, _add_stereo, _felt_note, _lp, _mtof, write_wav_stereo
 
     n = int(dur_s * SR)
     bed = np.zeros((n, 2), dtype=np.float64)
-    prog = (
-        [[53, 60, 64, 69, 72], [50, 57, 60, 64, 69], [48, 55, 60, 64, 67]]
-        if is_sleep
-        else [[50, 57, 60, 64, 69], [46, 53, 57, 62, 65], [48, 55, 60, 64, 67]]
-    )
+    if is_sleep:
+        prog = [[53, 60, 64, 69, 72], [50, 57, 60, 64, 69], [48, 55, 60, 64, 67]]
+    elif is_loccao:
+        prog = [[52, 59, 62, 66, 71], [48, 55, 59, 64, 67], [55, 62, 66, 69, 74]]
+    else:
+        prog = [[50, 57, 60, 64, 69], [46, 53, 57, 62, 65], [48, 55, 60, 64, 67]]
     step = 0.44
     t = 0.0
     bar = 0
@@ -137,6 +138,13 @@ def main() -> None:
     ep_id = str(episode.get("id") or slug).upper()
     ep_title = str(bundle["meta"].get("title") or slug)
     base_name = safe_episode_filename(ep_id, ep_title)
+    channel = str(episode.get("channel") or bundle.get("channel") or "bhtl").strip().lower()
+    is_loccao = channel == "loccao"
+    short_comp = "LocCao-9x16" if is_loccao else "Episode-9x16"
+    short_cover_comp = "LocCao-Cover-9x16" if is_loccao else "Episode-Cover-9x16"
+    short_outro_comp = "LocCaoOutro-9x16" if is_loccao else "ShortOutro-9x16"
+    short_outro_dur_s = 3.5 if is_loccao else 4.0
+    default_target_lufs = -14.0 if is_loccao else -14.5
 
     remotion = ["node", STUDIO / "node_modules" / "@remotion" / "cli" / "remotion-cli.js"]
     run(["node", STUDIO / "node_modules" / "typescript" / "bin" / "tsc", "--noEmit"], cwd=STUDIO)
@@ -150,13 +158,14 @@ def main() -> None:
     cover_9: Path | None = None
 
     if args.mode == "stills_qa":
-        cover_16 = qa_dir / f"{base_name} - thumb-16x9.png"
         cover_9 = qa_dir / f"{base_name} - thumb-9x16.png"
-        run([*remotion, "still", "src/index.ts", "Longform-Cover-16x9", cover_16, "--scale", str(args.scale)], cwd=STUDIO)
-        run([*remotion, "still", "src/index.ts", "Episode-Cover-9x16", cover_9, "--scale", str(args.scale)], cwd=STUDIO)
+        if not is_loccao:
+            cover_16 = qa_dir / f"{base_name} - thumb-16x9.png"
+            run([*remotion, "still", "src/index.ts", "Longform-Cover-16x9", cover_16, "--scale", str(args.scale)], cwd=STUDIO)
+        run([*remotion, "still", "src/index.ts", short_cover_comp, cover_9, "--scale", str(args.scale)], cwd=STUDIO)
         for frac, tag in ((0.08, "open"), (0.48, "mid"), (0.85, "close")):
             fnum = max(0, min(bundle["totalFrames"] - 1, int(bundle["totalFrames"] * frac)))
-            comp = "Longform-16x9" if episode.get("format") == "longform" else "Episode-9x16"
+            comp = "Longform-16x9" if (episode.get("format") == "longform" and not is_loccao) else short_comp
             run([*remotion, "still", "src/index.ts", comp, qa_dir / f"{slug}-still-{tag}.png", "--frame", str(fnum)], cwd=STUDIO)
         emit_progress("completed", 100, "Stills QA complete")
         return
@@ -251,13 +260,13 @@ def main() -> None:
     active_bundle_path = STUDIO / "src" / "episodes" / "activeBundle.json"
     orig_bundle_text = active_bundle_path.read_text(encoding="utf-8") if active_bundle_path.is_file() else ""
 
-    # ALWAYS pre-render 4.0s Paper Zine YouTube CTA Outro for EVERY Short (both standalone AND derived!)
+    # Pre-render channel-appropriate branded YouTube CTA Outro for EVERY Short (LocCaoOutro-9x16 for Loc Cao; ShortOutro-9x16 for BHTL/MindBull)
     outro_pic = qa_dir / "tmp-short-outro.mp4"
-    outro_dur_s = 4.0
+    outro_dur_s = short_outro_dur_s
     if clips:
-        emit_progress("render_shorts", 74, "Rendering 4s Paper Zine YouTube Outro card (ShortOutro-9x16)")
+        emit_progress("render_shorts", 74, f"Rendering {outro_dur_s:.1f}s branded Short Outro card ({short_outro_comp})")
         run([
-            *remotion, "render", "src/index.ts", "ShortOutro-9x16", outro_pic,
+            *remotion, "render", "src/index.ts", short_outro_comp, outro_pic,
             "--concurrency", str(args.concurrency), "--scale", str(args.scale),
             "--muted", "--codec", "h264", "--crf", "18",
         ], cwd=STUDIO)
@@ -292,7 +301,7 @@ def main() -> None:
             if clip.get("coverPhoto"):
                 tmp_bundle["meta"]["coverPhoto"] = clip["coverPhoto"]
             active_bundle_path.write_text(json.dumps(tmp_bundle, ensure_ascii=False), encoding="utf-8")
-        run([*remotion, "still", "src/index.ts", "Episode-Cover-9x16", out_thumb, "--scale", str(args.scale)], cwd=STUDIO)
+        run([*remotion, "still", "src/index.ts", short_cover_comp, out_thumb, "--scale", str(args.scale)], cwd=STUDIO)
         if orig_bundle_text:
             active_bundle_path.write_text(orig_bundle_text, encoding="utf-8")
         if cover_9 is None:
@@ -300,14 +309,14 @@ def main() -> None:
 
         # Render 9:16 frames
         run([
-            *remotion, "render", "src/index.ts", "Episode-9x16", pic,
+            *remotion, "render", "src/index.ts", short_comp, pic,
             "--frames", f"{sf}-{ef}",
             "--concurrency", str(args.concurrency), "--scale", str(args.scale),
             "--muted", "--codec", "h264", "--crf", "18",
         ], cwd=STUDIO)
 
-        # Mux 9:16 with already linear-normalized Audio 01 + gentle Felt Piano (ZERO double-loudnorm!)
-        # ALWAYS append the mandatory 4.0s Paper Zine Outro (ShortOutro-9x16) + warm Felt Piano fadeout!
+        # Mux 9:16 with already linear-normalized Audio 01 + gentle Editorial/Felt Piano (ZERO double-loudnorm!)
+        # Append channel-branded Short Outro + warm piano/Rhodes fadeout!
         if outro_pic.is_file():
             body_mp4 = qa_dir / f"tmp-{c_idx}-body.mp4"
             outro_av = qa_dir / f"tmp-{c_idx}-outro.mp4"
@@ -318,10 +327,15 @@ def main() -> None:
                 "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
                 body_mp4,
             ])
-            # Warm 4.0s Felt Piano arpeggio fadeout (ZERO stray voice bleed!) for Outro card
+            # Warm Felt Piano / Rhodes arpeggio fadeout (ZERO stray voice bleed!) for Outro card
             outro_wav = qa_dir / "tmp-outro-piano.wav"
             if not outro_wav.is_file():
-                render_outro_piano_wav(outro_wav, dur_s=outro_dur_s, is_sleep=(bundle.get("channel") == "mindbull"))
+                render_outro_piano_wav(
+                    outro_wav,
+                    dur_s=outro_dur_s,
+                    is_sleep=(bundle.get("channel") == "mindbull"),
+                    is_loccao=is_loccao,
+                )
             run([
                 ffmpeg, "-y", "-loglevel", "error",
                 "-i", outro_pic, "-i", outro_wav, "-t", f"{outro_dur_s:.4f}",
@@ -391,7 +405,7 @@ def main() -> None:
     for sm in shorts_manifest:
         sp = shorts_out_dir / sm["fileVideo"]
         if sp.is_file():
-            q = run_qa(sp, tl_path, target_lufs=float(episode.get("targetLufs", -14.5)), is_short=True)
+            q = run_qa(sp, tl_path, target_lufs=float(episode.get("targetLufs", default_target_lufs)), is_short=True)
             # Move generated QA contact sheet into exports/qa/ so exports/ stays spotless!
             if q.get("contact_sheet") and Path(q["contact_sheet"]).is_file():
                 dst_cs = qa_dir / Path(q["contact_sheet"]).name

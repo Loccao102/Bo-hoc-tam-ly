@@ -192,7 +192,7 @@ def compute_asr_clarity(wav_path: Path, expected_text: str) -> tuple[float | Non
         s = re.sub(r"[^\w\s]", " ", s.lower())
         return re.sub(r"\s+", " ", s).strip()
 
-    ratio = SequenceMatcher(None, norm(expected_text), norm(transcript)).ratio()
+    ratio = SequenceMatcher(None, norm(expected_text), norm(transcript), autojunk=False).ratio()
     return round(ratio * 100.0, 1), transcript
 
 
@@ -246,26 +246,34 @@ def synth_music_bed(duration: float, preset: str, twist_windows: list[tuple[floa
     n = int(math.ceil(duration * sr))
     bed = np.zeros((n, 2), dtype=np.float64)
     is_sleep = preset == "mindbull_sleep"
-    bpm = 72.0 if is_sleep else 82.0
+    is_loccao = preset == "loccao_editorial"
+    bpm = 72.0 if is_sleep else (92.0 if is_loccao else 82.0)
     beat_sec = 60.0 / bpm
     bar_sec = beat_sec * 4.0
 
-    # Contemplative editorial progressions (copyright-free procedural synthesis)
-    chords = (
-        [
+    # Contemplative / modern editorial progressions (copyright-free procedural synthesis)
+    if is_sleep:
+        chords = [
             [53, 60, 64, 69],  # Fmaj7
             [50, 57, 60, 64],  # Dm9
             [46, 53, 57, 62],  # Bbmaj7
             [48, 55, 60, 64],  # C6
         ]
-        if is_sleep
-        else [
+    elif is_loccao:
+        # Warm modern Vox-style Rhodes/Felt editorial progression (Em9 -> Cmaj9 -> Gmaj9 -> D6/9)
+        chords = [
+            [52, 59, 62, 66],  # Em9
+            [48, 55, 59, 64],  # Cmaj9
+            [55, 62, 66, 69],  # Gmaj9
+            [50, 57, 62, 66],  # Dmaj7
+        ]
+    else:
+        chords = [
             [50, 57, 60, 64],  # Dm9
             [46, 53, 57, 62],  # Bbmaj7
             [43, 50, 53, 58],  # Gm7
             [45, 52, 57, 62],  # Asus4
         ]
-    )
 
     n_bars = int(math.ceil(duration / bar_sec)) + 1
     for bar in range(n_bars):
@@ -278,18 +286,27 @@ def synth_music_bed(duration: float, preset: str, twist_windows: list[tuple[floa
         pad = (
             0.55 * np.sin(2 * np.pi * root_f * tp)
             + 0.25 * np.sin(2 * np.pi * _mtof(chord[1]) * tp)
-        ) * np.sin(np.pi * np.clip(tp / (bar_sec + 0.4), 0, 1)) * (0.14 if is_sleep else 0.11)
+        ) * np.sin(np.pi * np.clip(tp / (bar_sec + 0.4), 0, 1)) * (0.14 if is_sleep else (0.10 if is_loccao else 0.11))
         _add_stereo(bed, pad, t_bar, pan=0.0, gain=1.0, sr=sr)
 
-        # Gentle arpeggiated felt notes
-        pattern = [0, 1, 2, 3] if is_sleep else [0, 2, 1, 3, 2, 3, 1, 2]
+        # Gentle arpeggiated felt / Rhodes notes
+        pattern = [0, 1, 2, 3] if is_sleep else ([0, 2, 3, 1, 2, 3, 0, 2] if is_loccao else [0, 2, 1, 3, 2, 3, 1, 2])
         step = bar_sec / len(pattern)
         for k, ci in enumerate(pattern):
-            note = _felt_note(_mtof(chord[ci]), step * 2.1, sr=sr, warm=is_sleep)
+            note = _felt_note(_mtof(chord[ci]), step * (1.85 if is_loccao else 2.1), sr=sr, warm=(is_sleep or is_loccao))
             pan = -0.35 + 0.7 * (ci / 3.0)
-            _add_stereo(bed, note, t_bar + k * step, pan=pan, gain=0.85 if is_sleep else 0.95, sr=sr)
+            _add_stereo(bed, note, t_bar + k * step, pan=pan, gain=0.85 if is_sleep else (0.90 if is_loccao else 0.95), sr=sr)
 
-    bed = _lp(bed, 1500.0 if is_sleep else 2600.0, sr=sr, order=2)
+        # Subtle warm muted editorial pulse on beats 1 & 3 for Loc Cao (soft felt thump, zero harshness)
+        if is_loccao:
+            for beat_i in (0, 2):
+                p_len = int(0.11 * sr)
+                tp_b = np.arange(p_len) / sr
+                thump = np.sin(2.0 * np.pi * (72.0 * np.exp(-tp_b * 18.0) + 46.0) * tp_b)
+                thump *= np.minimum(1.0, tp_b / 0.008) * np.exp(-tp_b * 26.0) * 0.09
+                _add_stereo(bed, thump, t_bar + beat_i * beat_sec, pan=0.0, gain=1.0, sr=sr)
+
+    bed = _lp(bed, 1500.0 if is_sleep else (2250.0 if is_loccao else 2600.0), sr=sr, order=2)
 
     # Smooth fade-in and fade-out
     fi = min(n, int(1.4 * sr))
@@ -505,18 +522,30 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     if not raw_wav.is_file():
         raise FileNotFoundError(f"Voice WAV not found: {raw_wav}")
 
-    # Locked Velvet Professor EQ (calibrated to ORIGINAL tap08: warm ~1630Hz centroid, ~2.2% softness, ZERO harshness!)
+    # Voice EQ: Velvet Professor for BHTL/MindBull; Warm Crisp Editorial for Loc Cao
+    is_loccao = str(episode.get("channel") or "").strip().lower() == "loccao"
     pace = float(np.clip(pace, 0.94, 1.04))
     polished_wav = ep_dir / "audio" / f"voice_{slug}_polished.wav"
-    af_chain = (
-        "highpass=f=65,"
-        "equalizer=f=165:width_type=o:width=1.4:g=2.4,"
-        "equalizer=f=3200:width_type=o:width=1.5:g=-3.4,"
-        "equalizer=f=5800:width_type=o:width=1.2:g=-3.0,"
-        "lowpass=f=7600,"
-        "acompressor=threshold=-22dB:ratio=1.55:attack=22:release=260:makeup=1.0,"
-        "alimiter=limit=0.92"
-    )
+    if is_loccao:
+        af_chain = (
+            "highpass=f=68,"
+            "equalizer=f=165:width_type=o:width=1.4:g=1.9,"
+            "equalizer=f=3200:width_type=o:width=1.5:g=-2.2,"
+            "equalizer=f=5800:width_type=o:width=1.2:g=-2.4,"
+            "lowpass=f=8200,"
+            "acompressor=threshold=-21dB:ratio=1.6:attack=18:release=240:makeup=1.0,"
+            "alimiter=limit=0.92"
+        )
+    else:
+        af_chain = (
+            "highpass=f=65,"
+            "equalizer=f=165:width_type=o:width=1.4:g=2.4,"
+            "equalizer=f=3200:width_type=o:width=1.5:g=-3.4,"
+            "equalizer=f=5800:width_type=o:width=1.2:g=-3.0,"
+            "lowpass=f=7600,"
+            "acompressor=threshold=-22dB:ratio=1.55:attack=22:release=260:makeup=1.0,"
+            "alimiter=limit=0.92"
+        )
     if abs(pace - 1.0) > 0.005:
         af_chain = f"atempo={pace:.4f}," + af_chain
     subprocess.run(
@@ -672,9 +701,10 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
 
     # Locked Audio 01 + Gentle Background Music Layer + Warm Emotional Twist Buildup Swell
     is_sleep = episode.get("audioStyle") == "sleep" or episode.get("musicPreset") == "mindbull_sleep"
-    bed = synth_music_bed(duration, episode.get("musicPreset", "zine_documentary"), twist_windows, sr=sr)
-    # Extra warm gentle low-pass so background piano stays silky beneath Audio 01 voice
-    bed = _lp(bed, 1600.0 if is_sleep else 2000.0, sr=sr, order=2)
+    music_preset = episode.get("musicPreset") or ("loccao_editorial" if is_loccao else "zine_documentary")
+    bed = synth_music_bed(duration, music_preset, twist_windows, sr=sr)
+    # Extra warm gentle low-pass so background piano/Rhodes stays silky beneath Audio 01 voice
+    bed = _lp(bed, 1600.0 if is_sleep else (2100.0 if is_loccao else 2000.0), sr=sr, order=2)
     twist_fx = synth_twist_buildup(duration, twist_windows, is_sleep=is_sleep, sr=sr)
 
     # Smooth sidechain ducking envelope from speech RMS (gentle bed underneath Audio 01!)
@@ -694,7 +724,7 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     write_wav_stereo(tmp_mix, raw_mix, sr=sr)
     write_wav_stereo(tmp_nm, raw_nomusic, sr=sr)
 
-    target_lufs = float(episode.get("targetLufs") or (-14.5))
+    target_lufs = float(episode.get("targetLufs") or (-14.0 if is_loccao else -14.5))
     master_mix = ep_dir / "audio" / f"master_{slug}_mix.wav"
     master_nm = ep_dir / "audio" / f"master_{slug}_nomusic.wav"
     loudnorm_wav(tmp_mix, master_mix, target_lufs=target_lufs, tp=-1.5)

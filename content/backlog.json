@@ -1,20 +1,16 @@
 {
   "generated_from": "Ke_hoach_noi_dung_3_thang_DA_DOI_CHIEU.xlsx",
   "summary": {
-    "total_episodes": 252,
+    "total": 252,
     "by_channel": {
-      "bhtl": 96,
       "loccao": 84,
+      "bhtl": 96,
       "mindbull": 72
     },
-    "by_status": {
-      "approved": 35,
-      "idea": 194,
-      "qa_review": 7,
-      "duplicate_blocked": 13,
-      "published": 3
-    },
-    "research_packs": 14
+    "longforms": 36,
+    "shorts": 216,
+    "duplicate_blocked": 13,
+    "shared_research_packs": 15
   },
   "research_packs": [
     {
@@ -645,6 +641,126 @@
       "media_kit": [],
       "rights_verified": true,
       "git_path": "content/research-packs/rp-echo-chamber/pack.json"
+    },
+    {
+      "id": "rp-lc-s3-01",
+      "topic_slug": "rp-lc-s3-01",
+      "title": "Họp quá tải & Quy trình AI nén buổi họp 60 phút thành 2 phút (HBR 2017 · Atlassian 2024 · Microsoft 2025 · Parkinson 1957 · Whisper & NotebookLM)",
+      "lane": "practical_ai_productivity",
+      "linked_episodes": [
+        "LC-01"
+      ],
+      "studies": [
+        {
+          "citation": "Perlow, L. A., Hadley, C. N., & Eun, E. (2017). Stop the Meeting Madness: How to Free Up Time for Meaningful Work. Harvard Business Review, 95(4), 62–69 (July–August 2017).",
+          "evidence_level": 1,
+          "sample": "N = 182 senior managers surveyed across a range of industries, paired with multi-year field interventions.",
+          "key_findings": [
+            "71% of senior managers said meetings are unproductive and inefficient.",
+            "65% said meetings keep them from completing their own work.",
+            "64% said meetings come at the expense of deep thinking.",
+            "62% said meetings miss opportunities to bring the team closer together."
+          ],
+          "source_url": "https://hbr.org/2017/07/stop-the-meeting-madness"
+        },
+        {
+          "citation": "Atlassian (2024). State of Teams 2024: Meeting Effectiveness & Workplace Overload Report.",
+          "evidence_level": 2,
+          "sample": "N = 5,000 knowledge workers surveyed across 4 continents.",
+          "key_findings": [
+            "78% of knowledge workers say they are expected to attend so many meetings it is hard to get their actual work done.",
+            "72% of meetings are considered ineffective at accomplishing their goals.",
+            "77% frequently attend meetings whose only concrete outcome is scheduling another follow-up meeting.",
+            "54% frequently leave meetings without clarity on next steps or task ownership."
+          ],
+          "source_url": "https://www.atlassian.com/teams/resources/state-of-teams-2024"
+        },
+        {
+          "citation": "Microsoft (2023 & June 2025). Work Trend Index Annual Report ('Will AI Fix Work?', 2023) & Work Trend Index Special Report ('Breaking Down the Infinite Workday', June 2025).",
+          "evidence_level": 2,
+          "sample": "Global survey of N = 31,000 workers across 31 countries combined with trillions of anonymized Microsoft 365 productivity telemetry signals.",
+          "key_findings": [
+            "Inefficient meetings rank as the #1 workplace productivity disruptor (2023), with 55% citing unclear next steps after meetings.",
+            "Employees spend 57% of their Microsoft 365 time communicating (meetings, email, chat) vs. 43% creating.",
+            "In the June 2025 'Infinite Workday' report, workers are interrupted 275 times per day — roughly once every 2 minutes during core work hours — by meetings, emails, and chats."
+          ],
+          "source_url": "https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-the-infinite-workday"
+        },
+        {
+          "citation": "Parkinson, C. N. (1957). Parkinson's Law: The Pursuit of Progress (Chapter on the Law of Triviality / 'Bike-shedding'). Houghton Mifflin / John Murray.",
+          "evidence_level": 3,
+          "sample": "Historical management satire & institutional observation (Wikipedia: Law of triviality).",
+          "key_findings": [
+            "Parkinson's Law of Triviality states that the time spent on any agenda item is inversely proportional to the sum of money or complexity involved.",
+            "Fictional committee example: approves a £10 million nuclear reactor in minutes because few understand it, then debates a £350 bicycle shed for nearly an hour because everyone feels qualified to offer an opinion ('bike-shedding')."
+          ],
+          "source_url": "https://en.wikipedia.org/wiki/Law_of_triviality"
+        },
+        {
+          "citation": "OpenAI Whisper (2022–2025, MIT License ASR) & Google NotebookLM (2023–2025, Source-Grounded AI Research Assistant).",
+          "evidence_level": 3,
+          "sample": "Verifiable real-world software tools widely used for multilingual speech-to-text transcription (including Vietnamese) and source-grounded synthesis.",
+          "key_findings": [
+            "OpenAI Whisper converts raw meeting audio recordings into clean searchable transcripts without manual note-taking.",
+            "Google NotebookLM grounds summaries strictly in uploaded user sources (transcripts/docs) so structured prompts can extract Decisions, Owners, Deadlines, and draft a concise follow-up email in ~2 minutes."
+          ],
+          "source_url": "https://notebooklm.google.com/"
+        }
+      ],
+      "media_kit": [
+        {
+          "id": "office_meeting_room",
+          "photo": "art/loccao/office_meeting_room.jpg",
+          "photoCaption": "Phòng họp văn phòng hiện đại với bàn dài và bảng trắng (Nguồn: Breather / Wikimedia Commons)",
+          "credit": "Wikimedia Commons · File:Conference_room_table_(Unsplash).jpg (CC0)",
+          "rights": "CC0",
+          "provenance": "Real-world office conference room photograph (Wikimedia Commons)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conference_room_table_(Unsplash).jpg",
+          "cleared": true
+        },
+        {
+          "id": "office_notes_desk",
+          "photo": "art/loccao/office_notes_desk.jpg",
+          "photoCaption": "Nhân sự ghi chép tay biên bản trong cuộc họp bên laptop (Nguồn: Shixart1985 / Wikimedia Commons)",
+          "credit": "Wikimedia Commons · Shixart1985 (CC BY 2.0)",
+          "rights": "CC BY 2.0",
+          "provenance": "Real-world office note-taking photograph (Wikimedia Commons)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_note-taking_during_a_meeting_at_a_modern_office_desk.jpg",
+          "cleared": true
+        },
+        {
+          "id": "parkinson_1961",
+          "photo": "art/loccao/parkinson_1961.jpg",
+          "photoCaption": "Chân dung sử gia Cyril Northcote Parkinson tại sân bay Schiphol năm 1961 (Nguồn: Wim van Rossem / Anefo, Wikimedia Commons)",
+          "credit": "Wikimedia Commons · Wim van Rossem / Anefo 1961 (CC BY-SA 3.0 nl)",
+          "rights": "CC BY-SA 3.0 nl",
+          "provenance": "Archival press photograph from Dutch National Archives (1961)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyril_Northcote_Parkinson_(1961).jpg",
+          "cleared": true
+        },
+        {
+          "id": "audio_mic_desk",
+          "photo": "art/loccao/audio_mic_desk.jpg",
+          "photoCaption": "Micro thu âm cận cảnh — đầu vào cho quy trình tách chữ tự động bằng Whisper (Nguồn: Shixart1985 / Wikimedia Commons)",
+          "credit": "Wikimedia Commons · Shixart1985 (CC BY 2.0)",
+          "rights": "CC BY 2.0",
+          "provenance": "Real-world recording microphone photograph (Wikimedia Commons)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg",
+          "cleared": true
+        },
+        {
+          "id": "workspace_laptop_notes",
+          "photo": "art/loccao/workspace_laptop_notes.jpg",
+          "photoCaption": "Góc làm việc gọn gàng với laptop và cà phê sau khi nén biên bản họp trong 2 phút (Nguồn: Pixel.la / Wikimedia Commons)",
+          "credit": "Wikimedia Commons · Pixel.la (CC0)",
+          "rights": "CC0",
+          "provenance": "Real-world laptop workspace photograph (Wikimedia Commons)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee-desk-laptop-notebook_(24244320481).jpg",
+          "cleared": true
+        }
+      ],
+      "rights_verified": true,
+      "git_path": "content/research-packs/rp-lc-s3-01/pack.json"
     }
   ],
   "episodes": [
@@ -665,12 +781,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "a16d528cffd2",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l01-5-cai-bay-tam-ly-pha-hong-muc-tieu-cuoi-nam.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1MNIDv0pRs6siVB8VdjZ1vkPehE9Nuv4L"
+      "script_git_path": "content/episodes/bhtl/bhtl-l01-5-cai-bay-tam-ly-pha-hong-muc-tieu-cuoi-nam.md"
     },
     {
       "id": "BHTL-L02",
@@ -689,12 +804,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "038027a8e12a",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1ZNhysyaOI8caKcz3rihpJX0ZzOxdgWRP"
+      "script_git_path": "content/episodes/bhtl/bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau.md"
     },
     {
       "id": "BHTL-L03",
@@ -740,8 +854,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l04-quyen-luc-va-su-phuc-tung.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1L1kSR6lEDy1iSEcl83_Mkr0ygbkpGeZ-"
+      "script_git_path": "content/episodes/bhtl/bhtl-l04-quyen-luc-va-su-phuc-tung.md"
     },
     {
       "id": "BHTL-L05",
@@ -760,12 +873,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "e3492b89447b",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l05-co-don-giua-thoi-dai-sieu-ket-noi.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1S3OWO-pmVEn2SqaMCk3K1SIV9XIs_0PE"
+      "script_git_path": "content/episodes/bhtl/bhtl-l05-co-don-giua-thoi-dai-sieu-ket-noi.md"
     },
     {
       "id": "BHTL-L06",
@@ -784,12 +896,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "04226cc5e7ac",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l06-khoa-hoc-ve-su-tri-hoan.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1qdBJWaataCXWQ6ADgsIFCWMLScFxwBIN"
+      "script_git_path": "content/episodes/bhtl/bhtl-l06-khoa-hoc-ve-su-tri-hoan.md"
     },
     {
       "id": "BHTL-L07",
@@ -808,12 +919,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "e72dae8990b6",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l07-nghe-thuat-thuyet-phuc-6-vu-khi-cialdini.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1ZWWp1G3_YKzJ5TT9JYmvWBZnXgKt12F5"
+      "script_git_path": "content/episodes/bhtl/bhtl-l07-nghe-thuat-thuyet-phuc-6-vu-khi-cialdini.md"
     },
     {
       "id": "BHTL-L08",
@@ -947,7 +1057,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "4d17d331ae63",
       "language": "vi",
-      "status": "published",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
@@ -970,7 +1080,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "8870f5f11564",
       "language": "vi",
-      "status": "published",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
@@ -1016,12 +1126,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "e27e35bdd6bc",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s05-quan-he-ban-xa-hoi-parasocial.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1XUXzq3y6cTjbBewuwKCE4OXOD79xLSG-"
+      "script_git_path": "content/episodes/bhtl/bhtl-s05-quan-he-ban-xa-hoi-parasocial.md"
     },
     {
       "id": "BHTL-S06",
@@ -1040,12 +1149,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "c860f5602282",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s06-dinh-luat-parkinson.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1yZbbgmWUWhv3k_7iEx8XYYhxm8KrDvSg"
+      "script_git_path": "content/episodes/bhtl/bhtl-s06-dinh-luat-parkinson.md"
     },
     {
       "id": "BHTL-S08",
@@ -1064,12 +1172,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "ae5f676edf0d",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s08-thi-nghiem-hang-cuop-robbers-cave.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1MVqEWPAiauy5KHjVLU1uHxODzhWeHsPy"
+      "script_git_path": "content/episodes/bhtl/bhtl-s08-thi-nghiem-hang-cuop-robbers-cave.md"
     },
     {
       "id": "BHTL-S09",
@@ -1088,12 +1195,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "3ab217d3c03a",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1-1YTdpuESQSFCbbikdaJUsW40grUFn_n"
+      "script_git_path": "content/episodes/bhtl/bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance.md"
     },
     {
       "id": "BHTL-S10",
@@ -1112,12 +1218,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "ea5fdb8e5229",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s10-phan-no-lan-truyen-moral-outrage.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1HGHQW0mf11zUtcfS5akgoW_P-0ryC9tb"
+      "script_git_path": "content/episodes/bhtl/bhtl-s10-phan-no-lan-truyen-moral-outrage.md"
     },
     {
       "id": "BHTL-S11",
@@ -1136,12 +1241,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "10137784bb96",
       "language": "vi",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s11-hieu-ung-phubbing.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1mDSgxIoBTMC0s-_yxNBd3x37C-Vdjid3"
+      "script_git_path": "content/episodes/bhtl/bhtl-s11-hieu-ung-phubbing.md"
     },
     {
       "id": "BHTL-S13",
@@ -2322,7 +2426,7 @@
       "format": "short",
       "source_type": "independent",
       "parent_episode_id": null,
-      "research_pack_id": null,
+      "research_pack_id": "rp-lc-s3-01",
       "month_bucket": "Tháng 1 (12/2026)",
       "week_label": "Tuần 1",
       "pillar": "Nhánh 1: Thực chiến AI & Hệ thống 1 người (40%)",
@@ -2333,11 +2437,11 @@
       "cta_asset": "Comment \"HOP\" nhận mẫu prompt",
       "narrative_fingerprint": "036c1976a224",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": "Có liên quan video “3 quy trình AI cắt nửa thời gian làm việc” và “3 quy trình sử dụng AI cho dân văn phòng”; chỉ sản xuất nếu góc cụ thể khác rõ.",
       "production_note": "Cần rà soát trùng lặp",
       "publish_status": "Chưa xác nhận",
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-01-bien-buoi-hop-1-tieng-thanh-2-phut.md"
     },
     {
       "id": "LC-02",
@@ -4407,8 +4511,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l07-obedience-blueprint.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/14bHcE62Hzf4wDI-ILFyOJVMWSF2xnNBX"
+      "script_git_path": "content/episodes/mindbull/mb-l07-obedience-blueprint.md"
     },
     {
       "id": "MB-L08",
@@ -4450,12 +4553,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "aef4042374a5",
       "language": "en",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l09-alone-together-modern-loneliness.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/1ac1y1MrNqVOXbfHPiZd35a7bOCWOtynn"
+      "script_git_path": "content/episodes/mindbull/mb-l09-alone-together-modern-loneliness.md"
     },
     {
       "id": "MB-L10",
@@ -4520,12 +4622,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "11e3d728169a",
       "language": "en",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l12-why-procrastination-is-emotional-regulation.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/16vqlndMJs9MXmZTife7kYdaugh128iIj"
+      "script_git_path": "content/episodes/mindbull/mb-l12-why-procrastination-is-emotional-regulation.md"
     },
     {
       "id": "MB-L13",
@@ -4544,12 +4645,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "9d62a719619d",
       "language": "en",
-      "status": "approved",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l13-architecture-of-persuasion-6-cialdini-triggers.md",
-      "drive_folder_url": "https://drive.google.com/drive/folders/10DAsIz1kCHR8J56VxveWRDJCQBqnEsll"
+      "script_git_path": "content/episodes/mindbull/mb-l13-architecture-of-persuasion-6-cialdini-triggers.md"
     },
     {
       "id": "MB-L14",
@@ -4821,12 +4921,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "2b53ddfd780f",
       "language": "vi",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1kSaKXlaPvL4yiio4lW-sncOrxuBe4ns5"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S07",
@@ -4845,12 +4944,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "c530a9ce8765",
       "language": "vi",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1GwdcvZsla7A7q7INisrIppGGJILyUDJW"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S12",
@@ -4892,12 +4990,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "30233d92cc98",
       "language": "vi",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1kSaKXlaPvL4yiio4lW-sncOrxuBe4ns5"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S18",
@@ -4916,7 +5013,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "f41c39c54c81",
       "language": "vi",
-      "status": "qa_review",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
@@ -4939,7 +5036,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "8c9a546b55d6",
       "language": "vi",
-      "status": "qa_review",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
@@ -4962,12 +5059,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "4d5137652196",
       "language": "vi",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1ibcmfNh3ttcjeUdEacMj9punIF7RomCu"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S21",
@@ -4986,12 +5082,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "60e3292702cc",
       "language": "vi",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1ibcmfNh3ttcjeUdEacMj9punIF7RomCu"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S22",
@@ -5056,12 +5151,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "a9678110026d",
       "language": "vi",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1GwdcvZsla7A7q7INisrIppGGJILyUDJW"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S40",
@@ -5080,12 +5174,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "8f4290efcfa0",
       "language": "vi",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1yd9xSB5QpTKcq5_DXPk-4t4EjOe6tYM5"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S41",
@@ -5104,12 +5197,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "cb8388fd3d68",
       "language": "vi",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1yd9xSB5QpTKcq5_DXPk-4t4EjOe6tYM5"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S42",
@@ -5588,7 +5680,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "1d74964ee79e",
       "language": "en",
-      "status": "qa_review",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
@@ -5611,7 +5703,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "eaf80e2a72db",
       "language": "en",
-      "status": "qa_review",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
@@ -5680,12 +5772,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "08f1962efc81",
       "language": "en",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1DhK9HTLXiEo1TukrMMfVO5q7UI3aXYvX"
+      "script_git_path": null
     },
     {
       "id": "MB-S15",
@@ -5704,12 +5795,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "86a1c3dfe8cb",
       "language": "en",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1DhK9HTLXiEo1TukrMMfVO5q7UI3aXYvX"
+      "script_git_path": null
     },
     {
       "id": "MB-S16",
@@ -5820,12 +5910,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "de78303048c5",
       "language": "en",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1WnbBY4Es-fRPkrZLDanymvKdDYto3mHl"
+      "script_git_path": null
     },
     {
       "id": "MB-S21",
@@ -5844,12 +5933,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "dc3d4756e905",
       "language": "en",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/1WnbBY4Es-fRPkrZLDanymvKdDYto3mHl"
+      "script_git_path": null
     },
     {
       "id": "MB-S22",
@@ -5891,12 +5979,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "19af1071f106",
       "language": "en",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/12KUh-qY2TscNroLwAOnE9aCBjsqNHu5y"
+      "script_git_path": null
     },
     {
       "id": "MB-S24",
@@ -5915,12 +6002,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "f4de02c460b4",
       "language": "en",
-      "status": "approved",
+      "status": "idea",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null,
-      "drive_folder_url": "https://drive.google.com/drive/folders/12KUh-qY2TscNroLwAOnE9aCBjsqNHu5y"
+      "script_git_path": null
     },
     {
       "id": "MB-S25",
