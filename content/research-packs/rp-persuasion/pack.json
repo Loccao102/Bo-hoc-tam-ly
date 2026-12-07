@@ -1,0 +1,50 @@
+{
+  "id": "rp-persuasion",
+  "topic_slug": "rp-persuasion",
+  "title": "6 vũ khí thuyết phục của Cialdini (Cialdini 1984 · Dennis Regan 1971 · Freedman & Fraser 1966 · Worchel 1975)",
+  "lane": "social_influence",
+  "linked_episodes": ["BHTL-L07", "BHTL-S40", "BHTL-S41", "MB-L13"],
+  "rights_verified": true,
+  "studies": [
+    {
+      "citation": "Cialdini, R. B. (1984 / 2021). Influence: The Psychology of Persuasion. Harper Business.",
+      "evidence_level": 1,
+      "sample": "3 years of undercover participant observation across sales, fundraising & advertising + decades of controlled experiments.",
+      "key_findings": [
+        "Identified 6 core mental shortcuts ('click, whirr' triggers): Reciprocity, Commitment & Consistency, Social Proof, Authority, Liking, and Scarcity."
+      ]
+    },
+    {
+      "citation": "Regan, D. T. (1971). Effects of a favor and liking on compliance. Journal of Experimental Social Psychology, 7(6), 627–639.",
+      "evidence_level": 1,
+      "sample": "N = 81 Cornell University participants rating paintings alongside confederate 'Joe'.",
+      "key_findings": [
+        "Receiving an unrequested 10-cent bottle of Coca-Cola caused participants to buy 2× more 25-cent raffle tickets — even when they actively disliked Joe!"
+      ]
+    },
+    {
+      "citation": "Freedman, J. L., & Fraser, S. C. (1966). Compliance without pressure: The foot-in-the-door technique. Journal of Personality and Social Psychology, 4(2), 195–202.",
+      "evidence_level": 1,
+      "sample": "Stanford field experiment with California suburban homeowners.",
+      "key_findings": [
+        "Cold request to install a huge ugly 'Drive Carefully' lawn sign: only 17% agreed.",
+        "After agreeing 2 weeks earlier to a tiny 3-inch 'Be a Safe Driver' window sticker: 76% agreed (a 4.5× surge!)."
+      ]
+    },
+    {
+      "citation": "Worchel, S., Lee, J., & Adewole, A. (1975). Effects of supply and demand on ratings of object value. Journal of Personality and Social Psychology, 32(5), 906–914.",
+      "evidence_level": 1,
+      "sample": "N = 200 female undergraduates rating identical chocolate chip cookies.",
+      "key_findings": [
+        "Identical cookies in a jar with only 2 cookies were rated far tastier and more valuable than cookies in a 10-cookie jar — especially when supply dropped suddenly from 10 to 2 due to 'high demand'."
+      ]
+    }
+  ],
+  "media_kit": [
+    {"id": "robert_cialdini", "photo": "art/experiments/robert_cialdini.jpg", "photoCaption": "GS. Robert Cialdini — Cha đẻ học thuyết 6 Vũ khí Thuyết phục (Nguồn: Viktorbuehler / Wikimedia Commons, CC BY-SA 3.0)", "credit": "Wikimedia Commons · File:Cialdini_Kolind_ZURICH.MINDS.jpg", "rights": "CC BY-SA 3.0", "cleared": true},
+    {"id": "cialdini_book", "photo": "art/experiments/cialdini_book.jpg", "photoCaption": "Cuốn sách kinh điển 'Influence' của Robert Cialdini (Nguồn: Jakub Šafránek / Wikimedia Commons, CC BY-SA 3.0)", "credit": "Wikimedia Commons · File:Robert_B_Cialdini_-_Influence_-_The_Psychology_of_Persuasion.JPG", "rights": "CC BY-SA 3.0", "cleared": true},
+    {"id": "coca_cola_vintage", "photo": "art/experiments/coca_cola_vintage.jpg", "photoCaption": "Quảng cáo Coca-Cola cổ điển — đạo cụ nổi tiếng trong thí nghiệm Dennis Regan 1971 (Nguồn: Wikimedia Commons, Public Domain)", "credit": "Wikimedia Commons · File:Coca-Cola_ad_1923-09.png", "rights": "Public Domain", "cleared": true},
+    {"id": "drive_carefully_sign", "photo": "art/experiments/drive_carefully_sign.jpg", "photoCaption": "Biển báo 'Please Drive Carefully' — biểu tượng thí nghiệm Chân trong cửa 1966 (Nguồn: Jonathan Billinger / Wikimedia Commons, CC BY-SA 2.0)", "credit": "Wikimedia Commons · Please Drive Carefully Sign", "rights": "CC BY-SA 2.0", "cleared": true},
+    {"id": "cookies_jar", "photo": "art/experiments/cookies_jar.jpg", "photoCaption": "Bánh quy sô-cô-la — thí nghiệm hũ bánh khan hiếm của Worchel 1975 (Nguồn: Evan-Amos / Wikimedia Commons, Public Domain)", "credit": "Wikimedia Commons · File:Choc-Chip-Cookie.jpg", "rights": "Public Domain", "cleared": true}
+  ]
+}

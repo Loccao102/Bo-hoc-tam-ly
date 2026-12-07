@@ -1,0 +1,51 @@
+{
+  "id": "rp-loneliness",
+  "topic_slug": "rp-loneliness",
+  "title": "Cô đơn thời siêu kết nối (Holt-Lunstad 2010 · Robin Dunbar 1992 · Sherry Turkle 2011 · Harvard 85-Year Study)",
+  "lane": "modern_social_psych",
+  "linked_episodes": ["BHTL-L05", "BHTL-S20", "BHTL-S21", "MB-L09", "MB-S14", "MB-S15"],
+  "rights_verified": true,
+  "studies": [
+    {
+      "citation": "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social Relationships and Mortality Risk: A Meta-analytic Review. PLoS Medicine, 7(7), e1000316.",
+      "evidence_level": 1,
+      "sample": "Meta-analysis of 148 longitudinal studies (N = 308,849 participants, followed avg 7.5 years).",
+      "key_findings": [
+        "People with stronger social relationships had a 50% increased likelihood of survival.",
+        "Mortality risk of chronic social isolation/loneliness is comparable to smoking 15 cigarettes a day — exceeding obesity and physical inactivity."
+      ]
+    },
+    {
+      "citation": "Dunbar, R. I. M. (1992). Neocortex size as a constraint on group size in primates. Journal of Human Evolution, 22(6), 469–493.",
+      "evidence_level": 1,
+      "sample": "Comparative primate neocortex-to-group-size regression + human social network analyses.",
+      "key_findings": [
+        "Human neocortex constrains stable, trust-based social relationships to ~150 people (mean ~148), layered roughly as 5 intimate confidants, 15 close friends, 50 good friends, and 150 meaningful contacts."
+      ]
+    },
+    {
+      "citation": "Turkle, S. (2011). Alone Together: Why We Expect More from Technology and Less from Each Other. Basic Books (MIT).",
+      "evidence_level": 2,
+      "sample": "15+ years of qualitative interviews & field observations across hundreds of teens and adults.",
+      "key_findings": [
+        "Digital messaging offers the illusion of companionship without the vulnerability and friction of real presence, leaving nervous systems chronically under-nourished."
+      ]
+    },
+    {
+      "citation": "Waldinger, R., & Schulz, M. (2023). The Good Life: Lessons from the World's Longest Scientific Study of Happiness (Harvard Study of Adult Development, 1938–present).",
+      "evidence_level": 1,
+      "sample": "85+ year longitudinal cohort tracking 724 original participants and 1,300+ descendants.",
+      "key_findings": [
+        "Quality of close, warm relationships at age 50 predicted physical health and longevity at age 80 better than cholesterol levels, income, or fame."
+      ]
+    }
+  ],
+  "media_kit": [
+    {"id": "smartphone_subway", "photo": "art/experiments/smartphone_subway.jpg", "photoCaption": "Hành khách tàu điện ngầm New York cùng cúi nhìn màn hình (Nguồn: Billie Grace Ward / Wikimedia Commons, CC BY 2.0)", "credit": "Wikimedia Commons · File:NYCS_smartphones_vc.jpg", "rights": "CC BY 2.0", "cleared": true},
+    {"id": "robin_dunbar", "photo": "art/experiments/robin_dunbar.jpg", "photoCaption": "GS. Robin Dunbar — ĐH Oxford, tác giả Con số Dunbar 150 (Nguồn: Wikimedia Commons, CC BY-SA 2.0)", "credit": "Wikimedia Commons · File:Robin_Dunbar_(6293027302).jpg", "rights": "CC BY-SA 2.0", "cleared": true},
+    {"id": "oxford_university", "photo": "art/experiments/oxford_university.jpg", "photoCaption": "Thư viện Radcliffe Camera, ĐH Oxford (Nguồn: Eugene Birchall / Wikimedia Commons, CC BY-SA 2.0)", "credit": "Wikimedia Commons · Radcliffe Camera Oxford", "rights": "CC BY-SA 2.0", "cleared": true},
+    {"id": "sherry_turkle", "photo": "art/experiments/sherry_turkle.jpg", "photoCaption": "GS. Sherry Turkle (MIT) — Tác giả 'Alone Together' (Nguồn: Wikimedia Commons, CC BY-SA 2.0)", "credit": "Wikimedia Commons · File:Sherry_Turkle.jpg", "rights": "CC BY-SA 2.0", "cleared": true},
+    {"id": "mit_dome", "photo": "art/experiments/mit_dome.jpg", "photoCaption": "Viện Công nghệ MIT — nơi GS. Sherry Turkle nghiên cứu công nghệ & cô đơn (Nguồn: Wikimedia Commons, Public Domain)", "credit": "Wikimedia Commons · File:Great_Dome,_MIT_-_IMG_8390.JPG", "rights": "Public Domain", "cleared": true},
+    {"id": "harvard_yard", "photo": "art/experiments/harvard_yard.jpg", "photoCaption": "Khuôn viên ĐH Harvard — nơi thực hiện nghiên cứu hạnh phúc 85 năm (Nguồn: Wikimedia Commons, Public Domain)", "credit": "Wikimedia Commons · File:Holworthy_Gate_(Harvard_Yard)_-_IMG_8982.JPG", "rights": "Public Domain", "cleared": true}
+  ]
+}

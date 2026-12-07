@@ -1,0 +1,50 @@
+{
+  "id": "rp-procrastination",
+  "topic_slug": "rp-procrastination",
+  "title": "Khoa học về sự trì hoãn (Sirois & Pychyl 2013 · Hershfield 2009 fMRI · Steel 2007 · Zeigarnik 1927)",
+  "lane": "behavioral_neuroscience",
+  "linked_episodes": ["BHTL-L06", "BHTL-S22", "BHTL-S23", "MB-L12"],
+  "rights_verified": true,
+  "studies": [
+    {
+      "citation": "Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. Psychological Bulletin, 133(1), 65–94.",
+      "evidence_level": 1,
+      "sample": "Meta-analysis across 691 correlations from decades of procrastination studies.",
+      "key_findings": [
+        "80% to 95% of college students procrastinate regularly, and 15% to 20% of adults suffer chronic, life-disrupting procrastination.",
+        "Task aversiveness, delay, and impulsivity drive procrastination far more than laziness or poor calendars."
+      ]
+    },
+    {
+      "citation": "Sirois, F., & Pychyl, T. (2013). Procrastination and the Priority of Short-Term Mood Regulation: Consequences for Future Self. Social and Personality Psychology Compass, 7(2), 115–127.",
+      "evidence_level": 1,
+      "sample": "Theoretical & empirical synthesis of affect-regulation studies.",
+      "key_findings": [
+        "Procrastination is an emotional regulation problem ('short-term mood repair'), NOT a time-management flaw: the brain flees anxiety, boredom, or fear of failure by grabbing quick dopamine."
+      ]
+    },
+    {
+      "citation": "Ersner-Hershfield, H., Wimmer, G. E., & Knutson, B. (2009). Saving for the future self: neural measures of future self-continuity predict temporal discounting. Social Cognitive and Affective Neuroscience, 4(2), 85–92.",
+      "evidence_level": 1,
+      "sample": "fMRI neuroimaging study at Stanford University.",
+      "key_findings": [
+        "When thinking about their future self 10 years away, participants' medial prefrontal cortex fired like they were thinking about a complete stranger — making it psychologically effortless to dump hard work onto 'Tomorrow You'."
+      ]
+    },
+    {
+      "citation": "Zeigarnik, B. (1927). Das Behalten erledigter und unerledigter Handlungen (On Finished and Unfinished Tasks). Psychologische Forschung, 9, 1–85.",
+      "evidence_level": 2,
+      "sample": "Experimental memory recall trials inspired by Vienna café waiters.",
+      "key_findings": [
+        "Interrupted/unfinished tasks stay active in working memory nearly twice as strongly as completed ones — explaining why starting for just 2 tiny minutes creates natural psychological pull to keep going."
+      ]
+    }
+  ],
+  "media_kit": [
+    {"id": "smartphone_subway", "photo": "art/experiments/smartphone_subway.jpg", "photoCaption": "Thoát ly cảm xúc khó chịu bằng màn hình điện thoại (Nguồn: Billie Grace Ward / Wikimedia Commons, CC BY 2.0)", "credit": "Wikimedia Commons · File:NYCS_smartphones_vc.jpg", "rights": "CC BY 2.0", "cleared": true},
+    {"id": "fmri_brain", "photo": "art/experiments/fmri_brain.jpg", "photoCaption": "Hình ảnh quét não bộ & hoạt động vỏ não trước trán (Nguồn: Wikimedia Commons, CC BY-SA 4.0)", "credit": "Wikimedia Commons · File:Cross-Excitation.jpg", "rights": "CC BY-SA 4.0", "cleared": true},
+    {"id": "stanford_jordan_hall", "photo": "art/experiments/stanford_jordan_hall.jpg", "photoCaption": "Khoa Tâm lý ĐH Stanford (Jordan Hall) — nơi Hal Hershfield quét fMRI 'bản thân tương lai' (Nguồn: Wikimedia Commons, CC BY-SA 4.0)", "credit": "Wikimedia Commons · File:Jordan_Hall_Stanford.jpg", "rights": "CC BY-SA 4.0", "cleared": true},
+    {"id": "bluma_zeigarnik", "photo": "art/experiments/bluma_zeigarnik.jpg", "photoCaption": "Nhà tâm lý học Bluma Zeigarnik (1900–1988) — Tác giả Hiệu ứng Zeigarnik (Nguồn: Wikimedia Commons, Public Domain)", "credit": "Wikimedia Commons · File:Bluma_Zeigarnik,_1970-1980s.jpg", "rights": "Public Domain", "cleared": true},
+    {"id": "zeigarnik_waiter", "photo": "art/experiments/zeigarnik_waiter.jpg", "photoCaption": "Ảnh tư liệu bồi bàn ghi đơn nhà hàng (1941) — cảm hứng của Hiệu ứng Zeigarnik (Nguồn: Wikimedia Commons, Public Domain)", "credit": "Wikimedia Commons · London Restaurant Waiter 1941", "rights": "Public Domain", "cleared": true}
+  ]
+}

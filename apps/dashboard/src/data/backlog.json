@@ -141,43 +141,284 @@
     {
       "id": "rp-loneliness",
       "topic_slug": "rp-loneliness",
-      "title": "Cô đơn thời đại siêu kết nối (Turkle / Dunbar)",
-      "lane": "modern_soc_psych",
+      "title": "Cô đơn thời siêu kết nối (Holt-Lunstad 2010 · Robin Dunbar 1992 · Sherry Turkle 2011 · Harvard 85-Year Study)",
+      "lane": "modern_social_psych",
       "linked_episodes": [
         "BHTL-L05",
-        "MB-L09"
+        "BHTL-S20",
+        "BHTL-S21",
+        "MB-L09",
+        "MB-S14",
+        "MB-S15"
       ],
-      "studies": [],
-      "media_kit": [],
-      "rights_verified": false,
+      "studies": [
+        {
+          "citation": "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social Relationships and Mortality Risk: A Meta-analytic Review. PLoS Medicine, 7(7), e1000316.",
+          "evidence_level": 1,
+          "sample": "Meta-analysis of 148 longitudinal studies (N = 308,849 participants, followed avg 7.5 years).",
+          "key_findings": [
+            "People with stronger social relationships had a 50% increased likelihood of survival.",
+            "Mortality risk of chronic social isolation/loneliness is comparable to smoking 15 cigarettes a day — exceeding obesity and physical inactivity."
+          ]
+        },
+        {
+          "citation": "Dunbar, R. I. M. (1992). Neocortex size as a constraint on group size in primates. Journal of Human Evolution, 22(6), 469–493.",
+          "evidence_level": 1,
+          "sample": "Comparative primate neocortex-to-group-size regression + human social network analyses.",
+          "key_findings": [
+            "Human neocortex constrains stable, trust-based social relationships to ~150 people (mean ~148), layered roughly as 5 intimate confidants, 15 close friends, 50 good friends, and 150 meaningful contacts."
+          ]
+        },
+        {
+          "citation": "Turkle, S. (2011). Alone Together: Why We Expect More from Technology and Less from Each Other. Basic Books (MIT).",
+          "evidence_level": 2,
+          "sample": "15+ years of qualitative interviews & field observations across hundreds of teens and adults.",
+          "key_findings": [
+            "Digital messaging offers the illusion of companionship without the vulnerability and friction of real presence, leaving nervous systems chronically under-nourished."
+          ]
+        },
+        {
+          "citation": "Waldinger, R., & Schulz, M. (2023). The Good Life: Lessons from the World's Longest Scientific Study of Happiness (Harvard Study of Adult Development, 1938–present).",
+          "evidence_level": 1,
+          "sample": "85+ year longitudinal cohort tracking 724 original participants and 1,300+ descendants.",
+          "key_findings": [
+            "Quality of close, warm relationships at age 50 predicted physical health and longevity at age 80 better than cholesterol levels, income, or fame."
+          ]
+        }
+      ],
+      "media_kit": [
+        {
+          "id": "smartphone_subway",
+          "photo": "art/experiments/smartphone_subway.jpg",
+          "photoCaption": "Hành khách tàu điện ngầm New York cùng cúi nhìn màn hình (Nguồn: Billie Grace Ward / Wikimedia Commons, CC BY 2.0)",
+          "credit": "Wikimedia Commons · File:NYCS_smartphones_vc.jpg",
+          "rights": "CC BY 2.0",
+          "cleared": true
+        },
+        {
+          "id": "robin_dunbar",
+          "photo": "art/experiments/robin_dunbar.jpg",
+          "photoCaption": "GS. Robin Dunbar — ĐH Oxford, tác giả Con số Dunbar 150 (Nguồn: Wikimedia Commons, CC BY-SA 2.0)",
+          "credit": "Wikimedia Commons · File:Robin_Dunbar_(6293027302).jpg",
+          "rights": "CC BY-SA 2.0",
+          "cleared": true
+        },
+        {
+          "id": "oxford_university",
+          "photo": "art/experiments/oxford_university.jpg",
+          "photoCaption": "Thư viện Radcliffe Camera, ĐH Oxford (Nguồn: Eugene Birchall / Wikimedia Commons, CC BY-SA 2.0)",
+          "credit": "Wikimedia Commons · Radcliffe Camera Oxford",
+          "rights": "CC BY-SA 2.0",
+          "cleared": true
+        },
+        {
+          "id": "sherry_turkle",
+          "photo": "art/experiments/sherry_turkle.jpg",
+          "photoCaption": "GS. Sherry Turkle (MIT) — Tác giả 'Alone Together' (Nguồn: Wikimedia Commons, CC BY-SA 2.0)",
+          "credit": "Wikimedia Commons · File:Sherry_Turkle.jpg",
+          "rights": "CC BY-SA 2.0",
+          "cleared": true
+        },
+        {
+          "id": "mit_dome",
+          "photo": "art/experiments/mit_dome.jpg",
+          "photoCaption": "Viện Công nghệ MIT — nơi GS. Sherry Turkle nghiên cứu công nghệ & cô đơn (Nguồn: Wikimedia Commons, Public Domain)",
+          "credit": "Wikimedia Commons · File:Great_Dome,_MIT_-_IMG_8390.JPG",
+          "rights": "Public Domain",
+          "cleared": true
+        },
+        {
+          "id": "harvard_yard",
+          "photo": "art/experiments/harvard_yard.jpg",
+          "photoCaption": "Khuôn viên ĐH Harvard — nơi thực hiện nghiên cứu hạnh phúc 85 năm (Nguồn: Wikimedia Commons, Public Domain)",
+          "credit": "Wikimedia Commons · File:Holworthy_Gate_(Harvard_Yard)_-_IMG_8982.JPG",
+          "rights": "Public Domain",
+          "cleared": true
+        }
+      ],
+      "rights_verified": true,
       "git_path": "content/research-packs/rp-loneliness/pack.json"
     },
     {
       "id": "rp-procrastination",
       "topic_slug": "rp-procrastination",
-      "title": "Khoa học Trì hoãn & Điều hòa cảm xúc (Pychyl / Steel / Zeigarnik)",
-      "lane": "behavioral",
+      "title": "Khoa học về sự trì hoãn (Sirois & Pychyl 2013 · Hershfield 2009 fMRI · Steel 2007 · Zeigarnik 1927)",
+      "lane": "behavioral_neuroscience",
       "linked_episodes": [
         "BHTL-L06",
+        "BHTL-S22",
+        "BHTL-S23",
         "MB-L12"
       ],
-      "studies": [],
-      "media_kit": [],
-      "rights_verified": false,
+      "studies": [
+        {
+          "citation": "Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. Psychological Bulletin, 133(1), 65–94.",
+          "evidence_level": 1,
+          "sample": "Meta-analysis across 691 correlations from decades of procrastination studies.",
+          "key_findings": [
+            "80% to 95% of college students procrastinate regularly, and 15% to 20% of adults suffer chronic, life-disrupting procrastination.",
+            "Task aversiveness, delay, and impulsivity drive procrastination far more than laziness or poor calendars."
+          ]
+        },
+        {
+          "citation": "Sirois, F., & Pychyl, T. (2013). Procrastination and the Priority of Short-Term Mood Regulation: Consequences for Future Self. Social and Personality Psychology Compass, 7(2), 115–127.",
+          "evidence_level": 1,
+          "sample": "Theoretical & empirical synthesis of affect-regulation studies.",
+          "key_findings": [
+            "Procrastination is an emotional regulation problem ('short-term mood repair'), NOT a time-management flaw: the brain flees anxiety, boredom, or fear of failure by grabbing quick dopamine."
+          ]
+        },
+        {
+          "citation": "Ersner-Hershfield, H., Wimmer, G. E., & Knutson, B. (2009). Saving for the future self: neural measures of future self-continuity predict temporal discounting. Social Cognitive and Affective Neuroscience, 4(2), 85–92.",
+          "evidence_level": 1,
+          "sample": "fMRI neuroimaging study at Stanford University.",
+          "key_findings": [
+            "When thinking about their future self 10 years away, participants' medial prefrontal cortex fired like they were thinking about a complete stranger — making it psychologically effortless to dump hard work onto 'Tomorrow You'."
+          ]
+        },
+        {
+          "citation": "Zeigarnik, B. (1927). Das Behalten erledigter und unerledigter Handlungen (On Finished and Unfinished Tasks). Psychologische Forschung, 9, 1–85.",
+          "evidence_level": 2,
+          "sample": "Experimental memory recall trials inspired by Vienna café waiters.",
+          "key_findings": [
+            "Interrupted/unfinished tasks stay active in working memory nearly twice as strongly as completed ones — explaining why starting for just 2 tiny minutes creates natural psychological pull to keep going."
+          ]
+        }
+      ],
+      "media_kit": [
+        {
+          "id": "smartphone_subway",
+          "photo": "art/experiments/smartphone_subway.jpg",
+          "photoCaption": "Thoát ly cảm xúc khó chịu bằng màn hình điện thoại (Nguồn: Billie Grace Ward / Wikimedia Commons, CC BY 2.0)",
+          "credit": "Wikimedia Commons · File:NYCS_smartphones_vc.jpg",
+          "rights": "CC BY 2.0",
+          "cleared": true
+        },
+        {
+          "id": "fmri_brain",
+          "photo": "art/experiments/fmri_brain.jpg",
+          "photoCaption": "Hình ảnh quét não bộ & hoạt động vỏ não trước trán (Nguồn: Wikimedia Commons, CC BY-SA 4.0)",
+          "credit": "Wikimedia Commons · File:Cross-Excitation.jpg",
+          "rights": "CC BY-SA 4.0",
+          "cleared": true
+        },
+        {
+          "id": "stanford_jordan_hall",
+          "photo": "art/experiments/stanford_jordan_hall.jpg",
+          "photoCaption": "Khoa Tâm lý ĐH Stanford (Jordan Hall) — nơi Hal Hershfield quét fMRI 'bản thân tương lai' (Nguồn: Wikimedia Commons, CC BY-SA 4.0)",
+          "credit": "Wikimedia Commons · File:Jordan_Hall_Stanford.jpg",
+          "rights": "CC BY-SA 4.0",
+          "cleared": true
+        },
+        {
+          "id": "bluma_zeigarnik",
+          "photo": "art/experiments/bluma_zeigarnik.jpg",
+          "photoCaption": "Nhà tâm lý học Bluma Zeigarnik (1900–1988) — Tác giả Hiệu ứng Zeigarnik (Nguồn: Wikimedia Commons, Public Domain)",
+          "credit": "Wikimedia Commons · File:Bluma_Zeigarnik,_1970-1980s.jpg",
+          "rights": "Public Domain",
+          "cleared": true
+        },
+        {
+          "id": "zeigarnik_waiter",
+          "photo": "art/experiments/zeigarnik_waiter.jpg",
+          "photoCaption": "Ảnh tư liệu bồi bàn ghi đơn nhà hàng (1941) — cảm hứng của Hiệu ứng Zeigarnik (Nguồn: Wikimedia Commons, Public Domain)",
+          "credit": "Wikimedia Commons · London Restaurant Waiter 1941",
+          "rights": "Public Domain",
+          "cleared": true
+        }
+      ],
+      "rights_verified": true,
       "git_path": "content/research-packs/rp-procrastination/pack.json"
     },
     {
       "id": "rp-persuasion",
       "topic_slug": "rp-persuasion",
-      "title": "6 Vũ khí Thuyết phục của Cialdini",
-      "lane": "classic_soc_psych",
+      "title": "6 vũ khí thuyết phục của Cialdini (Cialdini 1984 · Dennis Regan 1971 · Freedman & Fraser 1966 · Worchel 1975)",
+      "lane": "social_influence",
       "linked_episodes": [
         "BHTL-L07",
+        "BHTL-S40",
+        "BHTL-S41",
         "MB-L13"
       ],
-      "studies": [],
-      "media_kit": [],
-      "rights_verified": false,
+      "studies": [
+        {
+          "citation": "Cialdini, R. B. (1984 / 2021). Influence: The Psychology of Persuasion. Harper Business.",
+          "evidence_level": 1,
+          "sample": "3 years of undercover participant observation across sales, fundraising & advertising + decades of controlled experiments.",
+          "key_findings": [
+            "Identified 6 core mental shortcuts ('click, whirr' triggers): Reciprocity, Commitment & Consistency, Social Proof, Authority, Liking, and Scarcity."
+          ]
+        },
+        {
+          "citation": "Regan, D. T. (1971). Effects of a favor and liking on compliance. Journal of Experimental Social Psychology, 7(6), 627–639.",
+          "evidence_level": 1,
+          "sample": "N = 81 Cornell University participants rating paintings alongside confederate 'Joe'.",
+          "key_findings": [
+            "Receiving an unrequested 10-cent bottle of Coca-Cola caused participants to buy 2× more 25-cent raffle tickets — even when they actively disliked Joe!"
+          ]
+        },
+        {
+          "citation": "Freedman, J. L., & Fraser, S. C. (1966). Compliance without pressure: The foot-in-the-door technique. Journal of Personality and Social Psychology, 4(2), 195–202.",
+          "evidence_level": 1,
+          "sample": "Stanford field experiment with California suburban homeowners.",
+          "key_findings": [
+            "Cold request to install a huge ugly 'Drive Carefully' lawn sign: only 17% agreed.",
+            "After agreeing 2 weeks earlier to a tiny 3-inch 'Be a Safe Driver' window sticker: 76% agreed (a 4.5× surge!)."
+          ]
+        },
+        {
+          "citation": "Worchel, S., Lee, J., & Adewole, A. (1975). Effects of supply and demand on ratings of object value. Journal of Personality and Social Psychology, 32(5), 906–914.",
+          "evidence_level": 1,
+          "sample": "N = 200 female undergraduates rating identical chocolate chip cookies.",
+          "key_findings": [
+            "Identical cookies in a jar with only 2 cookies were rated far tastier and more valuable than cookies in a 10-cookie jar — especially when supply dropped suddenly from 10 to 2 due to 'high demand'."
+          ]
+        }
+      ],
+      "media_kit": [
+        {
+          "id": "robert_cialdini",
+          "photo": "art/experiments/robert_cialdini.jpg",
+          "photoCaption": "GS. Robert Cialdini — Cha đẻ học thuyết 6 Vũ khí Thuyết phục (Nguồn: Viktorbuehler / Wikimedia Commons, CC BY-SA 3.0)",
+          "credit": "Wikimedia Commons · File:Cialdini_Kolind_ZURICH.MINDS.jpg",
+          "rights": "CC BY-SA 3.0",
+          "cleared": true
+        },
+        {
+          "id": "cialdini_book",
+          "photo": "art/experiments/cialdini_book.jpg",
+          "photoCaption": "Cuốn sách kinh điển 'Influence' của Robert Cialdini (Nguồn: Jakub Šafránek / Wikimedia Commons, CC BY-SA 3.0)",
+          "credit": "Wikimedia Commons · File:Robert_B_Cialdini_-_Influence_-_The_Psychology_of_Persuasion.JPG",
+          "rights": "CC BY-SA 3.0",
+          "cleared": true
+        },
+        {
+          "id": "coca_cola_vintage",
+          "photo": "art/experiments/coca_cola_vintage.jpg",
+          "photoCaption": "Quảng cáo Coca-Cola cổ điển — đạo cụ nổi tiếng trong thí nghiệm Dennis Regan 1971 (Nguồn: Wikimedia Commons, Public Domain)",
+          "credit": "Wikimedia Commons · File:Coca-Cola_ad_1923-09.png",
+          "rights": "Public Domain",
+          "cleared": true
+        },
+        {
+          "id": "drive_carefully_sign",
+          "photo": "art/experiments/drive_carefully_sign.jpg",
+          "photoCaption": "Biển báo 'Please Drive Carefully' — biểu tượng thí nghiệm Chân trong cửa 1966 (Nguồn: Jonathan Billinger / Wikimedia Commons, CC BY-SA 2.0)",
+          "credit": "Wikimedia Commons · Please Drive Carefully Sign",
+          "rights": "CC BY-SA 2.0",
+          "cleared": true
+        },
+        {
+          "id": "cookies_jar",
+          "photo": "art/experiments/cookies_jar.jpg",
+          "photoCaption": "Bánh quy sô-cô-la — thí nghiệm hũ bánh khan hiếm của Worchel 1975 (Nguồn: Evan-Amos / Wikimedia Commons, Public Domain)",
+          "credit": "Wikimedia Commons · File:Choc-Chip-Cookie.jpg",
+          "rights": "Public Domain",
+          "cleared": true
+        }
+      ],
+      "rights_verified": true,
       "git_path": "content/research-packs/rp-persuasion/pack.json"
     },
     {
@@ -489,7 +730,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "0fbe2fe06e48",
       "language": "vi",
-      "status": "scripted",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
@@ -512,11 +753,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "e3492b89447b",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l05.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l05-co-don-giua-thoi-dai-sieu-ket-noi.md"
     },
     {
       "id": "BHTL-L06",
@@ -535,11 +776,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "04226cc5e7ac",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l06.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l06-khoa-hoc-ve-su-tri-hoan.md"
     },
     {
       "id": "BHTL-L07",
@@ -558,11 +799,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "e72dae8990b6",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l07.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l07-nghe-thuat-thuyet-phuc-6-vu-khi-cialdini.md"
     },
     {
       "id": "BHTL-L08",
@@ -4192,11 +4433,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "aef4042374a5",
       "language": "en",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l09.md"
+      "script_git_path": "content/episodes/mindbull/mb-l09-alone-together-modern-loneliness.md"
     },
     {
       "id": "MB-L10",
@@ -4261,11 +4502,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "11e3d728169a",
       "language": "en",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l12.md"
+      "script_git_path": "content/episodes/mindbull/mb-l12-why-procrastination-is-emotional-regulation.md"
     },
     {
       "id": "MB-L13",
@@ -4284,11 +4525,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "9d62a719619d",
       "language": "en",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l13.md"
+      "script_git_path": "content/episodes/mindbull/mb-l13-architecture-of-persuasion-6-cialdini-triggers.md"
     },
     {
       "id": "MB-L14",
@@ -4687,7 +4928,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "BHTL-L05",
-      "research_pack_id": null,
+      "research_pack_id": "rp-loneliness",
       "month_bucket": "Tháng 1 (12/2026)",
       "week_label": null,
       "pillar": "Tâm lý xã hội hiện đại",
@@ -4710,7 +4951,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "BHTL-L05",
-      "research_pack_id": null,
+      "research_pack_id": "rp-loneliness",
       "month_bucket": "Tháng 1 (12/2026)",
       "week_label": null,
       "pillar": "Tâm lý xã hội hiện đại",
@@ -4733,7 +4974,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "BHTL-L06",
-      "research_pack_id": null,
+      "research_pack_id": "rp-procrastination",
       "month_bucket": "Tháng 1 (12/2026)",
       "week_label": null,
       "pillar": "Tâm lý hành vi & Năng suất",
@@ -4756,7 +4997,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "BHTL-L06",
-      "research_pack_id": null,
+      "research_pack_id": "rp-procrastination",
       "month_bucket": "Tháng 1 (12/2026)",
       "week_label": null,
       "pillar": "Tâm lý hành vi & Năng suất",
@@ -4802,7 +5043,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "BHTL-L07",
-      "research_pack_id": null,
+      "research_pack_id": "rp-persuasion",
       "month_bucket": "Tháng 2 (01/2027)",
       "week_label": null,
       "pillar": "Tâm lý xã hội kinh điển",
@@ -4825,7 +5066,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "BHTL-L07",
-      "research_pack_id": null,
+      "research_pack_id": "rp-persuasion",
       "month_bucket": "Tháng 2 (01/2027)",
       "week_label": null,
       "pillar": "Tâm lý xã hội kinh điển",
@@ -5400,7 +5641,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "MB-L09",
-      "research_pack_id": null,
+      "research_pack_id": "rp-loneliness",
       "month_bucket": "Month 1 (12/2026)",
       "week_label": null,
       "pillar": "Modern Digital & Social Psychology",
@@ -5423,7 +5664,7 @@
       "format": "short",
       "source_type": "longform_derived",
       "parent_episode_id": "MB-L09",
-      "research_pack_id": null,
+      "research_pack_id": "rp-loneliness",
       "month_bucket": "Month 1 (12/2026)",
       "week_label": null,
       "pillar": "Modern Digital & Social Psychology",
