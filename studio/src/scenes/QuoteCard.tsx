@@ -82,13 +82,13 @@ export const QuoteCard: React.FC<{
             alignItems: "center",
           }}
         >
-          {props.portrait && (
+          {(props.portrait || props.photo) && (
             <ArchivalPortrait
-              src={props.portrait}
-              caption={props.portraitCaption}
+              src={props.portrait || props.photo}
+              caption={props.portraitCaption || props.photoCaption}
               objectPosition={props.portraitPos || "center 18%"}
               width={290}
-              height={372}
+              height={356}
               rotateDeg={-1.8}
               pin="tape"
             />

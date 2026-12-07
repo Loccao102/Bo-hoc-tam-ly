@@ -1,7 +1,7 @@
 import React from "react";
 import { spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { BullHost } from "../components/BullHost";
-import { PaperNote } from "../components/PaperElements";
+import { ArchivalPortrait, PaperNote } from "../components/PaperElements";
 import { FONT_FAMILY, PALETTE, THEMES } from "../theme";
 import { AlignedBeat, OutfitId, ThemeId } from "../types";
 
@@ -20,6 +20,10 @@ export const HostStage: React.FC<{
   const enter = isFirstBeat
     ? 1
     : spring({ frame, fps, config: { damping: 16, stiffness: 170 } });
+  const props = beat.sceneProps || {};
+  const photo: string | undefined = props.photo || props.portrait;
+  const photoCaption: string | undefined = props.photoCaption || props.portraitCaption;
+  const swing = Math.sin(frame * 0.08) * 1.4;
 
   return (
     <div
@@ -99,10 +103,15 @@ export const HostStage: React.FC<{
         </PaperNote>
       </div>
 
-      {/* BullHost */}
+      {/* BullHost (+ optional swinging Archival Polaroid beside MC!) */}
       <div
         style={{
-          marginTop: isCloseup ? 16 : 24,
+          marginTop: isCloseup ? 10 : 18,
+          width: 960,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: photo ? "space-evenly" : "center",
+          gap: 24,
           transform: `scale(${0.92 + 0.08 * enter})`,
           opacity: enter,
         }}
@@ -112,11 +121,23 @@ export const HostStage: React.FC<{
           pose={beat.pose}
           prop={beat.prop}
           outfit={outfit}
-          lookAt={beat.lookAt}
+          lookAt={photo ? "right" : beat.lookAt}
           mouthOpen={mouthOpen}
-          closeup={isCloseup}
-          scale={isCloseup ? 1.1 : 1.15}
+          closeup={isCloseup && !photo}
+          scale={photo ? 0.96 : isCloseup ? 1.1 : 1.15}
         />
+        {photo && (
+          <div style={{ transform: `rotate(${2.4 + swing}deg)` }}>
+            <ArchivalPortrait
+              src={photo}
+              caption={photoCaption}
+              width={360}
+              height={320}
+              rotateDeg={0}
+              pin="tape"
+            />
+          </div>
+        )}
       </div>
     </div>
   );

@@ -1,16 +1,20 @@
 {
   "generated_from": "Ke_hoach_noi_dung_3_thang_DA_DOI_CHIEU.xlsx",
   "summary": {
-    "total": 252,
+    "total_episodes": 252,
     "by_channel": {
-      "loccao": 84,
       "bhtl": 96,
+      "loccao": 84,
       "mindbull": 72
     },
-    "longforms": 36,
-    "shorts": 216,
-    "duplicate_blocked": 13,
-    "shared_research_packs": 14
+    "by_status": {
+      "approved": 29,
+      "idea": 200,
+      "qa_review": 7,
+      "duplicate_blocked": 13,
+      "published": 3
+    },
+    "research_packs": 14
   },
   "research_packs": [
     {
@@ -661,11 +665,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "a16d528cffd2",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l01.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l01-5-cai-bay-tam-ly-pha-hong-muc-tieu-cuoi-nam.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1MNIDv0pRs6siVB8VdjZ1vkPehE9Nuv4L"
     },
     {
       "id": "BHTL-L02",
@@ -688,7 +693,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l02.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-L03",
@@ -711,7 +716,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l03.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-L04",
@@ -734,7 +739,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l04-quyen-luc-va-su-phuc-tung.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l04-quyen-luc-va-su-phuc-tung.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1L1kSR6lEDy1iSEcl83_Mkr0ygbkpGeZ-"
     },
     {
       "id": "BHTL-L05",
@@ -753,11 +759,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "e3492b89447b",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l05-co-don-giua-thoi-dai-sieu-ket-noi.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l05-co-don-giua-thoi-dai-sieu-ket-noi.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1S3OWO-pmVEn2SqaMCk3K1SIV9XIs_0PE"
     },
     {
       "id": "BHTL-L06",
@@ -776,11 +783,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "04226cc5e7ac",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l06-khoa-hoc-ve-su-tri-hoan.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l06-khoa-hoc-ve-su-tri-hoan.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1qdBJWaataCXWQ6ADgsIFCWMLScFxwBIN"
     },
     {
       "id": "BHTL-L07",
@@ -799,11 +807,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "e72dae8990b6",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l07-nghe-thuat-thuyet-phuc-6-vu-khi-cialdini.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l07-nghe-thuat-thuyet-phuc-6-vu-khi-cialdini.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1ZWWp1G3_YKzJ5TT9JYmvWBZnXgKt12F5"
     },
     {
       "id": "BHTL-L08",
@@ -826,7 +835,7 @@
       "overlap_note": "Có phần giao với Long 03: chú ý, điện thoại và suy giảm năng lượng nhận thức; kiểm tra phạm vi trước khi làm lại.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-l08.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-L09",
@@ -849,7 +858,7 @@
       "overlap_note": "Trùng trục nội dung Long 03/Short 03: thiên kiến tiêu cực, lời chê và lời khen.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-l09.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-L10",
@@ -872,7 +881,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l10.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-L11",
@@ -895,7 +904,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l11.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-L12",
@@ -918,7 +927,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l12.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S02",
@@ -937,11 +946,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "4d17d331ae63",
       "language": "vi",
-      "status": "approved",
+      "status": "published",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s02.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S03",
@@ -960,11 +969,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "8870f5f11564",
       "language": "vi",
-      "status": "approved",
+      "status": "published",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s03.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S04",
@@ -1006,11 +1015,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "e27e35bdd6bc",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s05.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s05-quan-he-ban-xa-hoi-parasocial.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1XUXzq3y6cTjbBewuwKCE4OXOD79xLSG-"
     },
     {
       "id": "BHTL-S06",
@@ -1029,11 +1039,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "c860f5602282",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s06.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s06-dinh-luat-parkinson.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1yZbbgmWUWhv3k_7iEx8XYYhxm8KrDvSg"
     },
     {
       "id": "BHTL-S08",
@@ -1052,11 +1063,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "ae5f676edf0d",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s08.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s08-thi-nghiem-hang-cuop-robbers-cave.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1MVqEWPAiauy5KHjVLU1uHxODzhWeHsPy"
     },
     {
       "id": "BHTL-S09",
@@ -1079,7 +1091,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s09.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S10",
@@ -1102,7 +1114,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s10.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S11",
@@ -1125,7 +1137,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s11.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S13",
@@ -1148,7 +1160,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s13.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S14",
@@ -1171,7 +1183,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s14.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S15",
@@ -1194,7 +1206,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s15.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S16",
@@ -1217,7 +1229,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s16.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S24",
@@ -1240,7 +1252,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s24.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S25",
@@ -1263,7 +1275,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s25.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S26",
@@ -1286,7 +1298,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s26.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S27",
@@ -1309,7 +1321,7 @@
       "overlap_note": "Trùng trực tiếp Tập 06: hiệu ứng Zeigarnik.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s27.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S28",
@@ -1332,7 +1344,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s28.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S29",
@@ -1355,7 +1367,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s29.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S30",
@@ -1378,7 +1390,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s30.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S31",
@@ -1401,7 +1413,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s31.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S32",
@@ -1424,7 +1436,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s32.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S33",
@@ -1447,7 +1459,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s33.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S34",
@@ -1470,7 +1482,7 @@
       "overlap_note": "Trùng trực tiếp Tập 08: Dunning–Kruger; video đã dựng, chưa đăng theo xác nhận.",
       "production_note": "Đã sản xuất",
       "publish_status": "Chưa đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s34.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S35",
@@ -1493,7 +1505,7 @@
       "overlap_note": "Trùng trực tiếp Tập 09: nghịch lý lựa chọn; video đã dựng, chưa đăng theo xác nhận.",
       "production_note": "Đã sản xuất",
       "publish_status": "Chưa đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s35.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S36",
@@ -1516,7 +1528,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s36.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S37",
@@ -1539,7 +1551,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s37.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S38",
@@ -1562,7 +1574,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s38.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S46",
@@ -1585,7 +1597,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s46.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S47",
@@ -1608,7 +1620,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s47.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S48",
@@ -1631,7 +1643,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s48.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S49",
@@ -1654,7 +1666,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s49.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S50",
@@ -1677,7 +1689,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s50.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S51",
@@ -1700,7 +1712,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s51.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S52",
@@ -1723,7 +1735,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s52.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S53",
@@ -1746,7 +1758,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s53.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S54",
@@ -1769,7 +1781,7 @@
       "overlap_note": "Liên quan trực tiếp Tập 06: tin nhắn seen chưa trả lời và vòng lặp dang dở.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s54.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S55",
@@ -1792,7 +1804,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s55.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S56",
@@ -1815,7 +1827,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s56.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S57",
@@ -1838,7 +1850,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s57.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S58",
@@ -1861,7 +1873,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s58.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S59",
@@ -1884,7 +1896,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s59.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S60",
@@ -1907,7 +1919,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s60.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S61",
@@ -1930,7 +1942,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s61.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S69",
@@ -1953,7 +1965,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s69.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S70",
@@ -1976,7 +1988,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s70.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S71",
@@ -1999,7 +2011,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s71.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S72",
@@ -2022,7 +2034,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s72.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S73",
@@ -2045,7 +2057,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s73.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S74",
@@ -2068,7 +2080,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s74.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S75",
@@ -2091,7 +2103,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s75.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S76",
@@ -2114,7 +2126,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s76.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S77",
@@ -2137,7 +2149,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s77.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S78",
@@ -2160,7 +2172,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s78.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S79",
@@ -2183,7 +2195,7 @@
       "overlap_note": "Trùng trực tiếp Tập 02: thí nghiệm Gấu Trắng.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s79.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S80",
@@ -2206,7 +2218,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s80.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S81",
@@ -2229,7 +2241,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s81.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S82",
@@ -2252,7 +2264,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s82.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S83",
@@ -2275,7 +2287,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s83.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S84",
@@ -2298,7 +2310,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s84.md"
+      "script_git_path": null
     },
     {
       "id": "LC-01",
@@ -2321,7 +2333,7 @@
       "overlap_note": "Có liên quan video “3 quy trình AI cắt nửa thời gian làm việc” và “3 quy trình sử dụng AI cho dân văn phòng”; chỉ sản xuất nếu góc cụ thể khác rõ.",
       "production_note": "Cần rà soát trùng lặp",
       "publish_status": "Chưa xác nhận",
-      "script_git_path": "content/episodes/loccao/lc-01.md"
+      "script_git_path": null
     },
     {
       "id": "LC-02",
@@ -2344,7 +2356,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-02.md"
+      "script_git_path": null
     },
     {
       "id": "LC-03",
@@ -2367,7 +2379,7 @@
       "overlap_note": "Khớp trực tiếp: “Sự thật phũ về lời khuyên học thêm chứng chỉ cho an toàn”.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/loccao/lc-03.md"
+      "script_git_path": null
     },
     {
       "id": "LC-04",
@@ -2390,7 +2402,7 @@
       "overlap_note": "Có liên quan video “7 ngày dựng hồ sơ bằng chứng”; kiểm tra nội dung portfolio/sản phẩm mẫu trước khi làm lại.",
       "production_note": "Đã có nội dung tương tự",
       "publish_status": "Đã đăng nội dung liên quan",
-      "script_git_path": "content/episodes/loccao/lc-04.md"
+      "script_git_path": null
     },
     {
       "id": "LC-05",
@@ -2413,7 +2425,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-05.md"
+      "script_git_path": null
     },
     {
       "id": "LC-06",
@@ -2436,7 +2448,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-06.md"
+      "script_git_path": null
     },
     {
       "id": "LC-07",
@@ -2459,7 +2471,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-07.md"
+      "script_git_path": null
     },
     {
       "id": "LC-08",
@@ -2482,7 +2494,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-08.md"
+      "script_git_path": null
     },
     {
       "id": "LC-09",
@@ -2505,7 +2517,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-09.md"
+      "script_git_path": null
     },
     {
       "id": "LC-10",
@@ -2528,7 +2540,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-10.md"
+      "script_git_path": null
     },
     {
       "id": "LC-11",
@@ -2551,7 +2563,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-11.md"
+      "script_git_path": null
     },
     {
       "id": "LC-12",
@@ -2574,7 +2586,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-12.md"
+      "script_git_path": null
     },
     {
       "id": "LC-13",
@@ -2597,7 +2609,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-13.md"
+      "script_git_path": null
     },
     {
       "id": "LC-14",
@@ -2620,7 +2632,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-14.md"
+      "script_git_path": null
     },
     {
       "id": "LC-15",
@@ -2643,7 +2655,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-15.md"
+      "script_git_path": null
     },
     {
       "id": "LC-16",
@@ -2666,7 +2678,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-16.md"
+      "script_git_path": null
     },
     {
       "id": "LC-17",
@@ -2689,7 +2701,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-17.md"
+      "script_git_path": null
     },
     {
       "id": "LC-18",
@@ -2712,7 +2724,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-18.md"
+      "script_git_path": null
     },
     {
       "id": "LC-19",
@@ -2735,7 +2747,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-19.md"
+      "script_git_path": null
     },
     {
       "id": "LC-20",
@@ -2758,7 +2770,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-20.md"
+      "script_git_path": null
     },
     {
       "id": "LC-21",
@@ -2781,7 +2793,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-21.md"
+      "script_git_path": null
     },
     {
       "id": "LC-22",
@@ -2804,7 +2816,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-22.md"
+      "script_git_path": null
     },
     {
       "id": "LC-23",
@@ -2827,7 +2839,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-23.md"
+      "script_git_path": null
     },
     {
       "id": "LC-24",
@@ -2850,7 +2862,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-24.md"
+      "script_git_path": null
     },
     {
       "id": "LC-25",
@@ -2873,7 +2885,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-25.md"
+      "script_git_path": null
     },
     {
       "id": "LC-26",
@@ -2896,7 +2908,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-26.md"
+      "script_git_path": null
     },
     {
       "id": "LC-27",
@@ -2919,7 +2931,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-27.md"
+      "script_git_path": null
     },
     {
       "id": "LC-28",
@@ -2942,7 +2954,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-28.md"
+      "script_git_path": null
     },
     {
       "id": "LC-29",
@@ -2965,7 +2977,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-29.md"
+      "script_git_path": null
     },
     {
       "id": "LC-30",
@@ -2988,7 +3000,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-30.md"
+      "script_git_path": null
     },
     {
       "id": "LC-31",
@@ -3011,7 +3023,7 @@
       "overlap_note": "Đối chiếu với video “3 kỹ năng AI không thể thay thế”. Khác cách triển khai; tránh lặp luận điểm về kỹ năng con người.",
       "production_note": "Đã có nội dung tương tự",
       "publish_status": "Đã đăng nội dung liên quan",
-      "script_git_path": "content/episodes/loccao/lc-31.md"
+      "script_git_path": null
     },
     {
       "id": "LC-32",
@@ -3034,7 +3046,7 @@
       "overlap_note": "Có thể liên quan Season 2 đã dựng xong; cần đối chiếu kịch bản",
       "production_note": "Đã sản xuất (Season 2)",
       "publish_status": "Chưa xác nhận lịch đăng",
-      "script_git_path": "content/episodes/loccao/lc-32.md"
+      "script_git_path": null
     },
     {
       "id": "LC-33",
@@ -3057,7 +3069,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-33.md"
+      "script_git_path": null
     },
     {
       "id": "LC-34",
@@ -3080,7 +3092,7 @@
       "overlap_note": "Có khả năng trùng với “7 ngày dựng hồ sơ bằng chứng”; cần đối chiếu kịch bản trước khi sản xuất.",
       "production_note": "Đã có nội dung tương tự",
       "publish_status": "Đã đăng nội dung liên quan",
-      "script_git_path": "content/episodes/loccao/lc-34.md"
+      "script_git_path": null
     },
     {
       "id": "LC-35",
@@ -3103,7 +3115,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-35.md"
+      "script_git_path": null
     },
     {
       "id": "LC-36",
@@ -3126,7 +3138,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-36.md"
+      "script_git_path": null
     },
     {
       "id": "LC-37",
@@ -3149,7 +3161,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-37.md"
+      "script_git_path": null
     },
     {
       "id": "LC-38",
@@ -3172,7 +3184,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-38.md"
+      "script_git_path": null
     },
     {
       "id": "LC-39",
@@ -3195,7 +3207,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-39.md"
+      "script_git_path": null
     },
     {
       "id": "LC-40",
@@ -3218,7 +3230,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-40.md"
+      "script_git_path": null
     },
     {
       "id": "LC-41",
@@ -3241,7 +3253,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-41.md"
+      "script_git_path": null
     },
     {
       "id": "LC-42",
@@ -3264,7 +3276,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-42.md"
+      "script_git_path": null
     },
     {
       "id": "LC-43",
@@ -3287,7 +3299,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-43.md"
+      "script_git_path": null
     },
     {
       "id": "LC-44",
@@ -3310,7 +3322,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-44.md"
+      "script_git_path": null
     },
     {
       "id": "LC-45",
@@ -3333,7 +3345,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-45.md"
+      "script_git_path": null
     },
     {
       "id": "LC-46",
@@ -3356,7 +3368,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-46.md"
+      "script_git_path": null
     },
     {
       "id": "LC-47",
@@ -3379,7 +3391,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-47.md"
+      "script_git_path": null
     },
     {
       "id": "LC-48",
@@ -3402,7 +3414,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-48.md"
+      "script_git_path": null
     },
     {
       "id": "LC-49",
@@ -3425,7 +3437,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-49.md"
+      "script_git_path": null
     },
     {
       "id": "LC-50",
@@ -3448,7 +3460,7 @@
       "overlap_note": "Có liên quan “Vô dụng 2030 – Công ty còn cần bạn không?”; chỉ giữ nếu có dữ liệu/vai trò nghề cụ thể mới.",
       "production_note": "Cần rà soát trùng lặp",
       "publish_status": "Đã đăng nội dung liên quan",
-      "script_git_path": "content/episodes/loccao/lc-50.md"
+      "script_git_path": null
     },
     {
       "id": "LC-51",
@@ -3471,7 +3483,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-51.md"
+      "script_git_path": null
     },
     {
       "id": "LC-52",
@@ -3494,7 +3506,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-52.md"
+      "script_git_path": null
     },
     {
       "id": "LC-53",
@@ -3517,7 +3529,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-53.md"
+      "script_git_path": null
     },
     {
       "id": "LC-54",
@@ -3540,7 +3552,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-54.md"
+      "script_git_path": null
     },
     {
       "id": "LC-55",
@@ -3563,7 +3575,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-55.md"
+      "script_git_path": null
     },
     {
       "id": "LC-56",
@@ -3586,7 +3598,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-56.md"
+      "script_git_path": null
     },
     {
       "id": "LC-57",
@@ -3609,7 +3621,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-57.md"
+      "script_git_path": null
     },
     {
       "id": "LC-58",
@@ -3632,7 +3644,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-58.md"
+      "script_git_path": null
     },
     {
       "id": "LC-59",
@@ -3655,7 +3667,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-59.md"
+      "script_git_path": null
     },
     {
       "id": "LC-60",
@@ -3678,7 +3690,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-60.md"
+      "script_git_path": null
     },
     {
       "id": "LC-61",
@@ -3701,7 +3713,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-61.md"
+      "script_git_path": null
     },
     {
       "id": "LC-62",
@@ -3724,7 +3736,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-62.md"
+      "script_git_path": null
     },
     {
       "id": "LC-63",
@@ -3747,7 +3759,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-63.md"
+      "script_git_path": null
     },
     {
       "id": "LC-64",
@@ -3770,7 +3782,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-64.md"
+      "script_git_path": null
     },
     {
       "id": "LC-65",
@@ -3793,7 +3805,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-65.md"
+      "script_git_path": null
     },
     {
       "id": "LC-66",
@@ -3816,7 +3828,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-66.md"
+      "script_git_path": null
     },
     {
       "id": "LC-67",
@@ -3839,7 +3851,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-67.md"
+      "script_git_path": null
     },
     {
       "id": "LC-68",
@@ -3862,7 +3874,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-68.md"
+      "script_git_path": null
     },
     {
       "id": "LC-69",
@@ -3885,7 +3897,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-69.md"
+      "script_git_path": null
     },
     {
       "id": "LC-70",
@@ -3908,7 +3920,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-70.md"
+      "script_git_path": null
     },
     {
       "id": "LC-71",
@@ -3931,7 +3943,7 @@
       "overlap_note": "Cùng trục với “Vô dụng 2030 – Công ty còn cần bạn không?”; cần tạo góc nhìn riêng về nhóm Mid-level.",
       "production_note": "Cần rà soát trùng lặp",
       "publish_status": "Đã đăng nội dung liên quan",
-      "script_git_path": "content/episodes/loccao/lc-71.md"
+      "script_git_path": null
     },
     {
       "id": "LC-72",
@@ -3954,7 +3966,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-72.md"
+      "script_git_path": null
     },
     {
       "id": "LC-73",
@@ -3977,7 +3989,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-73.md"
+      "script_git_path": null
     },
     {
       "id": "LC-74",
@@ -4000,7 +4012,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-74.md"
+      "script_git_path": null
     },
     {
       "id": "LC-75",
@@ -4023,7 +4035,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-75.md"
+      "script_git_path": null
     },
     {
       "id": "LC-76",
@@ -4046,7 +4058,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-76.md"
+      "script_git_path": null
     },
     {
       "id": "LC-77",
@@ -4069,7 +4081,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-77.md"
+      "script_git_path": null
     },
     {
       "id": "LC-78",
@@ -4092,7 +4104,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-78.md"
+      "script_git_path": null
     },
     {
       "id": "LC-79",
@@ -4115,7 +4127,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-79.md"
+      "script_git_path": null
     },
     {
       "id": "LC-80",
@@ -4138,7 +4150,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-80.md"
+      "script_git_path": null
     },
     {
       "id": "LC-81",
@@ -4161,7 +4173,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-81.md"
+      "script_git_path": null
     },
     {
       "id": "LC-82",
@@ -4184,7 +4196,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-82.md"
+      "script_git_path": null
     },
     {
       "id": "LC-83",
@@ -4207,7 +4219,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-83.md"
+      "script_git_path": null
     },
     {
       "id": "LC-84",
@@ -4230,7 +4242,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/loccao/lc-84.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L01",
@@ -4253,7 +4265,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l01.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L02",
@@ -4276,7 +4288,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l02.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L03",
@@ -4299,7 +4311,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l03.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L04",
@@ -4322,7 +4334,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l04.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L05",
@@ -4345,7 +4357,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l05.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L06",
@@ -4368,7 +4380,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l06.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L07",
@@ -4391,7 +4403,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l07-obedience-blueprint.md"
+      "script_git_path": "content/episodes/mindbull/mb-l07-obedience-blueprint.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/14bHcE62Hzf4wDI-ILFyOJVMWSF2xnNBX"
     },
     {
       "id": "MB-L08",
@@ -4414,7 +4427,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l08.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L09",
@@ -4433,11 +4446,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "aef4042374a5",
       "language": "en",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l09-alone-together-modern-loneliness.md"
+      "script_git_path": "content/episodes/mindbull/mb-l09-alone-together-modern-loneliness.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1ac1y1MrNqVOXbfHPiZd35a7bOCWOtynn"
     },
     {
       "id": "MB-L10",
@@ -4460,7 +4474,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l10.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L11",
@@ -4483,7 +4497,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l11.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L12",
@@ -4502,11 +4516,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "11e3d728169a",
       "language": "en",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l12-why-procrastination-is-emotional-regulation.md"
+      "script_git_path": "content/episodes/mindbull/mb-l12-why-procrastination-is-emotional-regulation.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/16vqlndMJs9MXmZTife7kYdaugh128iIj"
     },
     {
       "id": "MB-L13",
@@ -4525,11 +4540,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "9d62a719619d",
       "language": "en",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l13-architecture-of-persuasion-6-cialdini-triggers.md"
+      "script_git_path": "content/episodes/mindbull/mb-l13-architecture-of-persuasion-6-cialdini-triggers.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/10DAsIz1kCHR8J56VxveWRDJCQBqnEsll"
     },
     {
       "id": "MB-L14",
@@ -4552,7 +4568,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l14.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L15",
@@ -4575,7 +4591,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l15.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L16",
@@ -4598,7 +4614,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l16.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L17",
@@ -4621,7 +4637,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l17.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L18",
@@ -4644,7 +4660,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l18.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L19",
@@ -4667,7 +4683,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l19.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L20",
@@ -4690,7 +4706,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l20.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L21",
@@ -4713,7 +4729,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l21.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L22",
@@ -4736,7 +4752,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l22.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L23",
@@ -4759,7 +4775,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l23.md"
+      "script_git_path": null
     },
     {
       "id": "MB-L24",
@@ -4782,7 +4798,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-l24.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S01",
@@ -4801,11 +4817,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "2b53ddfd780f",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s01.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1kSaKXlaPvL4yiio4lW-sncOrxuBe4ns5"
     },
     {
       "id": "BHTL-S07",
@@ -4828,7 +4845,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s07.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S12",
@@ -4851,7 +4868,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s12.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S17",
@@ -4870,11 +4887,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "30233d92cc98",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s17.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1kSaKXlaPvL4yiio4lW-sncOrxuBe4ns5"
     },
     {
       "id": "BHTL-S18",
@@ -4893,11 +4911,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "f41c39c54c81",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s18.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S19",
@@ -4916,11 +4934,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "8c9a546b55d6",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s19.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S20",
@@ -4939,11 +4957,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "4d5137652196",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s20.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1ibcmfNh3ttcjeUdEacMj9punIF7RomCu"
     },
     {
       "id": "BHTL-S21",
@@ -4962,11 +4981,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "60e3292702cc",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s21.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1ibcmfNh3ttcjeUdEacMj9punIF7RomCu"
     },
     {
       "id": "BHTL-S22",
@@ -4989,7 +5009,7 @@
       "overlap_note": "Trùng chủ đề Short Tập 01: trì hoãn là né tránh cảm xúc khó chịu.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s22.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S23",
@@ -5012,7 +5032,7 @@
       "overlap_note": "Trùng/gần trùng Short Tập 01: quy tắc 2 phút để bắt đầu.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s23.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S39",
@@ -5035,7 +5055,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s39.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S40",
@@ -5054,11 +5074,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "8f4290efcfa0",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s40.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1yd9xSB5QpTKcq5_DXPk-4t4EjOe6tYM5"
     },
     {
       "id": "BHTL-S41",
@@ -5077,11 +5098,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "cb8388fd3d68",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s41.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1yd9xSB5QpTKcq5_DXPk-4t4EjOe6tYM5"
     },
     {
       "id": "BHTL-S42",
@@ -5104,7 +5126,7 @@
       "overlap_note": "Có phần giao với Long 03: điện thoại làm suy giảm tập trung.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s42.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S43",
@@ -5127,7 +5149,7 @@
       "overlap_note": "Có phần giao với Long 03: dư lượng chú ý/thời gian phục hồi sau gián đoạn.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s43.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S44",
@@ -5150,7 +5172,7 @@
       "overlap_note": "Liên quan Short 03: tỷ lệ 5:1/lời chê; cần tránh dùng lại cùng luận điểm.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s44.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S45",
@@ -5173,7 +5195,7 @@
       "overlap_note": "Trùng trực tiếp Tập 07: ác cảm mất mát.",
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s45.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S62",
@@ -5196,7 +5218,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s62.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S63",
@@ -5219,7 +5241,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s63.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S64",
@@ -5242,7 +5264,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s64.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S65",
@@ -5265,7 +5287,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s65.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S66",
@@ -5288,7 +5310,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s66.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S67",
@@ -5311,7 +5333,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s67.md"
+      "script_git_path": null
     },
     {
       "id": "BHTL-S68",
@@ -5334,7 +5356,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s68.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S01",
@@ -5357,7 +5379,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s01.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S02",
@@ -5380,7 +5402,7 @@
       "overlap_note": "File gốc đang ghi Completed; chưa có thông tin xác nhận đã đăng.",
       "production_note": "Đã hoàn thành theo trạng thái file",
       "publish_status": "Chưa xác nhận",
-      "script_git_path": "content/episodes/mindbull/mb-s02.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S03",
@@ -5403,7 +5425,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s03.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S04",
@@ -5426,7 +5448,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s04.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S05",
@@ -5449,7 +5471,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s05.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S06",
@@ -5472,7 +5494,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s06.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S07",
@@ -5495,7 +5517,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s07.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S08",
@@ -5518,7 +5540,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s08.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S09",
@@ -5541,7 +5563,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s09.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S10",
@@ -5560,11 +5582,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "1d74964ee79e",
       "language": "en",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s10.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S11",
@@ -5583,11 +5605,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "eaf80e2a72db",
       "language": "en",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s11.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S12",
@@ -5610,7 +5632,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s12.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S13",
@@ -5633,7 +5655,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s13.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S14",
@@ -5652,11 +5674,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "08f1962efc81",
       "language": "en",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s14.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1DhK9HTLXiEo1TukrMMfVO5q7UI3aXYvX"
     },
     {
       "id": "MB-S15",
@@ -5675,11 +5698,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "86a1c3dfe8cb",
       "language": "en",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s15.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1DhK9HTLXiEo1TukrMMfVO5q7UI3aXYvX"
     },
     {
       "id": "MB-S16",
@@ -5702,7 +5726,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s16.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S17",
@@ -5725,7 +5749,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s17.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S18",
@@ -5748,7 +5772,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s18.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S19",
@@ -5771,7 +5795,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s19.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S20",
@@ -5790,11 +5814,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "de78303048c5",
       "language": "en",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s20.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1WnbBY4Es-fRPkrZLDanymvKdDYto3mHl"
     },
     {
       "id": "MB-S21",
@@ -5813,11 +5838,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "dc3d4756e905",
       "language": "en",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s21.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1WnbBY4Es-fRPkrZLDanymvKdDYto3mHl"
     },
     {
       "id": "MB-S22",
@@ -5840,7 +5866,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s22.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S23",
@@ -5859,11 +5885,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "19af1071f106",
       "language": "en",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s23.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/12KUh-qY2TscNroLwAOnE9aCBjsqNHu5y"
     },
     {
       "id": "MB-S24",
@@ -5882,11 +5909,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "f4de02c460b4",
       "language": "en",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s24.md"
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/12KUh-qY2TscNroLwAOnE9aCBjsqNHu5y"
     },
     {
       "id": "MB-S25",
@@ -5909,7 +5937,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s25.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S26",
@@ -5932,7 +5960,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s26.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S27",
@@ -5955,7 +5983,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s27.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S28",
@@ -5978,7 +6006,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s28.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S29",
@@ -6001,7 +6029,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s29.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S30",
@@ -6024,7 +6052,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s30.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S31",
@@ -6047,7 +6075,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s31.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S32",
@@ -6070,7 +6098,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s32.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S33",
@@ -6093,7 +6121,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s33.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S34",
@@ -6116,7 +6144,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s34.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S35",
@@ -6139,7 +6167,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s35.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S36",
@@ -6162,7 +6190,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s36.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S37",
@@ -6185,7 +6213,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s37.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S38",
@@ -6208,7 +6236,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s38.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S39",
@@ -6231,7 +6259,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s39.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S40",
@@ -6254,7 +6282,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s40.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S41",
@@ -6277,7 +6305,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s41.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S42",
@@ -6300,7 +6328,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s42.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S43",
@@ -6323,7 +6351,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s43.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S44",
@@ -6346,7 +6374,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s44.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S45",
@@ -6369,7 +6397,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s45.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S46",
@@ -6392,7 +6420,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s46.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S47",
@@ -6415,7 +6443,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s47.md"
+      "script_git_path": null
     },
     {
       "id": "MB-S48",
@@ -6438,7 +6466,7 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/mindbull/mb-s48.md"
+      "script_git_path": null
     }
   ]
 }

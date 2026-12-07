@@ -29,6 +29,7 @@ episodes/*/audio/
 episodes/*/exports/
 episodes/*/generated/
 episodes/demos/
+episodes/batch_*.json
 studio/public/audio/
 studio/src/episodes/activeBundle.json
 qa_temp/

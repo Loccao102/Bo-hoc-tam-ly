@@ -18,10 +18,25 @@ Replaces legacy v1/v2 workflows with one **zero-hardcode Paper Zine Media Factor
    - Pure infinitely crisp vector fineliner ink (`#1E1D1B`), matching the Paper Zine world 100% — **ZERO blurry raster PNGs and ZERO full-screen pixel `feTurbulence` filters**.
    - Soulful hand-inked eyes (rich arched upper lash contour, eyelid crease, dual catchlights, smile cheek-crinkles) across **9 expressive professor moods** (`confident`, `curious`, `thinking`, `skeptical`, `shocked`, `worried`, `excited`, `exhausted`, `angry`) + diagonal wax-crayon hatching, tiny wooden pencil in left hoof, 30fps ASR lip-sync, 3-frame vector Line-Boil, Closeup halo, PiP badge, and crisp white Chalkboard mode.
 
-3. **Authentic Paper Zine Engine (16:9 + 9:16, Zero-Hardcode) & Top HUD**:
+3. **Authentic Paper Zine Engine v3.5 (16:9 + 9:16, Zero-Hardcode) & 7–10+ Graphic Angles Rule (MANDATORY)**:
    - **16:9 Long-form** uses `studio/src/v3/PaperZineLongform16x9.tsx` + `studio/src/LongformCover.tsx` (warm `#F6F0E4` craft paper, pinned Polaroids, tilted kraft notes, crisp ink borders — NEVER sterile SaaS dark boxes).
    - **Top HUD**: Top-right pill = channel brand (`Bò Học Tâm Lý` / `MindBull`). Top-left pill = concise episode title (`meta.hud_title`) or hidden cleanly when empty.
-   - Everything lives in `content/episodes/<channel>/<slug>.md` (YAML frontmatter + `media:` dictionary + `### beat` blocks + ` ```visual ` YAML) using Paper Zine scenes (`HostStage` with archival photo cards, `StoryWorld`, zero-hardcode `DataStory` with `bars:`, `SplitCompare`, `QuoteCard` with archival portraits, `TwistMoment` chalkboard silence, `ConceptDiagram`, `TimelineJourney`).
+   - **Minimum 7–10 Distinct Animated Graphic Angles Per Episode (NEVER repeat 2–3 static layouts!)**:
+     Every standalone Short (9–11 beats) or Long-form chapter MUST rotate across **at least 7–10 different animated scenes** and kinetic transitions (`trans: whip | zoom | wipe | bloom | fade`) — NEVER repeat the same scene back-to-back:
+     1. `HostStage` (Hook/CTA + optional swinging taped Archival Polaroid beside Professor Bull via `media:`)
+     2. `ComicStrip` (3-panel sequential animated editorial comic storyboard with hand-inked icons: `phone|heart|clock|fire|flag|brain|eye|chat|group|bolt`)
+     3. `EvidenceBoard` (Detective corkboard connecting 1–2 real archival photos via `media:` + `media2:` with animated drawing red yarn, scanning magnifying glass & pinned clue notes)
+     4. `KineticStatHero` (Giant animated count-up hero stat inside sweeping radial ink ring + sliding bullets)
+     5. `ScaleBalance` (`mode: seesaw` spring-oscillating balance beam OR `mode: gauge` red-zone pressure needle dial)
+     6. `CycleLoop` (Circular 3–4 node animated feedback loop with orbiting ink bead & rotating dashed arrows)
+     7. `StoryWorld` (Custom living hand-drawn SVG animation scenes)
+     8. `DataStory` (Animated horizontal bar chart + archival photo + hero metric callout)
+     9. `QuoteCard` (Archival scientist Polaroid via `media:` + animated highlighter sweep)
+     10. `SplitCompare` (Animated red-X slash Myth vs green-check Truth duel)
+     11. `ConceptDiagram` (Cascading 1→2→3 actionable steps)
+     12. `TimelineJourney` (Animated vertical coral historical rail with portraits)
+     13. `TwistMoment` (Dark chalkboard suspense freeze `twist_silence: true`: **STRICT pure voice-free silence >= 1.6s** — NEVER narrate over lights-off! Paired with warm cinematic emotional build-up swell: sub-drop → double heartbeat + reverse felt-piano swell → golden reveal chime right before lights turn back on & narration resumes!)
+   - Everything lives in `content/episodes/<channel>/<slug>.md` (YAML frontmatter + `media:` dictionary + `### beat` blocks + ` ```visual ` YAML).
 
 4. **Two-Register Storytelling Tone (GenZ Street-Smart Insight → Serious Documentary Depth)**:
    - **Casual hooks / transitions (`register: casual`)**: Blend natural, relatable **GenZ / street-smart wit & light roasting** ("câu chợ búa duyên dáng, câu khịa trúng tim đen, nắm insight đời thường của khán giả") to hook attention immediately.
@@ -30,7 +45,7 @@ Replaces legacy v1/v2 workflows with one **zero-hardcode Paper Zine Media Factor
 
 5. **Locked Export Deliverables & Descriptive Naming Convention (by Episode Title)**:
    - Every exported file is named after the readable episode title (`<Mã tập> - <Tên tập>`) so looking at the filename immediately tells you the caption/topic.
-   - **Short-form default (`--mode short_only`)**: `<Tên tập>.mp4` (9:16 có nhạc nhẹ), `<Tên tập>.wav` (48 kHz clean voice WAV), `<Tên tập> - thumb.png` (9:16 cover).
+   - **Short-form default (`--mode short_only`)**: `<Tên tập>.mp4` (9:16 có nhạc nhẹ, **BẮT BUỘC tự động ghép sẵn 4.0s Paper Zine Outro `ShortOutro-9x16`** kèm Felt Piano fadeout ở cuối mọi tập Short độc lập lẫn Short phái sinh), `<Tên tập>.wav` (48 kHz clean voice WAV), `<Tên tập> - thumb.png` (9:16 cover).
    - **Long-form default (`--mode full_pipeline`)**: `<Tên tập>.mp4` (16:9 có nhạc nhẹ, tự động ghép sẵn **10.0s YouTube End Screen Outro `LongformOutro-16x9`** có sẵn 2 khung 16:9 gắn tập tiếp theo/playlist + vòng tròn Đăng ký kênh), `<Tên tập>.wav`, `<Tên tập>.srt` (+ `- chapters.txt`), `<Tên tập> - thumb.png`, plus **`exports/shorts/`** containing **1 → 3 Zero-re-TTS Derived Shorts**, each automatically ending with a **4.0s YouTube Full-Episode CTA Outro (`ShortOutro-9x16`)** so every sliced Short has a complete Opening → Body → Closing arc (`<Tên Short>.mp4`, `<Tên Short>.wav`, `<Tên Short> - thumb.png`).
    - Internal QA contact sheets & manifests stay cleanly inside `exports/qa/`.
 

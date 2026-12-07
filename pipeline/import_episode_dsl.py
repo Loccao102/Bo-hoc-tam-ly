@@ -233,7 +233,7 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
             clean_say = sanitize_spoken_text(raw_spoken)
             say_tts = beat_meta.get("say_tts") or build_tts_text(raw_spoken, english_terms, lang)
 
-            # Resolve media reference if specified in visual_cfg
+            # Resolve media references if specified in visual_cfg (supports primary `media:` + optional `media2:` for EvidenceBoard)
             if "media" in visual_cfg:
                 mid = str(visual_cfg["media"])
                 if mid not in media_registry:
@@ -242,6 +242,17 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
                 for k, v in media_item.items():
                     if k != "cleared" and k not in visual_cfg:
                         visual_cfg[k] = v
+            if "media2" in visual_cfg:
+                mid2 = str(visual_cfg["media2"])
+                if mid2 not in media_registry:
+                    raise ValueError(f"Beat '{beat_id}' references unknown media2 id '{mid2}'")
+                m2 = media_registry[mid2]
+                if "photo" in m2 and "photo2" not in visual_cfg:
+                    visual_cfg["photo2"] = m2["photo"]
+                if "photoCaption" in m2 and "photo2Caption" not in visual_cfg:
+                    visual_cfg["photo2Caption"] = m2["photoCaption"]
+                if "credit" in m2 and "credit2" not in visual_cfg:
+                    visual_cfg["credit2"] = m2["credit"]
 
             scene = str(visual_cfg.pop("scene", b_attrs.get("scene") or "EditorialCardV3"))
             register = str(b_attrs.get("register") or "casual")

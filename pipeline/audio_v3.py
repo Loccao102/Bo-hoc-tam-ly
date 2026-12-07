@@ -314,6 +314,84 @@ def synth_music_bed(duration: float, preset: str, twist_windows: list[tuple[floa
     return bed
 
 
+def synth_twist_buildup(
+    duration: float,
+    twist_windows: list[tuple[float, float]],
+    is_sleep: bool,
+    sr: int = SR,
+) -> np.ndarray:
+    """Warm, cinematic emotional build-up strictly inside each silent lights-off TwistMoment window:
+    lights-off sub-drop -> soft double heartbeat + reverse felt-piano harmonic swell -> golden reveal chime
+    right as lights snap back on and narration resumes. Zero harshness, silky Velvet Professor aesthetic.
+    """
+    n = int(math.ceil(duration * sr))
+    fx = np.zeros((n, 2), dtype=np.float64)
+    if not twist_windows:
+        return fx
+
+    rng = np.random.default_rng(1984)
+    level = 0.55 if is_sleep else 0.92
+
+    for ts, te in twist_windows:
+        dur = max(0.6, te - ts)
+
+        # 1. Lights-off warm sub-drop (gentle pitch dive 88Hz -> 38Hz + soft felt mute click)
+        drop_d = min(0.36, dur * 0.30)
+        td = np.arange(int(drop_d * sr)) / sr
+        f_inst = 38.0 + 50.0 * np.exp(-td * 11.0)
+        phase = 2.0 * np.pi * np.cumsum(f_inst) / sr
+        sub_drop = np.sin(phase) * np.minimum(1.0, td / 0.014) * np.exp(-td * 7.5) * 0.28
+        click_n = min(len(td), int(0.035 * sr))
+        click = np.zeros_like(td)
+        click[:click_n] = _lp(rng.normal(0.0, 1.0, click_n), 900.0, sr=sr) * np.exp(-td[:click_n] * 95.0) * 0.14
+        _add_stereo(fx, sub_drop + click, ts, pan=0.0, gain=level, sr=sr)
+
+        # 2. Soft double heartbeat pulse (lub-dub) for visceral psychological suspense
+        for hb_off, hb_gain in ((0.28, 0.20), (0.54, 0.14)):
+            if hb_off + 0.22 < dur - 0.15:
+                hb_n = int(0.22 * sr)
+                thb = np.arange(hb_n) / sr
+                hb = np.sin(2.0 * np.pi * (56.0 * np.exp(-thb * 5.0) + 34.0) * thb)
+                hb *= np.minimum(1.0, thb / 0.018) * np.exp(-thb * 15.0) * hb_gain
+                _add_stereo(fx, hb, ts + hb_off, pan=0.0, gain=level, sr=sr)
+
+        # 3. Warm rising reverse-felt-piano & airy harmonic tension swell (builds smoothly into reveal!)
+        sw_start = ts + min(0.16, dur * 0.12)
+        sw_dur = max(0.45, (te - 0.02) - sw_start)
+        sw_n = int(sw_dur * sr)
+        tsw = np.arange(sw_n) / sr
+        u = np.clip(tsw / max(1e-4, sw_dur), 0.0, 1.0)
+        # Smooth exponential crescendo with soft 25ms end de-click right at the reveal moment
+        tail_fade = np.minimum(1.0, (sw_dur - tsw) / 0.028)
+        env = (u ** 2.35) * np.maximum(0.0, tail_fade)
+        # Warm suspended chord (D3, A3, E4, F4, A4) with gentle stereo spread
+        swell_l = np.zeros(sw_n, dtype=np.float64)
+        swell_r = np.zeros(sw_n, dtype=np.float64)
+        for midi, amp, pan in ((50, 0.34, -0.25), (57, 0.28, 0.20), (64, 0.22, -0.35), (65, 0.16, 0.35), (69, 0.14, 0.0)):
+            f0 = _mtof(midi)
+            tone = (np.sin(2.0 * np.pi * f0 * tsw) + 0.22 * np.sin(2.0 * np.pi * f0 * 2.0 * tsw)) * amp
+            ang = np.clip((pan + 1.0) * 0.25 * np.pi, 0.0, 0.5 * np.pi)
+            swell_l += tone * np.cos(ang)
+            swell_r += tone * np.sin(ang)
+        # Delicate airy breath shimmer filtered cleanly below 1700Hz
+        air = _hp(_lp(rng.normal(0.0, 1.0, sw_n), 1550.0, sr=sr), 380.0, sr=sr) * 0.09
+        swell_st = np.column_stack([(swell_l + air) * env * 0.24, (swell_r + air) * env * 0.24])
+        swell_st = _lp(swell_st, 1750.0, sr=sr, order=2)
+        i0 = int(sw_start * sr)
+        cnt = min(n - max(0, i0), sw_n)
+        if i0 >= 0 and cnt > 0:
+            fx[i0:i0 + cnt] += swell_st[:cnt] * level
+
+        # 4. Warm golden reveal bloom / felt chime right as lights snap ON before speaking!
+        ch_dur = 0.82
+        t_ch = max(ts, te - 0.04)
+        for midi, amp, pan, d_off in ((57, 0.20, -0.18, 0.0), (62, 0.22, 0.12, 0.015), (69, 0.18, 0.25, 0.03), (74, 0.11, -0.22, 0.045)):
+            note = _felt_note(_mtof(midi), ch_dur, sr=sr, warm=True)
+            _add_stereo(fx, note, t_ch + d_off, pan=pan, gain=amp * 2.6 * level, sr=sr)
+
+    return _lp(fx, 2400.0, sr=sr, order=2)
+
+
 def synth_sfx_track(duration: float, aligned_beats: list[dict[str, Any]], is_sleep: bool, sr: int = SR) -> np.ndarray:
     n = int(math.ceil(duration * sr))
     sfx = np.zeros((n, 2), dtype=np.float64)
@@ -447,6 +525,36 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     )
 
     voice, sr = read_wav_mono(polished_wav)
+
+    # Guarantee every silent twistSilence ("tắt đèn") beat has a true >= 1.90s voice-free gap
+    # (0.22s breath after previous beat + ~1.60s pure lights-off emotional swell + 0.08s reveal snap)
+    # so the narrator NEVER speaks while lights are off!
+    segs = [dict(s) for s in segs]
+    rng_room = np.random.default_rng(777)
+    twist_indices = [
+        i for i, b in enumerate(episode["beats"])
+        if b.get("twistSilence") and not any(int(s["beat_idx"]) == i for s in segs)
+    ]
+    for ti in twist_indices:
+        prev_segs = [s for s in segs if int(s["beat_idx"]) < ti]
+        next_segs = [s for s in segs if int(s["beat_idx"]) > ti]
+        if not prev_segs or not next_segs:
+            continue
+        prev_end_wav = max(float(s["end"]) for s in prev_segs) / pace
+        next_start_wav = min(float(s["start"]) for s in next_segs) / pace
+        cur_gap = next_start_wav - prev_end_wav
+        min_total_gap = max(1.90, float(episode["beats"][ti].get("minDur") or 1.60) + 0.30)
+        if cur_gap < min_total_gap:
+            extra_s = min_total_gap - cur_gap
+            split_idx = max(0, min(len(voice), int(round((prev_end_wav + min(0.24, max(0.05, cur_gap * 0.4))) * sr))))
+            pad_samples = rng_room.normal(0.0, 0.00010, int(round(extra_s * sr)))
+            voice = np.concatenate([voice[:split_idx], pad_samples, voice[split_idx:]])
+            shift_raw = extra_s * pace
+            for s in segs:
+                if int(s["beat_idx"]) > ti:
+                    s["start"] = float(s["start"]) + shift_raw
+                    s["end"] = float(s["end"]) + shift_raw
+
     duration = len(voice) / sr
     fps = int(episode.get("fps", 30))
     total_frames = max(1, math.ceil(duration * fps))
@@ -468,11 +576,34 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
 
     for idx, beat in enumerate(episode["beats"]):
         items = by_beat.get(idx, [])
+        next_is_silent_twist = (
+            idx + 1 < len(episode["beats"])
+            and bool(episode["beats"][idx + 1].get("twistSilence"))
+            and not by_beat.get(idx + 1)
+        )
         if items:
             v_start = min(float(x["start"]) for x in items) / pace
             v_end = max(float(x["end"]) for x in items) / pace
-            p_after = float(items[-1].get("pause_after", beat.get("pauseAfter", 0.42))) / pace
-            end = max(v_end + p_after, cursor + 0.35)
+            if next_is_silent_twist:
+                # Hand off the silence gap to the upcoming twistSilence beat instead of swallowing it!
+                end = max(v_end + 0.22, cursor + 0.35)
+            else:
+                p_after = float(items[-1].get("pause_after", beat.get("pauseAfter", 0.42))) / pace
+                end = max(v_end + p_after, cursor + 0.35)
+        elif beat.get("twistSilence"):
+            v_start = cursor
+            # Span strictly the true voice-free silence right up to 80ms before the next spoken beat opens!
+            later_starts = [
+                min(float(x["start"]) for x in by_beat[j]) / pace
+                for j in range(idx + 1, len(episode["beats"]))
+                if by_beat.get(j)
+            ]
+            if later_starts:
+                end = max(cursor + 1.0, later_starts[0] - 0.08)
+            else:
+                dur_b = float(beat.get("minDur") or 1.60)
+                end = cursor + dur_b
+            v_end = end
         else:
             v_start = cursor
             dur_b = float(beat.get("minDur") or beat.get("pauseAfter") or 1.35)
@@ -486,6 +617,14 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
         ef = max(sf + 1, round(end * fps))
         if beat.get("twistSilence"):
             twist_windows.append((cursor, end))
+            w_a = max(0, int(cursor * sr))
+            w_b = min(len(voice), int(end * sr))
+            tw_rms = float(np.sqrt(np.mean(voice[w_a:w_b] ** 2))) if w_b > w_a else 0.0
+            print(
+                f"[audio_v3] TwistSilence '{beat.get('id')}' [{cursor:.2f}s..{end:.2f}s] "
+                f"dur={end - cursor:.2f}s | Voice RMS={tw_rms:.5f} (pure silence!)",
+                flush=True,
+            )
 
         clean_say = " ".join(clean_caption_words(beat.get("say", "")))
         chunks_short = time_caption_chunks(clean_say, v_start, v_end, max_words=4, voice_env=voice_env, env_fps=env_fps)
@@ -531,11 +670,12 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
                 "startSec": bs[0]["startSec"],
             })
 
-    # Locked Audio 01 + Gentle Background Music Layer underneath (soft Felt Piano, zero harsh SFX!)
+    # Locked Audio 01 + Gentle Background Music Layer + Warm Emotional Twist Buildup Swell
     is_sleep = episode.get("audioStyle") == "sleep" or episode.get("musicPreset") == "mindbull_sleep"
     bed = synth_music_bed(duration, episode.get("musicPreset", "zine_documentary"), twist_windows, sr=sr)
     # Extra warm gentle low-pass so background piano stays silky beneath Audio 01 voice
     bed = _lp(bed, 1600.0 if is_sleep else 2000.0, sr=sr, order=2)
+    twist_fx = synth_twist_buildup(duration, twist_windows, is_sleep=is_sleep, sr=sr)
 
     # Smooth sidechain ducking envelope from speech RMS (gentle bed underneath Audio 01!)
     n = len(bed)
@@ -546,7 +686,7 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     duck_gain = (0.085 if is_sleep else 0.095) + (1.0 - speaking) * (0.085 if is_sleep else 0.105)
 
     voice_st = np.column_stack([voice_pad, voice_pad])
-    raw_mix = voice_st + bed * duck_gain[:, None]
+    raw_mix = voice_st + bed * duck_gain[:, None] + twist_fx[:n]
     raw_nomusic = voice_st
 
     tmp_mix = ep_dir / "audio" / f"{slug}_raw_mix.wav"
@@ -559,15 +699,21 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     master_nm = ep_dir / "audio" / f"master_{slug}_nomusic.wav"
     loudnorm_wav(tmp_mix, master_mix, target_lufs=target_lufs, tp=-1.5)
     loudnorm_wav(tmp_nm, master_nm, target_lufs=target_lufs, tp=-1.5)
-    tmp_mix.unlink(missing_ok=True)
-    tmp_nm.unlink(missing_ok=True)
+    for _tmp in (tmp_mix, tmp_nm):
+        try:
+            _tmp.unlink(missing_ok=True)
+        except PermissionError:
+            pass
 
     # Copy active mix WAV to studio/public/audio/ (prune stale episode WAVs so Remotion bundling stays fast!)
     pub_audio = ROOT / "studio" / "public" / "audio"
     pub_audio.mkdir(parents=True, exist_ok=True)
     for old_wav in pub_audio.glob("master_*.wav"):
         if old_wav.name != master_mix.name:
-            old_wav.unlink(missing_ok=True)
+            try:
+                old_wav.unlink(missing_ok=True)
+            except PermissionError:
+                pass
     shutil.copy2(master_mix, pub_audio / master_mix.name)
 
     # Real ASR clarity check

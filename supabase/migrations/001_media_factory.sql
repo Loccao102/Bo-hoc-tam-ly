@@ -452,3 +452,7 @@ create policy "dashboard_all_episodes" on public.episodes for all using (true) w
 create policy "dashboard_all_workers" on public.worker_machines for all using (true) with check (true);
 create policy "dashboard_all_jobs" on public.render_jobs for all using (true) with check (true);
 create policy "dashboard_all_qa" on public.qa_reports for all using (true) with check (true);
+
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on all tables in schema public to anon, authenticated;
+grant execute on all functions in schema public to anon, authenticated;

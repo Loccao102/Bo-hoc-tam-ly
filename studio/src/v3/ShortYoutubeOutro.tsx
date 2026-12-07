@@ -14,10 +14,11 @@ export const ShortYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ b
   const { fps, durationInFrames } = useVideoConfig();
   const th = THEMES[bundle.theme] || THEMES["mind-lab"];
   const isEn = bundle.lang === "en" || bundle.channel === "mindbull";
+  const isStandalone = bundle.format === "short";
   const brand = bundle.meta.brand || (isEn ? "MindBull" : "Bò Học Tâm Lý");
   const hudTitle = bundle.meta.hudTitle || "";
   const fullTitle = bundle.meta.title || "";
-  const epLabel = bundle.meta.episodeLabel || (isEn ? "FULL EPISODE" : "TẬP FULL");
+  const epLabel = bundle.meta.episodeLabel || (isEn ? (isStandalone ? "SHORT EPISODE" : "FULL EPISODE") : (isStandalone ? "TẬP NGẮN" : "TẬP FULL"));
 
   const cardIn = spring({ frame, fps, config: { damping: 14, stiffness: 150 } });
   const bullIn = spring({ frame: Math.max(0, frame - 6), fps, config: { damping: 15, stiffness: 140 } });
@@ -86,7 +87,13 @@ export const ShortYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ b
                 textTransform: "uppercase",
               }}
             >
-              {isEn ? "THIS WAS JUST 1 CHAPTER!" : "ĐÂY MỚI CHỈ LÀ 1 PHẦN NHỎ!"}
+              {isStandalone
+                ? isEn
+                  ? "DAILY PSYCHOLOGY INSIGHT"
+                  : "MỖI NGÀY 1 SỰ THẬT TÂM LÝ!"
+                : isEn
+                  ? "THIS WAS JUST 1 CHAPTER!"
+                  : "ĐÂY MỚI CHỈ LÀ 1 PHẦN NHỎ!"}
             </div>
           </div>
 
@@ -102,7 +109,13 @@ export const ShortYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ b
               marginBottom: 26,
             }}
           >
-            {isEn ? "WATCH THE FULL EPISODE ON YOUTUBE" : "XEM TẬP FULL TRÊN YOUTUBE"}
+            {isStandalone
+              ? isEn
+                ? "SUBSCRIBE & JOIN THE CONVERSATION"
+                : "ĐĂNG KÝ KÊNH & BÌNH LUẬN NHÉ!"
+              : isEn
+                ? "WATCH THE FULL EPISODE ON YOUTUBE"
+                : "XEM TẬP FULL TRÊN YOUTUBE"}
           </div>
 
           {/* Full Episode Title Box */}
@@ -170,7 +183,13 @@ export const ShortYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ b
                 letterSpacing: "0.02em",
               }}
             >
-              {isEn ? `▶  YouTube: ${brand}` : `▶  YouTube: ${brand}`}
+              {isStandalone
+                ? isEn
+                  ? `🔔  Subscribe: ${brand}`
+                  : `🔔  Đăng ký kênh: ${brand}`
+                : isEn
+                  ? `▶  YouTube: ${brand}`
+                  : `▶  YouTube: ${brand}`}
             </div>
             <div
               style={{
@@ -181,9 +200,13 @@ export const ShortYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ b
                 transform: `translateY(${arrowBounce}px)`,
               }}
             >
-              {isEn
-                ? "Full documentary linked in description & pinned comment ↓"
-                : "Bấm vào kênh hoặc link ở bình luận ghim để xem trọn bộ ↓"}
+              {isStandalone
+                ? isEn
+                  ? "Save & follow for the next psychology story ↓"
+                  : "Lưu lại & bấm theo dõi để đón tập tâm lý tiếp theo ↓"
+                : isEn
+                  ? "Full documentary linked in description & pinned comment ↓"
+                  : "Bấm vào kênh hoặc link ở bình luận ghim để xem trọn bộ ↓"}
             </div>
           </div>
         </PaperNote>

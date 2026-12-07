@@ -205,7 +205,7 @@ def build_backlog(xlsx_path: Path) -> dict:
             "overlap_note": g(row, 10) or None,
             "production_note": g(row, 11) or None,
             "publish_status": g(row, 12) or None,
-            "script_git_path": f"content/episodes/loccao/{eid.lower()}.md",
+            "script_git_path": None,
         })
 
     # 2. Bò Học Tâm Lý (80-20)
@@ -244,7 +244,7 @@ def build_backlog(xlsx_path: Path) -> dict:
             "overlap_note": g(row, 10) or None,
             "production_note": g(row, 11) or None,
             "publish_status": g(row, 12) or None,
-            "script_git_path": f"content/episodes/bhtl/{eid.lower()}.md",
+            "script_git_path": None,
         })
 
     # 3. MindBull EN (50-50)
@@ -283,7 +283,7 @@ def build_backlog(xlsx_path: Path) -> dict:
             "overlap_note": g(row, 10) or None,
             "production_note": g(row, 11) or None,
             "publish_status": g(row, 12) or None,
-            "script_git_path": f"content/episodes/mindbull/{eid.lower()}.md",
+            "script_git_path": None,
         })
 
     # Attach real script_git_path & upgrade status when script / QA exports exist

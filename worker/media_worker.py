@@ -51,7 +51,10 @@ def detect_capabilities() -> list[str]:
     import importlib.util
     if importlib.util.find_spec("vieneu"):
         caps.append("vieneu_vi")
-    if importlib.util.find_spec("kokoro_onnx"):
+    if importlib.util.find_spec("kokoro_onnx") or (
+        importlib.util.find_spec("sherpa_onnx")
+        and (Path.home() / ".cache" / "loc-podcast-shorts" / "tts" / "kokoro-multi-lang-v1_0" / "model.onnx").is_file()
+    ):
         caps.append("kokoro_en")
     if shutil.which("gdrive"):
         caps.append("gdrive")

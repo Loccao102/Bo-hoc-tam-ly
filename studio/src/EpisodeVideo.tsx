@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import {
   ComicCaptionsAndMeter,
   FontStyles,
@@ -8,10 +8,15 @@ import {
   ScribbleDefs,
   TopHud,
 } from "./components/PaperElements";
+import { ComicStrip } from "./scenes/ComicStrip";
 import { ConceptDiagram } from "./scenes/ConceptDiagram";
+import { CycleLoop } from "./scenes/CycleLoop";
 import { DataStory } from "./scenes/DataStory";
+import { EvidenceBoard } from "./scenes/EvidenceBoard";
 import { HostStage } from "./scenes/HostStage";
+import { KineticStatHero } from "./scenes/KineticStatHero";
 import { QuoteCard } from "./scenes/QuoteCard";
+import { ScaleBalance } from "./scenes/ScaleBalance";
 import { SplitCompare } from "./scenes/SplitCompare";
 import { StoryWorld } from "./scenes/StoryWorld";
 import { TimelineJourney } from "./scenes/TimelineJourney";
@@ -27,29 +32,44 @@ const BeatScene: React.FC<{
   mouthOpen: number;
 }> = ({ beat, bundle, beatIndex, mouthOpen }) => {
   const frame = useCurrentFrame(); // local frame inside Sequence
+  const { fps } = useVideoConfig();
 
   // Smooth subtle camera motion (push_in / pan_slow / focus_close / shake)
   const prog = frame / Math.max(1, beat.durationFrames);
-  let camTransform = "none";
+  const camParts: string[] = [];
   if (beat.camera === "push_in") {
-    const s = 1 + 0.025 * prog;
-    camTransform = `scale(${s})`;
+    camParts.push(`scale(${1 + 0.028 * prog})`);
   } else if (beat.camera === "focus_close") {
-    const s = 1.02 + 0.03 * prog;
-    camTransform = `scale(${s})`;
+    camParts.push(`scale(${1.02 + 0.032 * prog})`);
   } else if (beat.camera === "pan_slow") {
-    const tx = interpolate(prog, [0, 1], [-8, 8]);
-    camTransform = `translateX(${tx}px)`;
-  } else if (beat.camera === "shake" && frame < 10) {
-    const sx = Math.sin(frame * 2.4) * (10 - frame) * 0.9;
-    camTransform = `translateX(${sx}px)`;
+    camParts.push(`translateX(${interpolate(prog, [0, 1], [-10, 10])}px)`);
+  } else if (beat.camera === "shake" && frame < 12) {
+    camParts.push(`translateX(${Math.sin(frame * 2.4) * (12 - frame) * 0.9}px)`);
   }
 
-  // Zero-fade frame 0 on first beat! Quick 5-frame entrance on subsequent beats
-  const opacity =
-    beatIndex === 0
-      ? 1
-      : interpolate(frame, [0, 5], [0, 1], { extrapolateRight: "clamp" });
+  // Kinetic scene transitions (whip / zoom / wipe / bloom / fade) — zero-fade frame 0 on first beat!
+  let opacity = 1;
+  let clipPath: string | undefined;
+  if (beatIndex > 0) {
+    const tr = beat.trans || "fade";
+    const sp = spring({ frame, fps, config: { damping: 16, stiffness: 210 } });
+    if (tr === "whip") {
+      camParts.push(`translateX(${(1 - sp) * 85}px)`);
+      opacity = interpolate(frame, [0, 5], [0, 1], { extrapolateRight: "clamp" });
+    } else if (tr === "zoom") {
+      camParts.push(`scale(${0.92 + 0.08 * sp})`);
+      opacity = interpolate(frame, [0, 5], [0, 1], { extrapolateRight: "clamp" });
+    } else if (tr === "wipe") {
+      const pct = interpolate(frame, [0, 9], [100, 0], { extrapolateRight: "clamp" });
+      clipPath = `inset(0 ${pct}% 0 0)`;
+    } else if (tr === "bloom") {
+      camParts.push(`scale(${0.95 + 0.05 * sp})`);
+      opacity = interpolate(frame, [0, 6], [0, 1], { extrapolateRight: "clamp" });
+    } else {
+      opacity = interpolate(frame, [0, 5], [0, 1], { extrapolateRight: "clamp" });
+    }
+  }
+  const camTransform = camParts.length ? camParts.join(" ") : "none";
 
   const common = {
     beat,
@@ -104,12 +124,27 @@ const BeatScene: React.FC<{
     case "TwistMoment":
       content = <TwistMoment {...common} />;
       break;
+    case "KineticStatHero":
+      content = <KineticStatHero {...common} />;
+      break;
+    case "ComicStrip":
+      content = <ComicStrip {...common} />;
+      break;
+    case "EvidenceBoard":
+      content = <EvidenceBoard {...common} />;
+      break;
+    case "ScaleBalance":
+      content = <ScaleBalance {...common} />;
+      break;
+    case "CycleLoop":
+      content = <CycleLoop {...common} />;
+      break;
   }
 
   const stampDelay = Math.max(18, Math.floor(beat.durationFrames * 0.42));
 
   return (
-    <AbsoluteFill style={{ opacity, transform: camTransform }}>
+    <AbsoluteFill style={{ opacity, transform: camTransform, clipPath }}>
       {content}
       {beat.stamp && (
         <RubberStamp

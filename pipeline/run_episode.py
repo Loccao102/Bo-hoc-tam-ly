@@ -251,11 +251,11 @@ def main() -> None:
     active_bundle_path = STUDIO / "src" / "episodes" / "activeBundle.json"
     orig_bundle_text = active_bundle_path.read_text(encoding="utf-8") if active_bundle_path.is_file() else ""
 
-    # Pre-render 4.0s Paper Zine YouTube Full-Episode Outro once for Long-form derived Shorts (Opening -> Body -> Closing!)
+    # ALWAYS pre-render 4.0s Paper Zine YouTube CTA Outro for EVERY Short (both standalone AND derived!)
     outro_pic = qa_dir / "tmp-short-outro.mp4"
     outro_dur_s = 4.0
-    if args.mode in ("full_pipeline", "re_slice_shorts") and clips:
-        emit_progress("render_shorts", 74, "Rendering 4s YouTube Full-Episode Outro card for derived Shorts")
+    if clips:
+        emit_progress("render_shorts", 74, "Rendering 4s Paper Zine YouTube Outro card (ShortOutro-9x16)")
         run([
             *remotion, "render", "src/index.ts", "ShortOutro-9x16", outro_pic,
             "--concurrency", str(args.concurrency), "--scale", str(args.scale),
@@ -307,15 +307,15 @@ def main() -> None:
         ], cwd=STUDIO)
 
         # Mux 9:16 with already linear-normalized Audio 01 + gentle Felt Piano (ZERO double-loudnorm!)
-        # For derived Shorts from Long-form, cleanly append the 4.0s YouTube Full-Episode Outro + gentle piano fadeout!
-        if args.mode in ("full_pipeline", "re_slice_shorts") and outro_pic.is_file():
+        # ALWAYS append the mandatory 4.0s Paper Zine Outro (ShortOutro-9x16) + warm Felt Piano fadeout!
+        if outro_pic.is_file():
             body_mp4 = qa_dir / f"tmp-{c_idx}-body.mp4"
             outro_av = qa_dir / f"tmp-{c_idx}-outro.mp4"
             run([
                 ffmpeg, "-y", "-loglevel", "error",
                 "-i", pic, "-ss", f"{start_s:.4f}", "-i", mix_wav, "-t", f"{dur_s:.4f}",
                 "-map", "0:v:0", "-map", "1:a:0",
-                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
                 body_mp4,
             ])
             # Warm 4.0s Felt Piano arpeggio fadeout (ZERO stray voice bleed!) for Outro card
@@ -326,7 +326,7 @@ def main() -> None:
                 ffmpeg, "-y", "-loglevel", "error",
                 "-i", outro_pic, "-i", outro_wav, "-t", f"{outro_dur_s:.4f}",
                 "-map", "0:v:0", "-map", "1:a:0",
-                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
                 outro_av,
             ])
             concat_txt = qa_dir / f"tmp-{c_idx}-concat.txt"

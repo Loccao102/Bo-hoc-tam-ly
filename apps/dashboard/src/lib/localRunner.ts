@@ -77,28 +77,36 @@ function parseEnvFile(filePath: string): Record<string, string> {
   return out;
 }
 
+function validVal(...vals: (string | undefined)[]): string {
+  for (const v of vals) {
+    if (v && !v.includes("YOUR_")) return v;
+  }
+  return "";
+}
+
 export function getSupabaseConfig() {
   const envDash = parseEnvFile(ENV_LOCAL_PATH);
   const envRoot = parseEnvFile(path.join(REPO_ROOT, ".env"));
-  const url =
-    envDash.NEXT_PUBLIC_SUPABASE_URL ||
-    envDash.SUPABASE_URL ||
-    process.env.NEXT_PUBLIC_SUPABASE_URL ||
-    process.env.SUPABASE_URL ||
-    envRoot.SUPABASE_URL ||
-    "";
-  const serviceKey =
-    envDash.SUPABASE_SERVICE_ROLE_KEY ||
-    process.env.SUPABASE_SERVICE_ROLE_KEY ||
-    envRoot.SUPABASE_SERVICE_ROLE_KEY ||
-    "";
-  const anonKey =
-    envDash.NEXT_PUBLIC_SUPABASE_ANON_KEY ||
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ||
-    envRoot.SUPABASE_ANON_KEY ||
-    "";
+  const url = validVal(
+    envDash.NEXT_PUBLIC_SUPABASE_URL,
+    envDash.SUPABASE_URL,
+    process.env.NEXT_PUBLIC_SUPABASE_URL,
+    process.env.SUPABASE_URL,
+    envRoot.SUPABASE_URL
+  );
+  const serviceKey = validVal(
+    envDash.SUPABASE_SERVICE_ROLE_KEY,
+    process.env.SUPABASE_SERVICE_ROLE_KEY,
+    envRoot.SUPABASE_SERVICE_ROLE_KEY
+  );
+  const anonKey = validVal(
+    envDash.NEXT_PUBLIC_SUPABASE_ANON_KEY,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
+    envRoot.SUPABASE_ANON_KEY,
+    envRoot.SUPABASE_PUBLISHABLE_KEY
+  );
   const key = serviceKey || anonKey;
-  const configured = Boolean(url && key && !url.includes("YOUR_PROJECT_REF"));
+  const configured = Boolean(url && key);
   return { url, key, anonKey, hasServiceKey: Boolean(serviceKey), configured };
 }
 
@@ -267,7 +275,11 @@ export async function getEnrichedEpisodes(): Promise<{
 
   const enriched: LocalEpisodeEnriched[] = episodes.map((ep) => {
     const found = scriptMap[ep.id.toUpperCase()];
-    const localScriptPath = found?.scriptPath || ep.script_git_path || null;
+    const fallbackExists =
+      ep.script_git_path && fs.existsSync(path.join(REPO_ROOT, ep.script_git_path))
+        ? ep.script_git_path
+        : null;
+    const localScriptPath = found?.scriptPath || fallbackExists;
     const localSlug = found?.slug || null;
     const exp = inspectExports(localSlug);
     return {

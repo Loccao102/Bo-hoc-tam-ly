@@ -16,7 +16,9 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_REF = os.path.join(ROOT, "assets", "voice_ref", "bo_hoc_tam_ly_ref.wav")
-SHERPA_MODEL = r"C:\Users\Admin\.cache\loc-podcast-shorts\tts\sherpa-onnx-zipformer-vi-int8-2025-04-20"
+SHERPA_MODEL = os.environ.get("SHERPA_VI_MODEL") or os.path.join(
+    os.path.expanduser("~"), ".cache", "loc-podcast-shorts", "tts", "sherpa-onnx-zipformer-vi-int8-2025-04-20"
+)
 
 _EN_ACRONYMS = {
     "AI", "API", "CBT", "CV", "EEG", "FMRI", "GDP", "IQ", "KPI", "KPMG", "OKR", "RAM", "VR", "FR"
@@ -67,8 +69,8 @@ def build_segments(episode):
         b = beats[i]
         if b.get("twistSilence") or not (b.get("sayTts") or b.get("say") or "").strip():
             if b.get("twistSilence"):
-                p = float(b.get("minDur", 1.38))
-                p = max(1.38, p)
+                p = float(b.get("minDur", 1.85))
+                p = max(1.85, p)
                 if segments:
                     bi, txt, _ = segments[-1]
                     segments[-1] = (bi, txt, p)
