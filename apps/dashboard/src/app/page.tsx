@@ -1,5 +1,5 @@
-import { ControlCenter } from "@/components/ControlCenter";
+import { StudioGui } from "@/components/StudioGui";
 
 export default function HomePage() {
-  return <ControlCenter />;
+  return <StudioGui />;
 }
