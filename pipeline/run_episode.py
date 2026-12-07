@@ -40,6 +40,25 @@ def run(cmd: list[str], cwd: Path | None = None) -> None:
     subprocess.run([str(x) for x in cmd], cwd=str(cwd or ROOT), env=env, check=True)
 
 
+def render_outro_piano_wav(dest: Path, dur_s: float = 4.0, is_sleep: bool = False) -> None:
+    """Synthesize a clean 4.0s warm Felt Piano arpeggio fadeout (ZERO stray voice!) for Short YouTube Outros."""
+    import numpy as np
+    from audio_v3 import SR, _add_stereo, _felt_note, _lp, _mtof, write_wav_stereo
+
+    n = int(dur_s * SR)
+    bed = np.zeros((n, 2), dtype=np.float64)
+    chord = [53, 60, 64, 69, 72] if is_sleep else [50, 57, 60, 64, 69]
+    for idx, midi in enumerate(chord):
+        note = _felt_note(_mtof(midi), dur_s - idx * 0.42, sr=SR, warm=True)
+        _add_stereo(bed, note, idx * 0.42, pan=-0.3 + 0.15 * idx, gain=0.22, sr=SR)
+    bed = _lp(bed, 1800.0, sr=SR, order=2)
+    fi = min(n, int(0.18 * SR))
+    fo = min(n, int(1.35 * SR))
+    bed[:fi] *= np.linspace(0.0, 1.0, fi)[:, None]
+    bed[-fo:] *= np.linspace(1.0, 0.0, fo)[:, None]
+    write_wav_stereo(dest, bed, sr=SR)
+
+
 def safe_episode_filename(ep_id: str, title: str, max_len: int = 92) -> str:
     """Create a clean Windows/Drive-safe readable Vietnamese filename from episode ID & title."""
     t = (title or ep_id or "episode").strip()
@@ -186,6 +205,17 @@ def main() -> None:
     active_bundle_path = STUDIO / "src" / "episodes" / "activeBundle.json"
     orig_bundle_text = active_bundle_path.read_text(encoding="utf-8") if active_bundle_path.is_file() else ""
 
+    # Pre-render 4.0s Paper Zine YouTube Full-Episode Outro once for Long-form derived Shorts (Opening -> Body -> Closing!)
+    outro_pic = qa_dir / "tmp-short-outro.mp4"
+    outro_dur_s = 4.0
+    if args.mode in ("full_pipeline", "re_slice_shorts") and clips:
+        emit_progress("render_shorts", 74, "Rendering 4s YouTube Full-Episode Outro card for derived Shorts")
+        run([
+            *remotion, "render", "src/index.ts", "ShortOutro-9x16", outro_pic,
+            "--concurrency", str(args.concurrency), "--scale", str(args.scale),
+            "--muted", "--codec", "h264", "--crf", "18",
+        ], cwd=STUDIO)
+
     for c_idx, clip in enumerate(clips):
         c_beats = [aligned[bid] for bid in clip.get("beatIds", []) if bid in aligned]
         if not c_beats:
@@ -231,13 +261,51 @@ def main() -> None:
         ], cwd=STUDIO)
 
         # Mux 9:16 with already linear-normalized Audio 01 + gentle Felt Piano (ZERO double-loudnorm!)
-        run([
-            ffmpeg, "-y", "-loglevel", "error",
-            "-i", pic, "-ss", f"{start_s:.4f}", "-i", mix_wav, "-t", f"{dur_s:.4f}",
-            "-map", "0:v:0", "-map", "1:a:0",
-            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-            out_mix,
-        ])
+        # For derived Shorts from Long-form, cleanly append the 4.0s YouTube Full-Episode Outro + gentle piano fadeout!
+        if args.mode in ("full_pipeline", "re_slice_shorts") and outro_pic.is_file():
+            body_mp4 = qa_dir / f"tmp-{c_idx}-body.mp4"
+            outro_av = qa_dir / f"tmp-{c_idx}-outro.mp4"
+            run([
+                ffmpeg, "-y", "-loglevel", "error",
+                "-i", pic, "-ss", f"{start_s:.4f}", "-i", mix_wav, "-t", f"{dur_s:.4f}",
+                "-map", "0:v:0", "-map", "1:a:0",
+                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                body_mp4,
+            ])
+            # Warm 4.0s Felt Piano arpeggio fadeout (ZERO stray voice bleed!) for Outro card
+            outro_wav = qa_dir / "tmp-outro-piano.wav"
+            if not outro_wav.is_file():
+                render_outro_piano_wav(outro_wav, dur_s=outro_dur_s, is_sleep=(bundle.get("channel") == "mindbull"))
+            run([
+                ffmpeg, "-y", "-loglevel", "error",
+                "-i", outro_pic, "-i", outro_wav, "-t", f"{outro_dur_s:.4f}",
+                "-map", "0:v:0", "-map", "1:a:0",
+                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                outro_av,
+            ])
+            concat_txt = qa_dir / f"tmp-{c_idx}-concat.txt"
+            b_esc = body_mp4.resolve().as_posix().replace("'", "'\\''")
+            o_esc = outro_av.resolve().as_posix().replace("'", "'\\''")
+            concat_txt.write_text(f"file '{b_esc}'\nfile '{o_esc}'\n", encoding="utf-8")
+            run([
+                ffmpeg, "-y", "-loglevel", "error",
+                "-f", "concat", "-safe", "0", "-i", concat_txt,
+                "-c", "copy", "-movflags", "+faststart",
+                out_mix,
+            ])
+            body_mp4.unlink(missing_ok=True)
+            outro_av.unlink(missing_ok=True)
+            concat_txt.unlink(missing_ok=True)
+            final_dur_s = dur_s + outro_dur_s
+        else:
+            run([
+                ffmpeg, "-y", "-loglevel", "error",
+                "-i", pic, "-ss", f"{start_s:.4f}", "-i", mix_wav, "-t", f"{dur_s:.4f}",
+                "-map", "0:v:0", "-map", "1:a:0",
+                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+                out_mix,
+            ])
+            final_dur_s = dur_s
         # Slice clean 48kHz WAV voice deliverable for this Short
         run([
             ffmpeg, "-y", "-loglevel", "error",
@@ -253,11 +321,14 @@ def main() -> None:
             "parent_episode_id": clip.get("parent_episode_id"),
             "source_type": clip.get("source_type", "longform_derived"),
             "startSec": round(start_s, 3),
-            "durationSec": round(dur_s, 3),
+            "durationSec": round(final_dur_s, 3),
             "fileVideo": out_mix.name,
             "fileWav": out_wav.name,
             "fileThumb": out_thumb.name,
         })
+
+    outro_pic.unlink(missing_ok=True)
+    (qa_dir / "tmp-outro-piano.wav").unlink(missing_ok=True)
 
     (qa_dir / "shorts_manifest.json").write_text(json.dumps(shorts_manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -265,7 +336,12 @@ def main() -> None:
     emit_progress("qa_gate", 90, "Running automated QA gate and generating contact sheets")
     tl_path = ep_dir / "generated" / "timeline.json"
     if master_mp4 and master_mp4.is_file():
-        qa_outputs.append(run_qa(master_mp4, tl_path, target_lufs=float(episode.get("targetLufs", -14.5)), is_short=False))
+        q_long = run_qa(master_mp4, tl_path, target_lufs=float(episode.get("targetLufs", -14.5)), is_short=False)
+        if q_long.get("contact_sheet") and Path(q_long["contact_sheet"]).is_file():
+            dst_cs = qa_dir / Path(q_long["contact_sheet"]).name
+            shutil.move(q_long["contact_sheet"], dst_cs)
+            q_long["contact_sheet"] = str(dst_cs)
+        qa_outputs.append(q_long)
     for sm in shorts_manifest:
         sp = shorts_out_dir / sm["fileVideo"]
         if sp.is_file():

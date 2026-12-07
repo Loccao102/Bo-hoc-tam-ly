@@ -5,6 +5,7 @@ import { EpisodeVideo } from "./EpisodeVideo";
 import { LongformCover } from "./LongformCover";
 import { LongformBundle, LongformVideo } from "./LongformVideo";
 import { BullModelSheet } from "./v3/BullModelSheet";
+import { ShortYoutubeOutro } from "./v3/ShortYoutubeOutro";
 import { ZineShowcase16x9 } from "./v3/ZineShowcase16x9";
 import rawBundle from "./episodes/activeBundle.json";
 import { ActiveEpisodeBundle } from "./types";
@@ -68,6 +69,15 @@ export const RemotionRoot: React.FC = () => {
         component={CoverStill}
         durationInFrames={1}
         fps={fps}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle }}
+      />
+      <Composition
+        id="ShortOutro-9x16"
+        component={ShortYoutubeOutro}
+        durationInFrames={120}
+        fps={30}
         width={1080}
         height={1920}
         defaultProps={{ bundle }}

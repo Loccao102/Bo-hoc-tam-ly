@@ -11,7 +11,7 @@ Replaces legacy v1/v2 workflows with one **zero-hardcode Paper Zine Media Factor
 
 1. **Proactive Web Research & Rich Authentic Archival Visuals (MANDATORY)**:
    - Before writing any Long-form or Short episode, **always proactively search online** to verify real primary studies (authors, years, exact sample sizes `N`, findings, modern replications/critiques) and store them in `content/research-packs/<pack_id>/pack.json`.
-   - **Always proactively search & download real, rights-cleared archival photographs** (real scientists, real experiments, original recruitment ads/documents, real university labs/buildings, real historical scenes) via `pipeline/fetch_archival_media.py` (Wikimedia Commons API with automatic Public Domain / CC0 / CC-BY / CC-BY-SA clearance) into `studio/public/art/experiments/`, and **visually verify every image** before use so no mismatched or off-era photo ever slips in!
+   - **Always proactively search & download real archival photographs** (real scientists, real experiments, original recruitment ads/documents, real university labs/buildings, real historical scenes) via `pipeline/fetch_archival_media.py` (Wikimedia Commons API) or web sources, **always include clear source attribution / credit on image captions & descriptions**, and **visually verify every image** before use so no mismatched or off-era photo ever slips in!
    - **Visual Density Target**: Every **Long-form episode MUST include ≥5–8 real archival photos** (plus custom hand-inked `StoryWorld` comics & animated `DataStory` charts); every **Short MUST include ≥2–3 real archival photos/visual artifacts** so viewers immediately feel authentic documentary legitimacy and rich visual pacing.
 
 2. **Flagship Mascot — Razor-Sharp Hand-Inked Scribbly `1C` Professor Bull (`studio/src/components/BullHost.tsx` v4.5)**:
@@ -31,7 +31,7 @@ Replaces legacy v1/v2 workflows with one **zero-hardcode Paper Zine Media Factor
 5. **Locked Export Deliverables & Descriptive Naming Convention (by Episode Title)**:
    - Every exported file is named after the readable episode title (`<Mã tập> - <Tên tập>`) so looking at the filename immediately tells you the caption/topic.
    - **Short-form default (`--mode short_only`)**: `<Tên tập>.mp4` (9:16 có nhạc nhẹ), `<Tên tập>.wav` (48 kHz clean voice WAV), `<Tên tập> - thumb.png` (9:16 cover).
-   - **Long-form default (`--mode full_pipeline`)**: `<Tên tập>.mp4` (16:9 có nhạc nhẹ), `<Tên tập>.wav`, `<Tên tập>.srt` (+ `- chapters.txt`), `<Tên tập> - thumb.png`, plus **`exports/shorts/`** containing **1 → 3 Zero-re-TTS Derived Shorts**, each with `<Tên Short>.mp4`, `<Tên Short>.wav`, `<Tên Short> - thumb.png`.
+   - **Long-form default (`--mode full_pipeline`)**: `<Tên tập>.mp4` (16:9 có nhạc nhẹ), `<Tên tập>.wav`, `<Tên tập>.srt` (+ `- chapters.txt`), `<Tên tập> - thumb.png`, plus **`exports/shorts/`** containing **1 → 3 Zero-re-TTS Derived Shorts**, each automatically ending with a **4.0s YouTube Full-Episode CTA Outro (`ShortOutro-9x16`)** so every sliced Short has a complete Opening → Body → Closing arc (`<Tên Short>.mp4`, `<Tên Short>.wav`, `<Tên Short> - thumb.png`).
    - Internal QA contact sheets & manifests stay cleanly inside `exports/qa/`.
 
 6. **Locked Velvet Professor Audio Standard (VI + EN)**:
