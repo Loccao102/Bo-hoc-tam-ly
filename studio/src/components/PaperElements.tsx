@@ -1,6 +1,7 @@
 import React from "react";
 import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { FONT_FAMILY, PALETTE, STAMP_COLORS, THEMES } from "../theme";
+import { SurfaceContext } from "./DynamicBackdrop";
 import { CaptionChunk, EpisodeMeta, StampTone, ThemeId } from "../types";
 
 export const FontStyles: React.FC = () => {
@@ -287,9 +288,11 @@ export const SectionHeadline: React.FC<{
   headline: string;
   accentColor: string;
   textColor?: string;
-}> = ({ headline, accentColor, textColor = PALETTE.ink }) => {
+}> = ({ headline, accentColor, textColor }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const surf = React.useContext(SurfaceContext);
+  const resolvedColor = textColor || (surf?.isDark ? surf.ink : PALETTE.ink);
   const enter = spring({ frame, fps, config: { damping: 16, stiffness: 170 } });
   const underlineW = interpolate(frame, [2, 16], [0, 100], {
     extrapolateLeft: "clamp",
@@ -313,7 +316,7 @@ export const SectionHeadline: React.FC<{
           fontFamily: FONT_FAMILY,
           fontSize: headline.length > 34 ? 42 : 48,
           fontWeight: 800,
-          color: textColor,
+          color: resolvedColor,
           letterSpacing: "-0.015em",
           lineHeight: 1.18,
         }}

@@ -3,15 +3,21 @@ import { AbsoluteFill, Audio, interpolate, OffthreadVideo, Sequence, spring, sta
 import {
   ComicCaptionsAndMeter,
   FontStyles,
-  PaperBackground,
   RubberStamp,
   ScribbleDefs,
-  TopHud,
 } from "./components/PaperElements";
+import { DynamicBackdrop, DynamicHud, resolveSurfacePalette, SurfaceContext } from "./components/DynamicBackdrop";
 import { ComicStrip } from "./scenes/ComicStrip";
 import { ConceptDiagram } from "./scenes/ConceptDiagram";
 import { CycleLoop } from "./scenes/CycleLoop";
 import { DataStory } from "./scenes/DataStory";
+import {
+  FloatingCanvasLayout,
+  FullBleedPhotoLayout,
+  HeroHostLayout,
+  KineticTypeLayout,
+  SplitScreenLayout,
+} from "./scenes/EditorialLayouts";
 import { EvidenceBoard } from "./scenes/EvidenceBoard";
 import { HostStage } from "./scenes/HostStage";
 import { KineticStatHero } from "./scenes/KineticStatHero";
@@ -99,6 +105,16 @@ const BeatScene: React.FC<{
     );
   } else if (beat.sceneProps?.longformVisual) {
     content = <LongformPortraitBeat beat={beat} outfit={bundle.outfit} mouthOpen={mouthOpen} />;
+  } else if (!beat.twistSilence && beat.layout === "full_bleed_photo") {
+    content = <FullBleedPhotoLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+  } else if (!beat.twistSilence && beat.layout === "kinetic_type") {
+    content = <KineticTypeLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+  } else if (!beat.twistSilence && beat.layout === "split_screen") {
+    content = <SplitScreenLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+  } else if (!beat.twistSilence && beat.layout === "hero_host") {
+    content = <HeroHostLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+  } else if (!beat.twistSilence && beat.layout === "floating") {
+    content = <FloatingCanvasLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
   } else switch (beat.scene) {
     case "HostStage":
       content = <HostStage {...common} isFirstBeat={beatIndex === 0} />;
@@ -184,42 +200,64 @@ const LegacyEpisodeVideo: React.FC<{
 
   const isChalk = Boolean(currentBeat?.twistSilence);
   const audioSrc = noMusic ? bundle.audioNoMusicFile : bundle.audioFile;
+  const activeArtStyle = bundle.artStyle || "paper_zine";
+  const activeBg = currentBeat?.bg || "default";
+  const activeHud =
+    currentBeat?.hud && currentBeat.hud !== "default"
+      ? currentBeat.hud
+      : bundle.hudStyle || "standard";
+  const activeSurf = resolveSurfacePalette(activeArtStyle, activeBg, isChalk);
 
   return (
-    <AbsoluteFill>
-      <FontStyles />
-      <ScribbleDefs />
+    <SurfaceContext.Provider value={activeSurf}>
+      <AbsoluteFill>
+        <FontStyles />
+        <ScribbleDefs />
 
-      {audioSrc && <Audio src={staticFile(audioSrc)} />}
+        {audioSrc && <Audio src={staticFile(audioSrc)} />}
 
-      <PaperBackground theme={bundle.theme} chalkMode={isChalk} />
-      <TopHud meta={bundle.meta} chalkMode={isChalk} />
+        <DynamicBackdrop
+          artStyle={activeArtStyle}
+          bgTone={activeBg}
+          theme={bundle.theme}
+          chalkMode={isChalk}
+        />
 
-      {bundle.beats.map((beat, idx) => (
-        <Sequence
-          key={beat.id}
-          from={beat.startFrame}
-          durationInFrames={Math.max(1, beat.durationFrames)}
-        >
-          <BeatScene
-            beat={beat}
-            bundle={bundle}
-            beatIndex={idx}
-            mouthOpen={mouthVal}
-          />
-        </Sequence>
-      ))}
+        {bundle.beats.map((beat, idx) => (
+          <Sequence
+            key={beat.id}
+            from={beat.startFrame}
+            durationInFrames={Math.max(1, beat.durationFrames)}
+          >
+            <BeatScene
+              beat={beat}
+              bundle={bundle}
+              beatIndex={idx}
+              mouthOpen={mouthVal}
+            />
+          </Sequence>
+        ))}
 
-      <ComicCaptionsAndMeter
-        chunks={captionChunks}
-        currentTimeSec={currentTimeSec}
-        totalSec={bundle.totalSec}
-        mouthVal={mouthVal}
-        theme={bundle.theme}
-        chalkMode={isChalk}
-        captionFontSize={currentBeat?.sceneProps?.longformVisual ? 46 : undefined}
-      />
-    </AbsoluteFill>
+        <DynamicHud
+          leftLabel={(bundle.meta.hudTitle || "").trim()}
+          brand={bundle.meta.brand}
+          hudStyle={activeHud}
+          artStyle={activeArtStyle}
+          bgTone={activeBg}
+          chalkMode={isChalk}
+        />
+
+        <ComicCaptionsAndMeter
+          chunks={captionChunks}
+          currentTimeSec={currentTimeSec}
+          totalSec={bundle.totalSec}
+          mouthVal={mouthVal}
+          theme={bundle.theme}
+          chalkMode={isChalk}
+          captionFontSize={currentBeat?.sceneProps?.longformVisual ? 46 : undefined}
+        />
+      </AbsoluteFill>
+    </SurfaceContext.Provider>
   );
 };
 

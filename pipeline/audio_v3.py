@@ -738,6 +738,8 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
         "audioStyle": episode.get("audioStyle", "documentary"),
         "meta": episode["meta"],
         "theme": episode.get("theme", "mind-lab"),
+        "artStyle": episode.get("artStyle", "paper_zine"),
+        "hudStyle": episode.get("hudStyle", "standard"),
         "outfit": episode.get("outfit", "mind"),
         "mouthOpen": mouth,
         "asrMatchPct": asr_pct,

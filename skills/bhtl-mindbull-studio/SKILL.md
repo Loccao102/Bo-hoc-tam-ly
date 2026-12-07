@@ -18,11 +18,26 @@ Replaces legacy v1/v2 workflows with one **zero-hardcode Paper Zine Media Factor
    - Pure infinitely crisp vector fineliner ink (`#1E1D1B`), matching the Paper Zine world 100% — **ZERO blurry raster PNGs and ZERO full-screen pixel `feTurbulence` filters**.
    - Soulful hand-inked eyes (rich arched upper lash contour, eyelid crease, dual catchlights, smile cheek-crinkles) across **9 expressive professor moods** (`confident`, `curious`, `thinking`, `skeptical`, `shocked`, `worried`, `excited`, `exhausted`, `angry`) + diagonal wax-crayon hatching, tiny wooden pencil in left hoof, 30fps ASR lip-sync, 3-frame vector Line-Boil, Closeup halo, PiP badge, and crisp white Chalkboard mode.
 
-3. **Authentic Paper Zine Engine v3.5 (16:9 + 9:16, Zero-Hardcode) & 7–10+ Graphic Angles Rule (MANDATORY)**:
-   - **16:9 Long-form** uses `studio/src/v3/PaperZineLongform16x9.tsx` + `studio/src/LongformCover.tsx` (warm `#F6F0E4` craft paper, pinned Polaroids, tilted kraft notes, crisp ink borders — NEVER sterile SaaS dark boxes).
-   - **Top HUD**: Top-right pill = channel brand (`Bò Học Tâm Lý` / `MindBull`). Top-left pill = concise episode title (`meta.hud_title`) or hidden cleanly when empty.
-   - **Minimum 7–10 Distinct Animated Graphic Angles Per Episode (NEVER repeat 2–3 static layouts!)**:
-     Every standalone Short (9–11 beats) or Long-form chapter MUST rotate across **at least 7–10 different animated scenes** and kinetic transitions (`trans: whip | zoom | wipe | bloom | fade`) — NEVER repeat the same scene back-to-back:
+3. **Script-Driven Cinematography & Visual Framing Engine v4.0 (16:9 + 9:16, ZERO Cookie-Cutter Templates!)**:
+   - **NEVER lock every episode into the exact same cream boxed template!** When authoring EVERY `.md` script, the scriptwriter MUST consciously direct BOTH the **Episode Art World** (YAML frontmatter) AND **Beat-by-Beat Frame Composition** (`### beat ... | layout: ... | bull: ... | bg: ... | hud: ...`):
+   - **6 Episode Art Worlds (`art_style:` in frontmatter — pick the world matching the topic's emotional genre!)**:
+     - `paper_zine` — Warm cream dot-grid notebook (everyday behavioral psychology)
+     - `noir_dossier` — Dark charcoal investigative archive + tungsten spotlight (dark experiments, manipulation, obedience, conflict)
+     - `blueprint_lab` — Deep Prussian blueprint grid + cyan/amber telemetry lines (algorithms, screen addiction, brain/neuroscience, tech)
+     - `vintage_newspaper` — Aged editorial broadsheet with masthead hairlines & columns (1950s–1970s classics, economics, history)
+     - `bold_poster` — High-energy Swiss/Risograph asymmetric poster blocks (punchy viral GenZ Shorts, money traps, hooks)
+     - `warm_cinema` — Cozy dark twilight film aesthetic (loneliness, relationships, attachment, MindBull calm stories)
+   - **4 HUD Modes (`hud_style:` in frontmatter & per-beat `hud:`)**: `standard` | `minimal` (floating text, no pills) | `cinema` (letterbox film bars) | `none` (clean full-bleed immersion!).
+   - **6 Frame Compositions (`layout:` per beat — mix freely so no two beats feel like the same box!)**:
+     - `full_bleed_photo` — 100% full-screen archival photo with Ken Burns pan/zoom, dark gradient scrim & giant editorial overlay (NO white box! Ideal with `bull: none` or `bull: pip`, `hud: cinema` or `none`).
+     - `kinetic_type` — Full-screen poster typography with oversized ghost stat/year watermark + animated highlight bar (NO box! Pairs powerfully with `bg: crimson | navy | teal | mustard | dark`).
+     - `split_screen` — True 50/50 full-bleed split (Left/Right on `16:9`, Top/Bottom on `9:16`): Photo|Editorial OR two opposing color-block sides (`VS` duel, zero card boxes!).
+     - `hero_host` — Full-screen expressive Professor Bull cutaway (`scale ~1.8×`, `bull: left | right | center`) with floating editorial headline & swinging archival polaroid.
+     - `floating` — Open-canvas unboxed data bars, quotes, or numbered steps floating directly on the episode's `art_style` world (`blueprint_lab`, `noir_dossier`, etc.).
+     - `boxed_card` — Classic PaperNote card engine with 13 rich animated scenes (`HostStage`, `ComicStrip`, `EvidenceBoard`, `KineticStatHero`, `ScaleBalance:seesaw/gauge`, `CycleLoop`, `StoryWorld`, `DataStory`, `QuoteCard`, `SplitCompare`, `ConceptDiagram`, `TimelineJourney`, `TwistMoment`).
+   - **Per-Beat Controls**: `bull: auto | none | pip | left | right | center | hero`, `bg: default | paper | dark | crimson | teal | mustard | navy | forest`, `hud: default | standard | minimal | cinema | none`.
+   - **Minimum Visual Variety Rule (MANDATORY)**:
+     Every episode MUST rotate across **at least 4–5 distinct `layout:` framings** (NEVER 100% `boxed_card`!) AND **7–10+ distinct visual scenes/angles** with varied transitions (`trans: whip | zoom | wipe | bloom | fade`) — NEVER repeat the same `layout` + `scene` back-to-back:
      1. `HostStage` (Hook/CTA + optional swinging taped Archival Polaroid beside Professor Bull via `media:`)
      2. `ComicStrip` (3-panel sequential animated editorial comic storyboard with hand-inked icons: `phone|heart|clock|fire|flag|brain|eye|chat|group|bolt`)
      3. `EvidenceBoard` (Detective corkboard connecting 1–2 real archival photos via `media:` + `media2:` with animated drawing red yarn, scanning magnifying glass & pinned clue notes)

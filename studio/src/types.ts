@@ -1,4 +1,21 @@
 export type ThemeId = "mind-lab" | "future-tech" | "cosmos-history";
+export type ArtStyleId =
+  | "paper_zine"
+  | "noir_dossier"
+  | "blueprint_lab"
+  | "vintage_newspaper"
+  | "bold_poster"
+  | "warm_cinema";
+export type HudStyleId = "standard" | "minimal" | "cinema" | "none" | "default";
+export type BeatLayoutId =
+  | "boxed_card"
+  | "full_bleed_photo"
+  | "kinetic_type"
+  | "split_screen"
+  | "hero_host"
+  | "floating";
+export type BullPlacementId = "auto" | "none" | "pip" | "left" | "right" | "center" | "hero";
+export type BeatBgTone = "default" | "paper" | "dark" | "crimson" | "teal" | "mustard" | "navy" | "forest";
 export type OutfitId = "mind" | "tech" | "explorer";
 export type ShotMode =
   | "standard"
@@ -106,6 +123,10 @@ export interface BeatSpec {
   id: string;
   chapterId?: string;
   scene: SceneType;
+  layout?: BeatLayoutId;
+  bull?: BullPlacementId;
+  bg?: BeatBgTone;
+  hud?: HudStyleId;
   shot?: ShotMode;
   register?: "casual" | "research" | string;
   stamp?: string | null;
@@ -166,6 +187,8 @@ export interface ActiveEpisodeBundle {
   audioStyle?: string;
   meta: EpisodeMeta;
   theme: ThemeId;
+  artStyle?: ArtStyleId;
+  hudStyle?: HudStyleId;
   outfit: OutfitId;
   mouthOpen: number[];
   chapters?: ChapterSpec[];

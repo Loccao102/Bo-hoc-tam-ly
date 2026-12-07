@@ -258,6 +258,10 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
                     visual_cfg["credit2"] = m2["credit"]
 
             scene = str(visual_cfg.pop("scene", b_attrs.get("scene") or "EditorialCardV3"))
+            layout = str(visual_cfg.pop("layout", b_attrs.get("layout") or "boxed_card"))
+            bull_pos = str(visual_cfg.pop("bull", b_attrs.get("bull") or "auto"))
+            bg_tone = str(visual_cfg.pop("bg", b_attrs.get("bg") or "default"))
+            hud_mode = str(visual_cfg.pop("hud", b_attrs.get("hud") or "default"))
             register = str(b_attrs.get("register") or "casual")
             shot = str(b_attrs.get("shot") or ("evidence_fullscreen" if scene in ("ExperimentStageV3", "MetricChartV3", "PaperHighlightV3", "ArchivalEvidenceV3") else "host_editorial"))
             headline = beat_meta.get("headline") or ""
@@ -274,6 +278,10 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
                 "id": beat_id,
                 "chapterId": current_chapter["id"] if current_chapter else "ch00",
                 "scene": scene,
+                "layout": layout,
+                "bull": bull_pos,
+                "bg": bg_tone,
+                "hud": hud_mode,
                 "shot": shot,
                 "register": register,
                 "say": clean_say,
@@ -324,6 +332,8 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
         "lang": lang,
         "format": fmt,
         "theme": str(fm.get("theme") or "mind-lab"),
+        "artStyle": str(fm.get("art_style") or "paper_zine"),
+        "hudStyle": str(fm.get("hud_style") or "standard"),
         "outfit": str(fm.get("outfit") or "mind"),
         "audioStyle": str(fm.get("audio_style") or ("sleep" if channel == "mindbull" else "documentary")),
         "musicPreset": str(fm.get("music_preset") or ("mindbull_sleep" if channel == "mindbull" else "zine_documentary")),

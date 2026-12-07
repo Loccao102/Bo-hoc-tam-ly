@@ -10,6 +10,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { BullHost } from "../components/BullHost";
+import { DynamicBackdrop, DynamicHud, resolveSurfacePalette, SurfaceContext } from "../components/DynamicBackdrop";
 import {
   ArchivalPortrait,
   FontStyles,
@@ -18,6 +19,13 @@ import {
   ScribbleDefs,
 } from "../components/PaperElements";
 import { MiniInkIcon } from "../scenes/ComicStrip";
+import {
+  FloatingCanvasLayout,
+  FullBleedPhotoLayout,
+  HeroHostLayout,
+  KineticTypeLayout,
+  SplitScreenLayout,
+} from "../scenes/EditorialLayouts";
 import { renderStoryWorldArtwork } from "../scenes/StoryWorld";
 import { FONT_FAMILY, PALETTE, THEMES } from "../theme";
 import { ActiveEpisodeBundle, AlignedBeat, CaptionChunk, ThemeId } from "../types";
@@ -253,6 +261,8 @@ const Scene16x9: React.FC<{
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const th = THEMES[bundle.theme] || THEMES["mind-lab"];
+  const surf = resolveSurfacePalette(bundle.artStyle || "paper_zine", beat.bg || "default", Boolean(beat.twistSilence));
+  const headingColor = surf.ink;
   const props = beat.sceneProps || {};
   const enter = beatIndex === 0 ? 1 : spring({ frame, fps, config: { damping: 16, stiffness: 165 } });
   const barProg = interpolate(frame, [10, 42], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -296,6 +306,25 @@ const Scene16x9: React.FC<{
   const stampDelay = Math.max(18, Math.floor(beat.durationFrames * 0.42));
 
   const renderSceneBody = () => {
+    // 0. DIRECTOR-DRIVEN NON-BOXED FRAMINGS (Script chooses frame composition per beat!)
+    if (!beat.twistSilence) {
+      if (beat.layout === "full_bleed_photo") {
+        return <FullBleedPhotoLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+      }
+      if (beat.layout === "kinetic_type") {
+        return <KineticTypeLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+      }
+      if (beat.layout === "split_screen") {
+        return <SplitScreenLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+      }
+      if (beat.layout === "hero_host") {
+        return <HeroHostLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+      }
+      if (beat.layout === "floating") {
+        return <FloatingCanvasLayout beat={beat} bundle={bundle} mouthOpen={mouthOpen} />;
+      }
+    }
+
     // 1. TWIST MOMENT (Chalkboard Silence with Rising Spotlight + Tension Bar + Chalk Headline OR Sunburst Reveal)
     if (beat.scene === "TwistMoment") {
       if (beat.twistSilence) {
@@ -420,7 +449,7 @@ const Scene16x9: React.FC<{
       const world = props.world || "milgram_shock_room";
       return (
         <div style={{ position: "absolute", inset: "110px 64px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 20, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 20, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 40, width: "100%", flex: 1 }}>
@@ -447,7 +476,7 @@ const Scene16x9: React.FC<{
 
       return (
         <div style={{ position: "absolute", inset: "108px 68px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 22, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 22, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 42, width: "100%", flex: 1 }}>
@@ -550,7 +579,7 @@ const Scene16x9: React.FC<{
 
       return (
         <div style={{ position: "absolute", inset: "110px 76px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 24, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 24, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 46, width: "100%", flex: 1 }}>
@@ -581,7 +610,7 @@ const Scene16x9: React.FC<{
     if (beat.scene === "SplitCompare") {
       return (
         <div style={{ position: "absolute", inset: "110px 70px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 28, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 28, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 36, width: "100%", flex: 1 }}>
@@ -635,7 +664,7 @@ const Scene16x9: React.FC<{
 
       return (
         <div style={{ position: "absolute", inset: "106px 70px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 20, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 20, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 44, width: "100%", flex: 1 }}>
@@ -702,7 +731,7 @@ const Scene16x9: React.FC<{
       };
       return (
         <div style={{ position: "absolute", inset: "106px 66px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 22, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 22, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 36, width: "100%", flex: 1 }}>
@@ -744,7 +773,7 @@ const Scene16x9: React.FC<{
 
       return (
         <div style={{ position: "absolute", inset: "104px 66px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 40, fontWeight: 800, color: PALETTE.ink, marginBottom: 16, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 40, fontWeight: 800, color: headingColor, marginBottom: 16, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 36, width: "100%", flex: 1 }}>
@@ -814,7 +843,7 @@ const Scene16x9: React.FC<{
       const mode = props.mode || "seesaw";
       return (
         <div style={{ position: "absolute", inset: "106px 68px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 20, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 20, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 40, width: "100%", flex: 1 }}>
@@ -930,7 +959,7 @@ const Scene16x9: React.FC<{
 
       return (
         <div style={{ position: "absolute", inset: "104px 68px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 12, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 12, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 40, width: "100%", flex: 1 }}>
@@ -973,7 +1002,7 @@ const Scene16x9: React.FC<{
       const steps: Array<{ year: string; title: string; detail?: string; photo?: string }> = Array.isArray(props.steps) ? props.steps : [];
       return (
         <div style={{ position: "absolute", inset: "106px 70px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: PALETTE.ink, marginBottom: 20, textAlign: "center" }}>
+          <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: headingColor, marginBottom: 20, textAlign: "center" }}>
             {beat.headline}
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 44, width: "100%", flex: 1 }}>
@@ -1095,30 +1124,52 @@ export const PaperZineLongform16x9: React.FC<{
   const isChalk = Boolean(currentBeat?.twistSilence);
   const audioSrc = noMusic ? bundle.audioNoMusicFile : bundle.audioFile;
   const leftHud = (bundle.meta.hudTitle || "").trim();
+  const activeArtStyle = bundle.artStyle || "paper_zine";
+  const activeBg = currentBeat?.bg || "default";
+  const activeHud =
+    currentBeat?.hud && currentBeat.hud !== "default"
+      ? currentBeat.hud
+      : bundle.hudStyle || "standard";
+  const activeSurf = resolveSurfacePalette(activeArtStyle, activeBg, isChalk);
 
   return (
-    <AbsoluteFill>
-      <FontStyles />
-      <ScribbleDefs />
-      {audioSrc && <Audio src={staticFile(audioSrc)} />}
+    <SurfaceContext.Provider value={activeSurf}>
+      <AbsoluteFill>
+        <FontStyles />
+        <ScribbleDefs />
+        {audioSrc && <Audio src={staticFile(audioSrc)} />}
 
-      <PaperCanvas16x9 theme={bundle.theme} chalkMode={isChalk} />
-      <TopHud16x9 leftLabel={leftHud} brand={bundle.meta.brand} chalkMode={isChalk} />
+        <DynamicBackdrop
+          artStyle={activeArtStyle}
+          bgTone={activeBg}
+          theme={bundle.theme}
+          chalkMode={isChalk}
+        />
 
-      {bundle.beats.map((beat, idx) => (
-        <Sequence key={beat.id} from={beat.startFrame} durationInFrames={Math.max(1, beat.durationFrames)}>
-          <Scene16x9 beat={beat} bundle={bundle} beatIndex={idx} mouthOpen={mouthVal} />
-        </Sequence>
-      ))}
+        {bundle.beats.map((beat, idx) => (
+          <Sequence key={beat.id} from={beat.startFrame} durationInFrames={Math.max(1, beat.durationFrames)}>
+            <Scene16x9 beat={beat} bundle={bundle} beatIndex={idx} mouthOpen={mouthVal} />
+          </Sequence>
+        ))}
 
-      <BottomCaptions16x9
-        chunks={currentBeat?.chunksLong || currentBeat?.chunks || []}
-        currentTimeSec={currentTimeSec}
-        totalSec={bundle.totalSec}
-        mouthVal={mouthVal}
-        theme={bundle.theme}
-        chalkMode={isChalk}
-      />
-    </AbsoluteFill>
+        <DynamicHud
+          leftLabel={leftHud}
+          brand={bundle.meta.brand}
+          hudStyle={activeHud}
+          artStyle={activeArtStyle}
+          bgTone={activeBg}
+          chalkMode={isChalk}
+        />
+
+        <BottomCaptions16x9
+          chunks={currentBeat?.chunksLong || currentBeat?.chunks || []}
+          currentTimeSec={currentTimeSec}
+          totalSec={bundle.totalSec}
+          mouthVal={mouthVal}
+          theme={bundle.theme}
+          chalkMode={isChalk}
+        />
+      </AbsoluteFill>
+    </SurfaceContext.Provider>
   );
 };
