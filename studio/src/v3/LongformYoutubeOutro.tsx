@@ -1,20 +1,22 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { BullHost } from "../components/BullHost";
-import { FontStyles, PaperBackground, ScribbleDefs, TopHud } from "../components/PaperElements";
-import { FONT_FAMILY, PALETTE } from "../theme";
+import { FontStyles, ScribbleDefs } from "../components/PaperElements";
+import { FONT_FAMILY, PALETTE, THEMES } from "../theme";
 import { ActiveEpisodeBundle } from "../types";
 
 /**
  * 10-second (300 frames @ 30fps) YouTube End Screen Outro for 16:9 Long-form videos.
- * Features two exact 16:9 YouTube End Screen video/playlist frames + circular Subscribe ring
- * + smiling 1C v4.5 Professor Bull in authentic Paper Zine craft.
+ * Full-bleed 1920x1080 warm Paper Zine frame with two exact 16:9 YouTube End Screen
+ * video/playlist slots + circular Subscribe ring + smiling 1C v4.5 Professor Bull.
  */
 export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundle }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
+  const th = THEMES[bundle.theme] || THEMES["mind-lab"];
   const isEn = bundle.lang === "en" || bundle.channel === "mindbull";
   const brand = bundle.meta.brand || (isEn ? "MindBull" : "Bò Học Tâm Lý");
+  const hudTitle = bundle.meta.hudTitle || "";
 
   const topIn = spring({ frame, fps, config: { damping: 16, stiffness: 140 } });
   const leftIn = spring({ frame: Math.max(0, frame - 8), fps, config: { damping: 15, stiffness: 135 } });
@@ -38,17 +40,16 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
         alignItems: "center",
       }}
     >
-      {/* Badge label above YouTube End Screen video slot */}
       <div
         style={{
           marginBottom: 14,
-          padding: "7px 20px",
+          padding: "7px 22px",
           borderRadius: 999,
           backgroundColor: accent,
           border: `3px solid ${PALETTE.ink}`,
           boxShadow: "3px 4px 0 rgba(35,33,31,0.16)",
           fontFamily: FONT_FAMILY,
-          fontSize: 20,
+          fontSize: 19,
           fontWeight: 800,
           color: accent === PALETTE.mustard ? PALETTE.ink : "#FFFFFF",
           letterSpacing: "0.04em",
@@ -58,14 +59,13 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
         {badge}
       </div>
 
-      {/* Exact 16:9 YouTube End Screen drop-zone slot (590 x 332) */}
       <div
         style={{
           position: "relative",
           width: 590,
           height: 332,
           borderRadius: 16,
-          backgroundColor: "rgba(252, 250, 245, 0.86)",
+          backgroundColor: "rgba(252, 250, 245, 0.9)",
           border: `4.5px solid ${PALETTE.ink}`,
           boxShadow: "9px 12px 0 rgba(35,33,31,0.16)",
           display: "flex",
@@ -75,7 +75,6 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
           gap: 14,
         }}
       >
-        {/* Masking tape at top center */}
         <div
           style={{
             position: "absolute",
@@ -87,7 +86,6 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
             backgroundColor: PALETTE.tape,
           }}
         />
-        {/* Inner dashed placement guide (cleanly covered when YouTube End Screen card is attached!) */}
         <div
           style={{
             width: 544,
@@ -135,19 +133,83 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
   );
 
   return (
-    <AbsoluteFill style={{ opacity: fadeOut }}>
+    <AbsoluteFill style={{ backgroundColor: PALETTE.paper, opacity: fadeOut, overflow: "hidden" }}>
       <FontStyles />
       <ScribbleDefs />
-      <PaperBackground theme={bundle.theme} />
-      <TopHud meta={bundle.meta} />
 
-      {/* Header */}
+      {/* Full-bleed 1920x1080 Paper Zine dotted grid + soft corner watercolor washes + outer ink frame */}
+      <svg width="1920" height="1080" viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
+        <defs>
+          <pattern id="outro-dot-grid" width="38" height="38" patternUnits="userSpaceOnUse">
+            <circle cx="19" cy="19" r="1.8" fill="#D5CCB9" />
+          </pattern>
+        </defs>
+        <rect width="1920" height="1080" fill={PALETTE.paper} />
+        <rect width="1920" height="1080" fill="url(#outro-dot-grid)" opacity={0.75} />
+        <polygon points="0,0 440,0 0,320" fill="#DFECE8" opacity={0.62} />
+        <polygon points="1920,1080 1440,1080 1920,700" fill="#F2DFB4" opacity={0.58} />
+        <circle cx="1770" cy="165" r="88" fill="#F3D8D0" opacity={0.58} />
+        <rect x="20" y="20" width="1880" height="1040" fill="none" stroke={PALETTE.ink} strokeWidth="3.2" />
+      </svg>
+
+      {/* Clean 16:9 Top HUD (sits cleanly above headline with ZERO overlap!) */}
       <div
         style={{
           position: "absolute",
-          top: 96,
-          left: 0,
-          right: 0,
+          top: 38,
+          left: 52,
+          right: 52,
+          display: "flex",
+          justifyContent: hudTitle ? "space-between" : "flex-end",
+          alignItems: "center",
+          zIndex: 20,
+        }}
+      >
+        {hudTitle && (
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 10,
+              padding: "9px 22px",
+              borderRadius: 12,
+              backgroundColor: "#FFFDF9",
+              border: `3px solid ${PALETTE.ink}`,
+              boxShadow: "4px 4px 0 rgba(35,33,31,0.14)",
+              fontFamily: FONT_FAMILY,
+              fontSize: 22,
+              fontWeight: 800,
+              color: PALETTE.ink,
+            }}
+          >
+            <span style={{ width: 11, height: 11, borderRadius: "50%", backgroundColor: th.accent || PALETTE.coral }} />
+            <span>{hudTitle}</span>
+          </div>
+        )}
+        <div
+          style={{
+            padding: "9px 24px",
+            borderRadius: 12,
+            backgroundColor: "#FFFDF9",
+            border: `3px solid ${PALETTE.ink}`,
+            boxShadow: "4px 4px 0 rgba(35,33,31,0.14)",
+            fontFamily: FONT_FAMILY,
+            fontSize: 22,
+            fontWeight: 800,
+            color: PALETTE.ink,
+          }}
+        >
+          {brand}
+        </div>
+      </div>
+
+      {/* Centered Headline with generous breathing room below Top HUD */}
+      <div
+        style={{
+          position: "absolute",
+          top: 112,
+          left: 120,
+          right: 120,
           textAlign: "center",
           transform: `translateY(${(1 - topIn) * 20}px)`,
           opacity: topIn,
@@ -156,7 +218,7 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
         <div
           style={{
             fontFamily: FONT_FAMILY,
-            fontSize: 44,
+            fontSize: 40,
             fontWeight: 800,
             color: PALETTE.ink,
             letterSpacing: "0.01em",
@@ -170,9 +232,9 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
       <div
         style={{
           position: "absolute",
-          top: 186,
-          left: 96,
-          right: 96,
+          top: 196,
+          left: 110,
+          right: 110,
           display: "flex",
           justifyContent: "space-between",
           alignItems: "flex-start",
@@ -198,18 +260,17 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
       <div
         style={{
           position: "absolute",
-          bottom: 42,
+          bottom: 44,
           left: 0,
           right: 0,
           display: "flex",
           justifyContent: "center",
           alignItems: "center",
-          gap: 72,
+          gap: 78,
           transform: `translateY(${(1 - bullIn) * 28}px)`,
           opacity: bullIn,
         }}
       >
-        {/* Smiling 1C v4.5 Professor Bull */}
         <div style={{ position: "relative" }}>
           <svg
             width="320"
@@ -232,7 +293,6 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
           </div>
         </div>
 
-        {/* Circular YouTube End Screen Channel Subscribe Slot */}
         <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
           <div
             style={{
