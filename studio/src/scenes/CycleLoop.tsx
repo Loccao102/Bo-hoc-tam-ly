@@ -100,19 +100,36 @@ export const CycleLoop: React.FC<{
             <circle
               cx={cx}
               cy={cy}
-              r={84 + Math.sin(frame * 0.14) * 3}
+              r={96 + Math.sin(frame * 0.14) * 3}
               fill={isPositive ? "#EEF8F2" : "#FFF1EE"}
               stroke={PALETTE.ink}
               strokeWidth="4"
             />
-            <text x={cx} y={cy - 6} textAnchor="middle" fill={ringColor} fontFamily={FONT_FAMILY} fontWeight="800" fontSize="22">
-              {props.centerLabel || "VÒNG LẶP"}
-            </text>
-            {props.centerSub && (
-              <text x={cx} y={cy + 24} textAnchor="middle" fill={PALETTE.inkSoft} fontFamily={FONT_FAMILY} fontWeight="700" fontSize="16">
-                {props.centerSub}
-              </text>
-            )}
+            <foreignObject x={cx - 82} y={cy - 68} width="164" height="136">
+              <div
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  textAlign: "center",
+                  fontFamily: FONT_FAMILY,
+                  padding: "0 4px",
+                  gap: 6,
+                }}
+              >
+                <div style={{ fontSize: 19, fontWeight: 800, color: ringColor, lineHeight: 1.15 }}>
+                  {props.centerLabel || "VÒNG LẶP"}
+                </div>
+                {props.centerSub && (
+                  <div style={{ fontSize: 14, fontWeight: 700, color: PALETTE.inkSoft, lineHeight: 1.18 }}>
+                    {props.centerSub}
+                  </div>
+                )}
+              </div>
+            </foreignObject>
           </svg>
 
           {/* Positioned Cycle Nodes */}

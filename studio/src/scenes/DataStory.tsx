@@ -157,10 +157,12 @@ export const DataStory: React.FC<{
               style={{
                 marginTop: 10,
                 paddingTop: 10,
+                paddingRight: 165,
                 borderTop: "1.8px dashed #C7BEAD",
                 fontSize: 17,
                 fontWeight: 700,
                 color: PALETTE.inkSoft,
+                lineHeight: 1.3,
               }}
             >
               Nguồn: {props.source}

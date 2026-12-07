@@ -8,8 +8,8 @@
       "mindbull": 72
     },
     "by_status": {
-      "approved": 29,
-      "idea": 200,
+      "approved": 35,
+      "idea": 194,
       "qa_review": 7,
       "duplicate_blocked": 13,
       "published": 3
@@ -689,11 +689,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "038027a8e12a",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1ZNhysyaOI8caKcz3rihpJX0ZzOxdgWRP"
     },
     {
       "id": "BHTL-L03",
@@ -1087,11 +1088,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "3ab217d3c03a",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1-1YTdpuESQSFCbbikdaJUsW40grUFn_n"
     },
     {
       "id": "BHTL-S10",
@@ -1110,11 +1112,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "ea5fdb8e5229",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s10-phan-no-lan-truyen-moral-outrage.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1HGHQW0mf11zUtcfS5akgoW_P-0ryC9tb"
     },
     {
       "id": "BHTL-S11",
@@ -1133,11 +1136,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "10137784bb96",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s11-hieu-ung-phubbing.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1mDSgxIoBTMC0s-_yxNBd3x37C-Vdjid3"
     },
     {
       "id": "BHTL-S13",
@@ -4841,11 +4845,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "c530a9ce8765",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1GwdcvZsla7A7q7INisrIppGGJILyUDJW"
     },
     {
       "id": "BHTL-S12",
@@ -5051,11 +5056,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "a9678110026d",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1GwdcvZsla7A7q7INisrIppGGJILyUDJW"
     },
     {
       "id": "BHTL-S40",

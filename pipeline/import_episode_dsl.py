@@ -224,7 +224,10 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
                     continue
                 if not in_prose and re.match(r"^(headline|kicker|stamp|stamp_tone|sfx|pause_after|min_dur|say_tts)\s*:", s):
                     k, v = s.split(":", 1)
-                    beat_meta[k.strip()] = v.strip().strip('"').strip("'")
+                    val = v.strip()
+                    if len(val) >= 2 and val[0] == val[-1] and val[0] in ('"', "'"):
+                        val = val[1:-1]
+                    beat_meta[k.strip()] = val
                 else:
                     in_prose = True
                     prose_lines.append(s)

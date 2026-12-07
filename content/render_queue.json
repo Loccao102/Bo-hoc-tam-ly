@@ -1,0 +1,118 @@
+{
+  "description": "Zero-AI-Usage Local Render Queue (populated by @scripter, executed by python pipeline/batch_render_queue.py --queue content/render_queue.json, reviewed & published by @qa-publisher)",
+  "queue": [
+    {
+      "episode_id": "BHTL-L02",
+      "slug": "bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau",
+      "channel": "bhtl",
+      "format": "longform",
+      "mode": "full_pipeline",
+      "script_git_path": "content/episodes/bhtl/bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau.md",
+      "derived_ids": [
+        "BHTL-S39",
+        "BHTL-S07"
+      ],
+      "status": "approved",
+      "started_at": "2026-12-07T15:02:27",
+      "elapsed_sec": 662.4,
+      "finished_at": "2026-12-07T15:13:33",
+      "qa_passed": true,
+      "verify_bundle": "E:\\Video\\episodes\\bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau\\exports\\qa\\verify_bundle.json",
+      "twist_checks": [
+        {
+          "beat_id": "c5-01",
+          "startSec": 251.8691,
+          "endSec": 253.7191,
+          "durSec": 1.85,
+          "voice_rms_clean": 9e-05,
+          "mix_rms_with_buildup": 0.0649,
+          "frame_png": "E:\\Video\\episodes\\bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau\\exports\\qa\\verify_twist_c5-01.png"
+        }
+      ],
+      "outro_count": 2,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1ZNhysyaOI8caKcz3rihpJX0ZzOxdgWRP",
+      "shorts_drive_folder_url": "https://drive.google.com/drive/folders/1GwdcvZsla7A7q7INisrIppGGJILyUDJW"
+    },
+    {
+      "episode_id": "BHTL-S09",
+      "slug": "bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance",
+      "channel": "bhtl",
+      "format": "short",
+      "mode": "short_only",
+      "script_git_path": "content/episodes/bhtl/bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance.md",
+      "status": "approved",
+      "started_at": "2026-12-07T15:13:33",
+      "elapsed_sec": 139.2,
+      "finished_at": "2026-12-07T15:15:54",
+      "qa_passed": true,
+      "verify_bundle": "E:\\Video\\episodes\\bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance\\exports\\qa\\verify_bundle.json",
+      "twist_checks": [
+        {
+          "beat_id": "b05",
+          "startSec": 53.0797,
+          "endSec": 54.9297,
+          "durSec": 1.85,
+          "voice_rms_clean": 9e-05,
+          "mix_rms_with_buildup": 0.05901,
+          "frame_png": "E:\\Video\\episodes\\bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance\\exports\\qa\\verify_twist_b05.png"
+        }
+      ],
+      "outro_count": 1,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1-1YTdpuESQSFCbbikdaJUsW40grUFn_n"
+    },
+    {
+      "episode_id": "BHTL-S10",
+      "slug": "bhtl-s10-phan-no-lan-truyen-moral-outrage",
+      "channel": "bhtl",
+      "format": "short",
+      "mode": "short_only",
+      "script_git_path": "content/episodes/bhtl/bhtl-s10-phan-no-lan-truyen-moral-outrage.md",
+      "status": "approved",
+      "started_at": "2026-12-07T15:15:54",
+      "elapsed_sec": 143.6,
+      "finished_at": "2026-12-07T15:18:19",
+      "qa_passed": true,
+      "verify_bundle": "E:\\Video\\episodes\\bhtl-s10-phan-no-lan-truyen-moral-outrage\\exports\\qa\\verify_bundle.json",
+      "twist_checks": [
+        {
+          "beat_id": "b06",
+          "startSec": 68.9442,
+          "endSec": 70.7942,
+          "durSec": 1.85,
+          "voice_rms_clean": 9e-05,
+          "mix_rms_with_buildup": 0.06181,
+          "frame_png": "E:\\Video\\episodes\\bhtl-s10-phan-no-lan-truyen-moral-outrage\\exports\\qa\\verify_twist_b06.png"
+        }
+      ],
+      "outro_count": 1,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1HGHQW0mf11zUtcfS5akgoW_P-0ryC9tb"
+    },
+    {
+      "episode_id": "BHTL-S11",
+      "slug": "bhtl-s11-hieu-ung-phubbing",
+      "channel": "bhtl",
+      "format": "short",
+      "mode": "short_only",
+      "script_git_path": "content/episodes/bhtl/bhtl-s11-hieu-ung-phubbing.md",
+      "status": "approved",
+      "started_at": "2026-12-07T15:18:19",
+      "elapsed_sec": 153.1,
+      "finished_at": "2026-12-07T15:20:54",
+      "qa_passed": true,
+      "verify_bundle": "E:\\Video\\episodes\\bhtl-s11-hieu-ung-phubbing\\exports\\qa\\verify_bundle.json",
+      "twist_checks": [
+        {
+          "beat_id": "b05",
+          "startSec": 59.2861,
+          "endSec": 61.1361,
+          "durSec": 1.85,
+          "voice_rms_clean": 9e-05,
+          "mix_rms_with_buildup": 0.06359,
+          "frame_png": "E:\\Video\\episodes\\bhtl-s11-hieu-ung-phubbing\\exports\\qa\\verify_twist_b05.png"
+        }
+      ],
+      "outro_count": 1,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1mDSgxIoBTMC0s-_yxNBd3x37C-Vdjid3"
+    }
+  ]
+}
