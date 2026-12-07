@@ -5,6 +5,7 @@ import { EpisodeVideo } from "./EpisodeVideo";
 import { LongformCover } from "./LongformCover";
 import { LongformBundle, LongformVideo } from "./LongformVideo";
 import { BullModelSheet } from "./v3/BullModelSheet";
+import { LongformYoutubeOutro } from "./v3/LongformYoutubeOutro";
 import { ShortYoutubeOutro } from "./v3/ShortYoutubeOutro";
 import { ZineShowcase16x9 } from "./v3/ZineShowcase16x9";
 import rawBundle from "./episodes/activeBundle.json";
@@ -71,6 +72,15 @@ export const RemotionRoot: React.FC = () => {
         fps={fps}
         width={1080}
         height={1920}
+        defaultProps={{ bundle }}
+      />
+      <Composition
+        id="LongformOutro-16x9"
+        component={LongformYoutubeOutro}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
         defaultProps={{ bundle }}
       />
       <Composition

@@ -41,19 +41,33 @@ def run(cmd: list[str], cwd: Path | None = None) -> None:
 
 
 def render_outro_piano_wav(dest: Path, dur_s: float = 4.0, is_sleep: bool = False) -> None:
-    """Synthesize a clean 4.0s warm Felt Piano arpeggio fadeout (ZERO stray voice!) for Short YouTube Outros."""
+    """Synthesize a clean warm Felt Piano arpeggio fadeout (ZERO stray voice!) for Short (4s) or Long-form (10s) Outros."""
     import numpy as np
     from audio_v3 import SR, _add_stereo, _felt_note, _lp, _mtof, write_wav_stereo
 
     n = int(dur_s * SR)
     bed = np.zeros((n, 2), dtype=np.float64)
-    chord = [53, 60, 64, 69, 72] if is_sleep else [50, 57, 60, 64, 69]
-    for idx, midi in enumerate(chord):
-        note = _felt_note(_mtof(midi), dur_s - idx * 0.42, sr=SR, warm=True)
-        _add_stereo(bed, note, idx * 0.42, pan=-0.3 + 0.15 * idx, gain=0.22, sr=SR)
+    prog = (
+        [[53, 60, 64, 69, 72], [50, 57, 60, 64, 69], [48, 55, 60, 64, 67]]
+        if is_sleep
+        else [[50, 57, 60, 64, 69], [46, 53, 57, 62, 65], [48, 55, 60, 64, 67]]
+    )
+    step = 0.44
+    t = 0.0
+    bar = 0
+    while t < dur_s - 0.8:
+        chord = prog[bar % len(prog)]
+        for idx, midi in enumerate(chord):
+            nt = t + idx * step
+            if nt >= dur_s - 0.5:
+                break
+            note = _felt_note(_mtof(midi), min(3.2, dur_s - nt), sr=SR, warm=True)
+            _add_stereo(bed, note, nt, pan=-0.3 + 0.15 * idx, gain=0.22, sr=SR)
+        t += len(chord) * step + 0.45
+        bar += 1
     bed = _lp(bed, 1800.0, sr=SR, order=2)
-    fi = min(n, int(0.18 * SR))
-    fo = min(n, int(1.35 * SR))
+    fi = min(n, int(0.22 * SR))
+    fo = min(n, int(min(2.2, dur_s * 0.32) * SR))
     bed[:fi] *= np.linspace(0.0, 1.0, fi)[:, None]
     bed[-fo:] *= np.linspace(1.0, 0.0, fo)[:, None]
     write_wav_stereo(dest, bed, sr=SR)
@@ -162,11 +176,43 @@ def main() -> None:
         run([*remotion, "still", "src/index.ts", "Longform-Cover-16x9", cover_16, "--scale", str(args.scale)], cwd=STUDIO)
 
         emit_progress("render_master", 52, f"Rendering 16:9 master ({bundle['totalFrames']} frames)")
+        master_body = qa_dir / "tmp-master-body.mp4"
         run([
-            *remotion, "render", "src/index.ts", "Longform-16x9", master_mp4,
+            *remotion, "render", "src/index.ts", "Longform-16x9", master_body,
             "--concurrency", str(args.concurrency), "--scale", str(args.scale),
             "--codec", "h264", "--crf", "18",
         ], cwd=STUDIO)
+
+        # Render 10.0s YouTube End Screen Outro (2 episode/playlist slots + Subscribe ring) and cleanly append!
+        emit_progress("render_master", 68, "Rendering 10s YouTube End Screen Outro (16:9)")
+        lf_outro_pic = qa_dir / "tmp-lf-outro-pic.mp4"
+        lf_outro_wav = qa_dir / "tmp-lf-outro.wav"
+        lf_outro_av = qa_dir / "tmp-lf-outro-av.mp4"
+        run([
+            *remotion, "render", "src/index.ts", "LongformOutro-16x9", lf_outro_pic,
+            "--concurrency", str(args.concurrency), "--scale", str(args.scale),
+            "--muted", "--codec", "h264", "--crf", "18",
+        ], cwd=STUDIO)
+        render_outro_piano_wav(lf_outro_wav, dur_s=10.0, is_sleep=(bundle.get("channel") == "mindbull"))
+        run([
+            ffmpeg, "-y", "-loglevel", "error",
+            "-i", lf_outro_pic, "-i", lf_outro_wav, "-t", "10.0",
+            "-map", "0:v:0", "-map", "1:a:0",
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+            lf_outro_av,
+        ])
+        lf_concat = qa_dir / "tmp-lf-concat.txt"
+        b_esc = master_body.resolve().as_posix().replace("'", "'\\''")
+        o_esc = lf_outro_av.resolve().as_posix().replace("'", "'\\''")
+        lf_concat.write_text(f"file '{b_esc}'\nfile '{o_esc}'\n", encoding="utf-8")
+        run([
+            ffmpeg, "-y", "-loglevel", "error",
+            "-f", "concat", "-safe", "0", "-i", lf_concat,
+            "-c", "copy", "-movflags", "+faststart",
+            master_mp4,
+        ])
+        for tmp_p in (master_body, lf_outro_pic, lf_outro_wav, lf_outro_av, lf_concat):
+            tmp_p.unlink(missing_ok=True)
 
         # Clean WAV + SRT + Chapters named by episode title
         shutil.copy2(nomusic_wav, master_wav_out)
