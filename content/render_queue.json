@@ -113,6 +113,38 @@
       ],
       "outro_count": 1,
       "drive_folder_url": "https://drive.google.com/drive/folders/1mDSgxIoBTMC0s-_yxNBd3x37C-Vdjid3"
+    },
+    {
+      "episode_id": "BHTL-L03",
+      "slug": "bhtl-l03-giai-phau-bo-nao-nghien-man-hinh",
+      "channel": "bhtl",
+      "format": "longform",
+      "mode": "full_pipeline",
+      "script_git_path": "content/episodes/bhtl/bhtl-l03-giai-phau-bo-nao-nghien-man-hinh.md",
+      "derived_ids": [
+        "BHTL-S12",
+        "BHTL-S62"
+      ],
+      "status": "qa_passed",
+      "started_at": "2026-12-08T09:46:43",
+      "elapsed_sec": 1053.6,
+      "finished_at": "2026-12-08T10:04:22",
+      "qa_passed": true,
+      "verify_bundle": "e:\\Video\\episodes\\bhtl-l03-giai-phau-bo-nao-nghien-man-hinh\\exports\\qa\\verify_bundle.json",
+      "twist_checks": [
+        {
+          "beat_id": "c5-01",
+          "startSec": 361.4225,
+          "endSec": 363.2725,
+          "durSec": 1.85,
+          "voice_rms_clean": 9e-05,
+          "mix_rms_with_buildup": 0.06038,
+          "frame_png": "E:\\Video\\episodes\\bhtl-l03-giai-phau-bo-nao-nghien-man-hinh\\exports\\qa\\verify_twist_c5-01.png"
+        }
+      ],
+      "outro_count": 2,
+      "verified_at": "2026-12-08T14:58:16",
+      "drive_upload_pending": true
     }
   ]
 }

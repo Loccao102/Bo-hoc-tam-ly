@@ -26,9 +26,12 @@ export const CycleLoop: React.FC<{
   const isPositive = props.variant === "positive";
   const ringColor = isPositive ? PALETTE.sage : PALETTE.coral;
 
-  const nodes: Array<{ label: string; sub?: string; tone?: string }> = Array.isArray(props.nodes)
-    ? props.nodes.slice(0, 4)
-    : [];
+  const rawNodes = Array.isArray(props.nodes)
+    ? props.nodes
+    : Array.isArray(props.steps)
+      ? props.steps
+      : [];
+  const nodes: Array<{ label: string; sub?: string; tone?: string }> = rawNodes.slice(0, 4);
 
   const count = Math.max(3, nodes.length);
   const cx = 460;

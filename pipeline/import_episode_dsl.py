@@ -257,8 +257,9 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
                 if "credit" in m2 and "credit2" not in visual_cfg:
                     visual_cfg["credit2"] = m2["credit"]
 
-            scene = str(visual_cfg.pop("scene", b_attrs.get("scene") or "EditorialCardV3"))
             layout = str(visual_cfg.pop("layout", b_attrs.get("layout") or "boxed_card"))
+            default_scene = "HostStage" if layout != "boxed_card" else "EditorialCardV3"
+            scene = str(visual_cfg.pop("scene", b_attrs.get("scene") or default_scene))
             bull_pos = str(visual_cfg.pop("bull", b_attrs.get("bull") or "auto"))
             bg_tone = str(visual_cfg.pop("bg", b_attrs.get("bg") or "default"))
             hud_mode = str(visual_cfg.pop("hud", b_attrs.get("hud") or "default"))

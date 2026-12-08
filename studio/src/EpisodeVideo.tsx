@@ -266,7 +266,11 @@ export const EpisodeVideo: React.FC<{
   noMusic?: boolean;
 }> = (props) => {
   // Always use the authentic Paper Zine engine when beats use Zine scenes (HostStage/StoryWorld/DataStory/SplitCompare/QuoteCard/TwistMoment/ConceptDiagram/TimelineJourney)
+  const hasDirectorFraming =
+    Boolean(props.bundle.artStyle && props.bundle.artStyle !== "paper_zine") ||
+    props.bundle.beats.some((b) => Boolean(b.layout && b.layout !== "boxed_card"));
   const usesLegacyV3Cards =
+    !hasDirectorFraming &&
     props.bundle.schemaVersion === "3.0" &&
     props.bundle.beats.some((b) => String(b.scene || "").endsWith("V3"));
   if (usesLegacyV3Cards) {

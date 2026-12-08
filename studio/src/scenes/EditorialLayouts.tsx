@@ -25,7 +25,8 @@ const CornerReactionBull: React.FC<{
     <div
       style={{
         position: "absolute",
-        bottom: isWide ? 182 : 420,
+        top: isWide ? undefined : 154,
+        bottom: isWide ? 182 : undefined,
         right: isLeft ? undefined : isWide ? 54 : 34,
         left: isLeft ? (isWide ? 54 : 34) : undefined,
         zIndex: 18,
@@ -39,7 +40,7 @@ const CornerReactionBull: React.FC<{
         lookAt={isLeft ? "right" : "left"}
         mouthOpen={mouthOpen}
         pip
-        scale={isWide ? 1.18 : 1.05}
+        scale={isWide ? 1.18 : 0.96}
       />
     </div>
   );
@@ -97,7 +98,7 @@ export const FullBleedPhotoLayout: React.FC<LayoutProps> = ({ beat, bundle, mout
           position: "absolute",
           left: isWide ? 84 : 52,
           right: isWide ? (bullPos === "none" ? 180 : 320) : 52,
-          bottom: isWide ? 196 : 455,
+          bottom: isWide ? 196 : 550,
           display: "flex",
           flexDirection: "column",
           alignItems: "flex-start",
@@ -155,7 +156,7 @@ export const FullBleedPhotoLayout: React.FC<LayoutProps> = ({ beat, bundle, mout
             }}
           >
             {props.heroStat && (
-              <span style={{ fontSize: isWide ? 54 : 50, fontWeight: 900, color: accent, lineHeight: 1 }}>
+              <span style={{ fontSize: isWide ? 54 : 46, fontWeight: 900, color: accent, lineHeight: 1, whiteSpace: "nowrap", flexShrink: 0 }}>
                 {props.heroStat}
               </span>
             )}
@@ -222,7 +223,7 @@ export const KineticTypeLayout: React.FC<LayoutProps> = ({ beat, bundle, mouthOp
           top: isWide ? 148 : 230,
           left: isWide ? 110 : 62,
           right: isWide ? (bullPos === "none" ? 120 : 420) : 62,
-          bottom: isWide ? 185 : 440,
+          bottom: isWide ? 185 : 550,
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
@@ -381,7 +382,7 @@ export const SplitScreenLayout: React.FC<LayoutProps> = ({ beat, bundle, mouthOp
             position: "relative",
             flex: 1,
             backgroundColor: surf.bgHex,
-            padding: isWide ? "130px 76px 190px 68px" : "44px 54px 430px 54px",
+            padding: isWide ? "130px 76px 190px 68px" : "44px 54px 550px 54px",
             display: "flex",
             flexDirection: "column",
             justifyContent: "center",
@@ -459,7 +460,7 @@ export const SplitScreenLayout: React.FC<LayoutProps> = ({ beat, bundle, mouthOp
         style={{
           flex: 1,
           backgroundColor: "#14494A",
-          padding: isWide ? "180px 80px 200px 68px" : "48px 54px 440px 54px",
+          padding: isWide ? "180px 80px 200px 68px" : "48px 54px 550px 54px",
           display: "flex",
           flexDirection: "column",
           justifyContent: "center",
@@ -560,7 +561,7 @@ export const HeroHostLayout: React.FC<LayoutProps> = ({ beat, bundle, mouthOpen 
     <div
       style={{
         position: "absolute",
-        inset: isWide ? "112px 76px 175px" : "150px 52px 425px",
+        inset: isWide ? "112px 76px 175px" : "150px 52px 545px",
         display: "flex",
         flexDirection: isWide ? (isBullLeft ? "row" : "row-reverse") : "column",
         alignItems: "center",
@@ -686,39 +687,49 @@ export const FloatingCanvasLayout: React.FC<LayoutProps> = ({ beat, bundle, mout
     <div
       style={{
         position: "absolute",
-        inset: isWide ? "118px 86px 185px" : "165px 54px 430px",
+        inset: isWide ? "118px 86px 185px" : "155px 52px 555px",
         display: "flex",
         flexDirection: "column",
         justifyContent: "center",
-        gap: 24,
+        gap: isWide ? 24 : 20,
         fontFamily: FONT_FAMILY,
         opacity: enter,
       }}
     >
       {/* Header strip with bold editorial rule */}
-      <div style={{ borderBottom: `3px solid ${surf.accent}`, paddingBottom: 16 }}>
-        {beat.kicker && (
-          <div style={{ fontSize: 19, fontWeight: 900, letterSpacing: "0.10em", color: surf.accent, marginBottom: 8 }}>
-            {beat.kicker}
+      <div style={{ borderBottom: `3px solid ${surf.accent}`, paddingBottom: 14, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 18 }}>
+        <div style={{ flex: 1 }}>
+          {beat.kicker && (
+            <div style={{ fontSize: 19, fontWeight: 900, letterSpacing: "0.10em", color: surf.accent, marginBottom: 8 }}>
+              {beat.kicker}
+            </div>
+          )}
+          <div style={{ fontSize: isWide ? 48 : 40, fontWeight: 900, lineHeight: 1.14, color: surf.ink }}>
+            {beat.headline}
+          </div>
+        </div>
+        {!isWide && bullPos !== "none" && !props.photo && (
+          <div style={{ flexShrink: 0 }}>
+            <BullHost mood={beat.mood} pose={beat.pose} prop={beat.prop} outfit={bundle.outfit} lookAt="left" mouthOpen={mouthOpen} pip scale={0.86} />
           </div>
         )}
-        <div style={{ fontSize: isWide ? 48 : 42, fontWeight: 900, lineHeight: 1.14, color: surf.ink }}>
-          {beat.headline}
-        </div>
       </div>
 
-      {/* Content row: Optional floating photo + Open-canvas Bars / Quote / Steps */}
-      <div style={{ display: "flex", flexDirection: isWide ? "row" : "column", alignItems: "center", gap: isWide ? 48 : 26, flex: 1 }}>
+      {/* Content row: Optional floating photo (+ inline Bull on 9:16!) + Open-canvas Bars / Quote / Steps */}
+      <div style={{ display: "flex", flexDirection: isWide ? "row" : "column", alignItems: "center", gap: isWide ? 48 : 22, flex: 1 }}>
         {props.photo && (
-          <div style={{ flexShrink: 0 }}>
+          <div style={{ flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center", gap: 28 }}>
             <ArchivalPortrait
               src={props.photo}
               caption={props.photoCaption}
-              width={isWide ? 360 : 320}
-              height={isWide ? 400 : 250}
+              width={isWide ? 360 : 300}
+              height={isWide ? 400 : 230}
               rotateDeg={-1.5}
               pin="pin"
             />
+            {!isWide && bullPos !== "none" && (
+              <BullHost mood={beat.mood} pose={beat.pose} prop={beat.prop} outfit={bundle.outfit} lookAt="left" mouthOpen={mouthOpen} pip scale={0.96} />
+            )}
           </div>
         )}
 
@@ -801,14 +812,27 @@ export const FloatingCanvasLayout: React.FC<LayoutProps> = ({ beat, bundle, mout
           )}
 
           {props.source && (
-            <div style={{ fontSize: 17, fontWeight: 700, color: surf.inkSoft, paddingRight: bullPos === "none" ? 0 : 165 }}>
+            <div style={{ fontSize: 17, fontWeight: 700, color: surf.inkSoft }}>
               {bundle.lang === "en" ? "Source: " : "Nguồn: "}{props.source}
             </div>
           )}
         </div>
-      </div>
 
-      <CornerReactionBull beat={beat} bundle={bundle} mouthOpen={mouthOpen} placement={bullPos} isWide={isWide} />
+        {isWide && bullPos !== "none" && (
+          <div style={{ flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <BullHost
+              mood={beat.mood}
+              pose={beat.pose}
+              prop={beat.prop}
+              outfit={bundle.outfit}
+              lookAt="left"
+              mouthOpen={mouthOpen}
+              pip
+              scale={1.24}
+            />
+          </div>
+        )}
+      </div>
     </div>
   );
 };

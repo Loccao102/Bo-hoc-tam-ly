@@ -1,0 +1,63 @@
+{
+  "id": "rp-screen-brain",
+  "title": "Giải phẫu bộ não nghiện màn hình: Thuật toán & cơ chế xã hội",
+  "channel": "bhtl",
+  "episodes": ["BHTL-L03", "BHTL-S12", "BHTL-S62"],
+  "verified_date": "2026-12-08",
+  "primary_studies": [
+    {
+      "authors": "Charles B. Ferster & B. F. Skinner",
+      "year": 1957,
+      "title": "Schedules of Reinforcement (building on Skinner 1953 Science and Human Behavior)",
+      "journal_or_publisher": "Appleton-Century-Crofts (Harvard Psychological Laboratories)",
+      "finding": "Variable-Ratio (VR) reinforcement schedules generate the highest, steadiest response rates with no post-reinforcement pause and extreme resistance to extinction—the exact behavioral architecture later adopted by casino slot machines and pull-to-refresh digital feeds."
+    },
+    {
+      "authors": "Brian Wansink, James E. Painter & Jill North",
+      "year": 2005,
+      "title": "Bottomless Bowls: Why Visual Cues of Portion Size May Influence Intake",
+      "journal_or_publisher": "Obesity Research, 13(1), 93–100 (Cornell University)",
+      "sample_size": "N = 54",
+      "finding": "Participants eating tomato soup from secretly self-refilling bowls ate 73% more soup than those eating from normal bowls, yet did not believe they had eaten more nor felt more full—demonstrating human reliance on external visual stopping cues."
+    },
+    {
+      "authors": "Adam Alter (book, 2017) & Aza Raskin (interface invention, 2006)",
+      "year": 2017,
+      "title": "Irresistible: The Rise of Addictive Technology and the Business of Keeping Us Hooked",
+      "journal_or_publisher": "Penguin Press",
+      "finding": "Links behavioral psychology stopping cues to digital interface design; Aza Raskin invented Infinite Scroll in 2006 and later expressed public regret that removing pagination eliminated natural cognitive pause points."
+    },
+    {
+      "authors": "Robin I. M. Dunbar",
+      "year": 1992,
+      "title": "Neocortex size as a constraint on group size in primates",
+      "journal_or_publisher": "Journal of Human Evolution, 22(6), 469–493",
+      "finding": "Proposed the Social Brain Hypothesis; extrapolating primate neocortex-to-group-size ratios yields Dunbar's Number (~150 stable social relationships), illustrating an evolutionary cap vastly exceeded by modern mass social feeds."
+    },
+    {
+      "authors": "Lauren E. Sherman, Anna A. Payton, Leanna M. Hernandez, Patricia M. Greenfield & Mirella Dapretto",
+      "year": 2016,
+      "title": "The Power of the Like in Adolescence: Effects of Peer Influence on Neural and Behavioral Responses to Social Media",
+      "journal_or_publisher": "Psychological Science, 27(7), 1027–1035 (UCLA)",
+      "sample_size": "N = 32 adolescents (ages 13–18)",
+      "finding": "In an fMRI simulated Instagram task, viewing photos with many likes triggered stronger activation in the nucleus accumbens (brain reward circuit) and significantly increased peer-conformity liking."
+    },
+    {
+      "authors": "Jaron Lanier",
+      "year": 2018,
+      "title": "Ten Arguments for Deleting Your Social Media Accounts Right Now",
+      "journal_or_publisher": "Henry Holt and Co.",
+      "finding": "Coined BUMMER ('Behaviors of Users Modified, and Made into an Empire for Rent') to describe algorithmic engagement engines that continuously run behavior-modification feedback loops on user attention."
+    }
+  ],
+  "archival_media": [
+    "art/experiments/smartphone_subway.jpg",
+    "art/experiments/slot_machine_vintage.jpg",
+    "art/experiments/bf_skinner.jpg",
+    "art/experiments/social_media_screen.jpg",
+    "art/experiments/robin_dunbar.jpg",
+    "art/experiments/fmri_brain.jpg",
+    "art/experiments/jaron_lanier.jpg",
+    "art/experiments/phone_notebook_table.jpg"
+  ]
+}

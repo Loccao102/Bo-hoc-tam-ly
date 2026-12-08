@@ -259,6 +259,12 @@ const LegacyLongformVideo: React.FC<{ bundle: LongformBundle; noMusic?: boolean 
 
 export const LongformVideo: React.FC<{ bundle: LongformBundle; noMusic?: boolean }> = (props) => {
   const b = props.bundle as ActiveEpisodeBundle;
+  const hasDirectorFraming =
+    Boolean(b.artStyle && b.artStyle !== "paper_zine") ||
+    b.beats.some((bt) => Boolean(bt.layout && bt.layout !== "boxed_card"));
+  if (hasDirectorFraming) {
+    return <PaperZineLongform16x9 bundle={b} noMusic={props.noMusic} />;
+  }
   if (b.schemaVersion === "3.0") {
     const usesLegacyV3Cards = b.beats.some((bt) => String(bt.scene || "").endsWith("V3"));
     if (usesLegacyV3Cards) {

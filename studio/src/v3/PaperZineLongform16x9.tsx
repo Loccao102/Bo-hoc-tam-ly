@@ -2,6 +2,7 @@ import React from "react";
 import {
   AbsoluteFill,
   Audio,
+  Img,
   Sequence,
   interpolate,
   spring,
@@ -177,7 +178,8 @@ const BottomCaptions16x9: React.FC<{
   mouthVal: number;
   theme: ThemeId;
   chalkMode: boolean;
-}> = ({ chunks, currentTimeSec, totalSec, mouthVal, theme, chalkMode }) => {
+  isDarkSurface?: boolean;
+}> = ({ chunks, currentTimeSec, totalSec, mouthVal, theme, chalkMode, isDarkSurface = false }) => {
   const th = THEMES[theme] || THEMES["mind-lab"];
   const activeChunk =
     chunks.find((c) => currentTimeSec >= c.start - 0.08 && currentTimeSec <= c.end + 0.14) || null;
@@ -245,7 +247,7 @@ const BottomCaptions16x9: React.FC<{
       </div>
 
       {/* Subtle hand-drawn progress line */}
-      <div style={{ width: 520, height: 6, borderRadius: 4, backgroundColor: chalkMode ? "rgba(255,255,255,0.16)" : "rgba(35,33,31,0.12)", overflow: "hidden" }}>
+      <div style={{ width: 520, height: 6, borderRadius: 4, backgroundColor: (chalkMode || isDarkSurface) ? "rgba(255,255,255,0.20)" : "rgba(35,33,31,0.12)", overflow: "hidden" }}>
         <div style={{ width: `${pct}%`, height: "100%", backgroundColor: th.progress }} />
       </div>
     </div>
@@ -507,7 +509,7 @@ const Scene16x9: React.FC<{
 
                 {props.heroStat && (
                   <div style={{ display: "flex", alignItems: "baseline", gap: 18, marginBottom: 20, padding: "14px 20px", backgroundColor: "#FAF4E6", border: `2.4px dashed ${PALETTE.sketchRed}`, borderRadius: 8, fontFamily: FONT_FAMILY }}>
-                    <span style={{ fontSize: 58, fontWeight: 800, color: PALETTE.sketchRed, lineHeight: 1 }}>{props.heroStat}</span>
+                    <span style={{ fontSize: 58, fontWeight: 800, color: PALETTE.sketchRed, lineHeight: 1, whiteSpace: "nowrap", flexShrink: 0 }}>{props.heroStat}</span>
                     {props.heroLabel && <span style={{ fontSize: 23, fontWeight: 700, color: PALETTE.ink }}>{props.heroLabel}</span>}
                   </div>
                 )}
@@ -933,7 +935,11 @@ const Scene16x9: React.FC<{
 
     // 11. CYCLE LOOP (16:9 Circular Animated Feedback Loop with Orbiting Ink Bead!)
     if (beat.scene === "CycleLoop") {
-      const steps: Array<{ label: string; sub?: string; tone?: string }> = Array.isArray(props.steps) ? props.steps : [];
+      const steps: Array<{ label: string; sub?: string; tone?: string }> = Array.isArray(props.steps)
+        ? props.steps
+        : Array.isArray(props.nodes)
+          ? props.nodes
+          : [];
       const count = Math.min(4, Math.max(3, steps.length));
       const orbitDeg = (frame * 3.2) % 360;
       const orbitRad = ((orbitDeg - 90) * Math.PI) / 180;
@@ -1022,8 +1028,8 @@ const Scene16x9: React.FC<{
                         {st.detail && <div style={{ fontSize: 18, fontWeight: 600, color: PALETTE.inkSoft, marginTop: 4 }}>{st.detail}</div>}
                       </div>
                       {st.photo && (
-                        <div style={{ flexShrink: 0 }}>
-                          <ArchivalPortrait src={st.photo} width={118} height={92} rotateDeg={idx % 2 === 0 ? 1.5 : -1.5} pin="tape" />
+                        <div style={{ flexShrink: 0, padding: 4, backgroundColor: "#FFFDF8", border: `2.4px solid ${PALETTE.ink}`, borderRadius: 6, boxShadow: "3px 4px 0 rgba(35,33,31,0.16)", transform: `rotate(${idx % 2 === 0 ? 1.5 : -1.5}deg)` }}>
+                          <Img src={staticFile(st.photo)} style={{ width: 124, height: 82, objectFit: "cover", objectPosition: "center 22%", display: "block", borderRadius: 3 }} />
                         </div>
                       )}
                     </PaperNote>
@@ -1070,9 +1076,10 @@ const Scene16x9: React.FC<{
     // 14. CONCEPT DIAGRAM (Default: Numbered Tilted Paper Notes + Standing 1C Bull!)
     const isPositive = props.variant === "positive";
     const nodes: Array<{ label: string; sub: string; tone?: string }> = props.nodes || [];
+    const cdHeadingColor = surf.isDark ? (isPositive ? "#6EE7B7" : surf.accent) : (isPositive ? PALETTE.sage : PALETTE.coral);
     return (
       <div style={{ position: "absolute", inset: "108px 72px 175px", display: "flex", flexDirection: "column", alignItems: "center" }}>
-        <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: isPositive ? PALETTE.sage : PALETTE.coral, marginBottom: 24, textAlign: "center" }}>
+        <div style={{ fontFamily: FONT_FAMILY, fontSize: 42, fontWeight: 800, color: cdHeadingColor, marginBottom: 24, textAlign: "center" }}>
           {beat.headline}
         </div>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 56, width: "100%", flex: 1 }}>
@@ -1168,6 +1175,7 @@ export const PaperZineLongform16x9: React.FC<{
           mouthVal={mouthVal}
           theme={bundle.theme}
           chalkMode={isChalk}
+          isDarkSurface={activeSurf.isDark}
         />
       </AbsoluteFill>
     </SurfaceContext.Provider>
