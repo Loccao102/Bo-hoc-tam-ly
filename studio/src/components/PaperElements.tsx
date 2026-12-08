@@ -86,7 +86,7 @@ export const PaperBackground: React.FC<{
   theme: ThemeId;
   chalkMode?: boolean;
 }> = ({ theme, chalkMode = false }) => {
-  const th = THEMES[theme];
+  const th = THEMES[theme] || THEMES["mind-lab"];
   const frame = useCurrentFrame();
   const drift = Math.sin(frame * 0.02) * 5;
 
@@ -590,7 +590,7 @@ export const ComicCaptionsAndMeter: React.FC<{
   chalkMode?: boolean;
   captionFontSize?: number;
 }> = ({ chunks, currentTimeSec, totalSec, mouthVal, theme, chalkMode = false, captionFontSize = 56 }) => {
-  const th = THEMES[theme];
+  const th = THEMES[theme] || THEMES["mind-lab"];
   const frame = useCurrentFrame();
 
   // Find active chunk

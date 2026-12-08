@@ -1349,11 +1349,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "a644b70b424e",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s15-van-hoa-phong-bat-so-sanh-xa-hoi-nguoc.md"
     },
     {
       "id": "BHTL-S16",
@@ -1372,11 +1372,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "9c221e60967c",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s16-hieu-ung-khan-gia-vo-hinh-imaginary-audience.md"
     },
     {
       "id": "BHTL-S22",
@@ -1418,7 +1418,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "7a179a055b90",
       "language": "vi",
-      "status": "scripted",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
@@ -1556,11 +1556,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "ef204392bac7",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s29-hieu-ung-fomo-so-bi-bo-lo.md"
     },
     {
       "id": "BHTL-S30",
@@ -1579,11 +1579,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "9f596fe7275c",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s30-doomscrolling-cuon-tin-tieu-cuc.md"
     },
     {
       "id": "BHTL-S31",
@@ -1648,11 +1648,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "e39f40cddd72",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s33-hieu-ung-giai-uc-che-truc-tuyen.md"
     },
     {
       "id": "BHTL-S34",
@@ -1924,11 +1924,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "3e811ec4f62b",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s52-hieu-ung-zoom-fatigue-hop-online-met.md"
     },
     {
       "id": "BHTL-S53",
@@ -1993,11 +1993,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "1c28caff3119",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s55-anh-filter-lam-meo-mo-khuon-mat-trong-guong.md"
     },
     {
       "id": "BHTL-S56",
@@ -2016,11 +2016,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "6d8f09e1b431",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s56-chup-anh-lam-giam-tri-nho-photo-impairment.md"
     },
     {
       "id": "BHTL-S57",
@@ -2338,11 +2338,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "852d46397ad6",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s77-hoi-chung-kiet-suc-thong-tin-information-overload.md"
     },
     {
       "id": "BHTL-S78",
@@ -2361,11 +2361,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "84f3c141ab2b",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s78-hieu-ung-ban-be-ai-tam-su-chatbot.md"
     },
     {
       "id": "BHTL-S79",

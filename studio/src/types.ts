@@ -1,4 +1,4 @@
-export type ThemeId = "mind-lab" | "future-tech" | "cosmos-history";
+export type ThemeId = "mind-lab" | "future-tech" | "cosmos-history" | "warm-paper";
 export type ArtStyleId =
   | "paper_zine"
   | "noir_dossier"

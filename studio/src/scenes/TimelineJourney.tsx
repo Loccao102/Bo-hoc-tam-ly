@@ -13,7 +13,7 @@ export const TimelineJourney: React.FC<{
 }> = ({ beat, theme, outfit, mouthOpen }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const th = THEMES[theme];
+  const th = THEMES[theme] || THEMES["mind-lab"];
   const milestones: Array<{
     year: string;
     title: string;

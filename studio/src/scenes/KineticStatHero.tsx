@@ -20,7 +20,7 @@ export const KineticStatHero: React.FC<{
 }> = ({ beat, theme, outfit, mouthOpen }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const th = THEMES[theme];
+  const th = THEMES[theme] || THEMES["mind-lab"];
   const props = beat.sceneProps || {};
 
   const accent = TONE_MAP[String(props.tone || "red")] || PALETTE.coral;

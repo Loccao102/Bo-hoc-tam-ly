@@ -14,7 +14,7 @@ export const HostStage: React.FC<{
 }> = ({ beat, theme, outfit, mouthOpen, isFirstBeat = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const th = THEMES[theme];
+  const th = THEMES[theme] || THEMES["mind-lab"];
   const isCloseup = beat.shot === "closeup";
   // Zero-fade scroll-stop Hook on Beat 0!
   const enter = isFirstBeat

@@ -230,12 +230,23 @@ export const StudioGui: React.FC = () => {
   const currentChannelMeta = CHANNELS.find((c) => c.id === channel) || CHANNELS[0];
   const currentStats = channelCounts[channel];
 
+  const isEpisodeDoneOrActive = (e: LocalEpisodeEnriched) =>
+    e.hasRenderedMp4 ||
+    e.status === "qa_review" ||
+    e.status === "approved" ||
+    e.status === "published" ||
+    e.status === "rendering" ||
+    e.status === "queued";
+
+  const isReadyToRender = (e: LocalEpisodeEnriched) =>
+    Boolean(e.localScriptPath) && !isEpisodeDoneOrActive(e);
+
   const filteredEpisodes = useMemo(() => {
     const q = search.trim().toLowerCase();
     return episodes
       .filter((e) => e.channel_id === channel)
       .filter((e) => {
-        if (quickFilter === "ready") return Boolean(e.localScriptPath);
+        if (quickFilter === "ready") return isReadyToRender(e);
         if (quickFilter === "longform") return e.format === "longform";
         if (quickFilter === "short") return e.format === "short";
         if (quickFilter === "rendering") return e.status === "rendering" || e.status === "queued";
@@ -255,7 +266,7 @@ export const StudioGui: React.FC = () => {
       .sort((a, b) => {
         const score = (x: LocalEpisodeEnriched) =>
           (x.status === "rendering" ? 100 : 0) +
-          (x.localScriptPath ? 50 : 0) +
+          (isReadyToRender(x) ? 60 : x.localScriptPath ? 25 : 0) +
           (x.format === "longform" ? 10 : 0);
         const diff = score(b) - score(a);
         return diff !== 0 ? diff : a.id.localeCompare(b.id);
@@ -401,9 +412,7 @@ export const StudioGui: React.FC = () => {
   };
 
   const selectUnrenderedInChannel = () => {
-    const ready = filteredEpisodes.filter(
-      (e) => Boolean(e.localScriptPath) && !e.hasRenderedMp4
-    );
+    const ready = filteredEpisodes.filter((e) => isReadyToRender(e));
     if (ready.length === 0) {
       notify("Hiện không còn tập nào có kịch bản mới chưa render trong danh sách này.");
       return;

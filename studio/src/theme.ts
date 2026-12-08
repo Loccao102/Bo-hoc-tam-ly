@@ -64,6 +64,17 @@ export const THEMES: Record<ThemeId, ThemePalette> = {
     blobTopRight: "#F3DFCC",
     blobBottomRight: "#ECDAB0",
   },
+  "warm-paper": {
+    accent: "#D97736",
+    accentSoft: "#F6DFC9",
+    secondary: "#2C7370",
+    waveA: "#E5A93B",
+    waveB: "#D45243",
+    progress: "#E5A93B",
+    blobTopLeft: "#DCE3D9",
+    blobTopRight: "#F4DEC8",
+    blobBottomRight: "#EFE0B8",
+  },
 };
 
 export interface OutfitColors {

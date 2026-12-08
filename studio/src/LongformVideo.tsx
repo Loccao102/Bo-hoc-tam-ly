@@ -171,7 +171,7 @@ const VisualPanel: React.FC<{ beat: AlignedBeat; localFrame: number; fps: number
 const WideBeat: React.FC<{ beat: AlignedBeat; bundle: LongformBundle; index: number }> = ({ beat, bundle, index }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const theme = THEMES[bundle.theme];
+  const theme = THEMES[bundle.theme] || THEMES["mind-lab"];
   const enter = spring({ frame, fps, config: { damping: 18, stiffness: 100 } });
   const mood = (beat.mood || "curious") as BullMood;
   const pose = (beat.pose || "talk") as BullPose;
@@ -239,7 +239,7 @@ const LegacyLongformVideo: React.FC<{ bundle: LongformBundle; noMusic?: boolean 
   const frame = useCurrentFrame();
   const audio = noMusic ? bundle.audioNoMusicFile : bundle.audioFile;
   const current = bundle.beats.find((b) => frame >= b.startFrame && frame < b.startFrame + b.durationFrames) || bundle.beats[bundle.beats.length - 1];
-  const theme = THEMES[bundle.theme];
+  const theme = THEMES[bundle.theme] || THEMES["mind-lab"];
   return (
     <AbsoluteFill>
       <FontStyles /><ScribbleDefs />

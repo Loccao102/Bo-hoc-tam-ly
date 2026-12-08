@@ -6,6 +6,8 @@ lang: vi
 format: short
 theme: mind-lab
 outfit: mind
+art_style: noir_dossier
+hud_style: minimal
 audio_style: documentary
 music_preset: zine_documentary
 target_lufs: -14.5
@@ -23,26 +25,54 @@ english_terms:
   - Gordon Pennycook
 meta:
   title: "Buồng vang thuật toán (Echo Chamber): Mạng xã hội biến định kiến thành chân lý thế nào?"
+  hud_title: "Buồng Vang Thuật Toán"
   cover_title: "2 NGƯỜI CẠNH NHAU · 2 VŨ TRỤ MẠNG!"
   cover_highlight: "CÁI BẪY BUỒNG VANG"
   cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S04"
   cover_sub: "Cinelli (2021, PNAS) · Bakshy (2015, Science) · Pennycook (2018)"
+  cover_photo: social_media_screen
   cover_mood: curious
   cover_stamp: "PNAS + SCIENCE"
   subtitle: "100 triệu bài đăng · 10,1 triệu người dùng"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
-  episode_label: "TẬP S04"
+  episode_label: "BHTL-S04"
+media:
+  social_media_screen:
+    photo: "art/experiments/social_media_screen.jpg"
+    photoCaption: "Màn hình mạng xã hội — thuật toán cá nhân hóa bảng tin của từng người thành những hòn đảo tách biệt (Nguồn: Wikimedia Commons)"
+    credit: "Wikimedia Commons (CC BY)"
+    rights: "CC BY"
+    provenance: "Wikimedia Commons archival photo"
+    cleared: true
+  smartphone_subway:
+    photo: "art/experiments/smartphone_subway.jpg"
+    photoCaption: "Hàng triệu người ngồi sát cạnh nhau nhưng đang nhìn vào những vũ trụ thông tin hoàn toàn trái ngược (Nguồn: Wikimedia Commons)"
+    credit: "Wikimedia Commons (CC BY)"
+    rights: "CC BY"
+    provenance: "Wikimedia Commons archival photo"
+    cleared: true
+  cafe_smartphone_coffee:
+    photo: "art/experiments/cafe_smartphone_coffee.jpg"
+    photoCaption: "Ngồi cùng quán cà phê nhưng mỗi màn hình lại hiện một thế giới bình luận ngược nhau (Nguồn: Shixart1985 / Wikimedia Commons)"
+    credit: "Wikimedia Commons (CC BY 2.0)"
+    rights: "CC BY 2.0"
+    provenance: "Wikimedia Commons archival photo"
+    cleared: true
 ---
 
 ## ch01 | Buồng vang thuật toán (Echo Chamber)
 
-### beat b01 | register: casual | shot: closeup | mood: curious | pose: point_up | prop: none | camera: push_in
+### beat b01 | register: casual | layout: full_bleed_photo | bull: pip | hud: cinema | shot: closeup | mood: curious | pose: point_up | prop: none | camera: push_in | trans: fade
 headline: CÙNG 1 VỤ DRAMA · SAO 2 BẢNG TIN KHÁC HẲN?
 kicker: NGHỊCH LÝ MẠNG XÃ HỘI · BHTL-S04
 pause_after: 0.28
 ```visual
 scene: HostStage
+media: smartphone_subway
+tone: coral
+heroStat: "90%"
+subLabel: "Cùng một bài báo, nhưng bảng tin bạn chửi hết lời — còn bạn bên cạnh lại toàn lời bênh vực!"
 ```
 Bạn có để ý một chuyện cực kỳ đáng sợ trên mạng không? Cùng một vụ drama, cùng một bài báo, nhưng bảng tin của bạn thì chín mươi phần trăm bình luận chửi nhân vật A.
 
@@ -107,21 +137,24 @@ source: "Cinelli et al. (2021), PNAS, 118(9), e2023301118"
 ```
 Kết quả cực rõ: trên Facebook và Twitter, người dùng co cụm thành những hòn đảo đồng thuận khép kín. Phe nào chỉ chia sẻ và tung hô nguồn tin của phe đó, cô lập cao hơn hẳn mô hình diễn đàn theo chủ đề như Reddit.
 
-### beat b06 | register: casual | shot: standard | mood: thinking | pose: think_chin | prop: none | twist_silence: true | min_dur: 1.38
+### beat b06 | register: casual | shot: closeup | mood: thinking | pose: think_chin | prop: none | twist_silence: true | min_dur: 1.85 | hud: none | trans: fade
 headline: NHƯNG KHOAN ĐÃ...
 kicker: SỰ THẬT BẤT NGỜ
 ```visual
 scene: TwistMoment
+twistSilence: true
 ```
 
-### beat b07 | register: casual | shot: standard | mood: shocked | pose: point_up | prop: lightbulb | camera: shake
+### beat b07 | register: casual | layout: kinetic_type | bull: none | bg: crimson | hud: none | shot: standard | mood: shocked | pose: point_up | prop: lightbulb | camera: shake | trans: bloom
 headline: KHOAN ĐỔ HẾT TỘI CHO THUẬT TOÁN!
 kicker: CÚ BẺ LÁI KHOA HỌC
 stamp: "CÚ BẺ LÁI!"
 stamp_tone: gold
 pause_after: 0.36
 ```visual
-scene: TwistMoment
+scene: KineticStatHero
+ghostText: "70%"
+subLabel: "Một nghiên cứu trên tạp chí Science đã tung ra cú bẻ lái khiến chính giới khoa học phải giật mình!"
 ```
 Nhưng khoan đổ hết tội cho thuật toán! Một nghiên cứu khác trên tạp chí Science đã tung ra cú bẻ lái khiến chính giới khoa học phải giật mình.
 
@@ -155,16 +188,15 @@ source: "Bakshy, Messing & Adamic (2015), Science, 348(6239), 1130–1132"
 ```
 Khi theo dõi mười phẩy một triệu người dùng Facebook, Bakshy và cộng sự thấy tin trái chiều do bạn bè chia sẻ vẫn chiếm hai mươi tư đến ba mươi lăm phần trăm. Thuật toán chỉ lọc bớt khoảng mười lăm phần trăm thôi, còn chính ngón tay của bạn mới tự bỏ qua tới bảy mươi phần trăm quan điểm trái chiều!
 
-### beat b09 | register: research | shot: cutaway | mood: confident | pose: present | prop: none | camera: push_in
+### beat b09 | register: research | layout: split_screen | bull: none | bg: default | hud: minimal | shot: cutaway | mood: confident | pose: present | prop: none | camera: push_in | trans: whip
 headline: AI MỚI LÀ NGƯỜI KHÓA CHỐT CỬA?
 kicker: CỐT LÕI VẤN ĐỀ
 pause_after: 0.40
 ```visual
 scene: QuoteCard
+media: social_media_screen
 quote: "Thuật toán chỉ dựng sẵn cánh cửa — còn chính bộ não của chúng ta mới là người tự tay khóa chốt từ bên trong."
-highlight: "tự tay khóa chốt từ bên trong"
-author: "Tổng hợp thực chứng: Bakshy et al. (2015) & Cinelli et al. (2021)"
-journal: "Science (Vol. 348) · PNAS (Vol. 118)"
+source: "Bakshy et al. (2015, Science) & Cinelli et al. (2021, PNAS)"
 ```
 Nói thẳng ra: thuật toán chỉ dựng sẵn cánh cửa, còn chính bộ não của chúng ta mới là người tự tay khóa chốt từ bên trong.
 
@@ -200,22 +232,22 @@ journal: "Journal of Experimental Psychology: General, 147(12)"
 ```
 Lỗi thứ hai đáng sợ hơn nhiều: Hiệu ứng Sự thật Ảo do Gordon Pennycook chứng minh năm hai nghìn không trăm mười tám. Chỉ cần thấy một tiêu đề sai lặp đi lặp lại trong buồng vang, não tự nhầm sự quen thuộc thành sự thật, kể cả khi bài đó đã bị gắn nhãn cảnh báo tranh cãi!
 
-### beat b11 | register: casual | shot: standard | mood: skeptical | pose: shrug | prop: none | camera: static
+### beat b11 | register: casual | layout: split_screen | bull: none | bg: default | hud: minimal | shot: standard | mood: skeptical | pose: shrug | prop: none | camera: pan_slow | trans: whip
 headline: SỰ QUEN THUỘC KHÔNG PHẢI LÀ SỰ THẬT
 kicker: BÁO ĐỘNG ĐỎ TRÊN BẢNG TIN
 pause_after: 0.36
 ```visual
 scene: SplitCompare
-leftTitle: "“20 bình luận đầu đều đồng ý!”"
+leftBadge: "✕ ẢO GIÁC ĐỒNG THUẬN"
+leftTitle: "“20 BÌNH LUẬN ĐẦU ĐỀU ĐỒNG Ý!”"
 leftSub: "Não tưởng cả xã hội đang nghĩ y hệt mình"
-leftBad: true
 rightBadge: "TÍN HIỆU ĐÈN ĐỎ"
-rightTitle: "Bạn đang đứng giữa Buồng Vang"
+rightTitle: "BẠN ĐANG ĐỨNG GIỮA BUỒNG VANG"
 rightSub: "Cảm giác quen thuộc không hề chứng minh độ đúng"
 ```
 Hễ bạn thấy một bài đăng mà hai mươi bình luận đầu tiên đều đồng thanh một kiểu, đừng vội tin cả xã hội nghĩ vậy. Hãy coi đó là đèn đỏ báo bạn đang đứng giữa buồng vang.
 
-### beat b12 | register: casual | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in
+### beat b12 | register: casual | layout: floating | bull: pip | bg: teal | hud: minimal | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in | trans: wipe
 headline: 3 PHÉP THỬ "ĐẬP KÍNH" BUỒNG VANG
 kicker: THỰC HÀNH NGAY HÔM NAY
 stamp: "LƯU LẠI DÙNG"
@@ -250,11 +282,13 @@ journal: "Series 2026–2027 · BHTL-S04"
 ```
 Vì nguy hiểm nhất của buồng vang không phải là bạn bị sai, mà là bạn sai trong cảm giác cực kỳ chắc chắn rằng cả thế giới đang đứng về phía mình.
 
-### beat b14 | register: casual | shot: standard | mood: excited | pose: present | prop: coffee | camera: static
+### beat b14 | register: casual | layout: hero_host | bull: right | bg: default | hud: minimal | shot: standard | mood: excited | pose: present | prop: coffee | camera: push_in | trans: fade
 headline: BẠN TỪNG "VỠ LẼ" CHUYỆN GÌ TRÊN MẠNG?
 kicker: BÒ HỌC TÂM LÝ · CHIA SẺ NHÉ!
 pause_after: 0.45
 ```visual
 scene: HostStage
+media: cafe_smartphone_coffee
+callout: "Lần gần nhất bạn tin sái cổ một chuyện trên mạng rồi mới vỡ lẽ sự thật khác hẳn là chuyện gì?"
 ```
 Lần gần nhất bạn từng tin sái cổ một chuyện trên mạng rồi mới vỡ lẽ sự thật khác hẳn là chuyện gì? Kể bên dưới cho Bò và mọi người cùng tỉnh táo nhé!

@@ -13,7 +13,7 @@ export const DataStory: React.FC<{
 }> = ({ beat, theme, outfit, mouthOpen }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const th = THEMES[theme];
+  const th = THEMES[theme] || THEMES["mind-lab"];
   const isCutaway = beat.shot === "cutaway";
   const enter = spring({ frame, fps, config: { damping: 16, stiffness: 165 } });
   const barProg = interpolate(frame, [10, 42], [0, 1], {

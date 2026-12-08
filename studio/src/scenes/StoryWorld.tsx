@@ -911,7 +911,7 @@ export const StoryWorld: React.FC<{
 }> = ({ beat, theme, outfit, mouthOpen }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const th = THEMES[theme];
+  const th = THEMES[theme] || THEMES["mind-lab"];
   const enter = spring({ frame, fps, config: { damping: 16, stiffness: 160 } });
   const props = beat.sceneProps || {};
   const world = props.world || "choice_overload_scroll";
