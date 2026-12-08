@@ -125,7 +125,7 @@
         "BHTL-S12",
         "BHTL-S62"
       ],
-      "status": "qa_passed",
+      "status": "approved",
       "started_at": "2026-12-08T09:46:43",
       "elapsed_sec": 1053.6,
       "finished_at": "2026-12-08T10:04:22",
@@ -144,7 +144,8 @@
       ],
       "outro_count": 2,
       "verified_at": "2026-12-08T14:58:16",
-      "drive_upload_pending": true
+      "drive_folder_url": "https://drive.google.com/drive/folders/1O92zKQUkehs_Yoon_K1_9OswlXKEr1jc",
+      "shorts_drive_folder_url": "https://drive.google.com/drive/folders/1QvZvicYXtuaSu20g7NJfzPoFtPc_pb-i"
     }
   ]
 }
