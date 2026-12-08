@@ -1395,11 +1395,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "c02bf66b01ee",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s22-noi-so-binh-yen-foreboding-joy.md"
     },
     {
       "id": "BHTL-S23",
@@ -1418,11 +1418,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "7a179a055b90",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s23-het-pin-xa-hoi-social-battery.md"
     },
     {
       "id": "BHTL-S24",
@@ -1510,11 +1510,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "76f3cfe5cb85",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s27-hoi-chung-so-nghe-dien-thoai-telephobia.md"
     },
     {
       "id": "BHTL-S28",
@@ -1671,11 +1671,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "e470cffa2383",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Chưa đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s34-ngai-khen-va-nguong-khi-duoc-khen.md"
     },
     {
       "id": "BHTL-S35",
@@ -1694,11 +1694,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "bc6fb621f26c",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Chưa đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s35-tri-khon-cau-thang-cai-nhau-xong-moi-nghi-ra.md"
     },
     {
       "id": "BHTL-S36",
@@ -1970,11 +1970,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "1a6639e2dced",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s54-tam-ly-ghosting-im-lang-bien-mat.md"
     },
     {
       "id": "BHTL-S55",
@@ -2384,11 +2384,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "988e3a51b2fe",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s79-hop-tan-so-nhip-hoi-thoai-250ms.md"
     },
     {
       "id": "BHTL-S80",
