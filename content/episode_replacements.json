@@ -1,0 +1,162 @@
+{
+  "description": "Permanent non-duplicate modern social psychology replacements for the 13 duplicate_blocked BHTL slots from Ke_hoach_noi_dung_3_thang_DA_DOI_CHIEU.xlsx. Automatically applied by scripts/seed_from_workbook.py.",
+  "updated_at": "2026-12-08",
+  "replacements": {
+    "BHTL-L08": {
+      "format": "longform",
+      "source_type": "original",
+      "parent_episode_id": null,
+      "research_pack_id": "rp-people-pleasing",
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Vì sao bạn luôn nói \"không sao đâu\" dù trong lòng đang tức điên? Tâm lý của người hay chiều lòng xã hội",
+      "evidence_summary": "Arlie Hochschild (1983 — Lao động cảm xúc), Vanessa Bohns (Cornell — Áp lực gật đầu), Julian Givi & Colleen Kirk (2023, JPSP — Sợ từ chối lời mời)",
+      "thesis": "Bóc tách 4 góc khuất khiến người trẻ kiệt quệ vì phải \"diễn vai dễ thương\", gật đầu cho êm chuyện rồi ôm ấm ức — và cách đặt ranh giới nhẹ nhàng mà không thấy tội lỗi",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S42": {
+      "format": "short",
+      "source_type": "longform_derived",
+      "parent_episode_id": "BHTL-L08",
+      "research_pack_id": "rp-people-pleasing",
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Tại sao đi làm chỉ ngồi cười nói lịch sự cả ngày mà tối về lại mệt rã rời? Hiện tượng \"Lao động cảm xúc\"",
+      "evidence_summary": "Arlie Hochschild (1983) — Surface Acting & Emotional Labor (Lao động cảm xúc)",
+      "thesis": "Cắt trực tiếp chương 1 từ BHTL-L08 (zero-re-TTS): Diễn vai vui vẻ trái với cảm xúc thật tiêu tốn năng lượng não bộ ngang lao động nặng",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S43": {
+      "format": "short",
+      "source_type": "longform_derived",
+      "parent_episode_id": "BHTL-L08",
+      "research_pack_id": "rp-people-pleasing",
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Ngại từ chối vì sợ người ta giận? Thực ra họ quên lời từ chối của bạn nhanh hơn bạn nghĩ rất nhiều",
+      "evidence_summary": "Julian Givi & Colleen Kirk (2023, JPSP) & Vanessa Bohns — Ảo giác phóng đại hậu quả khi nói \"không\"",
+      "thesis": "Cắt trực tiếp chương 2 từ BHTL-L08 (zero-re-TTS): Người mời ít buồn và ít đánh giá bạn hơn bạn tự tưởng tượng rất nhiều",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-L09": {
+      "format": "longform",
+      "source_type": "original",
+      "parent_episode_id": null,
+      "research_pack_id": "rp-adult-friendship",
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Vì sao càng trưởng thành, tình bạn càng dễ \"im lặng rồi mất hút\" dù chẳng ai cãi nhau?",
+      "evidence_summary": "Jeffrey Hall (2019 — 50/90/200 giờ tình bạn), Erica Boothby et al. (2018 — Khoảng trống thiện cảm Liking Gap), Peggy Liu et al. (2022, JPSP — Ngại nhắn tin hỏi thăm bạn cũ)",
+      "thesis": "Giải mã 4 rào cản tâm lý âm thầm làm nguội tình bạn tuổi đi làm: thiếu va chạm tự nhiên, ảo giác tưởng người ta không thích mình, ngại làm phiền và thói quen chờ bên kia nhắn trước",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S44": {
+      "format": "short",
+      "source_type": "longform_derived",
+      "parent_episode_id": "BHTL-L09",
+      "research_pack_id": "rp-adult-friendship",
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Hiệu ứng \"Khoảng trống thiện cảm\": Sau mỗi cuộc trò chuyện, người ta quý bạn hơn bạn tự nghĩ rất nhiều",
+      "evidence_summary": "Erica Boothby et al. (2018, Psychological Science) — The Liking Gap",
+      "thesis": "Cắt trực tiếp chương 1 từ BHTL-L09 (zero-re-TTS): Đừng tự soi lại mấy câu nói hớ của mình — đối phương thực tế ấn tượng tốt hơn bạn tưởng",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S45": {
+      "format": "short",
+      "source_type": "longform_derived",
+      "parent_episode_id": "BHTL-L09",
+      "research_pack_id": "rp-adult-friendship",
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Đừng ngại nhắn tin hỏi thăm bạn cũ: Một câu \"dạo này sao rồi?\" khiến họ vui hơn bạn tưởng gấp nhiều lần",
+      "evidence_summary": "Peggy Liu et al. (2022, JPSP) — The Surprise of Reaching Out",
+      "thesis": "Cắt trực tiếp chương 2 từ BHTL-L09 (zero-re-TTS): Càng lâu chưa liên lạc, sự bất ngờ khi bạn chủ động hỏi thăm lại càng khiến đối phương trân trọng",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S22": {
+      "format": "short",
+      "source_type": "independent",
+      "parent_episode_id": null,
+      "research_pack_id": null,
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "\"Trả thù thức khuya\": Vì sao buồn ngủ rũ mắt mà 1 giờ sáng vẫn cố ôm điện thoại chưa chịu ngủ?",
+      "evidence_summary": "Floor Kroese et al. (2014, Frontiers in Psychology) — Bedtime Procrastination & tâm lý đòi lại quyền làm chủ thời gian",
+      "thesis": "Không phải bạn mất ngủ — mà vì cả ngày bạn sống theo lịch của công việc và người khác, nên đêm khuya là khung giờ duy nhất bạn thấy mình thật sự tự do",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S23": {
+      "format": "short",
+      "source_type": "independent",
+      "parent_episode_id": null,
+      "research_pack_id": null,
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "\"Hết pin xã hội\": Tại sao đi chơi với đúng người mình rất quý mà về nhà vẫn thấy kiệt sức?",
+      "evidence_summary": "Sointu Leikas & Ville-Juhani Ilmarinen (2017, Journal of Personality) — Social Exhaustion sau 2–3 giờ giao tiếp",
+      "thesis": "Kể cả người hướng ngoại cũng tụt năng lượng sau 2–3 tiếng giao tiếp sôi nổi vì não phải liên tục đọc không khí, giữ phép lịch sự và xử lý tín hiệu xã hội",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S27": {
+      "format": "short",
+      "source_type": "independent",
+      "parent_episode_id": null,
+      "research_pack_id": null,
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Hội chứng \"sợ nghe điện thoại\" của người trẻ: Tại sao chuông reo là tim đập chân run, chỉ muốn nhắn tin?",
+      "evidence_summary": "Telephobia & Giao tiếp bất đồng bộ (Asynchronous Communication) — Áp lực ứng biến tức thì không có nút xóa viết lại",
+      "thesis": "Người trẻ không phải vô lễ hay ghét nói chuyện — mà vì cuộc gọi bất ngờ tước mất quyền kiểm soát nhịp trả lời và tạo cảm giác như bị kiểm tra đột xuất",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S34": {
+      "format": "short",
+      "source_type": "independent",
+      "parent_episode_id": null,
+      "research_pack_id": null,
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Tại sao ta rất ngại khen người khác (dù thấy họ giỏi thật) — và hay vội xua tay mỗi khi được khen?",
+      "evidence_summary": "Xuan Zhao & Nicholas Epley (2021, JPSP) — Underestimating the Positive Impact of Compliments",
+      "thesis": "Ta thường giữ lời khen trong bụng vì sợ sến hoặc ngại ngùng, trong khi thực tế một lời khen chân thành làm đối phương vui cả ngày và ít gượng gạo hơn ta tưởng rất nhiều",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S35": {
+      "format": "short",
+      "source_type": "independent",
+      "parent_episode_id": null,
+      "research_pack_id": null,
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Tại sao lúc cãi nhau thì cứng họng, nhưng đi tắm xong lại nghĩ ra cả loạt câu phản biện cực gắt?",
+      "evidence_summary": "Hiệu ứng \"Trí khôn cầu thang\" (L'esprit de l'escalier — Diderot) & phản ứng căng thẳng tạm giảm tải vùng tư duy ngôn ngữ",
+      "thesis": "Khi căng thẳng trực diện, não ưu tiên phản xạ phòng vệ nên khả năng lập luận tạm chậm lại; chỉ khi về nơi an toàn, bộ não mới tua lại cuộn băng để diễn tập cho bõ tức",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S54": {
+      "format": "short",
+      "source_type": "independent",
+      "parent_episode_id": null,
+      "research_pack_id": null,
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Tâm lý \"Ghosting\": Vì sao nhiều người chọn im lặng biến mất thay vì nói thẳng một câu chia tay?",
+      "evidence_summary": "Gili Freedman et al. (2019, Journal of Social and Personal Relationships) — Ghosting & né tránh xung đột",
+      "thesis": "Đằng sau cú biến mất không lời giải thích thường không phải sự vô cảm, mà là nỗi sợ đối mặt với phản ứng cảm xúc và ảo tưởng rằng im lặng sẽ đỡ làm tổn thương nhau hơn",
+      "status": "idea",
+      "overlap_note": null
+    },
+    "BHTL-S79": {
+      "format": "short",
+      "source_type": "independent",
+      "parent_episode_id": null,
+      "research_pack_id": null,
+      "pillar": "Tâm lý xã hội hiện đại",
+      "title": "Tại sao có người mới gặp lần đầu đã thấy \"hợp tần số\", còn có người rất tốt nhưng nói chuyện vẫn cứ gượng?",
+      "evidence_summary": "Emma Templeton et al. (2022, PNAS, Dartmouth) — Fast response times (<250ms) & đồng bộ hội thoại",
+      "thesis": "Cảm giác \"hợp vibe\" hoàn toàn có cơ sở sinh học: não bộ âm thầm đo nhịp bắt lời dưới 250 mili giây và sự ăn khớp trong khoảng nghỉ để nhận diện mức độ kết nối thật",
+      "status": "idea",
+      "overlap_note": null
+    }
+  }
+}

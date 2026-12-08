@@ -94,8 +94,10 @@ SHARED_PACK_MAP = {
     "rp-loneliness": ("Cô đơn thời đại siêu kết nối (Turkle / Dunbar)", "modern_soc_psych", ["BHTL-L05", "MB-L09"]),
     "rp-procrastination": ("Khoa học Trì hoãn & Điều hòa cảm xúc (Pychyl / Steel / Zeigarnik)", "behavioral", ["BHTL-L06", "MB-L12"]),
     "rp-persuasion": ("6 Vũ khí Thuyết phục của Cialdini", "classic_soc_psych", ["BHTL-L07", "MB-L13"]),
-    "rp-attention": ("Nền kinh tế Chú ý & Brain Drain (Ward / Gloria Mark / Alter)", "modern_soc_psych", ["BHTL-L08", "MB-L10"]),
-    "rp-negativity": ("Thiên kiến Tiêu cực & Tỷ lệ Gottman 5:1", "behavioral", ["BHTL-L09", "MB-L17"]),
+    "rp-attention": ("Nền kinh tế Chú ý & Brain Drain (Ward / Gloria Mark / Alter)", "modern_soc_psych", ["MB-L10"]),
+    "rp-negativity": ("Thiên kiến Tiêu cực & Tỷ lệ Gottman 5:1", "behavioral", ["MB-L17"]),
+    "rp-people-pleasing": ("Tâm lý Chiều lòng Xã hội, Lao động Cảm xúc & Nói Không (Hochschild / Bohns / Givi)", "modern_soc_psych", ["BHTL-L08", "BHTL-S42", "BHTL-S43"]),
+    "rp-adult-friendship": ("Tình bạn Tuổi trưởng thành, Liking Gap & Nhắn tin hỏi thăm (Hall / Boothby / Liu)", "modern_soc_psych", ["BHTL-L09", "BHTL-S44", "BHTL-S45"]),
     "rp-attachment": ("Lý thuyết Gắn bó & Harlow (Bowlby / Ainsworth / Harlow)", "classic_soc_psych", ["BHTL-L10", "MB-L19"]),
     "rp-motivation": ("Động lực Nội tại, Phần thưởng & Trạng thái Flow", "behavioral", ["BHTL-L11", "MB-L23"]),
     "rp-false-memory": ("Ký ức giả & Sự thật ảo (Loftus / Pennycook)", "modern_soc_psych", ["BHTL-L12", "MB-L21"]),
@@ -286,6 +288,32 @@ def build_backlog(xlsx_path: Path) -> dict:
             "script_git_path": None,
         })
 
+    # Apply permanent non-duplicate topic overrides from content/episode_replacements.json
+    repl_path = ROOT / "content" / "episode_replacements.json"
+    if repl_path.is_file():
+        repl_map = json.loads(repl_path.read_text(encoding="utf-8")).get("replacements", {})
+        for ep in episodes:
+            ov = repl_map.get(ep["id"])
+            if not ov:
+                continue
+            for k, v in ov.items():
+                ep[k] = v
+            ep["narrative_fingerprint"] = hashlib.sha1(
+                f"{ep['channel_id']}|{ep['title']}|{ep.get('evidence_summary') or ''}".encode("utf-8")
+            ).hexdigest()[:12]
+
+    # Load approved IDs from content/render_queue.json so approved episodes keep their status
+    approved_ids: set[str] = set()
+    rq_path = ROOT / "content" / "render_queue.json"
+    if rq_path.is_file():
+        rq = json.loads(rq_path.read_text(encoding="utf-8"))
+        for item in rq.get("queue", []):
+            if item.get("status") == "approved":
+                if item.get("episode_id"):
+                    approved_ids.add(str(item["episode_id"]).upper())
+                for did in item.get("derived_ids", []) or []:
+                    approved_ids.add(str(did).upper())
+
     # Attach real script_git_path & upgrade status when script / QA exports exist
     for ep in episodes:
         if ep["id"] in script_by_id:
@@ -296,6 +324,8 @@ def build_backlog(xlsx_path: Path) -> dict:
                 qa_summary_json = ROOT / "episodes" / slug / "exports" / "qa" / "qa_summary.json"
                 has_mp4 = any((ROOT / "episodes" / slug / "exports").glob("*.mp4")) if (ROOT / "episodes" / slug / "exports").is_dir() else False
                 ep["status"] = "qa_review" if (qa_json.is_file() or qa_summary_json.is_file() or has_mp4) else "scripted"
+        if ep["id"].upper() in approved_ids and ep["status"] != "published":
+            ep["status"] = "approved"
 
     # Ensure parents appear before children for SQL foreign keys
     episodes.sort(key=lambda e: (0 if e["parent_episode_id"] is None else 1, e["channel_id"], e["id"]))
@@ -362,7 +392,10 @@ def write_sql_seed(data: dict, out_path: Path) -> None:
             f"{sql_str(ep['overlap_note'])}, {sql_str(ep['production_note'])}, {sql_str(ep['publish_status'])}, "
             f"{sql_str(ep['script_git_path'])}"
             ") on conflict (id) do update set "
-            "title = excluded.title, status = excluded.status, overlap_note = excluded.overlap_note, "
+            "source_type = excluded.source_type, parent_episode_id = excluded.parent_episode_id, "
+            "pillar = excluded.pillar, title = excluded.title, evidence_summary = excluded.evidence_summary, "
+            "thesis = excluded.thesis, narrative_fingerprint = excluded.narrative_fingerprint, "
+            "status = excluded.status, overlap_note = excluded.overlap_note, "
             "research_pack_id = excluded.research_pack_id, script_git_path = excluded.script_git_path, updated_at = now();"
         )
     lines.append("\ncommit;\n")
