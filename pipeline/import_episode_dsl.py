@@ -316,6 +316,13 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
         raise ValueError(f"No beats parsed from {script_path}")
 
     meta = fm.get("meta") or {}
+    raw_pkg = fm.get("packaging") or {}
+    packaging = {
+        "titleYt": str(raw_pkg.get("title_yt") or ""),
+        "titleTiktok": str(raw_pkg.get("title_tiktok") or ""),
+        "pinComment": str(raw_pkg.get("pin_comment") or ""),
+        "nextEpisodeHook": str(raw_pkg.get("next_episode_hook") or ""),
+    } if isinstance(raw_pkg, dict) and raw_pkg else {}
     # Resolve coverPhoto via media registry if needed
     cover_photo = str(meta.get("cover_photo") or "")
     if cover_photo in media_registry:
@@ -336,6 +343,11 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
         "artStyle": str(fm.get("art_style") or "paper_zine"),
         "hudStyle": str(fm.get("hud_style") or "standard"),
         "outfit": str(fm.get("outfit") or "mind"),
+        "storyArc": str(fm.get("story_arc") or ""),
+        "tone": str(fm.get("tone") or ""),
+        "takeawayMode": str(fm.get("takeaway_mode") or ""),
+        "ctaMode": str(fm.get("cta_mode") or ""),
+        "packaging": packaging,
         "audioStyle": str(fm.get("audio_style") or ("sleep" if channel == "mindbull" else ("editorial" if channel == "loccao" else "documentary"))),
         "musicPreset": str(fm.get("music_preset") or ("mindbull_sleep" if channel == "mindbull" else ("loccao_editorial" if channel == "loccao" else "zine_documentary"))),
         "targetLufs": float(fm.get("target_lufs") or (-14.0 if (channel == "loccao" or fmt != "longform") else -15.5)),
@@ -376,6 +388,21 @@ def main() -> None:
     if args.script.resolve() != (out_dir / "script.md").resolve():
         shutil.copy2(args.script, out_dir / "script.md")
     (out_dir / "episode.json").write_text(json.dumps(ep, ensure_ascii=False, indent=2), encoding="utf-8")
+    pkg = ep.get("packaging") or {}
+    if any(pkg.values()):
+        lines = [
+            f"EPISODE: {ep['id']} ({ep['slug']})",
+            f"STORY ARC: {ep.get('storyArc') or '-'} | TONE: {ep.get('tone') or '-'} | TAKEAWAY: {ep.get('takeawayMode') or '-'} | CTA: {ep.get('ctaMode') or '-'}",
+            "",
+            f"[YouTube Title]\n{pkg.get('titleYt') or ep['meta']['title']}",
+            "",
+            f"[TikTok / Reels Title]\n{pkg.get('titleTiktok') or ep['meta']['title']}",
+            "",
+            f"[Pin Comment]\n{pkg.get('pinComment') or ''}",
+        ]
+        if pkg.get("nextEpisodeHook"):
+            lines.extend(["", f"[Next Episode Hook]\n{pkg['nextEpisodeHook']}"])
+        (out_dir / "packaging.txt").write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
     print(f"[dsl] Parsed {ep['slug']} ({ep['channel']}/{ep['lang']}) -> {len(ep['chapters'])} chapters, {len(ep['beats'])} beats, {len(ep['shortClips'])} derived shorts")
 
 
