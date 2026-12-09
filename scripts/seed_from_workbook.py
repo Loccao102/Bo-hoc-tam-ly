@@ -337,17 +337,24 @@ def build_backlog(xlsx_path: Path) -> dict:
             episodes.append(new_ep)
             existing_ids.add(new_ep["id"])
 
-    # Load approved IDs from content/render_queue.json so approved episodes keep their status
+    # Load approved IDs & Drive folder URLs from content/render_queue.json so approved episodes keep their status & links
     approved_ids: set[str] = set()
+    drive_url_by_id: dict[str, str] = {}
     rq_path = ROOT / "content" / "render_queue.json"
     if rq_path.is_file():
         rq = json.loads(rq_path.read_text(encoding="utf-8"))
         for item in rq.get("queue", []):
             if item.get("status") == "approved":
                 if item.get("episode_id"):
-                    approved_ids.add(str(item["episode_id"]).upper())
+                    eid_up = str(item["episode_id"]).upper()
+                    approved_ids.add(eid_up)
+                    if item.get("drive_folder_url"):
+                        drive_url_by_id[eid_up] = str(item["drive_folder_url"])
                 for did in item.get("derived_ids", []) or []:
-                    approved_ids.add(str(did).upper())
+                    did_up = str(did).upper()
+                    approved_ids.add(did_up)
+                    if item.get("shorts_drive_folder_url"):
+                        drive_url_by_id[did_up] = str(item["shorts_drive_folder_url"])
 
     # Attach real script_git_path & upgrade status when script / QA exports exist
     for ep in episodes:
@@ -361,8 +368,11 @@ def build_backlog(xlsx_path: Path) -> dict:
                 qa_summary_json = ROOT / "episodes" / slug / "exports" / "qa" / "qa_summary.json"
                 has_mp4 = any((ROOT / "episodes" / slug / "exports").glob("*.mp4")) if (ROOT / "episodes" / slug / "exports").is_dir() else False
                 ep["status"] = "qa_review" if (qa_json.is_file() or qa_summary_json.is_file() or has_mp4) else "scripted"
-        if ep["id"].upper() in approved_ids and ep["status"] != "published":
+        eid_up = ep["id"].upper()
+        if eid_up in approved_ids and ep["status"] != "published":
             ep["status"] = "approved"
+        if eid_up in drive_url_by_id:
+            ep["drive_folder_url"] = drive_url_by_id[eid_up]
 
     # Ensure parents appear before children for SQL foreign keys
     episodes.sort(key=lambda e: (0 if e["parent_episode_id"] is None else 1, e["channel_id"], e["id"]))

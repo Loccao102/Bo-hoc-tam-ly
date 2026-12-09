@@ -300,7 +300,7 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
                 "camera": str(b_attrs.get("camera") or "push_in"),
                 "trans": str(b_attrs.get("trans") or "fade"),
                 "twistSilence": bool(b_attrs.get("twist_silence", False)),
-                "pauseAfter": float(beat_meta["pause_after"]) if "pause_after" in beat_meta else (0.55 if register == "research" else 0.38),
+                "pauseAfter": float(beat_meta["pause_after"]) if "pause_after" in beat_meta else (float(b_attrs["pause_after"]) if "pause_after" in b_attrs else (0.55 if register == "research" else 0.38)),
                 "minDur": float(beat_meta.get("min_dur") or b_attrs.get("min_dur") or (1.38 if b_attrs.get("twist_silence") else 0.0)),
                 "sfx": sfx_list,
                 "sceneProps": visual_cfg,

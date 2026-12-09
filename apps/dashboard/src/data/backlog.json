@@ -847,7 +847,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1ZNhysyaOI8caKcz3rihpJX0ZzOxdgWRP"
     },
     {
       "id": "BHTL-L03",
@@ -870,7 +871,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-l03-giai-phau-bo-nao-nghien-man-hinh.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-l03-giai-phau-bo-nao-nghien-man-hinh.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1O92zKQUkehs_Yoon_K1_9OswlXKEr1jc"
     },
     {
       "id": "BHTL-L04",
@@ -1261,7 +1263,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1-1YTdpuESQSFCbbikdaJUsW40grUFn_n"
     },
     {
       "id": "BHTL-S10",
@@ -1284,7 +1287,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s10-phan-no-lan-truyen-moral-outrage.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s10-phan-no-lan-truyen-moral-outrage.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1HGHQW0mf11zUtcfS5akgoW_P-0ryC9tb"
     },
     {
       "id": "BHTL-S11",
@@ -1307,7 +1311,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s11-hieu-ung-phubbing.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s11-hieu-ung-phubbing.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1mDSgxIoBTMC0s-_yxNBd3x37C-Vdjid3"
     },
     {
       "id": "BHTL-S13",
@@ -1372,11 +1377,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "a644b70b424e",
       "language": "vi",
-      "status": "qa_review",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s15-van-hoa-phong-bat-so-sanh-xa-hoi-nguoc.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s15-van-hoa-phong-bat-so-sanh-xa-hoi-nguoc.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1N2kdY4m7s_anxdUEUgzeqYAQL0OCNG5y"
     },
     {
       "id": "BHTL-S16",
@@ -1395,11 +1401,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "9c221e60967c",
       "language": "vi",
-      "status": "qa_review",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s16-hieu-ung-khan-gia-vo-hinh-imaginary-audience.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s16-hieu-ung-khan-gia-vo-hinh-imaginary-audience.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1hjrj0CJl_q2EJxqPnnrZnYlz66KJ_miY"
     },
     {
       "id": "BHTL-S22",
@@ -1418,11 +1425,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "c02bf66b01ee",
       "language": "vi",
-      "status": "qa_review",
+      "status": "approved",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s22-noi-so-binh-yen-foreboding-joy.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s22-noi-so-binh-yen-foreboding-joy.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1MMeTY_OE20SA_6-I5FRbwdBlyYAv3j7f"
     },
     {
       "id": "BHTL-S23",
@@ -1441,11 +1449,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "7a179a055b90",
       "language": "vi",
-      "status": "qa_review",
+      "status": "approved",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s23-het-pin-xa-hoi-social-battery.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s23-het-pin-xa-hoi-social-battery.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1CUVJwU_3-bISXxIUfBZk-YfnQhUIuRHw"
     },
     {
       "id": "BHTL-S24",
@@ -1487,11 +1496,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "8b921c4c5219",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s25-hieu-ung-cau-treo-capilano.md"
     },
     {
       "id": "BHTL-S26",
@@ -1510,11 +1519,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "6baf18e5e29a",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s26-36-cau-hoi-va-4-phut-nhin-mat.md"
     },
     {
       "id": "BHTL-S27",
@@ -1533,11 +1542,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "76f3cfe5cb85",
       "language": "vi",
-      "status": "qa_review",
+      "status": "approved",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s27-hoi-chung-so-nghe-dien-thoai-telephobia.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s27-hoi-chung-so-nghe-dien-thoai-telephobia.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1IkhDbiSQnDx0mszib-WbF0icmgxT77tR"
     },
     {
       "id": "BHTL-S28",
@@ -1579,11 +1589,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "ef204392bac7",
       "language": "vi",
-      "status": "qa_review",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s29-hieu-ung-fomo-so-bi-bo-lo.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s29-hieu-ung-fomo-so-bi-bo-lo.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1b0-RG6p-xqn3PAPSOBll5H8ZxYqvu9BR"
     },
     {
       "id": "BHTL-S30",
@@ -1602,11 +1613,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "9f596fe7275c",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s30-doomscrolling-cuon-tin-tieu-cuc.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s30-doomscrolling-cuon-tin-tieu-cuc.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1O34TqFO9Sg-2LAL3R7DlIUpDvfT0rkF4"
     },
     {
       "id": "BHTL-S31",
@@ -1648,11 +1660,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "925cccf4bb05",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s32-bay-quet-app-hen-ho-rejection-mindset.md"
     },
     {
       "id": "BHTL-S33",
@@ -1671,11 +1683,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "e39f40cddd72",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s33-hieu-ung-giai-uc-che-truc-tuyen.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s33-hieu-ung-giai-uc-che-truc-tuyen.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1tIqoRMeTKy9MB6_UMb1GzC1JIXpFg1s4"
     },
     {
       "id": "BHTL-S34",
@@ -1694,11 +1707,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "e470cffa2383",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Chưa đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s34-ngai-khen-va-nguong-khi-duoc-khen.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s34-ngai-khen-va-nguong-khi-duoc-khen.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1UG2oD5A4zmi0lKKRPqbNJdP4RCFv9E4H"
     },
     {
       "id": "BHTL-S35",
@@ -1717,11 +1731,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "bc6fb621f26c",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Chưa đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s35-tri-khon-cau-thang-cai-nhau-xong-moi-nghi-ra.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s35-tri-khon-cau-thang-cai-nhau-xong-moi-nghi-ra.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1x8Oha4kFZrtJj3Xf8Sc8FzMVfdaCOE6O"
     },
     {
       "id": "BHTL-S36",
@@ -1947,11 +1962,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "3e811ec4f62b",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s52-hieu-ung-zoom-fatigue-hop-online-met.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s52-hieu-ung-zoom-fatigue-hop-online-met.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1QfDlz98YN1d0Lt9nuAXF6UuCxY_uJXWT"
     },
     {
       "id": "BHTL-S53",
@@ -1993,11 +2009,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "1a6639e2dced",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s54-tam-ly-ghosting-im-lang-bien-mat.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s54-tam-ly-ghosting-im-lang-bien-mat.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1oOK43dzL0mDPynjeqKpJYcrtffV9cK0k"
     },
     {
       "id": "BHTL-S55",
@@ -2016,11 +2033,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "1c28caff3119",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s55-anh-filter-lam-meo-mo-khuon-mat-trong-guong.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s55-anh-filter-lam-meo-mo-khuon-mat-trong-guong.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1EqvPngr3gir7Fcos_wlo3UIa-5XxkGwm"
     },
     {
       "id": "BHTL-S56",
@@ -2039,11 +2057,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "6d8f09e1b431",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s56-chup-anh-lam-giam-tri-nho-photo-impairment.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s56-chup-anh-lam-giam-tri-nho-photo-impairment.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/17LpywyWM6R_wmVDKS99dSN1eDVr1zzLk"
     },
     {
       "id": "BHTL-S57",
@@ -2361,11 +2380,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "852d46397ad6",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s77-hoi-chung-kiet-suc-thong-tin-information-overload.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s77-hoi-chung-kiet-suc-thong-tin-information-overload.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1QwUD1mbFpt21t9fhODiyJpaiY_M-_B7k"
     },
     {
       "id": "BHTL-S78",
@@ -2384,11 +2404,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "84f3c141ab2b",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s78-hieu-ung-ban-be-ai-tam-su-chatbot.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s78-hieu-ung-ban-be-ai-tam-su-chatbot.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1CO66NzIHE1Nk1XzcefWrDp-mMDD_ETJP"
     },
     {
       "id": "BHTL-S79",
@@ -2407,11 +2428,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "d77e992fc834",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": "content/episodes/bhtl/bhtl-s79-hop-tan-so-nhip-hoi-thoai-250ms.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s79-hop-tan-so-nhip-hoi-thoai-250ms.md",
+      "drive_folder_url": "https://drive.google.com/drive/folders/14mSDwobdjYqYgsk0q4hJ1TrxgBkZgJPW"
     },
     {
       "id": "BHTL-S80",
@@ -2545,11 +2567,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "1958a758be10",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s85-tam-ly-map-mo-situationship.md"
     },
     {
       "id": "BHTL-S86",
@@ -2568,11 +2590,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "42731caeddfc",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s86-chieu-lam-cao-hard-to-get.md"
     },
     {
       "id": "BHTL-S87",
@@ -2591,11 +2613,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "c59f52da19c6",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s87-ty-le-vang-5-1-va-tu-ky-si-gottman.md"
     },
     {
       "id": "BHTL-S88",
@@ -2614,11 +2636,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "ef551bbad8ab",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s88-love-bombing-doi-bom-tinh-yeu.md"
     },
     {
       "id": "BHTL-S89",
@@ -2637,11 +2659,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "ef42f64f489e",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s89-noi-dau-that-tinh-duoi-may-fmri.md"
     },
     {
       "id": "BHTL-S90",
@@ -2660,11 +2682,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "af5cc676a07b",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s90-yeu-tu-cai-nhin-dau-tien.md"
     },
     {
       "id": "BHTL-S91",
@@ -2683,11 +2705,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "f0805e46e1a7",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s91-3-phut-dau-cai-nhau-soft-startup.md"
     },
     {
       "id": "BHTL-S92",
@@ -2706,11 +2728,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "1faafbbfa108",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s92-tam-ly-thu-long-secret-tests.md"
     },
     {
       "id": "BHTL-S93",
@@ -2729,11 +2751,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "1ca800ba754e",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s93-trai-dau-hut-nhau-hay-noi-nao-up-vung-nay.md"
     },
     {
       "id": "BHTL-S94",
@@ -2752,11 +2774,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "294632510cfd",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s94-so-nguoi-yeu-voi-tong-tai-tiktok.md"
     },
     {
       "id": "BHTL-S95",
@@ -2775,11 +2797,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "47ea1c490d03",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s95-suc-hut-chi-mang-fatal-attractions.md"
     },
     {
       "id": "BHTL-S96",
@@ -2798,11 +2820,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "a9ef66bff693",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s96-con-so-86-vs-33-bids-for-connection.md"
     },
     {
       "id": "LC-01",
@@ -5332,7 +5354,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1GwdcvZsla7A7q7INisrIppGGJILyUDJW"
     },
     {
       "id": "BHTL-S12",
@@ -5355,7 +5378,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1QvZvicYXtuaSu20g7NJfzPoFtPc_pb-i"
     },
     {
       "id": "BHTL-S17",
@@ -5493,7 +5517,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1GwdcvZsla7A7q7INisrIppGGJILyUDJW"
     },
     {
       "id": "BHTL-S40",
@@ -5654,7 +5679,8 @@
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": null,
+      "drive_folder_url": "https://drive.google.com/drive/folders/1QvZvicYXtuaSu20g7NJfzPoFtPc_pb-i"
     },
     {
       "id": "BHTL-S63",
