@@ -11,25 +11,32 @@ music_preset: zine_documentary
 target_lufs: -14.5
 fps: 30
 english_terms:
+  - Peer Pressure
+  - Threads City
+  - Threads
+  - Flex
+  - IELTS
   - Leon Festinger
+  - Erin Vogel
   - Social Comparison
   - Upward Social Comparison
-  - Vogel
+  - Psychology of Popular Media Culture
   - Instagram
   - TikTok
-  - Highlight Reel
+  - Highlight
+  - Story
 meta:
-  title: "Văn hóa phông bạt & So sánh xã hội ngược: Vì sao lướt mạng càng nhiều càng thấy mình thất bại?"
-  hud_title: "BHTL-S15 · Văn Hóa Phông Bạt"
-  cover_title: "LƯỚT MẠNG CÀNG NHIỀU · CÀNG THẤY MÌNH THẤT BẠI?"
-  cover_highlight: "BẪY PHÔNG BẠT!"
+  title: "Văn hóa phông bạt & Peer Pressure thời Threads City: Vì sao lướt mạng càng nhiều càng thấy mình kém cỏi?"
+  hud_title: "BHTL-S15 · Phông Bạt & Peer Pressure"
+  cover_title: "LƯỚT THREADS CITY 15 PHÚT · THẤY MÌNH LÀ CÔNG DÂN HẠNG HAI?"
+  cover_highlight: "BẪY PEER PRESSURE!"
   cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S15"
-  cover_sub: "Leon Festinger (1954) · Vogel et al. (2014) — Upward Social Comparison"
+  cover_sub: "Leon Festinger (1954) · Vogel et al. (2014, N = 145 & N = 121)"
   cover_photo: social_media_screen
-  cover_photo_caption: "Bản tổng hợp highlight của hàng nghìn người khác đang âm thầm kéo tụt lòng tự trọng của bạn · Wikimedia Commons"
+  cover_photo_caption: "Bản tổng hợp highlight trên mạng xã hội đang âm thầm kéo tụt lòng tự trọng của người trẻ · Wikimedia Commons"
   cover_mood: worried
-  cover_stamp: "SO SÁNH LỆCH KÈO"
-  subtitle: "Bạn đang đem hậu trường lộn xộn của mình đi so với đoạn highlight của cả thế giới!"
+  cover_stamp: "VOGEL 2014 · N=266"
+  subtitle: "Bạn đang đem hậu trường lộn xộn của mình đi đọ với cuộn highlight của cả Threads City!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   episode_label: "BHTL-S15"
@@ -43,7 +50,7 @@ media:
     cleared: true
   cafe_smartphone_coffee:
     photo: "art/experiments/cafe_smartphone_coffee.jpg"
-    photoCaption: "15 phút lướt xem thành tích của người khác đủ làm tâm trạng tụt dốc rõ rệt (Nguồn: Shixart1985 / Wikimedia Commons)"
+    photoCaption: "Chỉ cần vài phút lướt xem các trang cá nhân 'hoàn hảo' đã đủ làm lòng tự trọng tức thì đi xuống (Nguồn: Shixart1985 / Wikimedia Commons)"
     credit: "Wikimedia Commons (CC BY 2.0)"
     rights: "CC BY 2.0"
     provenance: "Wikimedia Commons archival photo"
@@ -57,64 +64,67 @@ media:
     cleared: true
 ---
 
-## ch01 | Văn hóa phông bạt & Bẫy So sánh xã hội ngược
+## ch01 | Văn hóa phông bạt, Threads City & Bẫy Peer Pressure
 
 ### beat b01 | register: casual | shot: closeup | mood: exhausted | pose: exhausted | prop: none | camera: push_in | trans: fade
-headline: MỞ MẠNG THẤY AI CŨNG LƯƠNG TRĂM TRIỆU, MUA XE · CHỈ CÓ MÌNH ĐỨNG YÊN?
-kicker: ÁP LỰC ĐỒNG TRANG LỨA · BHTL-S15
+headline: MỚI LƯỚT THREADS CITY 15 PHÚT · SAO THẤY MÌNH NHƯ CÔNG DÂN HẠNG HAI?
+kicker: PEER PRESSURE QUỐC DÂN · BHTL-S15
 ```visual
 scene: HostStage
 media: social_media_screen
 ```
-Đã bao giờ sáng sớm tâm trạng bạn đang rất ổn, nhưng vừa mở điện thoại lướt mười lăm phút thấy đứa bạn cùng cấp ba khoe mua nhà, em khóa dưới đi du lịch châu Âu, người lạ thì khoe lương trăm triệu... tự dưng lồng ngực bạn nặng trĩu và thấy mình sao mà kém cỏi quá không? Đừng vội trách mình bất tài — bạn vừa dính cú lừa cổ điển nhất của bộ não rồi.
+Thú thật đi: sáng nay mới ngủ dậy bạn vẫn thấy đời mình khá ổn, đúng không? Nhưng chỉ cần mở điện thoại lướt Threads City đúng mười lăm phút: bài đầu là bạn hai mươi hai tuổi hỏi "lương trăm triệu tiêu sao cho hết", bài hai là em khóa dưới flex IELTS tám chấm năm mua chung cư, bài ba là hội bạn đi châu Âu như đi chợ. Tự dưng bạn cất điện thoại mà lòng nặng như đeo tạ, thấy peer pressure đập thẳng vào mặt. Đừng vội chê mình vô dụng — não bạn vừa ăn trọn một cú lừa kinh điển của tâm lý học đấy!
 
 ### beat b02 | register: research | shot: cutaway | mood: thinking | pose: present | prop: clipboard | camera: pan_slow | trans: whip
-headline: LEON FESTINGER (1954) & THÍ NGHIỆM MẠNG XÃ HỘI CỦA VOGEL (2014)
-kicker: LÝ THUYẾT SO SÁNH XÃ HỘI NGƯỢC
+headline: FESTINGER (1954) & 2 THÍ NGHIỆM CỦA ERIN VOGEL (2014)
+kicker: SO SÁNH XÃ HỘI NGƯỢC · N = 145 & N = 121
+stamp: "VOGEL 2014"
+stamp_tone: teal
 ```visual
 scene: QuoteCard
 media: cafe_smartphone_coffee
 author: "Leon Festinger (1954) & Erin Vogel et al. (2014)"
-journal: "Psychology of Popular Media Culture · Upward Social Comparison"
-quote: "Não người sinh ra để tự định giá bằng cách nhìn sang hàng xóm — nhưng mạng xã hội đã biến 'hàng xóm' thành 1% lung linh nhất hành tinh!"
-highlight: "1% lung linh nhất hành tinh!"
+journal: "Psychology of Popular Media Culture · Study 1 (N=145) & Study 2 (N=121)"
+quote: "Thường xuyên tiếp xúc với những trang cá nhân 'giỏi hơn, giàu hơn' làm lòng tự trọng của người xem sụt giảm ngay lập tức thông qua cơ chế so sánh xã hội ngược."
+highlight: "lòng tự trọng của người xem sụt giảm ngay lập tức"
 ```
-Năm một nghìn chín trăm năm mươi tư, nhà tâm lý học Leon Festinger chứng minh rằng con người luôn có bản năng tự đo giá trị bản thân bằng cách so sánh với người xung quanh. Thời xưa, bạn chỉ so với vài chục người trong xóm hay lớp học. Nhưng nghiên cứu của Erin Vogel và cộng sự năm hai nghìn mười bốn chỉ ra: mạng xã hội đã bẻ cong cơ chế này thành "So sánh xã hội ngược" ở quy mô công nghiệp — kéo tụt trực tiếp lòng tự trọng chỉ sau vài chục phút lướt bảng tin.
+Năm một nghìn chín trăm năm mươi tư, nhà tâm lý học Leon Festinger chỉ ra con người luôn có bản năng tự đo giá trị mình bằng cách nhìn sang người xung quanh. Nhưng ngày xưa "xung quanh" chỉ là vài chục người cùng lớp hay cùng xóm. Tới năm hai nghìn mười bốn, nhóm của Erin Vogel làm hai nghiên cứu trên tạp chí Psychology of Popular Media Culture: nghiên cứu một trên một trăm bốn mươi lăm sinh viên cho thấy dùng mạng xã hội càng nhiều, lòng tự trọng càng thấp; và thí nghiệm hai trên một trăm hai mươi mốt người chứng minh chỉ cần xem lướt các trang cá nhân toàn thành tích rực rỡ trong chốc lát, đánh giá về bản thân của người xem lập tức tụt dốc rõ rệt.
 
 ### beat b03 | register: research | shot: standard | mood: skeptical | pose: shrug | prop: none | camera: pan_slow | trans: bloom
-headline: CUỘC ĐẤU LỆCH KÈO NHẤT THẾ KỶ 21
+headline: CUỘC ĐẤU LỆCH KÈO NHẤT THỜI ĐẠI PHÔNG BẠT
+kicker: HẬU TRƯỜNG CỦA BẠN VS HIGHLIGHT CỦA CẢ THÀNH PHỐ ẢO
 ```visual
 scene: SplitCompare
 leftTitle: "Hậu trường lộn xộn của bạn"
-leftSub: "Mọi nỗi lo cơm áo, mặt mộc mệt mỏi và những lần thất bại không dám kể ai."
+leftSub: "Mặt mộc mệt mỏi, hóa đơn tiền nhà, những đêm mất ngủ và đống lỗi sai chẳng ai biết."
 leftBad: true
-rightBadge: "PHÔNG BẠT ĐÃ CHỈNH SỬA"
-rightTitle: "Đoạn highlight của 1.000 người"
-rightSub: "Chỉ 1% khoảnh khắc rực rỡ nhất, cắt góc đẹp nhất và giấu sạch áp lực phía sau."
+rightBadge: "CƯ DÂN THREADS CITY"
+rightTitle: "Cuộn highlight của 1.000 người"
+rightSub: "Thuật toán gom 1% khoảnh khắc giàu nhất, giỏi nhất của cả nghìn người ghép thành 1 'người bình thường' ảo!"
 ```
-Cái bẫy nằm ở chỗ cực kỳ bất công này: bạn biết tường tận từng vết nứt, từng đêm mất ngủ và từng lần thất bại trong hậu trường cuộc đời mình. Nhưng khi nhìn sang người khác, bạn chỉ nhìn thấy cuộn phim highlight đẹp nhất đã qua chỉnh màu, ghép nhạc, và tệ hơn nữa — thuật toán gom đoạn highlight của hàng nghìn người khác nhau gộp lại thành một "người bình thường" ảo tưởng để bạn tự thấy mình thua kém.
+Cái bẫy chí mạng của peer pressure thời nay không nằm ở chuyện bạn kém, mà ở chỗ kèo so sánh này gian lận từ đầu! Bạn nắm rõ từng nốt mụn, từng đồng tiền trọ và từng lần trượt phỏng vấn ở hậu trường đời mình. Còn trên mạng, thuật toán gom đoạn highlight rực rỡ nhất của hàng nghìn người — có khi cả ảnh đi mượn để phông bạt — ghép thành một "mức trung bình ảo", khiến bạn tưởng cả xã hội đang giàu hết rồi, chỉ trừ mỗi mình!
 
 ### beat b04 | register: research | shot: standard | mood: worried | pose: point_up | prop: brain | camera: push_in | trans: wipe
-headline: VÒNG XOÁY PHÔNG BẠT: CÀNG TỰ TI CÀNG MUỐN KHOE CHO BẰNG NGƯỜI TA
-kicker: CƠ CHẾ LÂY LAN CỦA ÁP LỰC PHÔNG BẠT
+headline: VÒNG XOÁY PHÔNG BẠT: CÀNG TỰ TI CÀNG PHẢI "GỒNG" CHO BẰNG BẠN BẰNG BÈ
+kicker: CƠ CHẾ LÂY LAN CỦA ÁP LỰC ĐỒNG TRANG LỨA
 ```visual
 scene: CycleLoop
 centerLabel: "VÒNG XOÁY PHÔNG BẠT"
 steps:
-  - label: "1. Lướt thấy ai cũng giỏi"
-    sub: "Lòng tự trọng tụt xuống âm thầm"
+  - label: "1. Lướt thấy ai cũng flex"
+    sub: "Lòng tự trọng tụt xuống sau 15 phút"
     tone: "coral"
-  - label: "2. Sợ bị tụt lại phía sau"
-    sub: "Cảm giác cuộc sống mình quá nhạt"
+  - label: "2. Sợ bị tụt hậu"
+    sub: "Cơn peer pressure ập lên cổ họng"
     tone: "gold"
   - label: "3. Tự tô hồng bản thân"
-    sub: "Đăng ảnh sang chảnh, che đi mệt mỏi"
+    sub: "Check-in sang chảnh, giấu sạch mệt mỏi"
     tone: "coral"
-  - label: "4. Làm người khác tự ti theo"
-    sub: "Cả xã hội cùng thi nhau diễn vai ổn"
+  - label: "4. Truyền áp lực tiếp"
+    sub: "Người khác lướt thấy lại tự ti theo!"
     tone: "teal"
 ```
-Và điều trớ trêu nhất của văn hóa phông bạt là nó có tính lây lan: bạn lướt thấy người khác quá lung linh nên thấy chạnh lòng, rồi đến lượt bạn đi cà phê hay mua đồ mới cũng cố chụp một góc thật hoàn hảo đăng lên để chứng minh mình cũng ổn — vô tình lại trở thành áp lực cho người tiếp theo lướt qua màn hình.
+Trớ trêu nhất là văn hóa phông bạt lây nhanh hơn cả cúm mùa: bạn lướt mạng thấy ai cũng thành công nên thấy chạnh lòng, thế là cuối tuần đi uống ly trà sữa bạn cũng cố chụp một góc thật "tài chính tự do" đăng lên cho đỡ lép vế — vô tình lại làm đứa bạn khác lướt qua bị peer pressure ngược lại. Cả đám đông thi nhau diễn vai ổn trên cùng một sân khấu!
 
 ### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: focus_close | trans: fade
 headline: BẠN KHÔNG HỀ THUA KÉM CẢ THẾ GIỚI...
@@ -125,30 +135,30 @@ twistSilence: true
 ```
 
 ### beat b06 | register: research | shot: standard | mood: confident | pose: present | prop: lightbulb | camera: push_in | trans: bloom
-headline: 3 CÁCH GỠ BỎ KÍNH LỌC PHÔNG BẠT ĐỂ NHẸ LÒNG NGAY HÔM NAY
-kicker: GỠ BỎ KÍNH LỌC ẢO
+headline: 3 CÁCH GIẢI ĐỘC PEER PRESSURE NGAY HÔM NAY
+kicker: GỠ BỎ KÍNH LỌC THREADS CITY
 stamp: "ÁP DỤNG NGAY"
 stamp_tone: teal
 ```visual
 scene: ConceptDiagram
 variant: positive
 nodes:
-  - label: "Hủy theo dõi các tài khoản làm bạn thấy tự ti"
-    sub: "Thuật toán sẽ lập tức trả lại bảng tin lành mạnh cho hệ thần kinh của bạn."
+  - label: "Bấm ẩn thẳng tay các trang chỉ toàn khoe mẽ"
+    sub: "Dọn sạch bảng tin độc hại để thuật toán ngừng bơm so sánh ngược vào đầu bạn."
     tone: "mint"
-  - label: "Chỉ so mình hôm nay với chính mình 6 tháng trước"
-    sub: "Đó là thước đo công bằng duy nhất vì cùng xuất phát điểm và hoàn cảnh."
+  - label: "Nhắc mình: 'Mình chỉ đang thấy 1% câu chuyện'"
+    sub: "Bản nháp đầy vết xóa của bạn không thể đem đọ với bài thi đã Photoshop của người lạ."
     tone: "gold"
-  - label: "Nhắc bản thân: 'Mình chỉ đang thấy 1% câu chuyện'"
-    sub: "Ai cũng có trận chiến phía sau hậu trường mà họ không bao giờ đăng lên story."
+  - label: "Chỉ so mình hôm nay với chính mình 6 tháng trước"
+    sub: "Đó là người duy nhất xuất phát cùng hoàn cảnh và điều kiện giống hệt bạn."
     tone: "mint"
 ```
-Bạn không hề thua kém cả thế giới đâu. Bạn chỉ đang lấy bản nháp đầy vết gạch xóa của đời mình đi chấm điểm cạnh bài thi đã qua chỉnh sửa của hàng nghìn người khác. Hôm nay, hãy thử lọc bớt những tài khoản khiến bạn xem xong chỉ thấy tự ti — và quay về so sánh duy nhất với chính bạn của sáu tháng trước.
+Bạn không hề tụt hậu giữa dòng đời đâu — bạn chỉ đang cầm bản nháp còn lem mực của mình đi chấm cạnh chiếc poster đã chỉnh màu của cả thành phố ảo. Muốn nhẹ đầu ngay tối nay? Bấm ẩn bớt mấy tài khoản xem xong chỉ thấy tụt năng lượng, và nhớ đúng một quy tắc: đối thủ duy nhất công bằng để so sánh chính là phiên bản của bạn sáu tháng trước.
 
 ### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
-headline: BẠN ĐÃ TỪNG TẮT MẠNG VÀI NGÀY VÀ THẤY ĐỜI DỄ THỞ HƠN HẲN CHƯA?
+headline: BÀI FLEX NÀO TRÊN THREADS CITY TỪNG LÀM BẠN "CỨNG HỌNG" NHẤT?
 kicker: BÒ HỌC TÂM LÝ · TẬP S15
 ```visual
 scene: HostStage
 ```
-Cuộc sống thật không cần phải lung linh để đáng sống. Bạn từng cảm thấy áp lực đồng trang lứa nặng nhất mỗi khi lướt thấy kiểu nội dung gì? Chia sẻ bên dưới để mọi người cùng thấy mình không đơn độc nhé!
+Kể thật đi: bài flex nào trên Threads hay TikTok từng khiến bạn đứng hình mất năm giây vì quá peer pressure? Bình luận bên dưới cho cả nhà cùng cười nhẹ và giải độc áp lực đồng trang lứa với nhau nha!

@@ -16,17 +16,19 @@ english_terms:
   - University of Chicago
   - JPSP
   - Insufficiently Complimentary
+  - Slide
+  - Outfit
 meta:
-  title: "Tại sao ta rất ngại khen người khác (dù thấy họ giỏi thật) — và hay vội xua tay mỗi khi được khen?"
+  title: "Tại sao người Việt hay ngại khen người khác vì sợ 'thảo mai' — và được khen lại vội xua tay 'có gì đâu'?"
   hud_title: "BHTL-S34 · Ngại Khen & Ngượng Khi Được Khen"
-  cover_title: "THẤY NGƯỜI TA GIỎI · SAO CỨ NGẠI KHÔNG DÁM KHEN?"
+  cover_title: "THẤY BẠN ĐẸP, BÀI XỊN · SAO CỨ NGẠI SỢ BỊ KÊU THẢO MAI?"
   cover_highlight: "LỜI KHEN BỊ CẤT GIẤU!"
   cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S34"
-  cover_sub: "Xuan Zhao & Nicholas Epley (2021, JPSP · Đại học Chicago)"
+  cover_sub: "Xuan Zhao & Nicholas Epley (2021 · 9 Thí nghiệm · JPSP · ĐH Chicago)"
   cover_photo: university_of_chicago
-  cover_photo_caption: "Đại học Chicago — nơi Xuan Zhao & Nicholas Epley làm loạt thí nghiệm về khoảng cách kỳ vọng khi trao lời khen · Wikimedia Commons"
+  cover_photo_caption: "Đại học Chicago — nơi Xuan Zhao & Nicholas Epley thực hiện 9 thí nghiệm về khoảng cách kỳ vọng khi trao lời khen · Wikimedia Commons"
   cover_mood: curious
-  cover_stamp: "NGHIÊN CỨU JPSP"
+  cover_stamp: "9 THÍ NGHIỆM · JPSP"
   subtitle: "Ta tưởng khen thì sến và gượng — nhưng người nhận lại vui suốt cả ngày!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
@@ -34,7 +36,7 @@ meta:
 media:
   university_of_chicago:
     photo: "art/experiments/university_of_chicago.jpg"
-    photoCaption: "Khuôn viên Đại học Chicago — nơi tiến hành nghiên cứu về tâm lý trao và nhận lời khen năm 2021 (Nguồn: Michael Barera / Wikimedia Commons)"
+    photoCaption: "Khuôn viên Đại học Chicago — nơi tiến hành 9 thí nghiệm về tâm lý trao và nhận lời khen năm 2021 (Nguồn: Michael Barera / Wikimedia Commons)"
     credit: "Wikimedia Commons · File:University_of_Chicago_July_2013_21_(Main_Quadrangles).jpg (CC BY-SA 4.0)"
     rights: "CC BY-SA 4.0"
     provenance: "Wikimedia Commons archival photo"
@@ -55,79 +57,70 @@ media:
     cleared: true
 ---
 
-## ch01 | Tâm lý Ngại Khen & Vội Xua Tay Khi Được Khen
+## ch01 | Tâm lý Ngại Khen & Phản xạ "Có gì đâu!"
 
 ### beat b01 | register: casual | shot: closeup | mood: curious | pose: shrug | prop: none | camera: push_in | trans: fade
-headline: THẤY ÁO BẠN ĐẸP, BÀI BẠN HAY · SAO TOÀN NGHĨ TRONG BỤNG RỒI THÔI?
-kicker: CHUYỆN AI CŨNG MẮC · BHTL-S34
+headline: THẤY BẠN ĐẸP, SLIDE XỊN · NHƯNG NGẠI KHEN VÌ SỢ BỊ KÊU "THẢO MAI"?
+kicker: PHẢN XẠ QUỐC DÂN VIỆT NAM · BHTL-S34
 ```visual
 scene: HostStage
 media: coffee_friends
 ```
-Có bao giờ bạn thấy đồng nghiệp làm bài thuyết trình cực mượt, hay cô bạn mặc chiếc áo rất xinh, trong đầu nảy lên ý nghĩ khen thật lòng, nhưng miệng lại ngập ngừng rồi thôi không nói vì sợ sến, sợ bị hiểu lầm là nịnh? Và ngược lại, hễ ai khen mình một câu, phản xạ đầu tiên của bạn lại là cười trừ xua tay: "Ôi có gì đâu, ăn may thôi!" không?
+Nghe thử xem có trúng tim đen không nha: thấy đồng nghiệp làm bài slide quá xịn, hay nhỏ bạn hôm nay lên outfit cực xinh, trong đầu rõ ràng đang trầm trồ khen thật lòng luôn — nhưng miệng lại ngập ngừng rồi thôi vì sợ nói ra bị kêu "thảo mai", "sến súa", hay "nịnh bợ"! Đã thế, lúc người ta khen ngược lại mình một câu, phản xạ quốc dân bật ra trong một giây lại là vội xua tay: "Ôi có gì đâu, ăn may thôi mà!" Ủa sao chúng ta lại ngại nhau kỳ cục vậy?
 
 ### beat b02 | register: research | shot: cutaway | mood: excited | pose: present | prop: clipboard | camera: pan_slow | trans: whip
-headline: THÍ NGHIỆM ĐH CHICAGO (2021): TA ĐOÁN SAI SỨC MẠNH CỦA LỜI KHEN
-kicker: XUAN ZHAO & NICHOLAS EPLEY · JPSP
+headline: 9 THÍ NGHIỆM ĐH CHICAGO (2021): TA ĐOÁN SAI SỨC MẠNH LỜI KHEN!
+kicker: XUAN ZHAO & NICHOLAS EPLEY · JPSP (2021)
+stamp: "9 THÍ NGHIỆM · JPSP"
+stamp_tone: teal
 ```visual
 scene: QuoteCard
 media: university_of_chicago
 author: "Xuan Zhao & Nicholas Epley (2021)"
-journal: "Journal of Personality and Social Psychology · ĐH Chicago"
-quote: "Người khen mải lo mình nói vụng về hay sến — trong khi người nhận chỉ nhớ cảm giác được trân trọng suốt cả ngày."
-highlight: "cảm giác được trân trọng suốt cả ngày"
+journal: "Journal of Personality and Social Psychology · 9 Thí nghiệm (ĐH Chicago)"
+quote: "Người định khen luôn phóng đại nỗi lo bị vụng về, gượng gạo — và đánh giá quá thấp niềm vui ấm áp mà lời khen mang lại cho người nhận!"
+highlight: "đánh giá quá thấp niềm vui ấm áp"
 ```
-Năm hai nghìn hai mươi mốt, hai nhà tâm lý học Xuan Zhao và Nicholas Epley tại Đại học Chicago công bố loạt thí nghiệm trên tạp chí Journal of Personality and Social Psychology. Họ nhờ người tham gia viết hoặc nói trực tiếp một lời khen chân thành cho bạn bè và cả người lạ, rồi yêu cầu hai bên tự chấm điểm xem cuộc trao đổi đó vui hay gượng gạo đến mức nào.
+Năm hai nghìn hai mươi mốt, hai nhà tâm lý học Xuan Zhao và Nicholas Epley tại Đại học Chicago công bố loạt chín thí nghiệm cực kỳ dễ thương trên tạp chí JPSP. Họ nhờ người tham gia nói hoặc viết một lời khen thật lòng cho bạn bè lẫn người lạ, rồi cho hai bên tự chấm xem khoảnh khắc đó vui hay gượng gạo cỡ nào.
 
-### beat b03 | register: research | shot: cutaway | mood: shocked | pose: point_up | prop: magnifying_glass | camera: push_in | trans: bloom
-headline: KHOẢNG CÁCH GIỮA "NGƯỜI KHEN LO SỢ" VÀ "NGƯỜI NHẬN CẢM THẤY"
+### beat b03 | register: research | shot: standard | mood: shocked | pose: point_up | prop: magnifying_glass | camera: push_in | trans: bloom
+headline: KHOẢNG CÁCH GÓC NHÌN GIỮA NGƯỜI KHEN VÀ NGƯỜI NHẬN
 kicker: ZHAO & EPLEY (2021) · SỰ LỆCH PHA TÂM LÝ
 ```visual
-scene: DataStory
-media: cafe_smartphone_coffee
-chartTitle: "LỆCH PHA KỲ VỌNG KHI TRAO LỜI KHEN (JPSP, 2021)"
-sampleBadge: "ZHAO & EPLEY"
-heroStat: "LỆCH PHA"
-heroLabel: "Người định khen luôn phóng đại mức độ ngượng ngùng và đánh giá quá thấp niềm vui của đối phương."
-maxValue: 100
-bars:
-  - label: "Mức độ gượng gạo mà người khen lo sợ"
-    value: 76
-    valueText: "Lo rất nhiều"
-    tone: "red"
-  - label: "Mức độ gượng gạo thực tế của người nhận"
-    value: 24
-    valueText: "Gần như không"
-    tone: "teal"
-  - label: "Niềm vui thật sự của người nhận lời khen"
-    value: 91
-    valueText: "Cao vượt dự đoán"
-    tone: "gold"
-source: "Zhao & Epley (2021), Insufficiently Complimentary?, JPSP"
+scene: ScaleBalance
+mode: seesaw
+heavySide: right
+leftWeight: "NGƯỜI ĐỊNH KHEN LO"
+leftLabel: "Sợ nghe sến & gượng gạo"
+leftSub: "Mải tự chấm điểm câu chữ của mình, sợ bị hiểu lầm là thảo mai"
+rightWeight: "NGƯỜI NHẬN CẢM THẤY"
+rightLabel: "Vui ấm áp suốt cả ngày!"
+rightSub: "Chẳng ai soi văn phong của bạn — họ chỉ nhớ cảm giác được trân trọng!"
+callout: "Khi chuyển sự chú ý từ nỗi lo của bản thân sang sự ấm áp muốn gửi đi, rào cản ngại khen lập tức biến mất!"
 ```
-Kết quả chỉ ra một sự lệch pha đến buồn cười: người định khen quá mải lo về kỹ năng diễn đạt của mình — sợ nói không hay, sợ nghe giả trân. Nhưng người nghe thì chẳng ai chấm điểm văn phong của bạn cả; thứ duy nhất chạm vào họ là sự ấm áp và cảm giác công sức mình bỏ ra cuối cùng cũng có người để ý.
+Kết quả xuyên suốt cả chín thí nghiệm chỉ ra một sự lệch pha đến bật cười: người định khen thì cứ mải soi kỹ năng ăn nói của chính mình — sợ câu văn cụt lủn, sợ nghe giả trân. Còn người nhận thì chẳng ai ngồi chấm điểm ngữ pháp của bạn cả! Thứ duy nhất đọng lại trong họ là sự ấm áp và niềm vui âm ỉ suốt cả ngày vì biết công sức của mình có người nhìn thấy!
 
 ### beat b04 | register: research | shot: standard | mood: thinking | pose: think_chin | prop: brain | camera: pan_slow | trans: wipe
-headline: CÒN TẠI SAO ĐƯỢC KHEN TA LẠI HAY VỘI PHỦ NHẬN?
-kicker: 3 CƠ CHẾ KHIẾN LỜI KHEN BỊ ĐẨY RA
+headline: CÒN TẠI SAO ĐƯỢC KHEN TA LẠI VỘI XUA TAY "CÓ GÌ ĐÂU"?
+kicker: 3 LÝ DO KHIẾN LỜI KHEN BỊ ĐẨY NGƯỢC RA
 ```visual
 scene: ConceptDiagram
 variant: negative
 nodes:
-  - label: "Sợ mang tiếng kiêu ngạo"
-    sub: "Văn hóa đề cao khiêm tốn khiến nhiều người tưởng nhận lời khen là tự mãn."
+  - label: "Sợ mang tiếng chảnh hay tự mãn"
+    sub: "Thói quen khiêm tốn quá mức làm ta tưởng gật đầu nhận lời khen là kiêu ngạo."
     tone: "gold"
-  - label: "Sợ áp lực kỳ vọng lần sau"
-    sub: "Nghĩ thầm 'lỡ họ khen thế rồi lần tới mình làm dở thì sao?'"
+  - label: "Sợ áp lực kỳ vọng cho lần tới"
+    sub: "Nghĩ thầm 'lỡ họ khen thế rồi lần sau mình làm dở thì quê chết!'"
     tone: "coral"
-  - label: "Vô tình làm tụt hứng người khen"
-    sub: "Khi bạn gạt đi, người vừa lấy hết can đảm khen bạn sẽ thấy hơi hụt hẫng."
+  - label: "Vô tình làm tụt hứng người vừa khen"
+    sub: "Bạn xua tay phủ nhận sạch trơn khiến người vừa lấy can đảm khen bạn thấy hơi hụt hẫng."
     tone: "teal"
 ```
-Còn lý do bạn hay vội xua tay mỗi khi được khen cũng rất con người: một phần vì sợ mang tiếng kiêu ngạo, phần khác vì sợ lời khen tạo áp lực cho lần sau. Nhưng ít ai để ý rằng, khi ta vội phủ nhận một lời khen chân thành, ta vô tình làm chính người vừa lấy hết can đảm mở lời cảm thấy hơi hụt hẫng.
+Còn phản xạ vội xua tay "có gì đâu" mỗi khi được khen cũng rất dễ hiểu: ta sợ bị đánh giá là chảnh, lại sợ lời khen tạo áp lực cho lần sau. Nhưng ít ai để ý: khi bạn gạt phắt một lời khen chân thành, bạn vô tình phủ nhận cả mắt thẩm mỹ lẫn tấm lòng của người vừa lấy can đảm mở lời khen bạn đấy!
 
 ### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: curious | pose: think_chin | prop: none | camera: focus_close | trans: fade
-headline: LỜI KHEN ĐẸP NHẤT MÀ BẠN GIỮ TRONG LÒNG...
+headline: LỜI KHEN ĐẸP NHẤT MÀ BẠN GIỮ KÍN TRONG BỤNG...
 kicker: NGHĨ MỘT GIÂY XEM
 ```visual
 scene: TwistMoment
@@ -135,25 +128,25 @@ twistSilence: true
 ```
 
 ### beat b06 | register: research | shot: standard | mood: confident | pose: present | prop: lightbulb | camera: push_in | trans: bloom
-headline: ĐỔI THÓI QUEN XUA TAY THÀNH MỘT CÂU CẢM ƠN ẤM ÁP
-kicker: SỨC MẠNH CỦA SỰ TỬ TẾ NHỎ
+headline: ĐỔI PHẢN XẠ XUA TAY THÀNH CÂU CẢM ƠN CỰC DUYÊN
+kicker: MÓN QUÀ 0 ĐỒNG CỨU CẢ MỘT NGÀY CỦA AI ĐÓ
 stamp: "THỬ NGAY!"
 stamp_tone: teal
 ```visual
 scene: SplitCompare
-leftTitle: "Xua tay: 'Ôi có gì đâu!'"
-leftSub: "Cất kỹ lời khen trong bụng và vội gạt đi thiện ý khiến cả hai cùng hụt hẫng."
+leftTitle: "Xua tay: 'Ôi có gì đâu, ăn may!'"
+leftSub: "Cất kỹ lời khen trong lòng và phủ nhận công sức bản thân khiến cả hai cùng hụt hẫng."
 leftBad: true
-rightBadge: "CÁCH ĐÁP ẤM ÁP"
-rightTitle: "'Cảm ơn bạn, nghe vui ghê!'"
-rightSub: "Khen cụ thể chi tiết nhỏ để tự nhiên — và nhận lời khen bằng nụ cười trân trọng."
+rightBadge: "CÁCH ĐÁP CỰC DUYÊN"
+rightTitle: "'Cảm ơn bạn nhiều, nghe vui ghê!'"
+rightSub: "Khen cụ thể chi tiết nhỏ để siêu tự nhiên — và nhận lời khen bằng nụ cười trân trọng!"
 ```
-Lời khen đẹp nhất mà bạn cất kỹ trong bụng sẽ chẳng giúp ích cho ai cả. Trong khi đó, một câu khen cụ thể chẳng tốn một xu lại có thể thắp sáng cả một ngày đầy mệt mỏi của người đối diện. Còn khi được khen, hãy thử bỏ thói quen xua tay đi — chỉ cần mỉm cười bảo: "Cảm ơn bạn nhiều nhé, nghe câu này mình vui thật sự."
+Lời khen đẹp nhất mà bạn cất kỹ trong bụng thì chẳng làm ai vui lên được cả. Còn một câu khen cụ thể — kiểu "hôm nay màu áo này hợp với bà ghê" hay "slide phần ba bạn làm dễ hiểu cực" — không hề sến, chẳng tốn một đồng mà có thể thắp sáng cả một ngày mệt mỏi của người ta. Và khi được khen, bỏ câu "có gì đâu" đi nha — chỉ cần cười tươi đáp: "Cảm ơn bạn nhiều, nghe câu này mình vui thật sự!"
 
 ### beat b07 | register: casual | shot: closeup | mood: excited | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
-headline: HÔM NAY BẠN CÓ MUỐN GỬI MỘT LỜI KHEN THẬT LÒNG CHO AI ĐÓ KHÔNG?
+headline: HÔM NAY BẠN CÓ MUỐN KHEN THẬT LÒNG MỘT NGƯỜI BẠN NÀO KHÔNG?
 kicker: BÒ HỌC TÂM LÝ · TẬP S34
 ```visual
 scene: HostStage
 ```
-Ngay sau khi xem xong video này, thử nghĩ tới một người bạn thật sự thấy quý hoặc phục, rồi nhắn cho họ một câu khen ngắn gọn xem. Đảm bảo phản ứng của họ sẽ làm chính bạn cũng mỉm cười theo đấy!
+Thử thách nhỏ ngay sau video này nè: nhắn khen một người bạn mà bạn thật sự thấy giỏi hoặc dễ thương, rồi quay lại bình luận xem họ có bất ngờ bật cười không nha!

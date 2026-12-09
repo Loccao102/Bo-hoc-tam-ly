@@ -13,35 +13,38 @@ fps: 30
 english_terms:
   - Telephobia
   - Gen Z
-  - Asynchronous Communication
+  - Shipper
+  - Amit Kumar
+  - Nicholas Epley
+  - Asynchronous
   - Synchronous
-  - Fight-or-Flight
+  - JEP
 meta:
-  title: "Hội chứng \"sợ nghe điện thoại\" của người trẻ: Tại sao chuông reo là tim đập chân run, chỉ muốn nhắn tin?"
+  title: "Hội chứng \"sợ nghe điện thoại\" của Gen Z: Tại sao chuông reo là đứng hình, chỉ muốn nhắn tin?"
   hud_title: "BHTL-S27 · Sợ Nghe Điện Thoại"
-  cover_title: "CHUÔNG REO LÀ TIM ĐẬP CHÂN RUN?"
+  cover_title: "CHUÔNG REO LÀ ĐỨNG HÌNH · CHỜ TẮT MỚI NHẮN 'CÓ GÌ KHÔNG'?"
   cover_highlight: "HỘI CHỨNG SỢ NGHE MÁY!"
   cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S27"
-  cover_sub: "Telephobia & Giao tiếp bất đồng bộ (Asynchronous Communication)"
+  cover_sub: "Amit Kumar & Nicholas Epley (2021, JEP: General · It's Surprisingly Nice to Hear You)"
   cover_photo: rotary_telephone
-  cover_photo_caption: "Từ điện thoại bàn đến smartphone: âm thanh chuông reo bất ngờ đang kích hoạt phản xạ căng thẳng ở thế hệ lớn lên cùng tin nhắn · Wikimedia Commons"
+  cover_photo_caption: "Với thế hệ lớn lên cùng khung chat, tiếng chuông bất ngờ giống như một bài kiểm tra miệng không báo trước · Wikimedia Commons"
   cover_mood: shocked
-  cover_stamp: "TELEPHOBIA"
-  subtitle: "Không phải vô lễ — mà vì cuộc gọi tước mất nút 'xóa viết lại'!"
+  cover_stamp: "KUMAR & EPLEY 2021"
+  subtitle: "Không phải vô lễ — mà vì cuộc gọi tước mất nút 'xóa đi viết lại'!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   episode_label: "BHTL-S27"
 media:
   rotary_telephone:
     photo: "art/experiments/rotary_telephone.jpg"
-    photoCaption: "Chiếc điện thoại cổ điển — biểu tượng của kỷ nguyên giao tiếp đồng bộ buộc phải trả lời ngay lập tức (Nguồn: Maksym Kozlenko / Wikimedia Commons)"
+    photoCaption: "Chiếc điện thoại bàn cổ điển — biểu tượng của kỷ nguyên giao tiếp đồng bộ buộc phải trả lời ngay lập tức (Nguồn: Maksym Kozlenko / Wikimedia Commons)"
     credit: "Wikimedia Commons · File:Rotary_dial_telephone.jpg (CC BY-SA 4.0)"
     rights: "CC BY-SA 4.0"
     provenance: "Wikimedia Commons archival photo"
     cleared: true
   smartphone_subway:
     photo: "art/experiments/smartphone_subway.jpg"
-    photoCaption: "Thế hệ trẻ lớn lên trong môi trường nhắn tin bất đồng bộ, nơi mọi câu trả lời đều có thời gian cân nhắc (Nguồn: Wikimedia Commons)"
+    photoCaption: "Thế hệ trẻ lớn lên trong môi trường nhắn tin bất đồng bộ, nơi mọi câu trả lời đều có thời gian chỉnh sửa (Nguồn: Wikimedia Commons)"
     credit: "Wikimedia Commons (CC BY)"
     rights: "CC BY"
     provenance: "Wikimedia Commons archival photo"
@@ -58,77 +61,67 @@ media:
 ## ch01 | Hội chứng Sợ Nghe Điện Thoại (Telephobia)
 
 ### beat b01 | register: casual | shot: closeup | mood: shocked | pose: shrug | prop: none | camera: shake | trans: fade
-headline: CHUÔNG ĐIỆN THOẠI REO · NHÌN MÀN HÌNH CHỜ TẮT RỒI NHẮN "CÓ GÌ KHÔNG?"
-kicker: CẢNH QUEN CỦA GEN Z · BHTL-S27
+headline: CHUÔNG REO LÀ ĐỨNG HÌNH · CHỜ TẮT RỒI NHẮN "CÓ GÌ KHÔNG?"
+kicker: BỆNH LẠ CỦA GEN Z · BHTL-S27
 ```visual
 scene: HostStage
 media: rotary_telephone
 ```
-Khỏi chối nhé: đã bao lần điện thoại bất ngờ đổ chuông, bạn cầm máy lên nhìn chằm chằm vào tên người gọi, tim đập thình thịch chờ cho chuông tắt hẳn, rồi đúng năm giây sau mới nhắn một câu tỉnh bơ: "Ơi, nãy mình bận, có chuyện gì thế?" Người lớn hay trách giới trẻ vô lễ hoặc nhát gan, nhưng tâm lý học giao tiếp lại chỉ ra một lý do sâu sắc hơn nhiều.
+Khỏi chối nha: trừ cuộc gọi của anh shipper báo xuống lấy trà sữa, còn lại hễ số lạ hay đồng nghiệp bất ngờ gọi tới là bạn cầm máy nhìn chằm chằm màn hình, tim đập thình thịch chờ chuông tắt hẳn — rồi đúng năm giây sau nhắn một câu tỉnh queo: "Ơi nãy mình bận xíu, có chuyện gì nhắn nha!" Người lớn hay kêu Gen Z nhát gan với vô lễ, nhưng tâm lý học lại bênh bạn chằm chặp đấy!
 
 ### beat b02 | register: research | shot: standard | mood: thinking | pose: present | prop: none | camera: pan_slow | trans: whip
-headline: NHẮN TIN (BẤT ĐỒNG BỘ) VS GỌI ĐIỆN (ĐỒNG BỘ TỨC THÌ)
+headline: NHẮN TIN (BẤT ĐỒNG BỘ) VS GỌI ĐIỆN (KIỂM TRA MIỆNG BẤT NGỜ)
+kicker: VÌ SAO NHẮN 10 DÒNG VẪN DỄ HƠN NGHE 30 GIÂY?
 ```visual
 scene: SplitCompare
 leftTitle: "Cuộc gọi đột ngột như kiểm tra miệng"
-leftSub: "Không biết trước chủ đề, không thấy biểu cảm, không có nút xóa nếu lỡ lời."
+leftSub: "Không biết trước chủ đề, không thấy mặt, không có nút xóa nếu lỡ vấp lời!"
 leftBad: true
-rightBadge: "NHẮN TIN CHỦ ĐỘNG"
-rightTitle: "Quyền kiểm soát nhịp trả lời"
-rightSub: "Được đọc kỹ, suy nghĩ, chỉnh sửa câu chữ cho lịch sự và đỡ gây hiểu nhầm."
+rightBadge: "NHẮN TIN BẤT ĐỒNG BỘ"
+rightTitle: "Toàn quyền kiểm soát câu chữ"
+rightSub: "Được đọc kỹ, suy nghĩ, chọn icon dịu dàng và chỉnh sửa cho lịch sự nhất."
 ```
-Trong tâm lý học truyền thông, nhắn tin là giao tiếp bất đồng bộ — bạn có vài chục giây để đọc kỹ, cân nhắc câu chữ, xóa đi viết lại cho khéo léo nhất. Ngược lại, một cuộc gọi bất ngờ là giao tiếp đồng bộ áp lực cao: nó kéo bạn ra khỏi việc đang làm, không cho biết trước chủ đề, không cho nhìn nét mặt đối phương, và ép bạn phải phản xạ ngay trong một giây mà chẳng có nút hoàn tác.
+Trong tâm lý học giao tiếp, nhắn tin là giao tiếp bất đồng bộ — bạn có vài chục giây để suy nghĩ, xóa đi viết lại và thả thêm cái mặt cười cho đỡ gắt. Ngược lại, một cuộc gọi không báo trước là giao tiếp đồng bộ áp lực cao: nó kéo tụt bạn khỏi việc đang làm, chẳng cho biết trước chủ đề, chẳng cho thấy nét mặt đối phương, và ép bạn trả lời ngay trong một giây không có nút hoàn tác!
 
 ### beat b03 | register: research | shot: standard | mood: worried | pose: point_up | prop: brain | camera: push_in | trans: bloom
-headline: 3 LÝ DO KHIẾN TIẾNG CHUÔNG REO KÍCH HOẠT CĂNG THẲNG
+headline: 3 LÝ DO TIẾNG CHUÔNG REO BIẾN THÀNH CÒI BÁO ĐỘNG ĐỎ
 kicker: CƠ CHẾ TELEPHOBIA THỜI SMARTPHONE
 ```visual
 scene: ComicStrip
 panels:
   - tag: "LÝ DO 01"
     icon: fire
-    title: "Chuông reo = Báo tin xấu"
-    caption: "Khi chuyện thường đã nhắn tin hết, cuộc gọi bất ngờ bị não mặc định là có biến lớn hoặc bị trách mắng."
+    title: "Gọi thẳng = Chắc chắn có biến!"
+    caption: "Chuyện thường đã nhắn tin hết rồi -> Hễ ai bấm gọi là não mặc định sếp mắng hoặc việc gấp."
     tone: "red"
   - tag: "LÝ DO 02"
     icon: eye
-    title: "Thiếu tín hiệu hình ảnh"
-    caption: "Chỉ nghe giọng nói mà không thấy ánh mắt khiến não dễ suy diễn là người kia đang khó chịu."
+    title: "Mất sạch tín hiệu ánh mắt"
+    caption: "Chỉ nghe giọng mà không thấy biểu cảm khiến não dễ tự suy diễn người kia đang khó chịu."
     tone: "gold"
   - tag: "LÝ DO 03"
     icon: brain
-    title: "Sợ bị đánh giá khi ấp úng"
-    caption: "Khoảng im lặng hai giây trong điện thoại tạo cảm giác ngượng ngùng nặng nề gấp đôi ngoài đời."
+    title: "Ám ảnh khoảng im lặng 2 giây"
+    caption: "Chựng lại 2 giây trong điện thoại tạo cảm giác ngượng ngùng nặng gấp đôi ngoài đời!"
     tone: "teal"
-source: "Tâm lý học Giao tiếp số & Hiện tượng Telephobia hiện đại"
+source: "Tâm lý học Giao tiếp số & Hiện tượng Telephobia"
 ```
-Chưa hết, vì mọi chuyện bình thường bây giờ ai cũng nhắn tin cho tiện, nên bộ não thế hệ mới vô tình học một phản xạ điều kiện cực gắt: hễ ai đó bấm gọi thẳng, chắc chắn có chuyện khẩn cấp, sai sót công việc, hoặc tin dữ. Tiếng chuông điện thoại từ chỗ là lời chào thân thiện bỗng biến thành tiếng còi báo động nhỏ trong đầu bạn.
+Chưa kể, vì mọi chuyện bình thường giờ ai cũng nhắn tin cho tiện, nên não người trẻ học luôn một phản xạ điều kiện cực gắt: hễ ai đó gọi thẳng không nhắn trước, chín mươi phần trăm là có biến, trễ hẹn, hoặc sắp bị "sấy"! Từ chỗ là lời chào thân thiện, tiếng chuông điện thoại biến thẳng thành tiếng còi báo động nhỏ trong đầu bạn.
 
-### beat b04 | register: research | shot: cutaway | mood: skeptical | pose: present | prop: clipboard | camera: pan_slow | trans: wipe
-headline: HỆ QUẢ NGƯỢC: CÀNG NÉ NGHE MÁY, NỖI SỢ CÀNG PHÌNH TO
-kicker: VÒNG LẶP NÉ TRÁNH CẢM XÚC
-stamp: "VÒNG LẶP NÉ TRÁNH"
-stamp_tone: red
+### beat b04 | register: research | shot: cutaway | mood: excited | pose: present | prop: clipboard | camera: pan_slow | trans: wipe
+headline: CÚ BẺ LÁI TỪ THÍ NGHIỆM CỦA KUMAR & EPLEY (2021, JEP: GENERAL)
+kicker: "IT'S SURPRISINGLY NICE TO HEAR YOU" · ĐH TEXAS & CHICAGO
+stamp: "JEP 2021"
+stamp_tone: teal
 ```visual
-scene: DataStory
+scene: QuoteCard
 media: smartphone_subway
-chartTitle: "MỨC CĂNG THẲNG KHI NHẬN CUỘC GỌI BẤT NGỜ"
-sampleBadge: "TELEPHOBIA"
-heroStat: "2X"
-heroLabel: "Mỗi lần bỏ qua cuộc gọi để trốn cơn hồi hộp, não lại tin chắc rằng tiếng chuông thật sự nguy hiểm!"
-maxValue: 100
-bars:
-  - label: "Căng thẳng lúc chuông reo (khi hay né tránh)"
-    value: 86
-    valueText: "Rất cao"
-    tone: "red"
-  - label: "Căng thẳng khi nhắn hẹn trước 1 câu rồi gọi"
-    value: 28
-    valueText: "Giảm mạnh"
-    tone: "teal"
-source: "Tâm lý học Giao tiếp số & Cơ chế củng cố né tránh (Avoidance Loop)"
+author: "Amit Kumar & Nicholas Epley (2021)"
+journal: "Journal of Experimental Psychology: General · Nhiều thí nghiệm (N=103 bạn cũ & nhóm lab)"
+quote: "Người ta chọn nhắn tin vì đoán gọi điện sẽ rất gượng gạo — nhưng thực tế, nghe giọng nói tạo kết nối mạnh hơn hẳn mà độ gượng gạo KHÔNG HỀ TĂNG!"
+highlight: "độ gượng gạo KHÔNG HỀ TĂNG!"
 ```
-Nghịch lý là càng để chuông reo hết rồi mới nhắn tin lại, não bộ càng củng cố niềm tin rằng "nhấc máy là chuyện đáng sợ lắm", khiến lần đổ chuông tiếp theo tim bạn lại càng đập nhanh hơn.
+Nhưng bất ngờ nằm ở loạt thí nghiệm năm hai nghìn hai mươi mốt của Amit Kumar và Nicholas Epley trên tạp chí Journal of Experimental Psychology: General, trong đó có nghiên cứu thực địa trên một trăm linh ba người kết nối lại với bạn cũ cùng các nhóm thí nghiệm phòng lab. Khi được hỏi trước, ai cũng đoán gọi điện sẽ gượng gạo và khó xử hơn nhắn tin rất nhiều nên đồng loạt chọn nhắn tin. Nhưng đến lúc nhấc máy nói chuyện thật, kết quả đảo ngược hoàn toàn: nghe giọng nói thật mang lại cảm giác gắn kết ấm áp hơn hẳn nhắn tin, trong khi độ gượng gạo thực tế chẳng hề tăng lên chút nào!
 
 ### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: curious | pose: think_chin | prop: none | camera: focus_close | trans: fade
 headline: BẠN KHÔNG SỢ NÓI CHUYỆN VỚI CON NGƯỜI...
@@ -139,30 +132,30 @@ twistSilence: true
 ```
 
 ### beat b06 | register: research | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in | trans: bloom
-headline: 3 MẸO NHỎ GIÚP HÓA GIẢI CƠN HỒI HỘP KHI NGHE MÁY
-kicker: GIẢI MÃ NỖI SỢ BỊ ĐÁNH ÚP
+headline: 3 MẸO "CỨU NGUY" CHO HỘI SỢ TIẾNG CHUÔNG ĐIỆN THOẠI
+kicker: HÓA GIẢI CẢM GIÁC BỊ ĐÁNH ÚP
 stamp: "ÁP DỤNG NGAY"
 stamp_tone: teal
 ```visual
 scene: ConceptDiagram
 variant: positive
 nodes:
-  - label: "Nhắn trước 1 câu báo chủ đề trước khi gọi"
-    sub: "'Tớ gọi trao đổi chuyện X khoảng 3 phút nhé?' giúp xóa 80% cảm giác bị đánh úp."
+  - label: "Trước khi gọi ai: nhắn trước 1 dòng báo chủ đề"
+    sub: "'Tớ gọi trao đổi vụ X tầm 3 phút nha?' — phép lịch sự nhỏ xíu xóa sạch cảm giác bị đánh úp!"
     tone: "mint"
-  - label: "Hít sâu 2 giây rồi hẵng bấm nghe"
-    sub: "Không cần giật mình bấm nút xanh ngay giây chuông đầu tiên."
+  - label: "Khi máy reo: hít sâu 2 giây rồi hẵng bấm nghe"
+    sub: "Không cần giật mình bấm nút xanh ngay tiếng chuông đầu tiên."
     tone: "gold"
-  - label: "Giữ quyền nói 'Để mình kiểm tra rồi nhắn lại'"
-    sub: "Bạn không bao giờ bị ép phải có câu trả lời hoàn hảo trong vòng 1 giây."
+  - label: "Giữ quyền nói 'Để mình xem lại rồi nhắn bạn sau'"
+    sub: "Bạn không bao giờ bị ép phải trả lời hoàn hảo trong vòng 1 giây!"
     tone: "mint"
 ```
-Bạn không hề sợ giao tiếp với con người — bạn chỉ khó chịu vì cảm giác bị đánh úp khi chưa kịp chuẩn bị tinh thần thôi. Và cách hóa giải cực kỳ tinh tế: trước khi gọi ai, hãy nhắn trước một dòng ngắn báo chủ đề; còn khi máy mình reo, đừng vội giật mình nghe ngay trong giây đầu tiên — hít sâu hai nhịp, nhớ rằng bạn luôn có quyền bảo "để mình kiểm tra lại rồi trả lời sau".
+Hóa ra bạn không hề sợ con người — bạn chỉ dị ứng với cảm giác bị đánh úp khi chưa kịp lên dây cót thôi. Nên mẹo giao tiếp cực tinh tế thời nay là: trước khi gọi ai, cứ nhắn một dòng ngắn báo chủ đề; còn khi máy mình đổ chuông, hít sâu hai nhịp và nhớ rằng bạn luôn có quyền bảo "để mình kiểm tra lại rồi nhắn sau nha"!
 
 ### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
-headline: BẠN THUỘC TEAM "ALO CHO NHANH" HAY TEAM "NHẮN TIN ĐỪNG GỌI"?
+headline: BẠN THUỘC TEAM "ALO CHO LẸ" HAY TEAM "NHẮN TIN ĐI ĐỪNG GỌI"?
 kicker: BÒ HỌC TÂM LÝ · TẬP S27
 ```visual
 scene: HostStage
 ```
-Một câu nhắn báo trước tuy nhỏ nhưng là phép lịch sự cực kỳ đáng quý trong thời đại này. Còn bạn thì sao: bạn thuộc team alo nói cho lẹ, hay team thà gõ tin nhắn dài cả trang giấy chứ nhất quyết không nghe máy? Bình luận bên dưới nhé!
+Điểm danh nhẹ bên dưới xem ai thuộc team "nhắn hai chục dòng vẫn khỏe chứ gọi ba mươi giây là đứng tim" nào — nhớ gửi tập này cho đứa bạn hay gọi thẳng không thèm nhắn trước nha!

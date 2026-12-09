@@ -39,9 +39,13 @@ Replaces legacy v1/v2 workflows with one **zero-hardcode Paper Zine Media Factor
      13. `TwistMoment` (Dark chalkboard suspense freeze `twist_silence: true | min_dur: 1.85`: **STRICT pure voice-free silence >= 1.6s** — NEVER narrate over lights-off! Paired with warm cinematic emotional build-up swell: sub-drop → double heartbeat + reverse felt-piano swell → golden reveal chime right before lights turn back on & narration resumes!)
    - Everything lives in `content/episodes/<channel>/<slug>.md` (YAML frontmatter + `media:` dictionary + `### beat` blocks + ` ```visual ` YAML).
 
-4. **Two-Register Storytelling Tone (GenZ Street-Smart Insight → Serious Documentary Depth)**:
-   - **Casual hooks / transitions (`register: casual`)**: Blend natural, relatable **GenZ / street-smart wit & light roasting** ("câu chợ búa duyên dáng, câu khịa trúng tim đen, nắm insight đời thường của khán giả") to hook attention immediately.
-   - **Evidence & reflection (`register: research`)**: Pivot seamlessly into a **calm, gentle, serious, well-cited professor tone** when unpacking real studies, human psychology, and ethical takeaways — never trivializing serious topics and never writing dry Wikipedia summaries.
+4. **Two-Register Storytelling Tone — "Tâm Lý Học -> Cuộc Sống" (Gen Z Việt Nam Sắc Bén & Vui Vẻ + 100% Chính Xác Thí Nghiệm)**:
+   - **Độ chính xác khoa học = 100% BẤT KHẢ XÂM PHẠM**: Mọi thí nghiệm, tên tác giả, năm, tạp chí, quy mô mẫu `N`, thiết kế thực nghiệm và con số trên biểu đồ (`DataStory` / `KineticStatHero`) đều **BẮT BUỘC** trích từ nghiên cứu gốc đã kiểm chứng — **TUYỆT ĐỐI KHÔNG** tự chế/ước lượng con số phần trăm minh họa trông như số liệu thí nghiệm! (Khi nghiên cứu gốc báo kết quả định tính hoặc so sánh hướng, dùng `ScaleBalance`, `SplitCompare`, `QuoteCard`, `ComicStrip`, `ConceptDiagram`, `CycleLoop` thay vì gán số % giả định.)
+   - **Casual hooks, ví dụ & CTA (`register: casual`) — ĐỜI THƯỜNG VIỆT NAM, SẮC, MẶN, VUI VẺ**:
+     - Gắn chặt vào thực trạng sống & văn hóa mạng Gen Z Việt Nam thật (ví dụ: *Threads City*, *peer pressure*, *flex*, *overthinking*, *check story*, *trà đá / bún đậu*, *hết pin xã hội*, *mập mờ / ghosting*, *cam thường vs filter*, *WFH mặc sơ mi quần đùi*, *săn trend xếp hàng*, *chiến thần phòng tắm*, *chiến thần bàn phím*, *brain fog*...).
+     - Nhịp thoại sắc bén, hài hước duyên dáng, "khịa" nhẹ đúng tim đen để người xem bật cười thấy "ủa sao nói trúng mình y chang vậy" — tuyệt đối không nhạt kiểu giáo trình, cũng không gồng slang quá lố.
+     - Mọi từ tiếng Anh Gen Z trong lời đọc (`peer pressure`, `Threads`, `flex`, `overthinking`, `story`, `vibe`, `ghosting`, `filter`, `brain fog`, `FOMO`, `JOMO`...) phải khai báo sạch trong `english_terms:` (TUYỆT ĐỐI không bỏ từ ngắn đụng tiếng Việt như `ai`/`in`/`on`/`me`/`no` vào `english_terms:` nếu văn bản có chữ tiếng Việt trùng).
+   - **Evidence & reflection (`register: research`)**: Chuyển mượt sang giọng **giáo sư trẻ thông minh, ấm áp, sắc sảo và dẫn chứng chính xác 100%** khi giải mã thí nghiệm & tâm lý sâu — để mỗi tập vừa giải trí, vừa đọng kiến thức dùng được ngay ngoài đời.
    - Target pacing: **1m30s–2m20s** for standalone Shorts; **6–12m** for Long-form with crisp 10–18s visual beats.
 
 5. **Locked Export Deliverables & Descriptive Naming Convention (by Episode Title)**:

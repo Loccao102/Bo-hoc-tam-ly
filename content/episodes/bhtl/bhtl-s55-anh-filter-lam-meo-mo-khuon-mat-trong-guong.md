@@ -12,23 +12,26 @@ target_lufs: -14.5
 fps: 30
 english_terms:
   - Filter
+  - TikTok
+  - App
   - Jasmine Fardouly
   - Body Image
   - Snapchat Dysmorphia
   - Rajanala
   - JAMA
   - Selfie
+  - Beauty Mode
 meta:
-  title: "Tại sao ảnh có filter làm méo mó cách bạn nhìn chính khuôn mặt mình trong gương?"
+  title: "Ám ảnh cam thường & ảnh Filter: Tại sao càng quen mặt trên app, nhìn gương bạn càng thấy tự ti?"
   hud_title: "BHTL-S55 · Ảo Giác Ảnh Filter"
-  cover_title: "DÙNG FILTER MỖI NGÀY · SAO NHÌN GƯƠNG LẠI THẤY MÌNH XẤU?"
-  cover_highlight: "MÉO MÓ HÌNH ẢNH BẢN THÂN!"
+  cover_title: "LỠ BẬT CAM THƯỜNG TẮT VỘI TRONG 0,5 GIÂY · SAO NHÌN MÌNH LẠ HOẮC?"
+  cover_highlight: "ẢO GIÁC ẢNH FILTER!"
   cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S55"
-  cover_sub: "Fardouly et al. (2015, Body Image) · Rajanala et al. (2018, JAMA)"
+  cover_sub: "Fardouly et al. (2015, N=112 · Body Image) · Rajanala et al. (2018, JAMA · 55%)"
   cover_photo: livestream_creator
   cover_photo_caption: "Khuôn mặt đã qua lớp lọc làm mịn da và bóp cằm đang âm thầm thay thế tiêu chuẩn khuôn mặt thật trong bộ não · Wikimedia Commons"
   cover_mood: worried
-  cover_stamp: "JAMA · BODY IMAGE"
+  cover_stamp: "JAMA · 55% BÁC SĨ"
   subtitle: "Không phải mặt mộc bạn xấu đi — mà bộ não đã bị cài lại thước đo phi thực tế!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
@@ -57,29 +60,38 @@ media:
     cleared: true
 ---
 
-## ch01 | Ảnh Filter và sự méo mó khi nhìn chính mình trong gương
+## ch01 | Ảnh Filter, Cam thường và sự méo mó khi soi gương
 
 ### beat b01 | register: casual | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: push_in | trans: fade
-headline: MỞ CAMERA THƯỜNG LÊN GIẬT MÌNH · VỘI TẮT NGAY ĐỂ BẬT APP CÓ FILTER?
-kicker: CẢM GIÁC CHẠNH LÒNG THỜI SỐ · BHTL-S55
+headline: LỠ BẤM NHẦM CAM THƯỜNG · GIẬT MÌNH TẮT VỘI TRONG NỬA GIÂY?
+kicker: CÚ SỐC RẤT THẬT THỜI APP LỌC · BHTL-S55
 ```visual
 scene: HostStage
 media: livestream_creator
 ```
-Có bao giờ bạn vô tình bấm nhầm sang camera thường, thấy gương mặt mộc của mình hiện lên rồi bỗng chạnh lòng tắt vội đi, chuyển ngay sang ứng dụng có lớp lọc làm mịn da, nâng sống mũi và làm to mắt không? Rõ ràng gương mặt thật của bạn năm nay chẳng hề xấu đi so với ngày xưa — thứ duy nhất vừa bị bẻ cong chính là bộ thước đo thẩm mỹ trong bộ não bạn.
+Ai từng trải qua cú sốc tâm lý này rồi giơ tay nha: đang định chụp tấm ảnh gửi bạn, lỡ tay bấm nhầm sang cam thường — mặt mộc hiện lên một phát là giật nảy mình tắt vội trong nửa giây như vừa gặp ma, rồi chạy ngay qua app chỉnh ảnh hay TikTok filter cà da, nâng mũi, bóp cằm! Ủa rõ ràng mặt thật của bạn năm nay có xấu đi đâu, chỉ là bộ thước đo trong não bạn vừa bị phần mềm bẻ cong rồi!
 
 ### beat b02 | register: research | shot: cutaway | mood: thinking | pose: present | prop: clipboard | camera: pan_slow | trans: whip
-headline: FARDOULY (2015) & HIỆN TƯỢNG "SNAPCHAT DYSMORPHIA" (JAMA, 2018)
-kicker: BODY IMAGE (2015) · JAMA FACIAL PLASTIC SURGERY (2018)
+headline: FARDOULY (2015, BODY IMAGE) & "SNAPCHAT DYSMORPHIA" (JAMA, 2018)
+kicker: CHỈ 10 PHÚT LƯỚT MẠNG & CON SỐ 55% GÂY GIẬT MÌNH
+stamp: "JAMA · 55%"
+stamp_tone: red
 ```visual
-scene: QuoteCard
-media: social_media_screen
-author: "Fardouly & Vartanian (2015) · Rajanala et al. (2018)"
-journal: "Body Image & JAMA Facial Plastic Surgery"
-quote: "Ngày càng nhiều người trẻ không còn muốn đẹp giống minh tinh — mà mang thẳng ảnh đã cà filter tới phòng khám xin sửa mặt cho giống ảnh ảo!"
-highlight: "sửa mặt cho giống ảnh ảo!"
+scene: KineticStatHero
+badge: "RAJANALA ET AL. (2018 · JAMA) & FARDOULY (2015 · N=112)"
+statNumber: 55
+statSuffix: "%"
+statUnit: "BÁC SĨ THẨM MỸ GẶP CA XIN SỬA GIỐNG ẢNH SELFIE"
+ringPct: 55
+tone: red
+subLabel: "Thí nghiệm của Fardouly (2015, N=112): chỉ 10 phút lướt Facebook đã làm tăng bất mãn về mặt, da, tóc ở nhóm hay so sánh!"
+bullets:
+  - "Fardouly et al. (2015, Body Image): Study thực nghiệm N=112 & khảo sát N=227."
+  - "Rajanala et al. (2018, JAMA Facial Plastic Surgery) gọi tên 'Snapchat Dysmorphia'."
+  - "55% bác sĩ thẩm mỹ ghi nhận bệnh nhân xin chỉnh mặt để đẹp hơn trong ảnh selfie/filter!"
+source: "Fardouly et al. (2015, Body Image); Rajanala et al. (2018, JAMA)"
 ```
-Nghiên cứu của tiến sĩ Jasmine Fardouly năm hai nghìn mười lăm trên tạp chí Body Image chứng minh: việc thường xuyên xem và so sánh ngoại hình trên mạng xã hội làm tăng vọt cảm giác bất mãn với cơ thể và gương mặt thật. Đến năm hai nghìn mười tám, nhóm bác sĩ của Susruthi Rajanala công bố trên tạp chí y khoa JAMA khái niệm gây chấn động gọi là "Snapchat Dysmorphia": ngày càng nhiều người không còn muốn đẹp giống người nổi tiếng nữa, mà muốn phẫu thuật để trông giống chính phiên bản đã bóp mặt, cà da của mình qua lớp filter.
+Thí nghiệm năm hai nghìn mười lăm của tiến sĩ Jasmine Fardouly trên tạp chí Body Image với một trăm mười hai phụ nữ cho thấy: chỉ cần mười phút lướt Facebook thôi cũng làm tâm trạng đi xuống và tăng rõ rệt sự không hài lòng về da, tóc, khuôn mặt ở những ai hay so sánh ngoại hình. Tới năm hai nghìn mười tám, nhóm bác sĩ Susruthi Rajanala đăng bài cảnh báo trên tạp chí y khoa JAMA Facial Plastic Surgery, đặt tên hiện tượng "Snapchat Dysmorphia" và trích dẫn khảo sát gây sốc: năm mươi lăm phần trăm bác sĩ phẫu thuật thẩm mỹ cho biết họ gặp bệnh nhân xin chỉnh sửa để trông đẹp hơn trong ảnh selfie và giống chính khuôn mặt đã cà filter của mình!
 
 ### beat b03 | register: research | shot: standard | mood: shocked | pose: point_up | prop: brain | camera: push_in | trans: bloom
 headline: BỘ NÃO BỊ "CÀI LẠI CHUẨN BÌNH THƯỜNG" NHƯ THẾ NÀO?
@@ -89,38 +101,39 @@ scene: ComicStrip
 panels:
   - tag: "BƯỚC 01"
     icon: eye
-    title: "Nhìn hàng trăm mặt không lỗ chân lông"
-    caption: "Mỗi ngày bạn lướt qua hàng trăm video bật sẵn chế độ làm đẹp tự động mà chẳng hay biết."
+    title: "Lướt trăm gương mặt không lỗ chân lông"
+    caption: "Mỗi ngày bạn xem hàng trăm clip bật sẵn chế độ làm đẹp tự động mà chẳng hay biết."
     tone: "gold"
   - tag: "BƯỚC 02"
     icon: brain
-    title: "Não tưởng đó là làn da 'bình thường'"
-    caption: "Cơ chế thích nghi thị giác âm thầm dịch chuyển tiêu chuẩn trung bình sang mức phi thực tế."
+    title: "Não mặc định đó là 'làn da bình thường'"
+    caption: "Thích nghi thị giác âm thầm đẩy tiêu chuẩn trung bình lên mức búp bê sáp phi thực tế!"
     tone: "red"
   - tag: "BƯỚC 03"
     icon: flag
-    title: "Quay lại nhìn gương thật -> Thấy lệch hẳn"
-    caption: "Quầng thâm nhẹ, nếp nhăn cười hay gò má thật bỗng bị não gắn nhãn là 'khuyết điểm cần giấu'."
+    title: "Quay lại soi gương -> Thấy toàn 'khuyết điểm'"
+    caption: "Quầng thâm nhẹ hay nếp nhăn cười cực duyên bỗng bị não gắn nhãn là lỗi cần che giấu."
     tone: "teal"
 source: "Fardouly et al. (2015); Rajanala et al. (2018)"
 ```
-Nguyên nhân sâu xa nằm ở cơ chế thích nghi thị giác của não bộ: thứ gì bạn nhìn thấy lặp đi lặp lại mỗi ngày, não sẽ tự mặc định đó là "mức bình thường". Khi mỗi ngày bạn nhìn chính mình và người khác qua lớp lọc làm phẳng lì làn da, làm sáng bừng đôi mắt, bộ não bắt đầu tin rằng con người bình thường phải trông mịn màng như búp bê sáp — đến lúc quay lại soi gương thật, ngay cả kết cấu da hoàn toàn khỏe mạnh cũng bị bạn soi ra thành lỗi.
+Nguyên nhân nằm ở cơ chế thích nghi thị giác của não: thứ gì bạn nhìn thấy lặp đi lặp lại mỗi ngày, não sẽ tự mặc định đó là chuẩn mực bình thường. Khi ngày nào mắt cũng quen nhìn khuôn mặt phẳng lì không một vết gợn qua lớp filter, tới lúc soi gương thật, ngay cả làn da hoàn toàn khỏe mạnh có lỗ chân lông tự nhiên cũng bị não bạn chê là "có lỗi"!
 
 ### beat b04 | register: research | shot: standard | mood: skeptical | pose: shrug | prop: none | camera: pan_slow | trans: wipe
 headline: GƯƠNG MẶT QUA LỚP LỌC VS KHUÔN MẶT THẬT NGOÀI ĐỜI
+kicker: THÊM MỘT SỰ THẬT KỸ THUẬT ÍT AI NHỚ VỀ CAM TRƯỚC!
 ```visual
 scene: SplitCompare
-leftTitle: "Phiên bản lọc ảo hoàn hảo"
-leftSub: "Không tồn tại ngoài đời — mỗi lần tắt filter là một cú hụt hẫng gặm nhấm sự tự tin."
+leftTitle: "Phiên bản filter hoàn hảo ảo"
+leftSub: "Không tồn tại ngoài đời — mỗi lần tắt app là một cú hụt hẫng nhỏ gặm nhấm sự tự tin."
 leftBad: true
 rightBadge: "CON NGƯỜI THẬT"
-rightTitle: "Sống động & có thần thái"
-rightSub: "Người thương bạn quý ánh mắt, nụ cười và năng lượng — chưa từng soi lỗ chân lông của bạn."
+rightTitle: "Sống động & có thần thái riêng"
+rightSub: "Người thương bạn ngoài đời quý ánh mắt, nụ cười — chưa từng dí kính lúp soi lỗ chân lông!"
 ```
-Thêm một sự thật kỹ thuật ít ai nhớ: ống kính camera trước đặt quá gần mặt luôn gây méo phối cảnh, làm mũi to hơn và mặt dài hơn thực tế. Nên hình ảnh xấu xí mà bạn ghét trên camera trước thậm chí còn không đúng với vẻ ngoài thật của bạn trong mắt người đối diện đâu!
+Bật mí thêm một sự thật quang học cho bạn nhẹ lòng nè: ống kính camera trước góc rộng đặt sát mặt luôn gây méo phối cảnh, làm mũi to hơn và mặt lệch hơn thực tế! Nên gương mặt bạn ghét cay ghét đắng trên cam thường thậm chí còn xấu hơn hẳn vẻ ngoài thật của bạn trong mắt người đối diện đấy!
 
 ### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: focus_close | trans: fade
-headline: BẠN ĐANG SO SÁNH KHUÔN MẶT BẰNG XƯƠNG BẰNG THỊT CỦA MÌNH...
+headline: BẠN ĐANG ĐEM GƯƠNG MẶT BẰNG XƯƠNG BẰNG THỊT CỦA MÌNH...
 kicker: DỪNG LẠI MỘT NHỊP
 ```visual
 scene: TwistMoment
@@ -129,29 +142,29 @@ twistSilence: true
 
 ### beat b06 | register: research | shot: standard | mood: confident | pose: present | prop: lightbulb | camera: push_in | trans: bloom
 headline: 3 BƯỚC GỠ LỚP LỌC ẢO ĐỂ HỌC LẠI CÁCH YÊU GƯƠNG MẶT THẬT
-kicker: GIẢI PHÓNG SỰ TỰ TIN
+kicker: ĐỪNG THI ĐẤU VỚI MỘT THUẬT TOÁN ĐỒ HỌA
 stamp: "NGƯỜI THẬT ĐẸP HƠN"
 stamp_tone: teal
 ```visual
 scene: ConceptDiagram
 variant: positive
 nodes:
-  - label: "Tắt chế độ làm đẹp mặc định (Beauty Mode)"
-    sub: "Thử một tuần chụp camera thường dưới ánh sáng tự nhiên để mắt quen lại vẻ đẹp thật."
+  - label: "Tắt Beauty Mode mặc định trên điện thoại 1 tuần"
+    sub: "Chụp dưới ánh sáng tự nhiên từ khoảng cách vừa phải để mắt quen lại nét đẹp thật."
     tone: "mint"
   - label: "Nhớ rằng ảnh mạng có đèn, góc máy & phần mềm"
-    sub: "Đừng đem khuôn mặt bằng xương bằng thịt đi thi đấu với một thuật toán đồ họa."
+    sub: "Một thuật toán đồ họa được lập trình để không bao giờ có thật ngoài đời."
     tone: "gold"
   - label: "Nuôi dưỡng thần thái vui vẻ & ánh mắt có hồn"
-    sub: "Nụ cười tự nhiên luôn ăn đứt một khuôn mặt nhẵn mịn vô cảm."
+    sub: "Nụ cười tự nhiên luôn ăn đứt một khuôn mặt nhẵn mịn vô cảm!"
     tone: "mint"
 ```
-Đừng tự làm tổn thương lòng tự trọng của mình bằng cách đem khuôn mặt bằng xương bằng thịt đi thi đấu với một thuật toán đồ họa. Hãy thử tắt chế độ làm đẹp mặc định trong một tuần, nhìn kỹ mình dưới ánh sáng tự nhiên — bạn sẽ thấy gương mặt thật biết cười, biết chớp mắt của mình dễ thương hơn bạn tưởng rất nhiều.
+Đừng tự bào mòn sự tự tin bằng cách đem gương mặt thật đi chấm điểm cạnh một phần mềm đồ họa. Thử một tuần tắt chế độ làm đẹp mặc định, chụp ảnh dưới nắng sáng tự nhiên — bạn sẽ bất ngờ thấy gương mặt thật biết cười, biết nhăn mũi của mình có duyên hơn filter rất nhiều!
 
 ### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
-headline: BẠN TỪNG BẬT CAM THƯỜNG RỒI PHẢI TẬP LÀM QUEN LẠI VỚI CHÍNH MÌNH CHƯA?
+headline: BẠN CÓ ĐỨA BẠN NÀO NGOÀI ĐỜI RÕ XINH MÀ CỨ TỰ TI VÌ CAM THƯỜNG KHÔNG?
 kicker: BÒ HỌC TÂM LÝ · TẬP S55
 ```visual
 scene: HostStage
 ```
-Nếu bạn có một người bạn ngoài đời rất dễ thương nhưng cứ chê mình xấu mỗi khi bật cam thường, gửi nhẹ video này cho họ xem nhé!
+Gửi liền video này cho đứa bạn hay chê mình xấu mỗi khi bật cam thường, để nhắc nhẹ nhau một câu: người thật có hồn lúc nào cũng đẹp ăn đứt thuật toán nha!
