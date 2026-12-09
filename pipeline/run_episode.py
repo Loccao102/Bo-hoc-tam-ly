@@ -143,8 +143,17 @@ def main() -> None:
     short_comp = "LocCao-9x16" if is_loccao else "Episode-9x16"
     short_cover_comp = "LocCao-Cover-9x16" if is_loccao else "Episode-Cover-9x16"
     short_outro_comp = "LocCaoOutro-9x16" if is_loccao else "ShortOutro-9x16"
+    longform_comp = "LocCao-16x9" if is_loccao else "Longform-16x9"
+    longform_cover_comp = "LocCao-Cover-16x9" if is_loccao else "Longform-Cover-16x9"
+    longform_outro_comp = "LocCaoOutro-16x9" if is_loccao else "LongformOutro-16x9"
     short_outro_dur_s = 3.5 if is_loccao else 4.0
     default_target_lufs = -14.0 if is_loccao else -14.5
+
+    # Export Prompt Kit & Packaging companion text files when declared in DSL frontmatter
+    if (ep_dir / "prompt_kit.txt").is_file():
+        shutil.copy2(ep_dir / "prompt_kit.txt", exports / f"{base_name} - Prompt Kit.txt")
+    if (ep_dir / "packaging.txt").is_file():
+        shutil.copy2(ep_dir / "packaging.txt", exports / f"{base_name} - Packaging.txt")
 
     remotion = ["node", STUDIO / "node_modules" / "@remotion" / "cli" / "remotion-cli.js"]
     run(["node", STUDIO / "node_modules" / "typescript" / "bin" / "tsc", "--noEmit"], cwd=STUDIO)
@@ -159,13 +168,13 @@ def main() -> None:
 
     if args.mode == "stills_qa":
         cover_9 = qa_dir / f"{base_name} - thumb-9x16.png"
-        if not is_loccao:
+        if episode.get("format") == "longform" or not is_loccao:
             cover_16 = qa_dir / f"{base_name} - thumb-16x9.png"
-            run([*remotion, "still", "src/index.ts", "Longform-Cover-16x9", cover_16, "--scale", str(args.scale)], cwd=STUDIO)
+            run([*remotion, "still", "src/index.ts", longform_cover_comp, cover_16, "--scale", str(args.scale)], cwd=STUDIO)
         run([*remotion, "still", "src/index.ts", short_cover_comp, cover_9, "--scale", str(args.scale)], cwd=STUDIO)
         for frac, tag in ((0.08, "open"), (0.48, "mid"), (0.85, "close")):
             fnum = max(0, min(bundle["totalFrames"] - 1, int(bundle["totalFrames"] * frac)))
-            comp = "Longform-16x9" if (episode.get("format") == "longform" and not is_loccao) else short_comp
+            comp = longform_comp if episode.get("format") == "longform" else short_comp
             run([*remotion, "still", "src/index.ts", comp, qa_dir / f"{slug}-still-{tag}.png", "--frame", str(fnum)], cwd=STUDIO)
         emit_progress("completed", 100, "Stills QA complete")
         return
@@ -182,12 +191,12 @@ def main() -> None:
         chapters_out = exports / f"{base_name} - chapters.txt"
 
         emit_progress("render_master", 44, f"Rendering 16:9 thumb: {cover_16.name}")
-        run([*remotion, "still", "src/index.ts", "Longform-Cover-16x9", cover_16, "--scale", str(args.scale)], cwd=STUDIO)
+        run([*remotion, "still", "src/index.ts", longform_cover_comp, cover_16, "--scale", str(args.scale)], cwd=STUDIO)
 
         emit_progress("render_master", 52, f"Rendering 16:9 master ({bundle['totalFrames']} frames)")
         master_body = qa_dir / "tmp-master-body.mp4"
         run([
-            *remotion, "render", "src/index.ts", "Longform-16x9", master_body,
+            *remotion, "render", "src/index.ts", longform_comp, master_body,
             "--concurrency", str(args.concurrency), "--scale", str(args.scale),
             "--codec", "h264", "--crf", "18",
         ], cwd=STUDIO)
@@ -198,11 +207,11 @@ def main() -> None:
         lf_outro_wav = qa_dir / "tmp-lf-outro.wav"
         lf_outro_av = qa_dir / "tmp-lf-outro-av.mp4"
         run([
-            *remotion, "render", "src/index.ts", "LongformOutro-16x9", lf_outro_pic,
+            *remotion, "render", "src/index.ts", longform_outro_comp, lf_outro_pic,
             "--concurrency", str(args.concurrency), "--scale", str(args.scale),
             "--muted", "--codec", "h264", "--crf", "18",
         ], cwd=STUDIO)
-        render_outro_piano_wav(lf_outro_wav, dur_s=10.0, is_sleep=(bundle.get("channel") == "mindbull"))
+        render_outro_piano_wav(lf_outro_wav, dur_s=10.0, is_sleep=(bundle.get("channel") == "mindbull"), is_loccao=is_loccao)
         run([
             ffmpeg, "-y", "-loglevel", "error",
             "-i", lf_outro_pic, "-i", lf_outro_wav, "-t", "10.0",

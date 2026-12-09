@@ -48,8 +48,8 @@ const CHANNELS: {
   {
     id: "loccao",
     name: "Loc Cao",
-    lang: "Tiếng Việt · Shorts 9:16",
-    subtitle: "Series Vô Dụng 2030 · Podcast Motion dọc",
+    lang: "Tiếng Việt · 16:9 & 9:16",
+    subtitle: "Giọng thật Loc Cao · Bao Motion + Prompt Kit",
     dotColor: "bg-violet-600",
   },
 ];

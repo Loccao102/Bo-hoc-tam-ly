@@ -12,6 +12,27 @@ audio_style: documentary
 music_preset: loccao_editorial
 target_lufs: -14.0
 fps: 30
+story_arc: story_pain_hook
+tone: builder_direct
+cta_mode: keyword_lead_magnet
+packaging:
+  title_yt: "Cách nén buổi họp 60 phút thành Checklist + Email trong 2 phút (Whisper + NotebookLM)"
+  title_tiktok: "Họp 2–3 tiếng xong không ai nhớ gì? Chạy đúng quy trình 4 bước 2 phút này ⚡"
+  pin_comment: "Bình luận chữ HỌP để Bao gửi trọn bộ mẫu Prompt 3 cột + Email 5 dòng copy-paste dùng ngay nhé 👇"
+  next_episode_hook: "Tập sau: Tự xây trợ lý lọc Gmail & nhắc deadline bằng AI không cần viết code phức tạp!"
+prompt_kit:
+  keyword: "HỌP"
+  tool: "OpenAI Whisper + Google NotebookLM (miễn phí)"
+  title: "Mẫu Prompt 3 cột + Email 5 dòng chốt việc sau họp"
+  prompt: |
+    Dựa DUY NHẤT vào bản ghi cuộc họp đính kèm, tuyệt đối không suy diễn thêm thông tin ngoài tài liệu nguồn.
+    Hãy xuất ra đúng 2 phần:
+    1. Bảng hành động gồm đúng 3 cột: [Quyết định đã chốt] | [Người phụ trách duy nhất] | [Deadline cụ thể]
+    2. Một Email xác nhận công việc tối đa 5 dòng, giọng ngắn gọn chuyên nghiệp để gửi toàn đội ngũ ngay sau cuộc họp.
+  tips:
+    - "Bật ghi âm công khai ngay 10 giây đầu họp và nói rõ 1 câu để cả nhóm thoải mái."
+    - "Bắt buộc dùng Google NotebookLM thay vì chat thường để AI bám sát nguồn, không tự bịa tên người làm."
+    - "Dành 30 giây rà lại tên chủ việc và ngày hạn trước khi bấm gửi Email."
 english_terms:
   - Microsoft
   - Atlassian
@@ -94,7 +115,7 @@ badge: "HỌP 2–3 TIẾNG → 2 PHÚT"
 widget: clock
 widgetLabel: "17:30 · AI NHẬN VIỆC?"
 ```
-Có bao giờ team bạn họp hai ba tiếng trời, họp xong không ai nhớ gì cả không? Tôi là Bao. Team tôi cũng từng bị y hệt như thế — năm rưỡi chiều sếp hỏi ai làm việc sáng nay chốt, cả phòng nhìn nhau cười trừ — cho tới khi tôi tìm ra lý do thật và đổi sang quy trình hai phút này.
+Có bao giờ team bạn họp hai ba tiếng trời, họp xong không ai nhớ gì cả không? || Tôi là Bao. || Team tôi cũng từng bị y hệt như thế — năm rưỡi chiều sếp hỏi ai làm việc sáng nay chốt, cả phòng nhìn nhau cười trừ — || cho tới khi tôi tìm ra lý do thật và đổi sang quy trình hai phút này.
 
 ### beat b02 | register: casual | shot: cutaway | mood: skeptical | pose: present | prop: lightbulb | camera: pan_slow | trans: wipe
 headline: CÃI 40 PHÚT MÀU CHỮ · VIỆC CHÍNH GẬT BỪA
@@ -113,7 +134,7 @@ highlightText: "cãi 40 phút · ngắt quãng 275 lần/ngày"
 verifiedLabel: "ĐÃ KIỂM CHỨNG · PARKINSON 1957 & MSFT 2025"
 sourceFooter: "C. N. Parkinson (1957) · Microsoft Work Trend Index (6/2025) · Ảnh: Anefo 1961"
 ```
-Microsoft đo ta bị ngắt quãng hai trăm bảy mươi lăm lần mỗi ngày, còn Parkinson gọi đây là Hiệu ứng Nhà Để Xe Đạp: cãi bốn mươi phút màu chữ, tới việc chính thì gật bừa cho kịp ăn trưa.
+Microsoft đo ta bị ngắt quãng hai trăm bảy mươi lăm lần mỗi ngày, || còn Parkinson gọi đây là Hiệu ứng Nhà Để Xe Đạp: || cãi bốn mươi phút màu chữ, tới việc chính thì gật bừa cho kịp ăn trưa.
 
 ### beat b03 | register: research | shot: standard | mood: confident | pose: point_up | prop: none | twist_silence: true | min_dur: 1.40
 headline: QUY TRÌNH 4 BƯỚC CHỐT VIỆC TRONG 2 PHÚT
@@ -163,7 +184,7 @@ resultPreview:
   - "Cả nhóm tập trung thảo luận thay vì cúi đầu chép"
 source: "Ảnh: Shixart1985 / Wikimedia Commons (CC BY 2.0)"
 ```
-Để chấm dứt cảnh đó, hãy áp dụng nghiêm túc đúng bốn bước sau. Bước một: dừng chép tay. Ngay đầu cuộc họp, bật ghi âm điện thoại hoặc nút ghi trên Google Meet, rồi thông báo rõ một câu: Mình ghi âm để gửi Checklist công việc cho cả nhóm.
+Để chấm dứt cảnh đó, || hãy áp dụng nghiêm túc đúng bốn bước sau. || Bước một: dừng chép tay. Ngay đầu cuộc họp, bật ghi âm điện thoại hoặc nút ghi trên Google Meet, || rồi thông báo rõ một câu: Mình ghi âm để gửi Checklist công việc cho cả nhóm.
 
 ### beat b05 | register: research | shot: standard | mood: confident | pose: present | prop: laptop | camera: zoom | trans: wipe
 headline: BƯỚC 2: CHUYỂN THÀNH VĂN BẢN BẰNG WHISPER
@@ -172,36 +193,28 @@ stamp: "OPENAI WHISPER"
 stamp_tone: teal
 pause_after: 0.34
 ```visual
-scene: WorkflowTransformScene
+scene: AppPipelineScene
 media: audio_mic_desk
-kicker: "BƯỚC 02 · TÁCH LỜI NÓI THÀNH VĂN BẢN CHUẨN"
-title: "Đưa bản ghi âm vào OpenAI Whisper"
-beforeLabel: "GHI CHÉP TAY"
-beforeTime: "SÓT CON SỐ"
-beforeItems:
-  - "Dễ bỏ sót ngân sách, hạng mục và hạn chót"
-  - "Nghe lại bản ghi 1 tiếng tốn thêm 1 tiếng"
-afterLabel: "OPENAI WHISPER"
-afterTime: "60 GIÂY"
-afterItems:
-  - "Thả file MP3 / M4A vào công cụ chạy Whisper"
-  - "Giữ nguyên từng con số và cam kết tiếng Việt"
-steps:
-  - num: "01"
-    title: "Xuất bản ghi âm sau họp"
-    desc: "Lấy file âm thanh từ điện thoại hoặc cuộc họp trực tuyến"
-    badge: "MP3 / M4A"
-  - num: "02"
-    title: "Tách chữ bằng OpenAI Whisper"
-    desc: "Mô hình mã nguồn mở nhận diện tiếng Việt chuẩn xác"
-    badge: "BẢN CHỮ .TXT"
-resultTitle: "Đầu ra Bước 2: Văn bản tiếng Việt giữ đủ số liệu"
-resultPreview:
-  - "Đủ 100% con số, tên hạng mục và lời hứa trong cuộc họp"
-  - "Sẵn sàng làm tài liệu nguồn cho Bước 3"
-source: "OpenAI Whisper (ASR mã nguồn mở, hỗ trợ tiếng Việt) · Ảnh: Shixart1985 (CC BY 2.0)"
+kicker: "BƯỚC 02 · HỆ THỐNG TÁCH LỜI NÓI THÀNH VĂN BẢN"
+title: "Chạy chuỗi 3 chạm từ File ghi âm → Văn bản chuẩn"
+totalTimeBadge: "60 GIÂY · GIỮ ĐỦ SỐ"
+nodes:
+  - app: "Google Meet / Điện thoại"
+    action: "Xuất file âm thanh MP3 / M4A ngay khi dứt cuộc họp"
+    tag: "ĐẦU VÀO"
+    accent: "amber"
+  - app: "OpenAI Whisper"
+    action: "Tách giọng tiếng Việt mã nguồn mở, giữ nguyên con số & cam kết"
+    tag: "60 GIÂY"
+    accent: "cyan"
+  - app: "Bản chữ sạch .TXT"
+    action: "Đủ 100% hạng mục, ngân sách và hạn chót — sẵn sàng cho Bước 3"
+    tag: "ĐẦU RA"
+    accent: "emerald"
+outputSummary: "Không phải nghe lại 1 tiếng ghi âm — giữ trọn từng cam kết của cả phòng!"
+source: "OpenAI Whisper (ASR mã nguồn mở) · Ảnh: Shixart1985 / Wikimedia Commons"
 ```
-Bước hai: ngay khi họp xong, đưa bản ghi âm vào công cụ chạy Whisper của OpenAI để chuyển toàn bộ lời nói thành văn bản tiếng Việt. Cách này giữ nguyên từng con số, hạng mục và cam kết mà ghi chép tay luôn bỏ sót.
+Bước hai: ngay khi họp xong, || đưa bản ghi âm vào công cụ chạy Whisper của OpenAI để chuyển toàn bộ lời nói thành văn bản tiếng Việt. || Cách này giữ nguyên từng con số, hạng mục và cam kết mà ghi chép tay luôn bỏ sót.
 
 ### beat b06 | register: research | shot: cutaway | mood: thinking | pose: talk | prop: lightbulb | camera: push_in | trans: wipe
 headline: BƯỚC 3: NẠP VÀO GOOGLE NOTEBOOKLM (MIỄN PHÍ)
@@ -220,7 +233,7 @@ highlightText: "chỉ trích xuất đúng từ tài liệu nguồn"
 verifiedLabel: "KHÔNG SUY DIỄN · TRÍCH DẪN CHÍNH XÁC"
 sourceFooter: "Google NotebookLM (notebooklm.google.com) · Ảnh: Pixel.la / Wikimedia Commons (CC0)"
 ```
-Bước ba: mở Google NotebookLM miễn phí, tạo sổ tay mới và tải toàn bộ văn bản đó lên. Lý do bắt buộc dùng NotebookLM thay vì công cụ chat thông thường là nó chỉ trích xuất từ tài liệu nguồn, không tự suy diễn hay nhầm tên người.
+Bước ba: mở Google NotebookLM miễn phí, || tạo sổ tay mới và tải toàn bộ văn bản đó lên. || Lý do bắt buộc dùng NotebookLM thay vì công cụ chat thông thường là nó chỉ trích xuất từ tài liệu nguồn, || không tự suy diễn hay nhầm tên người.
 
 ### beat b07 | register: research | shot: standard | mood: confident | pose: present | prop: checklist | camera: zoom | trans: whip
 headline: BƯỚC 4: KHÓA PROMPT 3 CỘT + EMAIL 5 DÒNG
@@ -229,25 +242,21 @@ stamp: "KHÔNG TÓM TẮT CHUNG CHUNG"
 stamp_tone: red
 pause_after: 0.36
 ```visual
-scene: ActionChecklistMotion
-kicker: "KHÂU QUYẾT ĐỊNH · DÁN ĐÚNG CẤU TRÚC PROMPT NÀY"
+scene: PromptTerminalScene
+kicker: "BƯỚC 04 · LƯU NGAY MẪU PROMPT CHUẨN"
 title: "Khóa chặt 3 cột hành động + Email 5 dòng"
-items:
-  - step: "CỘT 01"
-    title: "Quyết định đã chốt"
-    detail: "Chỉ trích các kết luận đã thống nhất — loại bỏ toàn bộ tranh luận thừa"
-    badge: "CHỐT GÌ?"
-  - step: "CỘT 02"
-    title: "Người phụ trách duy nhất"
-    detail: "Mỗi đầu việc gắn đúng 1 cái tên chịu trách nhiệm chính"
-    badge: "AI LÀM?"
-  - step: "CỘT 03"
-    title: "Deadline cụ thể + Email 5 dòng"
-    detail: "Khóa rõ ngày giờ hoàn thành và xuất sẵn Email xác nhận ngắn gọn"
-    badge: "HẠN CHÓT"
-footerNote: "Tuyệt đối không yêu cầu 'tóm tắt giúp tôi' — luôn ép bảng 3 cột + Email ≤ 5 dòng."
+toolBadge: "GOOGLE NOTEBOOKLM · MIỄN PHÍ"
+promptLines:
+  - "Chỉ trích xuất từ [Bản ghi cuộc họp đính kèm], cấm suy diễn ngoài nguồn."
+  - "Xuất bảng 3 cột: [Quyết định đã chốt] | [Người phụ trách] | [Deadline]"
+  - "Kèm 1 [Email xác nhận <= 5 dòng] gửi toàn đội ngũ ngay sau họp."
+outputTitle: "KẾT QUẢ NHẢ RA SAU 15 GIÂY"
+outputLines:
+  - "✓ Bảng 3 cột rõ chủ việc & hạn chót — 0 tranh luận thừa"
+  - "✓ Email 5 dòng copy-paste gửi cả phòng ngay lập tức"
+source: "Tuyệt đối không gõ 'tóm tắt giúp tôi' — luôn khóa rõ 3 cột đầu ra!"
 ```
-Bước bốn là khâu quyết định: tuyệt đối không yêu cầu tóm tắt chung chung. Hãy dùng câu Prompt khóa chặt ba cột: Quyết định đã chốt, Người phụ trách duy nhất, và Deadline cụ thể, kèm một Email xác nhận tối đa năm dòng.
+Bước bốn là khâu quyết định: ||| tuyệt đối không yêu cầu tóm tắt chung chung. || Hãy dùng câu Prompt khóa chặt ba cột: Quyết định đã chốt, Người phụ trách duy nhất, và Deadline cụ thể, || kèm một Email xác nhận tối đa năm dòng.
 
 ### beat b08 | register: research | shot: standard | mood: confident | pose: present | prop: checklist | camera: static | trans: whip
 headline: RÀ 30 GIÂY · GỬI EMAIL KHÓA VIỆC NGAY LẬP TỨC
@@ -270,13 +279,13 @@ rightItems:
 verdict: "60 PHÚT HỌP → 2 PHÚT KHÓA VIỆC RÕ RÀNG"
 source: "Atlassian State of Teams (2024): 54% rời cuộc họp không rõ bước tiếp theo"
 ```
-Cuối cùng, dành đúng ba mươi giây rà lại tên người phụ trách và ngày hạn, sau đó gửi Email ngay cho cả nhóm. Thay vì ba trang biên bản không ai đọc, hai phút sau cuộc họp mọi đầu việc đều được khóa rõ ràng.
+Cuối cùng, dành đúng ba mươi giây rà lại tên người phụ trách và ngày hạn, || sau đó gửi Email ngay cho cả nhóm. || Thay vì ba trang biên bản không ai đọc, hai phút sau cuộc họp mọi đầu việc đều được khóa rõ ràng.
 
 ### beat b09 | register: casual | shot: closeup | mood: excited | pose: point_up | prop: megaphone | camera: push_in | trans: bloom
 headline: BÌNH LUẬN CHỮ HỌP NHẬN MẪU PROMPT 3 CỘT CHUẨN
 kicker: LOC CAO · MÙA 3 · TẬP 01
 pause_after: 0.42
-say_tts: Tôi là Bao, hẹn gặp bạn ở tập hai Mùa Ba của Lộc Cao. Nếu muốn nhận đúng mẫu <en>Prompt</en> ba cột chuẩn này, bình luận chữ họp bên dưới nhé.
+say_tts: Tôi là Bao, hẹn gặp bạn ở tập hai Mùa Ba của Lộc Cao. || Nếu muốn nhận đúng mẫu <en>Prompt</en> ba cột chuẩn này, bình luận chữ họp bên dưới nhé.
 ```visual
 scene: BaoStoryStage
 media: office_meeting_room

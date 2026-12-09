@@ -16,6 +16,7 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_REF = os.path.join(ROOT, "assets", "voice_ref", "bo_hoc_tam_ly_ref.wav")
+LOCCAO_REF = os.path.join(ROOT, "assets", "voice_ref", "loc_cao_ref.wav")
 SHERPA_MODEL = os.environ.get("SHERPA_VI_MODEL") or os.path.join(
     os.path.expanduser("~"), ".cache", "loc-podcast-shorts", "tts", "sherpa-onnx-zipformer-vi-int8-2025-04-20"
 )
@@ -208,7 +209,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug", help="Episode folder slug under episodes/")
     ap.add_argument("--out", help="Output filename inside episodes/<slug>/audio/ (default: voice_<slug>.wav)")
-    ap.add_argument("--ref", default=DEFAULT_REF, help="Reference voice WAV for cloning")
+    ap.add_argument("--ref", default=None, help="Reference voice WAV for cloning (auto-selects channel voice ref if omitted)")
     ap.add_argument("--voice", help="Optional built-in VieNeu preset voice")
     ap.add_argument("--temperature", type=float, default=0.48)
     ap.add_argument("--precision", default="fp32", choices=("fp32", "int8"))
@@ -232,13 +233,21 @@ def main():
     tts = Vieneu(precision=args.precision)
     print(f"Loaded VieNeu-TTS v3 Turbo ({args.precision}) in {time.time() - t0:.2f}s")
 
+    channel = str(episode.get("channel") or "bhtl").strip().lower()
+    resolved_ref = args.ref
+    if resolved_ref is None:
+        if channel == "loccao" and os.path.isfile(LOCCAO_REF):
+            resolved_ref = LOCCAO_REF
+        else:
+            resolved_ref = DEFAULT_REF
+
     if args.voice:
         voice_name = args.voice
         print(f"Using preset voice: {voice_name}")
-    elif args.ref and os.path.isfile(args.ref):
-        voice_name = "BoHocTamLy"
-        tts.add_voice(voice_name, args.ref, denoise=False)
-        print(f"Cloned voice '{voice_name}' from {args.ref}")
+    elif resolved_ref and os.path.isfile(resolved_ref):
+        voice_name = "LocCao" if channel == "loccao" and resolved_ref == LOCCAO_REF else "BoHocTamLy"
+        tts.add_voice(voice_name, resolved_ref, denoise=False)
+        print(f"Cloned voice '{voice_name}' from {resolved_ref}")
     else:
         voice_name = "Hải Đăng"
         print(f"Fallback preset voice: {voice_name}")

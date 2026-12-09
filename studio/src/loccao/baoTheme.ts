@@ -122,7 +122,7 @@ export function cleanDisplayText(raw?: string | null): string {
   if (!raw) return "";
   return String(raw)
     .replace(/<\/?en>/gi, "")
-    .replace(/\|\|/g, " ")
+    .replace(/\|{2,3}/g, " ")
     .replace(/\s+/g, " ")
     .trim();
 }

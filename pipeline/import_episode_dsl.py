@@ -323,6 +323,14 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
         "pinComment": str(raw_pkg.get("pin_comment") or ""),
         "nextEpisodeHook": str(raw_pkg.get("next_episode_hook") or ""),
     } if isinstance(raw_pkg, dict) and raw_pkg else {}
+    raw_pk = fm.get("prompt_kit") or {}
+    prompt_kit = {
+        "keyword": str(raw_pk.get("keyword") or ""),
+        "tool": str(raw_pk.get("tool") or ""),
+        "title": str(raw_pk.get("title") or ""),
+        "prompt": str(raw_pk.get("prompt") or "").strip(),
+        "tips": [str(x).strip() for x in (raw_pk.get("tips") or []) if str(x).strip()],
+    } if isinstance(raw_pk, dict) and raw_pk else {}
     # Resolve coverPhoto via media registry if needed
     cover_photo = str(meta.get("cover_photo") or "")
     if cover_photo in media_registry:
@@ -348,6 +356,7 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
         "takeawayMode": str(fm.get("takeaway_mode") or ""),
         "ctaMode": str(fm.get("cta_mode") or ""),
         "packaging": packaging,
+        "promptKit": prompt_kit,
         "audioStyle": str(fm.get("audio_style") or ("sleep" if channel == "mindbull" else ("editorial" if channel == "loccao" else "documentary"))),
         "musicPreset": str(fm.get("music_preset") or ("mindbull_sleep" if channel == "mindbull" else ("loccao_editorial" if channel == "loccao" else "zine_documentary"))),
         "targetLufs": float(fm.get("target_lufs") or (-14.0 if (channel == "loccao" or fmt != "longform") else -15.5)),
@@ -403,6 +412,21 @@ def main() -> None:
         if pkg.get("nextEpisodeHook"):
             lines.extend(["", f"[Next Episode Hook]\n{pkg['nextEpisodeHook']}"])
         (out_dir / "packaging.txt").write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
+    pkit = ep.get("promptKit") or {}
+    if pkit.get("prompt"):
+        pk_lines = [
+            f"LOC CAO — PROMPT KIT ({ep['id']})",
+            f"TIÊU ĐỀ: {pkit.get('title') or ep['meta']['title']}",
+        ]
+        if pkit.get("tool"):
+            pk_lines.append(f"CÔNG CỤ: {pkit['tool']}")
+        if pkit.get("keyword"):
+            pk_lines.append(f"TỪ KHÓA COMMENT: {pkit['keyword']}")
+        pk_lines.extend(["", "=== PROMPT COPY-PASTE ===", pkit["prompt"]])
+        if pkit.get("tips"):
+            pk_lines.extend(["", "=== LƯU Ý THỰC CHIẾN ==="])
+            pk_lines.extend(f"- {t}" for t in pkit["tips"])
+        (out_dir / "prompt_kit.txt").write_text("\n".join(pk_lines).strip() + "\n", encoding="utf-8")
     print(f"[dsl] Parsed {ep['slug']} ({ep['channel']}/{ep['lang']}) -> {len(ep['chapters'])} chapters, {len(ep['beats'])} beats, {len(ep['shortClips'])} derived shorts")
 
 

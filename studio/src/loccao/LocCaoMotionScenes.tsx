@@ -2186,6 +2186,668 @@ export const ActionChecklistMotion: React.FC<LocCaoSceneProps> = ({ beat, mouthO
   );
 };
 
+/**
+ * 8. PROMPT TERMINAL SCENE (High-Save AI Builder Card)
+ * Live animated dark editorial prompt terminal with [VARIABLE] highlights, blinking cyan caret,
+ * AI output preview drawer, and reacting Bao.
+ */
+export const PromptTerminalScene: React.FC<LocCaoSceneProps> = ({ beat, mouthOpen }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const props = beat.sceneProps || {};
+
+  const enter = spring({ frame, fps, config: { damping: 16, stiffness: 175 } });
+  const kicker = cleanDisplayText(props.kicker || beat.kicker || "PROMPT THỰC CHIẾN · LƯU NGAY");
+  const title = cleanDisplayText(props.title || beat.headline);
+  const toolBadge = cleanDisplayText(props.toolBadge || props.badge || "CHATGPT · CLAUDE · NOTEBOOKLM");
+  const promptLines: string[] = Array.isArray(props.promptLines)
+    ? props.promptLines.map((x: unknown) => cleanDisplayText(String(x)))
+    : [
+        "Vai trò: [Trợ lý vận hành dự án cấp cao]",
+        "Nhiệm vụ: Trích xuất đúng 3 cột từ [Tài liệu đính kèm]:",
+        "1. Quyết định đã chốt · 2. Người phụ trách duy nhất · 3. Deadline",
+        "Đầu ra: Kèm Email xác nhận <= 5 dòng, không suy diễn ngoài nguồn.",
+      ];
+  const outputTitle = cleanDisplayText(props.outputTitle || "KẾT QUẢ AI TRẢ VỀ (CHUẨN DÙNG NGAY)");
+  const outputLines: string[] = Array.isArray(props.outputLines)
+    ? props.outputLines.map((x: unknown) => cleanDisplayText(String(x)))
+    : [
+        "✓ Bảng 3 cột rõ chủ việc & hạn chót — 0 thông tin thừa",
+        "✓ Email 5 dòng copy-paste gửi nhóm trong 30 giây",
+      ];
+  const source = cleanDisplayText(props.source || props.footerNote || "Lưu video này để dùng lại mẫu Prompt chuẩn");
+
+  const renderPromptWithTokens = (line: string) => {
+    const parts = line.split(/(\[[^\]]+\])/g);
+    return parts.map((part, i) => {
+      if (part.startsWith("[") && part.endsWith("]")) {
+        return (
+          <span
+            key={i}
+            style={{
+              display: "inline-block",
+              padding: "1px 10px",
+              margin: "0 2px",
+              borderRadius: 7,
+              backgroundColor: BAO_PALETTE.amberSoft,
+              border: `1.5px solid ${BAO_PALETTE.amber}`,
+              color: BAO_PALETTE.amberBright,
+              fontWeight: 800,
+            }}
+          >
+            {part}
+          </span>
+        );
+      }
+      return <span key={i}>{part}</span>;
+    });
+  };
+
+  const outDelay = 12 + promptLines.length * 4;
+  const outSp = spring({ frame: Math.max(0, frame - outDelay), fps, config: { damping: 15, stiffness: 165 } });
+  const caretOn = Math.floor(frame / 10) % 2 === 0;
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: BAO_SAFE_ZONES.stageTop,
+        bottom: BAO_SAFE_ZONES.height - BAO_SAFE_ZONES.stageBottom,
+        left: BAO_SAFE_ZONES.sideMargin,
+        right: BAO_SAFE_ZONES.sideMargin,
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "space-between",
+        gap: 18,
+        fontFamily: BAO_FONT,
+      }}
+    >
+      {/* Header */}
+      <div style={{ display: "flex", flexDirection: "column", gap: 10, opacity: enter }}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
+          <span
+            style={{
+              padding: "6px 16px",
+              borderRadius: 8,
+              backgroundColor: BAO_PALETTE.amber,
+              color: BAO_PALETTE.inkDark,
+              fontSize: 18,
+              fontWeight: 900,
+              letterSpacing: "0.08em",
+              textTransform: "uppercase",
+            }}
+          >
+            {kicker}
+          </span>
+          <span
+            style={{
+              padding: "6px 14px",
+              borderRadius: 8,
+              backgroundColor: BAO_PALETTE.cyanSoft,
+              border: `1.5px solid ${BAO_PALETTE.cyan}`,
+              color: BAO_PALETTE.cyan,
+              fontSize: 16,
+              fontWeight: 800,
+              letterSpacing: "0.05em",
+            }}
+          >
+            {toolBadge}
+          </span>
+        </div>
+        <div style={{ fontSize: title.length > 42 ? 38 : 44, fontWeight: 900, lineHeight: 1.14, color: BAO_PALETTE.ink }}>
+          {title}
+        </div>
+      </div>
+
+      {/* Live Dark Prompt Terminal Card */}
+      <div
+        style={{
+          borderRadius: 22,
+          backgroundColor: "#0A0F18",
+          border: `2px solid ${BAO_PALETTE.borderStrong}`,
+          boxShadow: "0 18px 42px rgba(0,0,0,0.5)",
+          overflow: "hidden",
+          transform: `translateY(${(1 - enter) * 20}px)`,
+        }}
+      >
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            padding: "14px 22px",
+            backgroundColor: "#121A27",
+            borderBottom: `1.5px solid ${BAO_PALETTE.border}`,
+          }}
+        >
+          <div style={{ display: "flex", alignItems: "center", gap: 9 }}>
+            <span style={{ width: 12, height: 12, borderRadius: "50%", backgroundColor: BAO_PALETTE.coral }} />
+            <span style={{ width: 12, height: 12, borderRadius: "50%", backgroundColor: BAO_PALETTE.amber }} />
+            <span style={{ width: 12, height: 12, borderRadius: "50%", backgroundColor: BAO_PALETTE.emerald }} />
+            <span style={{ marginLeft: 10, fontSize: 16, fontWeight: 800, color: BAO_PALETTE.inkMuted, letterSpacing: "0.06em" }}>
+              PROMPT_TEMPLATE.TXT
+            </span>
+          </div>
+          <span
+            style={{
+              padding: "4px 12px",
+              borderRadius: 6,
+              backgroundColor: BAO_PALETTE.emeraldSoft,
+              color: BAO_PALETTE.emeraldBright,
+              fontSize: 15,
+              fontWeight: 900,
+            }}
+          >
+            COPY-PASTE READY
+          </span>
+        </div>
+
+        <div style={{ padding: "22px 24px", display: "flex", flexDirection: "column", gap: 14 }}>
+          {promptLines.slice(0, 5).map((ln, idx) => {
+            const lineDelay = 8 + idx * 8;
+            const sp = spring({ frame: Math.max(0, frame - lineDelay), fps, config: { damping: 16, stiffness: 185 } });
+            const isLast = idx === Math.min(promptLines.length, 5) - 1;
+            return (
+              <div
+                key={idx}
+                style={{
+                  display: "flex",
+                  alignItems: "flex-start",
+                  gap: 14,
+                  opacity: sp,
+                  transform: `translateX(${(1 - sp) * 18}px)`,
+                }}
+              >
+                <span style={{ fontSize: 20, fontWeight: 900, color: BAO_PALETTE.cyan, minWidth: 28, marginTop: 2 }}>
+                  {String(idx + 1).padStart(2, "0")}
+                </span>
+                <div style={{ flex: 1, fontSize: 24, fontWeight: 700, color: BAO_PALETTE.ink, lineHeight: 1.38 }}>
+                  {renderPromptWithTokens(ln)}
+                  {isLast && caretOn && (
+                    <span
+                      style={{
+                        display: "inline-block",
+                        width: 11,
+                        height: 24,
+                        marginLeft: 6,
+                        verticalAlign: "middle",
+                        backgroundColor: BAO_PALETTE.cyan,
+                        borderRadius: 2,
+                      }}
+                    />
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Bottom Output Preview + Bao */}
+      <div style={{ display: "flex", alignItems: "center", gap: 18, opacity: outSp, transform: `translateY(${(1 - outSp) * 20}px)` }}>
+        <div
+          style={{
+            flex: 1,
+            padding: "20px 24px",
+            borderRadius: 20,
+            background: `linear-gradient(135deg, ${BAO_PALETTE.bgElevated}, rgba(16,185,129,0.14))`,
+            border: `2px solid ${BAO_PALETTE.emerald}`,
+            display: "flex",
+            flexDirection: "column",
+            gap: 10,
+          }}
+        >
+          <div style={{ fontSize: 16, fontWeight: 900, color: BAO_PALETTE.emeraldBright, letterSpacing: "0.08em" }}>
+            {outputTitle}
+          </div>
+          {outputLines.slice(0, 3).map((ol, i) => (
+            <div key={i} style={{ fontSize: 22, fontWeight: 800, color: BAO_PALETTE.ink, lineHeight: 1.3 }}>
+              {ol}
+            </div>
+          ))}
+          {source && (
+            <div style={{ fontSize: 16, fontWeight: 700, color: BAO_PALETTE.inkMuted, marginTop: 2 }}>
+              {source}
+            </div>
+          )}
+        </div>
+        <div style={{ flexShrink: 0, marginRight: -10 }}>
+          <BaoMascot
+            mood={normalizeBaoMood(props.mood || beat.mood || "confident")}
+            pose={normalizeBaoPose(props.pose || beat.pose || "present")}
+            prop={normalizeBaoProp(props.prop || beat.prop || "laptop")}
+            lookAt="left"
+            mouthOpen={mouthOpen}
+            scale={0.86}
+          />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/**
+ * 9. DOC X-RAY SCENE (Red-Pen CV / Email / Document Audit)
+ * Animated cyan scanline + coral red-pen strikethroughs paired with emerald green fixes.
+ */
+export const DocXrayScene: React.FC<LocCaoSceneProps> = ({ beat, mouthOpen }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const props = beat.sceneProps || {};
+
+  const enter = spring({ frame, fps, config: { damping: 16, stiffness: 175 } });
+  const kicker = cleanDisplayText(props.kicker || beat.kicker || "SOI LỖI THỰC TẾ · X-RAY");
+  const title = cleanDisplayText(props.title || beat.headline);
+  const docType = cleanDisplayText(props.docType || "HỒ SƠ CV / EMAIL THỰC TẾ");
+  const scanMetric = cleanDisplayText(props.scanMetric || "7,4 GIÂY QUÉT MẮT");
+  const verdict = cleanDisplayText(props.verdict || "Đổi đúng câu chữ → Tăng ngay tỷ lệ được giữ lại!");
+  const source = cleanDisplayText(props.source || "");
+
+  const pairs: Array<{ bad: string; good: string; tag?: string }> = Array.isArray(props.auditPairs)
+    ? props.auditPairs
+    : [
+        {
+          tag: "CÂU SÁO RỖNG",
+          bad: "Chăm chỉ, ham học hỏi, chịu được áp lực cao",
+          good: "Tự động hóa báo cáo tuần bằng Python → giảm 4h xuống 15p",
+        },
+        {
+          tag: "KHÔNG SỐ LIỆU",
+          bad: "Tham gia hỗ trợ quản lý fanpage công ty",
+          good: "Tăng reach tự nhiên +62% trong 90 ngày với 0đ quảng cáo",
+        },
+      ];
+
+  const scanY = ((frame * 5) % 100);
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: BAO_SAFE_ZONES.stageTop,
+        bottom: BAO_SAFE_ZONES.height - BAO_SAFE_ZONES.stageBottom,
+        left: BAO_SAFE_ZONES.sideMargin,
+        right: BAO_SAFE_ZONES.sideMargin,
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "space-between",
+        gap: 16,
+        fontFamily: BAO_FONT,
+      }}
+    >
+      {/* Header */}
+      <div style={{ display: "flex", flexDirection: "column", gap: 10, opacity: enter }}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
+          <span
+            style={{
+              padding: "6px 16px",
+              borderRadius: 8,
+              backgroundColor: BAO_PALETTE.coral,
+              color: BAO_PALETTE.ink,
+              fontSize: 18,
+              fontWeight: 900,
+              letterSpacing: "0.08em",
+              textTransform: "uppercase",
+            }}
+          >
+            {kicker}
+          </span>
+          <span
+            style={{
+              padding: "6px 14px",
+              borderRadius: 8,
+              backgroundColor: BAO_PALETTE.amberSoft,
+              border: `1.5px solid ${BAO_PALETTE.amber}`,
+              color: BAO_PALETTE.amberBright,
+              fontSize: 16,
+              fontWeight: 900,
+            }}
+          >
+            {scanMetric}
+          </span>
+        </div>
+        <div style={{ fontSize: title.length > 42 ? 38 : 44, fontWeight: 900, lineHeight: 1.14, color: BAO_PALETTE.ink }}>
+          {title}
+        </div>
+      </div>
+
+      {/* Document Scanner Frame */}
+      <div
+        style={{
+          position: "relative",
+          flex: 1,
+          borderRadius: 22,
+          backgroundColor: BAO_PALETTE.bgElevated,
+          border: `2px solid ${BAO_PALETTE.borderStrong}`,
+          padding: "22px 24px",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "center",
+          gap: 22,
+          overflow: "hidden",
+        }}
+      >
+        {/* Subtle animated cyan X-ray sweep line */}
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            top: `${scanY}%`,
+            height: 3,
+            background: `linear-gradient(90deg, transparent, ${BAO_PALETTE.cyan}, transparent)`,
+            opacity: 0.35,
+            pointerEvents: "none",
+          }}
+        />
+
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: `1.5px solid ${BAO_PALETTE.border}`, paddingBottom: 10 }}>
+          <span style={{ fontSize: 17, fontWeight: 900, color: BAO_PALETTE.cyan, letterSpacing: "0.08em" }}>
+            {docType}
+          </span>
+          <span style={{ fontSize: 15, fontWeight: 800, color: BAO_PALETTE.inkMuted }}>
+            BÚT ĐỎ SỬA LỖI → BẢN CHUẨN
+          </span>
+        </div>
+
+        {pairs.slice(0, 3).map((pair, idx) => {
+          const delay = 8 + idx * 14;
+          const sp = spring({ frame: Math.max(0, frame - delay), fps, config: { damping: 14, stiffness: 175 } });
+          const fixSp = spring({ frame: Math.max(0, frame - (delay + 8)), fps, config: { damping: 15, stiffness: 185 } });
+          return (
+            <div
+              key={idx}
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                gap: 10,
+                padding: "16px 18px",
+                borderRadius: 16,
+                backgroundColor: BAO_PALETTE.surface,
+                border: `1.5px solid ${BAO_PALETTE.border}`,
+                opacity: sp,
+                transform: `translateY(${(1 - sp) * 20}px)`,
+              }}
+            >
+              {pair.tag && (
+                <span style={{ fontSize: 15, fontWeight: 900, color: BAO_PALETTE.amberBright, letterSpacing: "0.07em" }}>
+                  LỖI 0{idx + 1} · {cleanDisplayText(pair.tag)}
+                </span>
+              )}
+              {/* Bad line with coral strike */}
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 12,
+                  padding: "10px 14px",
+                  borderRadius: 12,
+                  backgroundColor: BAO_PALETTE.coralSoft,
+                  borderLeft: `5px solid ${BAO_PALETTE.coral}`,
+                }}
+              >
+                <span style={{ fontSize: 22, fontWeight: 900, color: BAO_PALETTE.coral }}>✕</span>
+                <span style={{ fontSize: 22, fontWeight: 700, color: "#FCA5A5", textDecoration: "line-through", lineHeight: 1.28 }}>
+                  {cleanDisplayText(pair.bad)}
+                </span>
+              </div>
+              {/* Fixed line in emerald */}
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 12,
+                  padding: "11px 14px",
+                  borderRadius: 12,
+                  backgroundColor: BAO_PALETTE.emeraldSoft,
+                  borderLeft: `5px solid ${BAO_PALETTE.emerald}`,
+                  opacity: fixSp,
+                  transform: `translateX(${(1 - fixSp) * 16}px)`,
+                }}
+              >
+                <span style={{ fontSize: 22, fontWeight: 900, color: BAO_PALETTE.emeraldBright }}>✓</span>
+                <span style={{ fontSize: 23, fontWeight: 800, color: BAO_PALETTE.ink, lineHeight: 1.28 }}>
+                  {cleanDisplayText(pair.good)}
+                </span>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      {/* Verdict + Bao */}
+      <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+        <div
+          style={{
+            flex: 1,
+            padding: "18px 22px",
+            borderRadius: 18,
+            backgroundColor: BAO_PALETTE.bgElevated,
+            border: `2px solid ${BAO_PALETTE.cyan}`,
+            fontSize: 23,
+            fontWeight: 800,
+            color: BAO_PALETTE.ink,
+            lineHeight: 1.32,
+          }}
+        >
+          <div>{verdict}</div>
+          {source && <div style={{ fontSize: 16, fontWeight: 600, color: BAO_PALETTE.inkMuted, marginTop: 6 }}>{source}</div>}
+        </div>
+        <div style={{ flexShrink: 0, marginRight: -10 }}>
+          <BaoMascot
+            mood={normalizeBaoMood(props.mood || beat.mood || "skeptical")}
+            pose={normalizeBaoPose(props.pose || beat.pose || "point_up")}
+            prop={normalizeBaoProp(props.prop || beat.prop || "clipboard")}
+            lookAt="left"
+            mouthOpen={mouthOpen}
+            scale={0.84}
+          />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/**
+ * 10. APP PIPELINE SCENE (Connected Real-Tool Automation Flow)
+ * Animated multi-app node flow with glowing travelling data packets between steps.
+ */
+export const AppPipelineScene: React.FC<LocCaoSceneProps> = ({ beat, mouthOpen }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const props = beat.sceneProps || {};
+
+  const enter = spring({ frame, fps, config: { damping: 16, stiffness: 175 } });
+  const kicker = cleanDisplayText(props.kicker || beat.kicker || "HỆ THỐNG TỰ ĐỘNG HÓA");
+  const title = cleanDisplayText(props.title || beat.headline);
+  const totalTimeBadge = cleanDisplayText(props.totalTimeBadge || props.badge || "TIẾT KIỆM 90% THỜI GIAN");
+  const outputSummary = cleanDisplayText(props.outputSummary || props.verdict || "Chạy tự động mỗi ngày — không cần gõ tay lặp lại!");
+  const source = cleanDisplayText(props.source || "");
+
+  const nodes: Array<{ app: string; action: string; tag?: string; accent?: string }> = Array.isArray(props.nodes)
+    ? props.nodes
+    : [
+        { app: "Google Meet", action: "Bật ghi âm minh bạch 1 chạm", tag: "ĐẦU VÀO", accent: "amber" },
+        { app: "OpenAI Whisper", action: "Tách giọng tiếng Việt thành văn bản chuẩn", tag: "60 GIÂY", accent: "cyan" },
+        { app: "NotebookLM", action: "Khóa bảng 3 cột không suy diễn ngoài nguồn", tag: "MIỄN PHÍ", accent: "emerald" },
+        { app: "Gmail", action: "Gửi Email 5 dòng chốt việc cho cả phòng", tag: "HOÀN TẤT", accent: "amber" },
+      ];
+
+  const accentHex = (a?: string) =>
+    a === "cyan" ? BAO_PALETTE.cyan : a === "emerald" ? BAO_PALETTE.emerald : a === "coral" ? BAO_PALETTE.coral : BAO_PALETTE.amber;
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: BAO_SAFE_ZONES.stageTop,
+        bottom: BAO_SAFE_ZONES.height - BAO_SAFE_ZONES.stageBottom,
+        left: BAO_SAFE_ZONES.sideMargin,
+        right: BAO_SAFE_ZONES.sideMargin,
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "space-between",
+        gap: 16,
+        fontFamily: BAO_FONT,
+      }}
+    >
+      {/* Header */}
+      <div style={{ display: "flex", flexDirection: "column", gap: 10, opacity: enter }}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
+          <span
+            style={{
+              padding: "6px 16px",
+              borderRadius: 8,
+              backgroundColor: BAO_PALETTE.cyan,
+              color: BAO_PALETTE.inkDark,
+              fontSize: 18,
+              fontWeight: 900,
+              letterSpacing: "0.08em",
+              textTransform: "uppercase",
+            }}
+          >
+            {kicker}
+          </span>
+          <span
+            style={{
+              padding: "6px 14px",
+              borderRadius: 8,
+              backgroundColor: BAO_PALETTE.amber,
+              color: BAO_PALETTE.inkDark,
+              fontSize: 16,
+              fontWeight: 900,
+            }}
+          >
+            {totalTimeBadge}
+          </span>
+        </div>
+        <div style={{ fontSize: title.length > 42 ? 38 : 44, fontWeight: 900, lineHeight: 1.14, color: BAO_PALETTE.ink }}>
+          {title}
+        </div>
+      </div>
+
+      {/* Vertical Connected App Flow */}
+      <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 0 }}>
+        {nodes.slice(0, 4).map((nd, idx) => {
+          const delay = 6 + idx * 10;
+          const sp = spring({ frame: Math.max(0, frame - delay), fps, config: { damping: 14, stiffness: 180 } });
+          const color = accentHex(nd.accent || (idx === 1 ? "cyan" : idx === 2 ? "emerald" : "amber"));
+          const pulsePos = ((frame * 3.2 + idx * 17) % 34);
+          return (
+            <React.Fragment key={idx}>
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 18,
+                  padding: "18px 22px",
+                  borderRadius: 18,
+                  backgroundColor: BAO_PALETTE.bgElevated,
+                  border: `2px solid ${color}`,
+                  boxShadow: "0 10px 26px rgba(0,0,0,0.36)",
+                  opacity: sp,
+                  transform: `translateY(${(1 - sp) * 22}px) scale(${0.96 + 0.04 * sp})`,
+                }}
+              >
+                <div
+                  style={{
+                    width: 54,
+                    height: 54,
+                    borderRadius: 14,
+                    backgroundColor: color,
+                    color: BAO_PALETTE.inkDark,
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    fontSize: 22,
+                    fontWeight: 900,
+                    flexShrink: 0,
+                  }}
+                >
+                  0{idx + 1}
+                </div>
+                <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 4 }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
+                    <span style={{ fontSize: 27, fontWeight: 900, color: BAO_PALETTE.ink }}>
+                      {cleanDisplayText(nd.app)}
+                    </span>
+                    {nd.tag && (
+                      <span
+                        style={{
+                          padding: "3px 10px",
+                          borderRadius: 6,
+                          backgroundColor: "rgba(255,255,255,0.08)",
+                          border: `1px solid ${color}`,
+                          color,
+                          fontSize: 15,
+                          fontWeight: 900,
+                        }}
+                      >
+                        {cleanDisplayText(nd.tag)}
+                      </span>
+                    )}
+                  </div>
+                  <div style={{ fontSize: 21, fontWeight: 600, color: BAO_PALETTE.inkSecondary, lineHeight: 1.3 }}>
+                    {cleanDisplayText(nd.action)}
+                  </div>
+                </div>
+              </div>
+
+              {idx < Math.min(nodes.length, 4) - 1 && (
+                <div style={{ position: "relative", height: 34, display: "flex", justifyContent: "center" }}>
+                  <div style={{ width: 4, height: "100%", backgroundColor: BAO_PALETTE.borderStrong, borderRadius: 4 }} />
+                  <div
+                    style={{
+                      position: "absolute",
+                      top: pulsePos,
+                      width: 12,
+                      height: 12,
+                      borderRadius: "50%",
+                      backgroundColor: color,
+                      boxShadow: `0 0 12px ${color}`,
+                      transform: "translateY(-50%)",
+                    }}
+                  />
+                </div>
+              )}
+            </React.Fragment>
+          );
+        })}
+      </div>
+
+      {/* Bottom Summary + Bao */}
+      <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+        <div
+          style={{
+            flex: 1,
+            padding: "18px 22px",
+            borderRadius: 18,
+            background: `linear-gradient(135deg, ${BAO_PALETTE.surface}, rgba(34,211,238,0.12))`,
+            border: `2px solid ${BAO_PALETTE.emerald}`,
+            fontSize: 23,
+            fontWeight: 800,
+            color: BAO_PALETTE.ink,
+            lineHeight: 1.32,
+          }}
+        >
+          <div>{outputSummary}</div>
+          {source && <div style={{ fontSize: 16, fontWeight: 600, color: BAO_PALETTE.inkMuted, marginTop: 5 }}>{source}</div>}
+        </div>
+        <div style={{ flexShrink: 0, marginRight: -10 }}>
+          <BaoMascot
+            mood={normalizeBaoMood(props.mood || beat.mood || "excited")}
+            pose={normalizeBaoPose(props.pose || beat.pose || "hold_prop")}
+            prop={normalizeBaoProp(props.prop || beat.prop || "laptop")}
+            lookAt="left"
+            mouthOpen={mouthOpen}
+            scale={0.84}
+          />
+        </div>
+      </div>
+    </div>
+  );
+};
+
 export const SUPPORTED_LOCCAO_SCENES = [
   "BaoStoryStage",
   "WikiEvidenceBoard",
@@ -2194,6 +2856,9 @@ export const SUPPORTED_LOCCAO_SCENES = [
   "SplitVsMotion",
   "BaoTwistScene",
   "ActionChecklistMotion",
+  "PromptTerminalScene",
+  "DocXrayScene",
+  "AppPipelineScene",
 ] as const;
 
 export type LocCaoSceneName = (typeof SUPPORTED_LOCCAO_SCENES)[number];
@@ -2244,6 +2909,15 @@ export const LocCaoSceneRenderer: React.FC<LocCaoSceneProps> = ({ beat, mouthOpe
     case "SummaryBoardV3":
     case "EditorialCardV3":
       return <ActionChecklistMotion beat={beat} mouthOpen={mouthOpen} isFirstBeat={isFirstBeat} />;
+
+    case "PromptTerminalScene":
+      return <PromptTerminalScene beat={beat} mouthOpen={mouthOpen} isFirstBeat={isFirstBeat} />;
+
+    case "DocXrayScene":
+      return <DocXrayScene beat={beat} mouthOpen={mouthOpen} isFirstBeat={isFirstBeat} />;
+
+    case "AppPipelineScene":
+      return <AppPipelineScene beat={beat} mouthOpen={mouthOpen} isFirstBeat={isFirstBeat} />;
 
     default:
       return <BaoStoryStage beat={beat} mouthOpen={mouthOpen} isFirstBeat={isFirstBeat} />;

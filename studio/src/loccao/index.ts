@@ -9,10 +9,13 @@ export {
 export type { BaoLookAt, BaoMascotProps, BaoMood, BaoPose, BaoProp } from "./BaoMascot";
 export {
   ActionChecklistMotion,
+  AppPipelineScene,
   BaoStoryStage,
   BaoTwistScene,
+  DocXrayScene,
   KineticStatMotion,
   LocCaoSceneRenderer,
+  PromptTerminalScene,
   SplitVsMotion,
   SUPPORTED_LOCCAO_SCENES,
   WikiEvidenceBoard,
@@ -23,3 +26,9 @@ export { LocCaoBackdrop, LocCaoHud, LocCaoOutro, LocCaoVideo } from "./LocCaoVid
 export type { LocCaoVideoProps } from "./LocCaoVideo";
 export { LocCaoCover } from "./LocCaoCover";
 export type { LocCaoCoverProps } from "./LocCaoCover";
+export {
+  LocCaoLongformCover,
+  LocCaoLongformOutro,
+  LocCaoLongformVideo,
+} from "./LocCaoLongform16x9";
+export type { LocCaoLongformBundle } from "./LocCaoLongform16x9";
