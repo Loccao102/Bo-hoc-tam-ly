@@ -345,9 +345,18 @@ def build_segments(episode: dict) -> list[tuple[int, str, float]]:
             beat_pause = 0.45
 
         if "||" in raw:
-            sub_chunks = [c.strip() for c in raw.split("||") if c.strip()]
-            for si, sub in enumerate(sub_chunks):
-                p = beat_pause if si == len(sub_chunks) - 1 else 0.24
+            tokens = re.split(r"\s*(\|{2,3})\s*", raw)
+            chunks_with_delim = []
+            for idx_t in range(0, len(tokens), 2):
+                txt_part = tokens[idx_t].strip()
+                delim = tokens[idx_t + 1] if idx_t + 1 < len(tokens) else None
+                if txt_part:
+                    chunks_with_delim.append((txt_part, delim))
+            for si, (sub, delim) in enumerate(chunks_with_delim):
+                if si == len(chunks_with_delim) - 1:
+                    p = beat_pause
+                else:
+                    p = 0.55 if delim == "|||" else 0.32
                 segments.append((beat_idx, sub, p))
         else:
             segments.append((beat_idx, raw, beat_pause))

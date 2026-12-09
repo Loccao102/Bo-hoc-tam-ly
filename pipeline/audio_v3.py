@@ -65,7 +65,7 @@ def write_wav_stereo(path: Path, stereo: np.ndarray, sr: int = SR) -> None:
 
 def clean_caption_words(text: str) -> list[str]:
     text = re.sub(r"</?en\b[^>]*>", "", text or "", flags=re.IGNORECASE)
-    text = text.replace("||", " ")
+    text = re.sub(r"\|{2,3}", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
     return [w for w in text.split(" ") if w]
 
@@ -656,8 +656,21 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
             )
 
         clean_say = " ".join(clean_caption_words(beat.get("say", "")))
-        chunks_short = time_caption_chunks(clean_say, v_start, v_end, max_words=4, voice_env=voice_env, env_fps=env_fps)
-        chunks_long = time_caption_chunks(clean_say, v_start, v_end, max_words=8, voice_env=voice_env, env_fps=env_fps)
+        if len(items) > 1:
+            # Lock captions per inline-pause sub-segment (|| / |||) so subtitles NEVER drift across rhetorical breaths!
+            chunks_short = []
+            chunks_long = []
+            for it in items:
+                it_txt = " ".join(clean_caption_words(str(it.get("text") or "")))
+                if not it_txt:
+                    continue
+                it_s = float(it["start"]) / pace
+                it_e = float(it["end"]) / pace
+                chunks_short.extend(time_caption_chunks(it_txt, it_s, it_e, max_words=4, voice_env=voice_env, env_fps=env_fps))
+                chunks_long.extend(time_caption_chunks(it_txt, it_s, it_e, max_words=8, voice_env=voice_env, env_fps=env_fps))
+        else:
+            chunks_short = time_caption_chunks(clean_say, v_start, v_end, max_words=4, voice_env=voice_env, env_fps=env_fps)
+            chunks_long = time_caption_chunks(clean_say, v_start, v_end, max_words=8, voice_env=voice_env, env_fps=env_fps)
 
         aligned_beats.append({
             **beat,

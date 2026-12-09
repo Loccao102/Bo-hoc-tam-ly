@@ -63,9 +63,9 @@ def parse_html_attrs(raw: str) -> dict[str, str]:
 
 
 def sanitize_spoken_text(text: str) -> str:
-    """Clean spoken text for on-screen subtitles: NEVER allow raw <en> tags or merged spaces."""
+    """Clean spoken text for on-screen subtitles: NEVER allow raw <en> tags, ||/||| pause markers, or merged spaces."""
     text = _RE_XML_TAGS.sub("", text)
-    text = text.replace("||", " ")
+    text = re.sub(r"\|{2,3}", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
 

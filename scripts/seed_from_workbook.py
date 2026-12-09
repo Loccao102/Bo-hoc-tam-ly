@@ -156,18 +156,21 @@ def build_backlog(xlsx_path: Path) -> dict:
             for eid in entry["linked_episodes"]:
                 ep_to_pack[str(eid).upper()] = pid
 
-    # Scan real episode scripts under content/episodes/<channel>/*.md
-    script_by_id: dict[str, tuple[str, str]] = {}
+    # Scan real episode scripts under content/episodes/<channel>/*.md (preserve live script titles too!)
+    script_by_id: dict[str, tuple[str, str, str | None]] = {}
     ep_scripts_root = ROOT / "content" / "episodes"
     if ep_scripts_root.is_dir():
         for md in sorted(ep_scripts_root.glob("*/*.md")):
             txt = md.read_text(encoding="utf-8", errors="ignore")
             m_id = re.search(r"^id:\s*([A-Za-z0-9\-_]+)\s*$", txt, re.MULTILINE)
             m_slug = re.search(r"^slug:\s*([A-Za-z0-9\-_]+)\s*$", txt, re.MULTILINE)
+            m_title = re.search(r'^\s+title:\s*"((?:[^"\\]|\\.)*)"\s*$', txt, re.MULTILINE)
+            live_title = m_title.group(1).replace('\\"', '"') if m_title else None
             if m_id:
                 script_by_id[m_id.group(1).strip().upper()] = (
                     md.relative_to(ROOT).as_posix(),
                     m_slug.group(1).strip() if m_slug else md.stem,
+                    live_title,
                 )
 
     episodes: list[dict] = []
@@ -288,10 +291,11 @@ def build_backlog(xlsx_path: Path) -> dict:
             "script_git_path": None,
         })
 
-    # Apply permanent non-duplicate topic overrides from content/episode_replacements.json
+    # Apply permanent non-duplicate topic overrides & new series additions from content/episode_replacements.json
     repl_path = ROOT / "content" / "episode_replacements.json"
     if repl_path.is_file():
-        repl_map = json.loads(repl_path.read_text(encoding="utf-8")).get("replacements", {})
+        repl_doc = json.loads(repl_path.read_text(encoding="utf-8"))
+        repl_map = repl_doc.get("replacements", {})
         for ep in episodes:
             ov = repl_map.get(ep["id"])
             if not ov:
@@ -301,6 +305,37 @@ def build_backlog(xlsx_path: Path) -> dict:
             ep["narrative_fingerprint"] = hashlib.sha1(
                 f"{ep['channel_id']}|{ep['title']}|{ep.get('evidence_summary') or ''}".encode("utf-8")
             ).hexdigest()[:12]
+        existing_ids = {ep["id"] for ep in episodes}
+        for add in repl_doc.get("additions", []):
+            if not add.get("id") or add["id"] in existing_ids:
+                continue
+            new_ep = {
+                "id": add["id"],
+                "channel_id": add.get("channel_id", "bhtl"),
+                "format": add.get("format", "short"),
+                "source_type": add.get("source_type", "independent"),
+                "parent_episode_id": add.get("parent_episode_id"),
+                "research_pack_id": add.get("research_pack_id") or ep_to_pack.get(add["id"]),
+                "month_bucket": add.get("month_bucket", "Tháng 4 (03/2027)"),
+                "week_label": add.get("week_label"),
+                "pillar": add.get("pillar", "Tâm lý Tình cảm & Hẹn hò"),
+                "title": add["title"],
+                "hook_angle": add.get("hook_angle"),
+                "evidence_summary": add.get("evidence_summary", ""),
+                "thesis": add.get("thesis", ""),
+                "cta_asset": add.get("cta_asset"),
+                "narrative_fingerprint": hashlib.sha1(
+                    f"{add.get('channel_id', 'bhtl')}|{add['title']}|{add.get('evidence_summary') or ''}".encode("utf-8")
+                ).hexdigest()[:12],
+                "language": add.get("language", "vi"),
+                "status": add.get("status", "idea"),
+                "overlap_note": add.get("overlap_note"),
+                "production_note": add.get("production_note"),
+                "publish_status": add.get("publish_status"),
+                "script_git_path": None,
+            }
+            episodes.append(new_ep)
+            existing_ids.add(new_ep["id"])
 
     # Load approved IDs from content/render_queue.json so approved episodes keep their status
     approved_ids: set[str] = set()
@@ -317,8 +352,10 @@ def build_backlog(xlsx_path: Path) -> dict:
     # Attach real script_git_path & upgrade status when script / QA exports exist
     for ep in episodes:
         if ep["id"] in script_by_id:
-            rel_md, slug = script_by_id[ep["id"]]
+            rel_md, slug, live_title = script_by_id[ep["id"]]
             ep["script_git_path"] = rel_md
+            if live_title:
+                ep["title"] = live_title
             if ep["status"] == "idea":
                 qa_json = ROOT / "episodes" / slug / "exports" / f"{slug}-qa.json"
                 qa_summary_json = ROOT / "episodes" / slug / "exports" / "qa" / "qa_summary.json"

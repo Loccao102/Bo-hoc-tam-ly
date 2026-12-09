@@ -46,6 +46,17 @@ Replaces legacy v1/v2 workflows with one **zero-hardcode Paper Zine Media Factor
      - Nhịp thoại sắc bén, hài hước duyên dáng, "khịa" nhẹ đúng tim đen để người xem bật cười thấy "ủa sao nói trúng mình y chang vậy" — tuyệt đối không nhạt kiểu giáo trình, cũng không gồng slang quá lố.
      - Mọi từ tiếng Anh Gen Z trong lời đọc (`peer pressure`, `Threads`, `flex`, `overthinking`, `story`, `vibe`, `ghosting`, `filter`, `brain fog`, `FOMO`, `JOMO`...) phải khai báo sạch trong `english_terms:` (TUYỆT ĐỐI không bỏ từ ngắn đụng tiếng Việt như `ai`/`in`/`on`/`me`/`no` vào `english_terms:` nếu văn bản có chữ tiếng Việt trùng).
    - **Evidence & reflection (`register: research`)**: Chuyển mượt sang giọng **giáo sư trẻ thông minh, ấm áp, sắc sảo và dẫn chứng chính xác 100%** khi giải mã thí nghiệm & tâm lý sâu — để mỗi tập vừa giải trí, vừa đọng kiến thức dùng được ngay ngoài đời.
+   - **Chỉ đạo Ngắt Nghỉ Chuẩn Studio (MANDATORY — KHÔNG ĐỌC LIỀN TÙ TÌ!)**:
+     Mọi kịch bản `.md` BẮT BUỘC cài sẵn nhịp ngắt nghỉ có chủ đích cho các đoạn quan trọng (tuyệt đối không để một beat dài > 35–40 từ chạy liền một hơi không có dấu ngắt, khiến TTS đọc gấp và trôi mất câu đinh):
+     - **`||` (`0.36s` VI / `0.32s` EN — Nhịp lấy hơi & nhấn vế quan trọng)**: Đặt **ngay trước** vế đối lập (*"... || nhưng thực tế..."*, *"... || ngược lại..."*), **trước** kết quả thí nghiệm / con số gây bất ngờ (*"Kết quả làm ai cũng ngã ngửa: || thực tế chỉ khoảng..."*), **trước** câu khịa / punchline hài hước Gen Z, và để chia các beat dài thành từng cụm hơi tự nhiên (~18–32 từ/hơi).
+     - **`|||` (`0.60s` VI / `0.55s` EN — Khoảng lặng sâu tạo sức nặng)**: Dùng tiết chế & đắt giá (1–2 chỗ/Short, 4–6 chỗ/Long-form) ngay **trước câu chốt tim đen**, câu chạm cảm xúc sâu, hoặc câu kết luận đinh sau `TwistMoment` để ý tứ kịp lắng xuống.
+     - **`pause_after:` (Nhịp nghỉ giữa từng beat — BẮT BUỘC ghi rõ trên mọi beat có lời)**:
+       - Hook mở đầu (`b01`): `pause_after: 0.36` (vào mạch gọn, giữ retention).
+       - Beat thí nghiệm / biểu đồ / giải thích (`b02–b04`): `pause_after: 0.44`–`0.48` (đủ thời gian khán giả kịp tiêu hóa hình ảnh & số liệu).
+       - Beat đinh / bài học sau Twist (`b06`): `pause_after: 0.54`–`0.58` (cho cảm xúc & thông điệp kịp đọng).
+       - Beat kết CTA (`b07`): `pause_after: 0.45`.
+     - **`twist_silence: true | min_dur: 1.85`**: 1 nhịp bảng đen im lặng hoàn toàn không lời đọc trước cú bẻ lái chính.
+     - *(Engine tự động lọc sạch `||` / `|||` khỏi phụ đề hiển thị và khóa timing từng chữ theo từng nhịp thở trong `audio_v3.py`, bảo đảm phụ đề không bao giờ trôi qua khoảng lặng!)*
    - Target pacing: **1m30s–2m20s** for standalone Shorts; **6–12m** for Long-form with crisp 10–18s visual beats.
 
 5. **Locked Export Deliverables & Descriptive Naming Convention (by Episode Title)**:

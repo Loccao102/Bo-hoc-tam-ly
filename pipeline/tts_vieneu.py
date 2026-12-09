@@ -106,10 +106,19 @@ def build_segments(episode):
         else:
             beat_pause = 0.50
 
-        # Split inline '||' emphasis breaths (0.34s)
-        sub_parts = [p.strip() for p in raw.split("||") if p.strip()]
-        for k, sp in enumerate(sub_parts):
-            p_after = 0.34 if k < len(sub_parts) - 1 else beat_pause
+        # Split inline rhetorical pauses: '||' = 0.36s emphasis breath, '|||' = 0.60s dramatic pause
+        tokens = re.split(r"\s*(\|{2,3})\s*", raw)
+        chunks_with_delim = []
+        for idx_t in range(0, len(tokens), 2):
+            txt_part = tokens[idx_t].strip()
+            delim = tokens[idx_t + 1] if idx_t + 1 < len(tokens) else None
+            if txt_part:
+                chunks_with_delim.append((txt_part, delim))
+        for k, (sp, delim) in enumerate(chunks_with_delim):
+            if k < len(chunks_with_delim) - 1:
+                p_after = 0.60 if delim == "|||" else 0.36
+            else:
+                p_after = beat_pause
             segments.append((beat_idx, clean_tts_text(sp), p_after))
 
         i += 1
