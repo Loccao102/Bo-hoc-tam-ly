@@ -297,7 +297,26 @@ export async function getEnrichedEpisodes(): Promise<{
 }
 
 export function getLocalJobs(): LocalJob[] {
+  // Auto-prune finished/cancelled jobs so completed progress bars close immediately
+  state.jobs = state.jobs.filter(
+    (j) => j.status === "running" || j.status === "queued" || j.status === "failed"
+  );
   return state.jobs;
+}
+
+export function dismissLocalJob(jobId: string): boolean {
+  if (jobId === "failed" || jobId === "all") {
+    const before = state.jobs.length;
+    state.jobs = state.jobs.filter((j) => j.status === "running" || j.status === "queued");
+    return state.jobs.length !== before;
+  }
+  const idx = state.jobs.findIndex((j) => j.id === jobId);
+  if (idx === -1) return false;
+  if (state.jobs[idx].status === "running" || state.jobs[idx].status === "queued") {
+    return false;
+  }
+  state.jobs.splice(idx, 1);
+  return true;
 }
 
 export async function enqueueLocalRender(
@@ -351,6 +370,11 @@ export async function enqueueLocalRender(
         .single();
       supabaseJobId = data?.id || null;
     }
+
+    // Remove any previous failed card for this same episode before re-queueing
+    state.jobs = state.jobs.filter(
+      (j) => !(j.episodeId === ep.id && (j.status === "failed" || j.status === "done" || j.status === "cancelled"))
+    );
 
     const job: LocalJob = {
       id: `job-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
@@ -479,28 +503,54 @@ function runSingleJob(job: LocalJob): Promise<void> {
     child.stdout.on("data", handleChunk);
     child.stderr.on("data", handleChunk);
 
-    child.on("close", async (code) => {
+    let settled = false;
+    const finalize = async (code: number | null, spawnErr?: Error) => {
+      if (settled) return;
+      settled = true;
       state.activeChild = null;
       state.activeJobId = null;
       job.finishedAt = new Date().toISOString();
 
       if (job.status === "cancelled") {
         await updateEpisodeStatusSynced(job.episodeId, "scripted");
-      } else if (code === 0) {
+        await syncJobToSupabase(job);
+        state.jobs = state.jobs.filter((j) => j.id !== job.id);
+      } else if (!spawnErr && code === 0) {
+        const nextStatus: EpisodeStatus = job.mode === "stills_qa" ? "scripted" : "qa_review";
         job.status = "done";
         job.progressPct = 100;
-        job.stage = "Hoàn tất · Chờ duyệt QA";
-        job.logs.push(`[GUI] Hoàn tất thành công (exit 0). Chuyển trạng thái -> qa_review.`);
-        await updateEpisodeStatusSynced(job.episodeId, "qa_review");
+        job.stage =
+          job.mode === "stills_qa"
+            ? "Hoàn tất Stills · Sẵn sàng render"
+            : "Hoàn tất · Chờ duyệt QA";
+        job.logs.push(`[GUI] Hoàn tất thành công (exit 0). Chuyển trạng thái -> ${nextStatus}.`);
+        await updateEpisodeStatusSynced(job.episodeId, nextStatus);
+        await syncJobToSupabase(job);
+        // Auto-remove completed job so the progress panel closes automatically once done
+        state.jobs = state.jobs.filter((j) => j.id !== job.id);
       } else {
         job.status = "failed";
-        job.error = `Pipeline thoát với mã lỗi ${code}`;
-        job.stage = `Lỗi (exit ${code})`;
-        job.logs.push(`[GUI] Lỗi render (exit ${code}).`);
+        job.error = spawnErr
+          ? `Không khởi động được pipeline: ${spawnErr.message}`
+          : `Pipeline thoát với mã lỗi ${code}`;
+        job.stage = spawnErr
+          ? "Lỗi khởi động · Đã trả về Sẵn sàng render"
+          : `Lỗi (exit ${code}) · Đã trả về Sẵn sàng render`;
+        job.logs.push(
+          `[GUI] ${job.error}. Tự động đưa ${job.episodeId} về trạng thái Sẵn sàng render (scripted).`
+        );
         await updateEpisodeStatusSynced(job.episodeId, "scripted");
+        await syncJobToSupabase(job);
       }
-      await syncJobToSupabase(job);
       resolve();
+    };
+
+    child.on("error", (err) => {
+      void finalize(1, err);
+    });
+
+    child.on("close", (code) => {
+      void finalize(code);
     });
   });
 }
@@ -520,5 +570,6 @@ export async function cancelLocalJob(jobId: string): Promise<boolean> {
   }
   await updateEpisodeStatusSynced(job.episodeId, "scripted");
   await syncJobToSupabase(job);
+  state.jobs = state.jobs.filter((j) => j.id !== jobId);
   return true;
 }

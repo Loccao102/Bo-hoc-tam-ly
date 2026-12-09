@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { cancelLocalJob, enqueueLocalRender } from "@/lib/localRunner";
+import { cancelLocalJob, dismissLocalJob, enqueueLocalRender } from "@/lib/localRunner";
 import type { JobType } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -23,9 +23,10 @@ export async function POST(req: NextRequest) {
 
 export async function DELETE(req: NextRequest) {
   const jobId = req.nextUrl.searchParams.get("jobId") || "";
+  const dismiss = req.nextUrl.searchParams.get("dismiss") === "1";
   if (!jobId) {
     return NextResponse.json({ error: "Thiếu jobId" }, { status: 400 });
   }
-  const ok = await cancelLocalJob(jobId);
+  const ok = dismiss ? dismissLocalJob(jobId) : await cancelLocalJob(jobId);
   return NextResponse.json({ ok });
 }

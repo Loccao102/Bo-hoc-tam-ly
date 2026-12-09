@@ -1,9 +1,9 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
+  AlertCircle,
   Check,
-  CheckCircle2,
   Database,
   FileText,
   Film,
@@ -13,6 +13,7 @@ import {
   Loader2,
   Play,
   RefreshCw,
+  RotateCcw,
   Save,
   Search,
   Settings,
@@ -73,7 +74,7 @@ const STATUS_META: Record<
     pill: "bg-sky-50 text-sky-800 border-sky-200",
   },
   scripted: {
-    label: "Có kịch bản",
+    label: "Sẵn sàng render",
     dot: "bg-indigo-500",
     pill: "bg-indigo-50 text-indigo-800 border-indigo-200",
   },
@@ -156,6 +157,7 @@ export const StudioGui: React.FC = () => {
   const [toast, setToast] = useState<string | null>(null);
   const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
   const [expandedJobId, setExpandedJobId] = useState<string | null>(null);
+  const prevJobsRef = useRef<Map<string, LocalJob>>(new Map());
 
   // Script Editor Modal
   const [editorState, setEditorState] = useState<{
@@ -175,24 +177,44 @@ export const StudioGui: React.FC = () => {
   const [cfgSaving, setCfgSaving] = useState(false);
   const [cfgMsg, setCfgMsg] = useState<string | null>(null);
 
-  const notify = (msg: string) => {
+  const notify = useCallback((msg: string) => {
     setToast(msg);
     setTimeout(() => setToast((cur) => (cur === msg ? null : cur)), 4500);
-  };
+  }, []);
 
   const fetchState = useCallback(async () => {
     try {
       const res = await fetch("/api/local/state", { cache: "no-store" });
       if (!res.ok) return;
       const data: ApiStateResponse = await res.json();
+      const nextJobs = data.jobs || [];
+      const nextEpById = new Map((data.episodes || []).map((e) => [e.id, e]));
+      const nextJobById = new Map(nextJobs.map((j) => [j.id, j]));
+
+      // Detect newly finished (auto-closed) or newly failed render jobs for clean toast feedback
+      for (const [jid, prevJob] of prevJobsRef.current.entries()) {
+        if (prevJob.status === "running" || prevJob.status === "queued") {
+          const curJob = nextJobById.get(jid);
+          if (!curJob) {
+            const epNow = nextEpById.get(prevJob.episodeId);
+            if (epNow?.status === "qa_review") {
+              notify(`Hoàn tất ${prevJob.episodeId} → Chờ duyệt QA.`);
+            }
+          } else if (curJob.status === "failed") {
+            notify(`Lỗi render ${curJob.episodeId} → Đã trả về Sẵn sàng render.`);
+          }
+        }
+      }
+      prevJobsRef.current = nextJobById;
+
       setEpisodes(data.episodes || []);
-      setJobs(data.jobs || []);
+      setJobs(nextJobs);
       setSource(data.source);
       setSbInfo(data.supabase);
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [notify]);
 
   useEffect(() => {
     void fetchState();
@@ -231,12 +253,12 @@ export const StudioGui: React.FC = () => {
   const currentStats = channelCounts[channel];
 
   const isEpisodeDoneOrActive = (e: LocalEpisodeEnriched) =>
-    e.hasRenderedMp4 ||
     e.status === "qa_review" ||
     e.status === "approved" ||
     e.status === "published" ||
     e.status === "rendering" ||
-    e.status === "queued";
+    e.status === "queued" ||
+    (e.hasRenderedMp4 && e.status !== "scripted");
 
   const isReadyToRender = (e: LocalEpisodeEnriched) =>
     Boolean(e.localScriptPath) && !isEpisodeDoneOrActive(e);
@@ -319,7 +341,15 @@ export const StudioGui: React.FC = () => {
     await fetch(`/api/local/render?jobId=${encodeURIComponent(jobId)}`, {
       method: "DELETE",
     });
-    notify("Đã dừng render và đưa tập về trạng thái Có kịch bản.");
+    notify("Đã dừng render và trả tập về trạng thái Sẵn sàng render.");
+    await fetchState();
+  };
+
+  const dismissJob = async (jobId: string) => {
+    await fetch(
+      `/api/local/render?jobId=${encodeURIComponent(jobId)}&dismiss=1`,
+      { method: "DELETE" }
+    );
     await fetchState();
   };
 
@@ -420,9 +450,13 @@ export const StudioGui: React.FC = () => {
     setSelectedIds(new Set(ready.map((e) => e.id)));
   };
 
-  const activeJobs = jobs.filter(
+  const visibleJobs = jobs.filter(
+    (j) => j.status === "running" || j.status === "queued" || j.status === "failed"
+  );
+  const activeJobs = visibleJobs.filter(
     (j) => j.status === "running" || j.status === "queued"
   );
+  const failedJobs = visibleJobs.filter((j) => j.status === "failed");
 
   return (
     <div className="flex min-h-screen flex-col bg-[#F8F7F4] text-[#18181B] lg:flex-row">
@@ -608,11 +642,11 @@ export const StudioGui: React.FC = () => {
             </div>
           </header>
 
-          {/* LIVE RENDER MONITOR */}
-          {jobs.length > 0 && (
+          {/* LIVE RENDER MONITOR — AUTO-HIDES WHEN ALL RENDERS COMPLETE */}
+          {visibleJobs.length > 0 && (
             <section className="rounded-2xl border border-[#E6E3DC] bg-white p-5 shadow-xs">
-              <div className="mb-4 flex items-center justify-between">
-                <div className="flex items-center gap-2.5">
+              <div className="mb-4 flex items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center gap-2.5">
                   <Terminal className="h-5 w-5 text-[#1F6F78]" />
                   <h2 className="text-base font-bold text-zinc-900">
                     Tiến trình Render Audio + Remotion
@@ -622,31 +656,51 @@ export const StudioGui: React.FC = () => {
                       {activeJobs.length} đang chạy
                     </span>
                   )}
+                  {failedJobs.length > 0 && (
+                    <span className="rounded-full bg-rose-100 px-2.5 py-0.5 text-xs font-semibold text-rose-800">
+                      {failedJobs.length} lỗi · Đã trả về Sẵn sàng render
+                    </span>
+                  )}
                 </div>
-                <button
-                  onClick={() => void fetchState()}
-                  className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
-                >
-                  <RefreshCw className="h-3.5 w-3.5" />
-                  Làm mới
-                </button>
+                <div className="flex items-center gap-2">
+                  {failedJobs.length > 0 && (
+                    <button
+                      onClick={() => void dismissJob("failed")}
+                      className="inline-flex items-center gap-1 rounded-lg border border-zinc-200 px-2.5 py-1.5 text-xs font-medium text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900"
+                    >
+                      <X className="h-3.5 w-3.5" />
+                      Đóng thông báo lỗi
+                    </button>
+                  )}
+                  <button
+                    onClick={() => void fetchState()}
+                    className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
+                  >
+                    <RefreshCw className="h-3.5 w-3.5" />
+                    Làm mới
+                  </button>
+                </div>
               </div>
 
               <div className="space-y-3">
-                {jobs.slice(0, 5).map((job) => {
+                {visibleJobs.slice(0, 8).map((job) => {
                   const isOpen = expandedJobId === job.id || job.status === "running";
                   return (
                     <div
                       key={job.id}
-                      className="rounded-xl border border-zinc-200 bg-[#FAF9F6] p-4"
+                      className={`rounded-xl border p-4 ${
+                        job.status === "failed"
+                          ? "border-rose-200 bg-rose-50/40"
+                          : "border-zinc-200 bg-[#FAF9F6]"
+                      }`}
                     >
                       <div className="flex flex-wrap items-center justify-between gap-3">
                         <div className="flex items-center gap-2.5">
                           {job.status === "running" && (
                             <Loader2 className="h-4 w-4 animate-spin text-orange-600" />
                           )}
-                          {job.status === "done" && (
-                            <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                          {job.status === "failed" && (
+                            <AlertCircle className="h-4 w-4 text-rose-600" />
                           )}
                           <span className="font-mono text-sm font-semibold text-[#1F6F78]">
                             {job.episodeId}
@@ -656,8 +710,12 @@ export const StudioGui: React.FC = () => {
                           </span>
                         </div>
 
-                        <div className="flex items-center gap-2.5">
-                          <span className="text-sm font-medium text-zinc-600">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span
+                            className={`text-sm font-medium ${
+                              job.status === "failed" ? "text-rose-700" : "text-zinc-600"
+                            }`}
+                          >
                             {job.stage} · <strong className="tabular-nums">{job.progressPct}%</strong>
                           </span>
                           <button
@@ -675,17 +733,31 @@ export const StudioGui: React.FC = () => {
                               Dừng
                             </button>
                           )}
+                          {job.status === "failed" && (
+                            <>
+                              <button
+                                onClick={() => void startRender([job.episodeId], job.mode)}
+                                className="inline-flex items-center gap-1.5 rounded-lg bg-[#1F6F78] px-3 py-1 text-xs font-semibold text-white hover:bg-[#195a62]"
+                              >
+                                <RotateCcw className="h-3 w-3" />
+                                Thử lại
+                              </button>
+                              <button
+                                onClick={() => void dismissJob(job.id)}
+                                aria-label="Đóng thông báo lỗi"
+                                className="inline-flex items-center justify-center rounded-lg border border-zinc-300 bg-white p-1.5 text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900"
+                              >
+                                <X className="h-3.5 w-3.5" />
+                              </button>
+                            </>
+                          )}
                         </div>
                       </div>
 
                       <div className="mt-3 h-2 w-full overflow-hidden rounded-full bg-zinc-200">
                         <div
                           className={`h-full rounded-full transition-all duration-500 ${
-                            job.status === "failed"
-                              ? "bg-rose-500"
-                              : job.status === "done"
-                                ? "bg-emerald-600"
-                                : "bg-[#1F6F78]"
+                            job.status === "failed" ? "bg-rose-500" : "bg-[#1F6F78]"
                           }`}
                           style={{ width: `${job.progressPct}%` }}
                         />
