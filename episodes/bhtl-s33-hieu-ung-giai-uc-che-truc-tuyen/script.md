@@ -6,8 +6,6 @@ lang: vi
 format: short
 theme: mind-lab
 outfit: mind
-art_style: noir_dossier
-hud_style: minimal
 audio_style: documentary
 music_preset: zine_documentary
 target_lufs: -14.5
@@ -60,31 +58,29 @@ media:
 
 ## ch01 | Hiệu ứng Giải ức chế Trực tuyến (Online Disinhibition)
 
-### beat b01 | register: casual | layout: full_bleed_photo | bull: pip | hud: cinema | shot: closeup | mood: shocked | pose: shrug | prop: none | camera: push_in | trans: fade
-headline: NGOÀI ĐỜI GẶP NHAU CƯỜI RẤT HIỀN · SAO LÊN MẠNG LẠI CHỬI NHAU ĐỘC MIỆNG ĐẾN THẾ?
+### beat b01 | register: casual | shot: closeup | mood: shocked | pose: shrug | prop: none | camera: push_in | trans: fade
+headline: NGOÀI ĐỜI CƯỜI RẤT HIỀN · SAO LÊN MẠNG LẠI ĐỘC MIỆNG ĐẾN THẾ?
 kicker: HAI MẶT CỦA CON NGƯỜI SỐ · BHTL-S33
 ```visual
 scene: HostStage
 media: keyboard_glow
-tone: coral
-heroStat: "2 MẶT"
-subLabel: "Cảnh một người ngoài đời còn ngại gọi phục vụ đổi món, nhưng lên bình luận lại sẵn sàng mạt sát người lạ không thương tiếc."
 ```
 Bạn có bao giờ giật mình khi đọc phần bình luận trên mạng xã hội không? Những câu chửi bới tàn nhẫn, miệt thị ngoại hình hay trù ẻo người lạ mà ngoài đời chẳng ai dám mở miệng nói trước mặt người khác — vậy mà trên mạng lại xuất hiện nhan nhản. Đáng sợ hơn: nhiều người gõ những dòng đó ngoài đời thực lại là nhân viên văn phòng, học sinh, sinh viên trông cực kỳ hiền lành.
 
-### beat b02 | register: research | layout: split_screen | bull: none | bg: navy | hud: minimal | shot: standard | mood: curious | pose: present | prop: clipboard | camera: pan_slow | trans: whip
+### beat b02 | register: research | shot: cutaway | mood: curious | pose: present | prop: clipboard | camera: pan_slow | trans: whip
 headline: JOHN SULER (2004): HIỆU ỨNG GIẢI ỨC CHẾ TRỰC TUYẾN
 kicker: CYBERPSYCHOLOGY & BEHAVIOR · 2004
 ```visual
 scene: QuoteCard
 media: social_media_screen
-heroStat: "2004"
-subLabel: "Khi bước vào màn hình, lớp phanh xã hội giúp con người kiềm chế ngoài đời thực tự động bị tháo bỏ."
-source: "John Suler (2004), The Online Disinhibition Effect, CyberPsychology & Behavior"
+author: "John Suler (2004)"
+journal: "CyberPsychology & Behavior · The Online Disinhibition Effect"
+quote: "Khi bước vào màn hình, lớp phanh xã hội giúp con người kiềm chế ngoài đời thực tự động bị tháo bỏ — biến người bình thường thành cực kỳ gay gắt."
+highlight: "tự động bị tháo bỏ"
 ```
 Năm hai nghìn không trăm linh bốn, nhà tâm lý học John Suler gọi hiện tượng này là Hiệu ứng Giải ức chế Trực tuyến — Online Disinhibition Effect. Ông nhận thấy khi bước lên không gian mạng, con người đồng loạt hạ thấp hàng rào tự kiểm soát: nó có thể tạo ra sự cởi mở tốt đẹp khi ai đó dám tâm sự chuyện sâu kín, nhưng mặt tối của nó lại biến những người bình thường trở nên cực kỳ hung hãn và vô cảm.
 
-### beat b03 | register: research | layout: boxed_card | bull: auto | bg: default | hud: minimal | shot: standard | mood: skeptical | pose: point_up | prop: magnifying_glass | camera: push_in | trans: bloom
+### beat b03 | register: research | shot: standard | mood: skeptical | pose: point_up | prop: magnifying_glass | camera: push_in | trans: bloom
 headline: 3 CÔNG TẮC TẮT SẠCH SỰ ĐỒNG CẢM SAU MÀN HÌNH
 kicker: CÁC YẾU TỐ CỐT LÕI CỦA JOHN SULER (2004)
 ```visual
@@ -109,20 +105,20 @@ source: "John Suler (2004), 6 Factors of Online Disinhibition"
 ```
 Trong giao tiếp trực tiếp, chỉ cần bạn lỡ nói một câu nặng lời, ngay lập tức bạn nhìn thấy đôi mắt người kia chùng xuống, gương mặt đỏ lên hay nụ cười tắt ngấm — và tín hiệu hình ảnh đó lập tức bật phanh đồng cảm trong não bạn. Nhưng qua màn hình, không có ánh mắt, không có giọng nói, lại có thêm lớp mặt nạ tài khoản ẩn danh và cảm giác ném đá xong bấm thoát app là xong. Hệ thống phanh đạo đức tự nhiên bị tắt ngóm.
 
-### beat b04 | register: research | layout: split_screen | bull: none | bg: default | hud: minimal | shot: standard | mood: worried | pose: shrug | prop: none | camera: pan_slow | trans: wipe
+### beat b04 | register: research | shot: standard | mood: worried | pose: shrug | prop: none | camera: pan_slow | trans: wipe
 headline: NÓI CHUYỆN TRỰC TIẾP VS BÌNH LUẬN SAU MÀN HÌNH
 ```visual
 scene: SplitCompare
-leftBadge: "✕ SAU BÀN PHÍM ẨN DANH"
-leftTitle: "TẮT HẲN PHANH ĐỒNG CẢM"
-leftSub: "Không thấy cảm xúc người nghe -> Trút hết bực dọc cuộc sống thành lời cay nghiệt chỉ trong 5 giây."
+leftTitle: "Sau bàn phím ẩn danh"
+leftSub: "Không thấy cảm xúc người nghe -> Trút hết bực dọc cuộc sống thành lời cay nghiệt trong 5 giây."
+leftBad: true
 rightBadge: "PHÉP THỬ QUÁN CÀ PHÊ"
-rightTitle: "NGỒI ĐỐI DIỆN TRƯỚC MẶT NHAU"
-rightSub: "Nhớ rằng bên kia màn hình là một con người thật có cha mẹ, có nỗi buồn và giới hạn chịu đựng."
+rightTitle: "Ngồi đối diện trước mặt nhau"
+rightSub: "Nhớ rằng bên kia màn hình là một con người thật có nỗi buồn và giới hạn chịu đựng."
 ```
 Và điều ít ai nhận ra là: đôi khi những câu bình luận cay độc nhất lại đến từ chính những người đang tích tụ quá nhiều bất lực ngoài đời thật. Họ không dám cãi sếp, không dám nói với người nhà, nên lên mạng trút sạch áp lực vào một người xa lạ chẳng thể phản kháng.
 
-### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | hud: none | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: focus_close | trans: fade
+### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: focus_close | trans: fade
 headline: BẠN BẤM GỬI XONG RỒI QUÊN SAU 30 GIÂY...
 kicker: NHƯNG NGƯỜI ĐỌC THÌ SAO?
 ```visual
@@ -130,25 +126,31 @@ scene: TwistMoment
 twistSilence: true
 ```
 
-### beat b06 | register: research | layout: kinetic_type | bull: none | bg: crimson | hud: none | shot: standard | mood: confident | pose: present | prop: lightbulb | camera: push_in | trans: bloom
-headline: MỘT CÂU NÓI VÔ TÌNH BẠN GÕ TRONG 5 GIÂY CÓ THỂ LÀM AI ĐÓ MẤT NGỦ CẢ TUẦN.
-kicker: PHÉP THỬ TRƯỚC KHI BẤM GỬI
+### beat b06 | register: research | shot: standard | mood: confident | pose: present | prop: lightbulb | camera: push_in | trans: bloom
+headline: PHÉP THỬ 3 GIÂY TRƯỚC KHI BẤM GỬI MỘT BÌNH LUẬN GAY GẮT
+kicker: GIỮ PHANH ĐỒNG CẢM SAU MÀN HÌNH
+stamp: "DỪNG 3 GIÂY"
+stamp_tone: teal
 ```visual
-scene: KineticStatHero
-ghostText: "STOP"
-subLabel: "Trước khi gửi bất kỳ bình luận gay gắt nào, hãy dùng đúng 1 phép thử: 'Nếu người đó đang ngồi đối diện bàn cà phê, mình có dám nói y nguyên câu này không?'"
-bullets:
-  - "Nếu KHÔNG dám nói trước mặt -> Xóa đi, đừng bấm gửi!"
-  - "Gặp bình luận độc hại nhắm vào mình -> Nhớ hiệu ứng Suler để không tự đau vì cơn giận của người lạ"
+scene: ConceptDiagram
+variant: positive
+nodes:
+  - label: "Áp dụng phép thử quán cà phê"
+    sub: "'Nếu người đó ngồi đối diện trước mặt, mình có dám nói nguyên câu này không?'"
+    tone: "gold"
+  - label: "Không dám nói trực tiếp -> Xóa ngay, đừng gửi"
+    sub: "Câu bạn gõ trong 5 giây rồi quên có thể làm người đọc mất ngủ cả tuần."
+    tone: "mint"
+  - label: "Gặp bình luận độc hại -> Nhớ hiệu ứng Suler"
+    sub: "Đừng tự làm đau mình vì cơn bực dọc ngoài đời của một người xa lạ."
+    tone: "mint"
 ```
 Một câu chê bai bạn gõ trong lúc bực bội rồi quên sạch sau ba mươi giây, nhưng với người đọc ở đầu dây bên kia, nó có thể trở thành vết cứa kéo dài cả tuần. Hãy tự cài một phép thử rất đơn giản: nếu câu đó bạn không đủ can đảm nói thẳng khi ngồi đối diện người ta ở quán cà phê, thì đừng bao giờ bấm nút gửi.
 
-### beat b07 | register: casual | layout: hero_host | bull: left | bg: default | hud: minimal | shot: standard | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
-headline: BẠN TỪNG BẮT GẶP MỘT BÌNH LUẬN TỬ TẾ NÀO TRÊN MẠNG KHIẾN MÌNH ẤM LÒNG MÃI KHÔNG?
-kicker: BÒ HỌC TÂM LÝ · BHTL-S33
+### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
+headline: BẠN TỪNG ĐỌC ĐƯỢC BÌNH LUẬN TỬ TẾ NÀO KHIẾN MÌNH ẤM LÒNG MÃI KHÔNG?
+kicker: BÒ HỌC TÂM LÝ · TẬP S33
 ```visual
 scene: HostStage
-media: smartphone_subway
-callout: "Mạng xã hội có thể khuếch đại sự cay nghiệt — nhưng cũng có thể lan tỏa sự dịu dàng nếu mỗi người dừng lại 3 giây trước khi gõ."
 ```
 Bàn phím có thể làm đau người khác, nhưng cũng có thể chữa lành một ngày tồi tệ của ai đó. Hãy giữ cho góc mạng xã hội của mình tử tế hơn một chút nhé!

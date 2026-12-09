@@ -42,7 +42,7 @@ export const KineticStatHero: React.FC<{
     ? decimals > 0
       ? curNum.toFixed(decimals).replace(".", ",")
       : Math.round(curNum).toLocaleString("vi-VN")
-    : String(props.statValue || "100%");
+    : String(props.statValue || props.heroStat || "100%");
 
   const displayStat = hasNum
     ? `${props.statPrefix || ""}${formattedNum}${props.statSuffix || ""}`

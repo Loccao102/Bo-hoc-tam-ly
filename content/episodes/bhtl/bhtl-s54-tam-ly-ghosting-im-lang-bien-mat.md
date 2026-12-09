@@ -6,8 +6,6 @@ lang: vi
 format: short
 theme: mind-lab
 outfit: mind
-art_style: noir_dossier
-hud_style: minimal
 audio_style: documentary
 music_preset: zine_documentary
 target_lufs: -14.5
@@ -59,31 +57,29 @@ media:
 
 ## ch01 | Giải mã tâm lý đằng sau hành vi "Ghosting"
 
-### beat b01 | register: casual | layout: full_bleed_photo | bull: pip | hud: cinema | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: push_in | trans: fade
-headline: HÔM QUA CÒN CHÚC NGỦ NGON · HÔM NAY BỖNG BỐC HƠI KHÔNG MỘT DÒNG TIN NHẮN?
+### beat b01 | register: casual | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: push_in | trans: fade
+headline: HÔM QUA CÒN CHÚC NGỦ NGON · HÔM NAY BỐC HƠI KHÔNG MỘT DÒNG TIN NHẮN?
 kicker: NỖI ĐAU KHÔNG LỜI GIẢI THÍCH · BHTL-S54
 ```visual
 scene: HostStage
 media: empty_street_night
-tone: coral
-heroStat: "BIẾN MẤT"
-subLabel: "Càng thân thiết hôm trước, cú im lặng hôm sau càng khiến người ở lại tự nghi ngờ chính giá trị của mình."
 ```
 Có một kiểu kết thúc đau hơn cả một câu nói thẳng "mình không hợp nhau": đó là hôm qua hai người vẫn còn nhắn tin cười nói tới khuya, nhưng từ sáng nay trở đi, mọi tin nhắn của bạn đều rơi vào khoảng không. Không cãi vã, không giải thích, không tạm biệt — người kia cứ thế biến mất như bóng ma. Tâm lý học hiện đại gọi hành vi này là Ghosting.
 
-### beat b02 | register: research | layout: split_screen | bull: none | bg: default | hud: minimal | shot: standard | mood: thinking | pose: present | prop: clipboard | camera: pan_slow | trans: whip
-headline: NGHIÊN CỨU CỦA GILI FREEDMAN (2019): AI LÀ NGƯỜI DỄ CHỌN GHOSTING NHẤT?
+### beat b02 | register: research | shot: cutaway | mood: thinking | pose: present | prop: clipboard | camera: pan_slow | trans: whip
+headline: NGHIÊN CỨU GILI FREEDMAN (2019): AI DỄ CHỌN GHOSTING NHẤT?
 kicker: JOURNAL OF SOCIAL AND PERSONAL RELATIONSHIPS · 2019
 ```visual
 scene: QuoteCard
 media: smartphone_subway
-heroStat: "2019"
-subLabel: "Những người tin vào 'định mệnh hợp hay không ngay từ đầu' dễ cắt liên lạc đột ngột hơn hẳn khi thấy trục trặc nhỏ."
-source: "Freedman, Powell, Le & Williams (2019), JSPR"
+author: "Gili Freedman, Powell, Le & Williams (2019)"
+journal: "Journal of Social and Personal Relationships (JSPR)"
+quote: "Những người tin mối quan hệ là chuyện 'định mệnh hợp hay không ngay từ đầu' có xu hướng cắt liên lạc đột ngột cao hơn hẳn khi gặp trục trặc nhỏ."
+highlight: "cắt liên lạc đột ngột cao hơn hẳn"
 ```
 Năm hai nghìn mười chín, nhóm nghiên cứu của nhà tâm lý học Gili Freedman cùng cộng sự công bố công trình trên tạp chí Journal of Social and Personal Relationships khảo sát hàng nghìn người trưởng thành về hiện tượng Ghosting. Họ phát hiện một điều cực kỳ đáng suy ngẫm: những người tin rằng mối quan hệ là chuyện "định mệnh — hoặc sinh ra đã hợp, hoặc không hợp thì bỏ" có xu hướng chọn biến mất im lặng cao hơn hẳn, thay vì ngồi lại trao đổi thẳng thắn.
 
-### beat b03 | register: research | layout: boxed_card | bull: auto | bg: default | hud: minimal | shot: standard | mood: skeptical | pose: point_up | prop: magnifying_glass | camera: push_in | trans: bloom
+### beat b03 | register: research | shot: standard | mood: skeptical | pose: point_up | prop: magnifying_glass | camera: push_in | trans: bloom
 headline: BÊN TRONG ĐẦU NGƯỜI GHOSTING THỰC SỰ ĐANG NGHĨ GÌ?
 kicker: KHÔNG PHẢI LÚC NÀO CŨNG LÀ SỰ NHẪN TÂM
 ```visual
@@ -108,20 +104,20 @@ source: "Freedman et al. (2019), Ghosting and Destiny"
 ```
 Nói một cách công bằng, phần lớn người chọn Ghosting không phải những kẻ máu lạnh thích nhìn người khác đau khổ. Ngược lại, nhiều người trong số họ lại cực kỳ hèn nhát trước xung đột: họ sợ cảm giác khó xử khi phải nói lời từ chối, sợ phải nhìn đối phương buồn, và tự lừa dối bản thân rằng "thôi im im rồi người ta tự hiểu, đỡ đau hơn nói thẳng".
 
-### beat b04 | register: research | layout: split_screen | bull: none | bg: default | hud: minimal | shot: standard | mood: worried | pose: shrug | prop: none | camera: pan_slow | trans: wipe
+### beat b04 | register: research | shot: standard | mood: worried | pose: shrug | prop: none | camera: pan_slow | trans: wipe
 headline: NÓI THẲNG TỬ TẾ VS IM LẶNG BIẾN MẤT
 ```visual
 scene: SplitCompare
-leftBadge: "✕ IM LẶNG BIẾN MẤT"
-leftTitle: "TƯỚC MẤT SỰ KHÉP LẠI (CLOSURE)"
-leftSub: "Người bị bỏ lại rơi vào vòng lặp tự trách: 'Mình nói gì sai à? Mình không đủ tốt sao?'"
+leftTitle: "Im lặng biến mất (Ghosting)"
+leftSub: "Tước mất sự khép lại (Closure) — khiến người ở lại tự dằn vặt 'mình sai ở đâu?'"
+leftBad: true
 rightBadge: "NÓI THẲNG TỬ TẾ"
-rightTitle: "ĐAU MỘT LẦN RỒI ĐƯỢC THẢ LỎNG"
+rightTitle: "Đau một lần rồi được thả lỏng"
 rightSub: "Biết rõ lý do giúp bộ não chấp nhận thực tế, ngừng chờ đợi và sớm bước tiếp."
 ```
 Nhưng sự im lặng ấy lại là thứ tàn nhẫn nhất với người ở lại. Vì không có dấu chấm hết rõ ràng, bộ não của người bị Ghosting sẽ tự lấp đầy khoảng trống bằng hàng trăm giả thuyết tự dằn vặt: "Hay tại câu hôm qua mình nhắn vô duyên quá? Hay tại mình không đủ tốt?"
 
-### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | hud: none | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: focus_close | trans: fade
+### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: focus_close | trans: fade
 headline: SỰ IM LẶNG CỦA HỌ KHÔNG PHẢI BẢNG CHẤM ĐIỂM GIÁ TRỊ CỦA BẠN...
 kicker: NÓI THẲNG VÀO LÒNG NGƯỜI
 ```visual
@@ -129,26 +125,31 @@ scene: TwistMoment
 twistSilence: true
 ```
 
-### beat b06 | register: research | layout: kinetic_type | bull: none | bg: crimson | hud: none | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in | trans: bloom
-headline: SỰ IM LẶNG ĐÓ CHÍNH LÀ CÂU TRẢ LỜI — VỀ NĂNG LỰC GIAO TIẾP CỦA CHÍNH HỌ.
+### beat b06 | register: research | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in | trans: bloom
+headline: SỰ IM LẶNG ĐÓ LÀ CÂU TRẢ LỜI VỀ NĂNG LỰC GIAO TIẾP CỦA HỌ
 kicker: GIỮ LẠI LÒNG TỰ TRỌNG
+stamp: "ĐỪNG TỰ TRÁCH"
+stamp_tone: teal
 ```visual
-scene: KineticStatHero
-ghostText: "END"
-subLabel: "Một người không đủ trưởng thành để nói nổi một câu tạm biệt tử tế, cũng sẽ không đủ vững vàng để đi cùng bạn lúc khó khăn."
-bullets:
-  - "Đừng cố nhắn thêm 10 tin để đòi lời giải thích từ người đã chọn im lặng"
-  - "Coi sự biến mất là dấu chấm hết rõ ràng nhất để tự giải thoát cho mình"
-  - "Và ngược lại: nếu hết duyên với ai, hãy tử tế nhắn đúng 1 câu rõ ràng"
+scene: ConceptDiagram
+variant: positive
+nodes:
+  - label: "Ngừng nhắn thêm 10 tin đòi lời giải thích"
+    sub: "Người đã chọn im lặng hiếm khi đủ trưởng thành để cho bạn câu trả lời công bằng."
+    tone: "gold"
+  - label: "Coi sự biến mất là dấu chấm hết rõ ràng nhất"
+    sub: "Không đủ can đảm nhắn 1 câu tạm biệt tử tế -> Họ đã giúp bạn tiết kiệm thời gian."
+    tone: "teal"
+  - label: "Chính mình hãy chọn tử tế khi muốn dừng lại"
+    sub: "Hai dòng nhắn rõ ràng, nhẹ nhàng đáng giá hơn ngàn lần sự im lặng."
+    tone: "mint"
 ```
 Sự im lặng của một người chọn biến mất chưa bao giờ là thước đo giá trị con người bạn. Nó chỉ là tấm gương phản chiếu sự thiếu trưởng thành trong cách họ đối diện với cảm xúc khó chịu. Một người không đủ dũng cảm để nhắn nổi một câu tạm biệt tử tế, thực ra đã giúp bạn tiết kiệm rất nhiều thời gian rồi.
 
-### beat b07 | register: casual | layout: hero_host | bull: right | bg: default | hud: minimal | shot: standard | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
-headline: NẾU TỪNG BỊ GHOSTING, BẠN ĐÃ MẤT BAO LÂU ĐỂ THÔI TỰ TRÁCH CHÍNH MÌNH?
-kicker: BÒ HỌC TÂM LÝ · BHTL-S54
+### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
+headline: NẾU TỪNG BỊ GHOSTING, BẠN MẤT BAO LÂU ĐỂ THÔI TỰ TRÁCH MÌNH?
+kicker: BÒ HỌC TÂM LÝ · TẬP S54
 ```visual
 scene: HostStage
-media: phone_notebook_table
-callout: "Đừng quên: chính mình cũng hãy tập thói quen nói thẳng nhẹ nhàng thay vì để ai đó phải chờ trong im lặng nhé."
 ```
 Và nếu một ngày bạn là người muốn dừng lại, chỉ cần hai dòng ngắn gọn, chân thành và rõ ràng — sự tử tế đó đáng giá hơn ngàn lần sự im lặng. Bạn đã từng bị ai đó bốc hơi không một lời giải thích chưa? Kể lại trải nghiệm của bạn bên dưới nhé.

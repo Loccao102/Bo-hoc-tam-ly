@@ -6,8 +6,6 @@ lang: vi
 format: short
 theme: mind-lab
 outfit: mind
-art_style: blueprint_lab
-hud_style: minimal
 audio_style: documentary
 music_preset: zine_documentary
 target_lufs: -14.5
@@ -60,31 +58,29 @@ media:
 
 ## ch01 | Hiệu ứng Zoom Fatigue — Vì sao họp online lại hút sạch sức lực?
 
-### beat b01 | register: casual | layout: full_bleed_photo | bull: pip | hud: cinema | shot: standard | mood: exhausted | pose: exhausted | prop: none | camera: push_in | trans: fade
-headline: NGỒI YÊN TRONG PHÒNG MÁY LẠNH HỌP ONLINE 1 TIẾNG · TẮT MÁY XONG ĐẦU ỐC RŨ RƯỢI?
+### beat b01 | register: casual | shot: closeup | mood: exhausted | pose: exhausted | prop: none | camera: push_in | trans: fade
+headline: NGỒI PHÒNG MÁY LẠNH HỌP ONLINE 1 TIẾNG · TẮT MÁY XONG ĐẦU RŨ RƯỢI?
 kicker: NỖI ĐAU DÂN VĂN PHÒNG · BHTL-S52
 ```visual
 scene: HostStage
 media: laptop_hands_work
-tone: coral
-heroStat: "1 GIỜ"
-subLabel: "Rõ ràng chẳng phải đi lại nắng nôi, nhưng họp qua màn hình lại vắt kiệt sức gấp nhiều lần họp trực tiếp."
 ```
 Bạn có thấy một nghịch lý cực kỳ hài hước của thời đại làm việc từ xa không? Ngồi phòng máy lạnh, mặc áo sơ mi quần đùi, chẳng phải chạy xe ngoài đường một bước nào — vậy mà họp online xong đúng một tiếng, đầu óc lại nặng trĩu và kiệt sức hơn cả ngồi họp trực tiếp ở công ty ba tiếng đồng hồ. Khoa học gọi chính xác hội chứng này là Zoom Fatigue.
 
-### beat b02 | register: research | layout: split_screen | bull: none | bg: navy | hud: minimal | shot: standard | mood: curious | pose: present | prop: clipboard | camera: pan_slow | trans: whip
+### beat b02 | register: research | shot: cutaway | mood: curious | pose: present | prop: clipboard | camera: pan_slow | trans: whip
 headline: GS. JEREMY BAILENSON (2021, STANFORD): 4 NGUYÊN NHÂN QUÁ TẢI PHI NGÔN NGỮ
 kicker: TECHNOLOGY, MIND, AND BEHAVIOR · 2021
 ```visual
 scene: QuoteCard
 media: stanford_main_quad
-heroStat: "4 LỖI"
-subLabel: "Màn hình gọi video phá vỡ hoàn toàn những quy tắc khoảng cách và ánh mắt mà bộ não tiến hóa hàng triệu năm để quen thuộc."
-source: "Jeremy Bailenson (2021), Nonverbal Overload, Stanford VHIL"
+author: "GS. Jeremy Bailenson (2021)"
+journal: "Technology, Mind, and Behavior · Đại học Stanford VHIL"
+quote: "Màn hình gọi video phá vỡ hoàn toàn những quy tắc khoảng cách và ánh mắt mà bộ não con người tiến hóa hàng triệu năm để quen thuộc."
+highlight: "phá vỡ hoàn toàn những quy tắc khoảng cách"
 ```
 Năm hai nghìn hai mươi mốt, giáo sư Jeremy Bailenson, giám đốc phòng thí nghiệm Tương tác Ảo tại Đại học Stanford, công bố nghiên cứu học thuật đầu tiên giải phẫu chính xác bốn lý do khiến cuộc gọi video bào mòn não bộ con người khủng khiếp đến vậy.
 
-### beat b03 | register: research | layout: boxed_card | bull: auto | bg: default | hud: minimal | shot: standard | mood: shocked | pose: point_up | prop: brain | camera: push_in | trans: bloom
+### beat b03 | register: research | shot: standard | mood: shocked | pose: point_up | prop: brain | camera: push_in | trans: bloom
 headline: 3 THỦ PHẠM ÂM THẦM BÀO MÒN NÃO TRONG MỖI CUỘC HỌP ONLINE
 kicker: PHÂN TÍCH TỪ PHÒNG THÍ NGHIỆM STANFORD
 ```visual
@@ -109,13 +105,17 @@ source: "Bailenson (2021), Four Causes of Zoom Fatigue, Stanford"
 ```
 Thứ nhất, trong phòng họp thật, mọi người nhìn vào sổ tay, nhìn lên bảng, hiếm khi nhìn chằm chằm sát mặt nhau. Nhưng trên màn hình gọi video, khuôn mặt ai cũng phóng to cận cảnh và hướng thẳng vào mắt bạn suốt một tiếng — kích hoạt trạng thái cảnh giác cao độ của hệ thần kinh. Thứ hai và mệt nhất: khung hình tự xem chính mình. Hãy tưởng tượng đi họp ngoài đời mà có một người đi theo cầm tấm gương soi dí sát mặt bạn suốt sáu mươi phút — bạn sẽ tự soi biểu cảm mình mệt đến mức nào!
 
-### beat b04 | register: research | layout: floating | bull: pip | bg: default | hud: minimal | shot: standard | mood: thinking | pose: think_chin | prop: stopwatch | camera: pan_slow | trans: wipe
+### beat b04 | register: research | shot: cutaway | mood: thinking | pose: think_chin | prop: stopwatch | camera: pan_slow | trans: wipe
 headline: CỘNG THÊM GÁNH NẶNG "DIỄN NGÔN NGỮ CƠ THỂ" GẤP ĐÔI
 kicker: NGUYÊN NHÂN THỨ 4 CỦA STANFORD
+stamp: "QUÁ TẢI 2X"
+stamp_tone: red
 ```visual
 scene: DataStory
+chartTitle: "SO SÁNH TẢI NHẬN THỨC KHI HỌP (BAILENSON, 2021)"
+sampleBadge: "STANFORD VHIL"
 heroStat: "GẤP 2X"
-heroLabel: "Não phải gồng gấp đôi để vừa phát tín hiệu quá lố vào camera, vừa đoán thái độ người khác qua đường truyền giật lag."
+heroLabel: "Não phải gồng gấp đôi để vừa diễn tín hiệu rõ vào camera, vừa đoán thái độ qua đường truyền."
 maxValue: 100
 bars:
   - label: "Tải nhận thức khi họp trực tiếp (đọc không khí tự nhiên)"
@@ -125,12 +125,12 @@ bars:
   - label: "Tải nhận thức khi họp video full màn hình + bật Self-View"
     value: 92
     valueText: "Quá tải nặng"
-    tone: "coral"
+    tone: "red"
 source: "Jeremy Bailenson (2021), Stanford University"
 ```
 Chưa hết, vì camera chỉ thu từ vai trở lên, nên để chứng tỏ mình đang lắng nghe, bạn phải cố gật đầu thật mạnh, cười thật rõ vào ống kính. Vừa phải tự soi mình, vừa phải ngồi bất động trong khung vuông, vừa phải "diễn" cho rõ tín hiệu — bảo sao tắt máy xong là chỉ muốn nằm vật ra giường!
 
-### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | hud: none | shot: closeup | mood: confident | pose: think_chin | prop: none | camera: focus_close | trans: fade
+### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: confident | pose: think_chin | prop: none | camera: focus_close | trans: fade
 headline: BẠN KHÔNG HỀ LƯỜI HỌP...
 kicker: MẸO GIẢM MỆT NGAY LẬP TỨC
 ```visual
@@ -138,26 +138,31 @@ scene: TwistMoment
 twistSilence: true
 ```
 
-### beat b06 | register: research | layout: kinetic_type | bull: none | bg: teal | hud: cinema | shot: standard | mood: excited | pose: point_up | prop: lightbulb | camera: push_in | trans: bloom
-headline: CHỈ CẦN BẤM ĐÚNG 1 NÚT "ẨN CHẾ ĐỘ TỰ XEM MÌNH" — NÃO BẠN ĐÃ NHẸ HƠN MỘT NỬA!
-kicker: 3 MẸO CHỐNG ZOOM FATIGUE TỪ STANFORD
+### beat b06 | register: research | shot: standard | mood: excited | pose: point_up | prop: lightbulb | camera: push_in | trans: bloom
+headline: 3 MẸO CHỐNG ZOOM FATIGUE TỪ STANFORD — GIẢM MỆT NGAY LẬP TỨC!
+kicker: ÁP DỤNG NGAY TRONG CUỘC HỌP TIẾP THEO
+stamp: "HIDE SELF-VIEW"
+stamp_tone: teal
 ```visual
-scene: KineticStatHero
-ghostText: "HIDE"
-subLabel: "Thử áp dụng ngay trong cuộc họp tiếp theo để cảm nhận sự khác biệt rõ rệt!"
-bullets:
-  - "Bấm 'Hide Self-View' (Ẩn khung hình mặt mình) ngay khi chỉnh góc xong"
-  - "Thu nhỏ cửa sổ họp thay vì phóng toàn màn hình để khuôn mặt đỡ áp sát"
-  - "Đẩy bàn phím ra xa hơn một chút hoặc đứng dậy nghe những đoạn chỉ cần âm thanh"
+scene: ConceptDiagram
+variant: positive
+nodes:
+  - label: "Bấm 'Hide Self-View' (Ẩn khung hình mặt mình)"
+    sub: "Người khác vẫn thấy bạn bình thường, nhưng chiếc gương vô hình trước mặt biến mất ngay!"
+    tone: "mint"
+  - label: "Thu nhỏ cửa sổ họp thay vì phóng toàn màn hình"
+    sub: "Giảm kích thước khuôn mặt đối phương giúp não bớt bật chế độ căng thẳng cận cảnh."
+    tone: "gold"
+  - label: "Đứng dậy đi lại ở những đoạn chỉ cần nghe âm thanh"
+    sub: "Giải phóng cơ thể khỏi khung webcam giúp tư duy lưu thông rõ rệt."
+    tone: "mint"
 ```
 Tin vui là giáo sư Bailenson cũng chỉ ra cách giải cực kỳ đơn giản: ngay khi căn góc camera xong, hãy bấm nút "Ẩn chế độ tự xem mình" — người khác vẫn thấy bạn bình thường, nhưng chiếc gương vô hình trước mặt bạn sẽ biến mất. Đồng thời thu nhỏ cửa sổ gọi lại thay vì để tràn màn hình, bạn sẽ thấy cuộc họp nhẹ nhàng hơn gấp đôi ngay lập tức.
 
-### beat b07 | register: casual | layout: hero_host | bull: right | bg: default | hud: minimal | shot: standard | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
+### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
 headline: MỖI TUẦN BẠN ĐANG PHẢI HỌP ONLINE BAO NHIÊU TIẾNG RỒI?
-kicker: BÒ HỌC TÂM LÝ · BHTL-S52
+kicker: BÒ HỌC TÂM LÝ · TẬP S52
 ```visual
 scene: HostStage
-media: phone_notebook_table
-callout: "Lưu lại mẹo 'Hide Self-View' này gửi cho đồng nghiệp để cả team bớt sập nguồn sau giờ họp nhé!"
 ```
 Gửi ngay mẹo ẩn khung tự xem mình này cho đồng nghiệp cùng công ty, và bình luận bên dưới xem kỷ lục họp online dài nhất bạn từng chịu đựng là mấy tiếng nhé!

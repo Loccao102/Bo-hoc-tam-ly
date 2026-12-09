@@ -8,8 +8,11 @@ import { AlignedBeat, OutfitId, ThemeId } from "../types";
 const BADGE_BG: Record<string, string> = {
   gold: "#E8A625",
   coral: "#D6493A",
+  red: "#D6493A",
+  teal: "#2C7A7B",
   muted: "#6E6A63",
   mint: "#2E7D4F",
+  sage: "#2E7D4F",
 };
 
 export const ConceptDiagram: React.FC<{

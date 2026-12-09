@@ -6,8 +6,6 @@ lang: vi
 format: short
 theme: warm-paper
 outfit: mind
-art_style: vintage_newspaper
-hud_style: minimal
 audio_style: documentary
 music_preset: zine_documentary
 target_lufs: -14.5
@@ -60,43 +58,43 @@ media:
 
 ## ch01 | Hiệu ứng "Trí khôn cầu thang" sau cuộc cãi nhau
 
-### beat b01 | register: casual | layout: kinetic_type | bull: pip | bg: crimson | hud: none | shot: closeup | mood: angry | pose: shrug | prop: none | camera: shake | trans: fade
-headline: LÚC BỊ MẮNG THÌ ỨA NƯỚC MẮT CỨNG HỌNG · TỐI ĐI TẮM LẠI THÀNH "CHIẾN THẦN PHẢN BIỆN"?
+### beat b01 | register: casual | shot: closeup | mood: angry | pose: shrug | prop: none | camera: shake | trans: fade
+headline: LÚC BỊ MẮNG THÌ CỨNG HỌNG · TỐI ĐI TẮM LẠI THÀNH "CHIẾN THẦN PHẢN BIỆN"?
 kicker: NỖI ẤM ỨC QUỐC DÂN · BHTL-S35
 ```visual
-scene: KineticStatHero
-ghostText: "00:00"
-subLabel: "Cảm giác quay lại phòng tắm một mình, tự đóng hai vai cãi thắng áp đảo trong đầu — ai chưa từng dính mới lạ!"
+scene: HostStage
+media: vintage_clock_desk
 ```
 Thú thật đi: đã bao nhiêu lần bạn bị ai đó nói kháy hoặc trách oan giữa chốn đông người, ngay lúc ấy đầu óc bỗng trắng xóa, cổ họng nghẹn ứ chẳng thốt nổi câu nào ra hồn — nhưng tối về đứng dưới vòi hoa sen, bạn lại tuôn ra được cả bài diễn văn phản biện sắc lẹm đến mức tự vỗ đùi tiếc hùi hụi: "Biết thế lúc chiều nói câu này cho họ tắt điện!"
 
-### beat b02 | register: research | layout: split_screen | bull: none | bg: default | hud: minimal | shot: standard | mood: curious | pose: present | prop: clipboard | camera: pan_slow | trans: whip
+### beat b02 | register: research | shot: cutaway | mood: curious | pose: present | prop: clipboard | camera: pan_slow | trans: whip
 headline: DENIS DIDEROT (1773) VÀ CỤM TỪ "TRÍ KHÔN CẦU THANG"
 kicker: CÂU CHUYỆN 250 NĂM TUỔI TẠI PARIS
 ```visual
 scene: QuoteCard
 media: denis_diderot_1767
-heroStat: "1773"
-subLabel: "Diderot bị một vị khách châm chọc trong bữa tiệc — phải đến lúc bước xuống chân cầu thang nhà người ta, ông mới nghĩ ra câu đáp trả cực đắt."
-source: "Denis Diderot (1773), Paradoxe sur le comédien"
+author: "Denis Diderot (1773)"
+journal: "Paradoxe sur le comédien · L'esprit de l'escalier"
+quote: "Người nhạy cảm luôn á khẩu đúng giây phút bị châm chọc — chỉ đến khi bước xuống tới chân cầu thang, câu đáp trả sắc bén nhất mới chịu bật ra!"
+highlight: "bước xuống tới chân cầu thang"
 ```
 Hóa ra nỗi ấm ức này đã ám ảnh loài người ít nhất hai trăm năm mươi năm rồi. Năm một nghìn bảy trăm bảy mươi ba, triết gia người Pháp Denis Diderot kể lại một kỷ niệm nhớ đời: tại một bữa tiệc lớn, ông bị ai đó buông lời châm biếm làm cho á khẩu tại chỗ. Mãi đến khi tiệc tàn, lúc ông bước xuống tới chân cầu thang để ra về, câu đối đáp hoàn hảo nhất mới bật ra trong đầu — và ông đặt tên cho nó là "Trí khôn cầu thang".
 
-### beat b03 | register: research | layout: boxed_card | bull: auto | bg: default | hud: minimal | shot: standard | mood: shocked | pose: point_up | prop: brain | camera: push_in | trans: bloom
-headline: CHUYỆN GÌ XẢY RA TRONG NÃO BẠN ĐÚNG GIÂY PHÚT CÃI NHAU?
+### beat b03 | register: research | shot: standard | mood: shocked | pose: point_up | prop: brain | camera: push_in | trans: bloom
+headline: CHUYỆN GÌ XẢY RA TRONG NÃO ĐÚNG GIÂY PHÚT CÃI NHAU?
 kicker: CƠ CHẾ KHÓA VÙNG NGÔN NGỮ KHI BỊ ĐE DỌA
 ```visual
 scene: SplitCompare
-leftBadge: "✕ LÚC ĐANG CĂNG THẲNG"
-leftTitle: "HẠCH HẠNH NHÂN CHIẾM QUYỀN"
-leftSub: "Não hiểu lời công kích như mối nguy sinh tồn -> Bơm adrenaline, tạm cắt nguồn của vùng lập luận và chọn từ."
+leftTitle: "Hạch hạnh nhân chiếm quyền"
+leftSub: "Não báo động đỏ, bơm adrenaline và tạm ngắt nguồn vùng lập luận & chọn từ."
+leftBad: true
 rightBadge: "LÚC ĐI TẮM AN TOÀN"
-rightTitle: "VỎ NÃO TRƯỚC TRÁN KHỞI ĐỘNG LẠI"
-rightSub: "Nhịp tim hạ xuống, không còn áp lực đối mặt -> Trung tâm ngôn ngữ hoạt động hết công suất trở lại."
+rightTitle: "Vỏ não trước trán tỉnh lại"
+rightSub: "Nhịp tim hạ xuống, không còn đối mặt -> Trung tâm ngôn ngữ chạy hết công suất."
 ```
 Khoa học thần kinh hiện đại giải thích cực kỳ gọn: ngay lúc bạn bị công kích bất ngờ, trung tâm báo động của não bộ là hạch hạnh nhân lập tức cướp quyền điều khiển để chuẩn bị chiến đấu hoặc bỏ chạy. Mà khi báo động đỏ bật lên, não sẽ tạm rút năng lượng khỏi vỏ não trước trán — nơi chuyên xử lý lý lẽ sắc bén và chọn lọc từ ngữ. Thế nên bạn không hề kém thông minh; hệ thống ngôn ngữ của bạn chỉ đang bị ngắt cầu dao tạm thời thôi.
 
-### beat b04 | register: research | layout: boxed_card | bull: auto | bg: default | hud: minimal | shot: standard | mood: thinking | pose: think_chin | prop: stopwatch | camera: pan_slow | trans: wipe
+### beat b04 | register: research | shot: standard | mood: thinking | pose: think_chin | prop: stopwatch | camera: pan_slow | trans: wipe
 headline: VÀ VÌ SAO NÃO CỨ TUA ĐI TUA LẠI CUỘC CÃI NHAU TRONG ĐẦU?
 kicker: VÒNG LẶP DIỄN TẬP PHỤC HỒI LÒNG TỰ TRỌNG
 ```visual
@@ -118,7 +116,7 @@ steps:
 ```
 Đến khi về nhà an toàn, vỏ não tỉnh lại và cảm thấy khó chịu vì "hồi chiều mình chưa kịp tự vệ". Vậy là nó mở lại cuộn băng ký ức, sửa lại lời thoại cho bạn thắng rực rỡ trong tưởng tượng để xoa dịu cảm giác bất lực. Chỉ có điều, càng tua đi tua lại, cơ thể bạn lại càng tiết thêm hoóc môn căng thẳng như thể đang cãi nhau thật thêm chục lần nữa.
 
-### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | hud: none | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: focus_close | trans: fade
+### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: focus_close | trans: fade
 headline: LÚC ẤY BẠN IM LẶNG KHÔNG PHẢI VÌ BẠN YẾU ĐUỐI...
 kicker: HÃY DỊU DÀNG VỚI CHÍNH MÌNH
 ```visual
@@ -126,12 +124,14 @@ scene: TwistMoment
 twistSilence: true
 ```
 
-### beat b06 | register: research | layout: floating | bull: pip | bg: dark | hud: minimal | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in | trans: bloom
-headline: MÀ VÌ BẠN CẦN 5 GIÂY ĐỂ KÉO LÝ TRÍ QUAY LẠI BÀN ĐÀM PHÁN
-kicker: CÂU "CÂU GIỜ" CỨU NGUY NGAY LẬP TỨC
+### beat b06 | register: research | shot: standard | mood: confident | pose: point_up | prop: lightbulb | camera: push_in | trans: bloom
+headline: MẸO "CÂU GIỜ" 10 GIÂY ĐỂ KÉO LÝ TRÍ QUAY LẠI BÀN ĐÀM PHÁN
+kicker: CỨU NGUY NGAY LẬP TỨC
+stamp: "MUA 10 GIÂY"
+stamp_tone: teal
 ```visual
 scene: ConceptDiagram
-media: vintage_clock_desk
+variant: positive
 nodes:
   - label: "Đừng cố bật lại ngay giây đầu tiên"
     sub: "Phản xạ nóng giận hiếm khi tạo ra câu nói sắc bén."
@@ -145,12 +145,10 @@ nodes:
 ```
 Lần sau bị ai đó nói câu khó nghe, đừng cố gồng mình phản công ngay giây đầu tiên khi máu đang dồn lên não. Chỉ cần hỏi ngược lại một câu thật bình tĩnh: "Ý bạn vừa nói cụ thể là sao nhỉ?" Câu hỏi đó lập tức trả quả bóng áp lực về phía đối phương, đồng thời mua cho vỏ não bạn đúng mười giây quý giá để lấy lại phong độ.
 
-### beat b07 | register: casual | layout: hero_host | bull: right | bg: default | hud: minimal | shot: standard | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
-headline: CÂU PHẢN BIỆN ĐỈNH NHẤT BẠN TỪNG NGHĨ RA... SAU KHI TẮM XONG LÀ GÌ?
-kicker: BÒ HỌC TÂM LÝ · BHTL-S35
+### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
+headline: CÂU PHẢN BIỆN ĐỈNH NHẤT BẠN NGHĨ RA... SAU KHI TẮM XONG LÀ GÌ?
+kicker: BÒ HỌC TÂM LÝ · TẬP S35
 ```visual
 scene: HostStage
-media: fmri_brain
-callout: "Thả nhẹ bình luận bên dưới để hội 'chiến thần phòng tắm' vào đồng cảm với nhau nhé!"
 ```
 Còn bạn thì sao, đã từng đứng dưới vòi sen và thắng mấy trăm cuộc tranh luận trong đầu rồi? Bình luận bên dưới cho hội chiến thần phòng tắm điểm danh nhé!
