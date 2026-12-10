@@ -16,6 +16,8 @@ venv/
 .env.local
 .env.*.local
 worker.local.json
+secrets/
+content/publish_log.json
 
 # Heavy rendered media (stored on Google Drive, never in Git)
 *.mp4

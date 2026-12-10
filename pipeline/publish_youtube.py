@@ -1,0 +1,305 @@
+#!/usr/bin/env python3
+"""Official YouTube Data API v3 uploader for Media Factory (BHTL, Loc Cao, MindBull).
+
+Features:
+- Per-channel OAuth 2.0 refresh tokens stored locally under secrets/publish/yt_token_<channel>.json
+- Resumable MP4 upload (Shorts 9:16 & Long-form 16:9) with native `publishAt` scheduling
+- Auto-parses Caption & Prompt.txt / Packaging.txt / episode.json
+- Optional thumbnail upload & first-comment posting
+- Safe `--dry-run` mode for verification before touching live channels
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SECRETS_DIR = ROOT / "secrets" / "publish"
+CLIENT_SECRET_PATH = SECRETS_DIR / "youtube_client_secret.json"
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.force-ssl",
+]
+
+
+def token_path(channel: str) -> Path:
+    return SECRETS_DIR / f"yt_token_{channel.lower().strip()}.json"
+
+
+def load_episode_bundle(episode_id_or_slug: str) -> dict:
+    """Locate episode directory, MP4, thumbnail, and parsed Caption/Title metadata."""
+    ep_dir = None
+    target = episode_id_or_slug.strip()
+    direct = ROOT / "episodes" / target
+    if direct.is_dir():
+        ep_dir = direct
+    else:
+        for d in sorted(glob.glob(str(ROOT / "episodes" / "*"))):
+            ej = Path(d) / "episode.json"
+            if ej.is_file():
+                try:
+                    data = json.loads(ej.read_text(encoding="utf-8"))
+                    if str(data.get("id", "")).upper() == target.upper() or str(data.get("slug", "")).lower() == target.lower():
+                        ep_dir = Path(d)
+                        break
+                except Exception:
+                    continue
+    if not ep_dir:
+        raise FileNotFoundError(f"Episode not found under episodes/: {episode_id_or_slug}")
+
+    ep_json_path = ep_dir / "episode.json"
+    ep_data = json.loads(ep_json_path.read_text(encoding="utf-8")) if ep_json_path.is_file() else {}
+    exports = ep_dir / "exports"
+    if not exports.is_dir():
+        raise FileNotFoundError(f"Exports folder not found: {exports}")
+
+    mp4s = sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
+    if not mp4s:
+        raise FileNotFoundError(f"No rendered MP4 found in {exports}")
+    mp4 = mp4s[0]
+
+    thumbs = sorted([p for p in exports.iterdir() if p.is_file() and p.name.lower().endswith("thumb.png")])
+    thumb = thumbs[0] if thumbs else None
+
+    pkg = ep_data.get("packaging") or {}
+    meta = ep_data.get("meta") or {}
+    channel = str(ep_data.get("channel") or "bhtl").strip().lower()
+    fmt = str(ep_data.get("format") or "short").strip().lower()
+
+    yt_title = (pkg.get("titleYt") or meta.get("title") or mp4.stem).strip()
+    if fmt == "short" and "#shorts" not in yt_title.lower() and len(yt_title) <= 92:
+        yt_title = f"{yt_title} #Shorts"
+    yt_title = yt_title[:100].strip()
+
+    # Build clean description from caption_and_prompt.txt or packaging/meta
+    cap_file = ep_dir / "caption_and_prompt.txt"
+    desc_parts = []
+    if cap_file.is_file():
+        raw_cap = cap_file.read_text(encoding="utf-8").strip()
+        # Extract TikTok/Reels caption block + Prompt block cleanly for YT description
+        m_cap = re.search(r"=== CAPTION ĐĂNG.*?===\s*(.*?)(?:\n=== TIÊU ĐỀ|\Z)", raw_cap, re.S)
+        if m_cap:
+            desc_parts.append(m_cap.group(1).strip())
+        m_prompt = re.search(r"=== PROMPT COPY-PASTE ===\s*(.*?)(?:\n=== LƯU Ý|\Z)", raw_cap, re.S)
+        if m_prompt:
+            desc_parts.append("--- PROMPT COPY-PASTE ---\n" + m_prompt.group(1).strip())
+    if not desc_parts:
+        if meta.get("subtitle"):
+            desc_parts.append(str(meta["subtitle"]).strip())
+        if pkg.get("pinComment"):
+            desc_parts.append(str(pkg["pinComment"]).strip())
+        if channel == "loccao":
+            desc_parts.append("#LocCao #ThucChienAI #CongViec2027 #Shorts")
+        elif channel == "mindbull":
+            desc_parts.append("#MindBull #Psychology #HumanBehavior #Shorts")
+        else:
+            desc_parts.append("#BoHocTamLy #TamLyHoc #GenZ #Shorts")
+
+    description = "\n\n".join(p for p in desc_parts if p).strip()[:4900]
+    pin_comment = str(pkg.get("pinComment") or "").strip()
+
+    tags_map = {
+        "loccao": ["Loc Cao", "AI thực chiến", "tự động hóa", "công việc 2027", "prompt AI"],
+        "bhtl": ["Bò Học Tâm Lý", "tâm lý học", "tâm lý xã hội", "Gen Z", "tâm lý tình yêu"],
+        "mindbull": ["MindBull", "psychology", "cognitive bias", "behavioral science", "sleep essay"],
+    }
+
+    return {
+        "id": str(ep_data.get("id") or ep_dir.name),
+        "slug": str(ep_data.get("slug") or ep_dir.name),
+        "channel": channel,
+        "format": fmt,
+        "mp4": str(mp4),
+        "thumb": str(thumb) if thumb else None,
+        "title": yt_title,
+        "description": description,
+        "pin_comment": pin_comment,
+        "tags": tags_map.get(channel, []),
+    }
+
+
+def get_youtube_service(channel: str, interactive_auth: bool = False):
+    try:
+        from google.auth.transport.requests import Request
+        from google.oauth2.credentials import Credentials
+        from google_auth_oauthlib.flow import InstalledAppFlow
+        from googleapiclient.discovery import build
+    except ImportError as exc:
+        raise RuntimeError(
+            "Thiếu thư viện Google API. Chạy: pip install google-api-python-client google-auth-oauthlib google-auth-httplib2"
+        ) from exc
+
+    SECRETS_DIR.mkdir(parents=True, exist_ok=True)
+    tpath = token_path(channel)
+    creds = None
+    if tpath.is_file():
+        creds = Credentials.from_authorized_user_file(str(tpath), SCOPES)
+
+    if not creds or not creds.valid:
+        if creds and creds.expired and creds.refresh_token:
+            creds.refresh(Request())
+            tpath.write_text(creds.to_json(), encoding="utf-8")
+        elif interactive_auth:
+            if not CLIENT_SECRET_PATH.is_file():
+                raise FileNotFoundError(
+                    f"Chưa có file OAuth Client Secret tại {CLIENT_SECRET_PATH}. Xem docs/AUTO_PUBLISH_SETUP.md."
+                )
+            flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET_PATH), SCOPES)
+            creds = flow.run_local_server(port=0, prompt="consent")
+            tpath.write_text(creds.to_json(), encoding="utf-8")
+        else:
+            raise RuntimeError(
+                f"Kênh '{channel}' chưa đăng nhập YouTube OAuth. Chạy: python pipeline/publish_youtube.py --auth --channel {channel}"
+            )
+
+    return build("youtube", "v3", credentials=creds)
+
+
+def publish_to_youtube(
+    episode: str,
+    channel: str | None = None,
+    title: str | None = None,
+    description: str | None = None,
+    privacy: str = "private",
+    publish_at: str | None = None,
+    post_comment: bool = False,
+    dry_run: bool = False,
+) -> dict:
+    bundle = load_episode_bundle(episode)
+    ch = (channel or bundle["channel"]).strip().lower()
+    final_title = (title or bundle["title"])[:100].strip()
+    final_desc = (description or bundle["description"])[:4900].strip()
+
+    status_body: dict = {"selfDeclaredMadeForKids": False}
+    if publish_at:
+        # YouTube requires privacyStatus='private' when setting publishAt
+        status_body["privacyStatus"] = "private"
+        status_body["publishAt"] = publish_at
+    else:
+        status_body["privacyStatus"] = privacy if privacy in ("public", "unlisted", "private") else "private"
+
+    body = {
+        "snippet": {
+            "title": final_title,
+            "description": final_desc,
+            "tags": bundle["tags"],
+            "categoryId": "27" if ch in ("bhtl", "mindbull") else "28",  # 27=Education, 28=Science & Tech
+            "defaultLanguage": "en" if ch == "mindbull" else "vi",
+        },
+        "status": status_body,
+    }
+
+    if dry_run:
+        return {
+            "ok": True,
+            "dry_run": True,
+            "platform": "youtube",
+            "channel": ch,
+            "episode_id": bundle["id"],
+            "mp4": bundle["mp4"],
+            "thumb": bundle["thumb"],
+            "token_configured": token_path(ch).is_file(),
+            "payload": body,
+        }
+
+    from googleapiclient.http import MediaFileUpload
+
+    yt = get_youtube_service(ch, interactive_auth=False)
+    media = MediaFileUpload(bundle["mp4"], chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+
+    resp = None
+    while resp is None:
+        status, resp = req.next_chunk()
+        if status:
+            print(f"[youtube] Uploading {bundle['id']}: {int(status.progress() * 100)}%", flush=True)
+
+    video_id = resp["id"]
+    url = f"https://youtube.com/shorts/{video_id}" if bundle["format"] == "short" else f"https://youtu.be/{video_id}"
+
+    # Upload custom thumbnail for long-form (and optionally shorts if allowed)
+    thumb_uploaded = False
+    if bundle["thumb"] and bundle["format"] != "short":
+        try:
+            yt.thumbnails().set(
+                videoId=video_id,
+                media_body=MediaFileUpload(bundle["thumb"], mimetype="image/png"),
+            ).execute()
+            thumb_uploaded = True
+        except Exception as e:
+            print(f"[youtube] Thumbnail skipped: {e}", flush=True)
+
+    comment_id = None
+    if post_comment and bundle["pin_comment"]:
+        try:
+            c_resp = yt.commentThreads().insert(
+                part="snippet",
+                body={
+                    "snippet": {
+                        "videoId": video_id,
+                        "topLevelComment": {"snippet": {"textOriginal": bundle["pin_comment"]}},
+                    }
+                },
+            ).execute()
+            comment_id = c_resp.get("id")
+        except Exception as e:
+            print(f"[youtube] Comment skipped: {e}", flush=True)
+
+    return {
+        "ok": True,
+        "dry_run": False,
+        "platform": "youtube",
+        "channel": ch,
+        "episode_id": bundle["id"],
+        "video_id": video_id,
+        "url": url,
+        "scheduled_at": publish_at,
+        "privacy": status_body["privacyStatus"],
+        "thumb_uploaded": thumb_uploaded,
+        "comment_id": comment_id,
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Upload episode MP4 to YouTube via official Data API v3")
+    ap.add_argument("--auth", action="store_true", help="Run 1-time OAuth browser login for a channel")
+    ap.add_argument("--channel", default=None, help="Channel key: bhtl | loccao | mindbull")
+    ap.add_argument("--episode", default=None, help="Episode ID (e.g. LC-01) or slug")
+    ap.add_argument("--title", default=None)
+    ap.add_argument("--description", default=None)
+    ap.add_argument("--privacy", default="private", choices=("public", "unlisted", "private"))
+    ap.add_argument("--publish-at", default=None, help="ISO-8601 schedule time, e.g. 2026-12-11T19:00:00+07:00")
+    ap.add_argument("--post-comment", action="store_true")
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+
+    if args.auth:
+        ch = (args.channel or "loccao").strip().lower()
+        yt = get_youtube_service(ch, interactive_auth=True)
+        me = yt.channels().list(part="snippet", mine=True).execute()
+        items = me.get("items") or []
+        cname = items[0]["snippet"]["title"] if items else "Unknown"
+        print(json.dumps({"ok": True, "channel": ch, "youtube_title": cname, "token": str(token_path(ch))}, ensure_ascii=False, indent=2))
+        return
+
+    if not args.episode:
+        ap.error("--episode is required unless --auth is set")
+
+    res = publish_to_youtube(
+        episode=args.episode,
+        channel=args.channel,
+        title=args.title,
+        description=args.description,
+        privacy=args.privacy,
+        publish_at=args.publish_at,
+        post_comment=args.post_comment,
+        dry_run=args.dry_run,
+    )
+    print(json.dumps(res, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

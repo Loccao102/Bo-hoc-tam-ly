@@ -16,11 +16,13 @@ import {
   RotateCcw,
   Save,
   Search,
+  Send,
   Settings,
   Square,
   Terminal,
   X,
 } from "lucide-react";
+import { PublishModal } from "@/components/PublishModal";
 import type { LocalEpisodeEnriched, LocalJob } from "@/lib/localRunner";
 import type { ChannelId, EpisodeStatus, JobType } from "@/lib/types";
 
@@ -171,6 +173,11 @@ export const StudioGui: React.FC = () => {
 
   // Supabase Settings Modal
   const [cfgModal, setCfgModal] = useState(false);
+  const [publishModal, setPublishModal] = useState<{
+    open: boolean;
+    tab: "publish" | "config";
+    episodeId: string | null;
+  }>({ open: false, tab: "publish", episodeId: null });
   const [cfgUrl, setCfgUrl] = useState("");
   const [cfgAnon, setCfgAnon] = useState("");
   const [cfgService, setCfgService] = useState("");
@@ -581,6 +588,20 @@ export const StudioGui: React.FC = () => {
             <Settings className="h-4 w-4 text-zinc-400" />
           </button>
 
+          <button
+            onClick={() => setPublishModal({ open: true, tab: "config", episodeId: null })}
+            className="flex w-full items-center justify-between rounded-xl border border-[#E2DFD7] bg-white px-3.5 py-2.5 text-left transition hover:border-zinc-400"
+          >
+            <div className="flex items-center gap-2.5">
+              <Send className="h-4 w-4 text-rose-600" />
+              <div>
+                <div className="text-sm font-semibold text-zinc-900">Tự đăng YT / FB</div>
+                <div className="text-xs text-zinc-500">Kết nối YouTube &amp; Fanpage</div>
+              </div>
+            </div>
+            <Settings className="h-4 w-4 text-zinc-400" />
+          </button>
+
           <div className="flex items-center justify-between rounded-xl bg-white/70 px-3.5 py-2.5 text-sm">
             <span className="font-medium text-zinc-600">Luồng CPU render</span>
             <select
@@ -967,14 +988,26 @@ export const StudioGui: React.FC = () => {
                             </button>
 
                             {ep.hasRenderedMp4 && ep.localSlug && (
-                              <button
-                                onClick={() => void openFolder(ep.localSlug!)}
-                                className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 text-sm font-semibold text-emerald-800 transition hover:bg-emerald-100"
-                                title="Mở thư mục thành phẩm trong Windows Explorer"
-                              >
-                                <FolderOpen className="h-4 w-4" />
-                                Mở file
-                              </button>
+                              <>
+                                <button
+                                  onClick={() => void openFolder(ep.localSlug!)}
+                                  className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 text-sm font-semibold text-emerald-800 transition hover:bg-emerald-100"
+                                  title="Mở thư mục thành phẩm trong Windows Explorer"
+                                >
+                                  <FolderOpen className="h-4 w-4" />
+                                  Mở file
+                                </button>
+                                <button
+                                  onClick={() =>
+                                    setPublishModal({ open: true, tab: "publish", episodeId: ep.id })
+                                  }
+                                  className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-3.5 text-sm font-semibold text-rose-800 transition hover:bg-rose-100"
+                                  title="Đăng hoặc lên lịch lên YouTube & Facebook Reels"
+                                >
+                                  <Send className="h-4 w-4" />
+                                  Đăng YT/FB
+                                </button>
+                              </>
                             )}
                           </>
                         ) : (
@@ -1130,6 +1163,18 @@ export const StudioGui: React.FC = () => {
           </div>
         </div>
       )}
+
+      <PublishModal
+        open={publishModal.open}
+        initialTab={publishModal.tab}
+        episodeId={publishModal.episodeId}
+        channel={channel}
+        onClose={() => setPublishModal((cur) => ({ ...cur, open: false }))}
+        onPublished={() => {
+          notify("Đã đăng / lên lịch thành công & cập nhật trạng thái!");
+          void fetchState();
+        }}
+      />
     </div>
   );
 };
