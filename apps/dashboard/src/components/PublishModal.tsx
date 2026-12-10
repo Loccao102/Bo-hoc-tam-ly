@@ -78,7 +78,6 @@ export const PublishModal: React.FC<PublishModalProps> = ({
       setHasYtSecret(Boolean(data.hasYoutubeClientSecret));
       if (data.channels) {
         setStatuses(data.channels);
-        setFbPageId(data.channels[cfgChannel]?.fbPageId || "");
       }
       if (data.preview) {
         setPubChannel((data.preview.channel as ChannelId) || channel);
@@ -88,7 +87,7 @@ export const PublishModal: React.FC<PublishModalProps> = ({
     } finally {
       setLoading(false);
     }
-  }, [episodeId, channel, cfgChannel]);
+  }, [episodeId, channel]);
 
   useEffect(() => {
     if (open) {
