@@ -427,6 +427,41 @@ def main() -> None:
             pk_lines.extend(["", "=== LƯU Ý THỰC CHIẾN ==="])
             pk_lines.extend(f"- {t}" for t in pkit["tips"])
         (out_dir / "prompt_kit.txt").write_text("\n".join(pk_lines).strip() + "\n", encoding="utf-8")
+
+        # Combined ready-to-post Caption & Prompt file (for TikTok / Reels / YouTube Shorts)
+        tt_title = pkg.get("titleTiktok") or ep["meta"]["title"]
+        yt_title = pkg.get("titleYt") or ep["meta"]["title"]
+        pin_cmt = pkg.get("pinComment") or ""
+        subtitle = (ep.get("meta") or {}).get("subtitle") or ""
+        kw = pkit.get("keyword") or ""
+        hashtags = "#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat"
+        if ep.get("channel") == "bhtl":
+            hashtags = "#BoHocTamLy #TamLyHoc #TamLyHocCuocSong #GenZ"
+        cap_lines = [
+            f"=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS ({ep['id']}) ===",
+            tt_title,
+        ]
+        if subtitle:
+            cap_lines.extend(["", subtitle])
+        if pin_cmt:
+            cap_lines.extend(["", pin_cmt])
+        elif kw:
+            cap_lines.extend(["", f"Bình luận chữ {kw} để nhận mẫu Prompt dùng ngay nhé 👇"])
+        cap_lines.extend(["", hashtags, "", "=== TIÊU ĐỀ YOUTUBE SHORTS ===", yt_title])
+        if pin_cmt:
+            cap_lines.extend(["", "=== BÌNH LUẬN GHIM (PIN COMMENT) ===", pin_cmt])
+        if pkg.get("nextEpisodeHook"):
+            cap_lines.extend(["", "=== HOOK TẬP TIẾP THEO ===", pkg["nextEpisodeHook"]])
+        cap_lines.extend(["", "=== PROMPT COPY-PASTE ==="])
+        if pkit.get("tool"):
+            cap_lines.append(f"Công cụ: {pkit['tool']}")
+        if pkit.get("title"):
+            cap_lines.append(f"Mẫu: {pkit['title']}")
+        cap_lines.extend(["", pkit["prompt"]])
+        if pkit.get("tips"):
+            cap_lines.extend(["", "=== LƯU Ý THỰC CHIẾN ==="])
+            cap_lines.extend(f"- {t}" for t in pkit["tips"])
+        (out_dir / "caption_and_prompt.txt").write_text("\n".join(cap_lines).strip() + "\n", encoding="utf-8")
     print(f"[dsl] Parsed {ep['slug']} ({ep['channel']}/{ep['lang']}) -> {len(ep['chapters'])} chapters, {len(ep['beats'])} beats, {len(ep['shortClips'])} derived shorts")
 
 

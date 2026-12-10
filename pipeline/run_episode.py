@@ -149,7 +149,9 @@ def main() -> None:
     short_outro_dur_s = 3.5 if is_loccao else 4.0
     default_target_lufs = -14.0 if is_loccao else -14.5
 
-    # Export Prompt Kit & Packaging companion text files when declared in DSL frontmatter
+    # Export Prompt Kit, Packaging & combined Caption & Prompt companion files when declared in DSL frontmatter
+    if (ep_dir / "caption_and_prompt.txt").is_file():
+        shutil.copy2(ep_dir / "caption_and_prompt.txt", exports / f"{base_name} - Caption & Prompt.txt")
     if (ep_dir / "prompt_kit.txt").is_file():
         shutil.copy2(ep_dir / "prompt_kit.txt", exports / f"{base_name} - Prompt Kit.txt")
     if (ep_dir / "packaging.txt").is_file():
