@@ -187,6 +187,24 @@ export const PublishModal: React.FC<PublishModalProps> = ({
     setAuthingYt(true);
     setCfgMsg("Đang mở trình duyệt đăng nhập YouTube OAuth...");
     try {
+      if (ytSecretJson.trim()) {
+        const saveRes = await fetch("/api/local/publish", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            action: "save_config",
+            channel: cfgChannel,
+            youtubeClientSecret: ytSecretJson.trim(),
+          }),
+        });
+        const saveData = await saveRes.json();
+        if (!saveRes.ok || !saveData.ok) {
+          setCfgMsg(`Lỗi JSON Client Secret: ${saveData.error || "File JSON không hợp lệ"}`);
+          return;
+        }
+        setHasYtSecret(true);
+        setYtSecretJson("");
+      }
       const res = await fetch("/api/local/publish", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
