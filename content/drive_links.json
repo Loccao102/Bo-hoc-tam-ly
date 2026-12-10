@@ -1,0 +1,1670 @@
+{
+  "BHTL-L01": {
+    "id": "BHTL-L01",
+    "slug": "bhtl-l01-5-cai-bay-tam-ly-pha-hong-muc-tieu-cuoi-nam",
+    "channel": "bhtl",
+    "folder_id": "1MNIDv0pRs6siVB8VdjZ1vkPehE9Nuv4L",
+    "folder_name": "BHTL-L01 - 5 cái bẫy tâm lý phá hỏng mục tiêu cuối năm",
+    "folder_url": "https://drive.google.com/drive/folders/1MNIDv0pRs6siVB8VdjZ1vkPehE9Nuv4L",
+    "synced_at": "2026-12-10T10:19:02.991385+00:00"
+  },
+  "BHTL-L02": {
+    "id": "BHTL-L02",
+    "slug": "bhtl-l02-tai-sao-tien-vao-tay-lai-bay-mau",
+    "channel": "bhtl",
+    "folder_id": "1ZNhysyaOI8caKcz3rihpJX0ZzOxdgWRP",
+    "folder_name": "BHTL-L02 - Tại sao tiền vào tay lại bay màu",
+    "folder_url": "https://drive.google.com/drive/folders/1ZNhysyaOI8caKcz3rihpJX0ZzOxdgWRP",
+    "synced_at": "2026-12-10T10:19:03.642555+00:00"
+  },
+  "BHTL-L03": {
+    "id": "BHTL-L03",
+    "slug": "bhtl-l03-giai-phau-bo-nao-nghien-man-hinh",
+    "channel": "bhtl",
+    "folder_id": "1O92zKQUkehs_Yoon_K1_9OswlXKEr1jc",
+    "folder_name": "BHTL-L03 - Giải phẫu bộ não nghiện màn hình",
+    "folder_url": "https://drive.google.com/drive/folders/1O92zKQUkehs_Yoon_K1_9OswlXKEr1jc",
+    "synced_at": "2026-12-10T10:19:03.975906+00:00"
+  },
+  "BHTL-L05": {
+    "id": "BHTL-L05",
+    "slug": "bhtl-l05-co-don-giua-thoi-dai-sieu-ket-noi",
+    "channel": "bhtl",
+    "folder_id": "1S3OWO-pmVEn2SqaMCk3K1SIV9XIs_0PE",
+    "folder_name": "LONG 05 - Cô đơn giữa thời đại siêu kết nối (BHTL-L05)",
+    "folder_url": "https://drive.google.com/drive/folders/1S3OWO-pmVEn2SqaMCk3K1SIV9XIs_0PE",
+    "synced_at": "2026-12-10T10:19:04.318412+00:00"
+  },
+  "BHTL-L06": {
+    "id": "BHTL-L06",
+    "slug": "bhtl-l06-khoa-hoc-ve-su-tri-hoan",
+    "channel": "bhtl",
+    "folder_id": "1qdBJWaataCXWQ6ADgsIFCWMLScFxwBIN",
+    "folder_name": "LONG 06 - Khoa học về sự trì hoãn (BHTL-L06)",
+    "folder_url": "https://drive.google.com/drive/folders/1qdBJWaataCXWQ6ADgsIFCWMLScFxwBIN",
+    "synced_at": "2026-12-10T10:19:04.610276+00:00"
+  },
+  "BHTL-L07": {
+    "id": "BHTL-L07",
+    "slug": "bhtl-l07-nghe-thuat-thuyet-phuc-6-vu-khi-cialdini",
+    "channel": "bhtl",
+    "folder_id": "1ZWWp1G3_YKzJ5TT9JYmvWBZnXgKt12F5",
+    "folder_name": "LONG 07 - Nghệ thuật thuyết phục và thao túng (BHTL-L07)",
+    "folder_url": "https://drive.google.com/drive/folders/1ZWWp1G3_YKzJ5TT9JYmvWBZnXgKt12F5",
+    "synced_at": "2026-12-10T10:19:04.933874+00:00"
+  },
+  "BHTL-S04": {
+    "id": "BHTL-S04",
+    "slug": "bhtl-s04-echo-chamber",
+    "channel": "bhtl",
+    "folder_id": "1pDeQB_qCQt-UfgfI4R_43kysVeRMxOai",
+    "folder_name": "BHTL-S04 - Buồng vang thuật toán (Echo Chamber)",
+    "folder_url": "https://drive.google.com/drive/folders/1pDeQB_qCQt-UfgfI4R_43kysVeRMxOai",
+    "synced_at": "2026-12-10T10:19:05.217899+00:00"
+  },
+  "BHTL-S05": {
+    "id": "BHTL-S05",
+    "slug": "bhtl-s05-quan-he-ban-xa-hoi-parasocial",
+    "channel": "bhtl",
+    "folder_id": "1XUXzq3y6cTjbBewuwKCE4OXOD79xLSG-",
+    "folder_name": "BHTL-S05 - Quan hệ bán xã hội (Parasocial)",
+    "folder_url": "https://drive.google.com/drive/folders/1XUXzq3y6cTjbBewuwKCE4OXOD79xLSG-",
+    "synced_at": "2026-12-10T10:19:05.560166+00:00"
+  },
+  "BHTL-S06": {
+    "id": "BHTL-S06",
+    "slug": "bhtl-s06-dinh-luat-parkinson",
+    "channel": "bhtl",
+    "folder_id": "1yZbbgmWUWhv3k_7iEx8XYYhxm8KrDvSg",
+    "folder_name": "BHTL-S06 - Định luật Parkinson",
+    "folder_url": "https://drive.google.com/drive/folders/1yZbbgmWUWhv3k_7iEx8XYYhxm8KrDvSg",
+    "synced_at": "2026-12-10T10:19:06.152100+00:00"
+  },
+  "BHTL-S08": {
+    "id": "BHTL-S08",
+    "slug": "bhtl-s08-thi-nghiem-hang-cuop-robbers-cave",
+    "channel": "bhtl",
+    "folder_id": "1MVqEWPAiauy5KHjVLU1uHxODzhWeHsPy",
+    "folder_name": "BHTL-S08 - Thí nghiệm hang cướp Robbers Cave",
+    "folder_url": "https://drive.google.com/drive/folders/1MVqEWPAiauy5KHjVLU1uHxODzhWeHsPy",
+    "synced_at": "2026-12-10T10:19:06.457050+00:00"
+  },
+  "BHTL-S09": {
+    "id": "BHTL-S09",
+    "slug": "bhtl-s09-bat-hoa-nhan-thuc-cognitive-dissonance",
+    "channel": "bhtl",
+    "folder_id": "1-1YTdpuESQSFCbbikdaJUsW40grUFn_n",
+    "folder_name": "BHTL-S09 - Bất hòa nhận thức (Cognitive Dissonance)",
+    "folder_url": "https://drive.google.com/drive/folders/1-1YTdpuESQSFCbbikdaJUsW40grUFn_n",
+    "synced_at": "2026-12-10T10:19:06.771326+00:00"
+  },
+  "BHTL-S10": {
+    "id": "BHTL-S10",
+    "slug": "bhtl-s10-phan-no-lan-truyen-moral-outrage",
+    "channel": "bhtl",
+    "folder_id": "1HGHQW0mf11zUtcfS5akgoW_P-0ryC9tb",
+    "folder_name": "BHTL-S10 - Phẫn nộ lan truyền (Moral Outrage)",
+    "folder_url": "https://drive.google.com/drive/folders/1HGHQW0mf11zUtcfS5akgoW_P-0ryC9tb",
+    "synced_at": "2026-12-10T10:19:07.111959+00:00"
+  },
+  "BHTL-S11": {
+    "id": "BHTL-S11",
+    "slug": "bhtl-s11-hieu-ung-phubbing",
+    "channel": "bhtl",
+    "folder_id": "1mDSgxIoBTMC0s-_yxNBd3x37C-Vdjid3",
+    "folder_name": "BHTL-S11 - Hiệu ứng Phubbing",
+    "folder_url": "https://drive.google.com/drive/folders/1mDSgxIoBTMC0s-_yxNBd3x37C-Vdjid3",
+    "synced_at": "2026-12-10T10:19:07.743834+00:00"
+  },
+  "BHTL-S15": {
+    "id": "BHTL-S15",
+    "slug": "bhtl-s15-van-hoa-phong-bat-so-sanh-xa-hoi-nguoc",
+    "channel": "bhtl",
+    "folder_id": "1N2kdY4m7s_anxdUEUgzeqYAQL0OCNG5y",
+    "folder_name": "BHTL-S15 - Văn hóa phông bạt & Peer Pressure thời Threads City - Vì sao lướt mạng càng",
+    "folder_url": "https://drive.google.com/drive/folders/1N2kdY4m7s_anxdUEUgzeqYAQL0OCNG5y",
+    "synced_at": "2026-12-10T10:19:08.105777+00:00"
+  },
+  "BHTL-S16": {
+    "id": "BHTL-S16",
+    "slug": "bhtl-s16-hieu-ung-khan-gia-vo-hinh-imaginary-audience",
+    "channel": "bhtl",
+    "folder_id": "1hjrj0CJl_q2EJxqPnnrZnYlz66KJ_miY",
+    "folder_name": "BHTL-S16 - Hiệu ứng khán giả vô hình & Spotlight Effect - Vì sao đi ăn một mình hay đăng",
+    "folder_url": "https://drive.google.com/drive/folders/1hjrj0CJl_q2EJxqPnnrZnYlz66KJ_miY",
+    "synced_at": "2026-12-10T10:19:08.426589+00:00"
+  },
+  "BHTL-S22": {
+    "id": "BHTL-S22",
+    "slug": "bhtl-s22-noi-so-binh-yen-foreboding-joy",
+    "channel": "bhtl",
+    "folder_id": "1MMeTY_OE20SA_6-I5FRbwdBlyYAv3j7f",
+    "folder_name": "BHTL-S22 - Tại sao mỗi khi cuộc sống đang yên ổn, lòng bạn lại bỗng thấy bất an như sắp có",
+    "folder_url": "https://drive.google.com/drive/folders/1MMeTY_OE20SA_6-I5FRbwdBlyYAv3j7f",
+    "synced_at": "2026-12-10T10:19:08.800680+00:00"
+  },
+  "BHTL-S23": {
+    "id": "BHTL-S23",
+    "slug": "bhtl-s23-het-pin-xa-hoi-social-battery",
+    "channel": "bhtl",
+    "folder_id": "1CUVJwU_3-bISXxIUfBZk-YfnQhUIuRHw",
+    "folder_name": "BHTL-S23 - Hết pin xã hội (Social Battery) - Tại sao đi cà phê với đúng hội bạn thân mà về",
+    "folder_url": "https://drive.google.com/drive/folders/1CUVJwU_3-bISXxIUfBZk-YfnQhUIuRHw",
+    "synced_at": "2026-12-10T10:19:09.101375+00:00"
+  },
+  "BHTL-S25": {
+    "id": "BHTL-S25",
+    "slug": "bhtl-s25-hieu-ung-cau-treo-capilano",
+    "channel": "bhtl",
+    "folder_id": "1nG4ChJWsXayYdsz3317nZUmXAiLXMUnL",
+    "folder_name": "BHTL-S25 - Hiệu ứng - Cầu treo Capilano - Tại sao hẹn hò đi xem phim kinh dị hay chơi cảm giác",
+    "folder_url": "https://drive.google.com/drive/folders/1nG4ChJWsXayYdsz3317nZUmXAiLXMUnL",
+    "synced_at": "2026-12-10T10:19:09.372636+00:00"
+  },
+  "BHTL-S26": {
+    "id": "BHTL-S26",
+    "slug": "bhtl-s26-36-cau-hoi-va-4-phut-nhin-mat",
+    "channel": "bhtl",
+    "folder_id": "1wiy5NiVPm3biBJkAKf6FCvMZDVu1BmcJ",
+    "folder_name": "BHTL-S26 - 36 câu hỏi & 4 phút nhìn thẳng vào mắt nhau - Tình yêu có thật sự tạo ra được trong",
+    "folder_url": "https://drive.google.com/drive/folders/1wiy5NiVPm3biBJkAKf6FCvMZDVu1BmcJ",
+    "synced_at": "2026-12-10T10:19:09.694336+00:00"
+  },
+  "BHTL-S27": {
+    "id": "BHTL-S27",
+    "slug": "bhtl-s27-hoi-chung-so-nghe-dien-thoai-telephobia",
+    "channel": "bhtl",
+    "folder_id": "1IkhDbiSQnDx0mszib-WbF0icmgxT77tR",
+    "folder_name": "BHTL-S27 - Hội chứng sợ nghe điện thoại của Gen Z - Tại sao chuông reo là đứng hình, chỉ",
+    "folder_url": "https://drive.google.com/drive/folders/1IkhDbiSQnDx0mszib-WbF0icmgxT77tR",
+    "synced_at": "2026-12-10T10:19:10.020515+00:00"
+  },
+  "BHTL-S29": {
+    "id": "BHTL-S29",
+    "slug": "bhtl-s29-hieu-ung-fomo-so-bi-bo-lo",
+    "channel": "bhtl",
+    "folder_id": "1b0-RG6p-xqn3PAPSOBll5H8ZxYqvu9BR",
+    "folder_name": "BHTL-S29 - Hiệu ứng FOMO - Tại sao cứ thấy cả mạng săn trend, check-in là bụng bạn cồn cào",
+    "folder_url": "https://drive.google.com/drive/folders/1b0-RG6p-xqn3PAPSOBll5H8ZxYqvu9BR",
+    "synced_at": "2026-12-10T10:19:10.351574+00:00"
+  },
+  "BHTL-S30": {
+    "id": "BHTL-S30",
+    "slug": "bhtl-s30-doomscrolling-cuon-tin-tieu-cuc",
+    "channel": "bhtl",
+    "folder_id": "1O34TqFO9Sg-2LAL3R7DlIUpDvfT0rkF4",
+    "folder_name": "BHTL-S30 - Doomscrolling - Tại sao 1 giờ sáng càng hóng drama và đọc tin tiêu cực bạn càng",
+    "folder_url": "https://drive.google.com/drive/folders/1O34TqFO9Sg-2LAL3R7DlIUpDvfT0rkF4",
+    "synced_at": "2026-12-10T10:19:10.972246+00:00"
+  },
+  "BHTL-S32": {
+    "id": "BHTL-S32",
+    "slug": "bhtl-s32-bay-quet-app-hen-ho-rejection-mindset",
+    "channel": "bhtl",
+    "folder_id": "1fjMXYS_GR5iirQ8ugnIxUwMZmcXtMLFB",
+    "folder_name": "BHTL-S32 - Bẫy quẹt app hẹn hò (Rejection Mind-Set) - Tại sao lựa chọn nhiều gấp 100 lần nhưng",
+    "folder_url": "https://drive.google.com/drive/folders/1fjMXYS_GR5iirQ8ugnIxUwMZmcXtMLFB",
+    "synced_at": "2026-12-10T10:19:11.228772+00:00"
+  },
+  "BHTL-S33": {
+    "id": "BHTL-S33",
+    "slug": "bhtl-s33-hieu-ung-giai-uc-che-truc-tuyen",
+    "channel": "bhtl",
+    "folder_id": "1tIqoRMeTKy9MB6_UMb1GzC1JIXpFg1s4",
+    "folder_name": "BHTL-S33 - Hiệu ứng giải ức chế trực tuyến - Vì sao ngoài đời hiền khô nhưng lên mạng lại",
+    "folder_url": "https://drive.google.com/drive/folders/1tIqoRMeTKy9MB6_UMb1GzC1JIXpFg1s4",
+    "synced_at": "2026-12-10T10:19:11.561224+00:00"
+  },
+  "BHTL-S34": {
+    "id": "BHTL-S34",
+    "slug": "bhtl-s34-ngai-khen-va-nguong-khi-duoc-khen",
+    "channel": "bhtl",
+    "folder_id": "1UG2oD5A4zmi0lKKRPqbNJdP4RCFv9E4H",
+    "folder_name": "BHTL-S34 - Tại sao người Việt hay ngại khen người khác vì sợ 'thảo mai' - và được khen lại",
+    "folder_url": "https://drive.google.com/drive/folders/1UG2oD5A4zmi0lKKRPqbNJdP4RCFv9E4H",
+    "synced_at": "2026-12-10T10:19:11.923156+00:00"
+  },
+  "BHTL-S35": {
+    "id": "BHTL-S35",
+    "slug": "bhtl-s35-tri-khon-cau-thang-cai-nhau-xong-moi-nghi-ra",
+    "channel": "bhtl",
+    "folder_id": "1x8Oha4kFZrtJj3Xf8Sc8FzMVfdaCOE6O",
+    "folder_name": "BHTL-S35 - Trí khôn cầu thang - Tại sao lúc bị cà khịa thì cứng họng, tối đi tắm lại hóa",
+    "folder_url": "https://drive.google.com/drive/folders/1x8Oha4kFZrtJj3Xf8Sc8FzMVfdaCOE6O",
+    "synced_at": "2026-12-10T10:19:12.176310+00:00"
+  },
+  "BHTL-S52": {
+    "id": "BHTL-S52",
+    "slug": "bhtl-s52-hieu-ung-zoom-fatigue-hop-online-met",
+    "channel": "bhtl",
+    "folder_id": "1QfDlz98YN1d0Lt9nuAXF6UuCxY_uJXWT",
+    "folder_name": "BHTL-S52 - Hiệu ứng Zoom Fatigue - Vì sao WFH họp online 1 tiếng còn sập nguồn hơn họp ở",
+    "folder_url": "https://drive.google.com/drive/folders/1QfDlz98YN1d0Lt9nuAXF6UuCxY_uJXWT",
+    "synced_at": "2026-12-10T10:19:12.485343+00:00"
+  },
+  "BHTL-S54": {
+    "id": "BHTL-S54",
+    "slug": "bhtl-s54-tam-ly-ghosting-im-lang-bien-mat",
+    "channel": "bhtl",
+    "folder_id": "1oOK43dzL0mDPynjeqKpJYcrtffV9cK0k",
+    "folder_name": "BHTL-S54 - Tâm lý Ghosting - Vì sao đang mập mờ ngọt xớt lại bỗng im lặng bốc hơi không một",
+    "folder_url": "https://drive.google.com/drive/folders/1oOK43dzL0mDPynjeqKpJYcrtffV9cK0k",
+    "synced_at": "2026-12-10T10:19:12.847171+00:00"
+  },
+  "BHTL-S55": {
+    "id": "BHTL-S55",
+    "slug": "bhtl-s55-anh-filter-lam-meo-mo-khuon-mat-trong-guong",
+    "channel": "bhtl",
+    "folder_id": "1EqvPngr3gir7Fcos_wlo3UIa-5XxkGwm",
+    "folder_name": "BHTL-S55 - Ám ảnh cam thường & ảnh Filter - Tại sao càng quen mặt trên app, nhìn gương bạn",
+    "folder_url": "https://drive.google.com/drive/folders/1EqvPngr3gir7Fcos_wlo3UIa-5XxkGwm",
+    "synced_at": "2026-12-10T10:19:13.130365+00:00"
+  },
+  "BHTL-S56": {
+    "id": "BHTL-S56",
+    "slug": "bhtl-s56-chup-anh-lam-giam-tri-nho-photo-impairment",
+    "channel": "bhtl",
+    "folder_id": "17LpywyWM6R_wmVDKS99dSN1eDVr1zzLk",
+    "folder_name": "BHTL-S56 - Hiệu ứng chụp ảnh làm giảm trí nhớ - Vì sao đi concert, du lịch chụp 500 tấm mà",
+    "folder_url": "https://drive.google.com/drive/folders/17LpywyWM6R_wmVDKS99dSN1eDVr1zzLk",
+    "synced_at": "2026-12-10T10:19:13.397663+00:00"
+  },
+  "BHTL-S77": {
+    "id": "BHTL-S77",
+    "slug": "bhtl-s77-hoi-chung-kiet-suc-thong-tin-information-overload",
+    "channel": "bhtl",
+    "folder_id": "1QwUD1mbFpt21t9fhODiyJpaiY_M-_B7k",
+    "folder_name": "BHTL-S77 - Hội chứng kiệt sức thông tin (Brain Fog) - Tại sao Chủ nhật nằm lướt mạng cả",
+    "folder_url": "https://drive.google.com/drive/folders/1QwUD1mbFpt21t9fhODiyJpaiY_M-_B7k",
+    "synced_at": "2026-12-10T10:19:13.741843+00:00"
+  },
+  "BHTL-S78": {
+    "id": "BHTL-S78",
+    "slug": "bhtl-s78-hieu-ung-ban-be-ai-tam-su-chatbot",
+    "channel": "bhtl",
+    "folder_id": "1CO66NzIHE1Nk1XzcefWrDp-mMDD_ETJP",
+    "folder_name": "BHTL-S78 - Hiệu ứng bạn bè AI - Điều gì xảy ra khi người trẻ mở ChatGPT tâm sự lúc 2 giờ",
+    "folder_url": "https://drive.google.com/drive/folders/1CO66NzIHE1Nk1XzcefWrDp-mMDD_ETJP",
+    "synced_at": "2026-12-10T10:19:14.068205+00:00"
+  },
+  "BHTL-S79": {
+    "id": "BHTL-S79",
+    "slug": "bhtl-s79-hop-tan-so-nhip-hoi-thoai-250ms",
+    "channel": "bhtl",
+    "folder_id": "14mSDwobdjYqYgsk0q4hJ1TrxgBkZgJPW",
+    "folder_name": "BHTL-S79 - Bí mật hợp vibe - hợp tần số - Tại sao có người mới gặp 10 phút đã thân, có",
+    "folder_url": "https://drive.google.com/drive/folders/14mSDwobdjYqYgsk0q4hJ1TrxgBkZgJPW",
+    "synced_at": "2026-12-10T10:19:14.341107+00:00"
+  },
+  "BHTL-S85": {
+    "id": "BHTL-S85",
+    "slug": "bhtl-s85-tam-ly-map-mo-situationship",
+    "channel": "bhtl",
+    "folder_id": "1BWLkHBoRpZooKvpVfaGjOmCwNOxdLdtc",
+    "folder_name": "BHTL-S85 - Tâm lý - Mập mờ - (Situationship) - Tại sao người lúc nóng lúc lạnh lại khiến bạn",
+    "folder_url": "https://drive.google.com/drive/folders/1BWLkHBoRpZooKvpVfaGjOmCwNOxdLdtc",
+    "synced_at": "2026-12-10T10:19:14.689388+00:00"
+  },
+  "BHTL-S86": {
+    "id": "BHTL-S86",
+    "slug": "bhtl-s86-chieu-lam-cao-hard-to-get",
+    "channel": "bhtl",
+    "folder_id": "1GyRl0w2OVOdoPAWWIXjg8DlIFu00BFmu",
+    "folder_name": "BHTL-S86 - Chiêu - làm cao - khó chinh phục - (Hard to Get) có thật sự hiệu quả — hay chỉ làm c",
+    "folder_url": "https://drive.google.com/drive/folders/1GyRl0w2OVOdoPAWWIXjg8DlIFu00BFmu",
+    "synced_at": "2026-12-10T10:19:14.966966+00:00"
+  },
+  "BHTL-S87": {
+    "id": "BHTL-S87",
+    "slug": "bhtl-s87-ty-le-vang-5-1-va-tu-ky-si-gottman",
+    "channel": "bhtl",
+    "folder_id": "1d-6zBboX2BAisWaiHZGceAS5SX63K56U",
+    "folder_name": "BHTL-S87 - Tỷ lệ vàng 5 - 1 & - Tứ kỵ sĩ - của John Gottman - Dấu hiệu khoa học báo trước cặp đ",
+    "folder_url": "https://drive.google.com/drive/folders/1d-6zBboX2BAisWaiHZGceAS5SX63K56U",
+    "synced_at": "2026-12-10T10:19:15.268668+00:00"
+  },
+  "BHTL-S88": {
+    "id": "BHTL-S88",
+    "slug": "bhtl-s88-love-bombing-doi-bom-tinh-yeu",
+    "channel": "bhtl",
+    "folder_id": "19DnhOQA7GgGIHZhIotyFDBF4zyg_7IuK",
+    "folder_name": "BHTL-S88 - - Love Bombing - (Dội bom tình yêu) - Phân biệt đâu là người thích bạn thật, đâu là",
+    "folder_url": "https://drive.google.com/drive/folders/19DnhOQA7GgGIHZhIotyFDBF4zyg_7IuK",
+    "synced_at": "2026-12-10T10:19:15.863577+00:00"
+  },
+  "BHTL-S89": {
+    "id": "BHTL-S89",
+    "slug": "bhtl-s89-noi-dau-that-tinh-duoi-may-fmri",
+    "channel": "bhtl",
+    "folder_id": "1SXoxUcVgNiTqHn7XVEZod_7YJtzv2bgR",
+    "folder_name": "BHTL-S89 - Nỗi đau thất tình dưới máy quét fMRI - Tại sao chia tay rồi ngực bạn đau y hệt bị bỏ",
+    "folder_url": "https://drive.google.com/drive/folders/1SXoxUcVgNiTqHn7XVEZod_7YJtzv2bgR",
+    "synced_at": "2026-12-10T10:19:16.126753+00:00"
+  },
+  "BHTL-S90": {
+    "id": "BHTL-S90",
+    "slug": "bhtl-s90-yeu-tu-cai-nhin-dau-tien",
+    "channel": "bhtl",
+    "folder_id": "1sDQhbuOSRbnTyTsCWfAfyGuQL1JNpiBK",
+    "folder_name": "BHTL-S90 - - Yêu từ cái nhìn đầu tiên - có thật không — hay chỉ là cú lừa của ký ức hồi tưởng",
+    "folder_url": "https://drive.google.com/drive/folders/1sDQhbuOSRbnTyTsCWfAfyGuQL1JNpiBK",
+    "synced_at": "2026-12-10T10:19:16.489713+00:00"
+  },
+  "BHTL-S91": {
+    "id": "BHTL-S91",
+    "slug": "bhtl-s91-3-phut-dau-cai-nhau-soft-startup",
+    "channel": "bhtl",
+    "folder_id": "1rAXxGcui9ZZ48x-tfT9OEygV_LNrv1G3",
+    "folder_name": "BHTL-S91 - 3 phút đầu khi cãi nhau quyết định kết cục cả cuộc tranh luận - Cách cãi nhau để càn",
+    "folder_url": "https://drive.google.com/drive/folders/1rAXxGcui9ZZ48x-tfT9OEygV_LNrv1G3",
+    "synced_at": "2026-12-10T10:19:16.770132+00:00"
+  },
+  "BHTL-S92": {
+    "id": "BHTL-S92",
+    "slug": "bhtl-s92-tam-ly-thu-long-secret-tests",
+    "channel": "bhtl",
+    "folder_id": "1_2ifoC2XCX-8aeRL4MwtxE5M8rZS8eEt",
+    "folder_name": "BHTL-S92 - Tâm lý - Thử lòng người yêu - (Secret Tests) - Vì sao càng cố tình giận dỗi, nói ngư",
+    "folder_url": "https://drive.google.com/drive/folders/1_2ifoC2XCX-8aeRL4MwtxE5M8rZS8eEt",
+    "synced_at": "2026-12-10T10:19:17.109943+00:00"
+  },
+  "BHTL-S93": {
+    "id": "BHTL-S93",
+    "slug": "bhtl-s93-trai-dau-hut-nhau-hay-noi-nao-up-vung-nay",
+    "channel": "bhtl",
+    "folder_id": "1tcICxTH7HqMwRyCeh9uA-YQTsyIiWKwi",
+    "folder_name": "BHTL-S93 - - Trái dấu hút nhau - hay - Nồi nào úp vung nấy - Siêu nghiên cứu trên 133 đặc điểm",
+    "folder_url": "https://drive.google.com/drive/folders/1tcICxTH7HqMwRyCeh9uA-YQTsyIiWKwi",
+    "synced_at": "2026-12-10T10:19:17.404248+00:00"
+  },
+  "BHTL-S94": {
+    "id": "BHTL-S94",
+    "slug": "bhtl-s94-so-nguoi-yeu-voi-tong-tai-tiktok",
+    "channel": "bhtl",
+    "folder_id": "1etVnf0EgHu_9E08AG9jaqdVQ7C8tHZtT",
+    "folder_name": "BHTL-S94 - Bệnh - So người yêu mình với người yêu nhà người ta trên TikTok - Thứ âm thầm phá ná",
+    "folder_url": "https://drive.google.com/drive/folders/1etVnf0EgHu_9E08AG9jaqdVQ7C8tHZtT",
+    "synced_at": "2026-12-10T10:19:17.761014+00:00"
+  },
+  "BHTL-S95": {
+    "id": "BHTL-S95",
+    "slug": "bhtl-s95-suc-hut-chi-mang-fatal-attractions",
+    "channel": "bhtl",
+    "folder_id": "1aU70CV9Ua3aMgQtLt4EWyvYiNyCJLXbp",
+    "folder_name": "BHTL-S95 - Hiệu ứng - Sức hút chí mạng - (Fatal Attractions) - Tại sao nét bạn mê nhất lúc mới",
+    "folder_url": "https://drive.google.com/drive/folders/1aU70CV9Ua3aMgQtLt4EWyvYiNyCJLXbp",
+    "synced_at": "2026-12-10T10:19:18.085975+00:00"
+  },
+  "BHTL-S96": {
+    "id": "BHTL-S96",
+    "slug": "bhtl-s96-con-so-86-vs-33-bids-for-connection",
+    "channel": "bhtl",
+    "folder_id": "11dHyLJ-iHUTRk3aRVlXZPt5HRCm37YYi",
+    "folder_name": "BHTL-S96 - Con số 86 trong tình yêu - Hạnh phúc không nằm ở chuyến du lịch sang, mà ở c",
+    "folder_url": "https://drive.google.com/drive/folders/11dHyLJ-iHUTRk3aRVlXZPt5HRCm37YYi",
+    "synced_at": "2026-12-10T10:19:18.405410+00:00"
+  },
+  "LC-01": {
+    "id": "LC-01",
+    "slug": "lc-01-bien-buoi-hop-1-tieng-thanh-2-phut",
+    "channel": "loccao",
+    "folder_id": "16-I5x_4T4XdutatF5JDoqXI6ZQ2n0No3",
+    "folder_name": "MÙA 3 - TẬP 01 (LC-01) - Biến buổi họp 1 tiếng thành Checklist + Email trong 2 phút",
+    "folder_url": "https://drive.google.com/drive/folders/16-I5x_4T4XdutatF5JDoqXI6ZQ2n0No3",
+    "synced_at": "2026-12-10T10:19:18.668418+00:00"
+  },
+  "LC-02": {
+    "id": "LC-02",
+    "slug": "lc-02-luong-junior-dung-yen-thuong-tu-dong-hoa-tang-vot",
+    "channel": "loccao",
+    "folder_id": "1ZL_naAC-IoLa8KqkZLjerjPTJUvNsbaI",
+    "folder_name": "MÙA 3 - TẬP 02 (LC-02) - Tại sao lương Junior đứng yên nhưng thưởng cho người biết tự động hóa",
+    "folder_url": "https://drive.google.com/drive/folders/1ZL_naAC-IoLa8KqkZLjerjPTJUvNsbaI",
+    "synced_at": "2026-12-10T10:19:18.936141+00:00"
+  },
+  "LC-04": {
+    "id": "LC-04",
+    "slug": "lc-04-lo-trinh-7-ngay-xay-1-san-pham-mau-thay-50-ban-cv",
+    "channel": "loccao",
+    "folder_id": "15sJYP7Wa1o2p4cX-0D3A_DBCbOf23PtO",
+    "folder_name": "LC-04 - Lộ trình 7 ngày xây 1 sản phẩm mẫu thay cho 50 bản CV",
+    "folder_url": "https://drive.google.com/drive/folders/15sJYP7Wa1o2p4cX-0D3A_DBCbOf23PtO",
+    "mp4_url": "https://drive.google.com/file/d/1eY12W8GGyPnWcIHqZg64lDVHDr03q3Yf/view",
+    "files": [
+      {
+        "name": "LC-04 - Lộ trình 7 ngày xây 1 sản phẩm mẫu thay cho 50 bản CV.mp4",
+        "id": "1eY12W8GGyPnWcIHqZg64lDVHDr03q3Yf",
+        "url": "https://drive.google.com/file/d/1eY12W8GGyPnWcIHqZg64lDVHDr03q3Yf/view"
+      },
+      {
+        "name": "LC-04 - Lộ trình 7 ngày xây 1 sản phẩm mẫu thay cho 50 bản CV - thumb.png",
+        "id": "1CGXaIh4Df9dW34ibesS8YrKJiB7r48hx",
+        "url": "https://drive.google.com/file/d/1CGXaIh4Df9dW34ibesS8YrKJiB7r48hx/view"
+      },
+      {
+        "name": "LC-04 - Lộ trình 7 ngày xây 1 sản phẩm mẫu thay cho 50 bản CV - Caption & Prompt.txt",
+        "id": "1MzrTVs5VYoVlMjMjd65nX6WCAi08E1U5",
+        "url": "https://drive.google.com/file/d/1MzrTVs5VYoVlMjMjd65nX6WCAi08E1U5/view"
+      },
+      {
+        "name": "LC-04 - Lộ trình 7 ngày xây 1 sản phẩm mẫu thay cho 50 bản CV - Packaging.txt",
+        "id": "1bOi1msZgLsKjSKtf5R_TTkoz_Y9IH9BU",
+        "url": "https://drive.google.com/file/d/1bOi1msZgLsKjSKtf5R_TTkoz_Y9IH9BU/view"
+      },
+      {
+        "name": "LC-04 - Lộ trình 7 ngày xây 1 sản phẩm mẫu thay cho 50 bản CV - Prompt Kit.txt",
+        "id": "1FSj4UA0vuIKWDzwRq29E6pjzsg0aYgE7",
+        "url": "https://drive.google.com/file/d/1FSj4UA0vuIKWDzwRq29E6pjzsg0aYgE7/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1qJ-w2xB4bfGuZXZB3R5EfJFGvDErWEiO",
+        "url": "https://drive.google.com/file/d/1qJ-w2xB4bfGuZXZB3R5EfJFGvDErWEiO/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:19:40.492874+00:00"
+  },
+  "LC-05": {
+    "id": "LC-05",
+    "slug": "lc-05-cai-bay-cham-chi-lam-viec-vat-khien-ban-bi-cat-dau-tien",
+    "channel": "loccao",
+    "folder_id": "1J1JvZBRUV5TVtmyV1mrXuAfuSYIH-5Y1",
+    "folder_name": "LC-05 - Cái bẫy 'chăm chỉ làm việc vặt' khiến bạn bị cắt đầu tiên",
+    "folder_url": "https://drive.google.com/drive/folders/1J1JvZBRUV5TVtmyV1mrXuAfuSYIH-5Y1",
+    "mp4_url": "https://drive.google.com/file/d/1bISwRA67IgEteWnHauONlZnjgWKaPg29/view",
+    "files": [
+      {
+        "name": "LC-05 - Cái bẫy 'chăm chỉ làm việc vặt' khiến bạn bị cắt đầu tiên.mp4",
+        "id": "1bISwRA67IgEteWnHauONlZnjgWKaPg29",
+        "url": "https://drive.google.com/file/d/1bISwRA67IgEteWnHauONlZnjgWKaPg29/view"
+      },
+      {
+        "name": "LC-05 - Cái bẫy 'chăm chỉ làm việc vặt' khiến bạn bị cắt đầu tiên - thumb.png",
+        "id": "1DF55BIvdoc5Mmyv5bOQ0hx50rhtRZucs",
+        "url": "https://drive.google.com/file/d/1DF55BIvdoc5Mmyv5bOQ0hx50rhtRZucs/view"
+      },
+      {
+        "name": "LC-05 - Cái bẫy 'chăm chỉ làm việc vặt' khiến bạn bị cắt đầu tiên - Caption & Prompt.txt",
+        "id": "1OkxO_W2Eg8FPw2tApBZ12tM507mcHWIv",
+        "url": "https://drive.google.com/file/d/1OkxO_W2Eg8FPw2tApBZ12tM507mcHWIv/view"
+      },
+      {
+        "name": "LC-05 - Cái bẫy 'chăm chỉ làm việc vặt' khiến bạn bị cắt đầu tiên - Packaging.txt",
+        "id": "1p1UwqvMeLeB5Yehu5JTxsnwTCr_O9fxE",
+        "url": "https://drive.google.com/file/d/1p1UwqvMeLeB5Yehu5JTxsnwTCr_O9fxE/view"
+      },
+      {
+        "name": "LC-05 - Cái bẫy 'chăm chỉ làm việc vặt' khiến bạn bị cắt đầu tiên - Prompt Kit.txt",
+        "id": "1BsHMsswhqXpc-kfV-qo5QachUyBaewLi",
+        "url": "https://drive.google.com/file/d/1BsHMsswhqXpc-kfV-qo5QachUyBaewLi/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1U6YTGm6I7Ud3bkxIFt7rqdtvxzwYIgVi",
+        "url": "https://drive.google.com/file/d/1U6YTGm6I7Ud3bkxIFt7rqdtvxzwYIgVi/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:20:30.917291+00:00"
+  },
+  "LC-06": {
+    "id": "LC-06",
+    "slug": "lc-06-tu-xay-tro-ly-loc-gmail-nhac-deadline-bang-ai",
+    "channel": "loccao",
+    "folder_id": "1iglXXsAaqXHTGqY8rE0zmW8sU77lA8WM",
+    "folder_name": "LC-06 - Tự xây trợ lý lọc Gmail & nhắc deadline bằng AI không cần code ph",
+    "folder_url": "https://drive.google.com/drive/folders/1iglXXsAaqXHTGqY8rE0zmW8sU77lA8WM",
+    "mp4_url": "https://drive.google.com/file/d/1zexkUtFDC6gmieftZQABKStl0fqIcPqf/view",
+    "files": [
+      {
+        "name": "LC-06 - Tự xây trợ lý lọc Gmail & nhắc deadline bằng AI không cần code phức tạp.mp4",
+        "id": "1zexkUtFDC6gmieftZQABKStl0fqIcPqf",
+        "url": "https://drive.google.com/file/d/1zexkUtFDC6gmieftZQABKStl0fqIcPqf/view"
+      },
+      {
+        "name": "LC-06 - Tự xây trợ lý lọc Gmail & nhắc deadline bằng AI không cần code phức tạp - thumb.png",
+        "id": "1ENzPA3C8ACPRUE8sBJiowGtgcwleBbwF",
+        "url": "https://drive.google.com/file/d/1ENzPA3C8ACPRUE8sBJiowGtgcwleBbwF/view"
+      },
+      {
+        "name": "LC-06 - Tự xây trợ lý lọc Gmail & nhắc deadline bằng AI không cần code phức tạp - Caption & Prompt.txt",
+        "id": "1yzY0iylOdey-K_ZNapQgev58pSbFcNDM",
+        "url": "https://drive.google.com/file/d/1yzY0iylOdey-K_ZNapQgev58pSbFcNDM/view"
+      },
+      {
+        "name": "LC-06 - Tự xây trợ lý lọc Gmail & nhắc deadline bằng AI không cần code phức tạp - Packaging.txt",
+        "id": "1XSm1gLZ2vKkBL-v14bBxf0UufGvJHaLo",
+        "url": "https://drive.google.com/file/d/1XSm1gLZ2vKkBL-v14bBxf0UufGvJHaLo/view"
+      },
+      {
+        "name": "LC-06 - Tự xây trợ lý lọc Gmail & nhắc deadline bằng AI không cần code phức tạp - Prompt Kit.txt",
+        "id": "1UqGJpqOnJ_JSf1zjbp0ytpUaFwZcL-5C",
+        "url": "https://drive.google.com/file/d/1UqGJpqOnJ_JSf1zjbp0ytpUaFwZcL-5C/view"
+      },
+      {
+        "name": "script.md",
+        "id": "126Jy0UV2mdZMuytxYqR3Bls1yli3wUBP",
+        "url": "https://drive.google.com/file/d/126Jy0UV2mdZMuytxYqR3Bls1yli3wUBP/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:21:16.853776+00:00"
+  },
+  "LC-07": {
+    "id": "LC-07",
+    "slug": "lc-07-luat-7-4-giay-cua-hr-vi-sao-rai-50-cv-khong-ai-goi",
+    "channel": "loccao",
+    "folder_id": "1hMdZmQOCrLCAeRXWVvUgsPQDeRNrA8-E",
+    "folder_name": "LC-07 - Vì sao rải 50 bản CV không ai gọi? Luật 7,4 giây của HR",
+    "folder_url": "https://drive.google.com/drive/folders/1hMdZmQOCrLCAeRXWVvUgsPQDeRNrA8-E",
+    "mp4_url": "https://drive.google.com/file/d/1ROB_XmDH08LIIIMLyKe9yYh_IaEDZ0dt/view",
+    "files": [
+      {
+        "name": "LC-07 - Vì sao rải 50 bản CV không ai gọi Luật 7,4 giây của HR.mp4",
+        "id": "1ROB_XmDH08LIIIMLyKe9yYh_IaEDZ0dt",
+        "url": "https://drive.google.com/file/d/1ROB_XmDH08LIIIMLyKe9yYh_IaEDZ0dt/view"
+      },
+      {
+        "name": "LC-07 - Vì sao rải 50 bản CV không ai gọi Luật 7,4 giây của HR - thumb.png",
+        "id": "1uq2_wmoxb1fI5FwTQEb2IxpODMrRq38N",
+        "url": "https://drive.google.com/file/d/1uq2_wmoxb1fI5FwTQEb2IxpODMrRq38N/view"
+      },
+      {
+        "name": "LC-07 - Vì sao rải 50 bản CV không ai gọi Luật 7,4 giây của HR - Caption & Prompt.txt",
+        "id": "1KCsl5qMAQL2RPVi-6ylnLrBHZCaSrE9Y",
+        "url": "https://drive.google.com/file/d/1KCsl5qMAQL2RPVi-6ylnLrBHZCaSrE9Y/view"
+      },
+      {
+        "name": "LC-07 - Vì sao rải 50 bản CV không ai gọi Luật 7,4 giây của HR - Packaging.txt",
+        "id": "1zATHffCyeBE4-55TvKcIPC6-LjsABfz6",
+        "url": "https://drive.google.com/file/d/1zATHffCyeBE4-55TvKcIPC6-LjsABfz6/view"
+      },
+      {
+        "name": "LC-07 - Vì sao rải 50 bản CV không ai gọi Luật 7,4 giây của HR - Prompt Kit.txt",
+        "id": "1UjlTQk0Oa1vhdhaFc_JXFfRTkD65RkmS",
+        "url": "https://drive.google.com/file/d/1UjlTQk0Oa1vhdhaFc_JXFfRTkD65RkmS/view"
+      },
+      {
+        "name": "script.md",
+        "id": "17-G5v2IKkbFOeO_xcMzqrBuH5FPTLp8f",
+        "url": "https://drive.google.com/file/d/17-G5v2IKkbFOeO_xcMzqrBuH5FPTLp8f/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:21:39.267514+00:00"
+  },
+  "LC-08": {
+    "id": "LC-08",
+    "slug": "lc-08-dung-hoc-10-cong-cu-ai-chi-can-gioi-sau-3-mon",
+    "channel": "loccao",
+    "folder_id": "1pIA4n61Yizz_inpQSdGHvHRTkvE3U265",
+    "folder_name": "LC-08 - Đừng học 10 công cụ AI cùng lúc — chỉ cần giỏi sâu đúng 3 món này",
+    "folder_url": "https://drive.google.com/drive/folders/1pIA4n61Yizz_inpQSdGHvHRTkvE3U265",
+    "mp4_url": "https://drive.google.com/file/d/1_ulf9bsxyHrXqe1IjgbubA4nuMNS8o_G/view",
+    "files": [
+      {
+        "name": "LC-08 - Đừng học 10 công cụ AI cùng lúc - chỉ cần giỏi sâu đúng 3 món này.mp4",
+        "id": "1_ulf9bsxyHrXqe1IjgbubA4nuMNS8o_G",
+        "url": "https://drive.google.com/file/d/1_ulf9bsxyHrXqe1IjgbubA4nuMNS8o_G/view"
+      },
+      {
+        "name": "LC-08 - Đừng học 10 công cụ AI cùng lúc - chỉ cần giỏi sâu đúng 3 món này - thumb.png",
+        "id": "1Q2_TN3HXIBaPnUgWTBWkkq2h0teWcbMz",
+        "url": "https://drive.google.com/file/d/1Q2_TN3HXIBaPnUgWTBWkkq2h0teWcbMz/view"
+      },
+      {
+        "name": "LC-08 - Đừng học 10 công cụ AI cùng lúc - chỉ cần giỏi sâu đúng 3 món này - Caption & Prompt.txt",
+        "id": "16uEyQpuJiADmIhxX2SoymVTusiwiaR1V",
+        "url": "https://drive.google.com/file/d/16uEyQpuJiADmIhxX2SoymVTusiwiaR1V/view"
+      },
+      {
+        "name": "LC-08 - Đừng học 10 công cụ AI cùng lúc - chỉ cần giỏi sâu đúng 3 món này - Packaging.txt",
+        "id": "1uJ9i57o4uIWrX8zUx7uEyZkNRQfGmCTs",
+        "url": "https://drive.google.com/file/d/1uJ9i57o4uIWrX8zUx7uEyZkNRQfGmCTs/view"
+      },
+      {
+        "name": "LC-08 - Đừng học 10 công cụ AI cùng lúc - chỉ cần giỏi sâu đúng 3 món này - Prompt Kit.txt",
+        "id": "1fHNAwi6l6nOEMclnZSKKZcAG6aBtD3p3",
+        "url": "https://drive.google.com/file/d/1fHNAwi6l6nOEMclnZSKKZcAG6aBtD3p3/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1dNCK-AxHtB8vHJUCbpOhI5Fswi3SGCJC",
+        "url": "https://drive.google.com/file/d/1dNCK-AxHtB8vHJUCbpOhI5Fswi3SGCJC/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:22:19.125806+00:00"
+  },
+  "LC-09": {
+    "id": "LC-09",
+    "slug": "lc-09-bien-pdf-80-trang-thanh-so-do-hoc-trong-5-phut",
+    "channel": "loccao",
+    "folder_id": "1gkXQ6o4byWBTTnZNRKUkXDfGPpBsCAnT",
+    "folder_name": "LC-09 - Cách biến 1 tài liệu PDF 80 trang thành sơ đồ học trong 5 phút",
+    "folder_url": "https://drive.google.com/drive/folders/1gkXQ6o4byWBTTnZNRKUkXDfGPpBsCAnT",
+    "mp4_url": "https://drive.google.com/file/d/1Cs44mytTILbBOP8qYtvkzfwhl_fPMEt7/view",
+    "files": [
+      {
+        "name": "LC-09 - Cách biến 1 tài liệu PDF 80 trang thành sơ đồ học trong 5 phút.mp4",
+        "id": "1Cs44mytTILbBOP8qYtvkzfwhl_fPMEt7",
+        "url": "https://drive.google.com/file/d/1Cs44mytTILbBOP8qYtvkzfwhl_fPMEt7/view"
+      },
+      {
+        "name": "LC-09 - Cách biến 1 tài liệu PDF 80 trang thành sơ đồ học trong 5 phút - thumb.png",
+        "id": "1E2FTW-e1v1xnBhn13ZBCMLNz5KpAbrOD",
+        "url": "https://drive.google.com/file/d/1E2FTW-e1v1xnBhn13ZBCMLNz5KpAbrOD/view"
+      },
+      {
+        "name": "LC-09 - Cách biến 1 tài liệu PDF 80 trang thành sơ đồ học trong 5 phút - Caption & Prompt.txt",
+        "id": "1ORtlZCxDYULE5dy80_0ijp4lCXrAegBh",
+        "url": "https://drive.google.com/file/d/1ORtlZCxDYULE5dy80_0ijp4lCXrAegBh/view"
+      },
+      {
+        "name": "LC-09 - Cách biến 1 tài liệu PDF 80 trang thành sơ đồ học trong 5 phút - Packaging.txt",
+        "id": "1EJAQulJPwbrukdzO0V7Em8ygANIvTPdZ",
+        "url": "https://drive.google.com/file/d/1EJAQulJPwbrukdzO0V7Em8ygANIvTPdZ/view"
+      },
+      {
+        "name": "LC-09 - Cách biến 1 tài liệu PDF 80 trang thành sơ đồ học trong 5 phút - Prompt Kit.txt",
+        "id": "1n0IbcjfBW1HqXWgCxS41u2ocbxspjhgo",
+        "url": "https://drive.google.com/file/d/1n0IbcjfBW1HqXWgCxS41u2ocbxspjhgo/view"
+      },
+      {
+        "name": "script.md",
+        "id": "11PuBChWRXiXvA6P06kazd-iJVkRlo4_A",
+        "url": "https://drive.google.com/file/d/11PuBChWRXiXvA6P06kazd-iJVkRlo4_A/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:22:40.937940+00:00"
+  },
+  "LC-10": {
+    "id": "LC-10",
+    "slug": "lc-10-tuyen-thuc-tap-sinh-doi-2-nam-kinh-nghiem-bac-thang-bien-mat",
+    "channel": "loccao",
+    "folder_id": "1VngQ1enj-jHfT0ekhBSG2pVIB-isixRg",
+    "folder_name": "LC-10 - Tuyển thực tập sinh nhưng đòi 2 năm kinh nghiệm - Bậc thang đầu t",
+    "folder_url": "https://drive.google.com/drive/folders/1VngQ1enj-jHfT0ekhBSG2pVIB-isixRg",
+    "mp4_url": "https://drive.google.com/file/d/1DzRaxqCkHErgY7_ikOdhaQtTUsEmf7yD/view",
+    "files": [
+      {
+        "name": "LC-10 - Tuyển thực tập sinh nhưng đòi 2 năm kinh nghiệm - Bậc thang đầu tiên đã biến mất.mp4",
+        "id": "1DzRaxqCkHErgY7_ikOdhaQtTUsEmf7yD",
+        "url": "https://drive.google.com/file/d/1DzRaxqCkHErgY7_ikOdhaQtTUsEmf7yD/view"
+      },
+      {
+        "name": "LC-10 - Tuyển thực tập sinh nhưng đòi 2 năm kinh nghiệm - Bậc thang đầu tiên đã biến mất - thumb.png",
+        "id": "1GKsjemcKkT6eLTsKtDYTy_uLpev1bBdK",
+        "url": "https://drive.google.com/file/d/1GKsjemcKkT6eLTsKtDYTy_uLpev1bBdK/view"
+      },
+      {
+        "name": "LC-10 - Tuyển thực tập sinh nhưng đòi 2 năm kinh nghiệm - Bậc thang đầu tiên đã biến mất - Caption & Prompt.txt",
+        "id": "1ZXXmUc4JpM_jMGGi1rP_8WYJrGu0B6wZ",
+        "url": "https://drive.google.com/file/d/1ZXXmUc4JpM_jMGGi1rP_8WYJrGu0B6wZ/view"
+      },
+      {
+        "name": "LC-10 - Tuyển thực tập sinh nhưng đòi 2 năm kinh nghiệm - Bậc thang đầu tiên đã biến mất - Packaging.txt",
+        "id": "1Ne06n5kGOotLxm8EcUlu9_54S0H8bmLH",
+        "url": "https://drive.google.com/file/d/1Ne06n5kGOotLxm8EcUlu9_54S0H8bmLH/view"
+      },
+      {
+        "name": "LC-10 - Tuyển thực tập sinh nhưng đòi 2 năm kinh nghiệm - Bậc thang đầu tiên đã biến mất - Prompt Kit.txt",
+        "id": "1aKc8yJ9gIFSZ78yq4_c5PnpEod12bkpL",
+        "url": "https://drive.google.com/file/d/1aKc8yJ9gIFSZ78yq4_c5PnpEod12bkpL/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1ZwmE2_C5sL4wple-fnJmpRcooCMgaWPo",
+        "url": "https://drive.google.com/file/d/1ZwmE2_C5sL4wple-fnJmpRcooCMgaWPo/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:23:41.862768+00:00"
+  },
+  "LC-11": {
+    "id": "LC-11",
+    "slug": "lc-11-cong-thuc-viet-prompt-4-phan-ai-tra-loi-dung-ngay-lan-dau",
+    "channel": "loccao",
+    "folder_id": "1iLNM_ES45UpbPRr9ykW3_cY5yxlYHNhR",
+    "folder_name": "LC-11 - Công thức viết Prompt 4 phần giúp AI trả lời đúng ý ngay lần đầu",
+    "folder_url": "https://drive.google.com/drive/folders/1iLNM_ES45UpbPRr9ykW3_cY5yxlYHNhR",
+    "mp4_url": "https://drive.google.com/file/d/1WhtDUYZqSjb-rjo47irLqrfqDF9IUsKl/view",
+    "files": [
+      {
+        "name": "LC-11 - Công thức viết Prompt 4 phần giúp AI trả lời đúng ý ngay lần đầu.mp4",
+        "id": "1WhtDUYZqSjb-rjo47irLqrfqDF9IUsKl",
+        "url": "https://drive.google.com/file/d/1WhtDUYZqSjb-rjo47irLqrfqDF9IUsKl/view"
+      },
+      {
+        "name": "LC-11 - Công thức viết Prompt 4 phần giúp AI trả lời đúng ý ngay lần đầu - thumb.png",
+        "id": "17jzdEghO9zuuHKZfOFLAXFutD2Hl1Xcz",
+        "url": "https://drive.google.com/file/d/17jzdEghO9zuuHKZfOFLAXFutD2Hl1Xcz/view"
+      },
+      {
+        "name": "LC-11 - Công thức viết Prompt 4 phần giúp AI trả lời đúng ý ngay lần đầu - Caption & Prompt.txt",
+        "id": "13Wji32FCRgfzziijcGVTAA670rigCdNB",
+        "url": "https://drive.google.com/file/d/13Wji32FCRgfzziijcGVTAA670rigCdNB/view"
+      },
+      {
+        "name": "LC-11 - Công thức viết Prompt 4 phần giúp AI trả lời đúng ý ngay lần đầu - Packaging.txt",
+        "id": "1CacxseGYKltuzYXPRrz2SSZYhKeYnpVD",
+        "url": "https://drive.google.com/file/d/1CacxseGYKltuzYXPRrz2SSZYhKeYnpVD/view"
+      },
+      {
+        "name": "LC-11 - Công thức viết Prompt 4 phần giúp AI trả lời đúng ý ngay lần đầu - Prompt Kit.txt",
+        "id": "1NiQ8-KqKzYZgFsbmauvRsr9f7HFXXeRA",
+        "url": "https://drive.google.com/file/d/1NiQ8-KqKzYZgFsbmauvRsr9f7HFXXeRA/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1bP5prqVnhlDpRaYZJqhDXKGPdSxJKS5v",
+        "url": "https://drive.google.com/file/d/1bP5prqVnhlDpRaYZJqhDXKGPdSxJKS5v/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:24:13.808766+00:00"
+  },
+  "LC-13": {
+    "id": "LC-13",
+    "slug": "lc-13-3-dau-hieu-cong-viec-cua-ban-sap-bi-gom-nhom",
+    "channel": "loccao",
+    "folder_id": "1ahhG9aN9yHdyLfYG5QzLoCoEQrVtInKY",
+    "folder_name": "LC-13 - 3 dấu hiệu cho thấy công việc hiện tại của bạn đang có nguy cơ bị",
+    "folder_url": "https://drive.google.com/drive/folders/1ahhG9aN9yHdyLfYG5QzLoCoEQrVtInKY",
+    "mp4_url": "https://drive.google.com/file/d/1g9zZch0D7dChtN8SrCLfzEMM2WHZ1PVm/view",
+    "files": [
+      {
+        "name": "LC-13 - 3 dấu hiệu cho thấy công việc hiện tại của bạn đang có nguy cơ bị gom nhóm.mp4",
+        "id": "1g9zZch0D7dChtN8SrCLfzEMM2WHZ1PVm",
+        "url": "https://drive.google.com/file/d/1g9zZch0D7dChtN8SrCLfzEMM2WHZ1PVm/view"
+      },
+      {
+        "name": "LC-13 - 3 dấu hiệu cho thấy công việc hiện tại của bạn đang có nguy cơ bị gom nhóm - thumb.png",
+        "id": "15efsdpyzXyFw3ja0RgrLKNeSR1_tNEYi",
+        "url": "https://drive.google.com/file/d/15efsdpyzXyFw3ja0RgrLKNeSR1_tNEYi/view"
+      },
+      {
+        "name": "LC-13 - 3 dấu hiệu cho thấy công việc hiện tại của bạn đang có nguy cơ bị gom nhóm - Caption & Prompt.txt",
+        "id": "1RTBID4cdU0dSjjOrrjYjZVrohz2G3l5x",
+        "url": "https://drive.google.com/file/d/1RTBID4cdU0dSjjOrrjYjZVrohz2G3l5x/view"
+      },
+      {
+        "name": "LC-13 - 3 dấu hiệu cho thấy công việc hiện tại của bạn đang có nguy cơ bị gom nhóm - Packaging.txt",
+        "id": "1AzIEVs4-NnMC8EMHhDvb5cpLvKwXFCqk",
+        "url": "https://drive.google.com/file/d/1AzIEVs4-NnMC8EMHhDvb5cpLvKwXFCqk/view"
+      },
+      {
+        "name": "LC-13 - 3 dấu hiệu cho thấy công việc hiện tại của bạn đang có nguy cơ bị gom nhóm - Prompt Kit.txt",
+        "id": "1Egqv8YPiyA0jD70HBNoRyG2A1bPYifhO",
+        "url": "https://drive.google.com/file/d/1Egqv8YPiyA0jD70HBNoRyG2A1bPYifhO/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1I7RRxo0PWEUWvplZHHuSKWc6DRbJR29Y",
+        "url": "https://drive.google.com/file/d/1I7RRxo0PWEUWvplZHHuSKWc6DRbJR29Y/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:24:35.447364+00:00"
+  },
+  "LC-14": {
+    "id": "LC-14",
+    "slug": "lc-14-tong-ket-nam-bang-du-lieu-dung-ai-phan-tich-12-thang",
+    "channel": "loccao",
+    "folder_id": "1yWFZBj8jn-_JcELDbEJuGY8HiMs2BC8V",
+    "folder_name": "LC-14 - Tổng kết năm bằng dữ liệu - Cách dùng AI phân tích lại 12 tháng c",
+    "folder_url": "https://drive.google.com/drive/folders/1yWFZBj8jn-_JcELDbEJuGY8HiMs2BC8V",
+    "mp4_url": "https://drive.google.com/file/d/1mbA3D8TnfJO0Z39eGTKpEzlsu9-KLVr/view",
+    "files": [
+      {
+        "name": "LC-14 - Tổng kết năm bằng dữ liệu - Cách dùng AI phân tích lại 12 tháng của chính bạn.mp4",
+        "id": "1mbA3D8TnfJO0Z39eGTKpEzlsu9-KLVr",
+        "url": "https://drive.google.com/file/d/1mbA3D8TnfJO0Z39eGTKpEzlsu9-KLVr/view"
+      },
+      {
+        "name": "LC-14 - Tổng kết năm bằng dữ liệu - Cách dùng AI phân tích lại 12 tháng của chính bạn - thumb.png",
+        "id": "14P5okCLTqhpVB_-zfHnhDila3_-eJ59i",
+        "url": "https://drive.google.com/file/d/14P5okCLTqhpVB_-zfHnhDila3_-eJ59i/view"
+      },
+      {
+        "name": "LC-14 - Tổng kết năm bằng dữ liệu - Cách dùng AI phân tích lại 12 tháng của chính bạn - Caption & Prompt.txt",
+        "id": "1mwV4QM6zTXp9_gPl6jetTA32U6-zyfza",
+        "url": "https://drive.google.com/file/d/1mwV4QM6zTXp9_gPl6jetTA32U6-zyfza/view"
+      },
+      {
+        "name": "LC-14 - Tổng kết năm bằng dữ liệu - Cách dùng AI phân tích lại 12 tháng của chính bạn - Packaging.txt",
+        "id": "1cK7rBZxyskLvUM6kamRz1RMPFUxpeXCJ",
+        "url": "https://drive.google.com/file/d/1cK7rBZxyskLvUM6kamRz1RMPFUxpeXCJ/view"
+      },
+      {
+        "name": "LC-14 - Tổng kết năm bằng dữ liệu - Cách dùng AI phân tích lại 12 tháng của chính bạn - Prompt Kit.txt",
+        "id": "15sn9ZBDHqWBWhzkMMNJvNWJ69ozarbRF",
+        "url": "https://drive.google.com/file/d/15sn9ZBDHqWBWhzkMMNJvNWJ69ozarbRF/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1_zEMjZpHGnKKoqfS-Hr-nS7ViArG8Zec",
+        "url": "https://drive.google.com/file/d/1_zEMjZpHGnKKoqfS-Hr-nS7ViArG8Zec/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:25:19.765510+00:00"
+  },
+  "LC-15": {
+    "id": "LC-15",
+    "slug": "lc-15-nguoi-dat-cau-hoi-dung-kiem-gap-doi-nguoi-lam-theo-lenh",
+    "channel": "loccao",
+    "folder_id": "1lRmHz2h6TzrUl_rJGTEURxtasBkTZwsQ",
+    "folder_name": "LC-15 - Vì sao người biết đặt câu hỏi đúng đang kiếm gấp đôi người chỉ bi",
+    "folder_url": "https://drive.google.com/drive/folders/1lRmHz2h6TzrUl_rJGTEURxtasBkTZwsQ",
+    "mp4_url": "https://drive.google.com/file/d/1oJGtZuFl8OJ9wWTh3kPAoB_fvLST3WK_/view",
+    "files": [
+      {
+        "name": "LC-15 - Vì sao người biết đặt câu hỏi đúng đang kiếm gấp đôi người chỉ biết làm theo lệnh.mp4",
+        "id": "1oJGtZuFl8OJ9wWTh3kPAoB_fvLST3WK_",
+        "url": "https://drive.google.com/file/d/1oJGtZuFl8OJ9wWTh3kPAoB_fvLST3WK_/view"
+      },
+      {
+        "name": "LC-15 - Vì sao người biết đặt câu hỏi đúng đang kiếm gấp đôi người chỉ biết làm theo lệnh - thumb.png",
+        "id": "1Q5BSSxEyIj17extBLDDjrumhX8ShcJ4U",
+        "url": "https://drive.google.com/file/d/1Q5BSSxEyIj17extBLDDjrumhX8ShcJ4U/view"
+      },
+      {
+        "name": "LC-15 - Vì sao người biết đặt câu hỏi đúng đang kiếm gấp đôi người chỉ biết làm theo lệnh - Caption & Prompt.txt",
+        "id": "1nnHVBf_R9Gkgfrb_7c7c-xecCiKMkKxw",
+        "url": "https://drive.google.com/file/d/1nnHVBf_R9Gkgfrb_7c7c-xecCiKMkKxw/view"
+      },
+      {
+        "name": "LC-15 - Vì sao người biết đặt câu hỏi đúng đang kiếm gấp đôi người chỉ biết làm theo lệnh - Packaging.txt",
+        "id": "1JHRT2NpFspIpTEfs_Dd40-zcz1qj_5FE",
+        "url": "https://drive.google.com/file/d/1JHRT2NpFspIpTEfs_Dd40-zcz1qj_5FE/view"
+      },
+      {
+        "name": "LC-15 - Vì sao người biết đặt câu hỏi đúng đang kiếm gấp đôi người chỉ biết làm theo lệnh - Prompt Kit.txt",
+        "id": "1KhwiPe8Pvpx6cUWVomjmCZ_8zxgbpABb",
+        "url": "https://drive.google.com/file/d/1KhwiPe8Pvpx6cUWVomjmCZ_8zxgbpABb/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1NWFAdAidvzBSnJfge64r5agmMSIy9SVl",
+        "url": "https://drive.google.com/file/d/1NWFAdAidvzBSnJfge64r5agmMSIy9SVl/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:25:40.672883+00:00"
+  },
+  "LC-16": {
+    "id": "LC-16",
+    "slug": "lc-16-review-cv-3-cau-sao-rong-khien-hr-dong-file-ngay",
+    "channel": "loccao",
+    "folder_id": "1opEWz8mf4JlBZh2w14hIeRoQXwdwMpp_",
+    "folder_name": "LC-16 - Review CV cuối năm - 3 câu sáo rỗng khiến HR đóng file ngay lập t",
+    "folder_url": "https://drive.google.com/drive/folders/1opEWz8mf4JlBZh2w14hIeRoQXwdwMpp_",
+    "mp4_url": "https://drive.google.com/file/d/1f-msEifEX0IHbK46oeyaXYP2TQ6s38lm/view",
+    "files": [
+      {
+        "name": "LC-16 - Review CV cuối năm - 3 câu sáo rỗng khiến HR đóng file ngay lập tức.mp4",
+        "id": "1f-msEifEX0IHbK46oeyaXYP2TQ6s38lm",
+        "url": "https://drive.google.com/file/d/1f-msEifEX0IHbK46oeyaXYP2TQ6s38lm/view"
+      },
+      {
+        "name": "LC-16 - Review CV cuối năm - 3 câu sáo rỗng khiến HR đóng file ngay lập tức - thumb.png",
+        "id": "1UvDp8qjkHMeScuH3QtbsDTCiAhHajZIq",
+        "url": "https://drive.google.com/file/d/1UvDp8qjkHMeScuH3QtbsDTCiAhHajZIq/view"
+      },
+      {
+        "name": "LC-16 - Review CV cuối năm - 3 câu sáo rỗng khiến HR đóng file ngay lập tức - Caption & Prompt.txt",
+        "id": "1ZrUgpPpuNuB6W3nTubEqRKCVR9kwsPBZ",
+        "url": "https://drive.google.com/file/d/1ZrUgpPpuNuB6W3nTubEqRKCVR9kwsPBZ/view"
+      },
+      {
+        "name": "LC-16 - Review CV cuối năm - 3 câu sáo rỗng khiến HR đóng file ngay lập tức - Packaging.txt",
+        "id": "1ti5zTlOWaJwUAcYzDAkRcH0zzZTIY2gV",
+        "url": "https://drive.google.com/file/d/1ti5zTlOWaJwUAcYzDAkRcH0zzZTIY2gV/view"
+      },
+      {
+        "name": "LC-16 - Review CV cuối năm - 3 câu sáo rỗng khiến HR đóng file ngay lập tức - Prompt Kit.txt",
+        "id": "1HVDmYykJU0OMFC4FYvqy0Vq6T2Lftbkh",
+        "url": "https://drive.google.com/file/d/1HVDmYykJU0OMFC4FYvqy0Vq6T2Lftbkh/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1oy0T7eBTgCbw6BjMPx5rgtK2b1x8EmXs",
+        "url": "https://drive.google.com/file/d/1oy0T7eBTgCbw6BjMPx5rgtK2b1x8EmXs/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:26:25.602103+00:00"
+  },
+  "LC-17": {
+    "id": "LC-17",
+    "slug": "lc-17-3-viec-vat-van-phong-dev-tuyet-doi-dung-lam-tay-2027",
+    "channel": "loccao",
+    "folder_id": "111j1oPBmpwS5v8m_Co2uSsREKWmbYd_t",
+    "folder_name": "LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027",
+    "folder_url": "https://drive.google.com/drive/folders/111j1oPBmpwS5v8m_Co2uSsREKWmbYd_t",
+    "mp4_url": "https://drive.google.com/file/d/1m0XVhN9ROKPZwYm1t92Ln4XWTtT5l1DZ/view",
+    "files": [
+      {
+        "name": "LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027.mp4",
+        "id": "1m0XVhN9ROKPZwYm1t92Ln4XWTtT5l1DZ",
+        "url": "https://drive.google.com/file/d/1m0XVhN9ROKPZwYm1t92Ln4XWTtT5l1DZ/view"
+      },
+      {
+        "name": "LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027 - thumb.png",
+        "id": "1-t_8IPQ8zVxFt1YIN5Tw0U5X_jrPOOp5",
+        "url": "https://drive.google.com/file/d/1-t_8IPQ8zVxFt1YIN5Tw0U5X_jrPOOp5/view"
+      },
+      {
+        "name": "LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027 - Caption & Prompt.txt",
+        "id": "1-remU2VBQll_M6rshCJto0dgjJLp0QaC",
+        "url": "https://drive.google.com/file/d/1-remU2VBQll_M6rshCJto0dgjJLp0QaC/view"
+      },
+      {
+        "name": "LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027 - Packaging.txt",
+        "id": "14e-MXqE-cxaRmnGN0KnLfFflQRoyeYaD",
+        "url": "https://drive.google.com/file/d/14e-MXqE-cxaRmnGN0KnLfFflQRoyeYaD/view"
+      },
+      {
+        "name": "LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027 - Prompt Kit.txt",
+        "id": "1OLuKsiwXvmKD521gYVqSnJgv8fceEWCL",
+        "url": "https://drive.google.com/file/d/1OLuKsiwXvmKD521gYVqSnJgv8fceEWCL/view"
+      },
+      {
+        "name": "script.md",
+        "id": "15F3cHU7hCCxPJqhRzlVMo-5f5qqvN2VV",
+        "url": "https://drive.google.com/file/d/15F3cHU7hCCxPJqhRzlVMo-5f5qqvN2VV/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:27:10.514376+00:00"
+  },
+  "LC-18": {
+    "id": "LC-18",
+    "slug": "lc-18-phong-van-2027-khong-hoi-ly-thuyet-nua-ho-test-gi",
+    "channel": "loccao",
+    "folder_id": "16eNg5EulODOiOcntbtAte5eXD011JPFI",
+    "folder_name": "LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa — họ test cái gì?",
+    "folder_url": "https://drive.google.com/drive/folders/16eNg5EulODOiOcntbtAte5eXD011JPFI",
+    "mp4_url": "https://drive.google.com/file/d/1DoIiRrOhWbxzV--gLHSQUsUoOyhrkDcy/view",
+    "files": [
+      {
+        "name": "LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì.mp4",
+        "id": "1DoIiRrOhWbxzV--gLHSQUsUoOyhrkDcy",
+        "url": "https://drive.google.com/file/d/1DoIiRrOhWbxzV--gLHSQUsUoOyhrkDcy/view"
+      },
+      {
+        "name": "LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì - thumb.png",
+        "id": "1NXuvgXNxn4J12y48eB9RH3mBELQuEmJR",
+        "url": "https://drive.google.com/file/d/1NXuvgXNxn4J12y48eB9RH3mBELQuEmJR/view"
+      },
+      {
+        "name": "LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì - Caption & Prompt.txt",
+        "id": "1UpfNFg5MD1DV2angL1yqVUhx44BbhknA",
+        "url": "https://drive.google.com/file/d/1UpfNFg5MD1DV2angL1yqVUhx44BbhknA/view"
+      },
+      {
+        "name": "LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì - Packaging.txt",
+        "id": "1IZepW36YQZraJr3nTjA21Hk2OWwV1RHk",
+        "url": "https://drive.google.com/file/d/1IZepW36YQZraJr3nTjA21Hk2OWwV1RHk/view"
+      },
+      {
+        "name": "LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì - Prompt Kit.txt",
+        "id": "1ed9HNAHQrkdrts1inWMq-wFlYZCYbwV2",
+        "url": "https://drive.google.com/file/d/1ed9HNAHQrkdrts1inWMq-wFlYZCYbwV2/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1MGq6IaC3Qn73e_6Si2Pz7ymP3a2se3bx",
+        "url": "https://drive.google.com/file/d/1MGq6IaC3Qn73e_6Si2Pz7ymP3a2se3bx/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:27:32.123535+00:00"
+  },
+  "LC-19": {
+    "id": "LC-19",
+    "slug": "lc-19-1-loi-chet-nguoi-trong-8-10-ban-cv-sinh-vien-it",
+    "channel": "loccao",
+    "folder_id": "1-oCD70blpuNwymV_hKBdjDyj9e_8Gl77",
+    "folder_name": "LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa",
+    "folder_url": "https://drive.google.com/drive/folders/1-oCD70blpuNwymV_hKBdjDyj9e_8Gl77",
+    "mp4_url": "https://drive.google.com/file/d/1qSwL3SxbmdHOqweA3kwRKJK1fUVzle61/view",
+    "files": [
+      {
+        "name": "LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa.mp4",
+        "id": "1qSwL3SxbmdHOqweA3kwRKJK1fUVzle61",
+        "url": "https://drive.google.com/file/d/1qSwL3SxbmdHOqweA3kwRKJK1fUVzle61/view"
+      },
+      {
+        "name": "LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa - thumb.png",
+        "id": "1Yu9xuefNPcfzltaTnGCvRqx9DTiULxgn",
+        "url": "https://drive.google.com/file/d/1Yu9xuefNPcfzltaTnGCvRqx9DTiULxgn/view"
+      },
+      {
+        "name": "LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa - Caption & Prompt.txt",
+        "id": "1OZfQp235KDZi-mFnG3hQZ6Aplcvu4oBk",
+        "url": "https://drive.google.com/file/d/1OZfQp235KDZi-mFnG3hQZ6Aplcvu4oBk/view"
+      },
+      {
+        "name": "LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa - Packaging.txt",
+        "id": "103iS2flMood0ghR-cShKy3X1jjzCB15R",
+        "url": "https://drive.google.com/file/d/103iS2flMood0ghR-cShKy3X1jjzCB15R/view"
+      },
+      {
+        "name": "LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa - Prompt Kit.txt",
+        "id": "1yctNa2Lugm2W0PCC4GRtFt0zRKTK2cym",
+        "url": "https://drive.google.com/file/d/1yctNa2Lugm2W0PCC4GRtFt0zRKTK2cym/view"
+      },
+      {
+        "name": "script.md",
+        "id": "12f9G_fh3pFTEo70iVG9N7N1BW1L9GGId",
+        "url": "https://drive.google.com/file/d/12f9G_fh3pFTEo70iVG9N7N1BW1L9GGId/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:28:04.971194+00:00"
+  },
+  "LC-20": {
+    "id": "LC-20",
+    "slug": "lc-20-dung-ai-tu-phan-bien-giai-phap-truoc-khi-trinh-sep",
+    "channel": "loccao",
+    "folder_id": "1nuc06DYgwxvAJQgLRrnTm-yl3WUybfQI",
+    "folder_name": "LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp",
+    "folder_url": "https://drive.google.com/drive/folders/1nuc06DYgwxvAJQgLRrnTm-yl3WUybfQI",
+    "mp4_url": "https://drive.google.com/file/d/1uFjXivFC1MqEzvjX6jMsKjRzyhe_p4CL/view",
+    "files": [
+      {
+        "name": "LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp.mp4",
+        "id": "1uFjXivFC1MqEzvjX6jMsKjRzyhe_p4CL",
+        "url": "https://drive.google.com/file/d/1uFjXivFC1MqEzvjX6jMsKjRzyhe_p4CL/view"
+      },
+      {
+        "name": "LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp - thumb.png",
+        "id": "1KInOQOKnZf1Or8bPnHzMhk6wmlJwmS-z",
+        "url": "https://drive.google.com/file/d/1KInOQOKnZf1Or8bPnHzMhk6wmlJwmS-z/view"
+      },
+      {
+        "name": "LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp - Caption & Prompt.txt",
+        "id": "1_uXJnubffOqr_Tgpo_2VZ7MxT7lHarUy",
+        "url": "https://drive.google.com/file/d/1_uXJnubffOqr_Tgpo_2VZ7MxT7lHarUy/view"
+      },
+      {
+        "name": "LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp - Packaging.txt",
+        "id": "134QAnltwY4mH3SQ1fykS0-7a1CZkbMTj",
+        "url": "https://drive.google.com/file/d/134QAnltwY4mH3SQ1fykS0-7a1CZkbMTj/view"
+      },
+      {
+        "name": "LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp - Prompt Kit.txt",
+        "id": "1V4X7sI20ssIo0NmlMeNLr7e-2WBi_V-P",
+        "url": "https://drive.google.com/file/d/1V4X7sI20ssIo0NmlMeNLr7e-2WBi_V-P/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1EXu97fGNkv7mTJ75ow2L5S06M5l0mgKL",
+        "url": "https://drive.google.com/file/d/1EXu97fGNkv7mTJ75ow2L5S06M5l0mgKL/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:28:26.403147+00:00"
+  },
+  "LC-21": {
+    "id": "LC-21",
+    "slug": "lc-21-thoi-cua-generalist-biet-ai-gioi-1-ky-nang-hep-gap-nguy",
+    "channel": "loccao",
+    "folder_id": "1dljmPzsd--JnDA-qi5VoDLc6jGu4ahwV",
+    "folder_name": "LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹ",
+    "folder_url": "https://drive.google.com/drive/folders/1dljmPzsd--JnDA-qi5VoDLc6jGu4ahwV",
+    "mp4_url": "https://drive.google.com/file/d/1vOCdiu5EjonZ-qwrSGEJUmsPel4m-s2X/view",
+    "files": [
+      {
+        "name": "LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy.mp4",
+        "id": "1vOCdiu5EjonZ-qwrSGEJUmsPel4m-s2X",
+        "url": "https://drive.google.com/file/d/1vOCdiu5EjonZ-qwrSGEJUmsPel4m-s2X/view"
+      },
+      {
+        "name": "LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy - thumb.png",
+        "id": "1BGoXswBhlSqFWd6JKABZpAYusEjWg6wq",
+        "url": "https://drive.google.com/file/d/1BGoXswBhlSqFWd6JKABZpAYusEjWg6wq/view"
+      },
+      {
+        "name": "LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy - Caption & Prompt.txt",
+        "id": "1XE3l0kUcVPIQ3TlX7vfKK-AjcyGY0ojc",
+        "url": "https://drive.google.com/file/d/1XE3l0kUcVPIQ3TlX7vfKK-AjcyGY0ojc/view"
+      },
+      {
+        "name": "LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy - Packaging.txt",
+        "id": "187AHrug482MiCBqVFwyBIdcNCQxCTm96",
+        "url": "https://drive.google.com/file/d/187AHrug482MiCBqVFwyBIdcNCQxCTm96/view"
+      },
+      {
+        "name": "LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy - Prompt Kit.txt",
+        "id": "1RVPzibjZKNRswnM9fVwtm34QZfzmj6tc",
+        "url": "https://drive.google.com/file/d/1RVPzibjZKNRswnM9fVwtm34QZfzmj6tc/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1D41egj8YJyicj8QZuax_tCzscA8VWbSM",
+        "url": "https://drive.google.com/file/d/1D41egj8YJyicj8QZuax_tCzscA8VWbSM/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:28:45.627389+00:00"
+  },
+  "LC-22": {
+    "id": "LC-22",
+    "slug": "lc-22-he-thong-ghi-chu-1-nguoi-khong-bao-gio-quen-y-tuong",
+    "channel": "loccao",
+    "folder_id": "1o_hJjL2F8L_vJr8s48DhyqyitzKK0SGm",
+    "folder_name": "LC-22 - Hệ thống ghi chú 1 người - Không bao giờ quên ý tưởng hay kiến th",
+    "folder_url": "https://drive.google.com/drive/folders/1o_hJjL2F8L_vJr8s48DhyqyitzKK0SGm",
+    "mp4_url": "https://drive.google.com/file/d/1TFB-qNM8_kj5L7HIY7P78OgKigBpsYPq/view",
+    "files": [
+      {
+        "name": "LC-22 - Hệ thống ghi chú 1 người - Không bao giờ quên ý tưởng hay kiến thức đã đọc.mp4",
+        "id": "1TFB-qNM8_kj5L7HIY7P78OgKigBpsYPq",
+        "url": "https://drive.google.com/file/d/1TFB-qNM8_kj5L7HIY7P78OgKigBpsYPq/view"
+      },
+      {
+        "name": "LC-22 - Hệ thống ghi chú 1 người - Không bao giờ quên ý tưởng hay kiến thức đã đọc - thumb.png",
+        "id": "1Oq4aVEF-5-QU-W7vWJ_Ykbg4pnreqlj9",
+        "url": "https://drive.google.com/file/d/1Oq4aVEF-5-QU-W7vWJ_Ykbg4pnreqlj9/view"
+      },
+      {
+        "name": "LC-22 - Hệ thống ghi chú 1 người - Không bao giờ quên ý tưởng hay kiến thức đã đọc - Caption & Prompt.txt",
+        "id": "1CLMxht8Mmyq5SPguQNVTW7mQHKzowqZZ",
+        "url": "https://drive.google.com/file/d/1CLMxht8Mmyq5SPguQNVTW7mQHKzowqZZ/view"
+      },
+      {
+        "name": "LC-22 - Hệ thống ghi chú 1 người - Không bao giờ quên ý tưởng hay kiến thức đã đọc - Packaging.txt",
+        "id": "1XOdFZS_iqkn2FemRgiWxypAYqfAC13vC",
+        "url": "https://drive.google.com/file/d/1XOdFZS_iqkn2FemRgiWxypAYqfAC13vC/view"
+      },
+      {
+        "name": "LC-22 - Hệ thống ghi chú 1 người - Không bao giờ quên ý tưởng hay kiến thức đã đọc - Prompt Kit.txt",
+        "id": "13vlfiYK4MljTgRL09WbkqMz6rIwUI5CX",
+        "url": "https://drive.google.com/file/d/13vlfiYK4MljTgRL09WbkqMz6rIwUI5CX/view"
+      },
+      {
+        "name": "script.md",
+        "id": "15SchlVRPggOnovOcVrgREeGlxC_V8PyY",
+        "url": "https://drive.google.com/file/d/15SchlVRPggOnovOcVrgREeGlxC_V8PyY/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:29:28.469532+00:00"
+  },
+  "LC-23": {
+    "id": "LC-23",
+    "slug": "lc-23-freelance-2027-viec-gia-re-bien-mat-keo-goi-giai-phap-tang",
+    "channel": "loccao",
+    "folder_id": "1k2VMshKNp4jVSXYk-4TQDxkvtrNm4OKN",
+    "folder_name": "LC-23 - Freelance 2027 - Tại sao việc giá rẻ biến mất nhưng kèo gói giải",
+    "folder_url": "https://drive.google.com/drive/folders/1k2VMshKNp4jVSXYk-4TQDxkvtrNm4OKN",
+    "mp4_url": "https://drive.google.com/file/d/1RzSLc5X8Mp7i8AoCiC1cP5yVVfo9ZBZC/view",
+    "files": [
+      {
+        "name": "LC-23 - Freelance 2027 - Tại sao việc giá rẻ biến mất nhưng kèo gói giải pháp tăng mạnh.mp4",
+        "id": "1RzSLc5X8Mp7i8AoCiC1cP5yVVfo9ZBZC",
+        "url": "https://drive.google.com/file/d/1RzSLc5X8Mp7i8AoCiC1cP5yVVfo9ZBZC/view"
+      },
+      {
+        "name": "LC-23 - Freelance 2027 - Tại sao việc giá rẻ biến mất nhưng kèo gói giải pháp tăng mạnh - thumb.png",
+        "id": "1u3f6K9pRG6M_IR534Mt3geCKcxi2yLu2",
+        "url": "https://drive.google.com/file/d/1u3f6K9pRG6M_IR534Mt3geCKcxi2yLu2/view"
+      },
+      {
+        "name": "LC-23 - Freelance 2027 - Tại sao việc giá rẻ biến mất nhưng kèo gói giải pháp tăng mạnh - Caption & Prompt.txt",
+        "id": "1vAwH_6uLHierka00G1q2KbKFbKTJj8T1",
+        "url": "https://drive.google.com/file/d/1vAwH_6uLHierka00G1q2KbKFbKTJj8T1/view"
+      },
+      {
+        "name": "LC-23 - Freelance 2027 - Tại sao việc giá rẻ biến mất nhưng kèo gói giải pháp tăng mạnh - Packaging.txt",
+        "id": "1EuYY-mW-SR0qAvCek1DzZUoGtnjRi7wX",
+        "url": "https://drive.google.com/file/d/1EuYY-mW-SR0qAvCek1DzZUoGtnjRi7wX/view"
+      },
+      {
+        "name": "LC-23 - Freelance 2027 - Tại sao việc giá rẻ biến mất nhưng kèo gói giải pháp tăng mạnh - Prompt Kit.txt",
+        "id": "1H62v9lQ7OrHlziAHbrHFHh9HxvOwYVEt",
+        "url": "https://drive.google.com/file/d/1H62v9lQ7OrHlziAHbrHFHh9HxvOwYVEt/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1LJRd9dvMcocwK1KkvUnzBtKvM8IeeCvO",
+        "url": "https://drive.google.com/file/d/1LJRd9dvMcocwK1KkvUnzBtKvM8IeeCvO/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:30:13.548405+00:00"
+  },
+  "LC-24": {
+    "id": "LC-24",
+    "slug": "lc-24-dung-tin-ai-tu-lam-het-thuc-te-phu-van-hanh-he-thong",
+    "channel": "loccao",
+    "folder_id": "1RHkShJ6CqqrZRnzoAaJEMLYEZW_Us4GU",
+    "folder_name": "LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế",
+    "folder_url": "https://drive.google.com/drive/folders/1RHkShJ6CqqrZRnzoAaJEMLYEZW_Us4GU",
+    "mp4_url": "https://drive.google.com/file/d/1ZiioLF1LfZM2-S21D2BEQZiou0J_a47Y/view",
+    "files": [
+      {
+        "name": "LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành.mp4",
+        "id": "1ZiioLF1LfZM2-S21D2BEQZiou0J_a47Y",
+        "url": "https://drive.google.com/file/d/1ZiioLF1LfZM2-S21D2BEQZiou0J_a47Y/view"
+      },
+      {
+        "name": "LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành - thumb.png",
+        "id": "1FM4F-oZwZsB9izkmWdgADz7bLjr3BdSA",
+        "url": "https://drive.google.com/file/d/1FM4F-oZwZsB9izkmWdgADz7bLjr3BdSA/view"
+      },
+      {
+        "name": "LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành - Caption & Prompt.txt",
+        "id": "1FVuVemGS-6_eKkxmMC9L0P5FNOMoqOdI",
+        "url": "https://drive.google.com/file/d/1FVuVemGS-6_eKkxmMC9L0P5FNOMoqOdI/view"
+      },
+      {
+        "name": "LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành - Packaging.txt",
+        "id": "1nNtvgREsAiNC3_r94gWflYjxP2lCqxpr",
+        "url": "https://drive.google.com/file/d/1nNtvgREsAiNC3_r94gWflYjxP2lCqxpr/view"
+      },
+      {
+        "name": "LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành - Prompt Kit.txt",
+        "id": "1qDyDXApvlu_CZtAsH8-zdUBLOLQJVLQ5",
+        "url": "https://drive.google.com/file/d/1qDyDXApvlu_CZtAsH8-zdUBLOLQJVLQ5/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1OQdUAaTzh1McA1O6BQIu7Qt5WciacIFj",
+        "url": "https://drive.google.com/file/d/1OQdUAaTzh1McA1O6BQIu7Qt5WciacIFj/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:30:32.182809+00:00"
+  },
+  "LC-25": {
+    "id": "LC-25",
+    "slug": "lc-25-bien-bang-excel-sheets-roi-mu-thanh-bao-cao-sach-3-phut",
+    "channel": "loccao",
+    "folder_id": "1DYKJrDRA1lR1NmqxUznvWqATZbIGYpcF",
+    "folder_name": "LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằn",
+    "folder_url": "https://drive.google.com/drive/folders/1DYKJrDRA1lR1NmqxUznvWqATZbIGYpcF",
+    "mp4_url": "https://drive.google.com/file/d/1Nr6NwRc3UoDaxmzeu6NCvacUDNe9mPXn/view",
+    "files": [
+      {
+        "name": "LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI.mp4",
+        "id": "1Nr6NwRc3UoDaxmzeu6NCvacUDNe9mPXn",
+        "url": "https://drive.google.com/file/d/1Nr6NwRc3UoDaxmzeu6NCvacUDNe9mPXn/view"
+      },
+      {
+        "name": "LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI - thumb.png",
+        "id": "1hf68Nk2mkzcAiEK8n5hzfK_WUPeICgct",
+        "url": "https://drive.google.com/file/d/1hf68Nk2mkzcAiEK8n5hzfK_WUPeICgct/view"
+      },
+      {
+        "name": "LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI - Caption & Prompt.txt",
+        "id": "1NAmOzcXgK5Jij2zz6l7tFVH8oP8Ug1U6",
+        "url": "https://drive.google.com/file/d/1NAmOzcXgK5Jij2zz6l7tFVH8oP8Ug1U6/view"
+      },
+      {
+        "name": "LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI - Packaging.txt",
+        "id": "1FfJa-kMR4Uf41V-SfWTSt5XsBw9lNwmg",
+        "url": "https://drive.google.com/file/d/1FfJa-kMR4Uf41V-SfWTSt5XsBw9lNwmg/view"
+      },
+      {
+        "name": "LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI - Prompt Kit.txt",
+        "id": "1X7yq7diYlWz6Iiy9bvnWjgZ1Ym-BgeSL",
+        "url": "https://drive.google.com/file/d/1X7yq7diYlWz6Iiy9bvnWjgZ1Ym-BgeSL/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1RdiQED4pAqgUNfOxdsfqeYhLl8R-ZSW2",
+        "url": "https://drive.google.com/file/d/1RdiQED4pAqgUNfOxdsfqeYhLl8R-ZSW2/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:31:06.216108+00:00"
+  },
+  "LC-26": {
+    "id": "LC-26",
+    "slug": "lc-26-dam-phan-luong-2027-dung-ke-cham-chi-hay-dua-con-so-nay",
+    "channel": "loccao",
+    "folder_id": "1fojohobWioYT5J4tIYqhLAmaap5-r3RC",
+    "folder_name": "LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra co",
+    "folder_url": "https://drive.google.com/drive/folders/1fojohobWioYT5J4tIYqhLAmaap5-r3RC",
+    "mp4_url": "https://drive.google.com/file/d/1lCOv35u9MaD-88ZCaNBmE8bm0H9EHXQk/view",
+    "files": [
+      {
+        "name": "LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này.mp4",
+        "id": "1lCOv35u9MaD-88ZCaNBmE8bm0H9EHXQk",
+        "url": "https://drive.google.com/file/d/1lCOv35u9MaD-88ZCaNBmE8bm0H9EHXQk/view"
+      },
+      {
+        "name": "LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này - thumb.png",
+        "id": "1-oYjC1yBqG0hQtjAVqYm07G0lirbBP3A",
+        "url": "https://drive.google.com/file/d/1-oYjC1yBqG0hQtjAVqYm07G0lirbBP3A/view"
+      },
+      {
+        "name": "LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này - Caption & Prompt.txt",
+        "id": "1IeGMVxF9jCq03bOpSbD2TiaQ2XDygqXo",
+        "url": "https://drive.google.com/file/d/1IeGMVxF9jCq03bOpSbD2TiaQ2XDygqXo/view"
+      },
+      {
+        "name": "LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này - Packaging.txt",
+        "id": "1thsOdVR6zuMSwVr73fI-MA2geX_LLHGp",
+        "url": "https://drive.google.com/file/d/1thsOdVR6zuMSwVr73fI-MA2geX_LLHGp/view"
+      },
+      {
+        "name": "LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này - Prompt Kit.txt",
+        "id": "1Yjw67k3yXbEwSbAUcN7MycVl_w5KNYP1",
+        "url": "https://drive.google.com/file/d/1Yjw67k3yXbEwSbAUcN7MycVl_w5KNYP1/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1hJggGSLCOo5QLLBdhreAS6K6KoSpe0gc",
+        "url": "https://drive.google.com/file/d/1hJggGSLCOo5QLLBdhreAS6K6KoSpe0gc/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:31:27.071691+00:00"
+  },
+  "LC-27": {
+    "id": "LC-27",
+    "slug": "lc-27-luyen-tieng-anh-phong-van-voi-ai-15-phut-mien-phi",
+    "channel": "loccao",
+    "folder_id": "11UBNG1_k7B-Vy_uFhhxHQBr53swmRGGN",
+    "folder_name": "LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí",
+    "folder_url": "https://drive.google.com/drive/folders/11UBNG1_k7B-Vy_uFhhxHQBr53swmRGGN",
+    "mp4_url": "https://drive.google.com/file/d/1KFhXD28Lr8hxr_xqmNPX2P_fp238d-HN/view",
+    "files": [
+      {
+        "name": "LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí.mp4",
+        "id": "1KFhXD28Lr8hxr_xqmNPX2P_fp238d-HN",
+        "url": "https://drive.google.com/file/d/1KFhXD28Lr8hxr_xqmNPX2P_fp238d-HN/view"
+      },
+      {
+        "name": "LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí - thumb.png",
+        "id": "1RflfN4oDYttSo7tlceJGPHSw2H7Swulu",
+        "url": "https://drive.google.com/file/d/1RflfN4oDYttSo7tlceJGPHSw2H7Swulu/view"
+      },
+      {
+        "name": "LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí - Caption & Prompt.txt",
+        "id": "1v2Eo3QKZAfNxYhYIC2Odkhj7JpkpwKAT",
+        "url": "https://drive.google.com/file/d/1v2Eo3QKZAfNxYhYIC2Odkhj7JpkpwKAT/view"
+      },
+      {
+        "name": "LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí - Packaging.txt",
+        "id": "1Lt_yYbKMHHYR3nrmYiggZVTyf7PSK1dF",
+        "url": "https://drive.google.com/file/d/1Lt_yYbKMHHYR3nrmYiggZVTyf7PSK1dF/view"
+      },
+      {
+        "name": "LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí - Prompt Kit.txt",
+        "id": "1bLcksW5pSvYqjE2BM7hcZbFxGEUB8g_O",
+        "url": "https://drive.google.com/file/d/1bLcksW5pSvYqjE2BM7hcZbFxGEUB8g_O/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1yLoF2v6Vm4R9EouFgxPfrE85iY2kkYmV",
+        "url": "https://drive.google.com/file/d/1yLoF2v6Vm4R9EouFgxPfrE85iY2kkYmV/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:32:10.289623+00:00"
+  },
+  "LC-28": {
+    "id": "LC-28",
+    "slug": "lc-28-du-an-ca-nhan-lam-xong-vut-xo-bien-thanh-tai-san",
+    "channel": "loccao",
+    "folder_id": "1JsaaCxh4mE4UfJx685WbEW8mWfaBcTf5",
+    "folder_name": "LC-28 - Vì sao nhiều dự án cá nhân làm xong rồi vứt xó — và cách biến nó",
+    "folder_url": "https://drive.google.com/drive/folders/1JsaaCxh4mE4UfJx685WbEW8mWfaBcTf5",
+    "mp4_url": "https://drive.google.com/file/d/1OYfRJNssg5MrS1kR13a-HtzCcof3mwxl/view",
+    "files": [
+      {
+        "name": "LC-28 - Vì sao nhiều dự án cá nhân làm xong rồi vứt xó - và cách biến nó thành tài sản.mp4",
+        "id": "1OYfRJNssg5MrS1kR13a-HtzCcof3mwxl",
+        "url": "https://drive.google.com/file/d/1OYfRJNssg5MrS1kR13a-HtzCcof3mwxl/view"
+      },
+      {
+        "name": "LC-28 - Vì sao nhiều dự án cá nhân làm xong rồi vứt xó - và cách biến nó thành tài sản - thumb.png",
+        "id": "149bx5iQTWfS90DKTs8phjG4AskbruhGN",
+        "url": "https://drive.google.com/file/d/149bx5iQTWfS90DKTs8phjG4AskbruhGN/view"
+      },
+      {
+        "name": "LC-28 - Vì sao nhiều dự án cá nhân làm xong rồi vứt xó - và cách biến nó thành tài sản - Caption & Prompt.txt",
+        "id": "1qcPRGQ6OJrqt4xzNLy47_sWg5tafw3Dt",
+        "url": "https://drive.google.com/file/d/1qcPRGQ6OJrqt4xzNLy47_sWg5tafw3Dt/view"
+      },
+      {
+        "name": "LC-28 - Vì sao nhiều dự án cá nhân làm xong rồi vứt xó - và cách biến nó thành tài sản - Packaging.txt",
+        "id": "1XsiP7oLt5qmba__iV4JggIL6lEfL-v_m",
+        "url": "https://drive.google.com/file/d/1XsiP7oLt5qmba__iV4JggIL6lEfL-v_m/view"
+      },
+      {
+        "name": "LC-28 - Vì sao nhiều dự án cá nhân làm xong rồi vứt xó - và cách biến nó thành tài sản - Prompt Kit.txt",
+        "id": "1fzsP-Dqn_BrKkdR5HDGAEEJhRkvhyqEq",
+        "url": "https://drive.google.com/file/d/1fzsP-Dqn_BrKkdR5HDGAEEJhRkvhyqEq/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1cdtZJbm62zHH6NmC4V64FSF82P9_qMBQ",
+        "url": "https://drive.google.com/file/d/1cdtZJbm62zHH6NmC4V64FSF82P9_qMBQ/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:32:28.799779+00:00"
+  },
+  "LC-29": {
+    "id": "LC-29",
+    "slug": "lc-29-con-sot-ai-agent-2027-dau-la-that-dau-la-lua-ga",
+    "channel": "loccao",
+    "folder_id": "1Qekf6aZuMNpE5K70dIrPsbNHotSES0gN",
+    "folder_name": "LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà",
+    "folder_url": "https://drive.google.com/drive/folders/1Qekf6aZuMNpE5K70dIrPsbNHotSES0gN",
+    "mp4_url": "https://drive.google.com/file/d/133cAPsc8kMtHFOfLw8MBwcQPKlGkQzzm/view",
+    "files": [
+      {
+        "name": "LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học.mp4",
+        "id": "133cAPsc8kMtHFOfLw8MBwcQPKlGkQzzm",
+        "url": "https://drive.google.com/file/d/133cAPsc8kMtHFOfLw8MBwcQPKlGkQzzm/view"
+      },
+      {
+        "name": "LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học - thumb.png",
+        "id": "1xdsD90w_BKYw4xDoqhjHJjPb4FGPgQ3Q",
+        "url": "https://drive.google.com/file/d/1xdsD90w_BKYw4xDoqhjHJjPb4FGPgQ3Q/view"
+      },
+      {
+        "name": "LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học - Caption & Prompt.txt",
+        "id": "1ekOMXM6YJ7IQT8p6ppQUJ7tH4JMSiXzj",
+        "url": "https://drive.google.com/file/d/1ekOMXM6YJ7IQT8p6ppQUJ7tH4JMSiXzj/view"
+      },
+      {
+        "name": "LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học - Packaging.txt",
+        "id": "1PnQ5ELtFW1eqx_gHrelj4rILHwe9yeI8",
+        "url": "https://drive.google.com/file/d/1PnQ5ELtFW1eqx_gHrelj4rILHwe9yeI8/view"
+      },
+      {
+        "name": "LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học - Prompt Kit.txt",
+        "id": "1-TlSCwQgz8-bYHJQ4dMrhSGgtNrNvIK5",
+        "url": "https://drive.google.com/file/d/1-TlSCwQgz8-bYHJQ4dMrhSGgtNrNvIK5/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1uTkVEhHeBkCEUywXfzTG45uzeRnWcRDC",
+        "url": "https://drive.google.com/file/d/1uTkVEhHeBkCEUywXfzTG45uzeRnWcRDC/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:33:02.945102+00:00"
+  },
+  "LC-30": {
+    "id": "LC-30",
+    "slug": "lc-30-xay-bo-skill-ca-nhan-cho-ai-khong-go-lai-100-lan",
+    "channel": "loccao",
+    "folder_id": "1t0WNkAKeJvR6I-sYxHQ-HMiPjqjOv-1u",
+    "folder_name": "LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lầ",
+    "folder_url": "https://drive.google.com/drive/folders/1t0WNkAKeJvR6I-sYxHQ-HMiPjqjOv-1u",
+    "mp4_url": "https://drive.google.com/file/d/1nVO0UWOqljZgCzraX9xzWCioHPF4zgbO/view",
+    "files": [
+      {
+        "name": "LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần.mp4",
+        "id": "1nVO0UWOqljZgCzraX9xzWCioHPF4zgbO",
+        "url": "https://drive.google.com/file/d/1nVO0UWOqljZgCzraX9xzWCioHPF4zgbO/view"
+      },
+      {
+        "name": "LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần - thumb.png",
+        "id": "17z_8tnnFFd5VPqwqj6IT9XdrJWMoybQV",
+        "url": "https://drive.google.com/file/d/17z_8tnnFFd5VPqwqj6IT9XdrJWMoybQV/view"
+      },
+      {
+        "name": "LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần - Caption & Prompt.txt",
+        "id": "1TEhDWaoL5uG9MtkbZ0qLpRsyR7Hn6OK_",
+        "url": "https://drive.google.com/file/d/1TEhDWaoL5uG9MtkbZ0qLpRsyR7Hn6OK_/view"
+      },
+      {
+        "name": "LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần - Packaging.txt",
+        "id": "1cDNe4ax6NRVRsbuEWZDQmQwOgooKZd35",
+        "url": "https://drive.google.com/file/d/1cDNe4ax6NRVRsbuEWZDQmQwOgooKZd35/view"
+      },
+      {
+        "name": "LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần - Prompt Kit.txt",
+        "id": "1xlDNx4OH5Rv6ARjlGUFxA4HMeTM6Dl_E",
+        "url": "https://drive.google.com/file/d/1xlDNx4OH5Rv6ARjlGUFxA4HMeTM6Dl_E/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1YiMMW_KgM7Veg-tBt4Bzup3nzt3rHEir",
+        "url": "https://drive.google.com/file/d/1YiMMW_KgM7Veg-tBt4Bzup3nzt3rHEir/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:33:23.339815+00:00"
+  },
+  "LC-31": {
+    "id": "LC-31",
+    "slug": "lc-31-4-ky-nang-con-nguoi-ai-cang-manh-cang-dat-gia",
+    "channel": "loccao",
+    "folder_id": "1RrLSGV8rQI0XXpB9sIRHRxg3ga9kfU_Z",
+    "folder_name": "LC-31 - 4 kỹ năng con người mà AI càng mạnh lại càng đắt giá",
+    "folder_url": "https://drive.google.com/drive/folders/1RrLSGV8rQI0XXpB9sIRHRxg3ga9kfU_Z",
+    "mp4_url": "https://drive.google.com/file/d/1GFZLV1B_2ERLpV14IqWTy-Ne3f86xvZi/view",
+    "files": [
+      {
+        "name": "LC-31 - 4 kỹ năng con người mà AI càng mạnh lại càng đắt giá.mp4",
+        "id": "1GFZLV1B_2ERLpV14IqWTy-Ne3f86xvZi",
+        "url": "https://drive.google.com/file/d/1GFZLV1B_2ERLpV14IqWTy-Ne3f86xvZi/view"
+      },
+      {
+        "name": "LC-31 - 4 kỹ năng con người mà AI càng mạnh lại càng đắt giá - thumb.png",
+        "id": "1qUiiyEKv0MSqBd3bqIpJ-7DKMR-tQeWb",
+        "url": "https://drive.google.com/file/d/1qUiiyEKv0MSqBd3bqIpJ-7DKMR-tQeWb/view"
+      },
+      {
+        "name": "LC-31 - 4 kỹ năng con người mà AI càng mạnh lại càng đắt giá - Caption & Prompt.txt",
+        "id": "1y1kLQGAV_o5IbzhIkwwQRd6BhJR_kpBa",
+        "url": "https://drive.google.com/file/d/1y1kLQGAV_o5IbzhIkwwQRd6BhJR_kpBa/view"
+      },
+      {
+        "name": "LC-31 - 4 kỹ năng con người mà AI càng mạnh lại càng đắt giá - Packaging.txt",
+        "id": "1LACxPV_BTUbgZix_eqSifpyw3eUVW-yS",
+        "url": "https://drive.google.com/file/d/1LACxPV_BTUbgZix_eqSifpyw3eUVW-yS/view"
+      },
+      {
+        "name": "LC-31 - 4 kỹ năng con người mà AI càng mạnh lại càng đắt giá - Prompt Kit.txt",
+        "id": "1ArMgxkHvqjRrHgtpjpCXaaOc4SEi9Rz",
+        "url": "https://drive.google.com/file/d/1ArMgxkHvqjRrHgtpjpCXaaOc4SEi9Rz/view"
+      },
+      {
+        "name": "script.md",
+        "id": "10V9SkPIGLBfBACf_XTc8Q9f_PIZQaDVo",
+        "url": "https://drive.google.com/file/d/10V9SkPIGLBfBACf_XTc8Q9f_PIZQaDVo/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:33:42.676104+00:00"
+  },
+  "LC-33": {
+    "id": "LC-33",
+    "slug": "lc-33-sau-tet-nen-nhay-viec-hay-o-lai-ma-tran-3-tieu-chi",
+    "channel": "loccao",
+    "folder_id": "10kSrX7kGntzDBeHNKbrDk6fcZM-b2h2_",
+    "folder_name": "LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống? Ma trận 3 tiêu",
+    "folder_url": "https://drive.google.com/drive/folders/10kSrX7kGntzDBeHNKbrDk6fcZM-b2h2_",
+    "mp4_url": "https://drive.google.com/file/d/1xByriurHw2wqcpbyAg8cJfp87AGl6cnI/view",
+    "files": [
+      {
+        "name": "LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí.mp4",
+        "id": "1xByriurHw2wqcpbyAg8cJfp87AGl6cnI",
+        "url": "https://drive.google.com/file/d/1xByriurHw2wqcpbyAg8cJfp87AGl6cnI/view"
+      },
+      {
+        "name": "LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí - thumb.png",
+        "id": "1GV-tF_bsUjwtY03EYZQU56aYwO9GgePG",
+        "url": "https://drive.google.com/file/d/1GV-tF_bsUjwtY03EYZQU56aYwO9GgePG/view"
+      },
+      {
+        "name": "LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí - Caption & Prompt.txt",
+        "id": "12yxskfcd8ovxs40rP3UErmY1lSHtzISC",
+        "url": "https://drive.google.com/file/d/12yxskfcd8ovxs40rP3UErmY1lSHtzISC/view"
+      },
+      {
+        "name": "LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí - Packaging.txt",
+        "id": "1BmIqzGFkY-3PybU6RgAaDEE04JSlYOTJ",
+        "url": "https://drive.google.com/file/d/1BmIqzGFkY-3PybU6RgAaDEE04JSlYOTJ/view"
+      },
+      {
+        "name": "LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí - Prompt Kit.txt",
+        "id": "1Fjood_VKzZaWI1ufd6BR_bj3whlEdfED",
+        "url": "https://drive.google.com/file/d/1Fjood_VKzZaWI1ufd6BR_bj3whlEdfED/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1AxBlohxm8Cald4FGLfMVqcU7VSN5CFMg",
+        "url": "https://drive.google.com/file/d/1AxBlohxm8Cald4FGLfMVqcU7VSN5CFMg/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:34:22.830435+00:00"
+  },
+  "MB-L09": {
+    "id": "MB-L09",
+    "slug": "mb-l09-alone-together-modern-loneliness",
+    "channel": "mindbull",
+    "folder_id": "1ac1y1MrNqVOXbfHPiZd35a7bOCWOtynn",
+    "folder_name": "EP 05 - Alone Together: Modern Loneliness (MB-L09)",
+    "folder_url": "https://drive.google.com/drive/folders/1ac1y1MrNqVOXbfHPiZd35a7bOCWOtynn",
+    "synced_at": "2026-12-10T10:34:24.234504+00:00"
+  },
+  "MB-L12": {
+    "id": "MB-L12",
+    "slug": "mb-l12-why-procrastination-is-emotional-regulation",
+    "channel": "mindbull",
+    "folder_id": "16vqlndMJs9MXmZTife7kYdaugh128iIj",
+    "folder_name": "EP 06 - Why Procrastination Is Emotional Regulation (MB-L12)",
+    "folder_url": "https://drive.google.com/drive/folders/16vqlndMJs9MXmZTife7kYdaugh128iIj",
+    "synced_at": "2026-12-10T10:34:24.561972+00:00"
+  },
+  "MB-L13": {
+    "id": "MB-L13",
+    "slug": "mb-l13-architecture-of-persuasion-6-cialdini-triggers",
+    "channel": "mindbull",
+    "folder_id": "10DAsIz1kCHR8J56VxveWRDJCQBqnEsll",
+    "folder_name": "EP 07 - The Architecture of Persuasion (MB-L13)",
+    "folder_url": "https://drive.google.com/drive/folders/10DAsIz1kCHR8J56VxveWRDJCQBqnEsll",
+    "synced_at": "2026-12-10T10:34:24.912252+00:00"
+  },
+  "LC-12": {
+    "id": "LC-12",
+    "slug": "lc-12-nhat-ky-xay-that-cat-70-thoi-gian-lam-video-bang-pipeline",
+    "channel": "loccao",
+    "folder_id": "1G5_Gw-t2CThz-N4E2dyPg9sdztXupvJd",
+    "folder_name": "LC-12 - Nhật ký xây thật - Mình đã cắt giảm 70 thời gian làm video bằng",
+    "folder_url": "https://drive.google.com/drive/folders/1G5_Gw-t2CThz-N4E2dyPg9sdztXupvJd",
+    "mp4_url": "https://drive.google.com/file/d/1bnjiIqDzxwmpOVGQ8brqq1Yn5VryXdbM/view",
+    "files": [
+      {
+        "name": "LC-12 - Nhật ký xây thật - Mình đã cắt giảm 70 thời gian làm video bằng pipeline tự động.mp4",
+        "id": "1bnjiIqDzxwmpOVGQ8brqq1Yn5VryXdbM",
+        "url": "https://drive.google.com/file/d/1bnjiIqDzxwmpOVGQ8brqq1Yn5VryXdbM/view"
+      },
+      {
+        "name": "LC-12 - Nhật ký xây thật - Mình đã cắt giảm 70 thời gian làm video bằng pipeline tự động - thumb.png",
+        "id": "1WRiygkvrdveKYZB4riQGCLXBIzS9p1Km",
+        "url": "https://drive.google.com/file/d/1WRiygkvrdveKYZB4riQGCLXBIzS9p1Km/view"
+      },
+      {
+        "name": "LC-12 - Nhật ký xây thật - Mình đã cắt giảm 70 thời gian làm video bằng pipeline tự động - Caption & Prompt.txt",
+        "id": "1Sj5Xb2RKIDEsDHiqRXBW3wvfMDTQgAiY",
+        "url": "https://drive.google.com/file/d/1Sj5Xb2RKIDEsDHiqRXBW3wvfMDTQgAiY/view"
+      },
+      {
+        "name": "LC-12 - Nhật ký xây thật - Mình đã cắt giảm 70 thời gian làm video bằng pipeline tự động - Packaging.txt",
+        "id": "1gEf8KJ3ef-fQ92UaJZ1UC7sqFhcLT-Rt",
+        "url": "https://drive.google.com/file/d/1gEf8KJ3ef-fQ92UaJZ1UC7sqFhcLT-Rt/view"
+      },
+      {
+        "name": "LC-12 - Nhật ký xây thật - Mình đã cắt giảm 70 thời gian làm video bằng pipeline tự động - Prompt Kit.txt",
+        "id": "1rhPKlbTNRWOFxwCcg3x6ro3iaiGMW24h",
+        "url": "https://drive.google.com/file/d/1rhPKlbTNRWOFxwCcg3x6ro3iaiGMW24h/view"
+      },
+      {
+        "name": "script.md",
+        "id": "1ozlrZ9-xGV0qSQ98deSDRrOAgmzWsq7X",
+        "url": "https://drive.google.com/file/d/1ozlrZ9-xGV0qSQ98deSDRrOAgmzWsq7X/view"
+      }
+    ],
+    "synced_at": "2026-12-10T10:35:43.638744+00:00"
+  }
+}

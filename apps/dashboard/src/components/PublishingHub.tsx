@@ -124,7 +124,7 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
   const renderedEpisodes = useMemo(() => {
     const q = search.trim().toLowerCase();
     return episodes
-      .filter((e) => e.channel_id === channel && e.hasRenderedMp4)
+      .filter((e) => e.channel_id === channel && (e.hasRenderedMp4 || Boolean(e.drive_folder_url)))
       .filter((e) => (fmtFilter === "all" ? true : e.format === fmtFilter))
       .filter((e) => {
         if (!q) return true;
@@ -518,6 +518,11 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
                       >
                         {ep.format === "longform" ? "Long 16:9" : "Short 9:16"}
                       </span>
+                      {!ep.hasRenderedMp4 && ep.drive_folder_url && (
+                        <span className="rounded-md bg-sky-50 px-2 py-0.5 text-[11px] font-semibold text-sky-800">
+                          Trên Drive (tự tải khi đăng)
+                        </span>
+                      )}
                       {ep.status === "published" && (
                         <span className="rounded-md bg-zinc-900 px-2 py-0.5 text-[11px] font-semibold text-white">
                           Đã đăng / Lên lịch

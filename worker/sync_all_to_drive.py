@@ -1,33 +1,92 @@
 #!/usr/bin/env python3
-"""Batch upload all rendered episodes (BHTL, Loc Cao, MindBull) to Google Drive
-and bind `drive_folder_url` into:
+"""Smart, idempotent Google Drive sync & link binder for all 3 channels:
+  - Bò Học Tâm Lý (Long: 1om9KqEZx3oDT8n5fHDmf20kJm59ehjVS, Shorts: 1S0yNmBK1Q_-yUnkIBkuHRZF2iACYnxJH)
+  - MindBull EN   (1IJbXLEyz9j42UQGcoDQka00Ovf0ePQMX)
+  - Loc Cao       (1d2h0jIOgeWp31k2j87dhx4M6QRz0gBbj)
+
+Reuses existing episode folders matched by episode ID (e.g. BHTL-S85, MB-L09, LC-01),
+uploads only missing rendered episodes/files, and binds `drive_folder_url` into:
   1. content/drive_links.json
   2. content/backlog.json & apps/dashboard/src/data/backlog.json
   3. Supabase `episodes` table (`drive_folder_url`)
-
-Idempotent & resumable: skips files already present in each episode's Drive folder.
 """
 from __future__ import annotations
 
 import argparse
 import datetime
 import json
+import os
+import re
+import shutil
+import subprocess
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "worker"))
-
-from drive_sync import DEFAULT_ROOT_ID, _parse_gdrive_id, find_or_create_folder, run_gdrive
-
 DRIVE_LINKS_PATH = ROOT / "content" / "drive_links.json"
-CHANNEL_FOLDER_MAP = {
-    "bhtl": "Bò Học Tâm Lý",
-    "mindbull": "MindBull EN",
-    "loccao": "Loc Cao",
+DEFAULT_ACCOUNT = os.environ.get("AGY_ACCOUNT", "loccao102@gmail.com")
+
+CHANNEL_PARENTS = {
+    ("bhtl", "longform"): "1om9KqEZx3oDT8n5fHDmf20kJm59ehjVS",
+    ("bhtl", "short"): "1S0yNmBK1Q_-yUnkIBkuHRZF2iACYnxJH",
+    ("mindbull", "longform"): "1IJbXLEyz9j42UQGcoDQka00Ovf0ePQMX",
+    ("mindbull", "short"): "1IJbXLEyz9j42UQGcoDQka00Ovf0ePQMX",
+    ("loccao", "short"): "1d2h0jIOgeWp31k2j87dhx4M6QRz0gBbj",
+    ("loccao", "longform"): "1d2h0jIOgeWp31k2j87dhx4M6QRz0gBbj",
 }
+
+
+def run_gdrive(args: list[str], account: str = DEFAULT_ACCOUNT, retries: int = 5) -> str:
+    exe = shutil.which("gdrive")
+    if not exe:
+        raise RuntimeError("`gdrive` CLI not found in PATH.")
+    env = {**os.environ, "AGY_ACCOUNT": account}
+    delay = 3.0
+    for _ in range(retries):
+        proc = subprocess.run([exe, *args], capture_output=True, text=True, env=env)
+        if proc.returncode == 0:
+            return proc.stdout
+        err = (proc.stderr or "") + (proc.stdout or "")
+        if "RATE_LIMIT" in err or "429" in err or "rateLimitExceeded" in err or "userRateLimitExceeded" in err:
+            time.sleep(delay)
+            delay *= 2.0
+            continue
+        raise RuntimeError(f"gdrive failed ({proc.returncode}): {err.strip()}")
+    raise RuntimeError("gdrive failed after retries")
+
+
+def _parse_id(out: str) -> str | None:
+    out = out.lstrip("\ufeff").strip()
+    if not out:
+        return None
+    try:
+        d = json.loads(out)
+        if isinstance(d, dict):
+            return d.get("id") or (d.get("file") or {}).get("id")
+    except json.JSONDecodeError:
+        pass
+    m = re.search(r"\b([A-Za-z0-9_-]{25,})\b", out)
+    return m.group(1) if m else None
+
+
+def list_folder_items(folder_id: str, account: str) -> list[dict]:
+    out = run_gdrive(["readonly", "ls", folder_id, "--max", "0", "--json"], account=account)
+    try:
+        items = json.loads(out.lstrip("\ufeff"))
+        return items if isinstance(items, list) else items.get("files", [])
+    except Exception:
+        return []
+
+
+def match_existing_folder(items: list[dict], ep_id: str) -> dict | None:
+    pat = re.compile(rf"(?<![A-Za-z0-9]){re.escape(ep_id)}(?![A-Za-z0-9])", re.I)
+    for it in items:
+        if it.get("mimeType") == "application/vnd.google-apps.folder" and pat.search(it.get("name", "")):
+            return it
+    return None
 
 
 def load_supabase_env() -> tuple[str, str]:
@@ -85,21 +144,10 @@ def sync_backlogs(drive_links: dict[str, dict]) -> None:
             p.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def list_folder_files(folder_id: str) -> dict[str, str]:
-    out = run_gdrive(["readonly", "ls", folder_id, "--json"])
-    try:
-        items = json.loads(out.lstrip("\ufeff"))
-        if isinstance(items, dict):
-            items = items.get("files", [])
-        return {it.get("name", ""): it.get("id", "") for it in items if it.get("name")}
-    except Exception:
-        return {}
-
-
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--channel", default="all", choices=("all", "bhtl", "loccao", "mindbull"))
-    ap.add_argument("--root-folder", default=DEFAULT_ROOT_ID)
+    ap.add_argument("--account", default=DEFAULT_ACCOUNT)
     args = ap.parse_args()
 
     drive_links: dict[str, dict] = {}
@@ -110,12 +158,15 @@ def main() -> None:
             drive_links = {}
 
     sb_url, sb_key = load_supabase_env()
-    ch_folder_cache: dict[str, str] = {}
-    ep_folder_cache: dict[str, dict[str, str]] = {}
 
-    eps_root = ROOT / "episodes"
+    # Preload parent folder listings once (4 API calls total!)
+    parent_cache: dict[str, list[dict]] = {}
+    for pid in set(CHANNEL_PARENTS.values()):
+        parent_cache[pid] = list_folder_items(pid, args.account)
+        print(f"Loaded parent {pid}: {len(parent_cache[pid])} items", flush=True)
+
     targets: list[tuple[Path, dict, list[Path]]] = []
-    for d in sorted(eps_root.iterdir()):
+    for d in sorted((ROOT / "episodes").iterdir()):
         if not d.is_dir():
             continue
         ej = d / "episode.json"
@@ -138,67 +189,80 @@ def main() -> None:
             files.append(d / "script.md")
         targets.append((d, ep, files))
 
-    print(f"Found {len(targets)} rendered episodes to sync to Google Drive (root={args.root_folder})", flush=True)
-    uploaded_eps = 0
+    print(f"Total rendered episodes to bind/upload: {len(targets)}", flush=True)
+    reused = 0
+    uploaded_new = 0
     errors: list[dict] = []
 
     for idx, (ep_dir, ep, files) in enumerate(targets, 1):
         ep_id = str(ep.get("id") or ep_dir.name).upper()
         ch = str(ep.get("channel") or "bhtl").strip().lower()
-        ch_name = CHANNEL_FOLDER_MAP.get(ch, "Bò Học Tâm Lý")
-        label = ep.get("meta", {}).get("episodeLabel") or ep_id
-        title = (ep.get("meta", {}).get("title") or ep_dir.name).replace("/", "-").replace("\\", "-").replace(":", " -")
-        folder_name = f"{label} - {title[:60]}".strip()
+        fmt = "longform" if str(ep.get("format") or "").lower() in ("longform", "long") else "short"
+        parent_id = CHANNEL_PARENTS[(ch, fmt)]
 
-        print(f"\n[{idx}/{len(targets)}] {ep_id} ({ch_name}) -> {folder_name}", flush=True)
         try:
-            if ch_name not in ch_folder_cache:
-                ch_folder_cache[ch_name] = find_or_create_folder(ch_name, args.root_folder)
-                ep_folder_cache[ch_name] = list_folder_files(ch_folder_cache[ch_name])
+            existing_folder = match_existing_folder(parent_cache[parent_id], ep_id)
+            if existing_folder:
+                ep_folder_id = existing_folder["id"]
+                folder_url = f"https://drive.google.com/drive/folders/{ep_folder_id}"
+                print(f"[{idx}/{len(targets)}] BIND EXISTING: {ep_id} -> {existing_folder['name']}", flush=True)
+                drive_links[ep_id] = {
+                    "id": ep_id,
+                    "slug": ep_dir.name,
+                    "channel": ch,
+                    "folder_id": ep_folder_id,
+                    "folder_name": existing_folder["name"],
+                    "folder_url": folder_url,
+                    "synced_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                }
+                patch_supabase_drive_url(sb_url, sb_key, ep_id, folder_url)
+                reused += 1
+            else:
+                title = (ep.get("meta", {}).get("title") or ep_dir.name).replace("/", "-").replace("\\", "-").replace(":", " -")
+                folder_name = f"{ep_id} - {title[:65]}".strip()
+                print(f"[{idx}/{len(targets)}] UPLOAD NEW: {ep_id} -> {folder_name}", flush=True)
+                out = run_gdrive(["mutate", "mkdir", folder_name, "--parent", parent_id, "--json"], account=args.account)
+                ep_folder_id = _parse_id(out)
+                if not ep_folder_id:
+                    raise RuntimeError(f"Failed to parse folder id from mkdir output: {out}")
+                parent_cache[parent_id].append({
+                    "id": ep_folder_id,
+                    "name": folder_name,
+                    "mimeType": "application/vnd.google-apps.folder",
+                })
+                file_entries = []
+                mp4_url = None
+                for fpath in files:
+                    print(f"    UP ({fpath.stat().st_size / (1024*1024):.1f} MB): {fpath.name}", flush=True)
+                    uout = run_gdrive(["mutate", "upload", str(fpath), "--parent", ep_folder_id, "--json"], account=args.account)
+                    fid = _parse_id(uout)
+                    furl = f"https://drive.google.com/file/d/{fid}/view" if fid else f"https://drive.google.com/drive/folders/{ep_folder_id}"
+                    if fpath.suffix.lower() == ".mp4":
+                        mp4_url = furl
+                    file_entries.append({"name": fpath.name, "id": fid, "url": furl})
+                folder_url = f"https://drive.google.com/drive/folders/{ep_folder_id}"
+                drive_links[ep_id] = {
+                    "id": ep_id,
+                    "slug": ep_dir.name,
+                    "channel": ch,
+                    "folder_id": ep_folder_id,
+                    "folder_name": folder_name,
+                    "folder_url": folder_url,
+                    "mp4_url": mp4_url,
+                    "files": file_entries,
+                    "synced_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                }
+                patch_supabase_drive_url(sb_url, sb_key, ep_id, folder_url)
+                uploaded_new += 1
 
-            ch_id = ch_folder_cache[ch_name]
-            ep_folder_id = ep_folder_cache[ch_name].get(folder_name)
-            if not ep_folder_id:
-                ep_folder_id = find_or_create_folder(folder_name, ch_id)
-                ep_folder_cache[ch_name][folder_name] = ep_folder_id
-
-            existing_files = list_folder_files(ep_folder_id)
-            file_entries = []
-            mp4_url = None
-            for fpath in files:
-                if fpath.name in existing_files:
-                    fid = existing_files[fpath.name]
-                    print(f"  SKIP (exists): {fpath.name}", flush=True)
-                else:
-                    print(f"  UP ({fpath.stat().st_size / (1024*1024):.1f} MB): {fpath.name}", flush=True)
-                    out = run_gdrive(["mutate", "upload", str(fpath), "--parent", ep_folder_id, "--json"])
-                    fid = _parse_gdrive_id(out)
-                furl = f"https://drive.google.com/file/d/{fid}/view" if fid else f"https://drive.google.com/drive/folders/{ep_folder_id}"
-                if fpath.suffix.lower() == ".mp4":
-                    mp4_url = furl
-                file_entries.append({"name": fpath.name, "id": fid, "url": furl})
-
-            folder_url = f"https://drive.google.com/drive/folders/{ep_folder_id}"
-            drive_links[ep_id] = {
-                "id": ep_id,
-                "slug": ep_dir.name,
-                "channel": ch,
-                "folder_id": ep_folder_id,
-                "folder_url": folder_url,
-                "mp4_url": mp4_url,
-                "files": file_entries,
-                "synced_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            }
             DRIVE_LINKS_PATH.write_text(json.dumps(drive_links, ensure_ascii=False, indent=2), encoding="utf-8")
-            patch_supabase_drive_url(sb_url, sb_key, ep_id, folder_url)
-            uploaded_eps += 1
         except Exception as e:
             print(f"  ERROR {ep_id}: {e}", flush=True)
             errors.append({"episode": ep_id, "error": str(e)[:250]})
 
     sync_backlogs(drive_links)
     print("\n=== DRIVE SYNC SUMMARY ===", flush=True)
-    print(json.dumps({"synced": uploaded_eps, "total": len(targets), "errors": errors}, ensure_ascii=False, indent=2), flush=True)
+    print(json.dumps({"reused_existing": reused, "uploaded_new": uploaded_new, "total": len(targets), "errors": errors}, ensure_ascii=False, indent=2), flush=True)
 
 
 if __name__ == "__main__":

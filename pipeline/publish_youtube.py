@@ -13,24 +13,102 @@ import glob
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SECRETS_DIR = ROOT / "secrets" / "publish"
 CLIENT_SECRET_PATH = SECRETS_DIR / "youtube_client_secret.json"
+DRIVE_LINKS_PATH = ROOT / "content" / "drive_links.json"
+DRIVE_ACCOUNT = os.environ.get("AGY_ACCOUNT", "loccao102@gmail.com")
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.force-ssl",
 ]
 
 
+def _lookup_drive_entry(ep_id: str, slug: str) -> dict | None:
+    if not DRIVE_LINKS_PATH.is_file():
+        return None
+    try:
+        links = json.loads(DRIVE_LINKS_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    if ep_id.upper() in links:
+        return links[ep_id.upper()]
+    for v in links.values():
+        if str(v.get("slug", "")).lower() == slug.lower():
+            return v
+    return None
+
+
+def _fetch_mp4_from_drive(entry: dict, exports: Path) -> tuple[Path, Path | None]:
+    """Download MP4 (and optional thumb.png) from Google Drive into exports/ when missing locally."""
+    exe = shutil.which("gdrive")
+    if not exe:
+        raise FileNotFoundError("Không có MP4 trên máy và chưa cài `gdrive` CLI để tự tải từ Google Drive.")
+    env = {**os.environ, "AGY_ACCOUNT": DRIVE_ACCOUNT}
+    exports.mkdir(parents=True, exist_ok=True)
+
+    mp4_id = None
+    mp4_name = None
+    thumb_id = None
+    thumb_name = None
+
+    for f in entry.get("files") or []:
+        name = str(f.get("name") or "")
+        fid = f.get("id")
+        if not fid:
+            continue
+        if name.lower().endswith(".mp4") and not mp4_id:
+            mp4_id, mp4_name = fid, name
+        elif name.lower().endswith("thumb.png") and not thumb_id:
+            thumb_id, thumb_name = fid, name
+
+    if not mp4_id and entry.get("folder_id"):
+        proc = subprocess.run(
+            [exe, "readonly", "ls", entry["folder_id"], "--max", "0", "--json"],
+            capture_output=True, text=True, env=env, check=True,
+        )
+        items = json.loads(proc.stdout.lstrip("\ufeff"))
+        if isinstance(items, dict):
+            items = items.get("files", [])
+        for it in items:
+            name = str(it.get("name") or "")
+            fid = it.get("id")
+            if not fid:
+                continue
+            if name.lower().endswith(".mp4") and not name.startswith("tmp-") and not mp4_id:
+                mp4_id, mp4_name = fid, name
+            elif name.lower().endswith("thumb.png") and not thumb_id:
+                thumb_id, thumb_name = fid, name
+
+    if not mp4_id or not mp4_name:
+        raise FileNotFoundError(f"Không tìm thấy file .mp4 trên Google Drive folder {entry.get('folder_url')}")
+
+    mp4_dest = exports / mp4_name
+    print(f"[drive-fallback] Downloading {mp4_name} from Google Drive...", flush=True)
+    subprocess.run([exe, "readonly", "download", mp4_id, "--out", str(mp4_dest)], env=env, check=True)
+
+    thumb_dest = None
+    if thumb_id and thumb_name:
+        thumb_dest = exports / thumb_name
+        try:
+            subprocess.run([exe, "readonly", "download", thumb_id, "--out", str(thumb_dest)], env=env, check=True)
+        except Exception:
+            thumb_dest = None
+
+    return mp4_dest, thumb_dest
+
+
 def token_path(channel: str) -> Path:
     return SECRETS_DIR / f"yt_token_{channel.lower().strip()}.json"
 
 
-def load_episode_bundle(episode_id_or_slug: str) -> dict:
-    """Locate episode directory, MP4, thumbnail, and parsed Caption/Title metadata."""
+def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = True) -> dict:
+    """Locate episode directory, MP4 (falling back to Google Drive if missing locally), thumbnail, and metadata."""
     ep_dir = None
     target = episode_id_or_slug.strip()
     direct = ROOT / "episodes" / target
@@ -52,17 +130,34 @@ def load_episode_bundle(episode_id_or_slug: str) -> dict:
 
     ep_json_path = ep_dir / "episode.json"
     ep_data = json.loads(ep_json_path.read_text(encoding="utf-8")) if ep_json_path.is_file() else {}
+    ep_id_str = str(ep_data.get("id") or ep_dir.name)
     exports = ep_dir / "exports"
-    if not exports.is_dir():
-        raise FileNotFoundError(f"Exports folder not found: {exports}")
+    mp4s = (
+        sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
+        if exports.is_dir()
+        else []
+    )
+    thumbs = (
+        sorted([p for p in exports.iterdir() if p.is_file() and p.name.lower().endswith("thumb.png")])
+        if exports.is_dir()
+        else []
+    )
 
-    mp4s = sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
-    if not mp4s:
-        raise FileNotFoundError(f"No rendered MP4 found in {exports}")
-    mp4 = mp4s[0]
-
-    thumbs = sorted([p for p in exports.iterdir() if p.is_file() and p.name.lower().endswith("thumb.png")])
-    thumb = thumbs[0] if thumbs else None
+    drive_entry = _lookup_drive_entry(ep_id_str, ep_dir.name)
+    from_drive = False
+    if mp4s:
+        mp4 = mp4s[0]
+        thumb = thumbs[0] if thumbs else None
+    elif drive_entry:
+        if allow_drive_download:
+            mp4, thumb = _fetch_mp4_from_drive(drive_entry, exports)
+            from_drive = True
+        else:
+            mp4 = exports / f"{ep_id_str} (from Google Drive).mp4"
+            thumb = None
+            from_drive = True
+    else:
+        raise FileNotFoundError(f"No rendered MP4 found locally in {exports} or in content/drive_links.json")
 
     pkg = ep_data.get("packaging") or {}
     meta = ep_data.get("meta") or {}
@@ -154,6 +249,8 @@ def load_episode_bundle(episode_id_or_slug: str) -> dict:
         "channel": channel,
         "format": fmt,
         "mp4": str(mp4),
+        "from_drive": from_drive,
+        "drive_folder_url": drive_entry.get("folder_url") if drive_entry else None,
         "thumb": str(thumb) if thumb else None,
         "title": yt_title,
         "description": description,
@@ -212,7 +309,7 @@ def publish_to_youtube(
     post_comment: bool = False,
     dry_run: bool = False,
 ) -> dict:
-    bundle = load_episode_bundle(episode)
+    bundle = load_episode_bundle(episode, allow_drive_download=not dry_run)
     ch = (channel or bundle["channel"]).strip().lower()
     final_title = (title or bundle["title"]).replace("<", "[").replace(">", "]")[:100].strip()
     final_desc = (description or bundle["description"]).replace("<", "[").replace(">", "]")[:4900].strip()

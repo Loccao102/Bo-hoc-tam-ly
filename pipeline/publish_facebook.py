@@ -58,7 +58,7 @@ def publish_to_facebook_reels(
     publish_at: str | None = None,
     dry_run: bool = False,
 ) -> dict:
-    bundle = load_episode_bundle(episode)
+    bundle = load_episode_bundle(episode, allow_drive_download=not dry_run)
     ch = (channel or bundle["channel"]).strip().lower()
     cfg = (load_channels_cfg().get(ch) or {})
     page_id = str(cfg.get("fb_page_id") or "").strip()
@@ -66,7 +66,7 @@ def publish_to_facebook_reels(
 
     final_desc = (description or bundle.get("social_caption") or bundle["description"])[:2200].strip()
     sched_ts = parse_unix_schedule(publish_at)
-    file_size = os.path.getsize(bundle["mp4"])
+    file_size = os.path.getsize(bundle["mp4"]) if os.path.isfile(bundle["mp4"]) else 0
 
     if dry_run:
         return {

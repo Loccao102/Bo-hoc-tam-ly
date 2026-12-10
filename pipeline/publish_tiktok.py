@@ -300,10 +300,10 @@ def publish_to_tiktok(
     privacy: str = "SELF_ONLY",
     dry_run: bool = False,
 ) -> dict:
-    bundle = load_episode_bundle(episode)
+    bundle = load_episode_bundle(episode, allow_drive_download=not dry_run)
     ch = (channel or bundle["channel"]).strip().lower()
     mp4_path = bundle["mp4"]
-    file_size = os.path.getsize(mp4_path)
+    file_size = os.path.getsize(mp4_path) if os.path.isfile(mp4_path) else 0
 
     caption = (description or bundle.get("social_caption") or title or bundle["title"]).strip()[:2200]
     # TikTok v2 chunk rules:
