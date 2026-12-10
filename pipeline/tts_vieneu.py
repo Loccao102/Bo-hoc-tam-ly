@@ -211,7 +211,7 @@ def main():
     ap.add_argument("--out", help="Output filename inside episodes/<slug>/audio/ (default: voice_<slug>.wav)")
     ap.add_argument("--ref", default=None, help="Reference voice WAV for cloning (auto-selects channel voice ref if omitted)")
     ap.add_argument("--voice", help="Optional built-in VieNeu preset voice")
-    ap.add_argument("--temperature", type=float, default=None, help="Sampling temperature (default: 0.72 for loccao, 0.48 for bhtl)")
+    ap.add_argument("--temperature", type=float, default=None, help="Sampling temperature (default: 0.50 for loccao, 0.48 for bhtl)")
     ap.add_argument("--precision", default="fp32", choices=("fp32", "int8"))
     ap.add_argument("--audit-only", action="store_true")
     args = ap.parse_args()
@@ -234,25 +234,22 @@ def main():
     print(f"Loaded VieNeu-TTS v3 Turbo ({args.precision}) in {time.time() - t0:.2f}s")
 
     channel = str(episode.get("channel") or "bhtl").strip().lower()
-    resolved_ref = args.ref
-    if resolved_ref is None:
-        if channel == "loccao" and os.path.isfile(LOCCAO_REF):
-            resolved_ref = LOCCAO_REF
-        else:
-            resolved_ref = DEFAULT_REF
-
-    use_temp = args.temperature if args.temperature is not None else (0.72 if channel == "loccao" else 0.48)
+    use_temp = args.temperature if args.temperature is not None else (0.50 if channel == "loccao" else 0.48)
     if args.voice:
         voice_name = args.voice
         print(f"Using preset voice: {voice_name} (temp={use_temp})")
-    elif resolved_ref and os.path.isfile(resolved_ref):
-        is_loccao_voice = (channel == "loccao" and resolved_ref == LOCCAO_REF)
-        voice_name = "LocCao" if is_loccao_voice else "BoHocTamLy"
-        tts.add_voice(voice_name, resolved_ref, denoise=is_loccao_voice)
-        print(f"Cloned voice '{voice_name}' from {resolved_ref} (denoise={is_loccao_voice}, temp={use_temp})")
-    else:
+    elif channel == "loccao" and args.ref is None:
         voice_name = "Hải Đăng"
-        print(f"Fallback preset voice: {voice_name} (temp={use_temp})")
+        print(f"Using locked Loc Cao preset voice: {voice_name} (temp={use_temp})")
+    else:
+        resolved_ref = args.ref or DEFAULT_REF
+        if resolved_ref and os.path.isfile(resolved_ref):
+            voice_name = "LocCao" if channel == "loccao" else "BoHocTamLy"
+            tts.add_voice(voice_name, resolved_ref, denoise=False)
+            print(f"Cloned voice '{voice_name}' from {resolved_ref} (temp={use_temp})")
+        else:
+            voice_name = "Hải Đăng"
+            print(f"Fallback preset voice: {voice_name} (temp={use_temp})")
 
     sr = 48000
     rendered = []

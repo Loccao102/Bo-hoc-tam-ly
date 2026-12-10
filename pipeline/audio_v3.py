@@ -527,14 +527,13 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
     pace = float(np.clip(pace, 0.94, 1.04))
     polished_wav = ep_dir / "audio" / f"voice_{slug}_polished.wav"
     if is_loccao:
-        # Balanced Warm-Crisp Builder EQ for Loc Cao (sweet spot between deep radio & bright thin)
+        # Clean Crisp Broadcast EQ for Loc Cao (locked 'Hải Đăng' voice — natural clarity, zero muffling)
         af_chain = (
-            "highpass=f=76,"
-            "equalizer=f=165:width_type=o:width=1.4:g=1.0,"
-            "equalizer=f=2600:width_type=o:width=1.5:g=0.5,"
-            "equalizer=f=6000:width_type=o:width=1.2:g=-1.6,"
-            "lowpass=f=9400,"
-            "acompressor=threshold=-21dB:ratio=1.6:attack=17:release=230:makeup=1.0,"
+            "highpass=f=75,"
+            "equalizer=f=180:width_type=o:width=1.4:g=0.6,"
+            "equalizer=f=3000:width_type=o:width=1.5:g=0.8,"
+            "lowpass=f=13500,"
+            "acompressor=threshold=-20dB:ratio=1.5:attack=18:release=220:makeup=0.8,"
             "alimiter=limit=0.92"
         )
     else:
