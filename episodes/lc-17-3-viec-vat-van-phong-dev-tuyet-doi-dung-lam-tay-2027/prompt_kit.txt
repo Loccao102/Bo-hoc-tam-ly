@@ -1,0 +1,13 @@
+LOC CAO — PROMPT KIT (LC-17)
+TIÊU ĐỀ: Bộ 3 Prompt tự động hóa 3 việc vặt tốn giờ nhất của Văn phòng & Dev
+CÔNG CỤ: ChatGPT / Claude / Python Script / Google Apps Script
+TỪ KHÓA COMMENT: SKIP
+
+=== PROMPT COPY-PASTE ===
+1. [Dọn & gộp dữ liệu bẩn]: Viết cho tôi 1 đoạn script Python hoặc Google Apps Script tự động chuẩn hóa cột ngày tháng, xóa dòng trùng và gộp các file CSV/Excel trong cùng 1 thư mục.
+2. [Chuyển ảnh/PDF bảng số thành Excel]: Trích xuất toàn bộ bảng trong ảnh/PDF đính kèm sang bảng Markdown/CSV sạch, giữ nguyên 100% chữ số và kiểm tra lại dòng Tổng cộng.
+3. [Tạo bộ test & tài liệu mẫu]: Từ đoạn code/quy trình này [Dán vào], tự sinh bảng 10 ca kiểm thử biên (edge cases) và hướng dẫn sử dụng 1 trang cho người mới.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Không cần biết lập trình vẫn chạy được Python/Apps Script — chỉ cần copy đoạn code AI viết và dán vào Google Sheets > Extensions > Apps Script.
+- Luôn chạy thử trên 1 bản sao dữ liệu (copy file) trước khi chạy trên file gốc.

@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-29)
+TIÊU ĐỀ: Prompt quyết định xem bài toán của bạn cần Workflow đơn giản hay AI Agent
+CÔNG CỤ: Khung đánh giá Workflow vs AI Agent (theo chuẩn Anthropic Building Effective Agents)
+TỪ KHÓA COMMENT: AGENT
+
+=== PROMPT COPY-PASTE ===
+Đây là công việc tôi muốn tự động hóa: [Mô tả đầu vào, các bước làm và đầu ra mong muốn].
+Hãy áp dụng đúng nguyên tắc của Anthropic ("Building Effective Agents") để tư vấn thẳng thắn:
+1. Việc này có thực sự cần AI Agent tự chủ không, hay chỉ cần 1 Workflow cố định (ít lỗi hơn, rẻ hơn 10 lần)?
+2. Chỉ ra 3 điểm rủi ro tốn tiền API hoặc lặp vô hạn nếu dùng Agent.
+3. Đề xuất phương án tối giản nhất làm chạy được trong 1 cuối tuần với chi phí gần như 0 đồng.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Chính đội ngũ kỹ sư Anthropic cũng khuyên: 80% bài toán doanh nghiệp chỉ cần Workflow đơn giản, KHÔNG cần đa Agent phức tạp.
+- Thấy sơ đồ 15 con AI nối chằng chịt trên màn hình mà không cho xem tỷ lệ lỗi thật — 99% là để bán khóa học.

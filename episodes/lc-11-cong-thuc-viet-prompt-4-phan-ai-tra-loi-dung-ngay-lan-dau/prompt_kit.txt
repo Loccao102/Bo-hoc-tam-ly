@@ -1,0 +1,14 @@
+LOC CAO — PROMPT KIT (LC-11)
+TIÊU ĐỀ: Khung Prompt 4 phần B-N-Đ-C (Bối cảnh · Nhiệm vụ · Đầu ra · Cấm)
+CÔNG CỤ: ChatGPT / Claude / Gemini (dùng cho mọi công cụ AI)
+TỪ KHÓA COMMENT: PROMPT
+
+=== PROMPT COPY-PASTE ===
+[1. BỐI CẢNH]: Tôi là [vai trò], đang làm việc cho [đối tượng/khách hàng], mục tiêu là [mục tiêu cụ thể].
+[2. NHIỆM VỤ]: Hãy thực hiện [1 việc cụ thể] dựa trên dữ liệu sau: [Dán dữ liệu thật].
+[3. ĐẦU RA]: Trả về đúng định dạng [Bảng 3 cột / Email tối đa 5 dòng / 5 gạch đầu dòng], giọng văn [ngắn gọn, thực chiến].
+[4. CẤM]: Tuyệt đối không dùng lời mở đầu xã giao, không dùng từ sáo rỗng, không tự bịa số liệu ngoài dữ liệu đã cho.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Phần số 4 (CẤM) là bí quyết mạnh nhất — chỉ cần thêm 1 dòng cấm là chất lượng câu trả lời tăng gấp đôi.
+- Lưu khung 4 phần này vào ghi chú điện thoại để copy-paste mỗi ngày trong 10 giây.

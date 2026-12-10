@@ -1,0 +1,16 @@
+LOC CAO — PROMPT KIT (LC-04)
+TIÊU ĐỀ: Prompt thiết kế đề bài sản phẩm mẫu 7 ngày + Tin nhắn 4 dòng gửi HR
+CÔNG CỤ: GitHub Pages / Notion / Loom + Claude hoặc ChatGPT
+TỪ KHÓA COMMENT: DEMO
+
+=== PROMPT COPY-PASTE ===
+Tôi đang ứng tuyển vị trí [Vị trí mong muốn, vd: Junior Marketing / BA / Frontend] tại công ty loại [Mô tả công ty mục tiêu].
+Hãy thiết kế cho tôi 1 sản phẩm mẫu (Mini Project) làm xong trong đúng 7 ngày (mỗi ngày 90 phút) giải quyết 1 vấn đề có thật của công ty đó:
+1. Đề bài cụ thể + dữ liệu đầu vào miễn phí.
+2. Kế hoạch chia việc Ngày 1 đến Ngày 7.
+3. Kịch bản quay video demo màn hình đúng 60 giây.
+4. Tin nhắn 4 dòng gửi trực tiếp cho Hiring Manager đính kèm link sản phẩm.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Sản phẩm mẫu không cần to — chỉ cần chạy thật, bấm được và giải quyết đúng 1 nỗi đau của vị trí bạn ứng tuyển.
+- Đặt link Demo + video 60 giây ở ngay dòng đầu tiên của CV và email ứng tuyển.

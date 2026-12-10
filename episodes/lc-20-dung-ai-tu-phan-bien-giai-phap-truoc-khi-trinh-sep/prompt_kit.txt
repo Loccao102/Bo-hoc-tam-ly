@@ -1,0 +1,16 @@
+LOC CAO — PROMPT KIT (LC-20)
+TIÊU ĐỀ: Khung Prompt Red-Team (Phản biện 3 vai trò trước khi trình sếp)
+CÔNG CỤ: ChatGPT / Claude / Gemini (miễn phí)
+TỪ KHÓA COMMENT: CHECK
+
+=== PROMPT COPY-PASTE ===
+Đây là bản đề xuất/kế hoạch tôi sắp trình sếp: [Dán toàn bộ đề xuất].
+Tuyệt đối KHÔNG khen ngợi. Hãy đóng vai hội đồng phản biện tàn nhẫn (Red-Team) gồm 3 người:
+1. [Giám đốc Tài chính]: Chỉ ra điểm nào chi phí cao mà hiệu quả mờ nhạt.
+2. [Khách hàng khó tính]: Chỉ ra lý do thực tế họ sẽ từ chối hoặc bỏ qua phương án này.
+3. [Người trực tiếp triển khai]: Chỉ ra 2 nút thắt dễ vỡ tiến độ nhất khi làm thật.
+Cuối cùng, viết giúp tôi 3 câu trả lời phản đòn ngắn gọn kèm số liệu để tôi chuẩn bị sẵn trước cuộc họp.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Mặc định AI được huấn luyện để nịnh người dùng — nên luôn phải thêm câu 'CẤM khen ngợi, hãy tìm lỗ hổng lớn nhất'.
+- Chạy Red-Team 3 phút trước họp giúp bạn chặn trước 80% câu hỏi hóc búa của sếp.

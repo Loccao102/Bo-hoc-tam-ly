@@ -1,0 +1,30 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-09) ===
+File PDF 80 trang mai thi / mai họp? Nén thành sơ đồ học trong 5 phút bằng NotebookLM ⚡
+
+Tôi là Bao — quy trình 3 bước đọc hiểu báo cáo dày và giáo trình dài không bỏ sót số liệu.
+
+Lưu tập này lại dùng cho mùa thi và mùa báo cáo — bình luận chữ PDF để Bao gửi bộ 3 Prompt rút lõi tài liệu nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+Cách biến 1 file PDF 80 trang thành sơ đồ tư duy + bộ câu hỏi ôn tập trong 5 phút (NotebookLM)
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Lưu tập này lại dùng cho mùa thi và mùa báo cáo — bình luận chữ PDF để Bao gửi bộ 3 Prompt rút lõi tài liệu nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: Tuyển thực tập sinh nhưng đòi 2 năm kinh nghiệm — Bậc thang đầu tiên đã biến mất!
+
+=== PROMPT COPY-PASTE ===
+Công cụ: Google NotebookLM (notebooklm.google.com — miễn phí)
+Mẫu: Bộ 3 Prompt rút lõi tài liệu PDF 80 trang trong 5 phút
+
+Chỉ dựa vào tài liệu PDF đính kèm (ghi rõ số trang trích dẫn):
+1. Rút ra đúng 5 luận điểm xương sống của toàn bộ tài liệu, mỗi luận điểm tối đa 2 dòng.
+2. Vẽ cấu trúc phân cấp (dạng cây thư mục) nối các chương chính với khái niệm cốt lõi và số liệu quan trọng.
+3. Tạo 10 câu hỏi kiểm tra hiểu sâu (gồm 5 câu dễ bẫy nhất) kèm đáp án ngắn để tôi tự ôn trong 10 phút.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Bấm thẳng vào nút Mind Map (Sơ đồ tư duy) tích hợp sẵn trong NotebookLM để xem toàn cảnh tài liệu bằng hình.
+- Bật tính năng Audio Overview (Podcast tiếng Việt) khi đi đường để nghe lại những phần khó nhớ.

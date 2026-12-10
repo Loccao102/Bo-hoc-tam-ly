@@ -1,0 +1,62 @@
+{
+  "channel": "mindbull",
+  "timezone": "+07:00",
+  "created_at": "2026-12-10T15:50:00+07:00",
+  "note": "Lich dang 3 tap Long-form kenh MindBull EN (@mindbulllab), moi 3 ngay 1 tap luc 21:00 UTC+7 (14:00 UTC / 09:00 EST).",
+  "items": [
+    {
+      "slot": "2026-12-12T21:00:00+07:00",
+      "episode": "MB-L09",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Alone Together: Why Hyper-Connectivity Deepens Modern Loneliness",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/z04VPvGTjss",
+          "video_id": "z04VPvGTjss",
+          "scheduled_at": "2026-12-12T21:00:00+07:00",
+          "uploaded_at": "2026-12-10T08:48:35.486516+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-15T21:00:00+07:00",
+      "episode": "MB-L12",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Why Procrastination Is Emotional Regulation, Not Laziness",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/PzYvkjxmo-4",
+          "video_id": "PzYvkjxmo-4",
+          "scheduled_at": "2026-12-15T21:00:00+07:00",
+          "uploaded_at": "2026-12-10T08:49:39.615295+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-18T21:00:00+07:00",
+      "episode": "MB-L13",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "The Architecture of Persuasion: 6 Psychological Triggers Behind Compliance",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/hJKtc4w7NWk",
+          "video_id": "hJKtc4w7NWk",
+          "scheduled_at": "2026-12-18T21:00:00+07:00",
+          "uploaded_at": "2026-12-10T08:50:32.042964+00:00"
+        }
+      }
+    }
+  ]
+}

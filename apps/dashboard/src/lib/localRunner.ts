@@ -9,6 +9,7 @@ export const CONTENT_EPISODES_DIR = path.join(REPO_ROOT, "content", "episodes");
 export const EPISODES_OUT_DIR = path.join(REPO_ROOT, "episodes");
 export const BACKLOG_ROOT_PATH = path.join(REPO_ROOT, "content", "backlog.json");
 export const BACKLOG_DASH_PATH = path.join(process.cwd(), "src", "data", "backlog.json");
+export const DRIVE_LINKS_PATH = path.join(REPO_ROOT, "content", "drive_links.json");
 export const ENV_LOCAL_PATH = path.join(process.cwd(), ".env.local");
 
 const DEFAULT_PYTHON =
@@ -273,6 +274,15 @@ export async function getEnrichedEpisodes(): Promise<{
     episodes = readLocalBacklog();
   }
 
+  let driveLinks: Record<string, { folder_url?: string; mp4_url?: string }> = {};
+  if (fs.existsSync(DRIVE_LINKS_PATH)) {
+    try {
+      driveLinks = JSON.parse(fs.readFileSync(DRIVE_LINKS_PATH, "utf-8"));
+    } catch {
+      driveLinks = {};
+    }
+  }
+
   const enriched: LocalEpisodeEnriched[] = episodes.map((ep) => {
     const found = scriptMap[ep.id.toUpperCase()];
     const fallbackExists =
@@ -282,8 +292,10 @@ export async function getEnrichedEpisodes(): Promise<{
     const localScriptPath = found?.scriptPath || fallbackExists;
     const localSlug = found?.slug || null;
     const exp = inspectExports(localSlug);
+    const dl = driveLinks[ep.id.toUpperCase()];
     return {
       ...ep,
+      drive_folder_url: ep.drive_folder_url || dl?.folder_url || null,
       localScriptPath,
       localSlug,
       hasRenderedMp4: exp.hasRenderedMp4,

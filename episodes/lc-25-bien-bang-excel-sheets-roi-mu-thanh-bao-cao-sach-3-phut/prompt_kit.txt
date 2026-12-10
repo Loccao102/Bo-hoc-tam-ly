@@ -1,0 +1,14 @@
+LOC CAO — PROMPT KIT (LC-25)
+TIÊU ĐỀ: Bộ 3 câu lệnh dọn bảng Excel/Sheets & xuất báo cáo 1 trang trong 3 phút
+CÔNG CỤ: ChatGPT / Claude / Gemini (tải file .xlsx hoặc .csv lên)
+TỪ KHÓA COMMENT: SHEET
+
+=== PROMPT COPY-PASTE ===
+Hãy đọc file bảng dữ liệu đính kèm (đã ẩn thông tin mật) và chạy đúng 3 bước:
+1. [KIỂM TRA BẨN]: Liệt kê mọi dòng trống, dòng trùng lặp, ô sai định dạng ngày/số và xuất lại file CSV đã làm sạch.
+2. [CÔNG THỨC]: Viết sẵn cho tôi đúng 3 công thức Google Sheets/Excel (XLOOKUP / SUMIFS / QUERY) để tôi tự kéo vào bảng gốc không lo sai số.
+3. [BÁO CÁO 1 TRANG]: Tóm tắt 3 con số tăng giảm bất thường nhất + 2 biểu đồ nên vẽ để trình sếp ngay.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Bắt buộc xóa cột tên khách hàng, số điện thoại, thông tin mật trước khi tải file Excel lên AI.
+- Luôn đối chiếu dòng Tổng cộng (SUM) giữa file gốc và file AI xuất ra trong 15 giây để đảm bảo chính xác 100%.

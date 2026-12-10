@@ -1,4 +1,4 @@
-import { execFile } from "node:child_process";
+import { execFile, spawn } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { promisify } from "node:util";
@@ -11,43 +11,73 @@ const REPO_ROOT = path.resolve(process.cwd(), "..", "..");
 const SECRETS_DIR = path.join(REPO_ROOT, "secrets", "publish");
 const CHANNELS_CFG = path.join(SECRETS_DIR, "channels.json");
 const YT_CLIENT_SECRET = path.join(SECRETS_DIR, "youtube_client_secret.json");
+const TIKTOK_APP_CFG = path.join(SECRETS_DIR, "tiktok_app.json");
 const PUBLISH_LOG = path.join(REPO_ROOT, "content", "publish_log.json");
+const SCHEDULE_FILES: Record<ChannelKey, string> = {
+  bhtl: path.join(REPO_ROOT, "content", "schedule_bhtl_14d.json"),
+  loccao: path.join(REPO_ROOT, "content", "schedule_loccao.json"),
+  mindbull: path.join(REPO_ROOT, "content", "schedule_mindbull.json"),
+};
 
 type ChannelKey = "bhtl" | "loccao" | "mindbull";
 const CHANNEL_KEYS: ChannelKey[] = ["bhtl", "loccao", "mindbull"];
 
-function readChannelsCfg(): Record<string, { fb_page_id?: string; fb_page_token?: string }> {
+function readJsonSafe<T>(filePath: string, fallback: T): T {
   try {
-    if (fs.existsSync(CHANNELS_CFG)) {
-      return JSON.parse(fs.readFileSync(CHANNELS_CFG, "utf8"));
+    if (fs.existsSync(filePath)) {
+      return JSON.parse(fs.readFileSync(filePath, "utf8")) as T;
     }
   } catch {
     // ignore malformed
   }
-  return {};
+  return fallback;
 }
 
 function getChannelStatuses() {
-  const cfg = readChannelsCfg();
+  const cfg = readJsonSafe<Record<string, { fb_page_id?: string; fb_page_token?: string }>>(CHANNELS_CFG, {});
+  const ttApp = readJsonSafe<{ client_key?: string; client_secret?: string; redirect_uri?: string }>(
+    TIKTOK_APP_CFG,
+    {}
+  );
   const hasYoutubeClientSecret = fs.existsSync(YT_CLIENT_SECRET);
+  const hasTiktokApp = Boolean(ttApp.client_key && ttApp.client_secret);
+
   const channels: Record<
     ChannelKey,
-    { youtubeConnected: boolean; facebookConnected: boolean; fbPageId: string }
+    {
+      youtubeConnected: boolean;
+      facebookConnected: boolean;
+      tiktokConnected: boolean;
+      fbPageId: string;
+      tiktokName: string;
+    }
   > = {
-    bhtl: { youtubeConnected: false, facebookConnected: false, fbPageId: "" },
-    loccao: { youtubeConnected: false, facebookConnected: false, fbPageId: "" },
-    mindbull: { youtubeConnected: false, facebookConnected: false, fbPageId: "" },
+    bhtl: { youtubeConnected: false, facebookConnected: false, tiktokConnected: false, fbPageId: "", tiktokName: "" },
+    loccao: { youtubeConnected: false, facebookConnected: false, tiktokConnected: false, fbPageId: "", tiktokName: "" },
+    mindbull: { youtubeConnected: false, facebookConnected: false, tiktokConnected: false, fbPageId: "", tiktokName: "" },
   };
+
   for (const ch of CHANNEL_KEYS) {
     const ytTok = path.join(SECRETS_DIR, `yt_token_${ch}.json`);
+    const ttTokPath = path.join(SECRETS_DIR, `tt_token_${ch}.json`);
+    const ttTok = readJsonSafe<{ access_token?: string; display_name?: string; username?: string }>(ttTokPath, {});
     const c = cfg[ch] || {};
     channels[ch] = {
       youtubeConnected: fs.existsSync(ytTok),
       facebookConnected: Boolean(c.fb_page_id && c.fb_page_token),
+      tiktokConnected: Boolean(ttTok.access_token),
       fbPageId: c.fb_page_id || "",
+      tiktokName: ttTok.display_name || ttTok.username || "",
     };
   }
-  return { hasYoutubeClientSecret, channels };
+
+  return {
+    hasYoutubeClientSecret,
+    hasTiktokApp,
+    tiktokClientKey: ttApp.client_key || "",
+    tiktokRedirectUri: ttApp.redirect_uri || "https://example.com/callback",
+    channels,
+  };
 }
 
 async function runPython(scriptRel: string, args: string[], timeoutMs = 300000): Promise<string> {
@@ -64,15 +94,13 @@ async function runPython(scriptRel: string, args: string[], timeoutMs = 300000):
 export async function GET(req: NextRequest) {
   const episodeId = req.nextUrl.searchParams.get("episodeId");
   const status = getChannelStatuses();
-
-  let history: unknown[] = [];
-  if (fs.existsSync(PUBLISH_LOG)) {
-    try {
-      history = JSON.parse(fs.readFileSync(PUBLISH_LOG, "utf8")).slice(0, 30);
-    } catch {
-      history = [];
-    }
-  }
+  const history = readJsonSafe<unknown[]>(PUBLISH_LOG, []).slice(0, 50);
+  const schedules: Record<ChannelKey, unknown | null> = {
+    bhtl: readJsonSafe<unknown | null>(SCHEDULE_FILES.bhtl, null),
+    loccao: readJsonSafe<unknown | null>(SCHEDULE_FILES.loccao, null),
+    mindbull: readJsonSafe<unknown | null>(SCHEDULE_FILES.mindbull, null),
+  };
+  const schedule = schedules.bhtl;
 
   if (episodeId) {
     try {
@@ -88,14 +116,16 @@ export async function GET(req: NextRequest) {
           description: parsed.payload?.snippet?.description || "",
         },
         history,
+        schedule,
+        schedules,
       });
     } catch (e: unknown) {
       const msg = e instanceof Error ? e.message : String(e);
-      return NextResponse.json({ ...status, previewError: msg, history });
+      return NextResponse.json({ ...status, previewError: msg, history, schedule, schedules });
     }
   }
 
-  return NextResponse.json({ ...status, history });
+  return NextResponse.json({ ...status, history, schedule, schedules });
 }
 
 export async function POST(req: NextRequest) {
@@ -111,12 +141,39 @@ export async function POST(req: NextRequest) {
       }
       if (body.channel && (body.fbPageId !== undefined || body.fbPageToken !== undefined)) {
         const ch = String(body.channel).toLowerCase();
-        const cfg = readChannelsCfg();
+        const cfg = readJsonSafe<Record<string, { fb_page_id?: string; fb_page_token?: string }>>(CHANNELS_CFG, {});
         cfg[ch] = {
           fb_page_id: String(body.fbPageId ?? cfg[ch]?.fb_page_id ?? "").trim(),
           fb_page_token: String(body.fbPageToken ?? cfg[ch]?.fb_page_token ?? "").trim(),
         };
         fs.writeFileSync(CHANNELS_CFG, JSON.stringify(cfg, null, 2), "utf8");
+      }
+      if (
+        body.tiktokClientKey !== undefined ||
+        body.tiktokClientSecret !== undefined ||
+        body.tiktokRedirectUri !== undefined
+      ) {
+        const prev = readJsonSafe<{ client_key?: string; client_secret?: string; redirect_uri?: string }>(
+          TIKTOK_APP_CFG,
+          {}
+        );
+        const incomingRedir = String(body.tiktokRedirectUri ?? "").trim();
+        const safeRedir =
+          incomingRedir && incomingRedir.startsWith("https://")
+            ? incomingRedir
+            : prev.redirect_uri && prev.redirect_uri.startsWith("https://")
+              ? prev.redirect_uri
+              : "https://example.com/callback";
+        const next = {
+          client_key: String(body.tiktokClientKey ?? prev.client_key ?? "").trim(),
+          client_secret: String(
+            body.tiktokClientSecret && String(body.tiktokClientSecret).trim()
+              ? body.tiktokClientSecret
+              : prev.client_secret ?? ""
+          ).trim(),
+          redirect_uri: safeRedir,
+        };
+        fs.writeFileSync(TIKTOK_APP_CFG, JSON.stringify(next, null, 2), "utf8");
       }
       return NextResponse.json({ ok: true, ...getChannelStatuses() });
     }
@@ -128,11 +185,52 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ ok: true, auth: parsed, ...getChannelStatuses() });
     }
 
-    // Default: publish / schedule
+    if (action === "auth_tiktok") {
+      const ch = String(body.channel || "bhtl").toLowerCase();
+      const out = await runPython("pipeline/publish_tiktok.py", ["--auth-url", "--channel", ch], 30000);
+      const jsonStart = out.indexOf("{");
+      const parsed = jsonStart >= 0 ? JSON.parse(out.slice(jsonStart)) : { ok: true };
+      return NextResponse.json({ ok: true, auth: parsed, ...getChannelStatuses() });
+    }
+
+    if (action === "exchange_tiktok") {
+      const ch = String(body.channel || "bhtl").toLowerCase();
+      const callbackUrl = String(body.callbackUrl || "").trim();
+      if (!callbackUrl) {
+        return NextResponse.json({ ok: false, error: "Vui lòng dán URL sau khi TikTok chuyển hướng." }, { status: 400 });
+      }
+      const out = await runPython("pipeline/publish_tiktok.py", ["--exchange-url", callbackUrl, "--channel", ch], 60000);
+      const jsonStart = out.indexOf("{");
+      const parsed = jsonStart >= 0 ? JSON.parse(out.slice(jsonStart)) : { ok: true };
+      return NextResponse.json({ ok: true, auth: parsed, ...getChannelStatuses() });
+    }
+
+    if (action === "run_schedule") {
+      const ch = String(body.channel || "bhtl").toLowerCase();
+      const platforms = String(body.platforms || "youtube,facebook").trim();
+      const scriptPath = path.join(REPO_ROOT, "pipeline", "run_schedule_bhtl.py");
+      const child = spawn("python", [scriptPath, "--channel", ch, "--platforms", platforms], {
+        cwd: REPO_ROOT,
+        detached: true,
+        stdio: "ignore",
+        env: { ...process.env, PYTHONIOENCODING: "utf-8" },
+      });
+      child.unref();
+      return NextResponse.json({
+        ok: true,
+        started: true,
+        message: `Đã khởi chạy hàng đợi lịch đăng kênh ${ch} (${platforms}) chạy nền. Bấm Làm mới sau 30–60 giây để xem tiến độ.`,
+      });
+    }
+
+    // Default: publish / schedule single episode
     const episodeId = String(body.episodeId || "").trim();
     const platforms: string[] = Array.isArray(body.platforms) ? body.platforms : [];
     if (!episodeId || platforms.length === 0) {
-      return NextResponse.json({ error: "Cần chọn tập và ít nhất 1 nền tảng (youtube / facebook)" }, { status: 400 });
+      return NextResponse.json(
+        { error: "Cần chọn tập và ít nhất 1 nền tảng (youtube / facebook / tiktok)" },
+        { status: 400 }
+      );
     }
 
     const args = ["--episode", episodeId, "--platforms", platforms.join(",")];
@@ -142,10 +240,10 @@ export async function POST(req: NextRequest) {
     if (body.privacy) args.push("--privacy", String(body.privacy));
     if (body.publishAt) args.push("--publish-at", String(body.publishAt));
     if (body.postComment) args.push("--post-comment");
+    if (body.tiktokMode) args.push("--tiktok-mode", String(body.tiktokMode));
     if (body.dryRun) args.push("--dry-run");
 
     const out = await runPython("pipeline/publish_dispatcher.py", args, 600000);
-    // Extract last JSON object in stdout (skip progress lines)
     const jsonStart = out.indexOf("{");
     const parsed = jsonStart >= 0 ? JSON.parse(out.slice(jsonStart)) : { ok: false, raw: out };
     return NextResponse.json(parsed);

@@ -64,7 +64,7 @@ def publish_to_facebook_reels(
     page_id = str(cfg.get("fb_page_id") or "").strip()
     page_token = str(cfg.get("fb_page_token") or "").strip()
 
-    final_desc = (description or bundle["description"])[:2200].strip()
+    final_desc = (description or bundle.get("social_caption") or bundle["description"])[:2200].strip()
     sched_ts = parse_unix_schedule(publish_at)
     file_size = os.path.getsize(bundle["mp4"])
 

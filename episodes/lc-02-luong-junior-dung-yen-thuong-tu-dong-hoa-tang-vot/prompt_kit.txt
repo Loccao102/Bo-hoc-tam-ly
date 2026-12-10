@@ -1,0 +1,16 @@
+LOC CAO — PROMPT KIT (LC-02)
+TIÊU ĐỀ: Prompt soi 3 việc lặp ăn mòn lương & đề xuất tự động hóa trong 48 giờ
+CÔNG CỤ: ChatGPT / Claude / Gemini (miễn phí)
+TỪ KHÓA COMMENT: LUONG
+
+=== PROMPT COPY-PASTE ===
+Tôi đang làm vị trí [Tên vị trí của bạn] trong ngành [Ngành của bạn].
+Đây là danh sách 10 việc tôi làm lặp lại mỗi tuần: [Dán 10 đầu việc + số giờ tốn].
+Hãy:
+1. Phân loại việc nào chỉ là "thao tác tay dễ bị thay thế" và việc nào tạo ra doanh thu/tiết kiệm chi phí thật cho sếp.
+2. Chọn ra đúng 1 đầu việc tốn trên 3 giờ/tuần để tôi tự động hóa trong 48 giờ bằng công cụ miễn phí (Google Sheets, Apps Script, Make, hoặc NotebookLM).
+3. Viết sẵn 1 đoạn báo cáo 4 dòng gửi quản lý chứng minh số giờ tiết kiệm được mỗi tháng.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Đừng xin tăng lương bằng câu 'em làm rất chăm chỉ' — hãy mang con số giờ/chi phí bạn vừa cắt giảm.
+- Tự động hóa 1 báo cáo tuần của chính team bạn là cách nhanh nhất để từ Junior lên người không thể thay thế.

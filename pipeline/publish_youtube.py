@@ -74,37 +74,78 @@ def load_episode_bundle(episode_id_or_slug: str) -> dict:
         yt_title = f"{yt_title} #Shorts"
     yt_title = yt_title[:100].strip()
 
-    # Build clean description from caption_and_prompt.txt or packaging/meta
+    # Build clean description following each channel's exact established formula
     cap_file = ep_dir / "caption_and_prompt.txt"
     desc_parts = []
+    short_caption_only = ""
     if cap_file.is_file():
         raw_cap = cap_file.read_text(encoding="utf-8").strip()
-        # Extract TikTok/Reels caption block + Prompt block cleanly for YT description
         m_cap = re.search(r"=== CAPTION ĐĂNG.*?===\s*(.*?)(?:\n=== TIÊU ĐỀ|\Z)", raw_cap, re.S)
         if m_cap:
-            desc_parts.append(m_cap.group(1).strip())
+            short_caption_only = m_cap.group(1).strip()
+            desc_parts.append(short_caption_only)
         m_prompt = re.search(r"=== PROMPT COPY-PASTE ===\s*(.*?)(?:\n=== LƯU Ý|\Z)", raw_cap, re.S)
         if m_prompt:
             desc_parts.append("--- PROMPT COPY-PASTE ---\n" + m_prompt.group(1).strip())
+
+    # Load YouTube chapters for long-form videos if present
+    chapters_text = ""
+    if fmt != "short":
+        chap_files = sorted([p for p in exports.iterdir() if p.is_file() and p.name.lower().endswith("chapters.txt")])
+        if chap_files:
+            raw_ch = chap_files[0].read_text(encoding="utf-8").strip()
+            if raw_ch:
+                chapters_text = raw_ch
+
     if not desc_parts:
-        if meta.get("subtitle"):
-            desc_parts.append(str(meta["subtitle"]).strip())
-        if pkg.get("pinComment"):
-            desc_parts.append(str(pkg["pinComment"]).strip())
-        if channel == "loccao":
-            desc_parts.append("#LocCao #ThucChienAI #CongViec2027 #Shorts")
-        elif channel == "mindbull":
-            desc_parts.append("#MindBull #Psychology #HumanBehavior #Shorts")
+        clean_title = (pkg.get("titleYt") or meta.get("title") or mp4.stem).strip()
+        if channel == "mindbull":
+            if meta.get("subtitle"):
+                desc_parts.append(str(meta["subtitle"]).strip())
+            if chapters_text:
+                desc_parts.append("CHAPTERS:\n" + chapters_text)
+            desc_parts.append(
+                "Welcome to Mindbull! 🧠🐂\n\n"
+                "Explore the fascinating world of psychology, human behavior, brain science, and self-improvement.\n\n"
+                "Discover why we think, feel, and behave the way we do.\n\n"
+                "Subscribe for more fascinating insights into the human mind!\n\n"
+                "Understand Your Mind. Understand Your Life."
+            )
+            if fmt == "short":
+                desc_parts.append("#Psychology #HumanBehavior #BrainScience #Mindbull #Shorts")
+            else:
+                desc_parts.append("#Psychology #HumanBehavior #BrainScience #Mindbull")
+        elif channel == "loccao":
+            desc_parts.append(clean_title)
+            if meta.get("subtitle"):
+                desc_parts.append(str(meta["subtitle"]).strip())
+            if pkg.get("pinComment"):
+                desc_parts.append(str(pkg["pinComment"]).strip())
+            desc_parts.append(
+                "#LocCao #ThucChienAI #CongViec2027 #AIThucChien" + (" #Shorts" if fmt == "short" else "")
+            )
         else:
-            desc_parts.append("#BoHocTamLy #TamLyHoc #GenZ #Shorts")
+            # Bò Học Tâm Lý (bhtl): Line 1 = main title/question, then hook/subtitle + chapters (for long) + hashtags
+            desc_parts.append(clean_title)
+            if meta.get("subtitle") and str(meta["subtitle"]).strip() != clean_title:
+                desc_parts.append(str(meta["subtitle"]).strip())
+            if chapters_text:
+                desc_parts.append("MỤC LỤC:\n" + chapters_text)
+            if pkg.get("pinComment"):
+                desc_parts.append(str(pkg["pinComment"]).strip())
+            if fmt == "short":
+                desc_parts.append("#BoHocTamLy #TamLyHoc #tamly #shortvideo #Shorts")
+            else:
+                desc_parts.append("#BoHocTamLy #TamLyHoc #TamLyXaHoi #PodcastTamLy")
 
     description = "\n\n".join(p for p in desc_parts if p).strip()[:4900]
+    social_caption = (short_caption_only or description).strip()[:2200]
     pin_comment = str(pkg.get("pinComment") or "").strip()
 
     tags_map = {
         "loccao": ["Loc Cao", "AI thực chiến", "tự động hóa", "công việc 2027", "prompt AI"],
         "bhtl": ["Bò Học Tâm Lý", "tâm lý học", "tâm lý xã hội", "Gen Z", "tâm lý tình yêu"],
-        "mindbull": ["MindBull", "psychology", "cognitive bias", "behavioral science", "sleep essay"],
+        "mindbull": ["MindBull", "psychology", "cognitive bias", "brain science", "human behavior"],
     }
 
     return {
@@ -116,6 +157,7 @@ def load_episode_bundle(episode_id_or_slug: str) -> dict:
         "thumb": str(thumb) if thumb else None,
         "title": yt_title,
         "description": description,
+        "social_caption": social_caption,
         "pin_comment": pin_comment,
         "tags": tags_map.get(channel, []),
     }
@@ -172,8 +214,8 @@ def publish_to_youtube(
 ) -> dict:
     bundle = load_episode_bundle(episode)
     ch = (channel or bundle["channel"]).strip().lower()
-    final_title = (title or bundle["title"])[:100].strip()
-    final_desc = (description or bundle["description"])[:4900].strip()
+    final_title = (title or bundle["title"]).replace("<", "[").replace(">", "]")[:100].strip()
+    final_desc = (description or bundle["description"]).replace("<", "[").replace(">", "]")[:4900].strip()
 
     status_body: dict = {"selfDeclaredMadeForKids": False}
     if publish_at:

@@ -1,0 +1,14 @@
+LOC CAO — PROMPT KIT (LC-09)
+TIÊU ĐỀ: Bộ 3 Prompt rút lõi tài liệu PDF 80 trang trong 5 phút
+CÔNG CỤ: Google NotebookLM (notebooklm.google.com — miễn phí)
+TỪ KHÓA COMMENT: PDF
+
+=== PROMPT COPY-PASTE ===
+Chỉ dựa vào tài liệu PDF đính kèm (ghi rõ số trang trích dẫn):
+1. Rút ra đúng 5 luận điểm xương sống của toàn bộ tài liệu, mỗi luận điểm tối đa 2 dòng.
+2. Vẽ cấu trúc phân cấp (dạng cây thư mục) nối các chương chính với khái niệm cốt lõi và số liệu quan trọng.
+3. Tạo 10 câu hỏi kiểm tra hiểu sâu (gồm 5 câu dễ bẫy nhất) kèm đáp án ngắn để tôi tự ôn trong 10 phút.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Bấm thẳng vào nút Mind Map (Sơ đồ tư duy) tích hợp sẵn trong NotebookLM để xem toàn cảnh tài liệu bằng hình.
+- Bật tính năng Audio Overview (Podcast tiếng Việt) khi đi đường để nghe lại những phần khó nhớ.

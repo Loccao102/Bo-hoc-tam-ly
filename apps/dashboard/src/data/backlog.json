@@ -1307,10 +1307,10 @@
       "cta_asset": null,
       "narrative_fingerprint": "10137784bb96",
       "language": "vi",
-      "status": "approved",
+      "status": "published",
       "overlap_note": null,
       "production_note": null,
-      "publish_status": null,
+      "publish_status": "Đã lên lịch",
       "script_git_path": "content/episodes/bhtl/bhtl-s11-hieu-ung-phubbing.md",
       "drive_folder_url": "https://drive.google.com/drive/folders/1mDSgxIoBTMC0s-_yxNBd3x37C-Vdjid3"
     },
@@ -1496,11 +1496,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "8b921c4c5219",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s25-hieu-ung-cau-treo-capilano.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s25-hieu-ung-cau-treo-capilano.md",
+      "drive_url": "https://drive.google.com/drive/folders/1nG4ChJWsXayYdsz3317nZUmXAiLXMUnL"
     },
     {
       "id": "BHTL-S26",
@@ -1519,11 +1520,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "6baf18e5e29a",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s26-36-cau-hoi-va-4-phut-nhin-mat.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s26-36-cau-hoi-va-4-phut-nhin-mat.md",
+      "drive_url": "https://drive.google.com/drive/folders/1wiy5NiVPm3biBJkAKf6FCvMZDVu1BmcJ"
     },
     {
       "id": "BHTL-S27",
@@ -1660,11 +1662,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "925cccf4bb05",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s32-bay-quet-app-hen-ho-rejection-mindset.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s32-bay-quet-app-hen-ho-rejection-mindset.md",
+      "drive_url": "https://drive.google.com/drive/folders/1fjMXYS_GR5iirQ8ugnIxUwMZmcXtMLFB"
     },
     {
       "id": "BHTL-S33",
@@ -2567,11 +2570,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "1958a758be10",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s85-tam-ly-map-mo-situationship.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s85-tam-ly-map-mo-situationship.md",
+      "drive_url": "https://drive.google.com/drive/folders/1BWLkHBoRpZooKvpVfaGjOmCwNOxdLdtc"
     },
     {
       "id": "BHTL-S86",
@@ -2590,11 +2594,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "42731caeddfc",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s86-chieu-lam-cao-hard-to-get.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s86-chieu-lam-cao-hard-to-get.md",
+      "drive_url": "https://drive.google.com/drive/folders/1GyRl0w2OVOdoPAWWIXjg8DlIFu00BFmu"
     },
     {
       "id": "BHTL-S87",
@@ -2613,11 +2618,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "c59f52da19c6",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s87-ty-le-vang-5-1-va-tu-ky-si-gottman.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s87-ty-le-vang-5-1-va-tu-ky-si-gottman.md",
+      "drive_url": "https://drive.google.com/drive/folders/1d-6zBboX2BAisWaiHZGceAS5SX63K56U"
     },
     {
       "id": "BHTL-S88",
@@ -2636,11 +2642,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "ef551bbad8ab",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s88-love-bombing-doi-bom-tinh-yeu.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s88-love-bombing-doi-bom-tinh-yeu.md",
+      "drive_url": "https://drive.google.com/drive/folders/19DnhOQA7GgGIHZhIotyFDBF4zyg_7IuK"
     },
     {
       "id": "BHTL-S89",
@@ -2659,11 +2666,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "ef42f64f489e",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s89-noi-dau-that-tinh-duoi-may-fmri.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s89-noi-dau-that-tinh-duoi-may-fmri.md",
+      "drive_url": "https://drive.google.com/drive/folders/1SXoxUcVgNiTqHn7XVEZod_7YJtzv2bgR"
     },
     {
       "id": "BHTL-S90",
@@ -2682,11 +2690,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "af5cc676a07b",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s90-yeu-tu-cai-nhin-dau-tien.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s90-yeu-tu-cai-nhin-dau-tien.md",
+      "drive_url": "https://drive.google.com/drive/folders/1sDQhbuOSRbnTyTsCWfAfyGuQL1JNpiBK"
     },
     {
       "id": "BHTL-S91",
@@ -2705,11 +2714,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "f0805e46e1a7",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s91-3-phut-dau-cai-nhau-soft-startup.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s91-3-phut-dau-cai-nhau-soft-startup.md",
+      "drive_url": "https://drive.google.com/drive/folders/1rAXxGcui9ZZ48x-tfT9OEygV_LNrv1G3"
     },
     {
       "id": "BHTL-S92",
@@ -2728,11 +2738,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "1faafbbfa108",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s92-tam-ly-thu-long-secret-tests.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s92-tam-ly-thu-long-secret-tests.md",
+      "drive_url": "https://drive.google.com/drive/folders/1_2ifoC2XCX-8aeRL4MwtxE5M8rZS8eEt"
     },
     {
       "id": "BHTL-S93",
@@ -2751,11 +2762,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "1ca800ba754e",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s93-trai-dau-hut-nhau-hay-noi-nao-up-vung-nay.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s93-trai-dau-hut-nhau-hay-noi-nao-up-vung-nay.md",
+      "drive_url": "https://drive.google.com/drive/folders/1tcICxTH7HqMwRyCeh9uA-YQTsyIiWKwi"
     },
     {
       "id": "BHTL-S94",
@@ -2774,11 +2786,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "294632510cfd",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s94-so-nguoi-yeu-voi-tong-tai-tiktok.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s94-so-nguoi-yeu-voi-tong-tai-tiktok.md",
+      "drive_url": "https://drive.google.com/drive/folders/1etVnf0EgHu_9E08AG9jaqdVQ7C8tHZtT"
     },
     {
       "id": "BHTL-S95",
@@ -2797,11 +2810,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "47ea1c490d03",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s95-suc-hut-chi-mang-fatal-attractions.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s95-suc-hut-chi-mang-fatal-attractions.md",
+      "drive_url": "https://drive.google.com/drive/folders/1aU70CV9Ua3aMgQtLt4EWyvYiNyCJLXbp"
     },
     {
       "id": "BHTL-S96",
@@ -2820,11 +2834,12 @@
       "cta_asset": null,
       "narrative_fingerprint": "a9ef66bff693",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": "content/episodes/bhtl/bhtl-s96-con-so-86-vs-33-bids-for-connection.md"
+      "script_git_path": "content/episodes/bhtl/bhtl-s96-con-so-86-vs-33-bids-for-connection.md",
+      "drive_url": "https://drive.google.com/drive/folders/11dHyLJ-iHUTRk3aRVlXZPt5HRCm37YYi"
     },
     {
       "id": "LC-01",
@@ -2843,11 +2858,12 @@
       "cta_asset": "Comment \"HOP\" nhận mẫu prompt",
       "narrative_fingerprint": "036c1976a224",
       "language": "vi",
-      "status": "scripted",
+      "status": "approved",
       "overlap_note": "Có liên quan video “3 quy trình AI cắt nửa thời gian làm việc” và “3 quy trình sử dụng AI cho dân văn phòng”; chỉ sản xuất nếu góc cụ thể khác rõ.",
       "production_note": "Cần rà soát trùng lặp",
       "publish_status": "Chưa xác nhận",
-      "script_git_path": "content/episodes/loccao/lc-01-bien-buoi-hop-1-tieng-thanh-2-phut.md"
+      "script_git_path": "content/episodes/loccao/lc-01-bien-buoi-hop-1-tieng-thanh-2-phut.md",
+      "drive_url": "https://drive.google.com/drive/folders/17JtisHKwtHpPN_UiCH8hyp7aCAMHD07g"
     },
     {
       "id": "LC-02",
@@ -2866,11 +2882,12 @@
       "cta_asset": "Lưu lại trước kỳ đánh giá cuối năm",
       "narrative_fingerprint": "e5d1e53283c7",
       "language": "vi",
-      "status": "idea",
+      "status": "approved",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-02-luong-junior-dung-yen-thuong-tu-dong-hoa-tang-vot.md",
+      "drive_url": "https://drive.google.com/drive/folders/1ZL_naAC-IoLa8KqkZLjerjPTJUvNsbaI"
     },
     {
       "id": "LC-03",
@@ -2912,11 +2929,11 @@
       "cta_asset": "Lưu lộ trình 7 ngày làm cuối tuần",
       "narrative_fingerprint": "10bc025b9874",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": "Có liên quan video “7 ngày dựng hồ sơ bằng chứng”; kiểm tra nội dung portfolio/sản phẩm mẫu trước khi làm lại.",
       "production_note": "Đã có nội dung tương tự",
       "publish_status": "Đã đăng nội dung liên quan",
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-04-lo-trinh-7-ngay-xay-1-san-pham-mau-thay-50-ban-cv.md"
     },
     {
       "id": "LC-05",
@@ -2935,11 +2952,11 @@
       "cta_asset": "Comment \"AUTO\" nhận checklist 5 việc cần bỏ",
       "narrative_fingerprint": "55e25096ed81",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-05-cai-bay-cham-chi-lam-viec-vat-khien-ban-bi-cat-dau-tien.md"
     },
     {
       "id": "LC-06",
@@ -2958,11 +2975,11 @@
       "cta_asset": "Comment \"MAIL\" lấy template cấu hình",
       "narrative_fingerprint": "b8f0e61741af",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-06-tu-xay-tro-ly-loc-gmail-nhac-deadline-bang-ai.md"
     },
     {
       "id": "LC-07",
@@ -2981,11 +2998,11 @@
       "cta_asset": "Lưu lại soát 1/3 trang đầu CV",
       "narrative_fingerprint": "ddcf495c253f",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-07-luat-7-4-giay-cua-hr-vi-sao-rai-50-cv-khong-ai-goi.md"
     },
     {
       "id": "LC-08",
@@ -3004,11 +3021,11 @@
       "cta_asset": "Comment công cụ bạn dùng nhiều nhất",
       "narrative_fingerprint": "d613913e1f0a",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-08-dung-hoc-10-cong-cu-ai-chi-can-gioi-sau-3-mon.md"
     },
     {
       "id": "LC-09",
@@ -3027,11 +3044,11 @@
       "cta_asset": "Lưu lại áp dụng cho mùa thi/báo cáo",
       "narrative_fingerprint": "a0654bf4a729",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-09-bien-pdf-80-trang-thanh-so-do-hoc-trong-5-phut.md"
     },
     {
       "id": "LC-10",
@@ -3050,11 +3067,11 @@
       "cta_asset": "Comment \"INTERN\" nhận cách vượt vòng lọc",
       "narrative_fingerprint": "26ae543113d6",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-10-tuyen-thuc-tap-sinh-doi-2-nam-kinh-nghiem-bac-thang-bien-mat.md"
     },
     {
       "id": "LC-11",
@@ -3073,11 +3090,11 @@
       "cta_asset": "Lưu khung 4 phần dùng cho mọi tác vụ",
       "narrative_fingerprint": "eb604820af0e",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-11-cong-thuc-viet-prompt-4-phan-ai-tra-loi-dung-ngay-lan-dau.md"
     },
     {
       "id": "LC-12",
@@ -3096,11 +3113,11 @@
       "cta_asset": "Comment \"PIPE\" để xem sơ đồ luồng",
       "narrative_fingerprint": "c73021529654",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-12-nhat-ky-xay-that-cat-70-thoi-gian-lam-video-bang-pipeline.md"
     },
     {
       "id": "LC-13",
@@ -3119,11 +3136,11 @@
       "cta_asset": "Lưu lại tự chấm điểm rủi ro nghề nghiệp",
       "narrative_fingerprint": "006221a71f9e",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-13-3-dau-hieu-cong-viec-cua-ban-sap-bi-gom-nhom.md"
     },
     {
       "id": "LC-14",
@@ -3142,11 +3159,11 @@
       "cta_asset": "Comment \"2027\" lấy khung review cuối năm",
       "narrative_fingerprint": "67da3dd90aa9",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-14-tong-ket-nam-bang-du-lieu-dung-ai-phan-tich-12-thang.md"
     },
     {
       "id": "LC-15",
@@ -3165,11 +3182,11 @@
       "cta_asset": "Lưu lại đổi cách làm việc với sếp",
       "narrative_fingerprint": "ca6b319f8729",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-15-nguoi-dat-cau-hoi-dung-kiem-gap-doi-nguoi-lam-theo-lenh.md"
     },
     {
       "id": "LC-16",
@@ -3188,11 +3205,11 @@
       "cta_asset": "Comment \"CV\" nhận danh sách từ cần xóa",
       "narrative_fingerprint": "206a6a39bb99",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-16-review-cv-3-cau-sao-rong-khien-hr-dong-file-ngay.md"
     },
     {
       "id": "LC-17",
@@ -3211,11 +3228,11 @@
       "cta_asset": "Lưu lại áp dụng ngay tuần đầu năm",
       "narrative_fingerprint": "40e1bea8bca9",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-17-3-viec-vat-van-phong-dev-tuyet-doi-dung-lam-tay-2027.md"
     },
     {
       "id": "LC-18",
@@ -3234,11 +3251,11 @@
       "cta_asset": "Lưu lại chuẩn bị cho mùa tuyển dụng",
       "narrative_fingerprint": "5633f57e77e6",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-18-phong-van-2027-khong-hoi-ly-thuyet-nua-ho-test-gi.md"
     },
     {
       "id": "LC-19",
@@ -3257,11 +3274,11 @@
       "cta_asset": "Comment \"FIX\" nhận khung tự rà 5 phút",
       "narrative_fingerprint": "9a82e0abe556",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-19-1-loi-chet-nguoi-trong-8-10-ban-cv-sinh-vien-it.md"
     },
     {
       "id": "LC-20",
@@ -3280,11 +3297,11 @@
       "cta_asset": "Comment \"CHECK\" lấy khung prompt phản biện",
       "narrative_fingerprint": "88f1e4327fe1",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-20-dung-ai-tu-phan-bien-giai-phap-truoc-khi-trinh-sep.md"
     },
     {
       "id": "LC-21",
@@ -3303,11 +3320,11 @@
       "cta_asset": "Lưu lại vẽ lại bản đồ kỹ năng cá nhân",
       "narrative_fingerprint": "c0ebeb522b6f",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-21-thoi-cua-generalist-biet-ai-gioi-1-ky-nang-hep-gap-nguy.md"
     },
     {
       "id": "LC-22",
@@ -3326,11 +3343,11 @@
       "cta_asset": "Comment \"NOTE\" nhận cấu trúc thư mục",
       "narrative_fingerprint": "f0cf91bdf93d",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-22-he-thong-ghi-chu-1-nguoi-khong-bao-gio-quen-y-tuong.md"
     },
     {
       "id": "LC-23",
@@ -3349,11 +3366,11 @@
       "cta_asset": "Lưu lại nếu đang làm thêm ngoài giờ",
       "narrative_fingerprint": "cce0af998edb",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-23-freelance-2027-viec-gia-re-bien-mat-keo-goi-giai-phap-tang.md"
     },
     {
       "id": "LC-24",
@@ -3372,11 +3389,11 @@
       "cta_asset": "Comment trải nghiệm lỗi AI khó đỡ nhất",
       "narrative_fingerprint": "b2b4ac5b6bb2",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-24-dung-tin-ai-tu-lam-het-thuc-te-phu-van-hanh-he-thong.md"
     },
     {
       "id": "LC-25",
@@ -3395,11 +3412,11 @@
       "cta_asset": "Comment \"SHEET\" nhận bộ câu lệnh chuẩn",
       "narrative_fingerprint": "2a2e44abf1be",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-25-bien-bang-excel-sheets-roi-mu-thanh-bao-cao-sach-3-phut.md"
     },
     {
       "id": "LC-26",
@@ -3418,11 +3435,11 @@
       "cta_asset": "Lưu lại trước buổi review lương",
       "narrative_fingerprint": "55af666dff63",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-26-dam-phan-luong-2027-dung-ke-cham-chi-hay-dua-con-so-nay.md"
     },
     {
       "id": "LC-27",
@@ -3441,11 +3458,11 @@
       "cta_asset": "Comment \"ENG\" lấy prompt giám khảo khó tính",
       "narrative_fingerprint": "c81c2544e5b1",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-27-luyen-tieng-anh-phong-van-voi-ai-15-phut-mien-phi.md"
     },
     {
       "id": "LC-28",
@@ -3464,11 +3481,11 @@
       "cta_asset": "Comment link/ý tưởng project bạn đang ấp ủ",
       "narrative_fingerprint": "0505fabfd509",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-28-du-an-ca-nhan-lam-xong-vut-xo-bien-thanh-tai-san.md"
     },
     {
       "id": "LC-29",
@@ -3487,11 +3504,11 @@
       "cta_asset": "Lưu lại tránh tốn tiền khóa học rác",
       "narrative_fingerprint": "f2f986989077",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-29-con-sot-ai-agent-2027-dau-la-that-dau-la-lua-ga.md"
     },
     {
       "id": "LC-30",
@@ -3510,11 +3527,11 @@
       "cta_asset": "Comment \"SKILL\" nhận khung mẫu chuẩn",
       "narrative_fingerprint": "706070984953",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-30-xay-bo-skill-ca-nhan-cho-ai-khong-go-lai-100-lan.md"
     },
     {
       "id": "LC-31",
@@ -3533,11 +3550,11 @@
       "cta_asset": "Lưu lại làm kim chỉ nam phát triển 2027",
       "narrative_fingerprint": "6d652c81e478",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": "Đối chiếu với video “3 kỹ năng AI không thể thay thế”. Khác cách triển khai; tránh lặp luận điểm về kỹ năng con người.",
       "production_note": "Đã có nội dung tương tự",
       "publish_status": "Đã đăng nội dung liên quan",
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-31-4-ky-nang-con-nguoi-ai-cang-manh-cang-dat-gia.md"
     },
     {
       "id": "LC-32",
@@ -3579,11 +3596,11 @@
       "cta_asset": "Lưu ma trận trước khi nộp đơn nghỉ",
       "narrative_fingerprint": "7dcb6eaaecc0",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-33-sau-tet-nen-nhay-viec-hay-o-lai-ma-tran-3-tieu-chi.md"
     },
     {
       "id": "LC-34",

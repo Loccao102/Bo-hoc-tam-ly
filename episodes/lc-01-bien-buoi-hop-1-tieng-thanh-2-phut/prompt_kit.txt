@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-01)
+TIÊU ĐỀ: Mẫu Prompt 3 cột + Email 5 dòng chốt việc sau họp
+CÔNG CỤ: OpenAI Whisper + Google NotebookLM (miễn phí)
+TỪ KHÓA COMMENT: HỌP
+
+=== PROMPT COPY-PASTE ===
+Dựa DUY NHẤT vào bản ghi cuộc họp đính kèm, tuyệt đối không suy diễn thêm thông tin ngoài tài liệu nguồn.
+Hãy xuất ra đúng 2 phần:
+1. Bảng hành động gồm đúng 3 cột: [Quyết định đã chốt] | [Người phụ trách duy nhất] | [Deadline cụ thể]
+2. Một Email xác nhận công việc tối đa 5 dòng, giọng ngắn gọn chuyên nghiệp để gửi toàn đội ngũ ngay sau cuộc họp.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Bật ghi âm công khai ngay 10 giây đầu họp và nói rõ 1 câu để cả nhóm thoải mái.
+- Bắt buộc dùng Google NotebookLM thay vì chat thường để AI bám sát nguồn, không tự bịa tên người làm.
+- Dành 30 giây rà lại tên chủ việc và ngày hạn trước khi bấm gửi Email.

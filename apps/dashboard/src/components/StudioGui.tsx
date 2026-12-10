@@ -4,7 +4,9 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import {
   AlertCircle,
   Check,
+  Clapperboard,
   Database,
+  ExternalLink,
   FileText,
   Film,
   FolderOpen,
@@ -23,6 +25,7 @@ import {
   X,
 } from "lucide-react";
 import { PublishModal } from "@/components/PublishModal";
+import { PublishingHub } from "@/components/PublishingHub";
 import type { LocalEpisodeEnriched, LocalJob } from "@/lib/localRunner";
 import type { ChannelId, EpisodeStatus, JobType } from "@/lib/types";
 
@@ -141,6 +144,7 @@ interface ApiStateResponse {
 }
 
 export const StudioGui: React.FC = () => {
+  const [workspace, setWorkspace] = useState<"production" | "publishing">("production");
   const [channel, setChannel] = useState<ChannelId>("bhtl");
   const [quickFilter, setQuickFilter] = useState<QuickFilter>("all");
   const [search, setSearch] = useState("");
@@ -481,6 +485,34 @@ export const StudioGui: React.FC = () => {
           </div>
         </div>
 
+        {/* WORKSPACE SWITCHER: PRODUCTION VS PUBLISHING */}
+        <div className="px-4 pb-4">
+          <div className="grid grid-cols-2 gap-1.5 rounded-xl border border-[#E2DFD7] bg-[#E8E5DD]/70 p-1">
+            <button
+              onClick={() => setWorkspace("production")}
+              className={`flex items-center justify-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-bold transition ${
+                workspace === "production"
+                  ? "bg-white text-[#1F6F78] shadow-xs"
+                  : "text-zinc-600 hover:text-zinc-900"
+              }`}
+            >
+              <Clapperboard className="h-3.5 w-3.5" />
+              Sản xuất
+            </button>
+            <button
+              onClick={() => setWorkspace("publishing")}
+              className={`flex items-center justify-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-bold transition ${
+                workspace === "publishing"
+                  ? "bg-white text-rose-600 shadow-xs"
+                  : "text-zinc-600 hover:text-zinc-900"
+              }`}
+            >
+              <Send className="h-3.5 w-3.5" />
+              Đăng video
+            </button>
+          </div>
+        </div>
+
         {/* 3 CHANNEL NAVIGATION */}
         <div className="px-4 pb-2">
           <div className="mb-2 px-2 text-xs font-semibold uppercase tracking-wider text-zinc-500">
@@ -528,10 +560,11 @@ export const StudioGui: React.FC = () => {
           </nav>
         </div>
 
-        {/* QUICK FILTERS */}
+        {/* QUICK FILTERS (ONLY IN PRODUCTION WORKSPACE) */}
+        {workspace === "production" && (
         <div className="mt-4 px-4">
           <div className="mb-2 px-2 text-xs font-semibold uppercase tracking-wider text-zinc-500">
-            Lọc nhanh
+            Lọc nhanh sản xuất
           </div>
           <div className="space-y-1">
             {(
@@ -559,6 +592,7 @@ export const StudioGui: React.FC = () => {
             ))}
           </div>
         </div>
+        )}
 
         {/* BOTTOM: SUPABASE + CPU SETTINGS */}
         <div className="mt-auto space-y-3 border-t border-[#E6E3DC] p-4">
@@ -595,8 +629,8 @@ export const StudioGui: React.FC = () => {
             <div className="flex items-center gap-2.5">
               <Send className="h-4 w-4 text-rose-600" />
               <div>
-                <div className="text-sm font-semibold text-zinc-900">Tự đăng YT / FB</div>
-                <div className="text-xs text-zinc-500">Kết nối YouTube &amp; Fanpage</div>
+                <div className="text-sm font-semibold text-zinc-900">Kết nối YT / FB / TikTok</div>
+                <div className="text-xs text-zinc-500">OAuth &amp; Page Token 3 kênh</div>
               </div>
             </div>
             <Settings className="h-4 w-4 text-zinc-400" />
@@ -624,10 +658,21 @@ export const StudioGui: React.FC = () => {
           {/* CHANNEL HEADER + CLEAN METRICS */}
           <header className="flex flex-col justify-between gap-4 border-b border-[#E6E3DC] pb-6 sm:flex-row sm:items-end">
             <div>
-              <div className="text-sm font-medium text-zinc-500">
-                {currentChannelMeta.lang} · {currentChannelMeta.subtitle}
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
+                <span
+                  className={`rounded-md px-2 py-0.5 ${
+                    workspace === "production"
+                      ? "bg-[#1F6F78]/10 text-[#1F6F78]"
+                      : "bg-rose-100 text-rose-700"
+                  }`}
+                >
+                  {workspace === "production" ? "Xưởng Sản Xuất" : "Quản Lý Đăng Video"}
+                </span>
+                <span className="font-medium normal-case tracking-normal text-zinc-500">
+                  {currentChannelMeta.lang} · {currentChannelMeta.subtitle}
+                </span>
               </div>
-              <h1 className="mt-1 text-3xl font-bold tracking-tight text-zinc-950">
+              <h1 className="mt-1.5 text-3xl font-bold tracking-tight text-zinc-950">
                 {currentChannelMeta.name}
               </h1>
             </div>
@@ -663,6 +708,22 @@ export const StudioGui: React.FC = () => {
             </div>
           </header>
 
+          {workspace === "publishing" ? (
+            <PublishingHub
+              channel={channel}
+              channelName={currentChannelMeta.name}
+              episodes={episodes}
+              onOpenPublish={(epId) =>
+                setPublishModal({ open: true, tab: "publish", episodeId: epId })
+              }
+              onOpenConfig={() =>
+                setPublishModal({ open: true, tab: "config", episodeId: null })
+              }
+              onOpenFolder={(slug) => void openFolder(slug)}
+              onNotify={notify}
+            />
+          ) : (
+            <>
           {/* LIVE RENDER MONITOR — AUTO-HIDES WHEN ALL RENDERS COMPLETE */}
           {visibleJobs.length > 0 && (
             <section className="rounded-2xl border border-[#E6E3DC] bg-white p-5 shadow-xs">
@@ -989,6 +1050,18 @@ export const StudioGui: React.FC = () => {
 
                             {ep.hasRenderedMp4 && ep.localSlug && (
                               <>
+                                {ep.drive_folder_url && (
+                                  <a
+                                    href={ep.drive_folder_url}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-sky-200 bg-sky-50 px-3.5 text-sm font-semibold text-sky-800 transition hover:bg-sky-100"
+                                    title="Mở thư mục thành phẩm trên Google Drive"
+                                  >
+                                    <ExternalLink className="h-4 w-4" />
+                                    Drive
+                                  </a>
+                                )}
                                 <button
                                   onClick={() => void openFolder(ep.localSlug!)}
                                   className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 text-sm font-semibold text-emerald-800 transition hover:bg-emerald-100"
@@ -1026,6 +1099,8 @@ export const StudioGui: React.FC = () => {
               })
             )}
           </section>
+            </>
+          )}
         </div>
       </main>
 

@@ -13,6 +13,7 @@ import urllib.request
 from pathlib import Path
 
 from publish_facebook import publish_to_facebook_reels
+from publish_tiktok import publish_to_tiktok
 from publish_youtube import ROOT, load_episode_bundle, publish_to_youtube
 
 LOG_PATH = ROOT / "content" / "publish_log.json"
@@ -88,6 +89,7 @@ def main():
     ap.add_argument("--privacy", default="private", choices=("public", "unlisted", "private"))
     ap.add_argument("--publish-at", default=None)
     ap.add_argument("--post-comment", action="store_true")
+    ap.add_argument("--tiktok-mode", default="inbox", choices=("inbox", "direct"))
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -118,8 +120,18 @@ def main():
                     publish_at=args.publish_at,
                     dry_run=args.dry_run,
                 )
+            elif plat == "tiktok":
+                r = publish_to_tiktok(
+                    episode=args.episode,
+                    channel=args.channel,
+                    title=args.title,
+                    description=args.description,
+                    mode=args.tiktok_mode,
+                    privacy="PUBLIC_TO_EVERYONE" if args.privacy == "public" else "SELF_ONLY",
+                    dry_run=args.dry_run,
+                )
             else:
-                r = {"ok": False, "platform": plat, "error": f"Nền tảng '{plat}' sẽ mở ở Giai đoạn 2"}
+                r = {"ok": False, "platform": plat, "error": f"Nền tảng '{plat}' chưa được hỗ trợ"}
             results[plat] = r
             if r.get("ok"):
                 any_ok = True

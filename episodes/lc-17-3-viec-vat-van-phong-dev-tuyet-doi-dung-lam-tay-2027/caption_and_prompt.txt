@@ -1,0 +1,29 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-17) ===
+2027 rồi đừng làm tay 3 việc vặt này nữa — giao máy chạy mất đúng 60 giây ⚡
+
+Tôi là Bao — 3 việc vặt đang đốt 5 tiếng mỗi tuần và cách giao máy xử lý sạch trong 60 giây.
+
+Lưu tập này lại áp dụng ngay tuần này — bình luận chữ SKIP để Bao gửi 3 câu Prompt tự động hóa 3 việc này nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+3 việc vặt văn phòng & Dev tuyệt đối đừng làm bằng tay năm 2027 (Tiết kiệm 5 giờ/tuần)
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Lưu tập này lại áp dụng ngay tuần này — bình luận chữ SKIP để Bao gửi 3 câu Prompt tự động hóa 3 việc này nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: Phỏng vấn 2027 không còn hỏi lý thuyết suông nữa — họ test cái gì?
+
+=== PROMPT COPY-PASTE ===
+Công cụ: ChatGPT / Claude / Python Script / Google Apps Script
+Mẫu: Bộ 3 Prompt tự động hóa 3 việc vặt tốn giờ nhất của Văn phòng & Dev
+
+1. [Dọn & gộp dữ liệu bẩn]: Viết cho tôi 1 đoạn script Python hoặc Google Apps Script tự động chuẩn hóa cột ngày tháng, xóa dòng trùng và gộp các file CSV/Excel trong cùng 1 thư mục.
+2. [Chuyển ảnh/PDF bảng số thành Excel]: Trích xuất toàn bộ bảng trong ảnh/PDF đính kèm sang bảng Markdown/CSV sạch, giữ nguyên 100% chữ số và kiểm tra lại dòng Tổng cộng.
+3. [Tạo bộ test & tài liệu mẫu]: Từ đoạn code/quy trình này [Dán vào], tự sinh bảng 10 ca kiểm thử biên (edge cases) và hướng dẫn sử dụng 1 trang cho người mới.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Không cần biết lập trình vẫn chạy được Python/Apps Script — chỉ cần copy đoạn code AI viết và dán vào Google Sheets > Extensions > Apps Script.
+- Luôn chạy thử trên 1 bản sao dữ liệu (copy file) trước khi chạy trên file gốc.

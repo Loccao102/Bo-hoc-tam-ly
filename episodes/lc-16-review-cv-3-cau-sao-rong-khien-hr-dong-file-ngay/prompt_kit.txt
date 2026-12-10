@@ -1,0 +1,14 @@
+LOC CAO — PROMPT KIT (LC-16)
+TIÊU ĐỀ: Prompt quét sạch từ sáo rỗng & đổi sang động từ hành động có số liệu
+CÔNG CỤ: ChatGPT / Claude / Gemini (dán phần Kinh nghiệm trong CV của bạn)
+TỪ KHÓA COMMENT: CV
+
+=== PROMPT COPY-PASTE ===
+Đây là phần mô tả kinh nghiệm/dự án trong CV của tôi: [Dán các gạch đầu dòng].
+Hãy quét và XÓA SẠCH mọi cụm từ sáo rỗng ("chịu áp lực cao", "ham học hỏi", "hỗ trợ", "thành thạo tin học văn phòng", "tích cực tham gia").
+Sau đó viết lại mỗi gạch đầu dòng tối đa 20 chữ theo cấu trúc:
+[Động từ hành động mạnh] + [Hạng mục cụ thể] + [Kết quả định lượng / Số liệu giả định để tôi tự điền].
+
+=== LƯU Ý THỰC CHIẾN ===
+- Thay chữ 'Hỗ trợ' bằng động từ bạn thực sự cầm tay làm: Xây dựng, Tối ưu, Tự động hóa, Xử lý.
+- Mỗi khi muốn viết tính từ khen bản thân ('chăm chỉ', 'nhiệt huyết'), hãy xóa đi và thay bằng 1 việc đã xong.

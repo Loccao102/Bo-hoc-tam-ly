@@ -1,0 +1,31 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-29) ===
+Khóa học 'Xây đội quân 10 AI Agent tự kiếm tiền' — đây là 3 cách nhận diện lùa gà ⚡
+
+Tôi là Bao — bóc tách sự khác nhau giữa Workflow chạy ra tiền và sơ đồ 15 Agent màu mè bán khóa học.
+
+Lưu tập này lại để không đốt tiền vào khóa học rác — bình luận chữ AGENT để Bao gửi bộ câu hỏi tự kiểm trước khi xây Agent nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+Cơn sốt AI Agent 2027: 3 dấu hiệu phân biệt hệ thống chạy thật vs chiêu lùa gà bán khóa học
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Lưu tập này lại để không đốt tiền vào khóa học rác — bình luận chữ AGENT để Bao gửi bộ câu hỏi tự kiểm trước khi xây Agent nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: Xây bộ Skill cá nhân cho AI để không bao giờ phải gõ lại hướng dẫn 100 lần!
+
+=== PROMPT COPY-PASTE ===
+Công cụ: Khung đánh giá Workflow vs AI Agent (theo chuẩn Anthropic Building Effective Agents)
+Mẫu: Prompt quyết định xem bài toán của bạn cần Workflow đơn giản hay AI Agent
+
+Đây là công việc tôi muốn tự động hóa: [Mô tả đầu vào, các bước làm và đầu ra mong muốn].
+Hãy áp dụng đúng nguyên tắc của Anthropic ("Building Effective Agents") để tư vấn thẳng thắn:
+1. Việc này có thực sự cần AI Agent tự chủ không, hay chỉ cần 1 Workflow cố định (ít lỗi hơn, rẻ hơn 10 lần)?
+2. Chỉ ra 3 điểm rủi ro tốn tiền API hoặc lặp vô hạn nếu dùng Agent.
+3. Đề xuất phương án tối giản nhất làm chạy được trong 1 cuối tuần với chi phí gần như 0 đồng.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Chính đội ngũ kỹ sư Anthropic cũng khuyên: 80% bài toán doanh nghiệp chỉ cần Workflow đơn giản, KHÔNG cần đa Agent phức tạp.
+- Thấy sơ đồ 15 con AI nối chằng chịt trên màn hình mà không cho xem tỷ lệ lỗi thật — 99% là để bán khóa học.

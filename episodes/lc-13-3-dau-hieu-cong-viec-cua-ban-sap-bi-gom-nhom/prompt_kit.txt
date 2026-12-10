@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-13)
+TIÊU ĐỀ: Prompt chấm điểm rủi ro bị gom nhóm (Role Consolidation Audit 2027)
+CÔNG CỤ: ChatGPT / Claude / Gemini (miễn phí)
+TỪ KHÓA COMMENT: RISK
+
+=== PROMPT COPY-PASTE ===
+Tôi đang làm vị trí [Tên vị trí], công việc chính hàng ngày là: [Mô tả 5 việc chính].
+Hãy đóng vai Giám đốc Tài chính đang tái cấu trúc đội ngũ năm 2027 và chấm điểm rủi ro cho tôi (thang 1–10) dựa trên 3 tiêu chí:
+1. Tỷ lệ công việc có thể gộp sang vai trò kế bên nếu họ dùng AI.
+2. Khoảng cách từ việc của tôi đến doanh thu / khách hàng thật.
+3. Đề xuất đúng 2 kỹ năng lân cận tôi cần học trong 60 ngày để chuyển từ "bị gom" sang "người gom việc".
+
+=== LƯU Ý THỰC CHIẾN ===
+- Doanh nghiệp hiếm khi sa thải cả phòng — họ thường gộp 3 vị trí rời rạc thành 1 người biết dùng AI.
+- Muốn an toàn, hãy tiến gần hơn về phía quyết định doanh thu hoặc quản lý hệ thống.

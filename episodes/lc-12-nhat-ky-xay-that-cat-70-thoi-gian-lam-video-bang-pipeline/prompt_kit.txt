@@ -1,0 +1,17 @@
+LOC CAO — PROMPT KIT (LC-12)
+TIÊU ĐỀ: Sơ đồ 4 tầng Pipeline sản xuất nội dung 1 người (Cắt 70% thao tác tay)
+CÔNG CỤ: Script chuẩn hóa (Markdown) + Voice/ASR + Remotion / FFmpeg
+TỪ KHÓA COMMENT: PIPE
+
+=== PROMPT COPY-PASTE ===
+Tôi đang làm nội dung về chủ đề [Chủ đề của bạn] với tần suất [Số video/tuần].
+Hiện tại tôi tốn nhiều thời gian nhất ở khâu [Viết kịch bản / Thu âm / Dựng hình / Cắt phụ đề].
+Hãy thiết kế cho tôi 1 quy trình 4 tầng theo nguyên lý "Viết 1 lần — Xuất nhiều định dạng":
+1. Tầng Chuẩn hóa Đầu vào (Template Markdown cố định).
+2. Tầng Âm thanh & Phụ đề tự động (ASR đồng bộ từng từ).
+3. Tầng Hình ảnh tái sử dụng (Template cảnh quay cố định).
+4. Tầng Kiểm duyệt (QA Gate) để con người chỉ kiểm tra 5 phút cuối.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Đừng tự động hóa khâu nghĩ ý tưởng và kiểm chứng số liệu — hãy tự động hóa 100% khâu cắt ghép lặp lại.
+- Cứ mỗi công việc bạn lặp lại quá 3 lần mỗi tuần, hãy đóng gói nó thành 1 Template cố định.

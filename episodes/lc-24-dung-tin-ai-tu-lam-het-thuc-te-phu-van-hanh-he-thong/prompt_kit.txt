@@ -1,0 +1,14 @@
+LOC CAO — PROMPT KIT (LC-24)
+TIÊU ĐỀ: Prompt tự kiểm tra lỗi (Self-Audit) gắn ở bước cuối mọi luồng AI
+CÔNG CỤ: Checklist 3 cổng kiểm duyệt (Human-in-the-Loop) cho mọi hệ thống AI
+TỪ KHÓA COMMENT: QA
+
+=== PROMPT COPY-PASTE ===
+Trước khi xuất kết quả cuối cùng từ quy trình này: [Dán đầu ra của AI], hãy tự đóng vai bộ phận Kiểm duyệt (QA) kiểm tra 3 lỗi nguy hiểm nhất:
+1. Có bất kỳ con số, tên người, đường link hay ngày tháng nào KHÔNG xuất hiện trong dữ liệu đầu vào gốc không? Nếu có, đánh dấu [CẢNH BÁO BỊA].
+2. Định dạng đầu ra có bị thiếu cột, sai đơn vị hoặc cắt cụt giữa chừng không?
+3. Xuất dòng trạng thái: PASS (sạch 100%) hoặc FAIL kèm danh sách dòng cần người duyệt sửa.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Bất kỳ hệ thống AI nào chạy thật đều cần 1 cổng kiểm duyệt (QA Gate) — không bao giờ thả chạy mù 100%.
+- 80% công sức làm tự động hóa không nằm ở lúc demo đẹp — mà nằm ở 20% xử lý các ca lỗi ngoại lệ (edge cases).

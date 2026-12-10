@@ -1,0 +1,31 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-01) ===
+Họp 2–3 tiếng xong không ai nhớ gì? Chạy đúng quy trình 4 bước 2 phút này ⚡
+
+Tôi là Bao — quy trình 4 bước nghiêm túc biến 60 phút họp thành 2 phút chốt việc.
+
+Bình luận chữ HỌP để Bao gửi trọn bộ mẫu Prompt 3 cột + Email 5 dòng copy-paste dùng ngay nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+Cách nén buổi họp 60 phút thành Checklist + Email trong 2 phút (Whisper + NotebookLM)
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Bình luận chữ HỌP để Bao gửi trọn bộ mẫu Prompt 3 cột + Email 5 dòng copy-paste dùng ngay nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: Tự xây trợ lý lọc Gmail & nhắc deadline bằng AI không cần viết code phức tạp!
+
+=== PROMPT COPY-PASTE ===
+Công cụ: OpenAI Whisper + Google NotebookLM (miễn phí)
+Mẫu: Mẫu Prompt 3 cột + Email 5 dòng chốt việc sau họp
+
+Dựa DUY NHẤT vào bản ghi cuộc họp đính kèm, tuyệt đối không suy diễn thêm thông tin ngoài tài liệu nguồn.
+Hãy xuất ra đúng 2 phần:
+1. Bảng hành động gồm đúng 3 cột: [Quyết định đã chốt] | [Người phụ trách duy nhất] | [Deadline cụ thể]
+2. Một Email xác nhận công việc tối đa 5 dòng, giọng ngắn gọn chuyên nghiệp để gửi toàn đội ngũ ngay sau cuộc họp.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Bật ghi âm công khai ngay 10 giây đầu họp và nói rõ 1 câu để cả nhóm thoải mái.
+- Bắt buộc dùng Google NotebookLM thay vì chat thường để AI bám sát nguồn, không tự bịa tên người làm.
+- Dành 30 giây rà lại tên chủ việc và ngày hạn trước khi bấm gửi Email.

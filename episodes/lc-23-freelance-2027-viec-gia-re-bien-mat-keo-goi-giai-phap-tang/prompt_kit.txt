@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-23)
+TIÊU ĐỀ: Prompt chuyển kỹ năng Freelance lẻ thành Gói Giải Pháp (Productized Service)
+CÔNG CỤ: ChatGPT / Claude / Gemini (miễn phí)
+TỪ KHÓA COMMENT: GOI
+
+=== PROMPT COPY-PASTE ===
+Kỹ năng Freelance hiện tại của tôi là: [Ví dụ: viết content / thiết kế slide / làm web / chỉnh video].
+Thay vì bán lẻ từng bài viết hay tính giờ, hãy giúp tôi đóng gói thành 1 "Gói Giải Pháp Trọn Gói" bán kết quả cho khách hàng doanh nghiệp nhỏ:
+1. Đặt tên gói đánh thẳng vào kết quả đo được (không dùng tên dịch vụ chung chung).
+2. Liệt kê đúng 3 đầu ra cụ thể khách nhận được trong 7 ngày + mốc bàn giao.
+3. Gợi ý cách dùng AI rút 60% thời gian sản xuất để tăng biên lợi nhuận mà vẫn giữ chất lượng cao.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Khách hàng không muốn mua '10 bài viết' hay '5 giờ code' — họ muốn mua 'hệ thống ra khách đều mỗi tuần'.
+- Đặt giá cố định theo gói giải pháp giúp bạn không bị phạt vì làm nhanh nhờ AI.

@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-22)
+TIÊU ĐỀ: Cấu trúc 4 thư mục P.A.R.A tối giản & Prompt lọc ghi chú cuối tuần (10 phút)
+CÔNG CỤ: Apple Notes / Notion / Obsidian + Google NotebookLM (miễn phí)
+TỪ KHÓA COMMENT: NOTE
+
+=== PROMPT COPY-PASTE ===
+Đây là các ghi chú rời rạc tôi ném vào Hộp thư đến (Inbox) suốt tuần qua: [Dán toàn bộ ghi chú].
+Hãy giúp tôi xử lý sạch trong 1 lần:
+1. Phân loại mỗi ý vào đúng 1 trong 4 thư mục P.A.R.A: [01_Dự_Án_Đang_Chạy] | [02_Lĩnh_Vực_Duy_Trì] | [03_Tài_Nguyên_Tham_Khảo] | [04_Lưu_Trữ].
+2. Rút gọn mỗi ý dài thành đúng 2 gạch đầu dòng hành động được.
+3. Gợi ý 3 ý tưởng có thể nối ghép với nhau thành bài viết/đề xuất cho tuần tới.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Đừng dành 3 ngày trang trí app ghi chú đẹp lung linh — chọn app mở nhanh trong 2 giây để kịp ném ý tưởng vào.
+- Mỗi tối Chủ nhật dành đúng 10 phút dọn hộp Inbox bằng AI là đủ giữ 'bộ não thứ hai' luôn sạch.

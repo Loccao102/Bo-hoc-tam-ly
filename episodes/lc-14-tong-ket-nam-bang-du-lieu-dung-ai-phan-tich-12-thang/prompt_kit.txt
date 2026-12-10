@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-14)
+TIÊU ĐỀ: Khung Prompt Tổng Kết Năm Bằng Dữ Liệu Thật (Data-Driven Annual Review)
+CÔNG CỤ: Google Calendar / Nhật ký ghi chú + NotebookLM hoặc Claude
+TỪ KHÓA COMMENT: 2027
+
+=== PROMPT COPY-PASTE ===
+Đây là dữ liệu thực tế 12 tháng qua của tôi (lịch làm việc, ghi chú dự án, chi tiêu/mục tiêu): [Dán hoặc đính kèm file].
+Hãy phân tích thẳng thắn, tuyệt đối không nịnh hót:
+1. Top 3 hoạt động mang lại kết quả/thu nhập lớn nhất trong năm qua.
+2. Top 3 "lỗ đen thời gian" tôi tốn nhiều giờ nhất nhưng không tạo ra kết quả.
+3. Một bản kế hoạch 90 ngày đầu năm mới gồm đúng 3 việc BẮT BUỘC LÀM và 3 việc BẮT BUỘC BỎ.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Chỉ cần xuất file .ics từ Google Calendar hoặc gom ghi chú 12 tháng thành 1 file TXT là đủ dữ liệu cực kỳ giá trị.
+- Xóa tên khách hàng hoặc số tài khoản nhạy cảm trước khi tải lên AI.

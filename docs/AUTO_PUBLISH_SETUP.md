@@ -45,12 +45,25 @@ Hệ thống dùng luồng **Direct Binary Upload** (`rupload.facebook.com`) nê
 
 ---
 
-## 4. Chạy thử bằng lệnh (hoặc bấm trực tiếp trên App)
+## 4. Kết nối TikTok (Content Posting API v2 — Direct Upload 0đ/tháng)
+
+Hệ thống đẩy trực tiếp file `.mp4` từ máy lên TikTok bằng OAuth 2.0 + `FILE_UPLOAD` (không cần server trung gian). Mặc định dùng chế độ **Drafts / Inbox** nên chạy được ngay lập tức kể cả khi App TikTok chưa qua Audit.
+
+1. Mở [TikTok for Developers](https://developers.tiktok.com/) → **Manage apps → Create an app**.
+2. Trong mục **Products**, bật **Login Kit** và **Content Posting API** (quyền `user.info.basic`, `video.upload`, `video.publish`).
+3. Trong **Login Kit → Redirect URI**, thêm đúng dòng:
+   `http://127.0.0.1:8766/callback/`
+4. Copy **Client Key** và **Client Secret**.
+5. Mở Dashboard App → tab **Đăng video → Kết nối YT / FB / TikTok** → mục **3. TikTok** → dán **Client Key** & **Client Secret** → chọn kênh (`Bò Học Tâm Lý`, `Loc Cao`, `MindBull`) → bấm **Đăng nhập TikTok** và xác nhận trên trình duyệt là xong!
+
+---
+
+## 5. Chạy thử bằng lệnh (hoặc bấm trực tiếp trên App)
 
 ```powershell
-# Kiểm tra Dry-Run (không đăng thật) cho LC-01
-python pipeline/publish_dispatcher.py --episode LC-01 --platforms youtube,facebook --dry-run
+# Kiểm tra Dry-Run (không đăng thật) cho BHTL-S15 lên cả 3 nền tảng
+python pipeline/publish_dispatcher.py --episode BHTL-S15 --platforms youtube,facebook,tiktok --dry-run
 
 # Đăng thật + hẹn giờ 19:00 tối mai
-python pipeline/publish_dispatcher.py --episode LC-01 --platforms youtube,facebook --publish-at "2026-12-11T19:00:00+07:00"
+python pipeline/publish_dispatcher.py --episode LC-01 --platforms youtube,facebook,tiktok --publish-at "2026-12-11T19:00:00+07:00"
 ```

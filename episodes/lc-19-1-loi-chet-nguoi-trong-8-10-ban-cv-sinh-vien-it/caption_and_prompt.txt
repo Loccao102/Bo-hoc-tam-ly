@@ -1,0 +1,31 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-19) ===
+Sinh viên IT rải CV mãi rớt? 8/10 bản mình vừa sửa đều dính đúng 1 lỗi này ⚡
+
+Tôi là Bao — liệt kê 20 công nghệ + app To-Do giống hệt nhau là cách nhanh nhất bị Tech Lead loại.
+
+Bình luận chữ FIX để Bao gửi khung tự rà CV IT 5 phút + mẫu viết phần Dự án chuẩn Tech Lead nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+1 lỗi chết người trong 8/10 bản CV sinh viên IT mình vừa sửa & cách fix trong 5 phút
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Bình luận chữ FIX để Bao gửi khung tự rà CV IT 5 phút + mẫu viết phần Dự án chuẩn Tech Lead nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp (kỹ thuật Red-Team)!
+
+=== PROMPT COPY-PASTE ===
+Công cụ: ChatGPT / Claude (dán phần Projects trong CV IT của bạn)
+Mẫu: Khung tự rà CV sinh viên IT 5 phút & Prompt viết lại phần Projects chuẩn kỹ sư
+
+Hãy đóng vai Tech Lead đang phỏng vấn Intern/Fresher IT. Đây là mô tả dự án trong CV của tôi: [Dán phần Projects].
+Hãy sửa lại theo đúng 3 tiêu chuẩn kỹ sư (bỏ kiểu liệt kê công cụ rỗng):
+1. Tách rõ 1 dòng Bài toán & Kiến trúc (chỉ giữ đúng 3–4 công nghệ cốt lõi dùng thật).
+2. Chỉ ra đúng 1 khó khăn kỹ thuật (performance, auth, bug, deploy) và cách tôi đã tự giải quyết.
+3. Gắn 1 chỉ số đo được (tốc độ tải, số lượng test, số người dùng thử, link Live Demo + GitHub README sạch).
+
+=== LƯU Ý THỰC CHIẾN ===
+- Xóa ngay danh sách 20 ngôn ngữ/framework bạn chỉ học qua 1 buổi trên trường — Tech Lead hỏi 1 câu sâu là lộ ngay.
+- 1 dự án có link Live bấm vào chạy được + README có ảnh chụp màn hình ăn đứt 5 repo để trống.

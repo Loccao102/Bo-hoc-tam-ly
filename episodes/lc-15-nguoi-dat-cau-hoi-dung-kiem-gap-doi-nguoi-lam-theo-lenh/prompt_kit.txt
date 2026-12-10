@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-15)
+TIÊU ĐỀ: Prompt luyện kỹ năng đặt câu hỏi đúng trước khi nhận việc từ sếp/khách hàng
+CÔNG CỤ: Khung 3 câu hỏi Định Nghĩa Bài Toán (Problem Framing) trước khi bắt tay làm
+TỪ KHÓA COMMENT: HOI
+
+=== PROMPT COPY-PASTE ===
+Sếp / Khách hàng vừa giao cho tôi yêu cầu này: "[Dán nguyên văn yêu cầu]".
+Đừng vội làm ngay. Hãy đóng vai Cố vấn Chiến lược và giúp tôi:
+1. Chỉ ra 3 giả định ngầm có thể sai trong yêu cầu ban đầu.
+2. Viết đúng 3 câu hỏi ngắn gọn, lịch sự để tôi hỏi ngược lại sếp nhằm chốt đúng mục tiêu thật & tiêu chuẩn hoàn thành.
+3. Đề xuất 1 phương án làm nhanh hơn 50% mà vẫn đạt đúng kết quả cốt lõi.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Hỏi trước khi làm 5 phút tiết kiệm 5 ngày làm sai hướng.
+- Sếp luôn đánh giá cao người giúp họ nhìn thấy lỗ hổng trước khi tốn tiền triển khai.

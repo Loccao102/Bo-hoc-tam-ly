@@ -45,3 +45,4 @@ qa_temp/
 Thumbs.db
 desktop.ini
 *.log
+*.tsbuildinfo

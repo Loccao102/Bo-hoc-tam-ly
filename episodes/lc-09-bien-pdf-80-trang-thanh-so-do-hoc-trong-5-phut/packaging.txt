@@ -1,0 +1,14 @@
+EPISODE: LC-09 (lc-09-bien-pdf-80-trang-thanh-so-do-hoc-trong-5-phut)
+STORY ARC: story_pain_hook | TONE: builder_direct | TAKEAWAY: - | CTA: save_prompt
+
+[YouTube Title]
+Cách biến 1 file PDF 80 trang thành sơ đồ tư duy + bộ câu hỏi ôn tập trong 5 phút (NotebookLM)
+
+[TikTok / Reels Title]
+File PDF 80 trang mai thi / mai họp? Nén thành sơ đồ học trong 5 phút bằng NotebookLM ⚡
+
+[Pin Comment]
+Lưu tập này lại dùng cho mùa thi và mùa báo cáo — bình luận chữ PDF để Bao gửi bộ 3 Prompt rút lõi tài liệu nhé 👇
+
+[Next Episode Hook]
+Tập sau: Tuyển thực tập sinh nhưng đòi 2 năm kinh nghiệm — Bậc thang đầu tiên đã biến mất!
