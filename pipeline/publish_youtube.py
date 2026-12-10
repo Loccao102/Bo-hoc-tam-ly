@@ -150,7 +150,7 @@ def get_youtube_service(channel: str, interactive_auth: bool = False):
             raw_cfg = json.loads(CLIENT_SECRET_PATH.read_text(encoding="utf-8"))
             is_web = "web" in raw_cfg and "installed" not in raw_cfg
             flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET_PATH), SCOPES)
-            creds = flow.run_local_server(port=8765 if is_web else 0, prompt="consent")
+            creds = flow.run_local_server(port=8765 if is_web else 0, prompt="consent", timeout_seconds=120)
             tpath.write_text(creds.to_json(), encoding="utf-8")
         else:
             raise RuntimeError(
