@@ -533,7 +533,7 @@ def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) 
             "equalizer=f=180:width_type=o:width=1.4:g=0.6,"
             "equalizer=f=3000:width_type=o:width=1.5:g=0.8,"
             "lowpass=f=13500,"
-            "acompressor=threshold=-20dB:ratio=1.5:attack=18:release=220:makeup=0.8,"
+            "acompressor=threshold=-20dB:ratio=1.5:attack=18:release=220:makeup=1.0,"
             "alimiter=limit=0.92"
         )
     else:
