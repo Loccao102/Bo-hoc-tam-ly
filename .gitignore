@@ -34,6 +34,7 @@ episodes/demos/
 episodes/batch_*.json
 studio/public/audio/
 studio/src/episodes/activeBundle.json
+!studio/src/episodes/activeBundle.example.json
 qa_temp/
 
 # Keep small voice reference WAVs (<2MB) for multi-machine consistency

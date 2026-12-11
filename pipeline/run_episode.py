@@ -122,6 +122,12 @@ def main() -> None:
         else:
             run([sys.executable, ROOT / "pipeline" / "tts_vieneu.py", slug, "--precision", args.precision])
 
+    if args.skip_tts and not (ep_dir / "generated" / "tts_segments.json").is_file():
+        ap.error(
+            f"--skip-tts needs an existing {ep_dir / 'generated' / 'tts_segments.json'} "
+            "(generated/ is gitignored). Run once without --skip-tts first."
+        )
+
     emit_progress("asr_align", 34, "Running ASR word-sync, gentle Felt Piano bed & LUFS mix")
     run([sys.executable, ROOT / "pipeline" / "audio_v3.py", slug, "--pace", str(args.pace)])
 

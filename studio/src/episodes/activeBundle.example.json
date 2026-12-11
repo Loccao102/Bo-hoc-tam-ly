@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "placeholder",
+  "slug": "placeholder",
+  "fps": 30,
+  "totalFrames": 90,
+  "totalSec": 3,
+  "audioFile": "",
+  "audioNoMusicFile": "",
+  "meta": {
+    "title": "Placeholder",
+    "subtitle": "",
+    "brand": "",
+    "series": "",
+    "episodeLabel": ""
+  },
+  "theme": "mind-lab",
+  "outfit": "mind",
+  "mouthOpen": [],
+  "chapters": [],
+  "beats": []
+}

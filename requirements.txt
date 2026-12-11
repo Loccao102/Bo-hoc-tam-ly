@@ -1,0 +1,18 @@
+# Core (import_episode_dsl, run_episode, audio_v3, qa_gate, media_worker)
+numpy
+scipy
+pyyaml
+requests
+pillow
+soundfile
+
+# TTS / ASR (VI: vieneu + sherpa-onnx, EN: kokoro-onnx)
+vieneu
+sherpa-onnx
+kokoro-onnx
+
+# Optional: archival media, publishing, Drive sync
+rembg
+edge-tts
+google-api-python-client
+google-auth-oauthlib

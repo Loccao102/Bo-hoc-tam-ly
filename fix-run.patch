@@ -1,0 +1,152 @@
+diff --git a/.gitignore b/.gitignore
+index 15579d3..df93693 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -34,6 +34,7 @@ episodes/demos/
+ episodes/batch_*.json
+ studio/public/audio/
+ studio/src/episodes/activeBundle.json
++!studio/src/episodes/activeBundle.example.json
+ qa_temp/
+ 
+ # Keep small voice reference WAVs (<2MB) for multi-machine consistency
+diff --git a/pipeline/run_episode.py b/pipeline/run_episode.py
+index 255f1dc..b593ba2 100644
+--- a/pipeline/run_episode.py
++++ b/pipeline/run_episode.py
+@@ -122,6 +122,12 @@ def main() -> None:
+         else:
+             run([sys.executable, ROOT / "pipeline" / "tts_vieneu.py", slug, "--precision", args.precision])
+ 
++    if args.skip_tts and not (ep_dir / "generated" / "tts_segments.json").is_file():
++        ap.error(
++            f"--skip-tts needs an existing {ep_dir / 'generated' / 'tts_segments.json'} "
++            "(generated/ is gitignored). Run once without --skip-tts first."
++        )
++
+     emit_progress("asr_align", 34, "Running ASR word-sync, gentle Felt Piano bed & LUFS mix")
+     run([sys.executable, ROOT / "pipeline" / "audio_v3.py", slug, "--pace", str(args.pace)])
+ 
+diff --git a/requirements.txt b/requirements.txt
+new file mode 100644
+index 0000000..cb38dd6
+--- /dev/null
++++ b/requirements.txt
+@@ -0,0 +1,18 @@
++# Core (import_episode_dsl, run_episode, audio_v3, qa_gate, media_worker)
++numpy
++scipy
++pyyaml
++requests
++pillow
++soundfile
++
++# TTS / ASR (VI: vieneu + sherpa-onnx, EN: kokoro-onnx)
++vieneu
++sherpa-onnx
++kokoro-onnx
++
++# Optional: archival media, publishing, Drive sync
++rembg
++edge-tts
++google-api-python-client
++google-auth-oauthlib
+diff --git a/studio/package.json b/studio/package.json
+index 61fd995..3b1d85b 100644
+--- a/studio/package.json
++++ b/studio/package.json
+@@ -1,33 +1,35 @@
+-﻿{
+-    "name":  "bo-hoc-tam-ly-studio",
+-    "version":  "5.0.0",
+-    "private":  true,
+-    "scripts":  {
+-                    "typecheck":  "tsc --noEmit",
+-                    "studio":  "remotion studio",
+-                    "render":  "remotion render"
+-                },
+-    "dependencies":  {
+-                         "@react-three/fiber":  "^9.0.4",
+-                         "@remotion/cli":  "4.0.548",
+-                         "@remotion/google-fonts":  "4.0.548",
+-                         "@remotion/paths":  "4.0.548",
+-                         "@remotion/three":  "4.0.548",
+-                         "@remotion/transitions":  "4.0.548",
+-                         "d3-geo":  "^3.1.1",
+-                         "maplibre-gl":  "^5.1.0",
+-                         "react":  "^19.3.1",
+-                         "react-dom":  "^19.3.1",
+-                         "remotion":  "4.0.548",
+-                         "three":  "^0.173.0",
+-                         "topojson-client":  "^3.1.0",
+-                         "world-atlas":  "^2.0.2"
+-                     },
+-    "devDependencies":  {
+-                            "@types/d3-geo":  "^3.1.0",
+-                            "@types/react":  "^19.0.10",
+-                            "@types/three":  "^0.173.0",
+-                            "@types/topojson-client":  "^3.1.2",
+-                            "typescript":  "^5.8.2"
+-                        }
++{
++  "name": "bo-hoc-tam-ly-studio",
++  "version": "5.0.0",
++  "private": true,
++  "scripts": {
++    "ensure-bundle": "node -e \"const f=require('fs'),d='src/episodes/';if(!f.existsSync(d+'activeBundle.json'))f.copyFileSync(d+'activeBundle.example.json',d+'activeBundle.json')\"",
++    "postinstall": "npm run ensure-bundle",
++    "typecheck": "npm run ensure-bundle && tsc --noEmit",
++    "studio": "npm run ensure-bundle && remotion studio",
++    "render": "npm run ensure-bundle && remotion render"
++  },
++  "dependencies": {
++    "@react-three/fiber": "^9.0.4",
++    "@remotion/cli": "4.0.548",
++    "@remotion/google-fonts": "4.0.548",
++    "@remotion/paths": "4.0.548",
++    "@remotion/three": "4.0.548",
++    "@remotion/transitions": "4.0.548",
++    "d3-geo": "^3.1.1",
++    "maplibre-gl": "^5.1.0",
++    "react": "^19.3.1",
++    "react-dom": "^19.3.1",
++    "remotion": "4.0.548",
++    "three": "^0.173.0",
++    "topojson-client": "^3.1.0",
++    "world-atlas": "^2.0.2"
++  },
++  "devDependencies": {
++    "@types/d3-geo": "^3.1.0",
++    "@types/react": "^19.0.10",
++    "@types/three": "^0.173.0",
++    "@types/topojson-client": "^3.1.2",
++    "typescript": "^5.8.2"
++  }
+ }
+diff --git a/studio/src/episodes/activeBundle.example.json b/studio/src/episodes/activeBundle.example.json
+new file mode 100644
+index 0000000..76fe034
+--- /dev/null
++++ b/studio/src/episodes/activeBundle.example.json
+@@ -0,0 +1,21 @@
++{
++  "schemaVersion": "placeholder",
++  "slug": "placeholder",
++  "fps": 30,
++  "totalFrames": 90,
++  "totalSec": 3,
++  "audioFile": "",
++  "audioNoMusicFile": "",
++  "meta": {
++    "title": "Placeholder",
++    "subtitle": "",
++    "brand": "",
++    "series": "",
++    "episodeLabel": ""
++  },
++  "theme": "mind-lab",
++  "outfit": "mind",
++  "mouthOpen": [],
++  "chapters": [],
++  "beats": []
++}
