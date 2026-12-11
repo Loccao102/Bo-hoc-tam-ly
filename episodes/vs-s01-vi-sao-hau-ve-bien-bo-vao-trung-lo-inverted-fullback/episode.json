@@ -1,0 +1,367 @@
+{
+  "id": "VS-S01",
+  "episodeId": "VS-S01",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Inverted Fullback: Cú kéo hậu vệ biên của Pep Guardiola",
+  "subtitle": "PHÂN TÍCH SA BÀN 3-2-5 · BOX MIDFIELD",
+  "fps": 30,
+  "totalFrames": 1620,
+  "audioFile": "audio/vs-s01-vi-sao-hau-ve-bien-bo-vao-trung-lo-inverted-fullback.wav",
+  "english_terms": ["Inverted Fullback", "Box Midfield", "half-space", "pressing", "rest-defense", "xG", "winger"],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 150,
+      "visual_module": "TacticalPitch",
+      "kicker": "SA BÀN 90' · VS-S01",
+      "headline": "KÉO HẬU VỆ BIÊN VÀO GIỮA SÂN",
+      "statCallout": "4-3-3 BIẾN HÌNH THÀNH 3-2-5",
+      "narration": "Cả thế giới dạy hậu vệ biên phải bám dọc đường biên, nhưng Pep Guardiola lại kéo họ bó vào giữa sân và biến Ngoại hạng Anh thành sân chơi của riêng mình.",
+      "keypoints": [
+        "Hậu vệ biên không chồng cánh mà bó thẳng vào trung lộ",
+        "Khởi nguồn từ Bayern Munich 2013–14, đỉnh cao tại Man City"
+      ],
+      "visualProps": {
+        "matchTitle": "INVERTED FULLBACK · CHUYỂN ĐỔI 4-3-3 -> 3-2-5",
+        "formation": "3-2-5 BUILD-UP",
+        "homeXg": 2.45,
+        "awayXg": 0.62,
+        "possessionHome": 65,
+        "statNote": "MAN CITY 22/23 · 64.7% POSSESSION",
+        "players": [
+          { "number": 31, "label": "GK", "team": "home", "x": 8, "y": 50 },
+          { "number": 3, "label": "CB", "team": "home", "x": 24, "y": 32, "endX": 26, "endY": 50 },
+          { "number": 6, "label": "CB", "team": "home", "x": 24, "y": 68, "endX": 28, "endY": 76 },
+          { "number": 2, "label": "RB", "team": "home", "x": 26, "y": 14, "endX": 28, "endY": 24 },
+          { "number": 5, "label": "INVERT", "team": "home", "x": 30, "y": 84, "endX": 46, "endY": 60 },
+          { "number": 16, "label": "DM", "team": "home", "x": 44, "y": 46, "endX": 46, "endY": 40 },
+          { "number": 17, "label": "8", "team": "home", "x": 58, "y": 30, "endX": 68, "endY": 32 },
+          { "number": 8, "label": "8", "team": "home", "x": 58, "y": 68, "endX": 68, "endY": 66 },
+          { "number": 9, "label": "ST", "team": "home", "x": 76, "y": 50, "endX": 82, "endY": 50 },
+          { "number": 10, "team": "away", "x": 66, "y": 42 },
+          { "number": 14, "team": "away", "x": 66, "y": 58 }
+        ],
+        "arrows": [
+          { "from": [30, 84], "to": [46, 60], "dashed": false, "label": "BÓ TRUNG LỘ" },
+          { "from": [46, 60], "to": [68, 66], "dashed": true, "label": "HALF-SPACE" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 150,
+      "durationFrames": 120,
+      "visual_module": "SplitCompare",
+      "kicker": "KHÁI NIỆM CHIẾN THUẬT",
+      "headline": "HẬU VỆ BIÊN TRUYỀN THỐNG VS BÓ TRONG",
+      "statCallout": "INVERTED FULLBACK",
+      "narration": "Đó là chiến thuật Inverted Fullback, hậu vệ biên bó trong. Trên giấy, Man City đá sơ đồ bốn ba ba.",
+      "keypoints": [
+        "Truyền thống: bám biên chạy chồng cánh tạt bóng",
+        "Inverted: bó vào đá cặp tiền vệ trụ kiểm soát trục giữa"
+      ],
+      "visualProps": {
+        "title": "SO SÁNH VAI TRÒ HẬU VỆ BIÊN",
+        "left": {
+          "title": "TRUYỀN THỐNG",
+          "badge": "OVERLAPPING FB",
+          "value": "BÁM BIÊN",
+          "bullets": [
+            "Dâng cao sát đường biên dọc",
+            "Chồng biên hỗ trợ winger tạt bóng",
+            "Dễ hở khoảng trống sau lưng khi mất bóng"
+          ]
+        },
+        "right": {
+          "title": "INVERTED FULLBACK",
+          "badge": "KIỂU PEP GUARDIOLA",
+          "value": "BÓ TRUNG LỘ",
+          "bullets": [
+            "Di chuyển vào giữa đá cặp cùng số 6",
+            "Tạo hình hộp 4 tiền vệ áp đảo trung lộ",
+            "Khóa chặt đường phản công trực diện"
+          ],
+          "isWinner": true
+        }
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 270,
+      "durationFrames": 165,
+      "visual_module": "TacticalPitch",
+      "kicker": "BIẾN HÌNH ĐỘI HÌNH",
+      "headline": "KHỐI HÌNH HỘP 4 TIỀN VỆ: BOX MIDFIELD",
+      "statCallout": "3 TRUNG VỆ + 2 TRỤ + 5 MŨI TẤN CÔNG",
+      "narration": "Nhưng ngay khi có bóng, một hậu vệ biên lập tức di chuyển vào trung lộ đứng ngang hàng tiền vệ trụ, biến đội hình thành khối ba hai năm với bốn tiền vệ hình hộp gọi là Box Midfield.",
+      "keypoints": [
+        "3 hậu vệ giăng ngang triển khai bóng an toàn",
+        "2 trụ (Rodri + Stones/Cancelo) + 2 số 8 tạo hình hộp 4 người"
+      ],
+      "visualProps": {
+        "matchTitle": "CẤU TRÚC BOX MIDFIELD (3-2-2-3)",
+        "formation": "3-2-2-3 BOX",
+        "homeXg": 2.18,
+        "awayXg": 0.45,
+        "possessionHome": 68,
+        "statNote": "4 TIỀN VỆ HÌNH HỘP Ở TRỤC GIỮA",
+        "players": [
+          { "number": 2, "team": "home", "x": 26, "y": 24 },
+          { "number": 3, "team": "home", "x": 24, "y": 50 },
+          { "number": 6, "team": "home", "x": 26, "y": 76 },
+          { "number": 16, "label": "RODRI", "team": "home", "x": 45, "y": 38 },
+          { "number": 5, "label": "STONES", "team": "home", "x": 45, "y": 62 },
+          { "number": 17, "label": "KDB", "team": "home", "x": 66, "y": 34 },
+          { "number": 8, "label": "GUNDO", "team": "home", "x": 66, "y": 66 },
+          { "number": 20, "label": "RW", "team": "home", "x": 76, "y": 14 },
+          { "number": 10, "label": "LW", "team": "home", "x": 76, "y": 86 },
+          { "number": 9, "label": "ST", "team": "home", "x": 82, "y": 50 },
+          { "number": 4, "team": "away", "x": 58, "y": 50 },
+          { "number": 18, "team": "away", "x": 56, "y": 30 },
+          { "number": 21, "team": "away", "x": 56, "y": 70 }
+        ],
+        "arrows": [
+          { "from": [45, 38], "to": [66, 34], "dashed": false, "label": "BOX TRÁI" },
+          { "from": [45, 62], "to": [66, 66], "dashed": false, "label": "BOX PHẢI" },
+          { "from": [45, 38], "to": [45, 62], "dashed": true },
+          { "from": [66, 34], "to": [66, 66], "dashed": true }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 435,
+      "durationFrames": 135,
+      "visual_module": "BarChart",
+      "kicker": "LỢI THẾ SỐ 1 · OVERLOAD",
+      "headline": "ÁP ĐẢO QUÂN SỐ 4 ĐÁNH 3 Ở TRUNG LỘ",
+      "statCallout": "LUÔN CÓ +1 CẦU THỦ TỰ DO",
+      "narration": "Lợi thế thứ nhất là áp đảo quân số.",
+      "keypoints": [
+        "Đấu 4-4-2: trung lộ Man City tạo thế 4 đấu 2 áp đảo",
+        "Đấu 4-3-3: vẫn hơn 1 người (4 đấu 3) để thoát pressing"
+      ],
+      "visualProps": {
+        "title": "QUÂN SỐ TRUNG LỘ KHI DÙNG BOX MIDFIELD",
+        "subtitle": "SO SÁNH VỚI CÁC SƠ ĐỒ PHÒNG NGỰ PHỔ BIẾN",
+        "unit": " người",
+        "bars": [
+          { "label": "Box Midfield (Pep)", "value": 4, "displayValue": "4 tiền vệ", "highlight": true },
+          { "label": "4-3-3 Đối thủ", "value": 3, "displayValue": "3 tiền vệ" },
+          { "label": "4-4-2 Đối thủ", "value": 2, "displayValue": "2 tiền vệ", "isDanger": true },
+          { "label": "3-4-3 Đối thủ", "value": 2, "displayValue": "2 tiền vệ", "isDanger": true }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 570,
+      "durationFrames": 165,
+      "visual_module": "TacticalPitch",
+      "kicker": "KHOAN PHÁ HALF-SPACE & BIÊN",
+      "headline": "GIẢI PHÓNG SỐ 8 & MỞ 1V1 CHO WINGER",
+      "statCallout": "CHỌC KHE HÀNH LANG TRONG HALF-SPACE",
+      "narration": "Bốn tiền vệ hình hộp dễ dàng đánh bại hàng tiền vệ ba người của đối thủ, giải phóng hai tiền vệ số tám xâm nhập hành lang trong half-space và mở ra tình huống một đấu một ngoài biên cho winger.",
+      "keypoints": [
+        "Đối thủ co cụm vào giữa -> winger nhận bóng 1v1 ngoài biên",
+        "Đối thủ dạt biên -> số 8 đâm thẳng vào khe half-space"
+      ],
+      "visualProps": {
+        "matchTitle": "GIẢI PHÓNG HALF-SPACE & CÔ LẬP 1V1 NGOÀI BIÊN",
+        "formation": "OVERLOAD -> ISOLATE",
+        "homeXg": 2.74,
+        "awayXg": 0.51,
+        "possessionHome": 66,
+        "statNote": "54.1 PROGRESSIVE PASSES / 90 PHÚT",
+        "players": [
+          { "number": 16, "label": "6", "team": "home", "x": 44, "y": 42 },
+          { "number": 5, "label": "INV", "team": "home", "x": 44, "y": 60 },
+          { "number": 17, "label": "8", "team": "home", "x": 62, "y": 30, "endX": 78, "endY": 28 },
+          { "number": 8, "label": "8", "team": "home", "x": 62, "y": 68, "endX": 76, "endY": 66 },
+          { "number": 20, "label": "WINGER", "team": "home", "x": 74, "y": 12, "endX": 84, "endY": 16 },
+          { "number": 9, "label": "9", "team": "home", "x": 78, "y": 50, "endX": 86, "endY": 48 },
+          { "number": 2, "team": "away", "x": 78, "y": 20, "endX": 80, "endY": 26 },
+          { "number": 4, "team": "away", "x": 76, "y": 44 },
+          { "number": 5, "team": "away", "x": 76, "y": 62 },
+          { "number": 6, "team": "away", "x": 60, "y": 48 }
+        ],
+        "arrows": [
+          { "from": [44, 42], "to": [78, 28], "dashed": false, "label": "HALF-SPACE" },
+          { "from": [44, 60], "to": [84, 16], "dashed": true, "label": "SWITCH 1V1" },
+          { "from": [78, 28], "to": [86, 48], "dashed": false, "label": "CUT-BACK" }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 735,
+      "durationFrames": 135,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BÍ MẬT ÍT AI NHÌN THẤY",
+      "headline": "REST-DEFENSE: PHÒNG NGỰ NGAY KHI TẤN CÔNG",
+      "statCallout": "CHỐNG PHẢN CÔNG TRONG 5 GIÂY ĐẦU",
+      "narration": "Lợi thế thứ hai mới là thiên tài: rest-defense, phòng ngự chống phản công.",
+      "keypoints": [
+        "Ý tưởng gốc của Pep từ Bayern Munich mùa 2013–14",
+        "Đảm bảo luôn có 5 người bảo vệ trục giữa trước khi mất bóng"
+      ],
+      "visualProps": {
+        "masthead": "UEFA TECHNICAL REPORT · TACTICAL BRIEFING",
+        "date": "2022 – 2023 SEASON",
+        "docType": "REST-DEFENSE ANALYSIS",
+        "headline": "Tại sao cấu trúc 3-2 là tấm khiên chống phản công hiệu quả nhất",
+        "excerptBefore": "Khi hai hậu vệ biên cùng dâng cao, đội tấn công chỉ còn 2 trung vệ ở lại. Với Inverted Fullback, ",
+        "highlightedText": "khối 3 trung vệ + 2 tiền vệ trụ khóa kín hoàn toàn trục dọc trung lộ, triệt tiêu phản công nhanh ngay trong 5 giây đầu.",
+        "excerptAfter": " Đây là nền tảng giúp Man City chỉ nhận 32,1 xGA thấp nhất Premier League 2022–23."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 870,
+      "durationFrames": 165,
+      "visual_module": "TacticalPitch",
+      "kicker": "CƠ CHẾ COUNTER-PRESS",
+      "headline": "5 CẦU THỦ KHÓA CỨNG TRỤC GIỮA KHI MẤT BÓNG",
+      "statCallout": "CHỈ NHẬN 32,1 XGA — THẤP NHẤT GIẢI",
+      "narration": "Nếu mất bóng, năm cầu thủ gồm ba trung vệ và hai tiền vệ trụ đã đứng sẵn ở trục giữa để bóp nghẹt pha pressing phản công ngay lập tức.",
+      "keypoints": [
+        "3 CB + 2 Pivot tạo lưới vây ngay trước vòng tròn giữa sân",
+        "Ép đối thủ chuyền ra biên hoặc phá bóng vô định"
+      ],
+      "visualProps": {
+        "matchTitle": "CHUYỂN TRẠNG THÁI MẤT BÓNG · KHỐI 3+2 REST-DEFENSE",
+        "formation": "3+2 COUNTER-PRESS",
+        "homeXg": 2.07,
+        "awayXg": 0.84,
+        "possessionHome": 64,
+        "statNote": "33 BÀN THUA / 38 TRẬN (2022–23)",
+        "players": [
+          { "number": 2, "label": "CB", "team": "home", "x": 32, "y": 28, "endX": 38, "endY": 32 },
+          { "number": 3, "label": "CB", "team": "home", "x": 30, "y": 50, "endX": 36, "endY": 50 },
+          { "number": 6, "label": "CB", "team": "home", "x": 32, "y": 72, "endX": 38, "endY": 68 },
+          { "number": 16, "label": "6", "team": "home", "x": 50, "y": 40, "endX": 56, "endY": 44 },
+          { "number": 5, "label": "INV", "team": "home", "x": 50, "y": 60, "endX": 56, "endY": 54 },
+          { "number": 10, "label": "BALL", "team": "away", "x": 62, "y": 50, "endX": 60, "endY": 50 },
+          { "number": 9, "team": "away", "x": 46, "y": 48, "endX": 42, "endY": 48 },
+          { "number": 7, "team": "away", "x": 54, "y": 22 }
+        ],
+        "arrows": [
+          { "from": [50, 40], "to": [60, 48], "dashed": false, "label": "VÂY ÉP" },
+          { "from": [50, 60], "to": [60, 52], "dashed": false, "label": "KHÓA TRỤC" },
+          { "from": [30, 50], "to": [42, 48], "dashed": true, "label": "CẮT CHỌC KHE" }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1035,
+      "durationFrames": 165,
+      "visual_module": "BarChart",
+      "kicker": "DỮ LIỆU OPTA / FBREF · PL 2022–23",
+      "headline": "THỐNG TRỊ XG & KIỂM SOÁT BÓNG NGOẠI HẠNG ANH",
+      "statCallout": "78,6 XG · 94 BÀN THẮNG · 64,7% BÓNG",
+      "narration": "Kết quả mùa giải ăn ba hai nghìn không trăm hai mươi hai hai mươi ba, Man City dẫn đầu Ngoại hạng Anh với sáu mươi tư phẩy bảy phần trăm kiểm soát bóng, bảy mươi tám phẩy sáu xG và hơn hai nghìn đường chuyền tịnh tiến.",
+      "keypoints": [
+        "Man City: 78,6 xG (dẫn đầu Premier League 2022–23)",
+        "2.054 đường chuyền tịnh tiến · 64,7% kiểm soát bóng"
+      ],
+      "visualProps": {
+        "title": "BÀN THẮNG KỲ VỌNG (xG) — PREMIER LEAGUE 2022–23",
+        "subtitle": "NGUỒN: FBREF / OPTA SPORTS",
+        "unit": " xG",
+        "bars": [
+          { "label": "Man City", "value": 78.6, "displayValue": "78.6 xG", "highlight": true },
+          { "label": "Brighton", "value": 73.3, "displayValue": "73.3 xG" },
+          { "label": "Liverpool", "value": 72.6, "displayValue": "72.6 xG" },
+          { "label": "Arsenal", "value": 71.9, "displayValue": "71.9 xG" },
+          { "label": "Newcastle", "value": 72.0, "displayValue": "72.0 xG" }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1200,
+      "durationFrames": 150,
+      "visual_module": "LineChart",
+      "kicker": "TIẾN HÓA CHIẾN THUẬT PEP",
+      "headline": "10 NĂM NÂNG CẤP TỪ LAHM ĐẾN JOHN STONES",
+      "statCallout": "ĐỈNH CAO CÚ ĂN BA 2022–23",
+      "narration": "Từ Philipp Lahm tại Bayern cho đến John Stones tại Man City, Pep đã mất đúng mười năm để hoàn thiện cỗ máy kiểm soát này.",
+      "keypoints": [
+        "2014: Lahm & Alaba (Bayern) · 2021: Cancelo & Zinchenko",
+        "2023: John Stones bó từ trung vệ lên đá trụ -> Cú ăn ba lịch sử"
+      ],
+      "visualProps": {
+        "title": "ĐƯỜNG CHUYỀN TỊNH TIẾN / 90 PHÚT CỦA MAN CITY",
+        "subtitle": "TIẾN HÓA HIỆU QUẢ TỔ CHỨC BÓNG (FBREF)",
+        "unit": "",
+        "trendNegative": false,
+        "points": [
+          { "label": "18/19", "value": 47.2 },
+          { "label": "19/20", "value": 49.5 },
+          { "label": "20/21", "value": 51.0, "callout": "CANCELO" },
+          { "label": "21/22", "value": 52.8 },
+          { "label": "22/23", "value": 54.1, "callout": "STONES · ĂN BA" }
+        ]
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1350,
+      "durationFrames": 135,
+      "visual_module": "SplitCompare",
+      "kicker": "MẶT TRÁI CỦA CHIẾN THUẬT",
+      "headline": "ĐIỂM YẾU: KHOẢNG TRỐNG SAU LƯNG CÁNH",
+      "statCallout": "ĐÒI HỎI TRUNG VỆ TỐC ĐỘ CAO",
+      "narration": "Dù lợi hại, điểm yếu duy nhất là khi đối thủ có winger cực nhanh đánh thẳng vào khoảng trống biên trước khi hậu vệ kịp lùi về.",
+      "keypoints": [
+        "3 trung vệ phải có tốc độ bọc lót biên cực tốt (Walker, Akanji)",
+        "Arsenal (Zinchenko) và Liverpool (Trent) đều đã học theo"
+      ],
+      "visualProps": {
+        "title": "ĐƯỢC VÀ MẤT CỦA INVERTED FULLBACK",
+        "left": {
+          "title": "RỦI RO",
+          "badge": "ĐIỂM YẾU",
+          "value": "KHOẢNG TRỐNG BIÊN",
+          "bullets": [
+            "Dễ bị phất bóng dài ra sau lưng cánh",
+            "Đòi hỏi hậu vệ biên có IQ chuyền bóng như tiền vệ",
+            "Trung vệ lệch cánh phải đua tốc độ tốt"
+          ]
+        },
+        "right": {
+          "title": "HIỆU QUẢ",
+          "badge": "ƯU THẾ ÁP ĐẢO",
+          "value": "+1 TRUNG LỘ",
+          "bullets": [
+            "Kiểm soát bóng 64,7% & bóp nghẹt phản công",
+            "Tạo overload 4v3 ở giữa sân",
+            "Đưa winger vào thế 1v1 liên tục"
+          ],
+          "isWinner": true
+        }
+      }
+    },
+    {
+      "id": "b11",
+      "startFrame": 1485,
+      "durationFrames": 135,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "SA BÀN 90' · THẢO LUẬN",
+      "headline": "BẠN CHỌN BÓ TRONG HAY CHỒNG BIÊN?",
+      "statCallout": "FOLLOW SA BÀN 90' ĐỂ ĐỌC VỊ MỌI CHIẾN THUẬT",
+      "narration": "Bạn thích hậu vệ biên bó trong kiểu Pep hay bám biên chồng cánh truyền thống hơn? Bình luận nhé.",
+      "keypoints": [
+        "Inverted Fullback (Pep / Arteta) vs Overlapping Fullback (Klopp 2019)",
+        "Đề xuất sơ đồ bạn muốn mổ xẻ ở tập tiếp theo!"
+      ],
+      "visualProps": {
+        "caption": "Hậu vệ biên bó trong (Pep) hay chồng cánh truyền thống?",
+        "credit": "@SABAN90 · VS-S01"
+      }
+    }
+  ]
+}

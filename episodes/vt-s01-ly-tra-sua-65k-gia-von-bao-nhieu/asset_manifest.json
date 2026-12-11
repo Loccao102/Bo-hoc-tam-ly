@@ -1,0 +1,39 @@
+{
+  "channel": "vn-teardown",
+  "episode_id": "VT-S01",
+  "out_dir": "studio/public/art/vn-teardown/vt-s01",
+  "items": [
+    {
+      "filename": "bubble_tea_cup_cutout.png",
+      "source": "wikimedia",
+      "query": "Bubble tea cup tapioca pearls",
+      "remove_bg": true,
+      "max_dim": 1100,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "oolong_tea_leaves.jpg",
+      "source": "wikimedia",
+      "query": "Oolong tea leaves close up",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "tapioca_pearls.jpg",
+      "source": "wikimedia",
+      "query": "Black tapioca pearls boba",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "cafe_counter_interior.jpg",
+      "source": "wikimedia",
+      "query": "Modern tea shop counter cafe interior",
+      "remove_bg": false,
+      "max_dim": 1400,
+      "attribution": "Wikimedia Commons"
+    }
+  ]
+}

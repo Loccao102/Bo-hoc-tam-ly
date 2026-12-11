@@ -1,0 +1,39 @@
+{
+  "channel": "global-biz",
+  "episode_id": "GB-S01",
+  "out_dir": "studio/public/art/global-biz/gb-s01",
+  "items": [
+    {
+      "filename": "costco_hotdog_combo.jpg",
+      "source": "wikimedia",
+      "query": "Costco hot dog soda food court",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "costco_warehouse_exterior.jpg",
+      "source": "wikimedia",
+      "query": "Costco Wholesale warehouse store exterior",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "costco_warehouse_aisle.jpg",
+      "source": "wikimedia",
+      "query": "Costco warehouse interior bulk pallets",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "meat_processing_plant.jpg",
+      "source": "wikimedia",
+      "query": "food processing factory stainless steel",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "id": "VT-S01",
+  "episodeId": "VT-S01",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Ly trà sữa 65K thực tế giá vốn bao nhiêu?",
+  "subtitle": "BÓC TÁCH GIÁ VỐN NGUYÊN LIỆU & BIÊN LỢI NHUẬN F&B",
+  "fps": 30,
+  "totalFrames": 1650,
+  "audioFile": "audio/vt-s01-ly-tra-sua-65k-gia-von-bao-nhieu.wav",
+  "english_terms": ["COGS", "topping", "syrup", "margin", "app"],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 135,
+      "visual_module": "SplitCompare",
+      "kicker": "BÓC GIÁ F&B · VT-S01",
+      "headline": "65.000Đ BÁN LẺ VS 11.800Đ GIÁ VỐN",
+      "statCallout": "CHÊNH LỆCH GẤP 5,5 LẦN",
+      "narration": "Bạn trả sáu mươi lăm nghìn cho một ly trà sữa, nhưng giá vốn nguyên liệu bên trong chưa tới mười hai nghìn đồng.",
+      "keypoints": [
+        "Giá bán lẻ size L + topping: 65.000đ",
+        "Giá vốn nguyên liệu + ly: ~11.800đ"
+      ],
+      "cow_mood": "shocked",
+      "visualProps": {
+        "title": "GIÁ BÁN LẺ VS GIÁ VỐN TRỰC TIẾP",
+        "left": {
+          "title": "GIÁ TRÊN MENU",
+          "badge": "BẠN TRẢ",
+          "value": "65.000đ",
+          "bullets": [
+            "Ly trà sữa size L (700ml)",
+            "Thêm 1 phần trân châu đường đen",
+            "Phân khúc chuỗi trung–cao cấp"
+          ]
+        },
+        "right": {
+          "title": "GIÁ VỐN NGUYÊN LIỆU",
+          "badge": "ƯỚC TÍNH BOM",
+          "value": "11.800đ",
+          "bullets": [
+            "Trà + sữa + đường + trân châu",
+            "Đá tinh khiết + ly nhựa in logo",
+            "Chỉ chiếm 18,2% giá bán lẻ"
+          ],
+          "isWinner": true
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 135,
+      "durationFrames": 135,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PHƯƠNG PHÁP BÓC TÁCH",
+      "headline": "TÁCH 6 LỚP LY TRÀ SỮA SIZE L",
+      "statCallout": "ƯỚC TÍNH CHUỖI CUNG ỨNG F&B VN",
+      "narration": "Hôm nay Bò Bóc Giá sẽ tách từng lớp của một ly trà sữa size lớn theo ước tính chuỗi cung ứng F và B Việt Nam.",
+      "keypoints": [
+        "Định lượng chuẩn ly 700ml",
+        "Tham chiếu báo giá sỉ nguyên liệu pha chế VN"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "caption": "Phân rã định lượng tiêu chuẩn ly trà sữa 700ml tại Việt Nam",
+        "credit": "BÒ BÓC GIÁ · F&B UNIT ECONOMICS"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 270,
+      "durationFrames": 180,
+      "visual_module": "ExplodedLayer",
+      "kicker": "BẢN VẼ CẤU THÀNH · BOM",
+      "headline": "6 LỚP NGUYÊN LIỆU BÊN TRONG LY",
+      "statCallout": "SỮA & BỘT KEM CHIẾM 33% COGS",
+      "narration": "Lớp đầu tiên là cốt trà ô long ủ sẵn, tốn khoảng một nghìn tám trăm đồng. Tiếp theo là sữa tươi và bột kem béo, phần đắt nhất trong ly, khoảng ba nghìn chín trăm đồng.",
+      "keypoints": [
+        "Cốt trà Oolong ủ sẵn: ~1.800đ",
+        "Sữa tươi + bột kem béo: ~3.900đ"
+      ],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "productName": "LY TRÀ SỮA SIZE L (700ML)",
+        "productSubtitle": "ƯỚC TÍNH CHUỖI CUNG ỨNG F&B VIỆT NAM",
+        "layers": [
+          {
+            "name": "Ly PP + Màng ép + Ống hút",
+            "material": "Bao bì in logo số lượng lớn",
+            "spec": "700ml · túi chữ T",
+            "costLabel": "2.300đ",
+            "color": "#64748B"
+          },
+          {
+            "name": "Đá viên tinh khiết + RO",
+            "material": "Nước lọc RO · 180g đá",
+            "spec": "Chi phí máy đá tại quán",
+            "costLabel": "700đ",
+            "color": "#38BDF8"
+          },
+          {
+            "name": "Sữa tươi & Bột kem béo",
+            "material": "Sữa thanh trùng + creamer",
+            "spec": "120ml · lớp đắt nhất",
+            "costLabel": "3.900đ",
+            "color": "#06B6D4"
+          },
+          {
+            "name": "Cốt trà Oolong ủ sẵn",
+            "material": "Trà lá sỉ 280k/kg",
+            "spec": "6g trà khô / 200ml cốt",
+            "costLabel": "1.800đ",
+            "color": "#22D3EE"
+          },
+          {
+            "name": "Syrup & Đường mía",
+            "material": "Đường nước pha chế",
+            "spec": "30ml tiêu chuẩn 70% đường",
+            "costLabel": "900đ",
+            "color": "#818CF8"
+          },
+          {
+            "name": "Trân châu đường đen",
+            "material": "Hạt bột năng + đường nâu",
+            "spec": "60g topping nấu chín",
+            "costLabel": "2.200đ",
+            "color": "#F59E0B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 450,
+      "durationFrames": 150,
+      "visual_module": "BarChart",
+      "kicker": "SO SÁNH TỪNG THÀNH PHẦN",
+      "headline": "THỨ TỰ ĐẮT RẺ CỦA 6 LỚP COGS",
+      "statCallout": "VỎ LY CÒN ĐẮT HƠN CỐT TRÀ",
+      "narration": "Thêm syrup đường chín trăm đồng, và một muỗng trân châu đường đen hai nghìn hai trăm đồng.",
+      "keypoints": [
+        "Syrup đường: ~900đ · Trân châu: ~2.200đ",
+        "Vỏ ly in logo (2.300đ) đắt hơn cả cốt trà (1.800đ)"
+      ],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "CHI PHÍ TỪNG HẠNG MỤC NGUYÊN LIỆU (VNĐ)",
+        "subtitle": "ƯỚC TÍNH CHUỖI CUNG ỨNG F&B VN",
+        "unit": "đ",
+        "bars": [
+          { "label": "Sữa/Kem", "value": 3900, "displayValue": "3.900đ", "highlight": true },
+          { "label": "Ly/Bao bì", "value": 2300, "displayValue": "2.300đ" },
+          { "label": "Trân châu", "value": 2200, "displayValue": "2.200đ" },
+          { "label": "Cốt trà", "value": 1800, "displayValue": "1.800đ" },
+          { "label": "Syrup", "value": 900, "displayValue": "900đ" },
+          { "label": "Đá/Nước", "value": 700, "displayValue": "700đ" }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 600,
+      "durationFrames": 150,
+      "visual_module": "CostBreakdown",
+      "kicker": "TỔNG GIÁ VỐN TRỰC TIẾP",
+      "headline": "CHỈ 11.800Đ — CHƯA ĐẦY 19% GIÁ BÁN",
+      "statCallout": "COGS TRỰC TIẾP: 18,2%",
+      "narration": "Cộng thêm đá viên bảy trăm đồng và vỏ ly in logo hai nghìn ba trăm đồng. Tổng giá vốn nguyên liệu chỉ khoảng mười một nghìn tám trăm đồng, tức chưa đầy mười chín phần trăm giá bán.",
+      "keypoints": [
+        "Tổng COGS nguyên liệu + bao bì: 11.800đ",
+        "Phần còn lại trước vận hành: 53.200đ (81,8%)"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "title": "GIÁ VỐN NGUYÊN LIỆU VS PHẦN CHÊNH LỆCH",
+        "subtitle": "LY TRÀ SỮA 65.000Đ · ĐƠN VỊ: VNĐ",
+        "currency": "VND",
+        "retailPrice": 65000,
+        "slices": [
+          { "label": "Sữa, Trà & Syrup", "amount": 6600, "color": "#06B6D4" },
+          { "label": "Topping Trân châu", "amount": 2200, "color": "#38BDF8" },
+          { "label": "Ly nhựa, Bao bì & Đá", "amount": 3000, "color": "#818CF8" },
+          { "label": "Phần còn lại (Vận hành + Lãi)", "amount": 53200, "color": "#F59E0B", "isMarkup": true }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 750,
+      "durationFrames": 135,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CÚ LẬT NGƯỢC KINH TẾ HỌC",
+      "headline": "53.200Đ CÒN LẠI ĐI ĐÂU HẾT?",
+      "statCallout": "KHÔNG PHẢI LÃI RÒNG 50K!",
+      "narration": "Khoan đã, vậy năm mươi ba nghìn còn lại có phải là tiền lời của chủ quán không? Hoàn toàn không.",
+      "keypoints": [
+        "Ngành F&B chuỗi có định phí rất lớn",
+        "Lãi gộp cao nhưng lãi ròng mỏng hơn nhiều"
+      ],
+      "cow_mood": "skeptical",
+      "visualProps": {
+        "masthead": "BÁO CÁO NGÀNH F&B VIỆT NAM · BENCHMARK",
+        "date": "2024 – 2025",
+        "docType": "UNIT ECONOMICS",
+        "headline": "Cơ cấu chi phí chuẩn của một chuỗi đồ uống tại đô thị lớn",
+        "excerptBefore": "Theo khảo sát vận hành F&B Việt Nam, giá vốn nguyên liệu chỉ chiếm ",
+        "highlightedText": "20% đến 28% doanh thu, trong khi mặt bằng, nhân sự và hoa hồng sàn giao đồ ăn chiếm tới 55% đến 62%.",
+        "excerptAfter": " Đây là lý do nhiều quán đông khách vẫn đóng cửa nếu mất kiểm soát định phí."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 885,
+      "durationFrames": 165,
+      "visual_module": "BarChart",
+      "kicker": "3 KHOẢN CHI PHÍ ẨN KHỔNG LỒ",
+      "headline": "MẶT BẰNG & APP ĂN HƠN NỬA LY",
+      "statCallout": "37.100Đ CHO MẶT BẰNG + NHÂN SỰ + APP",
+      "narration": "Mặt bằng đẹp ngốn khoảng mười ba nghìn đồng, nhân sự gần mười nghìn đồng, còn phí sàn giao đồ ăn và khuyến mãi cắt thêm hơn mười bốn nghìn đồng nữa.",
+      "keypoints": [
+        "Phí app giao đồ ăn & voucher (~22%): 14.300đ",
+        "Mặt bằng vị trí đẹp (~20%): 13.000đ",
+        "Nhân sự barista & quản lý (~15%): 9.800đ"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "title": "CHI PHÍ VẬN HÀNH TRÊN MỖI LY 65.000Đ",
+        "subtitle": "ƯỚC TÍNH CHUỖI ĐỒ UỐNG TRUNG TÂM",
+        "unit": "đ",
+        "bars": [
+          { "label": "App & MKT", "value": 14300, "displayValue": "14.300đ", "isDanger": true },
+          { "label": "Mặt bằng", "value": 13000, "displayValue": "13.000đ", "isDanger": true },
+          { "label": "Nguyên liệu", "value": 11800, "displayValue": "11.800đ", "highlight": true },
+          { "label": "Nhân sự", "value": 9800, "displayValue": "9.800đ" },
+          { "label": "Điện/Thuế", "value": 6300, "displayValue": "6.300đ" }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1050,
+      "durationFrames": 165,
+      "visual_module": "CostBreakdown",
+      "kicker": "BẢNG CÂN ĐỐI CUỐI CÙNG",
+      "headline": "LÃI RÒNG THỰC TẾ: ~9.800Đ / LY",
+      "statCallout": "BIÊN LÃI RÒNG: ~15,1%",
+      "narration": "Trừ luôn tiền điện điều hòa và thuế, chủ quán thực tế chỉ bỏ túi khoảng chín nghìn tám trăm đồng lãi ròng mỗi ly.",
+      "keypoints": [
+        "Tổng chi phí toàn phần: ~55.200đ (84,9%)",
+        "Lãi ròng thực tế trước thuế TNDN: ~9.800đ (15,1%)"
+      ],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "TOÀN BỘ CẤU TRÚC 65.000Đ / LY TRÀ SỮA",
+        "subtitle": "TỪ NGUYÊN LIỆU ĐẾN LÃI RÒNG THỰC TẾ",
+        "currency": "VND",
+        "retailPrice": 65000,
+        "slices": [
+          { "label": "Nguyên liệu & Bao bì (18,2%)", "amount": 11800, "color": "#06B6D4" },
+          { "label": "Mặt bằng & Nhân sự (35%)", "amount": 22800, "color": "#38BDF8" },
+          { "label": "App giao hàng & MKT (22%)", "amount": 14300, "color": "#EF4444" },
+          { "label": "Điện, POS, Hao hụt & Thuế (9,7%)", "amount": 6300, "color": "#64748B" },
+          { "label": "Lãi ròng chủ quán (15,1%)", "amount": 9800, "color": "#10B981", "isMarkup": true }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1215,
+      "durationFrames": 150,
+      "visual_module": "LineChart",
+      "kicker": "BÀI TOÁN ĐIỂM HÒA VỐN",
+      "headline": "PHẢI BÁN 180 LY/NGÀY MỚI CÓ LÃI",
+      "statCallout": "ĐỊNH PHÍ CAO -> ÁP LỰC SỐ LƯỢNG",
+      "narration": "Với định phí mặt bằng và nhân sự nặng như vậy, quán phải bán đều hàng trăm ly mỗi ngày mới chạm điểm hòa vốn.",
+      "keypoints": [
+        "Dưới 180 ly/ngày: lỗ định phí mặt bằng",
+        "Trên 250 ly/ngày: biên lãi ròng tăng vọt"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "title": "LỢI NHUẬN THÁNG THEO SẢN LƯỢNG LY / NGÀY",
+        "subtitle": "MÔ PHỎNG QUÁN TRÀ SỮA TRUNG TÂM (TRIỆU ĐỒNG)",
+        "unit": "tr",
+        "trendNegative": false,
+        "points": [
+          { "label": "100 ly", "value": -28, "callout": "LỖ ĐỊNH PHÍ", "isDanger": true },
+          { "label": "150 ly", "value": -8 },
+          { "label": "180 ly", "value": 4, "callout": "HÒA VỐN" },
+          { "label": "250 ly", "value": 42 },
+          { "label": "350 ly", "value": 98, "callout": "+98TR/THÁNG" }
+        ]
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1365,
+      "durationFrames": 150,
+      "visual_module": "SplitCompare",
+      "kicker": "SO SÁNH MÔ HÌNH",
+      "headline": "MUA TẠI QUÁN VS ĐẶT QUA APP",
+      "statCallout": "PHÍ SÀN 20-25% QUYẾT ĐỊNH BIÊN LÃI",
+      "narration": "Đó cũng là lý do cùng một ly trà sữa, đặt qua ứng dụng giao hàng thường phải cộng thêm phí hoặc cắt giảm khuyến mãi.",
+      "keypoints": [
+        "Bán trực tiếp tại quầy: giữ trọn biên lãi ~25–30%",
+        "Bán qua app giao hàng: chia 20–25% cho nền tảng"
+      ],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "title": "LÃI RÒNG 1 LY 65K: TẠI QUẦY VS APP GIAO HÀNG",
+        "left": {
+          "title": "ĐẶT QUA APP",
+          "badge": "CHIẾT KHẤU 22%",
+          "value": "~9.800đ",
+          "bullets": [
+            "Trừ ~14.300đ phí sàn & voucher",
+            "Tăng thêm chi phí đóng gói mang đi",
+            "Đổi lại có lượng đơn lớn"
+          ]
+        },
+        "right": {
+          "title": "MUA TẠI QUẦY",
+          "badge": "KHÔNG PHÍ SÀN",
+          "value": "~19.500đ",
+          "bullets": [
+            "Giữ lại toàn bộ hoa hồng nền tảng",
+            "Dễ bán kèm upsell topping & bánh",
+            "Biên lợi nhuận cao gần gấp đôi"
+          ],
+          "isWinner": true
+        }
+      }
+    },
+    {
+      "id": "b11",
+      "startFrame": 1515,
+      "durationFrames": 135,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "65K LÀ HỢP LÝ HAY QUÁ ĐẮT?",
+      "statCallout": "BÌNH LUẬN BÊN DƯỚI & FOLLOW BÒ BÓC GIÁ",
+      "narration": "Bạn thấy mức giá sáu mươi lăm nghìn này là hợp lý hay quá đắt? Bình luận bên dưới nhé.",
+      "keypoints": [
+        "Nguyên liệu: 11.800đ (18,2%)",
+        "Vận hành & Sàn: 43.400đ · Lãi ròng: ~9.800đ"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "caption": "Bạn muốn Bò Bóc Giá mổ xẻ sản phẩm nào tiếp theo?",
+        "credit": "@BOBOCGIA · VT-S01"
+      }
+    }
+  ]
+}

@@ -10,7 +10,7 @@ import {
   Search,
   Sparkles,
 } from "lucide-react";
-import { CHANNEL_META, ChannelId, Episode, EpisodeStatus, JobType } from "@/lib/types";
+import { ALL_CHANNEL_IDS, CHANNEL_META, ChannelId, Episode, EpisodeStatus, JobType } from "@/lib/types";
 
 const STATUS_STYLE: Record<EpisodeStatus, string> = {
   idea: "bg-slate-700/50 text-slate-300 border-slate-600/40",
@@ -72,7 +72,7 @@ export const BacklogTable: React.FC<Props> = ({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          {(["all", "bhtl", "mindbull", "loccao"] as const).map((c) => (
+          {(["all", ...ALL_CHANNEL_IDS] as const).map((c) => (
             <button
               key={c}
               onClick={() => setChannel(c)}
@@ -82,7 +82,7 @@ export const BacklogTable: React.FC<Props> = ({
                   : "border border-white/10 bg-white/5 text-slate-300 hover:bg-white/10"
               }`}
             >
-              {c === "all" ? "Tất cả (252)" : CHANNEL_META[c].short}
+              {c === "all" ? `Tất cả (${episodes.length})` : CHANNEL_META[c].short}
             </button>
           ))}
         </div>

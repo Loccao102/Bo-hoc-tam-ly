@@ -1,0 +1,239 @@
+{
+  "version": "2.0",
+  "channels": [
+    {
+      "id": "bhtl",
+      "name": "Bò Học Tâm Lý",
+      "handle": "@BoHocTamLy",
+      "group": "core",
+      "lang": "vi",
+      "default_mode": "DUAL",
+      "tts_engine": "VieNeu-TTS",
+      "mascot": "BullHost",
+      "dot_color": "bg-emerald-500",
+      "palette": {
+        "bg": "#F6F0E4",
+        "ink": "#1E1D1B",
+        "accent": "#0F766E",
+        "secondary": "#D97706"
+      },
+      "yt_category_id": "27",
+      "tags": [
+        "Bò Học Tâm Lý",
+        "tâm lý học",
+        "tâm lý xã hội",
+        "Gen Z",
+        "tâm lý tình yêu"
+      ],
+      "hashtag_short": "#BoHocTamLy #TamLyHoc #tamly #shortvideo #Shorts",
+      "hashtag_long": "#BoHocTamLy #TamLyHoc #TamLyXaHoi #PodcastTamLy",
+      "drive_parent_id": {
+        "longform": "1om9KqEZx3oDT8n5fHDmf20kJm59ehjVS",
+        "short": "1S0yNmBK1Q_-yUnkIBkuHRZF2iACYnxJH"
+      },
+      "schedule_file": "content/schedule_bhtl_14d.json"
+    },
+    {
+      "id": "loccao",
+      "name": "Loc Cao",
+      "handle": "@LocCaoAI",
+      "group": "core",
+      "lang": "vi",
+      "default_mode": "SHORT",
+      "tts_engine": "VieNeu-TTS",
+      "mascot": null,
+      "dot_color": "bg-sky-500",
+      "palette": {
+        "bg": "#0B1120",
+        "ink": "#F8FAFC",
+        "accent": "#38BDF8",
+        "secondary": "#818CF8"
+      },
+      "yt_category_id": "28",
+      "tags": [
+        "Loc Cao",
+        "AI thực chiến",
+        "tự động hóa",
+        "công việc 2027",
+        "prompt AI"
+      ],
+      "hashtag_short": "#LocCao #ThucChienAI #CongViec2027 #AIThucChien #Shorts",
+      "hashtag_long": "#LocCao #ThucChienAI #CongViec2027 #AIThucChien",
+      "drive_parent_id": "1d2h0jIOgeWp31k2j87dhx4M6QRz0gBbj",
+      "schedule_file": "content/schedule_loccao.json"
+    },
+    {
+      "id": "mindbull",
+      "name": "MindBull",
+      "handle": "@MindBullEN",
+      "group": "core",
+      "lang": "en",
+      "default_mode": "DUAL",
+      "tts_engine": "Kokoro-82M",
+      "mascot": "BullHost",
+      "dot_color": "bg-violet-500",
+      "palette": {
+        "bg": "#F6F0E4",
+        "ink": "#1E1D1B",
+        "accent": "#6D28D9",
+        "secondary": "#F59E0B"
+      },
+      "yt_category_id": "27",
+      "tags": [
+        "MindBull",
+        "psychology",
+        "cognitive bias",
+        "brain science",
+        "human behavior"
+      ],
+      "hashtag_short": "#Psychology #HumanBehavior #BrainScience #Mindbull #Shorts",
+      "hashtag_long": "#Psychology #HumanBehavior #BrainScience #Mindbull",
+      "drive_parent_id": "1IJbXLEyz9j42UQGcoDQka00Ovf0ePQMX",
+      "schedule_file": "content/schedule_mindbull.json"
+    },
+    {
+      "id": "global-biz",
+      "name": "Ledger & Lore",
+      "handle": "@LedgerAndLore",
+      "group": "expansion",
+      "lang": "en",
+      "default_mode": "DUAL",
+      "tts_engine": "Kokoro-82M",
+      "mascot": null,
+      "dot_color": "bg-amber-400",
+      "palette": {
+        "bg": "#0D1117",
+        "accent": "#F59E0B",
+        "danger": "#EF4444"
+      },
+      "yt_category_id": "27",
+      "tags": [
+        "Ledger and Lore",
+        "business history",
+        "corporate breakdown",
+        "finance documentary",
+        "economics",
+        "market crash"
+      ],
+      "hashtag_short": "#LedgerAndLore #BusinessHistory #Finance #Economics #Shorts",
+      "hashtag_long": "#LedgerAndLore #BusinessHistory #FinanceDocumentary #CorporateStrategy #Economics",
+      "drive_parent_id": null,
+      "schedule_file": "content/schedule_global-biz.json"
+    },
+    {
+      "id": "global-geo",
+      "name": "Atlas & Ash",
+      "handle": "@AtlasAndAsh",
+      "group": "expansion",
+      "lang": "en",
+      "default_mode": "DUAL",
+      "tts_engine": "Kokoro-82M",
+      "mascot": null,
+      "dot_color": "bg-red-600",
+      "palette": {
+        "bg": "#1C1917",
+        "surface": "#E7E5E4",
+        "accent": "#DC2626"
+      },
+      "yt_category_id": "27",
+      "tags": [
+        "Atlas and Ash",
+        "geopolitics",
+        "world history",
+        "borders explained",
+        "military strategy",
+        "cartography"
+      ],
+      "hashtag_short": "#AtlasAndAsh #Geopolitics #History #Maps #Shorts",
+      "hashtag_long": "#AtlasAndAsh #Geopolitics #WorldHistory #MapsExplained #Strategy",
+      "drive_parent_id": null,
+      "schedule_file": "content/schedule_global-geo.json"
+    },
+    {
+      "id": "vn-sport",
+      "name": "Sa Bàn 90'",
+      "handle": "@SaBan90",
+      "group": "expansion",
+      "lang": "vi",
+      "default_mode": "SHORT",
+      "tts_engine": "VieNeu-TTS 1.05x",
+      "mascot": null,
+      "dot_color": "bg-lime-500",
+      "palette": {
+        "bg": "#064E3B",
+        "accent": "#84CC16"
+      },
+      "yt_category_id": "17",
+      "tags": [
+        "Sa Bàn 90",
+        "chiến thuật bóng đá",
+        "phân tích trận đấu",
+        "bóng đá",
+        "xG",
+        "tactical analysis"
+      ],
+      "hashtag_short": "#SaBan90 #ChienThuatBongDa #BongDa #PhanTichChienThuat #Shorts",
+      "hashtag_long": "#SaBan90 #ChienThuatBongDa #BongDa #PhanTichTranDau",
+      "drive_parent_id": null,
+      "schedule_file": "content/schedule_vn-sport.json"
+    },
+    {
+      "id": "vn-history",
+      "name": "Bò Học Lịch Sử",
+      "handle": "@BoHocLichSu",
+      "group": "expansion",
+      "lang": "vi",
+      "default_mode": "DUAL",
+      "tts_engine": "VieNeu-TTS",
+      "mascot": "BullHost",
+      "dot_color": "bg-red-800",
+      "palette": {
+        "bg": "#18181B",
+        "text": "#FEF3C7",
+        "accent": "#991B1B",
+        "gold": "#D97706"
+      },
+      "yt_category_id": "27",
+      "tags": [
+        "Bò Học Lịch Sử",
+        "lịch sử Việt Nam",
+        "sử Việt",
+        "chiến dịch lịch sử",
+        "lịch sử thế giới"
+      ],
+      "hashtag_short": "#BoHocLichSu #LichSuVietNam #SuViet #LichSu #Shorts",
+      "hashtag_long": "#BoHocLichSu #LichSuVietNam #SuViet #TaiLieuLichSu #LichSu",
+      "drive_parent_id": null,
+      "schedule_file": "content/schedule_vn-history.json"
+    },
+    {
+      "id": "vn-teardown",
+      "name": "Bò Bóc Giá",
+      "handle": "@BoBocGia",
+      "group": "expansion",
+      "lang": "vi",
+      "default_mode": "SHORT",
+      "tts_engine": "VieNeu-TTS",
+      "mascot": "BullHost",
+      "dot_color": "bg-cyan-500",
+      "palette": {
+        "bg": "#F8FAFC",
+        "ink": "#0F172A",
+        "accent": "#06B6D4"
+      },
+      "yt_category_id": "28",
+      "tags": [
+        "Bò Bóc Giá",
+        "bóc giá sản phẩm",
+        "giá vốn",
+        "teardown",
+        "chuỗi cung ứng",
+        "kinh tế tiêu dùng"
+      ],
+      "hashtag_short": "#BoBocGia #BocGia #GiaVon #Teardown #KinhTe #Shorts",
+      "hashtag_long": "#BoBocGia #BocGia #GiaVon #ChuoiCungUng #Teardown",
+      "drive_parent_id": null,
+      "schedule_file": "content/schedule_vn-teardown.json"
+    }
+  ]
+}

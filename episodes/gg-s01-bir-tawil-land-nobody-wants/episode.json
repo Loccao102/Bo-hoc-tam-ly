@@ -1,0 +1,450 @@
+{
+  "id": "GG-S01",
+  "episodeId": "GG-S01",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Bir Tawil: The Land No Country Claims",
+  "subtitle": "The 1899 vs 1902 Colonial Border Trap",
+  "fps": 30,
+  "totalFrames": 1620,
+  "audioFile": "audio/gg-s01-bir-tawil-land-nobody-wants.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 150,
+      "visual_module": "TacticalMap",
+      "kicker": "TERRA NULLIUS · 21°52′N 33°44′E",
+      "headline": "2,060 KM² NOBODY WILL CLAIM",
+      "statCallout": "0 SOVEREIGN CLAIMS ON EARTH",
+      "narration": "There are two thousand sixty square kilometers of desert between Egypt and Sudan — and neither country will touch it.",
+      "keypoints": [
+        "Located directly between Egypt and Sudan",
+        "Only habitable terra nullius outside Antarctica"
+      ],
+      "visualProps": {
+        "regionTitle": "EGYPT–SUDAN BORDER ANOMALY",
+        "subtitle": "NORTHEAST AFRICA INTEL MAP",
+        "zoomTarget": {
+          "x": 240,
+          "y": 325,
+          "scale": 1.65
+        },
+        "pins": [
+          {
+            "label": "Cairo (Egypt)",
+            "x": 228,
+            "y": 286,
+            "year": "NORTH"
+          },
+          {
+            "label": "Bir Tawil",
+            "x": 244,
+            "y": 334,
+            "year": "2,060 KM² · UNCLAIMED",
+            "isDanger": true
+          },
+          {
+            "label": "Hala'ib Triangle",
+            "x": 282,
+            "y": 322,
+            "year": "20,580 KM² · DISPUTED",
+            "isDanger": true
+          },
+          {
+            "label": "Khartoum (Sudan)",
+            "x": 246,
+            "y": 388,
+            "year": "SOUTH"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              185,
+              326
+            ],
+            "via": [
+              244,
+              326
+            ],
+            "to": [
+              298,
+              326
+            ],
+            "label": "22nd Parallel",
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 150,
+      "durationFrames": 150,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "GEOGRAPHIC PROFILE",
+      "headline": "BIGGER THAN TOKYO. ZERO CITIZENS.",
+      "statCallout": "2,060 KM² · 0 PERMANENT RESIDENTS",
+      "narration": "It is called Bir Tawil: larger than Tokyo, with zero permanent residents, and zero sovereign governments claiming it.",
+      "keypoints": [
+        "Name means 'tall water well' in Arabic",
+        "Landlocked Nubian Desert trapezoid with no surface water"
+      ],
+      "visualProps": {
+        "caption": "Bir Tawil — 2,060 km² of unclaimed Nubian Desert along the 22nd parallel.",
+        "credit": "ATLAS & ASH FIELD DOSSIER"
+      },
+      "asset_path": "art/gg-s01/nubian_desert.jpg",
+      "source_credit": "Source: Wikimedia Commons / Vyacheslav Argenberg (CC BY 4.0)"
+    },
+    {
+      "id": "b03",
+      "startFrame": 300,
+      "durationFrames": 120,
+      "visual_module": "NewspaperZoom",
+      "kicker": "PRIMARY TREATY · 1899",
+      "headline": "THE RULER LINE OF 1899",
+      "statCallout": "JANUARY 19, 1899 · 22ND PARALLEL",
+      "narration": "The reason begins on January nineteenth, 1899.",
+      "keypoints": [
+        "Anglo-Egyptian Condominium Agreement signed in Cairo",
+        "Set the political frontier straight along 22° North"
+      ],
+      "visualProps": {
+        "masthead": "ANGLO-EGYPTIAN CONDOMINIUM AGREEMENT",
+        "date": "JANUARY 19, 1899",
+        "docType": "COLONIAL TREATY · ART. I",
+        "headline": "Political Boundary Established Along the 22nd Parallel North",
+        "excerptBefore": "The territories of the Sudan shall comprise all lands south of ",
+        "highlightedText": "the 22nd parallel of latitude, placing Hala'ib in Egypt and Bir Tawil in Sudan.",
+        "excerptAfter": " Signed by Lord Cromer and Boutros Ghali Pasha."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 420,
+      "durationFrames": 150,
+      "visual_module": "TacticalMap",
+      "kicker": "CARTOGRAPHIC LAYER 1 · 1899",
+      "headline": "MAP ONE: STRAIGHT LINE AT 22°N",
+      "statCallout": "HALA'IB → EGYPT · BIR TAWIL → SUDAN",
+      "narration": "Britain drew a straight political border between Egypt and Sudan along the twenty-second parallel.",
+      "keypoints": [
+        "1899 straight line ignored tribal grazing territories",
+        "Hala'ib lay north (Egypt); Bir Tawil lay south (Sudan)"
+      ],
+      "visualProps": {
+        "regionTitle": "THE 1899 POLITICAL BORDER (22°N)",
+        "subtitle": "MAP ZOOM · STRAIGHT-LINE TREATY",
+        "zoomTarget": {
+          "x": 260,
+          "y": 326,
+          "scale": 1.85
+        },
+        "pins": [
+          {
+            "label": "Hala'ib → Egypt",
+            "x": 284,
+            "y": 312,
+            "year": "1899 ALLOCATION"
+          },
+          {
+            "label": "Bir Tawil → Sudan",
+            "x": 240,
+            "y": 338,
+            "year": "1899 ALLOCATION",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              180,
+              326
+            ],
+            "via": [
+              244,
+              326
+            ],
+            "to": [
+              310,
+              326
+            ],
+            "label": "1899 Border (22°N)",
+            "color": "#D97706",
+            "dashed": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 570,
+      "durationFrames": 135,
+      "visual_module": "NewspaperZoom",
+      "kicker": "COLONIAL REVISION · 1902",
+      "headline": "THE 1902 ADMINISTRATIVE REDRAW",
+      "statCallout": "NOVEMBER 4, 1902 · TRIBAL LINES",
+      "narration": "Then in 1902, British officials drew a second administrative line to match local nomadic tribes.",
+      "keypoints": [
+        "Ababda tribe (Aswan) grazed Bir Tawil → shifted to Egypt",
+        "Beja tribes (Khartoum) lived in Hala'ib → shifted to Sudan"
+      ],
+      "visualProps": {
+        "masthead": "BRITISH COLONIAL ADMINISTRATION",
+        "date": "NOVEMBER 4, 1902",
+        "docType": "ADMINISTRATIVE DECREE",
+        "headline": "Frontier Adjusted to Reflect Nomadic Tribal Allegiances",
+        "excerptBefore": "For practical governance of desert tribes, ",
+        "highlightedText": "Bir Tawil is transferred to Egyptian administration while the Hala'ib Triangle passes to Sudan.",
+        "excerptAfter": " The 1899 treaty was never formally repealed."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 705,
+      "durationFrames": 150,
+      "visual_module": "TacticalMap",
+      "kicker": "CARTOGRAPHIC LAYER 2 · 1902",
+      "headline": "MAP TWO: THE GREAT TERRITORY SWAP",
+      "statCallout": "TWO CONTRADICTING COLONIAL MAPS",
+      "narration": "That redraw flipped two territories: giving tiny Bir Tawil to Egypt, and the coastal Hala'ib Triangle to Sudan.",
+      "keypoints": [
+        "1899 treaty and 1902 decree now directly contradicted each other",
+        "Two adjacent shapes were swapped across the 22nd parallel"
+      ],
+      "visualProps": {
+        "regionTitle": "THE 1902 ADMINISTRATIVE REDRAW",
+        "subtitle": "MAP ZOOM · OVERLAPPING CLAIMS",
+        "zoomTarget": {
+          "x": 262,
+          "y": 326,
+          "scale": 1.9
+        },
+        "pins": [
+          {
+            "label": "Bir Tawil → Egypt",
+            "x": 238,
+            "y": 338,
+            "year": "1902 REDRAW",
+            "isDanger": true
+          },
+          {
+            "label": "Hala'ib → Sudan",
+            "x": 286,
+            "y": 314,
+            "year": "1902 REDRAW",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              205,
+              326
+            ],
+            "via": [
+              240,
+              355
+            ],
+            "to": [
+              262,
+              326
+            ],
+            "label": "1902 Dip (Bir Tawil)",
+            "color": "#DC2626",
+            "dashed": false
+          },
+          {
+            "from": [
+              262,
+              326
+            ],
+            "via": [
+              284,
+              294
+            ],
+            "to": [
+              306,
+              322
+            ],
+            "label": "1902 Peak (Hala'ib)",
+            "color": "#DC2626",
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 855,
+      "durationFrames": 150,
+      "visual_module": "BarChart",
+      "kicker": "STRATEGIC ASYMMETRY",
+      "headline": "HALA'IB IS 10X BIGGER & COASTAL",
+      "statCallout": "20,580 KM² VS 2,060 KM²",
+      "narration": "Here is the geopolitical catch. Hala'ib is ten times larger, with Red Sea coastline and rich mineral deposits.",
+      "keypoints": [
+        "Hala'ib Triangle: 20,580 km² + Red Sea ports + minerals",
+        "Bir Tawil: 2,060 km² landlocked barren desert"
+      ],
+      "visualProps": {
+        "title": "TERRITORY SIZE COMPARISON (KM²)",
+        "subtitle": "WHY BOTH NATIONS FIGHT FOR HALA'IB",
+        "unit": " km²",
+        "bars": [
+          {
+            "label": "Bir Tawil",
+            "value": 2060,
+            "displayValue": "2,060 km²",
+            "isDanger": true
+          },
+          {
+            "label": "Hala'ib Triangle",
+            "value": 20580,
+            "displayValue": "20,580 km²",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1005,
+      "durationFrames": 165,
+      "visual_module": "SplitCompare",
+      "kicker": "THE DIPLOMATIC CATCH-22",
+      "headline": "CLAIM ONE, LOSE THE OTHER",
+      "statCallout": "EGYPT: 1899 MAP · SUDAN: 1902 MAP",
+      "narration": "Egypt insists on the 1899 map to keep Hala'ib — while Sudan insists on 1902 to claim Hala'ib. If either nation claims Bir Tawil, it legally surrenders Hala'ib.",
+      "keypoints": [
+        "Egypt's 1899 map places Bir Tawil inside Sudan",
+        "Sudan's 1902 map places Bir Tawil inside Egypt"
+      ],
+      "visualProps": {
+        "title": "THE LEGAL BORDER PARADOX",
+        "left": {
+          "title": "EGYPT'S CLAIM",
+          "badge": "1899 BORDER",
+          "value": "HALA'IB",
+          "bullets": [
+            "Enforces straight 22nd parallel",
+            "Controls Hala'ib de facto",
+            "Says Bir Tawil belongs to Sudan"
+          ],
+          "isWinner": true
+        },
+        "right": {
+          "title": "SUDAN'S CLAIM",
+          "badge": "1902 BORDER",
+          "value": "HALA'IB",
+          "bullets": [
+            "Enforces tribal admin border",
+            "Claims Hala'ib at the UN",
+            "Says Bir Tawil belongs to Egypt"
+          ]
+        }
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1170,
+      "durationFrames": 135,
+      "visual_module": "NewspaperZoom",
+      "kicker": "MICRONATION STUNTS · 2014",
+      "headline": "FLAGS WITHOUT SOVEREIGNTY",
+      "statCallout": "0 UN MEMBER STATES RECOGNIZE THEM",
+      "narration": "Tourists have planted flags here, declaring private kingdoms — none recognized by the United Nations.",
+      "keypoints": [
+        "2014: 'Kingdom of North Sudan' planted a flag in Bir Tawil",
+        "Under international law, private citizens cannot claim terra nullius"
+      ],
+      "visualProps": {
+        "masthead": "INTERNATIONAL LAW & DIPLOMACY BRIEF",
+        "date": "JUNE 2014",
+        "docType": "TERRA NULLIUS RULING",
+        "headline": "Self-Proclaimed 'Kingdoms' in Bir Tawil Carry Zero Legal Weight",
+        "excerptBefore": "Despite viral flag-planting expeditions declaring private micronations, ",
+        "highlightedText": "international law grants territorial acquisition strictly to recognized sovereign states.",
+        "excerptAfter": " Bir Tawil remains unadministered legal limbo."
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1305,
+      "durationFrames": 165,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "COLONIAL LEGACY",
+      "headline": "120 YEARS OF INK, STILL TRAPPED",
+      "statCallout": "1899 + 1902 = PERMANENT LIMBO",
+      "narration": "One colonial ink blunder left an entire territory in permanent legal limbo.",
+      "keypoints": [
+        "Two colonial pencils created a paradox neither state can unwind",
+        "Until Hala'ib is resolved, Bir Tawil stays unclaimed"
+      ],
+      "visualProps": {
+        "caption": "Colonial borders drawn in Cairo and London still dictate African sovereignty 120 years later.",
+        "credit": "ATLAS & ASH ARCHIVE"
+      },
+      "asset_path": "art/gg-s01/bir_tawil_border_map.png",
+      "source_credit": "Source: Wikimedia Commons / U.S. Army Map Service (Public domain)"
+    },
+    {
+      "id": "b11",
+      "startFrame": 1470,
+      "durationFrames": 150,
+      "visual_module": "TacticalMap",
+      "kicker": "ATLAS & ASH · GEOPOLITICAL INTEL",
+      "headline": "BORDERS THAT BREAK THE MAP.",
+      "statCallout": "NEXT: THE STRAIT OF HORMUZ",
+      "narration": "Follow Atlas and Ash for borders that break the map.",
+      "keypoints": [
+        "Subscribe to @AtlasAndAsh",
+        "Full treaty sources linked in description"
+      ],
+      "visualProps": {
+        "regionTitle": "ATLAS & ASH · GEOPOLITICAL INTEL",
+        "subtitle": "SUBSCRIBE FOR WEEKLY CARTOGRAPHY",
+        "zoomTarget": {
+          "x": 255,
+          "y": 325,
+          "scale": 1.45
+        },
+        "pins": [
+          {
+            "label": "Bir Tawil",
+            "x": 244,
+            "y": 334,
+            "year": "UNCLAIMED",
+            "isDanger": true
+          },
+          {
+            "label": "Strait of Hormuz",
+            "x": 340,
+            "y": 290,
+            "year": "NEXT EPISODE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              244,
+              334
+            ],
+            "via": [
+              295,
+              305
+            ],
+            "to": [
+              340,
+              290
+            ],
+            "label": "Next: GG-S02",
+            "dashed": true
+          }
+        ]
+      }
+    }
+  ]
+}

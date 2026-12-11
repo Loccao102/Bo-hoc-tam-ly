@@ -4,6 +4,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import {
   AlertCircle,
   Check,
+  ChevronDown,
+  ChevronRight,
   Clapperboard,
   Database,
   ExternalLink,
@@ -27,37 +29,10 @@ import {
 import { PublishModal } from "@/components/PublishModal";
 import { PublishingHub } from "@/components/PublishingHub";
 import type { LocalEpisodeEnriched, LocalJob } from "@/lib/localRunner";
-import type { ChannelId, EpisodeStatus, JobType } from "@/lib/types";
+import { ALL_CHANNELS, type ChannelId, type EpisodeStatus, type JobType } from "@/lib/types";
 
-const CHANNELS: {
-  id: ChannelId;
-  name: string;
-  lang: string;
-  subtitle: string;
-  dotColor: string;
-}[] = [
-  {
-    id: "bhtl",
-    name: "Bò Học Tâm Lý",
-    lang: "Tiếng Việt · 16:9 & 9:16",
-    subtitle: "Giọng Giáo sư VieNeu + Paper Zine 1C",
-    dotColor: "bg-amber-500",
-  },
-  {
-    id: "mindbull",
-    name: "MindBull EN",
-    lang: "English · 16:9 & 9:16",
-    subtitle: "Kokoro-82M British Professor + Calm Piano",
-    dotColor: "bg-teal-600",
-  },
-  {
-    id: "loccao",
-    name: "Loc Cao",
-    lang: "Tiếng Việt · 16:9 & 9:16",
-    subtitle: "Giọng thật Loc Cao · Bao Motion + Prompt Kit",
-    dotColor: "bg-violet-600",
-  },
-];
+const CORE_CHANNELS = ALL_CHANNELS.filter((c) => c.group === "core");
+const EXPANSION_CHANNELS = ALL_CHANNELS.filter((c) => c.group === "expansion");
 
 const STATUS_META: Record<
   EpisodeStatus,
@@ -146,6 +121,8 @@ interface ApiStateResponse {
 export const StudioGui: React.FC = () => {
   const [workspace, setWorkspace] = useState<"production" | "publishing">("production");
   const [channel, setChannel] = useState<ChannelId>("bhtl");
+  const [coreOpen, setCoreOpen] = useState(true);
+  const [expansionOpen, setExpansionOpen] = useState(true);
   const [quickFilter, setQuickFilter] = useState<QuickFilter>("all");
   const [search, setSearch] = useState("");
   const [concurrency, setConcurrency] = useState(8);
@@ -234,14 +211,12 @@ export const StudioGui: React.FC = () => {
   }, [fetchState]);
 
   const channelCounts = useMemo(() => {
-    const out: Record<
+    const out = Object.fromEntries(
+      ALL_CHANNELS.map((c) => [c.id, { total: 0, scripted: 0, rendering: 0, done: 0 }])
+    ) as Record<
       ChannelId,
       { total: number; scripted: number; rendering: number; done: number }
-    > = {
-      bhtl: { total: 0, scripted: 0, rendering: 0, done: 0 },
-      mindbull: { total: 0, scripted: 0, rendering: 0, done: 0 },
-      loccao: { total: 0, scripted: 0, rendering: 0, done: 0 },
-    };
+    >;
     for (const e of episodes) {
       const c = out[e.channel_id];
       if (!c) continue;
@@ -260,8 +235,8 @@ export const StudioGui: React.FC = () => {
     return out;
   }, [episodes]);
 
-  const currentChannelMeta = CHANNELS.find((c) => c.id === channel) || CHANNELS[0];
-  const currentStats = channelCounts[channel];
+  const currentChannelMeta = ALL_CHANNELS.find((c) => c.id === channel) || ALL_CHANNELS[0];
+  const currentStats = channelCounts[channel] || { total: 0, scripted: 0, rendering: 0, done: 0 };
 
   const isEpisodeDoneOrActive = (e: LocalEpisodeEnriched) =>
     e.status === "qa_review" ||
@@ -481,7 +456,7 @@ export const StudioGui: React.FC = () => {
             <div className="text-base font-bold tracking-tight text-zinc-900">
               Media Factory
             </div>
-            <div className="text-xs text-zinc-500">Local Studio · 3 Kênh</div>
+            <div className="text-xs text-zinc-500">Local Studio · {ALL_CHANNELS.length} Kênh</div>
           </div>
         </div>
 
@@ -513,86 +488,158 @@ export const StudioGui: React.FC = () => {
           </div>
         </div>
 
-        {/* 3 CHANNEL NAVIGATION */}
-        <div className="px-4 pb-2">
-          <div className="mb-2 px-2 text-xs font-semibold uppercase tracking-wider text-zinc-500">
-            Kênh sản xuất (Excel)
+        {/* 8 CHANNEL NAVIGATION (2 COLLAPSIBLE SECTIONS) */}
+        <div className="min-h-0 flex-1 overflow-y-auto px-4 pb-2 space-y-3">
+          {/* Core channels */}
+          <div>
+            <button
+              type="button"
+              onClick={() => setCoreOpen((v) => !v)}
+              className="mb-1.5 flex w-full items-center justify-between px-2 py-1 text-xs font-semibold uppercase tracking-wider text-zinc-500 hover:text-zinc-800"
+            >
+              <span>Kênh đang chạy ({CORE_CHANNELS.length})</span>
+              {coreOpen ? (
+                <ChevronDown className="h-3.5 w-3.5" />
+              ) : (
+                <ChevronRight className="h-3.5 w-3.5" />
+              )}
+            </button>
+            {coreOpen && (
+              <nav className="space-y-1">
+                {CORE_CHANNELS.map((ch) => {
+                  const st = channelCounts[ch.id] || { total: 0, scripted: 0, rendering: 0, done: 0 };
+                  const isActive = channel === ch.id;
+                  return (
+                    <button
+                      key={ch.id}
+                      onClick={() => {
+                        setChannel(ch.id);
+                        setSelectedIds(new Set());
+                      }}
+                      className={`w-full rounded-xl px-3 py-2.5 text-left transition ${
+                        isActive
+                          ? "bg-white text-zinc-950 shadow-xs ring-1 ring-[#E2DFD7]"
+                          : "text-zinc-600 hover:bg-white/60 hover:text-zinc-900"
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex min-w-0 items-center gap-2">
+                          <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${ch.dotColor}`} />
+                          <span className="truncate text-sm font-semibold">{ch.name}</span>
+                        </div>
+                        <span className="tabular-nums text-xs font-medium text-zinc-500">
+                          {st.total}
+                        </span>
+                      </div>
+                      <div className="mt-0.5 flex items-center justify-between pl-4.5 text-[11px] text-zinc-500">
+                        <span className="truncate">{ch.lang}</span>
+                        {st.rendering > 0 ? (
+                          <span className="shrink-0 font-semibold text-orange-600">
+                            {st.rendering} chạy
+                          </span>
+                        ) : (
+                          <span className="shrink-0">{st.scripted} .md</span>
+                        )}
+                      </div>
+                    </button>
+                  );
+                })}
+              </nav>
+            )}
           </div>
-          <nav className="space-y-1.5">
-            {CHANNELS.map((ch) => {
-              const st = channelCounts[ch.id];
-              const isActive = channel === ch.id;
-              return (
-                <button
-                  key={ch.id}
-                  onClick={() => {
-                    setChannel(ch.id);
-                    setSelectedIds(new Set());
-                  }}
-                  className={`w-full rounded-xl px-3.5 py-3 text-left transition ${
-                    isActive
-                      ? "bg-white text-zinc-950 shadow-xs ring-1 ring-[#E2DFD7]"
-                      : "text-zinc-600 hover:bg-white/60 hover:text-zinc-900"
-                  }`}
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <div className="flex items-center gap-2.5">
-                      <span className={`h-2.5 w-2.5 rounded-full ${ch.dotColor}`} />
-                      <span className="text-[15px] font-semibold">{ch.name}</span>
-                    </div>
-                    <span className="tabular-nums text-xs font-medium text-zinc-500">
-                      {st.total}
-                    </span>
-                  </div>
-                  <div className="mt-1 flex items-center justify-between pl-5 text-xs text-zinc-500">
-                    <span>{ch.lang}</span>
-                    {st.rendering > 0 ? (
-                      <span className="font-semibold text-orange-600">
-                        {st.rendering} đang chạy
-                      </span>
-                    ) : (
-                      <span>{st.scripted} có .md</span>
-                    )}
-                  </div>
-                </button>
-              );
-            })}
-          </nav>
-        </div>
 
-        {/* QUICK FILTERS (ONLY IN PRODUCTION WORKSPACE) */}
-        {workspace === "production" && (
-        <div className="mt-4 px-4">
-          <div className="mb-2 px-2 text-xs font-semibold uppercase tracking-wider text-zinc-500">
-            Lọc nhanh sản xuất
+          {/* Expansion channels */}
+          <div>
+            <button
+              type="button"
+              onClick={() => setExpansionOpen((v) => !v)}
+              className="mb-1.5 flex w-full items-center justify-between px-2 py-1 text-xs font-semibold uppercase tracking-wider text-zinc-500 hover:text-zinc-800"
+            >
+              <span>Kênh mở rộng ({EXPANSION_CHANNELS.length})</span>
+              {expansionOpen ? (
+                <ChevronDown className="h-3.5 w-3.5" />
+              ) : (
+                <ChevronRight className="h-3.5 w-3.5" />
+              )}
+            </button>
+            {expansionOpen && (
+              <nav className="space-y-1">
+                {EXPANSION_CHANNELS.map((ch) => {
+                  const st = channelCounts[ch.id] || { total: 0, scripted: 0, rendering: 0, done: 0 };
+                  const isActive = channel === ch.id;
+                  return (
+                    <button
+                      key={ch.id}
+                      onClick={() => {
+                        setChannel(ch.id);
+                        setSelectedIds(new Set());
+                      }}
+                      className={`w-full rounded-xl px-3 py-2.5 text-left transition ${
+                        isActive
+                          ? "bg-white text-zinc-950 shadow-xs ring-1 ring-[#E2DFD7]"
+                          : "text-zinc-600 hover:bg-white/60 hover:text-zinc-900"
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex min-w-0 items-center gap-2">
+                          <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${ch.dotColor}`} />
+                          <span className="truncate text-sm font-semibold">{ch.name}</span>
+                        </div>
+                        <span className="tabular-nums text-xs font-medium text-zinc-500">
+                          {st.total}
+                        </span>
+                      </div>
+                      <div className="mt-0.5 flex items-center justify-between pl-4.5 text-[11px] text-zinc-500">
+                        <span className="truncate">{ch.lang}</span>
+                        {st.rendering > 0 ? (
+                          <span className="shrink-0 font-semibold text-orange-600">
+                            {st.rendering} chạy
+                          </span>
+                        ) : (
+                          <span className="shrink-0">{st.scripted} .md</span>
+                        )}
+                      </div>
+                    </button>
+                  );
+                })}
+              </nav>
+            )}
           </div>
-          <div className="space-y-1">
-            {(
-              [
-                { id: "all", label: "Tất cả các tập" },
-                { id: "ready", label: "Sẵn sàng render (có .md)" },
-                { id: "longform", label: "Video dài 16:9" },
-                { id: "short", label: "Video ngắn 9:16" },
-                { id: "rendering", label: "Đang sản xuất" },
-                { id: "qa_review", label: "Chờ duyệt QA" },
-                { id: "approved", label: "Đã chốt / Đã đăng" },
-              ] as { id: QuickFilter; label: string }[]
-            ).map((f) => (
-              <button
-                key={f.id}
-                onClick={() => setQuickFilter(f.id)}
-                className={`flex w-full items-center justify-between rounded-lg px-3.5 py-2 text-sm font-medium transition ${
-                  quickFilter === f.id
-                    ? "bg-zinc-900 text-white"
-                    : "text-zinc-600 hover:bg-white/60 hover:text-zinc-900"
-                }`}
-              >
-                <span>{f.label}</span>
-              </button>
-            ))}
-          </div>
+
+          {/* QUICK FILTERS (ONLY IN PRODUCTION WORKSPACE) */}
+          {workspace === "production" && (
+            <div className="pt-2">
+              <div className="mb-1.5 px-2 text-xs font-semibold uppercase tracking-wider text-zinc-500">
+                Lọc nhanh sản xuất
+              </div>
+              <div className="space-y-0.5">
+                {(
+                  [
+                    { id: "all", label: "Tất cả các tập" },
+                    { id: "ready", label: "Sẵn sàng render (có .md)" },
+                    { id: "longform", label: "Video dài 16:9" },
+                    { id: "short", label: "Video ngắn 9:16" },
+                    { id: "rendering", label: "Đang sản xuất" },
+                    { id: "qa_review", label: "Chờ duyệt QA" },
+                    { id: "approved", label: "Đã chốt / Đã đăng" },
+                  ] as { id: QuickFilter; label: string }[]
+                ).map((f) => (
+                  <button
+                    key={f.id}
+                    onClick={() => setQuickFilter(f.id)}
+                    className={`flex w-full items-center justify-between rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+                      quickFilter === f.id
+                        ? "bg-zinc-900 text-white"
+                        : "text-zinc-600 hover:bg-white/60 hover:text-zinc-900"
+                    }`}
+                  >
+                    <span>{f.label}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
-        )}
 
         {/* BOTTOM: SUPABASE + CPU SETTINGS */}
         <div className="mt-auto space-y-3 border-t border-[#E6E3DC] p-4">
@@ -630,7 +677,7 @@ export const StudioGui: React.FC = () => {
               <Send className="h-4 w-4 text-rose-600" />
               <div>
                 <div className="text-sm font-semibold text-zinc-900">Kết nối YT / FB / TikTok</div>
-                <div className="text-xs text-zinc-500">OAuth &amp; Page Token 3 kênh</div>
+                <div className="text-xs text-zinc-500">OAuth &amp; Page Token {ALL_CHANNELS.length} kênh</div>
               </div>
             </div>
             <Settings className="h-4 w-4 text-zinc-400" />

@@ -2,7 +2,7 @@ import { ChildProcess, spawn } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { createClient, SupabaseClient } from "@supabase/supabase-js";
-import type { ChannelId, Episode, EpisodeStatus, JobType } from "./types";
+import { ALL_CHANNEL_IDS, type ChannelId, type Episode, type EpisodeStatus, type JobType } from "./types";
 
 export const REPO_ROOT = path.resolve(process.cwd(), "..", "..");
 export const CONTENT_EPISODES_DIR = path.join(REPO_ROOT, "content", "episodes");
@@ -148,7 +148,7 @@ function parseFrontmatterQuick(mdPath: string): Record<string, string> {
 export function scanLocalScripts(): Record<string, { scriptPath: string; slug: string }> {
   const map: Record<string, { scriptPath: string; slug: string }> = {};
   if (!fs.existsSync(CONTENT_EPISODES_DIR)) return map;
-  for (const ch of ["bhtl", "mindbull", "loccao"]) {
+  for (const ch of ALL_CHANNEL_IDS) {
     const dir = path.join(CONTENT_EPISODES_DIR, ch);
     if (!fs.existsSync(dir)) continue;
     for (const fname of fs.readdirSync(dir)) {

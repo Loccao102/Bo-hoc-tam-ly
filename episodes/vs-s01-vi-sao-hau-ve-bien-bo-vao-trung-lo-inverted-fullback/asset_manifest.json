@@ -1,0 +1,23 @@
+{
+  "channel": "vn-sport",
+  "episode_id": "VS-S01",
+  "out_dir": "studio/public/art/vn-sport/vs-s01",
+  "items": [
+    {
+      "filename": "football_pitch_aerial.jpg",
+      "source": "wikimedia",
+      "query": "Football pitch stadium aerial green grass",
+      "remove_bg": false,
+      "max_dim": 1400,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "tactics_board_coaching.jpg",
+      "source": "wikimedia",
+      "query": "Football tactics board coaching",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    }
+  ]
+}

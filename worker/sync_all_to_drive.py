@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Smart, idempotent Google Drive sync & link binder for all 3 channels:
-  - Bò Học Tâm Lý (Long: 1om9KqEZx3oDT8n5fHDmf20kJm59ehjVS, Shorts: 1S0yNmBK1Q_-yUnkIBkuHRZF2iACYnxJH)
-  - MindBull EN   (1IJbXLEyz9j42UQGcoDQka00Ovf0ePQMX)
-  - Loc Cao       (1d2h0jIOgeWp31k2j87dhx4M6QRz0gBbj)
+"""Smart, idempotent Google Drive sync & link binder for all Media Factory channels
+defined in content/channels_registry.json:
+  - Core channels keep their fixed parent folder IDs (BHTL Long/Short, MindBull, Loc Cao).
+  - Expansion channels with `drive_parent_id: null` auto-create (or reuse) a dedicated
+    channel folder under Google Drive `root` on first sync.
 
 Reuses existing episode folders matched by episode ID (e.g. BHTL-S85, MB-L09, LC-01),
 uploads only missing rendered episodes/files, and binds `drive_folder_url` into:
@@ -27,9 +28,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DRIVE_LINKS_PATH = ROOT / "content" / "drive_links.json"
+CHANNELS_REGISTRY_PATH = ROOT / "content" / "channels_registry.json"
 DEFAULT_ACCOUNT = os.environ.get("AGY_ACCOUNT", "loccao102@gmail.com")
 
-CHANNEL_PARENTS = {
+_FALLBACK_CHANNEL_PARENTS: dict[tuple[str, str], str] = {
     ("bhtl", "longform"): "1om9KqEZx3oDT8n5fHDmf20kJm59ehjVS",
     ("bhtl", "short"): "1S0yNmBK1Q_-yUnkIBkuHRZF2iACYnxJH",
     ("mindbull", "longform"): "1IJbXLEyz9j42UQGcoDQka00Ovf0ePQMX",
@@ -37,6 +39,70 @@ CHANNEL_PARENTS = {
     ("loccao", "short"): "1d2h0jIOgeWp31k2j87dhx4M6QRz0gBbj",
     ("loccao", "longform"): "1d2h0jIOgeWp31k2j87dhx4M6QRz0gBbj",
 }
+
+
+def load_channels_registry() -> dict[str, dict]:
+    if CHANNELS_REGISTRY_PATH.is_file():
+        try:
+            raw = json.loads(CHANNELS_REGISTRY_PATH.read_text(encoding="utf-8"))
+            items = raw.get("channels") if isinstance(raw, dict) else raw
+            if isinstance(items, list):
+                out = {
+                    str(it["id"]).strip().lower(): it
+                    for it in items
+                    if isinstance(it, dict) and it.get("id")
+                }
+                if out:
+                    return out
+        except Exception:
+            pass
+    return {
+        "bhtl": {"id": "bhtl", "name": "Bò Học Tâm Lý", "drive_parent_id": {"longform": "1om9KqEZx3oDT8n5fHDmf20kJm59ehjVS", "short": "1S0yNmBK1Q_-yUnkIBkuHRZF2iACYnxJH"}},
+        "loccao": {"id": "loccao", "name": "Loc Cao", "drive_parent_id": "1d2h0jIOgeWp31k2j87dhx4M6QRz0gBbj"},
+        "mindbull": {"id": "mindbull", "name": "MindBull", "drive_parent_id": "1IJbXLEyz9j42UQGcoDQka00Ovf0ePQMX"},
+    }
+
+
+def resolve_configured_parent_id(registry: dict[str, dict], ch: str, fmt: str) -> str | None:
+    cfg = registry.get(ch) or {}
+    raw_pid = cfg.get("drive_parent_id")
+    if isinstance(raw_pid, dict):
+        pid = raw_pid.get(fmt) or raw_pid.get("default") or raw_pid.get("short") or raw_pid.get("longform")
+        return str(pid) if pid else None
+    if isinstance(raw_pid, str) and raw_pid.strip():
+        return raw_pid.strip()
+    return _FALLBACK_CHANNEL_PARENTS.get((ch, fmt))
+
+
+def ensure_channel_root_folder(
+    ch: str,
+    registry: dict[str, dict],
+    root_items_cache: list[dict] | None,
+    account: str,
+) -> tuple[str, list[dict]]:
+    """Find or create a channel folder under Drive `root` when drive_parent_id is null."""
+    if root_items_cache is None:
+        root_items_cache = list_folder_items("root", account)
+    cfg = registry.get(ch) or {}
+    ch_name = str(cfg.get("name") or ch).strip()
+    folder_name = f"{ch_name} ({ch})"
+    for it in root_items_cache:
+        if it.get("mimeType") == "application/vnd.google-apps.folder":
+            name = str(it.get("name") or "").strip()
+            if name.lower() in (folder_name.lower(), ch_name.lower(), ch.lower()):
+                print(f"[drive] Reusing root channel folder for '{ch}': {name} ({it['id']})", flush=True)
+                return str(it["id"]), root_items_cache
+    print(f"[drive] Auto-creating root channel folder for '{ch}': {folder_name}", flush=True)
+    out = run_gdrive(["mutate", "mkdir", folder_name, "--parent", "root", "--json"], account=account)
+    fid = _parse_id(out)
+    if not fid:
+        raise RuntimeError(f"Failed to auto-create Drive root folder '{folder_name}': {out}")
+    root_items_cache.append({
+        "id": fid,
+        "name": folder_name,
+        "mimeType": "application/vnd.google-apps.folder",
+    })
+    return fid, root_items_cache
 
 
 def run_gdrive(args: list[str], account: str = DEFAULT_ACCOUNT, retries: int = 5) -> str:
@@ -145,8 +211,10 @@ def sync_backlogs(drive_links: dict[str, dict]) -> None:
 
 
 def main() -> None:
+    registry = load_channels_registry()
+    valid_channels = ("all", *registry.keys())
     ap = argparse.ArgumentParser()
-    ap.add_argument("--channel", default="all", choices=("all", "bhtl", "loccao", "mindbull"))
+    ap.add_argument("--channel", default="all", choices=valid_channels)
     ap.add_argument("--account", default=DEFAULT_ACCOUNT)
     args = ap.parse_args()
 
@@ -159,37 +227,52 @@ def main() -> None:
 
     sb_url, sb_key = load_supabase_env()
 
-    # Preload parent folder listings once (4 API calls total!)
-    parent_cache: dict[str, list[dict]] = {}
-    for pid in set(CHANNEL_PARENTS.values()):
-        parent_cache[pid] = list_folder_items(pid, args.account)
-        print(f"Loaded parent {pid}: {len(parent_cache[pid])} items", flush=True)
-
     targets: list[tuple[Path, dict, list[Path]]] = []
-    for d in sorted((ROOT / "episodes").iterdir()):
-        if not d.is_dir():
-            continue
-        ej = d / "episode.json"
-        ex = d / "exports"
-        if not ej.is_file() or not ex.is_dir():
-            continue
-        mp4s = sorted([p for p in ex.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
-        if not mp4s:
-            continue
-        ep = json.loads(ej.read_text(encoding="utf-8"))
-        ch = str(ep.get("channel") or "bhtl").strip().lower()
-        if args.channel != "all" and ch != args.channel:
-            continue
-        files: list[Path] = []
-        for ext in ("*.mp4", "*thumb.png", "*.srt", "*.txt"):
-            for f in sorted(ex.glob(ext)):
-                if not f.name.startswith("tmp-"):
-                    files.append(f)
-        if (d / "script.md").is_file():
-            files.append(d / "script.md")
-        targets.append((d, ep, files))
+    episodes_root = ROOT / "episodes"
+    if episodes_root.is_dir():
+        for d in sorted(episodes_root.iterdir()):
+            if not d.is_dir():
+                continue
+            ej = d / "episode.json"
+            ex = d / "exports"
+            if not ej.is_file() or not ex.is_dir():
+                continue
+            mp4s = sorted([p for p in ex.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
+            if not mp4s:
+                continue
+            ep = json.loads(ej.read_text(encoding="utf-8"))
+            ch = str(ep.get("channel") or "bhtl").strip().lower()
+            if args.channel != "all" and ch != args.channel:
+                continue
+            files: list[Path] = []
+            for ext in ("*.mp4", "*thumb.png", "*.srt", "*.txt"):
+                for f in sorted(ex.glob(ext)):
+                    if not f.name.startswith("tmp-"):
+                        files.append(f)
+            if (d / "script.md").is_file():
+                files.append(d / "script.md")
+            targets.append((d, ep, files))
 
     print(f"Total rendered episodes to bind/upload: {len(targets)}", flush=True)
+
+    # Resolve & preload only needed parent folders (auto-creating under Drive root when drive_parent_id is null)
+    parent_cache: dict[str, list[dict]] = {}
+    resolved_parents: dict[tuple[str, str], str] = {}
+    root_items_cache: list[dict] | None = None
+
+    for _, ep, _ in targets:
+        ch = str(ep.get("channel") or "bhtl").strip().lower()
+        fmt = "longform" if str(ep.get("format") or "").lower() in ("longform", "long") else "short"
+        if (ch, fmt) in resolved_parents:
+            continue
+        pid = resolve_configured_parent_id(registry, ch, fmt)
+        if not pid:
+            pid, root_items_cache = ensure_channel_root_folder(ch, registry, root_items_cache, args.account)
+        resolved_parents[(ch, fmt)] = pid
+        if pid not in parent_cache:
+            parent_cache[pid] = list_folder_items(pid, args.account)
+            print(f"Loaded parent {pid} ({ch}/{fmt}): {len(parent_cache[pid])} items", flush=True)
+
     reused = 0
     uploaded_new = 0
     errors: list[dict] = []
@@ -198,7 +281,7 @@ def main() -> None:
         ep_id = str(ep.get("id") or ep_dir.name).upper()
         ch = str(ep.get("channel") or "bhtl").strip().lower()
         fmt = "longform" if str(ep.get("format") or "").lower() in ("longform", "long") else "short"
-        parent_id = CHANNEL_PARENTS[(ch, fmt)]
+        parent_id = resolved_parents[(ch, fmt)]
 
         try:
             existing_folder = match_existing_folder(parent_cache[parent_id], ep_id)

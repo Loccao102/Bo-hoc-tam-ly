@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Official YouTube Data API v3 uploader for Media Factory (BHTL, Loc Cao, MindBull).
+"""Official YouTube Data API v3 uploader for Media Factory (all channels in content/channels_registry.json).
 
 Features:
 - Per-channel OAuth 2.0 refresh tokens stored locally under secrets/publish/yt_token_<channel>.json
@@ -22,11 +22,75 @@ ROOT = Path(__file__).resolve().parent.parent
 SECRETS_DIR = ROOT / "secrets" / "publish"
 CLIENT_SECRET_PATH = SECRETS_DIR / "youtube_client_secret.json"
 DRIVE_LINKS_PATH = ROOT / "content" / "drive_links.json"
+CHANNELS_REGISTRY_PATH = ROOT / "content" / "channels_registry.json"
 DRIVE_ACCOUNT = os.environ.get("AGY_ACCOUNT", "loccao102@gmail.com")
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.force-ssl",
 ]
+
+_FALLBACK_CHANNELS: dict[str, dict] = {
+    "bhtl": {
+        "id": "bhtl",
+        "name": "Bò Học Tâm Lý",
+        "lang": "vi",
+        "yt_category_id": "27",
+        "tags": ["Bò Học Tâm Lý", "tâm lý học", "tâm lý xã hội", "Gen Z", "tâm lý tình yêu"],
+        "hashtag_short": "#BoHocTamLy #TamLyHoc #tamly #shortvideo #Shorts",
+        "hashtag_long": "#BoHocTamLy #TamLyHoc #TamLyXaHoi #PodcastTamLy",
+        "schedule_file": "content/schedule_bhtl_14d.json",
+    },
+    "loccao": {
+        "id": "loccao",
+        "name": "Loc Cao",
+        "lang": "vi",
+        "yt_category_id": "28",
+        "tags": ["Loc Cao", "AI thực chiến", "tự động hóa", "công việc 2027", "prompt AI"],
+        "hashtag_short": "#LocCao #ThucChienAI #CongViec2027 #AIThucChien #Shorts",
+        "hashtag_long": "#LocCao #ThucChienAI #CongViec2027 #AIThucChien",
+        "schedule_file": "content/schedule_loccao.json",
+    },
+    "mindbull": {
+        "id": "mindbull",
+        "name": "MindBull",
+        "lang": "en",
+        "yt_category_id": "27",
+        "tags": ["MindBull", "psychology", "cognitive bias", "brain science", "human behavior"],
+        "hashtag_short": "#Psychology #HumanBehavior #BrainScience #Mindbull #Shorts",
+        "hashtag_long": "#Psychology #HumanBehavior #BrainScience #Mindbull",
+        "schedule_file": "content/schedule_mindbull.json",
+    },
+}
+
+
+def load_channels_registry() -> dict[str, dict]:
+    """Load channel definitions from content/channels_registry.json keyed by channel id."""
+    if CHANNELS_REGISTRY_PATH.is_file():
+        try:
+            raw = json.loads(CHANNELS_REGISTRY_PATH.read_text(encoding="utf-8"))
+            items = raw.get("channels") if isinstance(raw, dict) else raw
+            if isinstance(items, list):
+                out: dict[str, dict] = {}
+                for item in items:
+                    if isinstance(item, dict) and item.get("id"):
+                        out[str(item["id"]).strip().lower()] = item
+                if out:
+                    return out
+            elif isinstance(items, dict):
+                return {str(k).strip().lower(): v for k, v in items.items() if isinstance(v, dict)}
+        except Exception:
+            pass
+    return dict(_FALLBACK_CHANNELS)
+
+
+def get_channel_config(channel: str) -> dict:
+    ch = str(channel or "bhtl").strip().lower()
+    reg = load_channels_registry()
+    return reg.get(ch) or _FALLBACK_CHANNELS.get(ch) or {}
+
+
+def list_channel_ids() -> list[str]:
+    return list(load_channels_registry().keys())
 
 
 def _lookup_drive_entry(ep_id: str, slug: str) -> dict | None:
@@ -194,6 +258,8 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
 
     if not desc_parts:
         clean_title = (pkg.get("titleYt") or meta.get("title") or mp4.stem).strip()
+        ch_cfg = get_channel_config(channel)
+        ch_lang = str(ch_cfg.get("lang") or ("en" if channel == "mindbull" else "vi")).lower()
         if channel == "mindbull":
             if meta.get("subtitle"):
                 desc_parts.append(str(meta["subtitle"]).strip())
@@ -207,19 +273,20 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
                 "Understand Your Mind. Understand Your Life."
             )
             if fmt == "short":
-                desc_parts.append("#Psychology #HumanBehavior #BrainScience #Mindbull #Shorts")
+                desc_parts.append(ch_cfg.get("hashtag_short") or "#Psychology #HumanBehavior #BrainScience #Mindbull #Shorts")
             else:
-                desc_parts.append("#Psychology #HumanBehavior #BrainScience #Mindbull")
+                desc_parts.append(ch_cfg.get("hashtag_long") or "#Psychology #HumanBehavior #BrainScience #Mindbull")
         elif channel == "loccao":
             desc_parts.append(clean_title)
             if meta.get("subtitle"):
                 desc_parts.append(str(meta["subtitle"]).strip())
             if pkg.get("pinComment"):
                 desc_parts.append(str(pkg["pinComment"]).strip())
-            desc_parts.append(
-                "#LocCao #ThucChienAI #CongViec2027 #AIThucChien" + (" #Shorts" if fmt == "short" else "")
-            )
-        else:
+            if fmt == "short":
+                desc_parts.append(ch_cfg.get("hashtag_short") or "#LocCao #ThucChienAI #CongViec2027 #AIThucChien #Shorts")
+            else:
+                desc_parts.append(ch_cfg.get("hashtag_long") or "#LocCao #ThucChienAI #CongViec2027 #AIThucChien")
+        elif channel == "bhtl":
             # Bò Học Tâm Lý (bhtl): Line 1 = main title/question, then hook/subtitle + chapters (for long) + hashtags
             desc_parts.append(clean_title)
             if meta.get("subtitle") and str(meta["subtitle"]).strip() != clean_title:
@@ -229,19 +296,31 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
             if pkg.get("pinComment"):
                 desc_parts.append(str(pkg["pinComment"]).strip())
             if fmt == "short":
-                desc_parts.append("#BoHocTamLy #TamLyHoc #tamly #shortvideo #Shorts")
+                desc_parts.append(ch_cfg.get("hashtag_short") or "#BoHocTamLy #TamLyHoc #tamly #shortvideo #Shorts")
             else:
-                desc_parts.append("#BoHocTamLy #TamLyHoc #TamLyXaHoi #PodcastTamLy")
+                desc_parts.append(ch_cfg.get("hashtag_long") or "#BoHocTamLy #TamLyHoc #TamLyXaHoi #PodcastTamLy")
+        else:
+            # Expansion & registry-defined channels (global-biz, global-geo, vn-sport, vn-history, vn-teardown, etc.)
+            desc_parts.append(clean_title)
+            if meta.get("subtitle") and str(meta["subtitle"]).strip() != clean_title:
+                desc_parts.append(str(meta["subtitle"]).strip())
+            if chapters_text:
+                chap_header = "CHAPTERS:\n" if ch_lang == "en" else "MỤC LỤC:\n"
+                desc_parts.append(chap_header + chapters_text)
+            if pkg.get("pinComment"):
+                desc_parts.append(str(pkg["pinComment"]).strip())
+            hashtags = (
+                ch_cfg.get("hashtag_short") if fmt == "short" else ch_cfg.get("hashtag_long")
+            ) or ch_cfg.get("hashtag_short") or ""
+            if hashtags:
+                desc_parts.append(str(hashtags).strip())
 
     description = "\n\n".join(p for p in desc_parts if p).strip()[:4900]
     social_caption = (short_caption_only or description).strip()[:2200]
     pin_comment = str(pkg.get("pinComment") or "").strip()
 
-    tags_map = {
-        "loccao": ["Loc Cao", "AI thực chiến", "tự động hóa", "công việc 2027", "prompt AI"],
-        "bhtl": ["Bò Học Tâm Lý", "tâm lý học", "tâm lý xã hội", "Gen Z", "tâm lý tình yêu"],
-        "mindbull": ["MindBull", "psychology", "cognitive bias", "brain science", "human behavior"],
-    }
+    ch_cfg_meta = get_channel_config(channel)
+    tags = list(ch_cfg_meta.get("tags") or [])
 
     return {
         "id": str(ep_data.get("id") or ep_dir.name),
@@ -256,7 +335,9 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
         "description": description,
         "social_caption": social_caption,
         "pin_comment": pin_comment,
-        "tags": tags_map.get(channel, []),
+        "tags": tags,
+        "yt_category_id": str(ch_cfg_meta.get("yt_category_id") or ("27" if channel in ("bhtl", "mindbull") else "28")),
+        "lang": str(ch_cfg_meta.get("lang") or ("en" if channel == "mindbull" else "vi")),
     }
 
 
@@ -322,13 +403,18 @@ def publish_to_youtube(
     else:
         status_body["privacyStatus"] = privacy if privacy in ("public", "unlisted", "private") else "private"
 
+    ch_cfg = get_channel_config(ch)
+    final_tags = list(ch_cfg.get("tags") or []) if ch != bundle["channel"] else bundle["tags"]
+    category_id = str(ch_cfg.get("yt_category_id") or ("27" if ch in ("bhtl", "mindbull") else "28"))
+    default_lang = str(ch_cfg.get("lang") or ("en" if ch == "mindbull" else "vi"))
+
     body = {
         "snippet": {
             "title": final_title,
             "description": final_desc,
-            "tags": bundle["tags"],
-            "categoryId": "27" if ch in ("bhtl", "mindbull") else "28",  # 27=Education, 28=Science & Tech
-            "defaultLanguage": "en" if ch == "mindbull" else "vi",
+            "tags": final_tags,
+            "categoryId": category_id,
+            "defaultLanguage": default_lang,
         },
         "status": status_body,
     }
@@ -407,7 +493,7 @@ def publish_to_youtube(
 def main():
     ap = argparse.ArgumentParser(description="Upload episode MP4 to YouTube via official Data API v3")
     ap.add_argument("--auth", action="store_true", help="Run 1-time OAuth browser login for a channel")
-    ap.add_argument("--channel", default=None, help="Channel key: bhtl | loccao | mindbull")
+    ap.add_argument("--channel", default=None, help=f"Channel key: {' | '.join(list_channel_ids())}")
     ap.add_argument("--episode", default=None, help="Episode ID (e.g. LC-01) or slug")
     ap.add_argument("--title", default=None)
     ap.add_argument("--description", default=None)

@@ -1,4 +1,108 @@
-export type ChannelId = "bhtl" | "mindbull" | "loccao";
+export type ChannelId =
+  | "bhtl"
+  | "mindbull"
+  | "loccao"
+  | "global-biz"
+  | "global-geo"
+  | "vn-sport"
+  | "vn-history"
+  | "vn-teardown";
+
+export interface ChannelInfo {
+  id: ChannelId;
+  name: string;
+  handle: string;
+  group: "core" | "expansion";
+  lang: string;
+  mode: "SHORT" | "DUAL";
+  subtitle: string;
+  dotColor: string;
+}
+
+export const ALL_CHANNELS: ChannelInfo[] = [
+  {
+    id: "bhtl",
+    name: "Bò Học Tâm Lý",
+    handle: "@bohoctamly",
+    group: "core",
+    lang: "Tiếng Việt · 16:9 & 9:16",
+    mode: "DUAL",
+    subtitle: "Giọng Giáo sư VieNeu + Paper Zine 1C",
+    dotColor: "bg-amber-500",
+  },
+  {
+    id: "mindbull",
+    name: "MindBull EN",
+    handle: "@mindbullen",
+    group: "core",
+    lang: "English · 16:9 & 9:16",
+    mode: "DUAL",
+    subtitle: "Kokoro-82M British Professor + Calm Piano",
+    dotColor: "bg-teal-600",
+  },
+  {
+    id: "loccao",
+    name: "Loc Cao",
+    handle: "@loccao",
+    group: "core",
+    lang: "Tiếng Việt · 16:9 & 9:16",
+    mode: "DUAL",
+    subtitle: "Giọng thật Loc Cao · Bao Motion + Prompt Kit",
+    dotColor: "bg-violet-600",
+  },
+  {
+    id: "global-biz",
+    name: "Ledger & Lore",
+    handle: "@ledgerandlore",
+    group: "expansion",
+    lang: "English · 16:9 & 9:16",
+    mode: "DUAL",
+    subtitle: "Kokoro-82M · Business & Corporate Autopsy",
+    dotColor: "bg-amber-400",
+  },
+  {
+    id: "global-geo",
+    name: "Atlas & Ash",
+    handle: "@atlasandash",
+    group: "expansion",
+    lang: "English · 16:9 & 9:16",
+    mode: "DUAL",
+    subtitle: "Kokoro-82M · Geopolitics & History",
+    dotColor: "bg-red-600",
+  },
+  {
+    id: "vn-sport",
+    name: "Sa Bàn 90'",
+    handle: "@saban90",
+    group: "expansion",
+    lang: "Tiếng Việt · 9:16",
+    mode: "SHORT",
+    subtitle: "VieNeu-TTS · Chiến Thuật Bóng Đá",
+    dotColor: "bg-lime-500",
+  },
+  {
+    id: "vn-history",
+    name: "Bò Học Lịch Sử",
+    handle: "@bohoclichsu",
+    group: "expansion",
+    lang: "Tiếng Việt · 16:9 & 9:16",
+    mode: "DUAL",
+    subtitle: "VieNeu-TTS + BullHost · Sử Việt & Thế Giới",
+    dotColor: "bg-red-800",
+  },
+  {
+    id: "vn-teardown",
+    name: "Bò Bóc Giá",
+    handle: "@bobocgia",
+    group: "expansion",
+    lang: "Tiếng Việt · 9:16",
+    mode: "SHORT",
+    subtitle: "VieNeu-TTS + BullHost · Giải Mã Giá Cả",
+    dotColor: "bg-cyan-500",
+  },
+];
+
+export const ALL_CHANNEL_IDS: ChannelId[] = ALL_CHANNELS.map((c) => c.id);
 
 export type EpisodeStatus =
   | "idea"
@@ -143,6 +247,41 @@ export const CHANNEL_META: Record<
     color: "text-violet-300",
     badge: "bg-violet-500/15 text-violet-300 border-violet-500/30",
     accentHex: "#7C5CFF",
+  },
+  "global-biz": {
+    name: "Ledger & Lore",
+    short: "Ledger · EN",
+    color: "text-amber-300",
+    badge: "bg-amber-400/15 text-amber-300 border-amber-400/30",
+    accentHex: "#F59E0B",
+  },
+  "global-geo": {
+    name: "Atlas & Ash",
+    short: "Atlas · EN",
+    color: "text-red-300",
+    badge: "bg-red-600/15 text-red-300 border-red-600/30",
+    accentHex: "#DC2626",
+  },
+  "vn-sport": {
+    name: "Sa Bàn 90'",
+    short: "Sa Bàn · VI",
+    color: "text-lime-300",
+    badge: "bg-lime-500/15 text-lime-300 border-lime-500/30",
+    accentHex: "#84CC16",
+  },
+  "vn-history": {
+    name: "Bò Học Lịch Sử",
+    short: "Bò Sử · VI",
+    color: "text-rose-300",
+    badge: "bg-red-800/20 text-rose-300 border-red-800/40",
+    accentHex: "#991B1B",
+  },
+  "vn-teardown": {
+    name: "Bò Bóc Giá",
+    short: "Bóc Giá · VI",
+    color: "text-cyan-300",
+    badge: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
+    accentHex: "#06B6D4",
   },
 };
 

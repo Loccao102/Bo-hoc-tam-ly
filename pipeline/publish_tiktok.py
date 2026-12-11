@@ -28,7 +28,7 @@ import urllib.request
 import webbrowser
 from pathlib import Path
 
-from publish_youtube import ROOT, SECRETS_DIR, load_episode_bundle
+from publish_youtube import ROOT, SECRETS_DIR, get_channel_config, list_channel_ids, load_episode_bundle
 
 TIKTOK_APP_PATH = SECRETS_DIR / "tiktok_app.json"
 DEFAULT_REDIRECT = "https://example.com/callback"
@@ -302,6 +302,7 @@ def publish_to_tiktok(
 ) -> dict:
     bundle = load_episode_bundle(episode, allow_drive_download=not dry_run)
     ch = (channel or bundle["channel"]).strip().lower()
+    ch_cfg = get_channel_config(ch)
     mp4_path = bundle["mp4"]
     file_size = os.path.getsize(mp4_path) if os.path.isfile(mp4_path) else 0
 
@@ -323,6 +324,8 @@ def publish_to_tiktok(
             "dry_run": True,
             "platform": "tiktok",
             "channel": ch,
+            "channel_name": ch_cfg.get("name", ch),
+            "lang": ch_cfg.get("lang", bundle.get("lang", "vi")),
             "episode_id": bundle["id"],
             "mp4": mp4_path,
             "file_size_bytes": file_size,
@@ -413,7 +416,7 @@ def main():
     ap.add_argument("--auth", action="store_true", help="Run 1-time TikTok OAuth login for a channel")
     ap.add_argument("--auth-url", action="store_true", help="Generate & open TikTok OAuth URL (for HTTPS redirect)")
     ap.add_argument("--exchange-url", default=None, help="Complete TikTok OAuth using pasted callback URL or code")
-    ap.add_argument("--channel", default=None, help="Channel key: bhtl | loccao | mindbull")
+    ap.add_argument("--channel", default=None, help=f"Channel key: {' | '.join(list_channel_ids())}")
     ap.add_argument("--episode", default=None)
     ap.add_argument("--title", default=None)
     ap.add_argument("--description", default=None)

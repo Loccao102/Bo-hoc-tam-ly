@@ -1,0 +1,39 @@
+{
+  "channel": "global-geo",
+  "episode_id": "GG-S01",
+  "out_dir": "studio/public/art/global-geo/gg-s01",
+  "items": [
+    {
+      "filename": "bir_tawil_border_map.png",
+      "source": "wikimedia",
+      "query": "Bir Tawil Halaib Triangle map Egypt Sudan",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "nubian_desert_landscape.jpg",
+      "source": "wikimedia",
+      "query": "Nubian Desert Sudan Egypt landscape",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "red_sea_coast_egypt_sudan.jpg",
+      "source": "wikimedia",
+      "query": "Halaib Triangle Red Sea coast",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "anglo_egyptian_sudan_1899_map.jpg",
+      "source": "wikimedia",
+      "query": "Anglo-Egyptian Sudan historical map 1899",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons Public Domain"
+    }
+  ]
+}

@@ -25,13 +25,22 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from publish_dispatcher import append_publish_log
 from publish_facebook import publish_to_facebook_reels
 from publish_tiktok import publish_to_tiktok
-from publish_youtube import publish_to_youtube
+from publish_youtube import load_channels_registry, publish_to_youtube
 
-SCHEDULE_MAP = {
-    "bhtl": ROOT / "content" / "schedule_bhtl_14d.json",
-    "loccao": ROOT / "content" / "schedule_loccao.json",
-    "mindbull": ROOT / "content" / "schedule_mindbull.json",
-}
+
+def load_schedule_map() -> dict[str, Path]:
+    reg = load_channels_registry()
+    smap: dict[str, Path] = {}
+    for cid, cfg in reg.items():
+        rel = cfg.get("schedule_file") or (
+            "content/schedule_bhtl_14d.json" if cid == "bhtl" else f"content/schedule_{cid}.json"
+        )
+        p = Path(rel)
+        smap[cid] = p if p.is_absolute() else (ROOT / p)
+    return smap
+
+
+SCHEDULE_MAP = load_schedule_map()
 
 
 def save_schedule(path: Path, data: dict):
@@ -39,15 +48,18 @@ def save_schedule(path: Path, data: dict):
 
 
 def main():
+    schedule_map = load_schedule_map()
     ap = argparse.ArgumentParser()
-    ap.add_argument("--channel", default="bhtl", choices=("bhtl", "loccao", "mindbull"))
+    ap.add_argument("--channel", default="bhtl", choices=tuple(schedule_map.keys()))
     ap.add_argument("--platforms", default="youtube,facebook", help="Comma-separated platforms to process")
     ap.add_argument("--limit", type=int, default=0, help="Max total uploads this run (0 = unlimited)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
     ch = args.channel.lower().strip()
-    schedule_path = SCHEDULE_MAP[ch]
+    schedule_path = schedule_map[ch]
+    if not schedule_path.is_file():
+        raise FileNotFoundError(f"Schedule file not found for channel '{ch}': {schedule_path}")
     target_platforms = {p.strip().lower() for p in args.platforms.split(",") if p.strip()}
     data = json.loads(schedule_path.read_text(encoding="utf-8"))
     items = data.get("items", [])

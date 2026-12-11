@@ -2,7 +2,7 @@
 
 import React, { useCallback, useEffect, useState } from "react";
 import { Check, ExternalLink, Loader2, Send, Settings, X } from "lucide-react";
-import type { ChannelId } from "@/lib/types";
+import { ALL_CHANNELS, type ChannelId } from "@/lib/types";
 
 export interface ChannelPublishStatus {
   youtubeConnected: boolean;
@@ -21,11 +21,9 @@ interface PublishModalProps {
   onPublished?: () => void;
 }
 
-const CHANNEL_LABELS: Record<ChannelId, string> = {
-  bhtl: "Bò Học Tâm Lý",
-  loccao: "Loc Cao",
-  mindbull: "MindBull EN",
-};
+const CHANNEL_LABELS: Record<ChannelId, string> = Object.fromEntries(
+  ALL_CHANNELS.map((c) => [c.id, c.name])
+) as Record<ChannelId, string>;
 
 const EMPTY_STATUS: ChannelPublishStatus = {
   youtubeConnected: false,
@@ -34,6 +32,12 @@ const EMPTY_STATUS: ChannelPublishStatus = {
   fbPageId: "",
   tiktokName: "",
 };
+
+function createEmptyStatuses(): Record<ChannelId, ChannelPublishStatus> {
+  return Object.fromEntries(
+    ALL_CHANNELS.map((c) => [c.id, { ...EMPTY_STATUS }])
+  ) as Record<ChannelId, ChannelPublishStatus>;
+}
 
 export const PublishModal: React.FC<PublishModalProps> = ({
   open,
@@ -49,11 +53,9 @@ export const PublishModal: React.FC<PublishModalProps> = ({
 
   const [hasYtSecret, setHasYtSecret] = useState(false);
   const [hasTiktokApp, setHasTiktokApp] = useState(false);
-  const [statuses, setStatuses] = useState<Record<ChannelId, ChannelPublishStatus>>({
-    bhtl: { ...EMPTY_STATUS },
-    loccao: { ...EMPTY_STATUS },
-    mindbull: { ...EMPTY_STATUS },
-  });
+  const [statuses, setStatuses] = useState<Record<ChannelId, ChannelPublishStatus>>(() =>
+    createEmptyStatuses()
+  );
 
   // Publish form state
   const [pubChannel, setPubChannel] = useState<ChannelId>(channel);
@@ -98,7 +100,7 @@ export const PublishModal: React.FC<PublishModalProps> = ({
       if (data.tiktokClientKey) setTtClientKey(data.tiktokClientKey);
       if (data.tiktokRedirectUri) setTtRedirectUri(data.tiktokRedirectUri);
       if (data.channels) {
-        setStatuses(data.channels);
+        setStatuses({ ...createEmptyStatuses(), ...data.channels });
       }
       if (data.preview) {
         setPubChannel((data.preview.channel as ChannelId) || channel);
@@ -200,7 +202,7 @@ export const PublishModal: React.FC<PublishModalProps> = ({
       }
       setHasYtSecret(Boolean(data.hasYoutubeClientSecret));
       setHasTiktokApp(Boolean(data.hasTiktokApp));
-      if (data.channels) setStatuses(data.channels);
+      if (data.channels) setStatuses({ ...createEmptyStatuses(), ...data.channels });
       setYtSecretJson("");
       setFbPageToken("");
       setTtClientSecret("");
@@ -241,7 +243,7 @@ export const PublishModal: React.FC<PublishModalProps> = ({
       if (!res.ok || !data.ok) {
         setCfgMsg(`Lỗi OAuth YouTube: ${data.error || "Thất bại"}`);
       } else {
-        if (data.channels) setStatuses(data.channels);
+        if (data.channels) setStatuses({ ...createEmptyStatuses(), ...data.channels });
         setCfgMsg(`Đã kết nối YouTube (${data.auth?.youtube_title || cfgChannel}) thành công!`);
       }
     } catch (e: unknown) {
@@ -313,7 +315,7 @@ export const PublishModal: React.FC<PublishModalProps> = ({
       if (!res.ok || !data.ok) {
         setCfgMsg(`Lỗi xác nhận TikTok: ${data.error || "Thất bại"}`);
       } else {
-        if (data.channels) setStatuses(data.channels);
+        if (data.channels) setStatuses({ ...createEmptyStatuses(), ...data.channels });
         setTtCallbackUrl("");
         setCfgMsg(`Đã kết nối TikTok (${data.auth?.tiktok_name || cfgChannel}) thành công!`);
       }
@@ -561,18 +563,19 @@ export const PublishModal: React.FC<PublishModalProps> = ({
           ) : (
             /* Config Tab */
             <div className="space-y-4">
-              <div className="flex gap-2">
-                {(["bhtl", "loccao", "mindbull"] as ChannelId[]).map((cid) => (
+              <div className="flex flex-wrap gap-1.5">
+                {ALL_CHANNELS.map((ch) => (
                   <button
-                    key={cid}
-                    onClick={() => setCfgChannel(cid)}
-                    className={`rounded-xl border px-3 py-1.5 text-xs font-semibold transition ${
-                      cfgChannel === cid
+                    key={ch.id}
+                    onClick={() => setCfgChannel(ch.id)}
+                    className={`inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-xs font-semibold transition ${
+                      cfgChannel === ch.id
                         ? "border-zinc-900 bg-zinc-900 text-white"
                         : "border-zinc-200 bg-white text-zinc-700 hover:bg-zinc-50"
                     }`}
                   >
-                    {CHANNEL_LABELS[cid]}
+                    <span className={`h-2 w-2 rounded-full ${ch.dotColor}`} />
+                    {ch.name}
                   </button>
                 ))}
               </div>
@@ -663,7 +666,7 @@ export const PublishModal: React.FC<PublishModalProps> = ({
                   <input
                     value={ttClientKey}
                     onChange={(e) => setTtClientKey(e.target.value)}
-                    placeholder="TikTok Client Key (dùng chung 3 kênh)"
+                    placeholder={`TikTok Client Key (dùng chung ${ALL_CHANNELS.length} kênh)`}
                     className="rounded-xl border border-zinc-300 px-3 py-2 font-mono text-xs"
                   />
                   <input

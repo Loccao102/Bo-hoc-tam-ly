@@ -22,7 +22,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from publish_youtube import ROOT, SECRETS_DIR, load_episode_bundle
+from publish_youtube import ROOT, SECRETS_DIR, get_channel_config, list_channel_ids, load_episode_bundle
 
 CHANNELS_CFG_PATH = SECRETS_DIR / "channels.json"
 GRAPH_VER = "v21.0"
@@ -60,6 +60,7 @@ def publish_to_facebook_reels(
 ) -> dict:
     bundle = load_episode_bundle(episode, allow_drive_download=not dry_run)
     ch = (channel or bundle["channel"]).strip().lower()
+    ch_cfg = get_channel_config(ch)
     cfg = (load_channels_cfg().get(ch) or {})
     page_id = str(cfg.get("fb_page_id") or "").strip()
     page_token = str(cfg.get("fb_page_token") or "").strip()
@@ -74,6 +75,8 @@ def publish_to_facebook_reels(
             "dry_run": True,
             "platform": "facebook",
             "channel": ch,
+            "channel_name": ch_cfg.get("name", ch),
+            "lang": ch_cfg.get("lang", bundle.get("lang", "vi")),
             "episode_id": bundle["id"],
             "mp4": bundle["mp4"],
             "file_size_bytes": file_size,
@@ -152,7 +155,7 @@ def publish_to_facebook_reels(
 def main():
     ap = argparse.ArgumentParser(description="Upload episode MP4 to Facebook Page Reels via Meta Graph API")
     ap.add_argument("--episode", required=True, help="Episode ID (e.g. LC-01) or slug")
-    ap.add_argument("--channel", default=None, help="Channel key: bhtl | loccao | mindbull")
+    ap.add_argument("--channel", default=None, help=f"Channel key: {' | '.join(list_channel_ids())}")
     ap.add_argument("--description", default=None)
     ap.add_argument("--publish-at", default=None, help="ISO-8601 schedule time (10m..29d ahead)")
     ap.add_argument("--dry-run", action="store_true")

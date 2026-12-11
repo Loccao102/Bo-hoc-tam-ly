@@ -101,6 +101,14 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
       const data = await res.json();
       if (data.channels?.[channel]) {
         setConn(data.channels[channel]);
+      } else {
+        setConn({
+          youtubeConnected: false,
+          facebookConnected: false,
+          tiktokConnected: false,
+          fbPageId: "",
+          tiktokName: "",
+        });
       }
       const chSched = data.schedules?.[channel] || (data.schedule?.channel === channel ? data.schedule : null);
       setScheduleItems(chSched?.items || []);

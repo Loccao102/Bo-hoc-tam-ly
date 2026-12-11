@@ -9,6 +9,11 @@ import { LongformYoutubeOutro } from "./v3/LongformYoutubeOutro";
 import { ShortYoutubeOutro } from "./v3/ShortYoutubeOutro";
 import { ZineShowcase16x9 } from "./v3/ZineShowcase16x9";
 import {
+  DEFAULT_LONG_BUNDLE,
+  DEFAULT_SHORT_BUNDLE,
+  UniversalShowrunnerVideo,
+} from "./v4/UniversalShowrunnerVideo";
+import {
   BaoModelSheet,
   LocCaoCover,
   LocCaoLongformCover,
@@ -196,6 +201,40 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="ShowrunnerShort9x16"
+        component={UniversalShowrunnerVideo}
+        durationInFrames={DEFAULT_SHORT_BUNDLE.totalFrames}
+        fps={DEFAULT_SHORT_BUNDLE.fps}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          bundle: DEFAULT_SHORT_BUNDLE,
+          mode: "short9x16" as const,
+          noMusic: false,
+        }}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.max(30, props.bundle?.totalFrames || DEFAULT_SHORT_BUNDLE.totalFrames),
+          fps: props.bundle?.fps || DEFAULT_SHORT_BUNDLE.fps,
+        })}
+      />
+      <Composition
+        id="ShowrunnerLong16x9"
+        component={UniversalShowrunnerVideo}
+        durationInFrames={DEFAULT_LONG_BUNDLE.totalFrames}
+        fps={DEFAULT_LONG_BUNDLE.fps}
+        width={1920}
+        height={1080}
+        defaultProps={{
+          bundle: DEFAULT_LONG_BUNDLE,
+          mode: "long16x9" as const,
+          noMusic: false,
+        }}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.max(30, props.bundle?.totalFrames || DEFAULT_LONG_BUNDLE.totalFrames),
+          fps: props.bundle?.fps || DEFAULT_LONG_BUNDLE.fps,
+        })}
       />
     </>
   );

@@ -1,0 +1,378 @@
+{
+  "id": "GB-S01",
+  "episodeId": "GB-S01",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "Why Costco Still Keeps Its $1.50 Hot Dog",
+  "subtitle": "Loss-Leader Economics & The $4.8B Membership Engine",
+  "fps": 30,
+  "totalFrames": 1620,
+  "audioFile": "audio/gb-s01-why-costco-hotdog-is-still-150.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 150,
+      "visual_module": "SplitCompare",
+      "kicker": "PRICING ANOMALY · 1985–2024",
+      "headline": "40 YEARS. ZERO PRICE HIKES.",
+      "statCallout": "$1.50 IN 1985 → $1.50 TODAY",
+      "narration": "Costco has sold a hot dog and soda for one dollar fifty since 1985 — even though inflation says it should cost four fifty-five.",
+      "keypoints": [
+        "1985 launch price: $1.50 (1/4 lb beef dog + 20 oz soda)",
+        "CPI inflation-adjusted 2024 price: ~$4.55"
+      ],
+      "visualProps": {
+        "title": "THE 40-YEAR PRICE FREEZE",
+        "left": {
+          "title": "INFLATION REALITY",
+          "badge": "US BLS CPI",
+          "value": "$4.55",
+          "bullets": [
+            "+203% US inflation since 1985",
+            "Beef & labor costs tripled",
+            "Rivals raised food court prices"
+          ]
+        },
+        "right": {
+          "title": "COSTCO PRICE TAG",
+          "badge": "LOCKED SINCE 1985",
+          "value": "$1.50",
+          "bullets": [
+            "Same quarter-pound beef dog",
+            "Same 20 oz refillable soda",
+            "Zero hikes in 4 decades"
+          ],
+          "isWinner": true
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 150,
+      "durationFrames": 135,
+      "visual_module": "LineChart",
+      "kicker": "MACRO INFLATION CURVE",
+      "headline": "PRICES TRIPLED. COSTCO DIDN'T.",
+      "statCallout": "+203% CUMULATIVE US CPI",
+      "narration": "Over forty years, U.S. consumer prices tripled. Costco's price tag never moved a cent.",
+      "keypoints": [
+        "1985 baseline: $1.50",
+        "2024 inflation-adjusted value: $4.55"
+      ],
+      "visualProps": {
+        "title": "WHAT $1.50 IN 1985 SHOULD COST",
+        "subtitle": "US BUREAU OF LABOR STATISTICS CPI",
+        "unit": "",
+        "trendNegative": true,
+        "points": [
+          {
+            "label": "1985",
+            "value": 150,
+            "callout": "$1.50 BASE"
+          },
+          {
+            "label": "1995",
+            "value": 212
+          },
+          {
+            "label": "2005",
+            "value": 272
+          },
+          {
+            "label": "2015",
+            "value": 330
+          },
+          {
+            "label": "2020",
+            "value": 361
+          },
+          {
+            "label": "2024",
+            "value": 455,
+            "callout": "$4.55 CPI",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 285,
+      "durationFrames": 150,
+      "visual_module": "NewspaperZoom",
+      "kicker": "EXECUTIVE ARCHIVE · 2018",
+      "headline": "THE CO-FOUNDER'S ULTIMATUM",
+      "statCallout": "“FIGURE IT OUT.” — JIM SINEGAL",
+      "narration": "When the CEO once begged to raise it, co-founder Jim Sinegal snapped: if you raise the hot dog, I will kill you.",
+      "keypoints": [
+        "CEO Craig Jelinek warned they were losing money on combos",
+        "Co-founder Jim Sinegal refused any price increase"
+      ],
+      "visualProps": {
+        "masthead": "425 BUSINESS · EXECUTIVE RECORD",
+        "date": "SEPTEMBER 2018",
+        "docType": "FOUNDER DIRECTIVE",
+        "headline": "Costco Co-Founder Blocks Price Hike on Iconic $1.50 Combo",
+        "excerptBefore": "Recalling his warning that the food court was losing money, CEO Craig Jelinek quoted co-founder Jim Sinegal: ",
+        "highlightedText": "“If you raise the effing hot dog, I will kill you. Figure it out.”",
+        "excerptAfter": " Management abandoned the price hike and rebuilt the supply chain instead."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 435,
+      "durationFrames": 150,
+      "visual_module": "BarChart",
+      "kicker": "SCALE OF THE LOSS LEADER",
+      "headline": "10X ALL MLB STADIUMS COMBINED",
+      "statCallout": "200M+ COMBOS SOLD PER YEAR",
+      "narration": "Today, Costco moves over two hundred million combos a year — ten times more than every Major League Baseball stadium combined.",
+      "keypoints": [
+        "Costco global volume: 200M+ combos annually",
+        "All 30 MLB stadiums combined: ~20M hot dogs/year"
+      ],
+      "visualProps": {
+        "title": "ANNUAL HOT DOGS SOLD (MILLIONS)",
+        "subtitle": "COSTCO EARNINGS VS NHDSC BENCHMARK",
+        "unit": "M",
+        "bars": [
+          {
+            "label": "All 30 MLB",
+            "value": 20,
+            "displayValue": "20M"
+          },
+          {
+            "label": "Costco",
+            "value": 200,
+            "displayValue": "200M+",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 585,
+      "durationFrames": 150,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "VERTICAL INTEGRATION",
+      "headline": "OWNING THE MEAT FACTORIES",
+      "statCallout": "TRACY, CA (2008) · MORRIS, IL (2011)",
+      "narration": "To survive the math, Costco built its own meat-processing plants in California and Illinois, cutting out every middleman.",
+      "keypoints": [
+        "Eliminated third-party supplier markups",
+        "Standardized Kirkland Signature quarter-pound beef frank"
+      ],
+      "visualProps": {
+        "caption": "Costco's in-house Kirkland Signature meat plants cut supplier margins to near zero.",
+        "credit": "CORPORATE OPERATIONS DOSSIER"
+      },
+      "asset_path": "art/gb-s01/costco_interior.jpg",
+      "source_credit": "Source: Wikimedia Commons / Benlisquare (CC BY-SA 4.0)"
+    },
+    {
+      "id": "b06",
+      "startFrame": 735,
+      "durationFrames": 150,
+      "visual_module": "CostBreakdown",
+      "kicker": "WAREHOUSE UNIT ECONOMICS",
+      "headline": "RAZOR-THIN 4% CART MARGIN",
+      "statCallout": "~11% GROSS MARGIN CAP",
+      "narration": "Still, on a typical one-hundred-fifty-six-dollar cart, Costco keeps barely four percent in operating profit.",
+      "keypoints": [
+        "Merchandise COGS absorbs ~89% of every checkout dollar",
+        "Operating margin sits at just 3.65% (FY2024 10-K)"
+      ],
+      "visualProps": {
+        "title": "TYPICAL $156 COSTCO CART",
+        "subtitle": "FY2024 UNIT ECONOMICS (USD)",
+        "currency": "USD",
+        "retailPrice": 156,
+        "slices": [
+          {
+            "label": "Merchandise COGS (89%)",
+            "amount": 139,
+            "color": "#F59E0B"
+          },
+          {
+            "label": "Warehouse & Labor Overhead",
+            "amount": 11,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Net Operating Profit (~4%)",
+            "amount": 6,
+            "color": "#10B981",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 885,
+      "durationFrames": 120,
+      "visual_module": "NewspaperZoom",
+      "kicker": "SEC FORM 10-K · FY2024",
+      "headline": "THE TWIST IN THE LEDGER",
+      "statCallout": "$4.83B IN PURE MEMBERSHIP FEES",
+      "narration": "Here is the twist hidden in their 2024 SEC filing.",
+      "keypoints": [
+        "FY2024 Net Sales: $249.6 Billion",
+        "FY2024 Membership Fees: $4.83 Billion"
+      ],
+      "visualProps": {
+        "masthead": "U.S. SEC FORM 10-K · COSTCO WHOLESALE",
+        "date": "FISCAL YEAR ENDED SEPT 1, 2024",
+        "docType": "CONSOLIDATED INCOME STATEMENT",
+        "headline": "Membership Fees Drive Majority of Operating Profitability",
+        "excerptBefore": "On $249.6 billion in net merchandise sales, Costco generated $9.285 billion in operating income, of which ",
+        "highlightedText": "$4.828 billion came directly from annual membership fees — 52% of total operating profit.",
+        "excerptAfter": " Worldwide member renewal rate reached 90.5%."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1005,
+      "durationFrames": 165,
+      "visual_module": "BarChart",
+      "kicker": "FORENSIC PROFIT BREAKDOWN",
+      "headline": "FEES = 52% OF OPERATING PROFIT",
+      "statCallout": "$4.8B FEES VS $9.3B OPERATING INCOME",
+      "narration": "Costco booked two hundred forty-nine point six billion dollars in sales — yet four point eight billion in membership fees delivered over half of its entire operating profit.",
+      "keypoints": [
+        "Membership fees: $4.83B (virtually zero COGS)",
+        "Net income: $7.37B · Operating income: $9.29B"
+      ],
+      "visualProps": {
+        "title": "FY2024 PROFIT ENGINE ($ BILLIONS)",
+        "subtitle": "COSTCO FORM 10-K (FY2024)",
+        "unit": "B",
+        "bars": [
+          {
+            "label": "Member Fees",
+            "value": 4.83,
+            "displayValue": "$4.8B",
+            "highlight": true
+          },
+          {
+            "label": "Net Income",
+            "value": 7.37,
+            "displayValue": "$7.4B"
+          },
+          {
+            "label": "Op. Income",
+            "value": 9.29,
+            "displayValue": "$9.3B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1170,
+      "durationFrames": 150,
+      "visual_module": "LineChart",
+      "kicker": "SUBSCRIPTION LOCK-IN",
+      "headline": "136.8 MILLION LOYAL CARDHOLDERS",
+      "statCallout": "90.5% GLOBAL · 92.9% US/CAN RENEWAL",
+      "narration": "One hundred thirty-six million cardholders renew at over ninety percent.",
+      "keypoints": [
+        "Cardholders grew from 98.5M (2019) to 136.8M (2024)",
+        "92.9% North American renewal rate rivals SaaS monopolies"
+      ],
+      "visualProps": {
+        "title": "TOTAL COSTCO CARDHOLDERS (MILLIONS)",
+        "subtitle": "FY2019–FY2024 SEC FILINGS",
+        "unit": "M",
+        "trendNegative": false,
+        "points": [
+          {
+            "label": "2019",
+            "value": 98.5
+          },
+          {
+            "label": "2020",
+            "value": 105.5
+          },
+          {
+            "label": "2021",
+            "value": 111.6
+          },
+          {
+            "label": "2022",
+            "value": 118.9
+          },
+          {
+            "label": "2023",
+            "value": 127.9
+          },
+          {
+            "label": "2024",
+            "value": 136.8,
+            "callout": "136.8M MEMBERS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1320,
+      "durationFrames": 165,
+      "visual_module": "SplitCompare",
+      "kicker": "THE REAL BUSINESS MODEL",
+      "headline": "IT'S A SUBSCRIPTION, NOT A GROCER",
+      "statCallout": "$1.50 BAIT → $65/$130 ANNUAL FEE",
+      "narration": "Costco doesn't really sell hot dogs. It sells trust, and bills you every year for it.",
+      "keypoints": [
+        "The $1.50 combo is the cheapest customer-retention ad on Earth",
+        "Every renewal locks in pure high-margin recurring cash"
+      ],
+      "visualProps": {
+        "title": "ILLUSION VS LEDGER REALITY",
+        "left": {
+          "title": "WHAT YOU SEE",
+          "badge": "FRONT DOOR",
+          "value": "$1.50",
+          "bullets": [
+            "Cheap hot dog & rotisserie chicken",
+            "Thin 11% merchandise markup",
+            "Feels like a discount warehouse"
+          ]
+        },
+        "right": {
+          "title": "WHAT WALL ST. SEES",
+          "badge": "REAL ENGINE",
+          "value": "$4.8B/yr",
+          "bullets": [
+            "136.8M recurring cardholders",
+            "92.9% US/Canada renewal rate",
+            "52% of operating profit from fees"
+          ],
+          "isWinner": true
+        }
+      }
+    },
+    {
+      "id": "b11",
+      "startFrame": 1485,
+      "durationFrames": 135,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "LEDGER & LORE · CORPORATE FORENSICS",
+      "headline": "FOLLOW THE LEDGER.",
+      "statCallout": "NEXT: THE RAZOR & BLADE TRAP",
+      "narration": "Follow Ledger and Lore for more corporate forensics.",
+      "keypoints": [
+        "Subscribe to @LedgerAndLore",
+        "Full 10-K breakdown linked in description"
+      ],
+      "visualProps": {
+        "caption": "Ledger & Lore — Forensic Business Documentaries",
+        "credit": "@LEDGERANDLORE"
+      },
+      "asset_path": "art/gb-s01/costco_hotdog_combo.jpg",
+      "source_credit": "Source: Wikimedia Commons / Deans Charbal (CC BY-SA 4.0)"
+    }
+  ]
+}

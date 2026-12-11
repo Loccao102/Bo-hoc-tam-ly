@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Media Factory · Multi-Machine Studio Control Center",
   description:
-    "Điều phối render đa máy, quản trị 252 tập nội dung & QA tự động cho Loc Cao, Bò Học Tâm Lý và MindBull EN.",
+    "Điều phối render đa máy, quản trị nội dung & QA tự động cho hệ sinh thái 8 kênh Media Factory.",
 };
 
 export default function RootLayout({

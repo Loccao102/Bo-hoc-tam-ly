@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { promisify } from "node:util";
 import { NextRequest, NextResponse } from "next/server";
+import { ALL_CHANNEL_IDS, type ChannelId } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
@@ -13,14 +14,19 @@ const CHANNELS_CFG = path.join(SECRETS_DIR, "channels.json");
 const YT_CLIENT_SECRET = path.join(SECRETS_DIR, "youtube_client_secret.json");
 const TIKTOK_APP_CFG = path.join(SECRETS_DIR, "tiktok_app.json");
 const PUBLISH_LOG = path.join(REPO_ROOT, "content", "publish_log.json");
-const SCHEDULE_FILES: Record<ChannelKey, string> = {
-  bhtl: path.join(REPO_ROOT, "content", "schedule_bhtl_14d.json"),
-  loccao: path.join(REPO_ROOT, "content", "schedule_loccao.json"),
-  mindbull: path.join(REPO_ROOT, "content", "schedule_mindbull.json"),
-};
+type ChannelKey = ChannelId;
+const CHANNEL_KEYS: ChannelKey[] = ALL_CHANNEL_IDS;
 
-type ChannelKey = "bhtl" | "loccao" | "mindbull";
-const CHANNEL_KEYS: ChannelKey[] = ["bhtl", "loccao", "mindbull"];
+const SCHEDULE_FILES: Record<ChannelKey, string> = Object.fromEntries(
+  CHANNEL_KEYS.map((ch) => [
+    ch,
+    path.join(
+      REPO_ROOT,
+      "content",
+      ch === "bhtl" ? "schedule_bhtl_14d.json" : `schedule_${ch}.json`
+    ),
+  ])
+) as Record<ChannelKey, string>;
 
 function readJsonSafe<T>(filePath: string, fallback: T): T {
   try {
@@ -42,7 +48,18 @@ function getChannelStatuses() {
   const hasYoutubeClientSecret = fs.existsSync(YT_CLIENT_SECRET);
   const hasTiktokApp = Boolean(ttApp.client_key && ttApp.client_secret);
 
-  const channels: Record<
+  const channels = Object.fromEntries(
+    CHANNEL_KEYS.map((ch) => [
+      ch,
+      {
+        youtubeConnected: false,
+        facebookConnected: false,
+        tiktokConnected: false,
+        fbPageId: "",
+        tiktokName: "",
+      },
+    ])
+  ) as Record<
     ChannelKey,
     {
       youtubeConnected: boolean;
@@ -51,11 +68,7 @@ function getChannelStatuses() {
       fbPageId: string;
       tiktokName: string;
     }
-  > = {
-    bhtl: { youtubeConnected: false, facebookConnected: false, tiktokConnected: false, fbPageId: "", tiktokName: "" },
-    loccao: { youtubeConnected: false, facebookConnected: false, tiktokConnected: false, fbPageId: "", tiktokName: "" },
-    mindbull: { youtubeConnected: false, facebookConnected: false, tiktokConnected: false, fbPageId: "", tiktokName: "" },
-  };
+  >;
 
   for (const ch of CHANNEL_KEYS) {
     const ytTok = path.join(SECRETS_DIR, `yt_token_${ch}.json`);
@@ -95,11 +108,9 @@ export async function GET(req: NextRequest) {
   const episodeId = req.nextUrl.searchParams.get("episodeId");
   const status = getChannelStatuses();
   const history = readJsonSafe<unknown[]>(PUBLISH_LOG, []).slice(0, 50);
-  const schedules: Record<ChannelKey, unknown | null> = {
-    bhtl: readJsonSafe<unknown | null>(SCHEDULE_FILES.bhtl, null),
-    loccao: readJsonSafe<unknown | null>(SCHEDULE_FILES.loccao, null),
-    mindbull: readJsonSafe<unknown | null>(SCHEDULE_FILES.mindbull, null),
-  };
+  const schedules = Object.fromEntries(
+    CHANNEL_KEYS.map((ch) => [ch, readJsonSafe<unknown | null>(SCHEDULE_FILES[ch], null)])
+  ) as Record<ChannelKey, unknown | null>;
   const schedule = schedules.bhtl;
 
   if (episodeId) {
