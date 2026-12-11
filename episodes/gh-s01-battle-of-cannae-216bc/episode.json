@@ -1,0 +1,129 @@
+{
+  "id": "GH-S01",
+  "episodeId": "GH-S01",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Battle of Cannae (216 BC): Hannibal's Perfect Double Envelopment",
+  "subtitle": "MILITARY CAMPAIGN ARCHIVE · SECOND PUNIC WAR",
+  "fps": 30,
+  "totalFrames": 1650,
+  "audioFile": "audio/gh-s01-battle-of-cannae-216bc.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 300,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "AUGUST 2, 216 BC · APULIA, ITALY",
+      "headline": "50,000 MEN SURROUNDED 86,000 ROMANS",
+      "statCallout": "SECOND PUNIC WAR · CANNAE",
+      "narration": "On a single August afternoon in two hundred sixteen BC, fifty thousand outnumbered soldiers completely surrounded and destroyed an army of eighty-six thousand Romans.",
+      "highlight_words": ["fifty", "eighty-six", "Romans", "surrounded"],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "THEATER OF CANNAE (216 BC)",
+        "subtitle": "SOUTHERN ITALY · AUFIDUS RIVER PLAIN",
+        "fromCenter": [12.5, 41.9],
+        "center": [16.15, 41.3],
+        "fromScale": 1400,
+        "scale": 3400,
+        "highlightIsoCodes": ["380"],
+        "units": [
+          { "name": "Hannibal Barca", "faction": "ally", "strength": "50,000", "lon": 16.12, "lat": 41.28 },
+          { "name": "Roman Legions", "faction": "enemy", "strength": "86,000", "lon": 16.18, "lat": 41.32 }
+        ],
+        "routes": [
+          { "from": [12.5, 41.9], "via": [14.6, 41.7], "to": [16.15, 41.3], "label": "Roman March South", "color": "#DC2626" }
+        ],
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "Convex Center Bait", "active": true },
+          { "timeTag": "PHASE 2", "label": "Flank Collapse", "active": false },
+          { "timeTag": "PHASE 3", "label": "Ring Sealed", "active": false }
+        ],
+        "legendLeft": "POLYBIUS · HISTORIES BOOK III",
+        "legendRight": "216 BC · CANNAE"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 300,
+      "durationFrames": 360,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "TERRAIN ANALYSIS · APULIAN PLAIN",
+      "headline": "ROME PACKED ITS LEGIONS INTO A BATTERING RAM",
+      "statCallout": "86,000 LEGIONARIES",
+      "narration": "At Cannae in southern Italy, Roman commanders packed their legions into a massive battering ram designed to smash straight through Hannibal's center.",
+      "highlight_words": ["Cannae", "battering", "Hannibal's"],
+      "visualProps": {
+        "regionTitle": "AUFIDUS RIVER PLAIN · 3D TERRAIN",
+        "subtitle": "MAPLIBRE GL 3D FLYOVER",
+        "fromCenter": [15.4, 41.6],
+        "center": [16.15, 41.3],
+        "fromZoom": 6.5,
+        "zoom": 9.2,
+        "pitch": 58,
+        "bearing": -25,
+        "pins": [
+          { "label": "Cannae Battlefield", "lon": 16.15, "lat": 41.3, "tag": "KILL ZONE", "isDanger": true }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 660,
+      "durationFrames": 480,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "THE ELASTIC TRAPDOOR",
+      "headline": "THE DEEPER ROME PUSHED, THE TIGHTER THE RING CLOSED",
+      "statCallout": "DOUBLE ENVELOPMENT",
+      "narration": "Hannibal turned their own strength into a death trap. He bowed his weakest infantry forward like a curved trapdoor, deliberately giving ground step by step as the Romans surged ahead.",
+      "highlight_words": ["death", "trap", "curved", "trapdoor"],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "DOUBLE ENVELOPMENT MANEUVER",
+        "subtitle": "AFRICAN HEAVY FLANKS + CAVALRY SWEEP",
+        "center": [16.15, 41.3],
+        "scale": 4400,
+        "highlightIsoCodes": ["380"],
+        "routes": [
+          { "from": [16.05, 41.34], "via": [16.12, 41.38], "to": [16.22, 41.33], "label": "Left Pincer", "color": "#D4AF37" },
+          { "from": [16.06, 41.25], "via": [16.14, 41.22], "to": [16.22, 41.28], "label": "Right Pincer", "color": "#D4AF37" },
+          { "from": [16.24, 41.31], "via": [16.18, 41.31], "to": [16.13, 41.30], "label": "Roman Surge", "color": "#DC2626", "dashed": true }
+        ],
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "Convex Center Bait", "active": false },
+          { "timeTag": "PHASE 2", "label": "Flank Collapse", "active": true },
+          { "timeTag": "PHASE 3", "label": "Ring Sealed", "active": false }
+        ],
+        "legendLeft": "CARTHAGINIAN PINCER",
+        "legendRight": "ROMAN CENTER TRAPPED"
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 1140,
+      "durationFrames": 510,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "ANNIHILATION BEFORE SUNSET",
+      "headline": "OVER 50,000 ROMANS FELL IN ONE AFTERNOON",
+      "statCallout": "@ChronosAndCrown",
+      "narration": "Hannibal's elite African infantry swung inward from both sides while his cavalry swept behind the Roman rear, sealing the most famous double envelopment in military history. Over fifty thousand Romans fell before sunset. Follow Chronos and Crown for campaigns that rewrote history.",
+      "highlight_words": ["fifty", "thousand", "double", "envelopment"],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "AFTERMATH OF CANNAE (216 BC)",
+        "subtitle": "CHRONOS & CROWN · EPISODE 01",
+        "center": [15.8, 41.4],
+        "scale": 2800,
+        "highlightIsoCodes": ["380"],
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "Convex Center Bait", "active": false },
+          { "timeTag": "PHASE 2", "label": "Flank Collapse", "active": false },
+          { "timeTag": "PHASE 3", "label": "Ring Sealed", "active": true }
+        ],
+        "legendLeft": "CHRONOS & CROWN",
+        "legendRight": "ENGINE V6 · OBSIDIAN WAR ROOM"
+      }
+    }
+  ]
+}

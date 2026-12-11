@@ -25,8 +25,8 @@ PIPELINE_DIR = ROOT / "pipeline"
 VOICE_REF_BHTL = ROOT / "assets" / "voice_ref" / "bo_hoc_tam_ly_ref.wav"
 VOICE_REF_LOCCAO = ROOT / "assets" / "voice_ref" / "loc_cao_ref.wav"
 
-EN_CHANNELS = {"global-biz", "global-geo"}
-VI_CHANNELS = {"vn-teardown", "vn-history", "vn-sport"}
+EN_CHANNELS = {"global-biz", "global-geo", "global-history"}
+VI_CHANNELS = {"vn-teardown", "vn-history", "vn-sport", "vn-geo"}
 
 
 def sanitize_filename(name: str) -> str:

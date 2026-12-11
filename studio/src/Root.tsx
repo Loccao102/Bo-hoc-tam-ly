@@ -24,6 +24,7 @@ import {
 } from "./loccao";
 import rawBundle from "./episodes/activeBundle.json";
 import { ActiveEpisodeBundle } from "./types";
+import { GeoHistoryCoverV5 } from "./v5/GeoHistoryCoverV5";
 
 const bundle = rawBundle as unknown as ActiveEpisodeBundle;
 const longformBundle = rawBundle as unknown as LongformBundle;
@@ -235,6 +236,24 @@ export const RemotionRoot: React.FC = () => {
           durationInFrames: Math.max(30, props.bundle?.totalFrames || DEFAULT_LONG_BUNDLE.totalFrames),
           fps: props.bundle?.fps || DEFAULT_LONG_BUNDLE.fps,
         })}
+      />
+      <Composition
+        id="GeoHistoryCover-16x9"
+        component={GeoHistoryCoverV5}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={{ bundle: DEFAULT_LONG_BUNDLE }}
+      />
+      <Composition
+        id="GeoHistoryCover-9x16"
+        component={GeoHistoryCoverV5}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle: DEFAULT_SHORT_BUNDLE }}
       />
     </>
   );

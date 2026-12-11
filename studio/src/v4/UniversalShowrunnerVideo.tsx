@@ -26,6 +26,10 @@ import { CostBreakdown } from "./CostBreakdown";
 import { ExplodedLayer } from "./ExplodedLayer";
 import { TacticalMap, VietnamMap } from "./TacticalMap";
 import { TacticalPitch } from "./TacticalPitch";
+import { AtlasAndAshV5 } from "../v5/channels/AtlasAndAshV5";
+import { BoHocDiaLyV5 } from "../v5/channels/BoHocDiaLyV5";
+import { BoHocLichSuV5 } from "../v5/channels/BoHocLichSuV5";
+import { ChronosAndCrownV5 } from "../v5/channels/ChronosAndCrownV5";
 import { AtlasAndAshVideo } from "./channels/AtlasAndAshVideo";
 import { BoBocGiaVideo } from "./channels/BoBocGiaVideo";
 import { BoHocLichSuVideo } from "./channels/BoHocLichSuVideo";
@@ -713,13 +717,19 @@ export const UniversalShowrunnerVideo: React.FC<UniversalShowrunnerVideoProps> =
     return <LedgerAndLoreVideo bundle={bundle} mode={mode} noMusic={noMusic} />;
   }
   if (bundle.channel === "global-geo") {
-    return <AtlasAndAshVideo bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return <AtlasAndAshV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
+  }
+  if (bundle.channel === "vn-geo") {
+    return <BoHocDiaLyV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
   }
   if (bundle.channel === "vn-sport") {
     return <SaBan90Video bundle={bundle} mode={mode} noMusic={noMusic} />;
   }
   if (bundle.channel === "vn-history") {
-    return <BoHocLichSuVideo bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return <BoHocLichSuV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
+  }
+  if (bundle.channel === "global-history") {
+    return <ChronosAndCrownV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
   }
   if (bundle.channel === "vn-teardown") {
     return <BoBocGiaVideo bundle={bundle} mode={mode} noMusic={noMusic} />;

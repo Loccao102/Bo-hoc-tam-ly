@@ -3,14 +3,20 @@ import { BullMood, BullPose, BullProp, OutfitId } from "../types";
 export type ShowrunnerChannelId =
   | "global-biz"
   | "global-geo"
+  | "vn-geo"
   | "vn-sport"
   | "vn-history"
+  | "global-history"
   | "vn-teardown";
 
 export type VisualModuleType =
   | "KenBurnsPhoto"
+  | "ParallaxArchive25D"
   | "VietnamMap"
   | "TacticalMap"
+  | "GeoMapV5"
+  | "MapLibre3DFlyover"
+  | "TacticalBattleV5"
   | "TacticalPitch"
   | "BarChart"
   | "LineChart"
@@ -34,6 +40,7 @@ export interface ChannelTheme {
   name: string;
   tagline: string;
   lang: "en" | "vi";
+  engine: "v4-biz" | "v4-sport" | "v4-teardown" | "v5-geo" | "v5-history";
   bg: string;
   bgSecondary: string;
   surface: string;
@@ -58,6 +65,7 @@ export const CHANNEL_THEMES: Record<ShowrunnerChannelId, ChannelTheme> = {
     name: "Ledger & Lore",
     tagline: "CORPORATE FORENSICS",
     lang: "en",
+    engine: "v4-biz",
     bg: "#0D1117",
     bgSecondary: "#161B22",
     surface: "#161B22",
@@ -80,28 +88,53 @@ export const CHANNEL_THEMES: Record<ShowrunnerChannelId, ChannelTheme> = {
     name: "Atlas & Ash",
     tagline: "GEOPOLITICAL INTEL",
     lang: "en",
-    bg: "#1C1917",
-    bgSecondary: "#292524",
-    surface: "#292524",
-    surfaceAlt: "#E7E5E4",
-    gridColor: "rgba(231, 229, 228, 0.09)",
-    text: "#E7E5E4",
+    engine: "v5-geo",
+    bg: "#141210",
+    bgSecondary: "#1F1B18",
+    surface: "#241F1B",
+    surfaceAlt: "#E8E1D5",
+    gridColor: "rgba(232, 225, 213, 0.08)",
+    text: "#F5EFE6",
     textMuted: "#A8A29E",
     accent: "#DC2626",
     accentSecondary: "#D97706",
     danger: "#DC2626",
     positive: "#65A30D",
-    border: "rgba(231, 229, 228, 0.22)",
+    border: "rgba(232, 225, 213, 0.22)",
     isDark: true,
     defaultOutfit: "explorer",
     usesBullHost: false,
     badgeText: "ATLAS & ASH",
+  },
+  "vn-geo": {
+    id: "vn-geo",
+    name: "Bò Học Địa Lý",
+    tagline: "BẢN ĐỒ & ĐỊA CHÍNH TRỊ",
+    lang: "vi",
+    engine: "v5-geo",
+    bg: "#0B1622",
+    bgSecondary: "#122336",
+    surface: "#162A40",
+    surfaceAlt: "#E2E8F0",
+    gridColor: "rgba(56, 189, 248, 0.09)",
+    text: "#F8FAFC",
+    textMuted: "#94A3B8",
+    accent: "#0EA5E9",
+    accentSecondary: "#F59E0B",
+    danger: "#EF4444",
+    positive: "#10B981",
+    border: "rgba(56, 189, 248, 0.28)",
+    isDark: true,
+    defaultOutfit: "explorer",
+    usesBullHost: true,
+    badgeText: "BÒ HỌC ĐỊA LÝ",
   },
   "vn-sport": {
     id: "vn-sport",
     name: "Sa Bàn 90'",
     tagline: "PHÂN TÍCH CHIẾN THUẬT",
     lang: "vi",
+    engine: "v4-sport",
     bg: "#064E3B",
     bgSecondary: "#043A2C",
     surface: "#065F46",
@@ -124,28 +157,53 @@ export const CHANNEL_THEMES: Record<ShowrunnerChannelId, ChannelTheme> = {
     name: "Bò Học Lịch Sử",
     tagline: "SỬ VIỆT TRÊN GIẤY DÓ",
     lang: "vi",
-    bg: "#18181B",
-    bgSecondary: "#27272A",
-    surface: "#232120",
-    surfaceAlt: "#2E2925",
+    engine: "v5-history",
+    bg: "#17120E",
+    bgSecondary: "#221A14",
+    surface: "#231B15",
+    surfaceAlt: "#F5EAD6",
     gridColor: "rgba(217, 119, 6, 0.1)",
     text: "#FEF3C7",
     textMuted: "#D6C5A3",
     accent: "#D97706",
     accentSecondary: "#991B1B",
-    danger: "#991B1B",
+    danger: "#DC2626",
     positive: "#D97706",
-    border: "rgba(217, 119, 6, 0.35)",
+    border: "rgba(217, 119, 6, 0.38)",
     isDark: true,
     defaultOutfit: "explorer",
     usesBullHost: true,
     badgeText: "BÒ HỌC LỊCH SỬ",
+  },
+  "global-history": {
+    id: "global-history",
+    name: "Chronos & Crown",
+    tagline: "MILITARY CAMPAIGNS & EMPIRES",
+    lang: "en",
+    engine: "v5-history",
+    bg: "#0F1014",
+    bgSecondary: "#181A20",
+    surface: "#1B1E26",
+    surfaceAlt: "#E5DFD3",
+    gridColor: "rgba(212, 175, 55, 0.09)",
+    text: "#F5F0E6",
+    textMuted: "#9CA3AF",
+    accent: "#D4AF37",
+    accentSecondary: "#B91C1C",
+    danger: "#DC2626",
+    positive: "#D4AF37",
+    border: "rgba(212, 175, 55, 0.32)",
+    isDark: true,
+    defaultOutfit: "explorer",
+    usesBullHost: false,
+    badgeText: "CHRONOS & CROWN",
   },
   "vn-teardown": {
     id: "vn-teardown",
     name: "Bò Bóc Giá",
     tagline: "BÓC TÁCH GIÁ VỐN & VẬT LIỆU",
     lang: "vi",
+    engine: "v4-teardown",
     bg: "#0F172A",
     bgSecondary: "#1E293B",
     surface: "#1E293B",
@@ -181,62 +239,14 @@ export interface CowMoodMapping {
 }
 
 export const COW_MOOD_MAP: Record<CowMood, CowMoodMapping> = {
-  strategist: {
-    mood: "confident",
-    pose: "point_side",
-    prop: "clipboard",
-    lookAt: "left",
-    label: "CHIẾN LƯỢC",
-  },
-  amazed: {
-    mood: "excited",
-    pose: "point_up",
-    prop: "lightbulb",
-    lookAt: "audience",
-    label: "BẤT NGỜ",
-  },
-  explaining: {
-    mood: "neutral",
-    pose: "present",
-    prop: "none",
-    lookAt: "audience",
-    label: "GIẢI THÍCH",
-  },
-  solemn: {
-    mood: "sad",
-    pose: "talk",
-    prop: "none",
-    lookAt: "down",
-    label: "TRẦM LẮNG",
-  },
-  shocked: {
-    mood: "shocked",
-    pose: "shrug",
-    prop: "none",
-    lookAt: "audience",
-    label: "SỐC",
-  },
-  detective: {
-    mood: "curious",
-    pose: "hold_prop",
-    prop: "magnifying_glass",
-    lookAt: "left",
-    label: "ĐIỀU TRA",
-  },
-  calculating: {
-    mood: "thinking",
-    pose: "think_chin",
-    prop: "stopwatch",
-    lookAt: "up",
-    label: "TÍNH TOÁN",
-  },
-  skeptical: {
-    mood: "skeptical",
-    pose: "shrug",
-    prop: "magnifying_glass",
-    lookAt: "right",
-    label: "NGHI NGỜ",
-  },
+  strategist: { mood: "confident", pose: "point_side", prop: "clipboard", lookAt: "left", label: "CHIẾN LƯỢC" },
+  amazed: { mood: "excited", pose: "point_up", prop: "lightbulb", lookAt: "audience", label: "BẤT NGỜ" },
+  explaining: { mood: "neutral", pose: "present", prop: "none", lookAt: "audience", label: "GIẢI THÍCH" },
+  solemn: { mood: "sad", pose: "talk", prop: "none", lookAt: "down", label: "TRẦM LẮNG" },
+  shocked: { mood: "shocked", pose: "shrug", prop: "none", lookAt: "audience", label: "SỐC" },
+  detective: { mood: "curious", pose: "hold_prop", prop: "magnifying_glass", lookAt: "left", label: "ĐIỀU TRA" },
+  calculating: { mood: "thinking", pose: "think_chin", prop: "stopwatch", lookAt: "up", label: "TÍNH TOÁN" },
+  skeptical: { mood: "skeptical", pose: "shrug", prop: "magnifying_glass", lookAt: "right", label: "NGHI NGỜ" },
 };
 
 export interface ShowrunnerBeat {
@@ -251,7 +261,10 @@ export interface ShowrunnerBeat {
   statCallout?: string;
   cow_mood?: CowMood;
   asset_path?: string;
+  cutout_path?: string;
   source_credit?: string;
+  highlight_words?: string[];
+  wordTimings?: Array<{ word: string; startFrame: number; endFrame: number }>;
   visualProps?: Record<string, unknown>;
 }
 

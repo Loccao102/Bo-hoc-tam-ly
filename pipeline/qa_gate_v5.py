@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Pre-render Channel Isolation & Media QA Gate for Media Factory v5.
+
+Prevents:
+  1. Cross-channel visual_module collisions (e.g. TacticalPitch inside vn-history).
+  2. Blank dark boxes when KenBurnsPhoto / ParallaxArchive25D lacks asset_path and fallback center.
+  3. Missing mascot isolation (e.g. cow_mood accidentally set on non-mascot channels).
+
+Usage:
+  python pipeline/qa_gate_v5.py <path-to-episode.json>
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+CHANNEL_RULES: dict[str, dict[str, Any]] = {
+    "global-geo": {
+        "uses_mascot": False,
+        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+    },
+    "vn-geo": {
+        "uses_mascot": True,
+        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+    },
+    "vn-history": {
+        "uses_mascot": True,
+        "allowed": {"TacticalBattleV5", "GeoMapV5", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+    },
+    "global-history": {
+        "uses_mascot": False,
+        "allowed": {"TacticalBattleV5", "GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+    },
+    "global-biz": {
+        "uses_mascot": False,
+        "allowed": {"LineChart", "BarChart", "CostBreakdown", "NewspaperZoom", "KenBurnsPhoto", "SplitCompare"},
+    },
+    "vn-sport": {
+        "uses_mascot": False,
+        "allowed": {"TacticalPitch", "BarChart", "LineChart", "SplitCompare", "KenBurnsPhoto"},
+    },
+    "vn-teardown": {
+        "uses_mascot": True,
+        "allowed": {"ExplodedLayer", "CostBreakdown", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+    },
+}
+
+
+def validate_episode(ep_path: Path) -> list[str]:
+    data = json.loads(ep_path.read_text(encoding="utf-8"))
+    channel = str(data.get("channel") or "").strip().lower()
+    errors: list[str] = []
+
+    if channel not in CHANNEL_RULES:
+        errors.append(f"Unknown or unconfigured v5 channel '{channel}'.")
+        return errors
+
+    rule = CHANNEL_RULES[channel]
+    beats = data.get("beats") or []
+    for idx, beat in enumerate(beats):
+        bid = beat.get("id") or f"beat_{idx + 1}"
+        mod = str(beat.get("visual_module") or "KenBurnsPhoto")
+        vp = beat.get("visualProps") or {}
+
+        if mod not in rule["allowed"]:
+            errors.append(f"[{bid}] Module '{mod}' is NOT allowed in isolated channel '{channel}'.")
+
+        if not rule["uses_mascot"] and beat.get("cow_mood"):
+            errors.append(f"[{bid}] Channel '{channel}' forbids mascot, but cow_mood='{beat['cow_mood']}' is set.")
+
+        if mod in {"KenBurnsPhoto", "ParallaxArchive25D"}:
+            has_img = bool(beat.get("asset_path") or vp.get("src"))
+            has_geo_fallback = isinstance(vp.get("center"), list) and len(vp["center"]) == 2
+            if not has_img and not has_geo_fallback:
+                errors.append(
+                    f"[{bid}] '{mod}' has no asset_path/src AND no visualProps.center fallback (would render blank frame)."
+                )
+
+    return errors
+
+
+def main() -> int:
+    if len(sys.argv) < 2:
+        print("Usage: python pipeline/qa_gate_v5.py <episode.json>")
+        return 2
+    ep_path = Path(sys.argv[1])
+    if not ep_path.exists():
+        print(f"File not found: {ep_path}")
+        return 2
+    errs = validate_episode(ep_path)
+    if errs:
+        print("QA GATE V5 FAILED:")
+        for e in errs:
+            print("  -", e)
+        return 1
+    print(f"QA GATE V5 PASSED: {ep_path.name}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

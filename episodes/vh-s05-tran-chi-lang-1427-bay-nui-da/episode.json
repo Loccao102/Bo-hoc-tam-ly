@@ -1,0 +1,164 @@
+{
+  "id": "VH-S05",
+  "episodeId": "VH-S05",
+  "channel": "vn-history",
+  "format": "short",
+  "title": "Trận Chi Lăng 1427: Cái bẫy thung lũng 20 km chém tướng Liễu Thăng",
+  "subtitle": "HỒ SƠ CHIẾN DỊCH · ĐẠI VIỆT SỬ KÝ TOÀN THƯ",
+  "fps": 30,
+  "totalFrames": 1680,
+  "audioFile": "audio/vh-s05-tran-chi-lang-1427-bay-nui-da.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 270,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "HỒ SƠ SỬ VIỆT · THÁNG 10/1427",
+      "headline": "TƯỚNG LIỄU THĂNG TỬ TRẬN NGAY NGÀY ĐẦU TIÊN",
+      "statCallout": "10 VẠN VIỆN BINH NHÀ MINH",
+      "narration": "Mười vạn viện binh nhà Minh vừa bước vào một thung lũng hẹp ở Lạng Sơn thì chính tổng chỉ huy Liễu Thăng đã mất mạng ngay trong ngày đầu tiên.",
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "regionTitle": "MẶT TRẬN ẢI CHI LĂNG – LẠNG SƠN (1427)",
+        "subtitle": "SA BÀN QUÂN SỰ ĐẠI VIỆT V5",
+        "fromCenter": [106.4, 21.3],
+        "center": [106.56, 21.65],
+        "fromScale": 3200,
+        "scale": 5400,
+        "highlightIsoCodes": ["704"],
+        "units": [
+          { "name": "Quân Lam Sơn (Lê Sát)", "faction": "ally", "strength": "Phục binh", "lon": 106.48, "lat": 21.62 },
+          { "name": "Viện binh Liễu Thăng", "faction": "enemy", "strength": "10 vạn quân", "lon": 106.72, "lat": 21.88 }
+        ],
+        "routes": [
+          { "from": [106.72, 21.88], "via": [106.64, 21.74], "to": [106.56, 21.65], "label": "Liễu Thăng tiến vào ải", "color": "#DC2626" }
+        ],
+        "phases": [
+          { "timeTag": "PHA 1", "label": "Nhử địch qua Pha Lũy", "active": true },
+          { "timeTag": "PHA 2", "label": "Khóa chặt núi Mã Yên", "active": false },
+          { "timeTag": "PHA 3", "label": "Tổng phản công Xương Giang", "active": false }
+        ],
+        "legendLeft": "◆ ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN X",
+        "legendRight": "THUNG LŨNG CHI LĂNG · DÀI ~20 KM"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 270,
+      "durationFrames": 330,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "ĐỊA HÌNH TỬ ĐỊA · LẠNG SƠN",
+      "headline": "THUNG LŨNG ĐÁ VÔI DÀI 20 KM KẸP CHẶT KỴ BINH",
+      "statCallout": "NÚI CAI KINH · NÚI BẢO ĐÀI",
+      "narration": "Thay vì đánh trực diện, Lê Lợi chọn Ải Chi Lăng làm tử địa: một thung lũng dài gần hai mươi cây số, hai bên là vách núi đá vôi dựng đứng, ở giữa là đường hẹp và đầm lầy.",
+      "cow_mood": "calculating",
+      "visualProps": {
+        "projection": "vietnam",
+        "regionTitle": "CÁI PHỄU ĐỊA HÌNH CHI LĂNG – MÃ YÊN",
+        "subtitle": "TRẬN ĐỊA PHỤC KÍCH HAI SƯỜN NÚI",
+        "fromCenter": [106.56, 21.65],
+        "center": [106.54, 21.61],
+        "fromScale": 5200,
+        "scale": 6800,
+        "highlightIsoCodes": ["704"],
+        "units": [
+          { "name": "Trần Lựu (Nhử địch)", "faction": "ally", "strength": "Giả thua", "lon": 106.52, "lat": 21.58 },
+          { "name": "Kỵ binh Liễu Thăng", "faction": "enemy", "strength": "Tiên phong", "lon": 106.58, "lat": 21.66 }
+        ],
+        "routes": [
+          { "from": [106.62, 21.70], "via": [106.56, 21.63], "to": [106.53, 21.59], "label": "Đuổi theo Trần Lựu", "color": "#DC2626" },
+          { "from": [106.47, 21.62], "via": [106.51, 21.61], "to": [106.54, 21.60], "label": "Đổ quân từ núi Mã Yên", "color": "#F59E0B", "dashed": true }
+        ],
+        "phases": [
+          { "timeTag": "PHA 1", "label": "Nhử địch qua Pha Lũy", "active": false },
+          { "timeTag": "PHA 2", "label": "Khóa chặt núi Mã Yên", "active": true },
+          { "timeTag": "PHA 3", "label": "Tổng phản công Xương Giang", "active": false }
+        ],
+        "legendLeft": "▲ HAI BÊN VÁCH ĐÁ VÔI · GIỮA LÀ ĐẦM LẦY",
+        "legendRight": "NGÀY 10/10/1427"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 600,
+      "durationFrames": 360,
+      "visual_module": "LineChart",
+      "kicker": "HIỆU ỨNG DOMINO CHIẾN DỊCH",
+      "headline": "SỤP ĐỔ LIÊN HOÀN CHỈ TRONG 25 NGÀY",
+      "statCallout": "TỪ 10 VẠN XUỐNG TAN RÃ",
+      "narration": "Ngay khi ngựa chiến sa lầy, pháo hiệu nổ vang. Quân phục kích của Lê Sát và Lưu Nhân Chú từ hai sườn núi đổ ập xuống, chém chết Liễu Thăng ngay tại trận.",
+      "cow_mood": "amazed",
+      "visualProps": {
+        "title": "ĐÀ TAN RÃ VIỆN BINH NHÀ MINH (10/1427 – 11/1427)",
+        "subtitle": "SỨC CHIẾN ĐẤU ƯỚC LƯỢNG THEO MỐC TRẬN ĐÁNH",
+        "unit": "%",
+        "thresholdValue": 50,
+        "thresholdLabel": "▲ NGƯỠNG VỠ TRẬN CHỈ HUY (50%)",
+        "points": [
+          { "label": "Pha Lũy", "value": 100, "callout": "10 VẠN QUÂN TIẾN VÀO" },
+          { "label": "Chi Lăng", "value": 58, "callout": "LIỄU THĂNG TỬ TRẬN", "isDanger": true },
+          { "label": "Cần Trạm", "value": 36 },
+          { "label": "Xương Giang", "value": 12, "callout": "TAN RÃ HOÀN TOÀN", "isDanger": true }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 960,
+      "durationFrames": 360,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "TOÀN THẮNG · HỘI THỀ ĐÔNG QUAN",
+      "headline": "CHẤM DỨT 20 NĂM ĐÔ HỘ CỦA NHÀ MINH",
+      "statCallout": "CHI LĂNG – XƯƠNG GIANG 1427",
+      "narration": "Mất chủ tướng, đại quân Minh tan vỡ liên hoàn tại Cần Trạm và Xương Giang, buộc Vương Thông phải xin hàng và chấm dứt hai mươi năm đô hộ.",
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "regionTitle": "ĐẠI THẮNG CHI LĂNG – XƯƠNG GIANG (1427)",
+        "subtitle": "ĐÔNG QUAN ĐẦU HÀNG · ĐẠI VIỆT ĐỘC LẬP",
+        "center": [106.2, 21.3],
+        "scale": 3400,
+        "highlightIsoCodes": ["704"],
+        "pins": [
+          { "label": "Ải Chi Lăng", "lon": 106.56, "lat": 21.65, "tag": "CHÉM LIỄU THĂNG", "isDanger": true },
+          { "label": "Thành Xương Giang", "lon": 106.20, "lat": 21.27, "tag": "TIÊU DIỆT VIỆN BINH", "isDanger": true },
+          { "label": "Đông Quan (Thăng Long)", "lon": 105.85, "lat": 21.03, "tag": "VƯƠNG THÔNG XIN HÀNG" }
+        ],
+        "routes": [
+          { "from": [106.56, 21.65], "via": [106.38, 21.45], "to": [106.20, 21.27], "label": "Truy kích Xương Giang", "color": "#F59E0B" }
+        ],
+        "phases": [
+          { "timeTag": "PHA 1", "label": "Nhử địch qua Pha Lũy", "active": false },
+          { "timeTag": "PHA 2", "label": "Khóa chặt núi Mã Yên", "active": false },
+          { "timeTag": "PHA 3", "label": "Tổng phản công Xương Giang", "active": true }
+        ],
+        "legendLeft": "◆ ĐỘC LẬP ĐẠI VIỆT · TRIỀU LÊ SƠ",
+        "legendRight": "NĂM 1427"
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1320,
+      "durationFrames": 360,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "BÌNH LUẬN SỬ VIỆT",
+      "headline": "CHI LĂNG 1427 HAY BẠCH ĐẰNG 938 ĐỈNH HƠN?",
+      "statCallout": "@BoHocLichSu",
+      "narration": "Theo bạn, trận Chi Lăng năm một nghìn bốn trăm hai mươi bảy hay Bạch Đằng năm chín trăm ba mươi tám là màn phục kích hoàn hảo hơn? Bình luận nhé.",
+      "cow_mood": "explaining",
+      "visualProps": {
+        "projection": "vietnam",
+        "regionTitle": "BÒ HỌC LỊCH SỬ · SA BÀN V5",
+        "subtitle": "THEO DÕI ĐỂ XEM TIẾP TẬP SAU",
+        "center": [106.4, 21.1],
+        "scale": 2800,
+        "highlightIsoCodes": ["704"],
+        "legendLeft": "BÒ HỌC LỊCH SỬ",
+        "legendRight": "ENGINE V5 · NOTO SERIF"
+      }
+    }
+  ]
+}
