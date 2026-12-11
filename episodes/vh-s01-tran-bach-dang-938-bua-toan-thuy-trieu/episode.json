@@ -25,19 +25,58 @@
       ],
       "cow_mood": "strategist",
       "visualProps": {
+        "projection": "vietnam",
         "regionTitle": "CHIẾN TRƯỜNG CỬA SÔNG BẠCH ĐẰNG (938)",
         "subtitle": "HƯỚNG TIẾN CÔNG THỦY QUÂN NAM HÁN",
-        "zoomTarget": { "x": 475, "y": 152, "scale": 1.35 },
+        "fromCenter": [
+          106.0,
+          20.9
+        ],
+        "center": [
+          106.75,
+          21.0
+        ],
+        "fromScale": 9000,
+        "scale": 22000,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": false,
         "pins": [
-          { "label": "Hải Môn (Vua Nam Hán)", "x": 565, "y": 98, "year": "TIẾP ỨNG" },
-          { "label": "Bạch Đằng (Bãi cọc)", "x": 486, "y": 158, "year": "938", "isDanger": true },
-          { "label": "Cổ Loa", "x": 432, "y": 144, "year": "ĐẠI BẢN DOANH" }
+          {
+            "label": "Hải Môn (Vua Nam Hán)",
+            "lon": 107.35,
+            "lat": 20.85,
+            "tag": "TIẾP ỨNG"
+          },
+          {
+            "label": "Bạch Đằng (Bãi cọc)",
+            "lon": 106.8,
+            "lat": 20.93,
+            "tag": "938",
+            "isDanger": true
+          },
+          {
+            "label": "Cổ Loa",
+            "lon": 105.88,
+            "lat": 21.11,
+            "tag": "ĐẠI BẢN DOANH"
+          }
         ],
         "routes": [
           {
-            "from": [565, 98],
-            "via": [535, 138],
-            "to": [486, 158],
+            "from": [
+              107.35,
+              20.85
+            ],
+            "via": [
+              107.05,
+              20.88
+            ],
+            "to": [
+              106.8,
+              20.93
+            ],
             "label": "2 vạn quân Hoằng Tháo",
             "color": "#991B1B",
             "dashed": false
@@ -89,11 +128,29 @@
         "unit": "m",
         "trendNegative": true,
         "points": [
-          { "label": "06:00", "value": 1.2 },
-          { "label": "09:00", "value": 2.6 },
-          { "label": "11:30", "value": 3.4, "callout": "TRIỀU CƯỜNG: NHỬ ĐỊCH" },
-          { "label": "14:00", "value": 2.1 },
-          { "label": "16:30", "value": 0.6, "callout": "TRIỀU KIỆT: SẬP BẪY", "isDanger": true }
+          {
+            "label": "06:00",
+            "value": 1.2
+          },
+          {
+            "label": "09:00",
+            "value": 2.6
+          },
+          {
+            "label": "11:30",
+            "value": 3.4,
+            "callout": "TRIỀU CƯỜNG: NHỬ ĐỊCH"
+          },
+          {
+            "label": "14:00",
+            "value": 2.1
+          },
+          {
+            "label": "16:30",
+            "value": 0.6,
+            "callout": "TRIỀU KIỆT: SẬP BẪY",
+            "isDanger": true
+          }
         ]
       }
     },
@@ -131,27 +188,74 @@
       ],
       "cow_mood": "strategist",
       "visualProps": {
+        "projection": "vietnam",
         "regionTitle": "PHA 1: NHỬ ĐỊCH LÚC TRIỀU CƯỜNG",
         "subtitle": "THUYỀN NHẸ ĐẠI VIỆT KÉO ĐỊCH VÀO SÂU TRONG SÔNG",
-        "zoomTarget": { "x": 482, "y": 156, "scale": 1.55 },
+        "fromCenter": [
+          106.75,
+          21.0
+        ],
+        "center": [
+          106.75,
+          20.98
+        ],
+        "fromScale": 22000,
+        "scale": 26000,
+        "highlightIsoCodes": [
+          "704"
+        ],
         "pins": [
-          { "label": "Cửa biển Bạch Đằng", "x": 518, "y": 168, "year": "TRIỀU LÊN" },
-          { "label": "Bãi cọc ngầm", "x": 486, "y": 158, "year": "NGẬP SÂU", "isDanger": true },
-          { "label": "Thượng lưu (Phục binh)", "x": 448, "y": 146, "year": "NGÔ QUYỀN" }
+          {
+            "label": "Cửa biển Bạch Đằng",
+            "lon": 106.98,
+            "lat": 20.85,
+            "tag": "TRIỀU LÊN"
+          },
+          {
+            "label": "Bãi cọc ngầm",
+            "lon": 106.8,
+            "lat": 20.93,
+            "tag": "NGẬP SÂU",
+            "isDanger": true
+          },
+          {
+            "label": "Thượng lưu (Phục binh)",
+            "lon": 106.62,
+            "lat": 21.02,
+            "tag": "NGÔ QUYỀN"
+          }
         ],
         "routes": [
           {
-            "from": [518, 168],
-            "via": [486, 158],
-            "to": [456, 150],
+            "from": [
+              106.98,
+              20.85
+            ],
+            "via": [
+              106.8,
+              20.93
+            ],
+            "to": [
+              106.65,
+              21.0
+            ],
             "label": "Hoằng Tháo đuổi theo",
             "color": "#991B1B",
             "dashed": false
           },
           {
-            "from": [498, 162],
-            "via": [472, 146],
-            "to": [448, 146],
+            "from": [
+              106.88,
+              20.89
+            ],
+            "via": [
+              106.74,
+              20.97
+            ],
+            "to": [
+              106.62,
+              21.02
+            ],
             "label": "Thuyền nhẹ giả thua",
             "color": "#D97706",
             "dashed": true
@@ -213,27 +317,75 @@
       ],
       "cow_mood": "amazed",
       "visualProps": {
+        "projection": "vietnam",
         "regionTitle": "PHA 2: TỔNG PHẢN CÔNG LÚC TRIỀU RÚT",
         "subtitle": "DÒNG NƯỚC RÚT XIẾT ĐẨY THUYỀN ĐỊCH VÀO BÃI CỌC",
-        "zoomTarget": { "x": 482, "y": 156, "scale": 1.6 },
+        "fromCenter": [
+          106.75,
+          20.98
+        ],
+        "center": [
+          106.78,
+          20.96
+        ],
+        "fromScale": 26000,
+        "scale": 28000,
+        "highlightIsoCodes": [
+          "704"
+        ],
         "pins": [
-          { "label": "Chủ lực Ngô Quyền", "x": 448, "y": 146, "year": "XUÔI DÒNG" },
-          { "label": "Bãi cọc nhô lên", "x": 486, "y": 158, "year": "SẬP BẪY", "isDanger": true },
-          { "label": "Đường ra biển bị khóa", "x": 518, "y": 168, "year": "VỠ TRẬN", "isDanger": true }
+          {
+            "label": "Chủ lực Ngô Quyền",
+            "lon": 106.62,
+            "lat": 21.02,
+            "tag": "XUÔI DÒNG"
+          },
+          {
+            "label": "Bãi cọc nhô lên",
+            "lon": 106.8,
+            "lat": 20.93,
+            "tag": "SẬP BẪY",
+            "isDanger": true
+          },
+          {
+            "label": "Đường ra biển bị khóa",
+            "lon": 106.98,
+            "lat": 20.85,
+            "tag": "VỠ TRẬN",
+            "isDanger": true
+          }
         ],
         "routes": [
           {
-            "from": [448, 146],
-            "via": [468, 152],
-            "to": [486, 158],
+            "from": [
+              106.62,
+              21.02
+            ],
+            "via": [
+              106.71,
+              20.97
+            ],
+            "to": [
+              106.8,
+              20.93
+            ],
             "label": "Phản công xuôi dòng",
             "color": "#D97706",
             "dashed": false
           },
           {
-            "from": [472, 134],
-            "via": [480, 146],
-            "to": [486, 158],
+            "from": [
+              106.7,
+              21.08
+            ],
+            "via": [
+              106.76,
+              21.0
+            ],
+            "to": [
+              106.8,
+              20.93
+            ],
             "label": "Phục binh bờ Bắc",
             "color": "#F59E0B",
             "dashed": true
@@ -260,10 +412,29 @@
         "subtitle": "BIÊN ĐỘ NƯỚC RÚT & TỔN THẤT THỦY QUÂN NAM HÁN",
         "unit": "%",
         "bars": [
-          { "label": "Độ ngập cọc (Trưa)", "value": 100, "displayValue": "100% kín" },
-          { "label": "Lộ đầu cọc (Chiều)", "value": 90, "displayValue": "Lộ sắc nhọn", "highlight": true },
-          { "label": "Quân địch thiệt mạng", "value": 60, "displayValue": ">50%", "isDanger": true },
-          { "label": "Viện binh cứu kịp", "value": 5, "displayValue": "0%", "isDanger": true }
+          {
+            "label": "Độ ngập cọc (Trưa)",
+            "value": 100,
+            "displayValue": "100% kín"
+          },
+          {
+            "label": "Lộ đầu cọc (Chiều)",
+            "value": 90,
+            "displayValue": "Lộ sắc nhọn",
+            "highlight": true
+          },
+          {
+            "label": "Quân địch thiệt mạng",
+            "value": 60,
+            "displayValue": ">50%",
+            "isDanger": true
+          },
+          {
+            "label": "Viện binh cứu kịp",
+            "value": 5,
+            "displayValue": "0%",
+            "isDanger": true
+          }
         ]
       }
     },

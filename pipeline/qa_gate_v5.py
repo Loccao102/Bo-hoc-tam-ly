@@ -70,6 +70,14 @@ def validate_episode(ep_path: Path) -> list[str]:
         if not rule["uses_mascot"] and beat.get("cow_mood"):
             errors.append(f"[{bid}] Channel '{channel}' forbids mascot, but cow_mood='{beat['cow_mood']}' is set.")
 
+        if mod in {"TacticalMap", "GeoMapV5", "VietnamMap", "MapLibre3DFlyover", "TacticalBattleV5"}:
+            legacy_pin = any(("x" in q or "y" in q) and "lon" not in q for q in (vp.get("pins") or []))
+            if "zoomTarget" in vp or legacy_pin:
+                errors.append(
+                    f"[{bid}] '{mod}' dùng schema bản đồ cũ (zoomTarget / pins x,y). "
+                    "v5 cần center[lon,lat], scale, pins{lon,lat,tag}, routes[lon,lat] -> bản đồ sẽ trống."
+                )
+
         if mod in {"KenBurnsPhoto", "ParallaxArchive25D"}:
             has_img = bool(beat.get("asset_path") or vp.get("src"))
             has_geo_fallback = isinstance(vp.get("center"), list) and len(vp["center"]) == 2

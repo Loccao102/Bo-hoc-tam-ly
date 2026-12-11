@@ -23,56 +23,67 @@
         "Only habitable terra nullius outside Antarctica"
       ],
       "visualProps": {
+        "projection": "mercator",
         "regionTitle": "EGYPT–SUDAN BORDER ANOMALY",
         "subtitle": "NORTHEAST AFRICA INTEL MAP",
-        "zoomTarget": {
-          "x": 240,
-          "y": 325,
-          "scale": 1.65
-        },
+        "fromCenter": [
+          30.0,
+          27.0
+        ],
+        "center": [
+          34.0,
+          22.8
+        ],
+        "fromScale": 900,
+        "scale": 1700,
+        "highlightIsoCodes": [
+          "818",
+          "729"
+        ],
         "pins": [
           {
             "label": "Cairo (Egypt)",
-            "x": 228,
-            "y": 286,
-            "year": "NORTH"
+            "lon": 31.24,
+            "lat": 30.04,
+            "tag": "NORTH"
           },
           {
             "label": "Bir Tawil",
-            "x": 244,
-            "y": 334,
-            "year": "2,060 KM² · UNCLAIMED",
+            "lon": 33.74,
+            "lat": 21.87,
+            "tag": "2,060 KM² · UNCLAIMED",
             "isDanger": true
           },
           {
             "label": "Hala'ib Triangle",
-            "x": 282,
-            "y": 322,
-            "year": "20,580 KM² · DISPUTED",
+            "lon": 36.6,
+            "lat": 22.2,
+            "tag": "20,580 KM² · DISPUTED",
             "isDanger": true
           },
           {
             "label": "Khartoum (Sudan)",
-            "x": 246,
-            "y": 388,
-            "year": "SOUTH"
+            "lon": 32.56,
+            "lat": 15.5,
+            "tag": "SOUTH"
           }
         ],
         "routes": [
           {
             "from": [
-              185,
-              326
+              29.0,
+              22.0
             ],
             "via": [
-              244,
-              326
+              34.0,
+              22.0
             ],
             "to": [
-              298,
-              326
+              38.5,
+              22.0
             ],
             "label": "22nd Parallel",
+            "color": "#44403C",
             "dashed": true
           }
         ]
@@ -135,41 +146,50 @@
         "Hala'ib lay north (Egypt); Bir Tawil lay south (Sudan)"
       ],
       "visualProps": {
+        "projection": "mercator",
         "regionTitle": "THE 1899 POLITICAL BORDER (22°N)",
         "subtitle": "MAP ZOOM · STRAIGHT-LINE TREATY",
-        "zoomTarget": {
-          "x": 260,
-          "y": 326,
-          "scale": 1.85
-        },
+        "fromCenter": [
+          34.0,
+          22.8
+        ],
+        "center": [
+          34.8,
+          22.0
+        ],
+        "fromScale": 2100,
+        "scale": 6500,
+        "highlightIsoCodes": [
+          "818"
+        ],
         "pins": [
           {
             "label": "Hala'ib → Egypt",
-            "x": 284,
-            "y": 312,
-            "year": "1899 ALLOCATION"
+            "lon": 36.4,
+            "lat": 22.35,
+            "tag": "1899 ALLOCATION"
           },
           {
             "label": "Bir Tawil → Sudan",
-            "x": 240,
-            "y": 338,
-            "year": "1899 ALLOCATION",
+            "lon": 33.74,
+            "lat": 21.55,
+            "tag": "1899 ALLOCATION",
             "isDanger": true
           }
         ],
         "routes": [
           {
             "from": [
-              180,
-              326
+              30.9,
+              22.0
             ],
             "via": [
-              244,
-              326
+              34.8,
+              22.0
             ],
             "to": [
-              310,
-              326
+              38.6,
+              22.0
             ],
             "label": "1899 Border (22°N)",
             "color": "#D97706",
@@ -215,42 +235,69 @@
         "Two adjacent shapes were swapped across the 22nd parallel"
       ],
       "visualProps": {
+        "projection": "mercator",
         "regionTitle": "THE 1902 ADMINISTRATIVE REDRAW",
         "subtitle": "MAP ZOOM · OVERLAPPING CLAIMS",
-        "zoomTarget": {
-          "x": 262,
-          "y": 326,
-          "scale": 1.9
-        },
+        "fromCenter": [
+          34.8,
+          22.0
+        ],
+        "center": [
+          34.8,
+          22.3
+        ],
+        "fromScale": 6500,
+        "scale": 6500,
+        "highlightIsoCodes": [
+          "818",
+          "729"
+        ],
         "pins": [
           {
             "label": "Bir Tawil → Egypt",
-            "x": 238,
-            "y": 338,
-            "year": "1902 REDRAW",
+            "lon": 33.74,
+            "lat": 21.45,
+            "tag": "1902 REDRAW",
             "isDanger": true
           },
           {
             "label": "Hala'ib → Sudan",
-            "x": 286,
-            "y": 314,
-            "year": "1902 REDRAW",
+            "lon": 36.4,
+            "lat": 22.75,
+            "tag": "1902 REDRAW",
             "isDanger": true
           }
         ],
         "routes": [
           {
             "from": [
-              205,
-              326
+              31.6,
+              22.0
             ],
             "via": [
-              240,
-              355
+              32.4,
+              22.0
             ],
             "to": [
-              262,
-              326
+              33.2,
+              22.0
+            ],
+            "label": "1902 line",
+            "color": "#DC2626",
+            "dashed": false
+          },
+          {
+            "from": [
+              33.2,
+              22.0
+            ],
+            "via": [
+              33.65,
+              20.4
+            ],
+            "to": [
+              34.1,
+              22.0
             ],
             "label": "1902 Dip (Bir Tawil)",
             "color": "#DC2626",
@@ -258,16 +305,16 @@
           },
           {
             "from": [
-              262,
-              326
+              34.1,
+              22.0
             ],
             "via": [
-              284,
-              294
+              35.65,
+              24.3
             ],
             "to": [
-              306,
-              322
+              37.2,
+              22.0
             ],
             "label": "1902 Peak (Hala'ib)",
             "color": "#DC2626",
@@ -404,43 +451,50 @@
         "Full treaty sources linked in description"
       ],
       "visualProps": {
+        "projection": "mercator",
         "regionTitle": "ATLAS & ASH · GEOPOLITICAL INTEL",
         "subtitle": "SUBSCRIBE FOR WEEKLY CARTOGRAPHY",
-        "zoomTarget": {
-          "x": 255,
-          "y": 325,
-          "scale": 1.45
-        },
+        "fromCenter": [
+          34.0,
+          22.0
+        ],
+        "center": [
+          45.5,
+          24.0
+        ],
+        "fromScale": 4000,
+        "scale": 1700,
         "pins": [
           {
             "label": "Bir Tawil",
-            "x": 244,
-            "y": 334,
-            "year": "UNCLAIMED",
+            "lon": 33.74,
+            "lat": 21.87,
+            "tag": "UNCLAIMED",
             "isDanger": true
           },
           {
             "label": "Strait of Hormuz",
-            "x": 340,
-            "y": 290,
-            "year": "NEXT EPISODE"
+            "lon": 56.25,
+            "lat": 26.57,
+            "tag": "NEXT EPISODE"
           }
         ],
         "routes": [
           {
             "from": [
-              244,
-              334
+              33.74,
+              21.87
             ],
             "via": [
-              295,
-              305
+              45.0,
+              27.5
             ],
             "to": [
-              340,
-              290
+              56.25,
+              26.57
             ],
             "label": "Next: GG-S02",
+            "color": "#D97706",
             "dashed": true
           }
         ]
