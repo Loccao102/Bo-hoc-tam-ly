@@ -1,0 +1,550 @@
+{
+  "id": "GG-S20",
+  "episodeId": "GG-S20",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Why Almost Nobody Lives in 80% of Canada",
+  "subtitle": "How Ice Age Glaciers Scraped Away the Canadian Shield",
+  "fps": 30,
+  "totalFrames": 1890,
+  "audioFile": "audio/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "POPULATION GEOGRAPHY · 56°00′N 96°00′W",
+      "headline": "90% of Canadians Hug the US Border.",
+      "statCallout": "9.98M KM² LAND · 90% IN SOUTHERN STRIP",
+      "narration": "Canada is the second-largest country on Earth — yet nearly ninety percent of its people live huddled within one hundred miles of the United States border.",
+      "highlight_words": [
+        "second-largest",
+        "ninety",
+        "percent",
+        "hundred",
+        "miles"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "CANADA POPULATION WALL",
+        "subtitle": "90% CLUSTERED NEAR 49TH PARALLEL",
+        "fromCenter": [
+          -95.0,
+          58.0
+        ],
+        "center": [
+          -85.0,
+          47.0
+        ],
+        "fromScale": 350,
+        "scale": 680,
+        "highlightIsoCodes": [
+          "124"
+        ],
+        "pins": [
+          {
+            "label": "Toronto",
+            "lon": -79.38,
+            "lat": 43.65,
+            "tag": "DENSE SOUTH"
+          },
+          {
+            "label": "Montreal",
+            "lon": -73.57,
+            "lat": 45.5,
+            "tag": "DENSE SOUTH"
+          },
+          {
+            "label": "Vancouver",
+            "lon": -123.12,
+            "lat": 49.28,
+            "tag": "BORDER BELT"
+          },
+          {
+            "label": "Empty Shield Interior",
+            "lon": -92.0,
+            "lat": 57.0,
+            "tag": "NEARLY EMPTY",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b01_relief.jpg",
+          "bounds": [
+            -180.0,
+            0.0,
+            0.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 210,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "QUEBEC CITY–WINDSOR CORRIDOR",
+      "headline": "Half of Canada Lives in One Strip",
+      "statCallout": "~20 MILLION PEOPLE ALONG ST. LAWRENCE",
+      "narration": "Half of the entire nation lives inside one narrow southern strip between Quebec City and Windsor.",
+      "highlight_words": [
+        "Half",
+        "narrow",
+        "Quebec",
+        "Windsor"
+      ],
+      "asset_path": "art/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/southern_corridor.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Toronto)",
+      "visualProps": {
+        "center": [
+          -79.38,
+          43.65
+        ],
+        "caption": "Southern Ontario and Quebec hold half of Canada's population on fertile glacial lake plains."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 390,
+      "durationFrames": 195,
+      "visual_module": "GeoMapV5",
+      "kicker": "80% SPARSE INTERIOR",
+      "headline": "North of the Line: Only Lakes & Rock",
+      "statCallout": "4.8 MILLION KM² OF BARREN SHIELD",
+      "narration": "Zoom north across the remaining eighty percent of Canada's interior, and cities vanish into millions of lakes and endless spruce forest.",
+      "highlight_words": [
+        "eighty",
+        "percent",
+        "millions",
+        "lakes"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          -85.0,
+          47.0
+        ],
+        "center": [
+          -88.0,
+          56.0
+        ],
+        "fromScale": 680,
+        "scale": 820,
+        "highlightIsoCodes": [
+          "124"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                -112.0,
+                63.0
+              ],
+              [
+                -64.0,
+                60.0
+              ],
+              [
+                -66.0,
+                47.0
+              ],
+              [
+                -95.0,
+                49.0
+              ]
+            ],
+            "fill": "rgba(220, 38, 38, 0.25)",
+            "stroke": "#DC2626",
+            "label": "CANADIAN SHIELD"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Hudson Bay",
+            "lon": -85.0,
+            "lat": 60.0,
+            "tag": "SHIELD CORE",
+            "isDanger": true
+          },
+          {
+            "label": "Sudbury Basin",
+            "lon": -81.0,
+            "lat": 46.5,
+            "tag": "SOUTHERN EDGE"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b03_relief.jpg",
+          "bounds": [
+            -180.0,
+            0.0,
+            0.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 585,
+      "durationFrames": 165,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PRECAMBRIAN BEDROCK",
+      "headline": "4-Billion-Year-Old Granite Slab",
+      "statCallout": "THE CANADIAN SHIELD",
+      "narration": "The culprit is a four-billion-year-old slab of granite called the Canadian Shield.",
+      "highlight_words": [
+        "four-billion-year-old",
+        "granite",
+        "Canadian",
+        "Shield"
+      ],
+      "asset_path": "art/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/canadian_shield.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Canadian Shield)",
+      "visualProps": {
+        "center": [
+          -85.0,
+          55.0
+        ],
+        "caption": "Glacially scoured Precambrian granite exposed right at the surface across northern Canada."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 750,
+      "durationFrames": 195,
+      "visual_module": "GeoMapV5",
+      "kicker": "LAURENTIDE ICE SHEET",
+      "headline": "Glaciers Bulldozed the Topsoil South",
+      "statCallout": "CANADA LOST SOIL · US MIDWEST GAINED IT",
+      "narration": "During the last Ice Age, mile-thick glaciers acted like giant bulldozers, scraping away almost all fertile topsoil and dumping it south into the American Midwest.",
+      "highlight_words": [
+        "glaciers",
+        "bulldozers",
+        "topsoil",
+        "Midwest"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          -88.0,
+          56.0
+        ],
+        "center": [
+          -90.0,
+          48.0
+        ],
+        "fromScale": 760,
+        "scale": 680,
+        "highlightIsoCodes": [
+          "840"
+        ],
+        "dangerIsoCodes": [
+          "124"
+        ],
+        "pins": [
+          {
+            "label": "Stripped Shield",
+            "lon": -88.0,
+            "lat": 56.0,
+            "tag": "SCRAPED BARE",
+            "isDanger": true
+          },
+          {
+            "label": "U.S. Corn Belt",
+            "lon": -93.0,
+            "lat": 41.5,
+            "tag": "GLACIAL LOAM"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              -88.0,
+              58.0
+            ],
+            "via": [
+              -90.0,
+              49.0
+            ],
+            "to": [
+              -93.0,
+              41.5
+            ],
+            "label": "Topsoil Pushed South",
+            "color": "#D97706",
+            "movingIcon": "arrow"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b05_relief.jpg",
+          "bounds": [
+            -180.0,
+            0.0,
+            0.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 945,
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "MUSKEG & ACIDIC SOIL",
+      "headline": "Too Thin to Farm, Too Wet to Pave",
+      "statCallout": "WATERLOGGED PEAT BOGS",
+      "narration": "What remained was bare Precambrian rock, acidic soil too thin for wheat, and waterlogged muskeg bogs where highways literally sink during summer thaw.",
+      "highlight_words": [
+        "bare",
+        "acidic",
+        "muskeg",
+        "highways",
+        "sink"
+      ],
+      "asset_path": "art/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/muskeg_boreal.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Muskeg)",
+      "visualProps": {
+        "center": [
+          -94.0,
+          56.0
+        ],
+        "caption": "Muskeg peatlands trap glacial meltwater above impermeable bedrock, blocking roads and farms."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1155,
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "ARABLE LAND REALITY",
+      "headline": "Only 4% of Canada Can Be Farmed",
+      "statCallout": "COMPARED TO ~17% OF UNITED STATES",
+      "narration": "Add brutal subarctic winters and permafrost, and large-scale farming becomes nearly impossible.",
+      "highlight_words": [
+        "subarctic",
+        "permafrost",
+        "farming",
+        "impossible"
+      ],
+      "visualProps": {
+        "title": "ARABLE FARMABLE LAND (% OF TOTAL AREA)",
+        "subtitle": "WORLD BANK / FAO GEOGRAPHIC DATA",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Canada (Mostly Shield/Arctic)",
+            "value": 3.9,
+            "displayValue": "3.9% arable",
+            "isDanger": true
+          },
+          {
+            "label": "United States",
+            "value": 17.2,
+            "displayValue": "17.2% arable",
+            "highlight": true
+          },
+          {
+            "label": "France",
+            "value": 33.4,
+            "displayValue": "33.4% arable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1335,
+      "durationFrames": 180,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "THE SILVER LINING",
+      "headline": "Rich in Hydro, Uranium & Nickel",
+      "statCallout": "MINERAL TREASURE BENEATH BARREN ROCK",
+      "narration": "Yet beneath that unforgiving rock sits vast hydro power, uranium, nickel, and gold.",
+      "highlight_words": [
+        "hydro",
+        "uranium",
+        "nickel",
+        "gold"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "SHIELD RESOURCE BELT",
+        "subtitle": "HYDRO + CRITICAL MINERALS",
+        "fromCenter": [
+          -88.0,
+          56.0
+        ],
+        "center": [
+          -82.0,
+          52.0
+        ],
+        "fromScale": 700,
+        "scale": 980,
+        "highlightIsoCodes": [
+          "124"
+        ],
+        "pins": [
+          {
+            "label": "James Bay Hydro",
+            "lon": -77.5,
+            "lat": 53.7,
+            "tag": "MEGA HYDRO"
+          },
+          {
+            "label": "Sudbury Nickel",
+            "lon": -81.0,
+            "lat": 46.5,
+            "tag": "MINING HUB"
+          },
+          {
+            "label": "Athabasca Uranium",
+            "lon": -105.0,
+            "lat": 58.0,
+            "tag": "HIGH GRADE"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b08_relief.jpg",
+          "bounds": [
+            -157.5,
+            21.94305,
+            -22.5,
+            82.67628
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1515,
+      "durationFrames": 165,
+      "visual_module": "GeoMapV5",
+      "kicker": "THE INVISIBLE BORDER",
+      "headline": "Ice Drew Canada's Real Map",
+      "statCallout": "GEOLOGY SHAPED DEMOGRAPHICS",
+      "narration": "Ancient ice drew Canada's invisible population wall.",
+      "highlight_words": [
+        "Ancient",
+        "ice",
+        "population",
+        "wall"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          -82.0,
+          52.0
+        ],
+        "center": [
+          -92.0,
+          50.0
+        ],
+        "fromScale": 980,
+        "scale": 620,
+        "highlightIsoCodes": [
+          "124"
+        ],
+        "pins": [
+          {
+            "label": "90% Population Belt",
+            "lon": -80.0,
+            "lat": 44.5,
+            "tag": "<100 MI TO US"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b09_relief.jpg",
+          "bounds": [
+            -180.0,
+            0.0,
+            0.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1680,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "NEXT: BAB EL-MANDEB STRAIT",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and comment which country's empty map surprises you most.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comment"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          -92.0,
+          50.0
+        ],
+        "center": [
+          -20.0,
+          32.0
+        ],
+        "fromScale": 480,
+        "scale": 340,
+        "pins": [
+          {
+            "label": "Canadian Shield",
+            "lon": -85.0,
+            "lat": 55.0,
+            "tag": "80% EMPTY",
+            "isDanger": true
+          },
+          {
+            "label": "Bab el-Mandeb",
+            "lon": 43.3,
+            "lat": 12.6,
+            "tag": "NEXT EPISODE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              -85.0,
+              55.0
+            ],
+            "via": [
+              -15.0,
+              42.0
+            ],
+            "to": [
+              43.3,
+              12.6
+            ],
+            "label": "Next: GG-S21",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b10_relief.jpg",
+          "bounds": [
+            -135.0,
+            0.0,
+            0.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    }
+  ]
+}

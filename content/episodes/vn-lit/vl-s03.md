@@ -26,23 +26,25 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 175 từ)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — Quote-Quiz 3–5s + CTA · ~198 từ)
 
-Trước khi mạng xã hội ra đời gần một thế kỷ, Vũ Trọng Phụng đã tạo ra KOL thao túng truyền thông đỉnh nhất văn học Việt.
+Từ kẻ nhặt bóng sân quần vợt vô học, bỗng được tung hô thành vĩ nhân cứu quốc! Trong ba giây, đố bạn nhân vật nào khét tiếng như vậy? [pause 0.8s]
 
-Đó là Xuân Tóc Đỏ trong Số Đỏ, đăng trên Hà Nội Báo năm một chín ba sáu.
+Đó chính là Xuân Tóc Đỏ trong Số Đỏ của Vũ Trọng Phụng, đăng báo năm một nghìn chín trăm ba mươi sáu.
 
-Xuân vốn vô học, từng trèo sấu, rao thuốc lậu và nhặt bóng quần vợt.
+Trước khi mạng xã hội ra đời gần một thế kỷ, Vũ Trọng Phụng đã tạo ra hình mẫu KOL thao túng truyền thông đỉnh nhất văn học Việt.
 
-Nhưng chỉ nhờ ăn theo mác sinh viên trường thuốc ở tiệm Âu Hóa, rồi nhại vài câu văn minh sáo rỗng, Xuân leo thẳng thành bác sĩ, nhà cải cách và vĩ nhân.
+Xuân vốn vô học, từng trèo sấu, rao thuốc lậu và nhặt bóng ngoài sân quần vợt.
 
-Đỉnh cao là màn cố thua trận quần vợt trước quán quân Xiêm, nhưng lại được báo chí tung hô thành anh hùng cứu quốc giữ hòa khí ngoại giao.
+Chỉ nhờ ăn theo mác sinh viên trường thuốc ở tiệm Âu Hóa, Xuân đổi đời ngay. Nhại vài câu sáo rỗng, hắn leo thẳng thành bác sĩ và nhà cải cách.
 
-Xuân chẳng cần thực lực, chỉ cần ba thứ: danh xưng tự phong, báo chí thổi phồng và đám đông dễ tin.
+Đỉnh cao là màn cố thua trận quần vợt trước quán quân Xiêm. Vậy mà báo chí lại thổi phồng Xuân thành anh hùng giữ hòa khí ngoại giao.
+
+Xuân chẳng cần thực lực, chỉ cần ba thứ: danh xưng tự phong, truyền thông tung hô và đám đông dễ tin.
 
 Gần chín mươi năm qua, kịch bản đánh bóng tên tuổi trong Số Đỏ vẫn y nguyên ngoài đời.
 
-Số Đỏ hài hước hay đáng sợ? Bình luận nhé.
+Bạn thấy Số Đỏ hài hước hay đáng sợ? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!
 
 ---
 

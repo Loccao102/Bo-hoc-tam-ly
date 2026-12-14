@@ -26,23 +26,27 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 175 từ)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — Quote-Quiz 3–5s + CTA · ~198 từ)
 
-Hồi nhỏ đọc Hoàng Tử Bé thấy truyện cổ tích thật nhạt, nhưng tuổi hai lăm đọc lại chương con Cáo, nhiều người bỗng thấy sống mũi cay xè.
+Người ta chỉ nhìn rõ bằng trái tim, điều cốt yếu thì vô hình trước mắt thường. Trong ba giây, đố bạn câu nói nổi tiếng này nằm trong cuốn sách nào? [pause 0.8s]
 
-Xuất bản năm một chín bốn ba bởi phi công Pháp Saint Exupéry, cuốn sách này không viết cho trẻ con, mà cho người lớn từng đánh mất điều quý giá.
+Đó chính là Hoàng Tử Bé, xuất bản năm một nghìn chín trăm bốn mươi ba bởi phi công Pháp Saint Exupéry.
 
-Tuổi hai lăm, bạn nhận ra ngoài kia có năm nghìn bông hồng giống hệt nhau, như hàng nghìn gương mặt lướt qua mỗi ngày.
+Hồi nhỏ đọc cuốn sách này thấy truyện cổ tích thật nhạt. Nhưng đến tuổi hai mươi lăm đọc lại chương con Cáo, nhiều người bỗng cay xè sống mũi.
 
-Rồi con Cáo dạy Hoàng Tử Bé từ apprivoiser, nghĩa là cảm hóa và tạo ràng buộc.
+Cuốn sách này chưa bao giờ viết cho trẻ con, mà viết cho những người lớn từng đánh mất điều quý giá.
 
-Chính thời gian bạn bỏ ra cho bông hồng khiến nó trở thành duy nhất.
+Ở tuổi hai lăm, bạn nhận ra ngoài kia có năm nghìn bông hồng giống hệt nhau, như hàng nghìn gương mặt lướt qua mỗi ngày.
+
+Rồi con Cáo dạy Hoàng Tử Bé từ apprivoiser, nghĩa là cảm hóa và tạo ra sự ràng buộc.
+
+Chính thời gian bạn bỏ ra cho bông hồng của mình khiến nó trở thành duy nhất.
 
 Nhưng câu làm người lớn đau nhất nằm ở cuối chương hai mươi mốt: nếu để mình bị cảm hóa, bạn sẽ có nguy cơ phải khóc đôi chút.
 
 Lớn lên mới hiểu cái giá của việc thật lòng thương một ai đó.
 
-Năm bao nhiêu tuổi bạn mới thật sự thấm Hoàng Tử Bé? Bình luận nhé.
+Năm bao nhiêu tuổi bạn mới thật sự thấm Hoàng Tử Bé? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!
 
 ---
 

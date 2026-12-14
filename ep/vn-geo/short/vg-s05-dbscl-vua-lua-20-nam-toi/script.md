@@ -2,9 +2,8 @@
 
 - **Episode ID:** `VG-S05`
 - **Channel:** `vn-geo` — **Bò Học Địa Lý** (`@BoHocDiaLy`)
-- **Engine:** `ENGINE_C_GEO_CARTOGRAPHY` (v6 Mixed-Media)
-- **Format:** `SHORT` (9:16 · ~58s · VieNeu-TTS 1.12x)
-- **Word Count:** ~173 từ
+- **Engine:** `ENGINE_C_GEO_CARTOGRAPHY` (v8 Mixed-Media)
+- **Format:** `SHORT` (9:16 · ~68s · VieNeu-TTS 1.12x)
 - **English Terms:** `["Nature Communications", "World Bank"]`
 - **Verified Evidence & Sources:**
   - Tổng cục Thống kê & World Bank: ĐBSCL (~18 triệu dân) đóng góp **>50% sản lượng lúa**, **>90% gạo xuất khẩu**, ~**65% thủy sản & trái cây** cả nước.
@@ -12,13 +11,14 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (8 Beats)
+## TTS-Ready Vietnamese Narration (9 Beats)
 
-1. Vựa lúa nuôi sống một trăm triệu người Việt đang bị kẹp trong một gọng kìm địa lý lớn từ cả thượng nguồn lẫn ngoài biển.
-2. Đồng bằng sông Cửu Long đóng góp hơn năm mươi phần trăm sản lượng lúa, trên chín mươi phần trăm gạo xuất khẩu và khoảng sáu mươi lăm phần trăm thủy sản trái cây cả nước.
-3. Nhưng vùng châu thổ này cao trung bình chỉ khoảng không phẩy tám mét so với mặt biển, lại đang phải gánh cùng lúc ba cú đánh địa lý khắc nghiệt.
-4. Thứ nhất, chuỗi đập thủy điện trên thượng nguồn sông Mê Kông kết hợp nạn hút cát lòng sông đã chặn phần lớn lượng phù sa bồi đắp, khiến bờ sông bờ biển sạt lở nhanh hơn.
-5. Thứ hai, khai thác nước ngầm quá mức khiến nền đất phù sa yếu tại đây đang lún trung bình khoảng một xăng ti mét mỗi năm, nhiều vùng ven biển còn lún nhanh hơn nữa.
-6. Thứ ba, khi dòng nước ngọt đầu nguồn yếu đi, nước biển mặn mùa khô có thể lấn sâu tới gần một trăm cây số vào các tỉnh ven biển, đe dọa trực tiếp ruộng lúa và vườn cây ăn trái.
-7. Trước bài toán địa lý lớn nhất thế kỷ, nhiều vùng miền Tây đang xoay trục sang trữ nước ngọt, phục hồi rừng ngập mặn và nhân rộng mô hình tôm lúa thuận thiên.
-8. Trong hai mươi năm tới, theo bạn miền Tây nên giữ vững chuyên canh lúa hay chuyển mạnh sang mô hình tôm lúa thuận thiên? Bình luận chia sẻ góc nhìn nhé.
+1. Vựa lúa nuôi sống một trăm triệu người Việt đang bị kẹp trong gọng kìm địa lý từ cả thượng nguồn lẫn ngoài biển.
+2. Đồng bằng sông Cửu Long đóng góp hơn nửa sản lượng lúa, trên chín mươi phần trăm gạo xuất khẩu và sáu mươi lăm phần trăm thủy sản.
+3. Nhưng châu thổ này cao trung bình chỉ không phẩy tám mét so với mặt biển, lại đang gánh ba cú đánh khắc nghiệt.
+4. Thứ nhất, đập thủy điện thượng nguồn sông Mê Kông và nạn hút cát chặn mất phù sa, làm bờ sông bờ biển sạt lở nhanh hơn.
+5. Thứ hai, bơm hút nước ngầm quá mức khiến nền đất phù sa yếu đang lún khoảng một xăng ti mét mỗi năm.
+6. Thứ ba, khi dòng ngọt yếu đi, nước biển mặn mùa khô lấn sâu gần một trăm cây số vào ruộng lúa và vườn cây.
+7. Dòng sông Tiền và sông Hậu nuôi mười tám triệu dân miền Tây nay đối mặt mùa khô khốc liệt chưa từng có.
+8. Trước bài toán thế kỷ, nhiều vùng đang xoay trục trữ nước ngọt, phục hồi rừng ngập mặn và làm tôm lúa thuận thiên.
+9. Hai mươi năm tới, miền Tây nên giữ chuyên canh lúa hay chuyển sang tôm lúa thuận thiên? Hãy thả tim, đăng ký kênh và bình luận nhé.

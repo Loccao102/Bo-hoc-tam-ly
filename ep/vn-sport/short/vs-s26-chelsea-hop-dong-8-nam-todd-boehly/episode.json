@@ -1,0 +1,211 @@
+{
+  "id": "VS-S26",
+  "episodeId": "VS-S26",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Chelsea Chi Hơn 1,2 Tỷ Bảng: Bóc Mô Hình Hợp Đồng 8 Năm Của Todd Boehly",
+  "subtitle": "SKY SPORTS MNF × THE ATHLETIC STYLE · SA BÀN 90'",
+  "fps": 30,
+  "totalFrames": 2160,
+  "english_terms": [
+    "Chelsea", "Todd Boehly", "Clearlake Capital", "Stamford Bridge",
+    "Premier League", "UEFA", "PSR", "amortisation", "Enzo Fernandez",
+    "Moises Caicedo", "Cole Palmer", "Mykhaylo Mudryk", "Deloitte", "Opta"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 270,
+      "visual_module": "BreakingNews",
+      "kicker": "PHÂN TÍCH TÀI CHÍNH · PREMIER LEAGUE",
+      "headline": "Chi Hơn 1,2 Tỷ Bảng Nhưng Chelsea Vẫn Loay Hoay Top 4",
+      "statCallout": "HỢP ĐỒNG 8 NĂM",
+      "narration": "Chi hơn một phẩy hai tỷ bảng chỉ trong hai năm nhưng Chelsea từng trôi tuột khỏi top bốn. Rốt cuộc chủ Mỹ đang chơi trò chơi gì mà cả Ngoại hạng Anh phải báo động?",
+      "highlight_words": ["Chelsea", "chủ Mỹ", "Ngoại hạng Anh"],
+      "asset_path": "art/vs-s26/stamford_bridge.jpg",
+      "cutout_path": "art/vs-s26/moises_caicedo_cutout.png",
+      "source_credit": "Wikimedia Commons · Moisés Caicedo & Stamford Bridge",
+      "visualProps": {
+        "badge": "BẪY KHẤU HAO 8 NĂM",
+        "desk": "SA BÀN 90' · PHÒNG TIN TÀI CHÍNH PL",
+        "depthText": "£1.2B",
+        "newsHeadline": "Vung tiền kỷ lục dưới thời Todd Boehly & Clearlake: Lỗ hổng kế toán khiến UEFA đổi luật",
+        "ticker": "TIN NÓNG SA BÀN 90'  ◆  CHELSEA CHI >£1.2 TỶ  ◆  HỢP ĐỒNG 8–8.5 NĂM  ◆  UEFA & PL KHÓA TRẦN 5 NĂM  ◆  ",
+        "facts": [
+          { "label": "TỔNG CHI", "value": "£1.2B+" },
+          { "label": "THỜI HẠN KÝ", "value": "8–8.5 NĂM" },
+          { "label": "TRẦN PSR", "value": "-£105M / 3Y" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 270,
+      "durationFrames": 300,
+      "visual_module": "NewspaperZoom",
+      "kicker": "HỒ SƠ KẾ TOÁN · LUẬT PSR PREMIER LEAGUE",
+      "headline": "Trần Lỗ Một Trăm Lẻ Năm Triệu Bảng Trong Ba Năm",
+      "statCallout": "LUẬT PSR · £105M / 3 NĂM",
+      "narration": "Từ tháng năm năm hai nghìn không trăm hai mươi hai, liên minh Todd Boehly và Clearlake Capital vung tiền phá mọi kỷ lục. Nhưng luật PSR của giải chỉ cho phép lỗ tối đa một trăm lẻ năm triệu bảng trong ba năm.",
+      "highlight_words": ["Todd Boehly", "Clearlake Capital", "PSR"],
+      "visualProps": {
+        "masthead": "DELOITTE × SA BÀN 90' · HỒ SƠ STAMFORD BRIDGE",
+        "date": "2022 – 2024 · PSR AUDIT",
+        "headline": "Làm Sao Chi Hơn 1,2 Tỷ Bảng Mà Vẫn Lọt Khe Luật PSR?",
+        "excerptBefore": "Quy tắc Lợi nhuận & Bền vững (PSR) của Premier League chỉ cho phép lỗ tối đa ",
+        "highlightedText": "£105 triệu trong chu kỳ 3 năm — buộc giới chủ BlueCo phải phát minh chiêu chia nhỏ phí chuyển nhượng trên sổ sách",
+        "excerptAfter": " qua các bản hợp đồng kéo dài kỷ lục."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 570,
+      "durationFrames": 360,
+      "visual_module": "BarChart",
+      "kicker": "KẾ TOÁN CHUYỂN NHƯỢNG · AMORTISATION",
+      "headline": "Chiêu Chia Tám Năm Giảm Chi Phí Sổ Sách Mỗi Mùa",
+      "statCallout": "£80M / 8 NĂM = £10M / NĂM",
+      "narration": "Để lách luật, Chelsea tung chiêu khấu hao hợp đồng tám năm. Mua một ngôi sao giá tám mươi triệu bảng ký tám năm, sổ sách mỗi mùa chỉ ghi nhận mười triệu bảng. Nhờ vậy họ gom hàng loạt sao trẻ cùng lúc.",
+      "highlight_words": ["khấu hao", "tám năm", "mười triệu bảng"],
+      "visualProps": {
+        "title": "CHI PHÍ KHẤU HAO SỔ SÁCH MỖI NĂM (MẪU THƯƠNG VỤ £80M)",
+        "subtitle": "CÙNG PHÍ CHUYỂN NHƯỢNG £80M · CHIA THEO THỜI HẠN HỢP ĐỒNG",
+        "bars": [
+          { "label": "Hợp đồng 4 năm truyền thống", "value": 20, "displayValue": "£20M / năm", "isDanger": true },
+          { "label": "Trần 5 năm (Luật UEFA/PL mới)", "value": 16, "displayValue": "£16M / năm" },
+          { "label": "Hợp đồng 8 năm (Chelsea)", "value": 10, "displayValue": "£10M / năm", "highlight": true }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 930,
+      "durationFrames": 270,
+      "visual_module": "LineChart",
+      "kicker": "PHẢN ĐÒN CỦA TỔ CHỨC · THÁNG 12/2023",
+      "headline": "UEFA Và Ngoại Hạng Anh Khóa Trần Khấu Hao Xuống 5 Năm",
+      "statCallout": "KHÓA KẼ HỞ 12/2023",
+      "narration": "Thấy kẽ hở quá lớn, UEFA và Ngoại hạng Anh lập tức khóa trần khấu hao xuống còn năm năm từ cuối hai nghìn không trăm hai mươi ba.",
+      "highlight_words": ["UEFA", "Ngoại hạng Anh", "năm năm"],
+      "visualProps": {
+        "title": "CHI TIÊU CHUYỂN NHƯỢNG GỘP CHELSEA THEO GIAI ĐOẠN (£M)",
+        "subtitle": "SÓNG CHI TIÊU TRƯỚC & SAU LỆNH KHÓA TRẦN 5 NĂM (12/2023)",
+        "points": [
+          { "label": "2021–22", "value": 118 },
+          { "label": "2022–23", "value": 611, "callout": "BÙNG NỔ 8 NĂM" },
+          { "label": "2023–24", "value": 464, "callout": "PL KHÓA 5 NĂM" },
+          { "label": "2024–25", "value": 240, "callout": "SIẾT SỔ SÁCH" }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1200,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "HỆ QUẢ TRÊN SA BÀN · ĐỘI HÌNH 40+ CẦU THỦ",
+      "headline": "Thiếu Trục Kinh Nghiệm Khiến Pressing Mất Ổn Định",
+      "statCallout": "40+ CẦU THỦ · XOAY TUA LIÊN TỤC",
+      "narration": "Hệ quả trên sân là phòng thay đồ phình to hơn bốn mươi cầu thủ. Đội hình thiếu trục kinh nghiệm khiến cấu trúc pressing và phòng ngự thiếu ổn định.",
+      "highlight_words": ["bốn mươi cầu thủ", "pressing", "phòng ngự"],
+      "visualProps": {
+        "matchTitle": "ĐỘI HÌNH TRẺ XOAY TUA · THIẾU TRỤC CÂN BẰNG",
+        "formation": "UNSTABLE CORE",
+        "homeXg": 1.62,
+        "awayXg": 1.54,
+        "possessionHome": 57,
+        "statNote": "LỆCH NHỊP PRESSING & CHUYỂN TRẠNG",
+        "telestratorNumbers": [8, 25],
+        "ballPath": [
+          { "t": 0.0, "x": 68, "y": 46, "loft": 0.1 },
+          { "t": 0.5, "x": 45, "y": 54, "loft": 0.25 },
+          { "t": 1.0, "x": 22, "y": 48, "loft": 0.3 }
+        ],
+        "players": [
+          { "number": 1, "label": "GK", "team": "home", "x": 8, "y": 50 },
+          { "number": 6, "label": "CB", "team": "home", "x": 24, "y": 34, "endX": 20, "endY": 38 },
+          { "number": 29, "label": "CB", "team": "home", "x": 24, "y": 66, "endX": 20, "endY": 62 },
+          { "number": 8, "label": "ENZO", "team": "home", "x": 46, "y": 38, "endX": 42, "endY": 40 },
+          { "number": 25, "label": "CAICEDO", "team": "home", "x": 46, "y": 64, "endX": 43, "endY": 60 },
+          { "number": 20, "label": "PALMER", "team": "home", "x": 68, "y": 68 },
+          { "number": 10, "label": "OPP10", "team": "away", "x": 66, "y": 48, "endX": 45, "endY": 52 },
+          { "number": 9, "label": "OPP9", "team": "away", "x": 38, "y": 48, "endX": 22, "endY": 48 }
+        ],
+        "arrows": [
+          { "from": [66, 48], "to": [45, 52], "dashed": false, "label": "KHOẢNG TRỐNG TRỤC GIỮA" },
+          { "from": [45, 52], "to": [22, 48], "dashed": true, "label": "THỦNG LƯỚI CHUYỂN TRẠNG" }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1530,
+      "durationFrames": 300,
+      "visual_module": "PlayerStatCard",
+      "kicker": "ÁP LỰC SỔ SÁCH · PURE PROFIT HỌC VIỆN",
+      "headline": "Giữ Nhịp Trên Sân Nhưng Vẫn Phải Bán Gà Nhà Cân Sổ",
+      "statCallout": "BÁN HỌC VIỆN = LÃI RÒNG PSR",
+      "narration": "Giữa cơn lốc chuyển nhượng, chỉ vài điểm sáng như Enzo Fernandez hay Cole Palmer giữ được nhịp. Nhưng bài toán cân bằng sổ sách vẫn buộc đội phải bán cầu thủ học viện.",
+      "highlight_words": ["Enzo Fernandez", "Cole Palmer", "cầu thủ học viện"],
+      "asset_path": "art/vs-s26/stamford_bridge.jpg",
+      "cutout_path": "art/vs-s26/moises_caicedo_cutout.png",
+      "source_credit": "Wikimedia Commons · Moisés Caicedo & Stamford Bridge",
+      "visualProps": {
+        "playerName": "ENZO FERNÁNDEZ",
+        "jerseyNumber": "08",
+        "clubSeason": "CHELSEA · £106.8M (8.5 NĂM)",
+        "rating": "8.4",
+        "axes": [
+          { "label": "Chuyền tịnh tiến", "value": 92 },
+          { "label": "Chuyền dài đổi cánh", "value": 90 },
+          { "label": "Giữ nhịp tuyến giữa", "value": 88 },
+          { "label": "Tạo cơ hội", "value": 85 },
+          { "label": "Thu hồi bóng", "value": 79 },
+          { "label": "Áp lực hợp đồng", "value": 94 }
+        ],
+        "kpis": [
+          { "label": "HỢP ĐỒNG", "value": "ĐẾN 2032", "accent": true },
+          { "label": "KHẤU HAO", "value": "~£12.5M / Y" },
+          { "label": "ÁP LỰC PSR", "value": "BÁN HỌC VIỆN" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1830,
+      "durationFrames": 330,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Nước Cờ Tài Chính Thiên Tài Hay Quả Bom Nổ Chậm?",
+      "statCallout": "38% VS 62%",
+      "narration": "Theo bạn, hợp đồng tám năm là nước cờ tài chính thiên tài hay quả bom nổ chậm của Chelsea? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": ["hợp đồng tám năm", "Chelsea"],
+      "asset_path": "art/vs-s26/stamford_bridge.jpg",
+      "source_credit": "Wikimedia Commons · Stamford Bridge",
+      "visualProps": {
+        "question": "Mô hình hợp đồng 8 năm của Todd Boehly tại Chelsea là thiên tài hay rủi ro?",
+        "proLabel": "THIÊN TÀI LÁCH LUẬT",
+        "conLabel": "BOM NỔ CHẬM PSR",
+        "proPct": 38,
+        "votesLabel": "25.920 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "Phân Tích Tài Chính PL",
+            "handle": "@psr_watch90",
+            "stance": "BOM NỔ CHẬM",
+            "text": "Gánh khấu hao dồn tới năm 2031–32 khiến CLB mất linh hoạt nếu bản hợp đồng bom tấn chơi dưới kỳ vọng!",
+            "isPro": false
+          },
+          {
+            "author": "Fan Chelsea BlueCo",
+            "handle": "@stamford_blue",
+            "stance": "THIÊN TÀI",
+            "text": "Họ khóa được dàn sao U23 đỉnh cao ở mức lương cơ bản thấp trước khi lạm phát giá cầu thủ tăng tiếp.",
+            "isPro": true
+          }
+        ]
+      }
+    }
+  ]
+}

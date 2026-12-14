@@ -40,7 +40,7 @@ export const MapLibre3DFlyover: React.FC<MapLibre3DFlyoverProps> = (props) => {
     styleUrl = DEFAULT_STYLE_URL,
     regionTitle = "3D SATELLITE & TERRAIN FLYOVER",
     subtitle = "MAPLIBRE GL 3D CAMERA",
-    forceOfflineFallback = false,
+    forceOfflineFallback = true,
     reliefMap,
   } = props;
 

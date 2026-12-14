@@ -1,0 +1,370 @@
+{
+  "id": "VH-S15",
+  "episodeId": "VH-S15",
+  "channel": "vn-history",
+  "format": "short",
+  "title": "Hội nghị Diên Hồng (1284): Tiếng hô Đánh! đồng thanh của các bô lão trước 50 vạn quân Nguyên",
+  "subtitle": "HAO KHÍ ĐÔNG A · ĐẠI VIỆT SỬ KÝ TOÀN THƯ (1284)",
+  "fps": 30,
+  "totalFrames": 1455,
+  "audioFile": "audio/vh-s15-hoi-nghi-dien-hong-1284-tieng-ho-danh.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
+      "headline": "Nên hòa hay nên đánh? — Đánh!",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Nên hòa hay nên đánh? Đánh! Muôn người cùng hô một lời, như từ một miệng phát ra. Trong ba giây, bạn có biết tiếng hô ấy vang lên ở hội nghị nào không?",
+      "highlight_words": [
+        "hòa",
+        "đánh",
+        "muôn",
+        "người",
+        "hội",
+        "nghị",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vh-s15/thang_long_citadel.jpg",
+      "source_credit": "Đại Việt Sử Ký Toàn Thư · Bản Kỷ Quyển V (1284)",
+      "visualProps": {
+        "quote": "Nên hòa hay nên đánh? — Đánh! Muôn người cùng hô một lời, như từ một miệng phát ra.",
+        "quoteLines": [
+          "Nên hòa hay nên đánh? — ĐÁNH!",
+          "Muôn người cùng hô một lời, như từ một miệng phát ra."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
+        "center": [
+          105.84,
+          21.03
+        ]
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHÍNH SỬ · THÁNG CHẠP 1284",
+      "headline": "Hội Nghị Diên Hồng — Vạn Nhân Đồng Thanh",
+      "statCallout": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "amazed",
+      "narration": "Đó chính là Hội nghị Diên Hồng năm một nghìn hai trăm tám mươi tư, được ghi nguyên văn trong Đại Việt Sử Ký Toàn Thư!",
+      "highlight_words": [
+        "Diên",
+        "Hồng",
+        "hai",
+        "trăm",
+        "tám",
+        "mươi",
+        "tư",
+        "Toàn",
+        "Thư"
+      ],
+      "visualProps": {
+        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN V",
+        "date": "THÁNG CHẠP NĂM GIÁP THÂN (CUỐI 1284)",
+        "docType": "CHÍNH SỬ NHÀ TRẦN",
+        "headline": "Thượng hoàng Trần Thánh Tông triệu tập các phụ lão cả nước về điện Diên Hồng",
+        "excerptBefore": "Trước họa xâm lăng lần thứ hai của đế chế Nguyên Mông, Thượng hoàng ban yến tiệc và hỏi thẳng các phụ lão nên hòa hay nên đánh:",
+        "highlightedText": "Các phụ lão đều nói: Đánh! Muôn người cùng hô một lời, như từ một miệng phát ra.",
+        "excerptAfter": "Nguyên văn chữ Hán: Vạn nhân đồng thanh, như xuất nhất khẩu."
+      },
+      "startFrame": 195
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "HIỂM HỌA KÉP NĂM 1285",
+      "headline": "50 Vạn Quân Nguyên Áp Sát Hai Đầu Đất Nước",
+      "statCallout": "THOÁT HOAN (BẮC) · TOA ĐÔ (NAM)",
+      "narration": "Trước sức ép năm mươi vạn quân Nguyên Mông sắp tràn sang, Thượng hoàng Trần Thánh Tông làm một điều hiếm thấy thời phong kiến.",
+      "highlight_words": [
+        "năm",
+        "mươi",
+        "vạn",
+        "Nguyên",
+        "Mông",
+        "Thượng",
+        "hoàng",
+        "phong",
+        "kiến"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.2,
+          18.2
+        ],
+        "center": [
+          106.2,
+          19.5
+        ],
+        "fromScale": 2800,
+        "scale": 3600,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Biên giới Lạng Sơn",
+            "lon": 106.76,
+            "lat": 21.85,
+            "tag": "THOÁT HOAN TIẾN SANG",
+            "isDanger": true
+          },
+          {
+            "label": "Thăng Long",
+            "lon": 105.84,
+            "lat": 21.03,
+            "tag": "ĐIỆN DIÊN HỒNG"
+          },
+          {
+            "label": "Nghệ An – Thanh Hóa",
+            "lon": 105.68,
+            "lat": 18.67,
+            "tag": "MŨI TOA ĐÔ",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              107.1,
+              22.3
+            ],
+            "to": [
+              105.84,
+              21.03
+            ],
+            "label": "Đại quân Thoát Hoan",
+            "color": "#DC2626"
+          },
+          {
+            "from": [
+              107.6,
+              16.46
+            ],
+            "to": [
+              105.68,
+              18.67
+            ],
+            "label": "Cánh quân Toa Đô",
+            "color": "#DC2626",
+            "dashed": true
+          }
+        ]
+      },
+      "startFrame": 405
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "HAI VÒNG ĐỒNG THUẬN THIÊN TÀI",
+      "headline": "Bình Than Họp Vương Hầu — Diên Hồng Hỏi Thẳng Ý Dân",
+      "statCallout": "1282 → 1284 · ĐIỆN DIÊN HỒNG",
+      "cow_mood": "explaining",
+      "narration": "Thay vì họp kín trong cung, triều đình mời các bô lão đại diện trăm họ cả nước về điện Diên Hồng, ban yến rồi hỏi thẳng ý dân.",
+      "highlight_words": [
+        "bô",
+        "lão",
+        "đại",
+        "diện",
+        "Diên",
+        "Hồng",
+        "ý",
+        "dân"
+      ],
+      "asset_path": "art/vh-s15/tran_nhan_tong.jpg",
+      "source_credit": "Trúc Lâm Đại Sĩ xuất sơn đồ · Tư liệu nhà Trần",
+      "visualProps": {
+        "center": [
+          105.84,
+          21.03
+        ],
+        "depthText": "DIÊN HỒNG 1284",
+        "storyTakeaway": "1282 Bình Than (Thống nhất hoàng tộc) → 1284 Diên Hồng (Đồng lòng toàn dân)"
+      },
+      "startFrame": 615
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "TỔNG KẾT CỦA TRẦN HƯNG ĐẠO",
+      "headline": "Biến Cuộc Chiến Triều Đình Thành Cuộc Chiến Toàn Dân",
+      "statCallout": "VUA TÔI · ANH EM · CẢ NƯỚC",
+      "narration": "Tiếng hô đồng thanh quyết đánh ấy biến cuộc chiến của triều đình thành cuộc chiến của toàn dân Đại Việt.",
+      "highlight_words": [
+        "đồng",
+        "thanh",
+        "quyết",
+        "đánh",
+        "toàn",
+        "dân"
+      ],
+      "visualProps": {
+        "title": "BA TRỤ CỘT CHIẾN THẮNG NĂM 1285",
+        "subtitle": "DI CHÚC CHIẾN LƯỢC CỦA HƯNG ĐẠO ĐẠI VƯƠNG",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Vua tôi đồng lòng",
+            "value": 100,
+            "displayValue": "Thống nhất"
+          },
+          {
+            "label": "Anh em hòa mục",
+            "value": 100,
+            "displayValue": "Bình Than 1282"
+          },
+          {
+            "label": "Cả nước góp sức",
+            "value": 100,
+            "displayValue": "Diên Hồng 1284",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 825
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "KẾT QUẢ ĐỒNG LÒNG · NĂM 1285",
+      "headline": "Vườn Không Nhà Trống — Quét Sạch 50 Vạn Quân Nguyên",
+      "statCallout": "HÀM TỬ · CHƯƠNG DƯƠNG · TÂY KẾT",
+      "narration": "Nhiều sử gia hiện đại gọi đây là cuộc trưng cầu dân ý đầu tiên trong lịch sử Việt Nam, tạo sức mạnh đánh tan quân Nguyên.",
+      "highlight_words": [
+        "trưng",
+        "cầu",
+        "dân",
+        "ý",
+        "đánh",
+        "tan",
+        "quân",
+        "Nguyên"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.25,
+          21.05
+        ],
+        "center": [
+          105.95,
+          20.9
+        ],
+        "fromScale": 6000,
+        "scale": 8800,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Thăng Long",
+            "lon": 105.84,
+            "lat": 21.03,
+            "tag": "VƯỜN KHÔNG NHÀ TRỐNG"
+          },
+          {
+            "label": "Hàm Tử – Chương Dương",
+            "lon": 105.93,
+            "lat": 20.84,
+            "tag": "PHẢN CÔNG 1285",
+            "isDanger": true
+          }
+        ],
+        "clashes": [
+          {
+            "lon": 105.93,
+            "lat": 20.82,
+            "label": "HÀM TỬ",
+            "delayFrames": 24
+          },
+          {
+            "lon": 105.91,
+            "lat": 20.86,
+            "label": "CHƯƠNG DƯƠNG",
+            "delayFrames": 44
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              106.1,
+              20.55
+            ],
+            "to": [
+              105.84,
+              21.03
+            ],
+            "label": "Đại Việt phản công tổng lực",
+            "color": "#FCD34D"
+          }
+        ],
+        "phases": [
+          {
+            "timeTag": "1284",
+            "label": "Hội nghị Diên Hồng",
+            "active": false
+          },
+          {
+            "timeTag": "1285",
+            "label": "Vườn không nhà trống",
+            "active": false
+          },
+          {
+            "timeTag": "6/1285",
+            "label": "Giải phóng Thăng Long",
+            "active": true
+          }
+        ]
+      },
+      "startFrame": 1035
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
+      "headline": "Vì Sao Nhà Trần Dám Tin Tuyệt Đối Vào Lòng Dân?",
+      "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
+      "cow_mood": "solemn",
+      "narration": "Bạn có đoán đúng Diên Hồng ngay ba giây đầu không? Hãy thả tim, bấm đăng ký kênh và bình luận lý do nhà Trần dám tin tuyệt đối vào lòng dân nhé.",
+      "highlight_words": [
+        "Diên",
+        "Hồng",
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vh-s15/tran_temple.jpg",
+      "source_credit": "Đền Trần · Di sản hào khí Đông A",
+      "visualProps": {
+        "center": [
+          105.84,
+          21.03
+        ],
+        "storyTakeaway": "Cuộc trưng cầu dân ý đầu tiên trong sử Việt — Niềm tin vua tôi & muôn dân!"
+      },
+      "startFrame": 1245
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "VT-S02",
+  "episodeId": "VT-S02",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Giày chạy bộ 4,5 triệu thực tế giá xưởng Việt Nam chỉ 850K? Bóc sạch từng lớp!",
+  "subtitle": "BÒ BÓC GIÁ · CHUỖI CUNG ỨNG GIÀY THỂ THAO",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s02-giay-chay-bo-4-trieu-ruoi-gia-xuong-vn.wav",
+  "english_terms": [
+    "FOB",
+    "OEM",
+    "carbon",
+    "midsole",
+    "margin",
+    "Nike",
+    "Adidas",
+    "RunRepeat",
+    "Solereview",
+    "R&D"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "NGHỊCH LÝ XƯỞNG GIÀY",
+      "headline": "Giày 4,5 Triệu, Giá Xưởng Chưa Tới 900K?",
+      "statCallout": "4.500.000Đ VS 850.000Đ",
+      "narration": "Bạn bỏ bốn triệu rưỡi mua một đôi giày chạy bộ đế carbon. Thế nhưng giá xuất xưởng tại nhà máy gia công ở Việt Nam lại chưa tới chín trăm nghìn đồng.",
+      "highlight_words": [
+        "bốn",
+        "triệu",
+        "rưỡi",
+        "carbon",
+        "chín",
+        "trăm"
+      ],
+      "asset_path": "art/vt-s02-giay-chay-bo-4-trieu-ruoi-gia-xuong-vn/running_shoe.jpg",
+      "source_credit": "Wikimedia Commons · Running Shoe",
+      "visualProps": {
+        "depthText": "FOB ~850K",
+        "caption": "Bán lẻ 4.500.000đ · Giá xuất xưởng < 20%"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CHUỖI CUNG ỨNG OEM",
+      "headline": "Cứ Điểm Gia Công Giày Thể Thao Việt Nam",
+      "statCallout": "OEM · FOB VIỆT NAM",
+      "narration": "Hãy cùng Bò Bóc Giá tách từng lớp cấu tạo đôi giày. Số liệu dựa trên ước tính chuỗi cung ứng gia công OEM tại các nhà máy Việt Nam.",
+      "highlight_words": [
+        "Bò",
+        "Bóc",
+        "Giá",
+        "OEM",
+        "Việt",
+        "Nam"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s02-giay-chay-bo-4-trieu-ruoi-gia-xuong-vn/shoe_factory.jpg",
+      "source_credit": "Wikimedia Commons · Shoemaking Factory",
+      "visualProps": {
+        "caption": "Ước tính dây chuyền gia công xuất khẩu tại Việt Nam"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "GIÁ VỐN · 4 LỚP",
+      "headline": "Bóc 4 Lớp Đôi Giày Đế Carbon",
+      "statCallout": "FOB: 850.000Đ",
+      "narration": "Thân vải lưới siêu nhẹ tốn một trăm sáu mươi nghìn đồng. Bộ đệm midsole phản hồi lực tốn hai trăm năm mươi nghìn. Tấm sợi carbon tốn một trăm bốn mươi nghìn.",
+      "highlight_words": [
+        "midsole",
+        "carbon",
+        "sáu",
+        "mươi",
+        "năm",
+        "mươi"
+      ],
+      "visualProps": {
+        "productName": "BÓC 4 LỚP GIÀY CHẠY 4,5TR",
+        "layers": [
+          {
+            "name": "Thân vải lưới dệt kỹ thuật",
+            "spec": "Thoáng khí siêu nhẹ",
+            "costLabel": "160.000đ",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Đệm xốp Midsole đàn hồi",
+            "spec": "Lớp vật liệu đắt nhất",
+            "costLabel": "250.000đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Tấm sợi Carbon đẩy lực",
+            "spec": "Đúc cong định hình",
+            "costLabel": "140.000đ",
+            "color": "#059669"
+          },
+          {
+            "name": "Đế cao su + Công may + Hộp",
+            "spec": "Lắp ráp & kiểm định",
+            "costLabel": "300.000đ",
+            "color": "#64748B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "SO SÁNH GIÁ XƯỞNG",
+      "headline": "Giá FOB Chưa Bằng 1/5 Giá Niêm Yết",
+      "statCallout": "18,9% GIÁ BÁN LẺ",
+      "narration": "Cộng thêm đế cao su chống trượt, hộp đựng và công may mất ba trăm nghìn. Tổng giá xuất xưởng FOB chỉ tám trăm năm mươi nghìn, chưa tới hai mươi phần trăm giá bán.",
+      "highlight_words": [
+        "FOB",
+        "tám",
+        "trăm",
+        "năm",
+        "mươi"
+      ],
+      "asset_path": "art/vt-s02-giay-chay-bo-4-trieu-ruoi-gia-xuong-vn/carbon_fiber.jpg",
+      "source_credit": "Wikimedia Commons · Carbon Fiber",
+      "visualProps": {
+        "title": "GIÁ XƯỞNG FOB VS GIÁ BÁN LẺ",
+        "subtitle": "SOLEREVIEW / RUNREPEAT BENCHMARK",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Vật liệu + Công (FOB)",
+            "value": 850,
+            "displayValue": "850K",
+            "highlight": true
+          },
+          {
+            "label": "Giá niêm yết cửa hàng",
+            "value": 4500,
+            "displayValue": "4.500K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CÚ LẬT CHUỖI PHÂN PHỐI",
+      "headline": "3,65 Triệu Còn Lại Đi Đâu?",
+      "statCallout": "+3.650.000Đ TRUNG GIAN",
+      "narration": "Vậy ba triệu sáu trăm năm mươi nghìn đồng còn lại chảy đi đâu? Ngay khi rời cảng biển, thuế nhập khẩu và vận tải đã ngốn gần bốn trăm nghìn đồng.",
+      "highlight_words": [
+        "cảng",
+        "biển",
+        "thuế",
+        "vận",
+        "tải"
+      ],
+      "cow_mood": "shocked",
+      "asset_path": "art/vt-s02-giay-chay-bo-4-trieu-ruoi-gia-xuong-vn/shipping_port.jpg",
+      "source_credit": "Wikimedia Commons · Container Ship",
+      "visualProps": {
+        "depthText": "+3.65TR",
+        "caption": "Thuế nhập khẩu & logistics quốc tế ~400.000đ/đôi"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BÁO CÁO TÀI CHÍNH HÃNG",
+      "headline": "Chiết Khấu Đại Lý Ăn Gần Nửa Giá Bán",
+      "statCallout": "GROSS MARGIN 44–49%",
+      "narration": "Chiết khấu cho hệ thống cửa hàng bán lẻ lấy tới một triệu tám trăm nghìn đồng. Phần còn lại trả cho nghiên cứu công nghệ, tài trợ giải chạy và lãi hãng.",
+      "highlight_words": [
+        "bán",
+        "lẻ",
+        "một",
+        "triệu",
+        "tám"
+      ],
+      "asset_path": "art/vt-s02-giay-chay-bo-4-trieu-ruoi-gia-xuong-vn/shoe_store.jpg",
+      "source_credit": "Wikimedia Commons · Sneaker Retail",
+      "visualProps": {
+        "masthead": "ANNUAL REPORT · NIKE & ADIDAS BENCHMARK",
+        "date": "FY 2025–2026",
+        "docType": "GROSS MARGIN & RETAIL",
+        "headline": "Cấu trúc phân phối ngành giày thể thao toàn cầu",
+        "excerptBefore": "Chiết khấu hệ thống bán lẻ chiếm khoảng ",
+        "highlightedText": "40% giá niêm yết (~1,8 triệu/đôi)",
+        "excerptAfter": ", trong khi biên lợi nhuận gộp của hãng đạt 44–49% để bù chi phí R&D và tài trợ vận động viên."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "CHIA BÁNH HÓA ĐƠN",
+      "headline": "Cấu Trúc Đầy Đủ Đôi Giày 4,5 Triệu",
+      "statCallout": "FOB 19% · PHÂN PHỐI 81%",
+      "narration": "Nhìn toàn bộ hóa đơn bốn triệu rưỡi, nhà máy gia công nhận chưa đầy một phần năm. Hơn tám mươi phần trăm nằm ở vận chuyển, thuế, đại lý và thương hiệu.",
+      "highlight_words": [
+        "hóa",
+        "đơn",
+        "bốn",
+        "triệu",
+        "rưỡi"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH ĐÔI GIÀY 4.500.000Đ",
+        "subtitle": "ƯỚC TÍNH CHUỖI CUNG ỨNG OEM",
+        "currency": "VND",
+        "retailPrice": 4500000,
+        "slices": [
+          {
+            "label": "Giá xưởng FOB Việt Nam (19%)",
+            "amount": 850000,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Thuế nhập khẩu & Vận tải (9%)",
+            "amount": 400000,
+            "color": "#64748B"
+          },
+          {
+            "label": "Chiết khấu cửa hàng bán lẻ (40%)",
+            "amount": 1800000,
+            "color": "#D97706"
+          },
+          {
+            "label": "R&D, Tài trợ VĐV & Marketing (17%)",
+            "amount": 750000,
+            "color": "#E11D48"
+          },
+          {
+            "label": "Lãi ròng thương hiệu (15%)",
+            "amount": 700000,
+            "color": "#059669",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Bạn Trả 850K Cho Giày, 3,65TR Cho Hệ Thống",
+      "statCallout": "19% XƯỞNG · 81% PHÂN PHỐI",
+      "narration": "Bạn sẵn sàng chi bao nhiêu cho một đôi giày chạy bộ? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "explaining",
+      "asset_path": "art/vt-s02-giay-chay-bo-4-trieu-ruoi-gia-xuong-vn/running_shoe.jpg",
+      "source_credit": "Bò Bóc Giá · Supply Chain Series",
+      "visualProps": {
+        "caption": "Bạn chọn giày hãng lớn hay giày nội địa giá xưởng?"
+      }
+    }
+  ]
+}

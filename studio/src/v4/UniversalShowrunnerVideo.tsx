@@ -29,6 +29,7 @@ import { TacticalPitch } from "./TacticalPitch";
 import { AtlasAndAshV5 } from "../v5/channels/AtlasAndAshV5";
 import { BoHocDiaLyV5 } from "../v5/channels/BoHocDiaLyV5";
 import { BoHocLichSuV5 } from "../v5/channels/BoHocLichSuV5";
+import { BoHocVanV5 } from "../v5/channels/BoHocVanV5";
 import { ChronosAndCrownV5 } from "../v5/channels/ChronosAndCrownV5";
 import { AtlasAndAshVideo } from "./channels/AtlasAndAshVideo";
 import { BoBocGiaVideo } from "./channels/BoBocGiaVideo";
@@ -733,6 +734,9 @@ export const UniversalShowrunnerVideo: React.FC<UniversalShowrunnerVideoProps> =
   }
   if (bundle.channel === "vn-teardown") {
     return <BoBocGiaVideo bundle={bundle} mode={mode} noMusic={noMusic} />;
+  }
+  if (bundle.channel === "vn-lit") {
+    return <BoHocVanV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
   }
 
   const frame = useCurrentFrame();

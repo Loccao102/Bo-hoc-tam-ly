@@ -1,0 +1,298 @@
+{
+  "id": "VT-S09",
+  "episodeId": "VT-S09",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Tuýp kem chống nắng 450K: Tiền hoạt chất màng lọc UV thật sự chỉ bằng 1 bát phở?",
+  "subtitle": "BÒ BÓC GIÁ · GIA CÔNG MỸ PHẨM OEM",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s09-kem-chong-nang-450k-chi-phi-mang-loc-uv.wav",
+  "english_terms": [
+    "Tinosorb",
+    "Uvinul",
+    "SPF",
+    "OEM",
+    "R&D",
+    "margin",
+    "UV",
+    "UVA",
+    "UVB",
+    "ISO",
+    "EVOH",
+    "BASF"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÓC GIÁ MỸ PHẨM",
+      "headline": "Tuýp Kem 450K, Màng Lọc UV Bằng Tô Phở?",
+      "statCallout": "450.000Đ VS ~28.000Đ UV",
+      "narration": "Bạn mua một tuýp kem chống nắng năm mươi mi li lít giá bốn trăm năm mươi nghìn đồng. Nhưng hoạt chất màng lọc tia cực tím bên trong chỉ tốn chưa tới ba mươi nghìn.",
+      "highlight_words": [
+        "bốn",
+        "trăm",
+        "năm",
+        "mươi",
+        "ba",
+        "mươi"
+      ],
+      "asset_path": "art/vt-s09-kem-chong-nang-450k-chi-phi-mang-loc-uv/sunscreen_cream.jpg",
+      "source_credit": "Wikimedia Commons · Sunscreen",
+      "visualProps": {
+        "depthText": "HOẠT CHẤT ~28K",
+        "caption": "Tuýp 50ml bán lẻ 450.000đ · Màng lọc UV chỉ bằng một bát phở"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PHÒNG LAB GIA CÔNG OEM",
+      "headline": "Bảng Giá Lô 5.000–10.000 Tuýp SPF 50+",
+      "statCallout": "OEM · CHUẨN PHÒNG SẠCH",
+      "narration": "Cùng Bò Bóc Giá mở bảng báo giá xưởng OEM tuýp kem SPF năm mươi cộng. Hệ màng lọc thế hệ mới từ BASF như Tinosorb và Uvinul tốn hai mươi tám nghìn.",
+      "highlight_words": [
+        "OEM",
+        "SPF",
+        "BASF",
+        "Tinosorb",
+        "Uvinul"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s09-kem-chong-nang-450k-chi-phi-mang-loc-uv/cosmetic_lab.jpg",
+      "source_credit": "Wikimedia Commons · Cosmetic Lab",
+      "visualProps": {
+        "caption": "Định mức gia công công thức chống nắng phổ rộng UVA/UVB"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "4 THÀNH PHẦN GIÁ XƯỞNG",
+      "headline": "Cả Chất Kem Lẫn Vỏ Tuýp Chỉ Tốn 63K",
+      "statCallout": "FOB: 63.000Đ (14%)",
+      "narration": "Chất nền nhũ hóa thấm nhanh tốn mười nghìn đồng. Vỏ tuýp đa lớp chống tia UV, hộp giấy và công chiết rót phòng sạch tốn hai mươi lăm nghìn đồng.",
+      "highlight_words": [
+        "UV",
+        "mười",
+        "nghìn",
+        "hai",
+        "mươi",
+        "lăm"
+      ],
+      "visualProps": {
+        "productName": "BÓC 4 LỚP KEM CHỐNG NẮNG 450K",
+        "layers": [
+          {
+            "name": "Hệ màng lọc Tinosorb & Uvinul",
+            "spec": "Chống UVA/UVB phổ rộng",
+            "costLabel": "28.000đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Chất nền & Nhũ hóa khô ráo",
+            "spec": "Dung môi + Chống oxy hóa",
+            "costLabel": "10.000đ",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Vỏ tuýp đa lớp EVOH + Hộp",
+            "spec": "Chống hỏng hoạt chất UV",
+            "costLabel": "17.000đ",
+            "color": "#64748B"
+          },
+          {
+            "name": "Chiết rót phòng sạch GMP",
+            "spec": "Đóng gói chuẩn xuất xưởng",
+            "costLabel": "8.000đ",
+            "color": "#059669"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "TỶ LỆ FOB VS BÁN LẺ",
+      "headline": "Giá Xuất Xưởng Chỉ Bằng 14% Giá Kệ",
+      "statCallout": "63.000Đ VS 450.000Đ",
+      "narration": "Tổng giá thành xuất xưởng chỉ sáu mươi ba nghìn đồng, bằng mười bốn phần trăm giá bán. Khoan vội nghĩ hãng ăn trọn gần bốn trăm nghìn đồng còn lại.",
+      "highlight_words": [
+        "sáu",
+        "mươi",
+        "ba",
+        "mười",
+        "bốn",
+        "phần",
+        "trăm"
+      ],
+      "asset_path": "art/vt-s09-kem-chong-nang-450k-chi-phi-mang-loc-uv/filling_line.jpg",
+      "source_credit": "Wikimedia Commons · Cleanroom Filling Line",
+      "visualProps": {
+        "title": "GIÁ XƯỞNG OEM VS GIÁ BÁN LẺ",
+        "subtitle": "TUÝP KEM CHỐNG NẮNG 50ML",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Màng lọc + Chất kem",
+            "value": 38,
+            "displayValue": "38K"
+          },
+          {
+            "label": "Tổng FOB (cả vỏ & chiết)",
+            "value": 63,
+            "displayValue": "63K",
+            "highlight": true
+          },
+          {
+            "label": "Giá bán lẻ trên kệ",
+            "value": 450,
+            "displayValue": "450K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHI PHÍ ẨN BẮT BUỘC",
+      "headline": "Tốn Tới 300 Triệu Chỉ Để Test Chỉ Số SPF",
+      "statCallout": "75–300TR / CÔNG THỨC",
+      "narration": "Khác với mỹ phẩm thường, kem chống nắng phải kiểm nghiệm chỉ số SPF trên người thật chuẩn ISO. Mỗi công thức ngốn từ bảy mươi lăm đến ba trăm triệu đồng.",
+      "highlight_words": [
+        "SPF",
+        "ISO",
+        "bảy",
+        "mươi",
+        "lăm",
+        "ba",
+        "trăm"
+      ],
+      "cow_mood": "calculating",
+      "asset_path": "art/vt-s09-kem-chong-nang-450k-chi-phi-mang-loc-uv/cosmetic_lab.jpg",
+      "source_credit": "Wikimedia Commons · Clinical Testing",
+      "visualProps": {
+        "depthText": "TEST ISO 300TR",
+        "caption": "Kiểm định In-vivo SPF ISO 24444 & UVA ISO 24443 bắt buộc"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "KÊNH PHÂN PHỐI & SÀN TMĐT",
+      "headline": "Chiết Khấu Đại Lý & Sàn Ăn 40% Giá Bán",
+      "statCallout": "PHÂN PHỐI: 180.000Đ / TUÝP",
+      "narration": "Hơn ba trăm tám mươi nghìn đồng còn lại trả cho thuế nhập khẩu và khấu hao kiểm nghiệm. Cộng thêm chiết khấu đại lý, sàn thương mại bốn mươi phần trăm và quảng cáo.",
+      "highlight_words": [
+        "thuế",
+        "đại",
+        "lý",
+        "bốn",
+        "mươi",
+        "phần",
+        "trăm"
+      ],
+      "asset_path": "art/vt-s09-kem-chong-nang-450k-chi-phi-mang-loc-uv/cosmetics_shelf.jpg",
+      "source_credit": "Wikimedia Commons · Skincare Retail",
+      "visualProps": {
+        "masthead": "COSMETIC OEM REPORT · ISO 24444 / 24443",
+        "date": "50ML SUNSCREEN",
+        "docType": "CLINICAL & CHANNEL",
+        "headline": "Vì sao tuýp kem giá xưởng 63K lại bán lẻ 450K?",
+        "excerptBefore": "Ngoài 75–300 triệu tiền kiểm nghiệm SPF trên da người thật, ngành mỹ phẩm gánh ",
+        "highlightedText": "35–45% chiết khấu nhà bán lẻ & sàn TMĐT",
+        "excerptAfter": " cùng thuế nhập khẩu và ngân sách truyền thông rất lớn."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "CHIA BÁNH TUÝP 450K",
+      "headline": "14% Xưởng · 40% Sàn & Đại Lý",
+      "statCallout": "FOB: 63K · ĐẠI LÝ: 180K",
+      "narration": "Nhìn toàn bộ cơ cấu giá bốn trăm năm mươi nghìn, tiền chất kem và vỏ tuýp chỉ chiếm mười bốn phần trăm. Chiết khấu phân phối và tiếp thị mới là phần đắt nhất.",
+      "highlight_words": [
+        "mười",
+        "bốn",
+        "phân",
+        "phối",
+        "tiếp",
+        "thị"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH TUÝP KEM 450.000Đ",
+        "subtitle": "50ML SPF 50+ · MÀNG LỌC THẾ HỆ MỚI",
+        "currency": "VND",
+        "retailPrice": 450000,
+        "slices": [
+          {
+            "label": "Chất kem, màng UV & vỏ (14%)",
+            "amount": 63000,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Khấu hao R&D & Test SPF (5%)",
+            "amount": 22000,
+            "color": "#7C3AED"
+          },
+          {
+            "label": "Thuế nhập khẩu & Logistics (10%)",
+            "amount": 45000,
+            "color": "#64748B"
+          },
+          {
+            "label": "Chiết khấu đại lý & Sàn (40%)",
+            "amount": 180000,
+            "color": "#D97706"
+          },
+          {
+            "label": "Marketing & Lãi hãng (31%)",
+            "amount": 140000,
+            "color": "#059669",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Bạn Dùng Kem Chống Nắng Tầm Giá Nào?",
+      "statCallout": "28K UV · 63K FOB · 450K BÁN LẺ",
+      "narration": "Bạn đang dùng kem chống nắng tầm giá bao nhiêu? Hãy thả tim, bấm đăng ký kênh và bình luận loại bạn thấy đáng tiền nhất bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "explaining",
+      "asset_path": "art/vt-s09-kem-chong-nang-450k-chi-phi-mang-loc-uv/sunscreen_cream.jpg",
+      "source_credit": "Bò Bóc Giá · Skincare COGS",
+      "visualProps": {
+        "caption": "Đạt chuẩn SPF/PA quốc tế đòi hỏi chi phí kiểm nghiệm không nhỏ"
+      }
+    }
+  ]
+}

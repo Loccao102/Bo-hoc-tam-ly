@@ -6,16 +6,18 @@
   "title": "Eo biển Malacca: 2,8 km tử huyệt châu Á và vị thế Việt Nam",
   "subtitle": "BẢN ĐỒ ĐỊA CHÍNH TRỊ CHUYÊN SÂU · BÒ HỌC ĐỊA LÝ",
   "fps": 30,
-  "totalFrames": 2880,
+  "totalFrames": 2100,
   "audioFile": "audio/vg-s01-eo-bien-malacca-viet-nam.wav",
   "english_terms": [
     "Malacca",
     "Singapore",
     "Malaysia",
     "Indonesia",
+    "Sumatra",
     "Phillips",
     "Sunda",
-    "Lombok"
+    "Lombok",
+    "container"
   ],
   "beats": [
     {
@@ -26,23 +28,42 @@
       "kicker": "ĐIỂM NGHẼN SỐ 1 HÀNH TINH",
       "headline": "Khe Biển 2,8 Km Có Thể Làm Tê Liệt Cả Châu Á Sau Vài Ngày",
       "statCallout": "EO PHILLIPS · MALACCA",
-      "narration": "Chỉ cần một con tàu container mắc cạn đúng khe biển rộng hai phẩy tám cây số này, cả nền kinh tế châu Á sẽ lập tức chao đảo chỉ sau vài ngày. Vì sao một khe nước hẹp ngang một quận nội thành lại nắm giữ tới một phần tư thương mại toàn cầu?",
-      "cow_mood": "amazed",
+      "narration": "Chỉ một con tàu mắc cạn đúng khe biển rộng hai phẩy tám cây số này, kinh tế châu Á sẽ chao đảo sau vài ngày. Vì sao nó nắm giữ một phần tư thương mại toàn cầu?",
+      "highlight_words": [
+        "hai phẩy tám cây số",
+        "một phần tư",
+        "toàn cầu"
+      ],
       "asset_path": "art/vg-s01/malacca_ships.jpg",
       "source_credit": "Wikimedia Commons · Ship on the Strait of Malacca",
       "visualProps": {
+        "center": [
+          103.75,
+          1.15
+        ],
+        "highlightIsoCodes": [
+          "702",
+          "458",
+          "360"
+        ],
         "caption": "Tàu viễn dương nối đuôi nhau đi qua dải nước hẹp của eo biển Malacca."
       }
     },
     {
       "id": "b02",
       "startFrame": 250,
-      "durationFrames": 285,
+      "durationFrames": 270,
       "visual_module": "GeoMapV5",
       "kicker": "TOẠ ĐỘ CỔ CHAI · ĐÔNG NAM Á",
       "headline": "Chín Mươi Nghìn Tàu Biển Chen Qua Hành Lang Hẹp",
       "statCallout": "16 TRIỆU THÙNG DẦU / NGÀY",
-      "narration": "Đó là eo biển Malacca, nằm kẹp giữa Malaysia, đảo Sumatra của Indonesia và Singapore. Mỗi năm có hơn chín mươi nghìn lượt tàu biển chen chúc đi qua, mang theo mười sáu triệu thùng dầu thô mỗi ngày sang Đông Á.",
+      "narration": "Đó là eo biển Malacca, kẹp giữa Malaysia, đảo Sumatra và Singapore. Mỗi năm hơn chín mươi nghìn tàu đi qua, chở mười sáu triệu thùng dầu mỗi ngày sang Đông Á.",
+      "highlight_words": [
+        "Malacca",
+        "chín mươi nghìn",
+        "mười sáu triệu thùng dầu"
+      ],
+      "cow_mood": "explaining",
       "visualProps": {
         "projection": "mercator",
         "fromCenter": [
@@ -63,6 +84,7 @@
         "dangerIsoCodes": [
           "702"
         ],
+        "showVietnamIslands": true,
         "pins": [
           {
             "label": "Eo Phillips (2,8 km)",
@@ -95,28 +117,23 @@
             "label": "25% hàng hóa biển",
             "color": "#EF4444"
           }
-        ],
-        "reliefMap": {
-          "src": "maps/vg-s01-eo-bien-malacca-viet-nam/b02_relief.jpg",
-          "bounds": [
-            45.0,
-            -40.9799,
-            157.5,
-            55.77657
-          ],
-          "zoom": 4
-        }
+        ]
       }
     },
     {
       "id": "b03",
-      "startFrame": 535,
-      "durationFrames": 285,
+      "startFrame": 520,
+      "durationFrames": 265,
       "visual_module": "GeoMapV5",
       "kicker": "THẾ TIẾN THOÁI LƯỠNG NAN MALACCA",
       "headline": "Tám Mươi Phần Trăm Dầu Nhập Khẩu Trung Quốc Đi Qua Đây",
       "statCallout": "YẾT HẦU ĐÔNG Á",
-      "narration": "Nhìn từ góc địa cầu mới thấy áp lực nghẹt thở: gần tám mươi phần trăm lượng dầu nhập khẩu của Trung Quốc cùng phần lớn nhiên liệu cho Nhật Bản, Hàn Quốc đều buộc phải chui qua nút cổ chai này. Nếu bị phong tỏa, cả công xưởng thế giới sẽ đứt mạch năng lượng.",
+      "narration": "Gần tám mươi phần trăm dầu nhập khẩu của Trung Quốc cùng nhiên liệu Nhật Bản, Hàn Quốc đều chui qua nút cổ chai này.",
+      "highlight_words": [
+        "tám mươi phần trăm",
+        "Trung Quốc",
+        "nút cổ chai"
+      ],
       "visualProps": {
         "projection": "orthographic",
         "fromCenter": [
@@ -136,6 +153,7 @@
         "dangerIsoCodes": [
           "702"
         ],
+        "showVietnamIslands": true,
         "routes": [
           {
             "from": [
@@ -174,29 +192,93 @@
     },
     {
       "id": "b04",
-      "startFrame": 820,
-      "durationFrames": 270,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "TRẠM GÁC QUỐC TẾ · SINGAPORE",
-      "headline": "Đi Vòng Indonesia Tốn Thêm Một Nghìn Sáu Trăm Cây Số",
-      "statCallout": "CHẬM THÊM 3–4 NGÀY",
-      "narration": "Tại sao không tránh sang eo biển Sunda hay Lombok ở phía Nam? Vì đi vòng sẽ đội thêm tới một nghìn sáu trăm cây số, tốn hàng tỷ đô la nhiên liệu và không cảng nào kịp gánh năng lực bốc dỡ khổng lồ như Singapore.",
+      "startFrame": 785,
+      "durationFrames": 260,
+      "visual_module": "BarChart",
+      "kicker": "CHI PHÍ ĐÁNH ĐỔI · ĐI VÒNG NAM DƯƠNG",
+      "headline": "Đi Vòng Eo Sunda Hay Lombok Tốn Thêm Một Nghìn Sáu Trăm Cây Số",
+      "statCallout": "+1.600 KM · CHẬM 3–4 NGÀY",
+      "narration": "Tại sao không đi vòng qua eo Sunda hay Lombok? Vì quãng đường đội thêm một nghìn sáu trăm cây số, tốn hàng tỷ đô la và thiếu cảng thay Singapore.",
+      "highlight_words": [
+        "Sunda",
+        "một nghìn sáu trăm cây số",
+        "Singapore"
+      ],
       "cow_mood": "calculating",
-      "asset_path": "art/vg-s01/singapore_port.jpg",
-      "source_credit": "Wikimedia Commons · Port of Singapore container terminal",
+      "keypoints": [
+        "Nguồn: U.S. EIA World Oil Transit Chokepoints",
+        "Eo Sunda quá nông với siêu tàu VLCC; eo Lombok buộc đi vòng thêm 3–4 ngày"
+      ],
       "visualProps": {
-        "caption": "Siêu cảng Singapore nắm giữ trạm trung chuyển ngay miệng phía Đông eo Malacca."
+        "title": "Độ Dài Tuyến Vịnh Ba Tư → Đông Á Theo Eo Biển",
+        "subtitle": "SO SÁNH CHI PHÍ ĐI VÒNG (U.S. EIA)",
+        "unit": "km thêm",
+        "bars": [
+          {
+            "label": "Qua eo Malacca (Chuẩn ngắn nhất)",
+            "value": 0,
+            "displayValue": "0 km thêm",
+            "highlight": true,
+            "note": "Tuyến huyết mạch 90.000 tàu/năm"
+          },
+          {
+            "label": "Đi vòng qua eo Sunda",
+            "value": 900,
+            "displayValue": "+900 km",
+            "note": "Luồng nông, hạn chế siêu tàu chở dầu"
+          },
+          {
+            "label": "Đi vòng qua eo Lombok",
+            "value": 1600,
+            "displayValue": "+1.600 km",
+            "isDanger": true,
+            "note": "Chậm thêm 3–4 ngày, tốn tỷ USD nhiên liệu"
+          }
+        ]
       }
     },
     {
       "id": "b05",
-      "startFrame": 1090,
-      "durationFrames": 290,
+      "startFrame": 1045,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "TRẠM GÁC QUỐC TẾ · SINGAPORE",
+      "headline": "Siêu Cảng Singapore Giữ Nhịp Bốc Dỡ Hàng Đầu Hành Tinh",
+      "statCallout": "~40 TRIỆU TEU / NĂM",
+      "narration": "Siêu cảng Singapore án ngữ ngay cửa ngõ phía Đông, xử lý hàng chục triệu container mỗi năm mà chưa tuyến nào thay kịp.",
+      "highlight_words": [
+        "Singapore",
+        "container",
+        "Malacca"
+      ],
+      "asset_path": "art/vg-s01/singapore_port.jpg",
+      "source_credit": "Wikimedia Commons · Port of Singapore container terminal",
+      "visualProps": {
+        "center": [
+          103.82,
+          1.35
+        ],
+        "highlightIsoCodes": [
+          "702"
+        ],
+        "caption": "Siêu cảng Singapore nắm giữ trạm trung chuyển ngay miệng phía Đông eo Malacca."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1285,
+      "durationFrames": 285,
       "visual_module": "GeoMapV5",
       "kicker": "MẶT TIỀN BIỂN ĐÔNG · VIỆT NAM",
       "headline": "Thoát Khỏi Malacca Là Chạy Thẳng Dọc Bờ Biển Việt Nam",
       "statCallout": "3.260 KM BỜ BIỂN",
-      "narration": "Và đây là mảnh ghép quan trọng nhất với chúng ta: ngay sau khi rời Singapore, toàn bộ dòng tàu khổng lồ đó phải rẽ thẳng lên Biển Đông, chạy dọc hơn ba nghìn hai trăm sáu mươi cây số bờ biển Việt Nam cùng hai quần đảo Hoàng Sa và Trường Sa.",
+      "narration": "Rời Singapore, toàn bộ dòng tàu đó rẽ thẳng lên Biển Đông. Chúng chạy dọc hơn ba nghìn hai trăm cây số bờ biển Việt Nam, qua Hoàng Sa và Trường Sa.",
+      "highlight_words": [
+        "Biển Đông",
+        "ba nghìn hai trăm sáu mươi cây số",
+        "Hoàng Sa",
+        "Trường Sa"
+      ],
       "visualProps": {
         "projection": "vietnam",
         "fromCenter": [
@@ -250,47 +332,62 @@
             "label": "Huyết mạch Biển Đông",
             "color": "#0EA5E9"
           }
-        ],
-        "reliefMap": {
-          "src": "maps/vg-s01-eo-bien-malacca-viet-nam/b05_relief.jpg",
-          "bounds": [
-            45.0,
-            -40.9799,
-            157.5,
-            55.77657
-          ],
-          "zoom": 4
-        }
-      }
-    },
-    {
-      "id": "b06",
-      "startFrame": 1380,
-      "durationFrames": 260,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "ĐÒN BẨY CẢNG NƯỚC SÂU",
-      "headline": "Tàu Mẹ Việt Nam Đi Thẳng Sang Mỹ Không Cần Trung Chuyển",
-      "statCallout": "CÁI MÉP – THỊ VẢI",
-      "narration": "Nhờ nằm sát trục đường biển huyết mạch này, cụm cảng nước sâu Cái Mép tại Việt Nam đón được thẳng siêu tàu hai trăm nghìn tấn đi trực tiếp sang Mỹ và châu Âu, giúp hàng xuất khẩu tiết kiệm hàng tỷ đồng tiền quá cảnh.",
-      "asset_path": "art/vg-s01/cai_mep_port.jpg",
-      "source_credit": "Wikimedia Commons · Container ships in Southern Vietnam",
-      "visualProps": {
-        "caption": "Cụm cảng biển phía Nam kết nối trực tiếp vào tuyến hàng hải quốc tế nối từ Malacca."
+        ]
       }
     },
     {
       "id": "b07",
-      "startFrame": 1640,
-      "durationFrames": 270,
+      "startFrame": 1570,
+      "durationFrames": 250,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐÒN BẨY CẢNG NƯỚC SÂU",
+      "headline": "Tàu Mẹ Việt Nam Đi Thẳng Sang Mỹ Không Cần Trung Chuyển",
+      "statCallout": "CÁI MÉP – THỊ VẢI",
+      "narration": "Nhờ sát trục hàng hải này, cụm cảng nước sâu Cái Mép đón thẳng siêu tàu hai trăm nghìn tấn đi Mỹ và châu Âu, giảm mạnh phí quá cảnh.",
+      "highlight_words": [
+        "Cái Mép",
+        "hai trăm nghìn tấn",
+        "Mỹ và châu Âu"
+      ],
+      "asset_path": "art/vg-s01/cai_mep_port.jpg",
+      "source_credit": "Wikimedia Commons · Container ships in Southern Vietnam",
+      "visualProps": {
+        "center": [
+          107.02,
+          10.52
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Cụm cảng biển phía Nam kết nối trực tiếp vào tuyến hàng hải quốc tế nối từ Malacca."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1820,
+      "durationFrames": 280,
       "visual_module": "ParallaxArchive25D",
       "kicker": "BÒ HỌC ĐỊA LÝ · KẾT LUẬN",
       "headline": "Địa Lý Là Tấm Vé Chủ Quyền Và Kinh Tế Cả Thế Kỷ",
       "statCallout": "HOÀNG SA · TRƯỜNG SA",
-      "narration": "Vậy nên bảo vệ vùng biển cùng Hoàng Sa, Trường Sa không chỉ là câu chuyện chủ quyền, mà là giữ lấy mặt tiền tuyến hàng hải nhộn nhịp nhất hành tinh. Theo bạn, dự án cầu đất liền Thái Lan có cạnh tranh nổi với tuyến qua Singapore và Việt Nam không? Bình luận nhé.",
-      "cow_mood": "strategist",
+      "narration": "Giữ vững Biển Đông cùng Hoàng Sa, Trường Sa chính là giữ mặt tiền hàng hải nhộn nhịp nhất hành tinh. Bạn thấy cầu đất liền Thái Lan có thay nổi tuyến này không? Hãy thả tim, đăng ký kênh và bình luận nhé.",
+      "highlight_words": [
+        "Hoàng Sa",
+        "Trường Sa",
+        "thả tim",
+        "đăng ký kênh"
+      ],
+      "cow_mood": "amazed",
       "asset_path": "art/vg-s01/truong_sa_sea.jpg",
       "source_credit": "Wikimedia Commons · Bia chủ quyền quần đảo Trường Sa",
       "visualProps": {
+        "center": [
+          111.9,
+          10.7
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
         "caption": "Chủ quyền trên Biển Đông gắn liền với vị thế chiến lược cửa ngõ thương mại châu Á."
       }
     }

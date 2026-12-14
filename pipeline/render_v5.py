@@ -38,7 +38,7 @@ EN_VOICE_MAP = {
     "global-history": "bm_lewis",
     "global-biz": "am_michael",
 }
-VI_CHANNELS = {"vn-geo", "vn-history", "vn-sport", "vn-teardown"}
+VI_CHANNELS = {"vn-geo", "vn-history", "vn-sport", "vn-teardown", "vn-lit"}
 GEO_HIST_CHANNELS = {"global-geo", "vn-geo", "vn-history", "global-history"}
 
 
@@ -138,8 +138,9 @@ def generate_voice(slug: str, ep_dir: Path, channel: str) -> Path:
                 "--cinema-eq",
             ]
             subprocess.run(cmd, cwd=str(ROOT), check=True)
-        elif channel == "vn-geo":
-            # Creator-requested Bò Học Tâm Lý voice at brisk engaging Shorts cadence
+        elif channel in {"vn-geo", "vn-lit"}:
+            # Warm Bò Học Tâm Lý professor voice (brisk for Geo, calmer literary essay pace for Lit)
+            spd = "1.05" if channel == "vn-lit" else "1.12"
             cmd = [
                 sys.executable,
                 str(PIPELINE_DIR / "tts_vieneu.py"),
@@ -149,13 +150,13 @@ def generate_voice(slug: str, ep_dir: Path, channel: str) -> Path:
                 "--ref",
                 str(VOICE_REF_BHTL),
                 "--speed",
-                "1.12",
+                spd,
             ]
             subprocess.run(cmd, cwd=str(ROOT), check=True)
         elif channel in {"vn-sport", "vn-teardown"}:
-            # Energetic natural creator voice ('Hải Đăng' / Loc Cao style) — brisker tempo & subtle +3.5% brighter pitch
-            spd = "1.15" if channel == "vn-sport" else "1.13"
-            pitch = "1.035" if channel == "vn-sport" else "1.03"
+            # Energetic natural creator voice ('Hải Đăng' / Loc Cao style) — measured pace so tactical & teardown insights breathe
+            spd = "1.10" if channel == "vn-sport" else "1.12"
+            pitch = "1.02" if channel == "vn-sport" else "1.025"
             cmd = [
                 sys.executable,
                 str(PIPELINE_DIR / "tts_vieneu.py"),
@@ -184,8 +185,9 @@ def generate_voice(slug: str, ep_dir: Path, channel: str) -> Path:
 
 def align_and_mix_sfx(ep_dir: Path, bundle: dict[str, Any], voice_wav: Path, no_sfx: bool) -> Path:
     dur_sec = get_wav_duration(voice_wav)
+    tail_pad_sec = 0.85
     fps = int(bundle.get("fps") or 30)
-    total_frames = max(60, math.ceil(dur_sec * fps))
+    total_frames = max(60, math.ceil((dur_sec + tail_pad_sec) * fps))
     beats = bundle["beats"]
 
     # Prefer exact TTS segment timings (aggregating multi-sentence chunks per beat_idx!)
@@ -253,8 +255,9 @@ def align_and_mix_sfx(ep_dir: Path, bundle: dict[str, Any], voice_wav: Path, no_
         shutil.copy2(voice_wav, final_wav)
         return final_wav
 
+    fade_start = max(0.0, dur_sec + 0.10)
     if bgm_wav.is_file():
-        # Mix voice (1.0) + ultra-subtle ducked BGM (-27 dB feel) + crisp Shorts SFX (0.34) -> -14 LUFS
+        # Mix voice (1.0) + ultra-subtle ducked BGM (-27 dB feel) + crisp Shorts SFX (0.34) + 0.85s glide-out tail -> -14 LUFS
         bgm_vol = 0.085 if "history" in str(bundle.get("channel") or "") else 0.11
         subprocess.run(
             [
@@ -270,12 +273,13 @@ def align_and_mix_sfx(ep_dir: Path, bundle: dict[str, Any], voice_wav: Path, no_
                 str(bgm_wav),
                 "-filter_complex",
                 (
-                    f"[0:a]asplit=2[v_mix][v_sc];"
+                    f"[0:a]apad=pad_dur=0.85,asplit=2[v_mix][v_sc];"
                     f"[2:a]volume={bgm_vol:.3f}[bgm_low];"
                     f"[bgm_low][v_sc]sidechaincompress=threshold=0.04:ratio=3.5:attack=40:release=420[bgm_duck];"
                     f"[1:a]volume=0.34[s];"
                     f"[v_mix][s][bgm_duck]amix=inputs=3:duration=first:dropout_transition=2:normalize=0,"
-                    f"loudnorm=I=-14.0:TP=-1.0:LRA=7[out]"
+                    f"loudnorm=I=-14.0:TP=-1.0:LRA=7,"
+                    f"afade=t=out:st={fade_start:.2f}:d=0.75[out]"
                 ),
                 "-map",
                 "[out]",
@@ -299,7 +303,13 @@ def align_and_mix_sfx(ep_dir: Path, bundle: dict[str, Any], voice_wav: Path, no_
                 "-i",
                 str(sfx_wav),
                 "-filter_complex",
-                "[0:a]volume=1.0[v];[1:a]volume=0.34[s];[v][s]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,loudnorm=I=-14.0:TP=-1.0:LRA=7[out]",
+                (
+                    f"[0:a]apad=pad_dur=0.85,volume=1.0[v];"
+                    f"[1:a]volume=0.34[s];"
+                    f"[v][s]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,"
+                    f"loudnorm=I=-14.0:TP=-1.0:LRA=7,"
+                    f"afade=t=out:st={fade_start:.2f}:d=0.75[out]"
+                ),
                 "-map",
                 "[out]",
                 "-ar",
@@ -394,6 +404,28 @@ def main() -> int:
     subprocess.run([sys.executable, str(PIPELINE_DIR / "qa_gate_v5.py"), str(ep_json)], cwd=str(ROOT), check=True)
 
     raw = json.loads(ep_json.read_text(encoding="utf-8"))
+    # Auto-prefetch Esri shaded relief tiles for geo/battle map beats if missing
+    _map_mods = {"GeoMapV5", "TacticalMap", "VietnamMap", "TacticalBattleV5", "MapLibre3DFlyover"}
+    _needs_relief = False
+    for _b in raw.get("beats") or []:
+        _vp = _b.get("visualProps") or {}
+        if _b.get("visual_module") in _map_mods and _vp.get("projection") != "orthographic":
+            _rsrc = (_vp.get("reliefMap") or {}).get("src") if isinstance(_vp.get("reliefMap"), dict) else None
+            if not _rsrc or not (STUDIO_DIR / "public" / str(_rsrc).lstrip("/")).is_file():
+                _needs_relief = True
+                break
+    if _needs_relief:
+        print(f"[{ep_dir.name}] Prefetching Esri relief map tiles...", flush=True)
+        _rf = subprocess.run(
+            [sys.executable, str(PIPELINE_DIR / "fetch_relief_tiles_v6.py"), ep_dir.name],
+            cwd=str(ROOT),
+            check=False,
+        )
+        if _rf.returncode != 0:
+            print(f"[WARN] fetch_relief_tiles_v6 returned {_rf.returncode}; continuing with vector/offline map.", flush=True)
+        else:
+            raw = json.loads(ep_json.read_text(encoding="utf-8"))
+
     bundle = normalize_bundle_v6(raw, args.slug)
 
     # 2. TTS + aligned SFX mix

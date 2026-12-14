@@ -1,0 +1,52 @@
+{
+  "b02": {
+    "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b02_relief.jpg",
+    "bounds": [
+      0.0,
+      0.0,
+      67.5,
+      66.51326
+    ],
+    "zoom": 4
+  },
+  "b03": {
+    "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b03_relief.jpg",
+    "bounds": [
+      -45.0,
+      -55.77657,
+      90.0,
+      40.9799
+    ],
+    "zoom": 4
+  },
+  "b06": {
+    "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b06_relief.jpg",
+    "bounds": [
+      16.875,
+      16.63619,
+      45.0,
+      40.9799
+    ],
+    "zoom": 6
+  },
+  "b09": {
+    "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b09_relief.jpg",
+    "bounds": [
+      -22.5,
+      0.0,
+      90.0,
+      66.51326
+    ],
+    "zoom": 4
+  },
+  "b10": {
+    "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b10_relief.jpg",
+    "bounds": [
+      -45.0,
+      -40.9799,
+      90.0,
+      85.05113
+    ],
+    "zoom": 3
+  }
+}

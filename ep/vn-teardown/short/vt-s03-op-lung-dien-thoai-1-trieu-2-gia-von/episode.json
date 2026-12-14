@@ -1,0 +1,286 @@
+{
+  "id": "VT-S03",
+  "episodeId": "VT-S03",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Ốp lưng chính hãng 1,2 triệu giá vốn chỉ 65K? Cỗ máy in tiền thực sự của hãng điện thoại!",
+  "subtitle": "BÒ BÓC GIÁ · PHỤ KIỆN & LINH KIỆN",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s03-op-lung-dien-thoai-1-trieu-2-gia-von.wav",
+  "english_terms": [
+    "MagSafe",
+    "polycarbonate",
+    "microfiber",
+    "silicone",
+    "NFC",
+    "BoM",
+    "margin"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÓC GIÁ PHỤ KIỆN",
+      "headline": "Ốp Lưng 1,2 Triệu, Vật Liệu Bằng Tô Phở?",
+      "statCallout": "1.200.000Đ VS 65.000Đ",
+      "narration": "Một chiếc ốp lưng chính hãng bán giá một triệu hai trăm nghìn đồng. Nhưng chi phí vật liệu tại xưởng thực tế chỉ ngang giá một tô phở.",
+      "highlight_words": [
+        "một",
+        "triệu",
+        "hai",
+        "tô",
+        "phở"
+      ],
+      "asset_path": "art/vt-s03-op-lung-dien-thoai-1-trieu-2-gia-von/phone_case.jpg",
+      "source_credit": "Wikimedia Commons · Smartphone Accessories",
+      "visualProps": {
+        "depthText": "COGS 65K",
+        "caption": "Bán lẻ 1.200.000đ · Giá vốn xưởng ~5,4%"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "DÂY CHUYỀN ÉP KHUÔN",
+      "headline": "Bên Trong Xưởng Gia Công Phụ Kiện",
+      "statCallout": "KHUÔN ĐÚC CHÍNH XÁC",
+      "narration": "Bò Bóc Giá sẽ tách bốn lớp của chiếc ốp silicone có vòng sạc nam châm. Dữ liệu được tổng hợp theo ước tính chuỗi cung ứng linh kiện.",
+      "highlight_words": [
+        "silicone",
+        "nam",
+        "châm",
+        "chuỗi",
+        "cung",
+        "ứng"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s03-op-lung-dien-thoai-1-trieu-2-gia-von/injection_molding.jpg",
+      "source_credit": "Wikimedia Commons · Injection Moulding",
+      "visualProps": {
+        "caption": "Ép phun nhựa polycarbonate và phủ silicone lỏng LSR"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "BẢNG LINH KIỆN BoM",
+      "headline": "4 Lớp Vật Liệu Của Chiếc Ốp 1,2 Triệu",
+      "statCallout": "TỔNG BoM: 65.000Đ",
+      "narration": "Khung cứng polycarbonate tốn mười nghìn đồng. Lớp phủ silicone lỏng mịn tay tốn mười tám nghìn. Vòng nam châm MagSafe kèm chip NFC tốn hai mươi hai nghìn.",
+      "highlight_words": [
+        "polycarbonate",
+        "silicone",
+        "MagSafe",
+        "NFC"
+      ],
+      "visualProps": {
+        "productName": "BÓC 4 LỚP ỐP LƯNG 1,2TR",
+        "layers": [
+          {
+            "name": "Lớp phủ Silicone lỏng LSR",
+            "spec": "Chống bám bẩn mịn tay",
+            "costLabel": "18.000đ",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Khung cứng Polycarbonate",
+            "spec": "Ép khuôn chịu lực",
+            "costLabel": "10.000đ",
+            "color": "#64748B"
+          },
+          {
+            "name": "Vòng MagSafe + Chip NFC",
+            "spec": "Nam châm đất hiếm",
+            "costLabel": "22.000đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Lót Microfiber + Hộp in nổi",
+            "spec": "Chống trầy lưng kính",
+            "costLabel": "15.000đ",
+            "color": "#059669"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "CHI PHÍ XƯỞNG VS GIÁ BÁN",
+      "headline": "Vật Liệu Chỉ Chiếm Chưa Đầy 6%",
+      "statCallout": "5,4% GIÁ BÁN LẺ",
+      "narration": "Thêm lớp vải lót sợi nhỏ microfiber và hộp giấy hết mười lăm nghìn đồng. Tổng giá vốn xuất xưởng chỉ sáu mươi lăm nghìn, chưa đầy sáu phần trăm giá bán.",
+      "highlight_words": [
+        "microfiber",
+        "sáu",
+        "mươi",
+        "lăm",
+        "nghìn"
+      ],
+      "asset_path": "art/vt-s03-op-lung-dien-thoai-1-trieu-2-gia-von/magnets.jpg",
+      "source_credit": "Wikimedia Commons · Neodymium Magnets",
+      "visualProps": {
+        "title": "GIÁ VỐN XƯỞNG VS GIÁ BÁN LẺ",
+        "subtitle": "PHỤ KIỆN CHÍNH HÃNG",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Vật liệu + Hộp (BoM)",
+            "value": 65,
+            "displayValue": "65K",
+            "highlight": true
+          },
+          {
+            "label": "Khuôn + Ship + Đại lý",
+            "value": 285,
+            "displayValue": "285K"
+          },
+          {
+            "label": "Giá bán lẻ niêm yết",
+            "value": 1200,
+            "displayValue": "1.200K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CÚ LẬT BIÊN LỢI NHUẬN",
+      "headline": "Kể Cả Cộng Ship & Đại Lý Vẫn Siêu Lãi",
+      "statCallout": "GROSS MARGIN > 70%",
+      "narration": "Khoan nghĩ chi phí khuôn đúc sẽ ăn hết lãi. Khi sản xuất hàng triệu chiếc, khấu hao khuôn, vận chuyển và hoa hồng đại lý chỉ tầm ba trăm năm mươi nghìn.",
+      "highlight_words": [
+        "khấu",
+        "hao",
+        "khuôn",
+        "ba",
+        "trăm",
+        "năm",
+        "mươi"
+      ],
+      "cow_mood": "shocked",
+      "asset_path": "art/vt-s03-op-lung-dien-thoai-1-trieu-2-gia-von/smartphone_box.jpg",
+      "source_credit": "Wikimedia Commons · Retail Packaging",
+      "visualProps": {
+        "depthText": "MARGIN >70%",
+        "caption": "Quy mô hàng triệu chiếc kéo chi phí khuôn về gần 0"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "KINH TẾ PHỤ KIỆN",
+      "headline": "Biên Lãi Gấp Đôi Cả Chiếc Điện Thoại",
+      "statCallout": "70% VS 35% MARGIN",
+      "narration": "Chiếc ốp lưng này mang về biên lợi nhuận gộp trên bảy mươi phần trăm. Con số đó cao hơn gấp đôi cả biên lãi phần cứng của chiếc điện thoại bên trong.",
+      "highlight_words": [
+        "biên",
+        "lợi",
+        "nhuận",
+        "gấp",
+        "đôi"
+      ],
+      "asset_path": "art/vt-s03-op-lung-dien-thoai-1-trieu-2-gia-von/phone_case.jpg",
+      "source_credit": "Wikimedia Commons · Smartphone Case",
+      "visualProps": {
+        "masthead": "SUPPLY CHAIN MEMO · ACCESSORY ECONOMICS",
+        "date": "HARDWARE TEARDOWN",
+        "docType": "GROSS MARGIN AUDIT",
+        "headline": "Vì sao mảng phụ kiện có biên lợi nhuận cao nhất?",
+        "excerptBefore": "Sau khi trừ BoM, khuôn đúc và chiết khấu kênh phân phối, phụ kiện chính hãng vẫn đạt ",
+        "highlightedText": "biên lợi nhuận gộp > 70%",
+        "excerptAfter": " — cao gấp đôi mức ~30–38% của smartphone flagship."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "HÓA ĐƠN 1,2 TRIỆU",
+      "headline": "Bóc Sạch Dòng Tiền Chiếc Ốp Chính Hãng",
+      "statCallout": "LÃI HÃNG: 850.000Đ",
+      "narration": "Trên tờ hóa đơn một triệu hai trăm nghìn, vật liệu chỉ chiếm sáu mươi lăm nghìn. Phần khổng lồ còn lại nằm ở kênh phân phối và biên lãi thương hiệu.",
+      "highlight_words": [
+        "sáu",
+        "mươi",
+        "lăm",
+        "thương",
+        "hiệu"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH ỐP LƯNG 1.200.000Đ",
+        "subtitle": "SILICONE CASE + MAGSAFE",
+        "currency": "VND",
+        "retailPrice": 1200000,
+        "slices": [
+          {
+            "label": "Vật liệu & Vỏ hộp BoM (5,4%)",
+            "amount": 65000,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Khấu hao khuôn & QC (3,8%)",
+            "amount": 45000,
+            "color": "#64748B"
+          },
+          {
+            "label": "Vận chuyển & Thuế (5%)",
+            "amount": 60000,
+            "color": "#7C3AED"
+          },
+          {
+            "label": "Chiết khấu bán lẻ (15%)",
+            "amount": 180000,
+            "color": "#D97706"
+          },
+          {
+            "label": "Biên lãi thương hiệu (70,8%)",
+            "amount": 850000,
+            "color": "#059669",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Ốp Chính Hãng 1,2TR Hay Bên Thứ Ba 200K?",
+      "statCallout": "5,4% VẬT LIỆU · >70% MARGIN",
+      "narration": "Bạn chọn ốp chính hãng một triệu hai hay ốp bên thứ ba hai trăm nghìn? Hãy thả tim, bấm đăng ký kênh và bình luận lựa chọn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "skeptical",
+      "asset_path": "art/vt-s03-op-lung-dien-thoai-1-trieu-2-gia-von/smartphone_box.jpg",
+      "source_credit": "Bò Bóc Giá · Accessory Teardown",
+      "visualProps": {
+        "caption": "Chênh lệch 1 triệu đồng cho cùng một khuôn ép nhựa & nam châm"
+      }
+    }
+  ]
+}

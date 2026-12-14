@@ -1,0 +1,426 @@
+{
+  "id": "VG-S09",
+  "episodeId": "VG-S09",
+  "channel": "vn-geo",
+  "format": "short",
+  "title": "Tây Nguyên cao 800m & đất đỏ bazan: Địa lý biến Việt Nam thành vua cà phê Robusta số 1 thế giới!",
+  "subtitle": "BẢN ĐỒ NÔNG NGHIỆP & ĐỊA CHẤT · BÒ HỌC ĐỊA LÝ",
+  "fps": 30,
+  "totalFrames": 2040,
+  "audioFile": "audio/vg-s09-tay-nguyen-800m-dat-do-bazan-cuong-quoc-ca-phe.wav",
+  "english_terms": [
+    "Robusta",
+    "Arabica",
+    "Brazil",
+    "Colombia",
+    "Indonesia",
+    "caffeine",
+    "Bean Belt",
+    "FAO",
+    "ICO"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CƯỜNG QUỐC CÀ PHÊ · TÂY NGUYÊN",
+      "headline": "Gần Bốn Trong Mười Ly Cà Phê Robusta Toàn Cầu Đến Từ Việt Nam",
+      "statCallout": "~40% ROBUSTA THẾ GIỚI",
+      "narration": "Cứ mười ly cà phê Robusta toàn cầu thì gần bốn ly đến từ một vùng cao nguyên đất đỏ tại Việt Nam.",
+      "highlight_words": [
+        "Robusta",
+        "bốn ly",
+        "cao nguyên đất đỏ"
+      ],
+      "asset_path": "art/vg-s09/vietnamese_coffee_phin.jpg",
+      "source_credit": "Wikimedia Commons · Vietnamese iced coffee ca phe sua da",
+      "visualProps": {
+        "center": [
+          108.04,
+          12.67
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Cà phê phin sữa đá Việt Nam nổi danh toàn cầu nhờ hạt Robusta trồng trên đất đỏ bazan."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 210,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "VÀNH ĐAI CÀ PHÊ THẾ GIỚI · BEAN BELT",
+      "headline": "Đứng Số 1 Robusta Và Xuất Khẩu Cà Phê Lớn Thứ 2 Toàn Cầu",
+      "statCallout": "CHỈ SAU BRAZIL",
+      "narration": "Làm sao dải đất nhỏ bé này đứng số một thế giới về Robusta và xuất khẩu cà phê thứ hai toàn cầu, chỉ sau Brazil?",
+      "highlight_words": [
+        "số một thế giới",
+        "Robusta",
+        "Brazil"
+      ],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "projection": "orthographic",
+        "fromCenter": [
+          65.0,
+          12.0
+        ],
+        "center": [
+          95.0,
+          14.0
+        ],
+        "fromScale": 340,
+        "scale": 390,
+        "highlightIsoCodes": [
+          "704",
+          "076"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Việt Nam (#1 Robusta)",
+            "lon": 108.04,
+            "lat": 12.67,
+            "tag": "~40% ROBUSTA THẾ GIỚI",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              108.04,
+              12.67
+            ],
+            "via": [
+              60.0,
+              26.0
+            ],
+            "to": [
+              10.0,
+              50.0
+            ],
+            "label": "Xuất khẩu sang châu Âu",
+            "color": "#F59E0B",
+            "movingIcon": "ship"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 435,
+      "durationFrames": 220,
+      "visual_module": "BarChart",
+      "kicker": "TOP SẢN XUẤT CÀ PHÊ THẾ GIỚI · ICO",
+      "headline": "Tây Nguyên Chiếm Hơn 90% Diện Tích Cà Phê Cả Nước",
+      "statCallout": "29 TRIỆU BAO / NĂM",
+      "narration": "Đáp án nằm ở bộ ba đặc ân địa lý của Tây Nguyên, nơi chiếm hơn chín mươi phần trăm diện tích cà phê cả nước.",
+      "highlight_words": [
+        "bộ ba đặc ân",
+        "Tây Nguyên",
+        "chín mươi phần trăm"
+      ],
+      "keypoints": [
+        "Nguồn: Tổ chức Cà phê Quốc tế (ICO) & USDA",
+        "Việt Nam sản xuất ~29 triệu bao 60kg/năm, giữ ngôi vương Robusta toàn cầu"
+      ],
+      "visualProps": {
+        "title": "Top Các Nước Sản Xuất Cà Phê Lớn Nhất (Triệu Bao 60kg)",
+        "subtitle": "NGUỒN: TỔ CHỨC CÀ PHÊ QUỐC TẾ (ICO)",
+        "unit": "triệu bao",
+        "bars": [
+          {
+            "label": "Brazil",
+            "value": 66,
+            "displayValue": "66M",
+            "note": "Số 1 tổng sản lượng (chủ yếu Arabica)"
+          },
+          {
+            "label": "Việt Nam (#1 Robusta)",
+            "value": 29,
+            "displayValue": "29M",
+            "highlight": true,
+            "note": "Chiếm ~40% Robusta toàn thế giới"
+          },
+          {
+            "label": "Colombia",
+            "value": 12,
+            "displayValue": "12M",
+            "note": "Chuyên Arabica vùng núi Andes"
+          },
+          {
+            "label": "Indonesia",
+            "value": 10,
+            "displayValue": "10M",
+            "note": "Đứng thứ 4 toàn cầu"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 655,
+      "durationFrames": 220,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐẶC ÂN 1 · NHAM THẠCH NÚI LỬA CỔ",
+      "headline": "Hàng Triệu Héc Ta Đất Đỏ Bazan Tơi Xốp Và Giàu Khoáng Chất",
+      "statCallout": "ĐẤT ĐỎ BAZAN",
+      "narration": "Thứ nhất là hàng triệu héc ta đất đỏ bazan từ nham thạch núi lửa cổ, vừa tơi xốp thoát nước, vừa giàu khoáng chất.",
+      "highlight_words": [
+        "đất đỏ bazan",
+        "nham thạch núi lửa",
+        "khoáng chất"
+      ],
+      "asset_path": "art/vg-s09/bien_ho_pleiku.jpg",
+      "source_credit": "Wikimedia Commons · Volcanic highland landscape Central Highlands Vietnam",
+      "visualProps": {
+        "center": [
+          108.17,
+          12.42
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Dấu tích núi lửa cổ tạo nên lớp đất đỏ bazan màu mỡ bậc nhất Đông Nam Á tại Tây Nguyên."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 875,
+      "durationFrames": 235,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "ĐẶC ÂN 2 · CAO NGUYÊN XẾP TẦNG",
+      "headline": "Độ Cao 500 – 800 Mét Tạo Biên Độ Nhiệt Ngày Nắng Đêm Lạnh",
+      "statCallout": "500 – 800 MÉT",
+      "narration": "Thứ hai là cao nguyên xếp tầng năm trăm đến tám trăm mét, ngày nắng ấm đêm se lạnh giúp hạt đậm vị và giàu caffeine.",
+      "highlight_words": [
+        "năm trăm đến tám trăm mét",
+        "đêm se lạnh",
+        "caffeine"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "regionTitle": "CAO NGUYÊN XẾP TẦNG TÂY NGUYÊN",
+        "subtitle": "BUÔN MA THUỘT (~536M) · PLEIKU (~750M) · CẦU ĐẤT (~1.500M)",
+        "fromCenter": [
+          109.2,
+          12.0
+        ],
+        "center": [
+          108.05,
+          13.0
+        ],
+        "fromZoom": 6.4,
+        "zoom": 7.4,
+        "fromScale": 3600,
+        "scale": 5200,
+        "pitch": 58,
+        "bearing": 14,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Pleiku (~750m)",
+            "lon": 108.0,
+            "lat": 13.98,
+            "tag": "GIA LAI"
+          },
+          {
+            "label": "Buôn Ma Thuột (~536m)",
+            "lon": 108.04,
+            "lat": 12.67,
+            "tag": "THỦ PHỦ ROBUSTA",
+            "isDanger": true
+          },
+          {
+            "label": "Cầu Đất – Đà Lạt (1.500m)",
+            "lon": 108.55,
+            "lat": 11.88,
+            "tag": "ARABICA ĐẶC SẢN"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1110,
+      "durationFrames": 230,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐẶC ÂN 3 · HAI MÙA MƯA KHÔ RÕ RỆT",
+      "headline": "Mùa Khô Phơi Hạt Tự Nhiên, Mùa Mưa Bung Hoa Trắng Đồng Loạt",
+      "statCallout": "2 MÙA MƯA – KHÔ",
+      "narration": "Thứ ba là hai mùa mưa khô rõ rệt: mùa khô phơi hạt tự nhiên, đầu mùa mưa hoa nở trắng để trái chín đều.",
+      "highlight_words": [
+        "mưa khô rõ rệt",
+        "phơi hạt tự nhiên",
+        "chín đều"
+      ],
+      "asset_path": "art/vg-s09/dak_lak_coffee_farm.jpg",
+      "source_credit": "Wikimedia Commons · Ripe coffee cherries harvest",
+      "visualProps": {
+        "center": [
+          108.04,
+          12.67
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Nhịp hai mùa mưa – khô giúp quả cà phê Tây Nguyên chín rộ và thuận tiện phơi sấy."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1340,
+      "durationFrames": 215,
+      "visual_module": "NewspaperZoom",
+      "kicker": "KỶ LỤC XUẤT KHẨU NÔNG SẢN VIỆT NAM",
+      "headline": "Kim Ngạch Xuất Khẩu Cà Phê Vượt Mốc 5 Tỷ Đô La Mỹ",
+      "statCallout": ">5 TỶ USD / NĂM",
+      "narration": "Nhờ ba lợi thế vàng này, xuất khẩu cà phê Việt Nam đã vượt năm tỷ đô la Mỹ, đi hơn tám mươi nước.",
+      "highlight_words": [
+        "năm tỷ đô la Mỹ",
+        "tám mươi quốc gia"
+      ],
+      "keypoints": [
+        "Nguồn: Bộ Nông nghiệp & PTNT Việt Nam, FAO & ICO (2024)",
+        "Tây Nguyên chiếm hơn 90% diện tích cà phê cả nước"
+      ],
+      "visualProps": {
+        "masthead": "BÁO CÁO NÔNG SẢN TOÀN CẦU · ICO & FAO",
+        "date": "XUẤT KHẨU CÀ PHÊ 2024",
+        "docType": "HỒ SƠ KINH TẾ ĐỊA LÝ",
+        "headline": "Việt Nam giữ ngôi số 1 Robusta và vượt mốc 5 tỷ USD xuất khẩu",
+        "excerptBefore": "Hội tụ đất đỏ bazan, độ cao 500–800m và khí hậu hai mùa rõ rệt, ",
+        "highlightedText": "Tây Nguyên cung cấp ~40% sản lượng Robusta toàn cầu",
+        "excerptAfter": " cho hơn 80 thị trường tại châu Âu, Hoa Kỳ và Đông Á."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1555,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "MẠNG LƯỚI XUẤT KHẨU · TÂY NGUYÊN → BIỂN ĐÔNG",
+      "headline": "Từ Cao Nguyên Xuống Cảng Quy Nhơn Và Cái Mép Ra Thế Giới",
+      "statCallout": "80+ QUỐC GIA",
+      "narration": "Từ Buôn Ma Thuột và Pleiku, hạt cà phê Tây Nguyên đổ về cảng Quy Nhơn và Cái Mép ra thế giới.",
+      "highlight_words": [
+        "Buôn Ma Thuột",
+        "Quy Nhơn",
+        "Cái Mép"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          108.0,
+          13.2
+        ],
+        "center": [
+          108.2,
+          12.5
+        ],
+        "fromScale": 3600,
+        "scale": 4200,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Buôn Ma Thuột",
+            "lon": 108.04,
+            "lat": 12.67,
+            "tag": "CAO NGUYÊN"
+          },
+          {
+            "label": "Cảng Quy Nhơn",
+            "lon": 109.22,
+            "lat": 13.78,
+            "tag": "CỬA NGÕ MIỀN TRUNG"
+          },
+          {
+            "label": "Cảng Cái Mép",
+            "lon": 107.01,
+            "lat": 10.52,
+            "tag": "CỬA NGÕ PHÍA NAM"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              108.04,
+              12.67
+            ],
+            "to": [
+              107.01,
+              10.52
+            ],
+            "label": "Xuống cảng Cái Mép",
+            "color": "#38BDF8",
+            "movingIcon": "arrow"
+          },
+          {
+            "from": [
+              108.0,
+              13.98
+            ],
+            "to": [
+              109.22,
+              13.78
+            ],
+            "label": "Xuống cảng Quy Nhơn",
+            "color": "#F59E0B",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1780,
+      "durationFrames": 260,
+      "visual_module": "GeoMapV5",
+      "kicker": "BÒ HỌC ĐỊA LÝ · TEAM NÀO ĐÂY?",
+      "headline": "Bạn Chọn Cà Phê Sữa Đá Đậm Đà Hay Đen Không Đường?",
+      "statCallout": "TÂY NGUYÊN · VIỆT NAM",
+      "narration": "Bạn thuộc đội cà phê sữa đá đậm đà hay đen không đường? Hãy thả tim, đăng ký kênh và bình luận nhé.",
+      "highlight_words": [
+        "cà phê sữa đá",
+        "thả tim",
+        "đăng ký kênh",
+        "bình luận"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          108.2,
+          12.5
+        ],
+        "center": [
+          108.0,
+          15.2
+        ],
+        "fromScale": 3200,
+        "scale": 2300,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Tây Nguyên",
+            "lon": 108.04,
+            "lat": 12.67,
+            "tag": "THỦ PHỦ ROBUSTA THẾ GIỚI"
+          }
+        ]
+      }
+    }
+  ]
+}

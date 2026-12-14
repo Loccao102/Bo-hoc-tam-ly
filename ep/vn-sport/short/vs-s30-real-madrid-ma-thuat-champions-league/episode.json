@@ -1,0 +1,232 @@
+{
+  "id": "VS-S30",
+  "episodeId": "VS-S30",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Real Madrid Và Ma Thuật Champions League: Ăn May Hay Công Thức Lạnh Máu?",
+  "subtitle": "SKY SPORTS MNF × THE ATHLETIC STYLE · SA BÀN 90'",
+  "fps": 30,
+  "totalFrames": 2130,
+  "english_terms": [
+    "Real Madrid", "Champions League", "Santiago Bernabeu", "Carlo Ancelotti",
+    "Pep Guardiola", "Juanito", "Relationism", "Vinicius Junior", "Jude Bellingham",
+    "Benzema", "Rodrygo", "Man City", "PSG", "Bayern Munich", "xG"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 270,
+      "visual_module": "BreakingNews",
+      "kicker": "PHÂN TÍCH CHAMPIONS LEAGUE · BERNABEU",
+      "headline": "Thua Thế Suốt 85 Phút Nhưng Vẫn Lội Ngược Dòng",
+      "statCallout": "MA THUẬT REMONTADA",
+      "narration": "Bị ép sân suốt tám mươi lăm phút và chỉ số bàn thắng kỳ vọng thua một nửa đối thủ. Vậy mà Real Madrid vẫn lội ngược dòng hết năm này qua năm khác. Đó không phải ăn may.",
+      "highlight_words": ["Real Madrid", "lội ngược dòng", "ăn may"],
+      "asset_path": "art/vs-s30/santiago_bernabeu.jpg",
+      "cutout_path": "art/vs-s30/carlo_ancelotti_cutout.png",
+      "source_credit": "Wikimedia Commons · Carlo Ancelotti & Santiago Bernabéu",
+      "visualProps": {
+        "badge": "CÔNG THỨC NGƯỢC DÒNG",
+        "desk": "SA BÀN 90' · PHÒNG TIN CHAMPIONS LEAGUE",
+        "depthText": "90'",
+        "newsHeadline": "Bị dẫn bàn, lép vế xG nhưng Real Madrid liên tiếp quật ngã PSG, Chelsea, Man City và Bayern",
+        "ticker": "TIN NÓNG SA BÀN 90'  ◆  90 PHÚT TẠI BERNABEU RẤT DÀI  ◆  RELATIONISM TỰ DO  ◆  LÀN SÓNG PHÚT 65-75  ◆  ",
+        "facts": [
+          { "label": "PSG 2022", "value": "3-2 AGG" },
+          { "label": "MAN CITY", "value": "PHÚT 90 & 91" },
+          { "label": "BAYERN 24", "value": "PHÚT 88 & 91" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 270,
+      "durationFrames": 270,
+      "visual_module": "DramaQuote",
+      "kicker": "LỜI TIÊN TRI 1985 · SANTIAGO BERNABEU",
+      "headline": "Chín Mươi Phút Ở Bernabeu Là Khoảng Thời Gian Rất Dài",
+      "statCallout": "JUANITO · 1985",
+      "narration": "Từ lời tiên tri chín mươi phút tại Bernabeu là rất dài của huyền thoại Juanito, Real Madrid đã biến ngược dòng thành bản năng. Họ liên tiếp quật ngã PSG, Chelsea, Man City lẫn Bayern Munich.",
+      "highlight_words": ["Bernabeu", "Juanito", "PSG", "Chelsea", "Man City", "Bayern Munich"],
+      "asset_path": "art/vs-s30/santiago_bernabeu.jpg",
+      "cutout_path": "art/vs-s30/jude_bellingham_cutout.png",
+      "source_credit": "Wikimedia Commons · Jude Bellingham & Santiago Bernabéu",
+      "visualProps": {
+        "speaker": "JUANITO (1985) × CARLO ANCELOTTI",
+        "context": "SANTIAGO BERNABEU · CHAMPIONS LEAGUE",
+        "quoteBefore": "\"90 minutos en el Bernabéu son molto longos\" — ",
+        "quoteHighlight": "chín mươi phút tại Bernabeu đủ dài để làm tan chảy mọi hệ thống phòng ngự hoàn hảo nhất",
+        "quoteAfter": ".",
+        "consequence": "Từ PSG, Chelsea, Man City đến Bayern Munich đều sụp đổ chỉ trong vài phút cuối trận."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 540,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "TRỤ CỘT 1 · RELATIONISM CÁNH TRÁI",
+      "headline": "Tam Giác Liên Kết Tự Do Phá Vỡ Khuôn Khổ Cứng Nhắc",
+      "statCallout": "RELATIONISM OVERLOAD",
+      "narration": "Trụ cột đầu tiên là chiến thuật liên kết tự do gọi là Relationism. Thay vì đóng khung vị trí cứng nhắc như Pep Guardiola, Carlo Ancelotti cho bộ ba cánh trái và trung lộ hoán đổi đầy ngẫu hứng.",
+      "highlight_words": ["Relationism", "Pep Guardiola", "Carlo Ancelotti"],
+      "visualProps": {
+        "matchTitle": "RELATIONISM: TỤ QUÂN TAM GIÁC CÁNH TRÁI",
+        "formation": "FLUID 4-3-1-2",
+        "homeXg": 2.15,
+        "awayXg": 1.62,
+        "possessionHome": 46,
+        "statNote": "HOÁN ĐỔI TỰ DO KHÔNG CỐ ĐỊNH VÙNG",
+        "boxLinkNumbers": [7, 5, 11],
+        "telestratorNumbers": [7, 5],
+        "ballPath": [
+          { "t": 0.0, "x": 54, "y": 24, "loft": 0.1 },
+          { "t": 0.4, "x": 68, "y": 20, "loft": 0.15 },
+          { "t": 0.72, "x": 74, "y": 32, "loft": 0.2 },
+          { "t": 1.0, "x": 86, "y": 46, "loft": 0.3 }
+        ],
+        "players": [
+          { "number": 8, "label": "KROOS", "team": "home", "x": 48, "y": 36 },
+          { "number": 10, "label": "MODRIC", "team": "home", "x": 54, "y": 54 },
+          { "number": 7, "label": "VINI", "team": "home", "keyframes": [{"t":0,"x":64,"y":18},{"t":0.5,"x":72,"y":28},{"t":1,"x":82,"y":36}] },
+          { "number": 5, "label": "BELLINGHAM", "team": "home", "keyframes": [{"t":0,"x":62,"y":44},{"t":0.5,"x":74,"y":32},{"t":1,"x":86,"y":46}] },
+          { "number": 11, "label": "RODRYGO", "team": "home", "keyframes": [{"t":0,"x":72,"y":28},{"t":0.5,"x":68,"y":18},{"t":1,"x":84,"y":58}] },
+          { "number": 2, "label": "RB", "team": "away", "x": 76, "y": 20 },
+          { "number": 4, "label": "CB", "team": "away", "x": 80, "y": 42 },
+          { "number": 6, "label": "CB", "team": "away", "x": 80, "y": 60 }
+        ],
+        "arrows": [
+          { "from": [64, 18], "to": [74, 32], "dashed": false, "label": "TAM GIÁC NGẪU HỨNG" },
+          { "from": [74, 32], "to": [86, 46], "dashed": true, "label": "XÂM NHẬP VÒNG CẤM" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 870,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "TRỤ CỘT 2 · LÀN SÓNG PHÚT 65–75",
+      "headline": "Đòn Tăng Tốc Khi Hậu Vệ Đối Thủ Đã Thấm Mệt",
+      "statCallout": "PHÚT 65–75 · PACE WAVE",
+      "narration": "Trụ cột thứ hai là làn sóng tốc độ từ phút sáu mươi lăm đến bảy mươi lăm. Khi đối thủ xuống sức và mất tập trung, dàn dự bị giàu đột biến lập tức đánh thẳng vào hai hành lang biên.",
+      "highlight_words": ["sáu mươi lăm", "bảy mươi lăm", "hành lang biên"],
+      "visualProps": {
+        "matchTitle": "NHỊP TĂNG TỐC PHÚT 65–75 ĐÁNH BIÊN",
+        "formation": "LATE PACE WAVE",
+        "homeXg": 2.42,
+        "awayXg": 1.68,
+        "possessionHome": 48,
+        "statNote": "DỰ BỊ TỐC ĐỘ ÉP FULLBACK MỆT MỎI",
+        "telestratorNumbers": [7, 21],
+        "ballPath": [
+          { "t": 0.0, "x": 48, "y": 48, "loft": 0.2 },
+          { "t": 0.55, "x": 76, "y": 14, "loft": 0.6 },
+          { "t": 1.0, "x": 91, "y": 46, "loft": 0.25 }
+        ],
+        "players": [
+          { "number": 10, "label": "MODRIC", "team": "home", "x": 48, "y": 48 },
+          { "number": 7, "label": "VINI", "team": "home", "keyframes": [{"t":0,"x":58,"y":14},{"t":0.55,"x":78,"y":14},{"t":1,"x":88,"y":28}] },
+          { "number": 21, "label": "BRAHIM", "team": "home", "keyframes": [{"t":0,"x":60,"y":84},{"t":0.55,"x":78,"y":80},{"t":1,"x":88,"y":62}] },
+          { "number": 14, "label": "ST", "team": "home", "keyframes": [{"t":0,"x":72,"y":50},{"t":0.6,"x":84,"y":48},{"t":1,"x":91,"y":46}] },
+          { "number": 2, "label": "TIRED RB", "team": "away", "x": 74, "y": 20, "endX": 82, "endY": 24 },
+          { "number": 4, "label": "CB", "team": "away", "x": 82, "y": 44 },
+          { "number": 6, "label": "CB", "team": "away", "x": 82, "y": 62 }
+        ],
+        "arrows": [
+          { "from": [58, 14], "to": [82, 14], "dashed": false, "label": "BỨT TỐC 1v1 BIÊN" },
+          { "from": [82, 14], "to": [91, 46], "dashed": true, "label": "CĂNG NGANG PHÚT 88+" }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1200,
+      "durationFrames": 300,
+      "visual_module": "PlayerStatCard",
+      "kicker": "NGÔI SAO BẢN LĨNH · CLUTCH GENE",
+      "headline": "Tỏa Sáng Rực Rỡ Nhất Giữa Hỗn Loạn Cuối Trận",
+      "statCallout": "VUA KNOCKOUT C1",
+      "narration": "Trong hỗn loạn cuối trận, các hệ thống máy móc dễ hoảng loạn, còn ngôi sao của Real Madrid lại tỏa sáng rực rỡ nhất.",
+      "highlight_words": ["Real Madrid", "ngôi sao"],
+      "asset_path": "art/vs-s30/santiago_bernabeu.jpg",
+      "cutout_path": "art/vs-s30/vinicius_junior_cutout.png",
+      "source_credit": "Wikimedia Commons · Vinícius Júnior & Santiago Bernabéu",
+      "visualProps": {
+        "playerName": "VINÍCIUS JÚNIOR",
+        "jerseyNumber": "07",
+        "clubSeason": "REAL MADRID · CHAMPIONS LEAGUE",
+        "rating": "9.4",
+        "axes": [
+          { "label": "Đột phá 1v1", "value": 97 },
+          { "label": "Tốc độ cuối trận", "value": 95 },
+          { "label": "Bản lĩnh áp lực", "value": 98 },
+          { "label": "Kiến tạo lớn", "value": 92 },
+          { "label": "Dứt điểm góc hẹp", "value": 89 },
+          { "label": "Liên kết tam giác", "value": 91 }
+        ],
+        "kpis": [
+          { "label": "CHUNG KẾT C1", "value": "2 BÀN THẮNG", "accent": true },
+          { "label": "G+A KNOCKOUT", "value": "34+" },
+          { "label": "VÔ ĐỊCH", "value": "15 CÚP C1" }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1500,
+      "durationFrames": 300,
+      "visual_module": "BarChart",
+      "kicker": "CHỈ SỐ VÒNG LOẠI TRỰC TIẾP · SAU PHÚT 80",
+      "headline": "Hiệu Suất Dứt Điểm Vượt Xa Kỳ Vọng Cuối Trận",
+      "statCallout": "VƯỢT +38% KỲ VỌNG",
+      "narration": "Thống kê vòng loại trực tiếp cho thấy hiệu suất dứt điểm của họ luôn vượt xa kỳ vọng sau phút tám mươi.",
+      "highlight_words": ["vòng loại trực tiếp", "phút tám mươi"],
+      "visualProps": {
+        "title": "CHUYỂN HÓA BÀN THẮNG SAU PHÚT 80 TẠI KNOCKOUT C1",
+        "subtitle": "SO SÁNH BÀN THẮNG THỰC TẾ VS xG KỲ VỌNG (2021–24)",
+        "bars": [
+          { "label": "Bàn thắng thực tế Real Madrid (80'+)", "value": 138, "displayValue": "+38% vs xG", "highlight": true },
+          { "label": "Mức kỳ vọng chuẩn (xG Baseline)", "value": 100, "displayValue": "100% Baseline" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1800,
+      "durationFrames": 330,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Hệ Thống Chặt Chẽ Hay Bản Lĩnh Thích Nghi Đáng Sợ Hơn?",
+      "statCallout": "41% VS 59%",
+      "narration": "Bạn chọn hệ thống chặt chẽ kiểu Pep Guardiola hay bản lĩnh thích nghi của Real Madrid? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": ["Pep Guardiola", "Real Madrid"],
+      "asset_path": "art/vs-s30/santiago_bernabeu.jpg",
+      "source_credit": "Wikimedia Commons · Santiago Bernabéu",
+      "visualProps": {
+        "question": "Ở Champions League, hệ thống kiểu Pep hay bản lĩnh kiểu Real đáng sợ hơn?",
+        "proLabel": "HỆ THỐNG PEP",
+        "conLabel": "BẢN LĨNH REAL",
+        "proPct": 41,
+        "votesLabel": "38.910 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "Quý Ngài Cúp C1",
+            "handle": "@bernabeu_night",
+            "stance": "BẢN LĨNH REAL",
+            "text": "Ở vòng knockout chỉ cần 10 phút điên rồ để định đoạt cả mùa giải. Relationism thả tự do cho siêu sao luôn thắng!",
+            "isPro": false
+          },
+          {
+            "author": "Giáo Án Chiến Thuật",
+            "handle": "@positional_play",
+            "stance": "HỆ THỐNG PEP",
+            "text": "Đường dài 38 vòng, kiểm soát cấu trúc giúp thống trị tuyệt đối thay vì chờ khoảnh khắc phút 90.",
+            "isPro": true
+          }
+        ]
+      }
+    }
+  ]
+}

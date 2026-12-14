@@ -1,0 +1,400 @@
+{
+  "id": "VG-S10",
+  "episodeId": "VG-S10",
+  "channel": "vn-geo",
+  "format": "short",
+  "title": "Vì sao hơn 80% dân số thế giới dồn quanh vài đường vĩ tuyến và bám sát bờ biển?",
+  "subtitle": "BẢN ĐỒ DÂN SỐ & ĐỊA LÝ NHÂN VĂN · BÒ HỌC ĐỊA LÝ",
+  "fps": 30,
+  "totalFrames": 2040,
+  "audioFile": "audio/vg-s10-80-phan-tram-dan-so-the-gioi-vi-tuyen-vang.wav",
+  "english_terms": [
+    "NASA",
+    "SEDAC",
+    "Valeriepieris",
+    "Sahara",
+    "Siberia",
+    "New York",
+    "Tokyo"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "TRÁI ĐẤT VỀ ĐÊM · ẢNH VỆ TINH NASA",
+      "headline": "Loài Người Không Sống Rải Đều Mà Dồn Chặt Quanh Vài Đường Vĩ Tuyến",
+      "statCallout": "8 TỶ NGƯỜI",
+      "narration": "Nhìn Trái Đất về đêm từ vũ trụ, bạn sẽ giật mình: loài người không sống rải đều, mà dồn chặt quanh vài vĩ tuyến và mép biển.",
+      "highlight_words": [
+        "Trái Đất",
+        "vĩ tuyến",
+        "mép biển"
+      ],
+      "asset_path": "art/vg-s10/earth_night_nasa.jpg",
+      "source_credit": "Wikimedia Commons · NASA DMSP Earth City Lights",
+      "visualProps": {
+        "center": [
+          105.0,
+          28.0
+        ],
+        "caption": "Ánh đèn đô thị ban đêm phơi bày sự phân bố cực kỳ lệch của nhân loại trên hành tinh."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "QUY LUẬT VĨ ĐỘ · 20°B – 50°B",
+      "headline": "Gần 90% Nhân Loại Tập Trung Tại Bắc Bán Cầu",
+      "statCallout": "DẢI VĨ ĐỘ VÀNG 20°B–50°B",
+      "narration": "Gần chín mươi phần trăm nhân loại sống ở Bắc Bán Cầu, tập trung dày nhất từ hai mươi đến năm mươi độ Bắc.",
+      "highlight_words": [
+        "chín mươi phần trăm",
+        "Bắc Bán Cầu",
+        "hai mươi đến năm mươi độ Bắc"
+      ],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "projection": "orthographic",
+        "fromCenter": [
+          45.0,
+          10.0
+        ],
+        "center": [
+          65.0,
+          20.0
+        ],
+        "fromScale": 340,
+        "scale": 390,
+        "highlightIsoCodes": [
+          "704",
+          "156",
+          "356"
+        ],
+        "showVietnamIslands": true,
+        "routes": [
+          {
+            "from": [
+              0.0,
+              0.0
+            ],
+            "via": [
+              65.0,
+              0.0
+            ],
+            "to": [
+              130.0,
+              0.0
+            ],
+            "label": "Xích đạo: ~90% ở phía Bắc",
+            "dashed": true,
+            "color": "#F59E0B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 450,
+      "durationFrames": 220,
+      "visual_module": "GeoMapV5",
+      "kicker": "VÒNG TRÒN VALERIEPIERIS · ĐÔNG & NAM Á",
+      "headline": "Hơn Một Nửa Nhân Loại Chen Chúc Trong Một Vòng Tròn Châu Á",
+      "statCallout": ">50% DÂN SỐ THẾ GIỚI",
+      "narration": "Riêng vòng tròn quanh Đông Á và Nam Á tuy diện tích khiêm tốn nhưng chứa hơn một nửa dân số thế giới.",
+      "highlight_words": [
+        "Đông Á",
+        "Nam Á",
+        "hơn một nửa dân số"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          90.0,
+          25.0
+        ],
+        "center": [
+          100.0,
+          28.0
+        ],
+        "fromScale": 380,
+        "scale": 480,
+        "highlightIsoCodes": [
+          "704",
+          "156",
+          "356",
+          "360"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Đông & Nam Á",
+            "lon": 104.0,
+            "lat": 25.0,
+            "tag": ">50% DÂN SỐ THẾ GIỚI",
+            "isDanger": true
+          },
+          {
+            "label": "Châu Âu",
+            "lon": 12.0,
+            "lat": 48.0,
+            "tag": "VĨ ĐỘ 40°–50°B"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              -10.0,
+              20.0
+            ],
+            "via": [
+              65.0,
+              20.0
+            ],
+            "to": [
+              145.0,
+              20.0
+            ],
+            "label": "Vĩ tuyến 20°B",
+            "dashed": true,
+            "color": "#38BDF8"
+          },
+          {
+            "from": [
+              -10.0,
+              50.0
+            ],
+            "via": [
+              65.0,
+              50.0
+            ],
+            "to": [
+              145.0,
+              50.0
+            ],
+            "label": "Vĩ tuyến 50°B",
+            "dashed": true,
+            "color": "#38BDF8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 670,
+      "durationFrames": 225,
+      "visual_module": "BarChart",
+      "kicker": "PHÂN BỐ DÂN SỐ TOÀN CẦU · UN & NASA SEDAC",
+      "headline": "Hơn 80% Loài Người Sống Bám Quanh Bờ Biển Và Châu Thổ Sông",
+      "statCallout": "40% CÁCH BIỂN <100 KM",
+      "narration": "Khoảng bốn mươi phần trăm dân số sống cách biển dưới một trăm cây số. Tính cả đồng bằng sông, hơn tám mươi phần trăm bám quanh biển.",
+      "highlight_words": [
+        "bốn mươi phần trăm",
+        "một trăm cây số",
+        "tám mươi phần trăm"
+      ],
+      "keypoints": [
+        "Nguồn: UN Population Division & NASA SEDAC",
+        "Các lưu vực sông Hằng, Trường Giang, Mê Kông, Sông Hồng tập trung mật độ cao nhất"
+      ],
+      "visualProps": {
+        "title": "Quy Luật Phân Bố Dân Cư Nhân Loại (% Thế Giới)",
+        "subtitle": "NGUỒN: LIÊN HỢP QUỐC & NASA SEDAC",
+        "unit": "% dân số",
+        "bars": [
+          {
+            "label": "Sống ở Bắc Bán Cầu",
+            "value": 88,
+            "displayValue": "~88%",
+            "highlight": true,
+            "note": "Chiếm 68% diện tích đất liền"
+          },
+          {
+            "label": "Bám biển & đồng bằng sông (<500m)",
+            "value": 80,
+            "displayValue": ">80%",
+            "isDanger": true,
+            "note": "Nước ngọt & giao thương đường thủy"
+          },
+          {
+            "label": "Cách bờ biển dưới 100 km",
+            "value": 40,
+            "displayValue": "~40%",
+            "note": "Tập trung chuỗi cảng biển & đô thị"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 895,
+      "durationFrames": 230,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "NHỮNG KHOẢNG TRỐNG KHỔNG LỒ",
+      "headline": "Sa Mạc Sahara Và Băng Giá Siberia Gần Như Vắng Bóng Con Người",
+      "statCallout": "KHÍ HẬU KHẮC NGHIỆT",
+      "narration": "Lý do rất thực tế: sa mạc Sahara hay băng giá Siberia quá khắc nghiệt, cây trồng khó sống nên dân cực thưa.",
+      "highlight_words": [
+        "Sahara",
+        "Siberia",
+        "thưa thớt"
+      ],
+      "cow_mood": "calculating",
+      "asset_path": "art/vg-s10/sahara_desert_dunes.jpg",
+      "source_credit": "Wikimedia Commons · Erg Chebbi Sahara desert dunes",
+      "visualProps": {
+        "center": [
+          12.0,
+          23.0
+        ],
+        "caption": "Các hoang mạc khô hạn và vùng cực băng giá chiếm diện tích lớn nhưng không nuôi nổi đại đô thị."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1125,
+      "durationFrames": 225,
+      "visual_module": "NewspaperZoom",
+      "kicker": "LUẬT HẤP DẪN CỦA ĐẠI DƯƠNG",
+      "headline": "Vận Tải Đường Thủy Rẻ Hơn Đường Bộ Nhiều Lần Và Biển Điều Hòa Nhiệt",
+      "statCallout": "CHI PHÍ LOGISTICS THẤP",
+      "narration": "Ngược lại, vận tải đường thủy rẻ hơn đường bộ nhiều lần, còn biển giúp điều hòa khí hậu ôn hòa quanh năm.",
+      "highlight_words": [
+        "đường thủy",
+        "điều hòa nhiệt độ",
+        "lục địa"
+      ],
+      "keypoints": [
+        "Biển tạo khí hậu ôn hòa giúp sản xuất lương thực ổn định",
+        "Giao thương đường biển là huyết mạch kinh tế suốt hàng nghìn năm"
+      ],
+      "visualProps": {
+        "masthead": "BẢN ĐỒ DÂN SỐ TOÀN CẦU · UN & NASA SEDAC",
+        "date": "ĐỊA LÝ NHÂN VĂN",
+        "docType": "QUY LUẬT ĐÔ THỊ",
+        "headline": "Vì sao 80% nhân loại bám sát dải ven biển và các châu thổ sông?",
+        "excerptBefore": "Theo dữ liệu vệ tinh NASA SEDAC, ",
+        "highlightedText": "khoảng 40% dân số sống cách biển dưới 100 km và >80% bám biển cùng đồng bằng sông thấp",
+        "excerptAfter": " nhờ lợi thế vận tải thủy giá rẻ và khí hậu ôn hòa."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1350,
+      "durationFrames": 215,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHUỖI SIÊU ĐÔ THỊ CỬA BIỂN",
+      "headline": "Từ New York, Tokyo Đến Thượng Hải Đều Mọc Lên Bên Cửa Sông & Vịnh Biển",
+      "statCallout": "NEW YORK · TOKYO · THƯỢNG HẢI",
+      "narration": "Vì thế, mọi siêu đô thị từ New York, Tokyo đến Thượng Hải đều mọc lên sát biển hoặc cửa sông lớn.",
+      "highlight_words": [
+        "New York",
+        "Tokyo",
+        "Thượng Hải"
+      ],
+      "asset_path": "art/vg-s10/shanghai_pudong_aerial.jpg",
+      "source_credit": "Wikimedia Commons · Shanghai Pudong Huangpu River skyline",
+      "visualProps": {
+        "center": [
+          121.47,
+          31.23
+        ],
+        "highlightIsoCodes": [
+          "156"
+        ],
+        "caption": "Thượng Hải bên cửa sông Trường Giang là minh chứng điển hình cho sức hút của đô thị cửa biển."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1565,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "BẢN ĐỒ DÂN CƯ VIỆT NAM · HAI CHÂU THỔ",
+      "headline": "Đồng Bằng Sông Hồng Và Sông Cửu Long Tập Trung Dân Cư Đông Nhất",
+      "statCallout": "HÀ NỘI · TP.HCM",
+      "narration": "Tại Việt Nam, hai châu thổ sông Hồng và sông Cửu Long sát Biển Đông cũng tập trung dân cư đông nhất nước.",
+      "highlight_words": [
+        "sông Hồng",
+        "sông Cửu Long",
+        "Biển Đông"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.2,
+          15.5
+        ],
+        "center": [
+          107.6,
+          15.8
+        ],
+        "fromScale": 1800,
+        "scale": 2200,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Châu thổ Sông Hồng",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "SÁT VỊNH BẮC BỘ"
+          },
+          {
+            "label": "Châu thổ Cửu Long – Sài Gòn",
+            "lon": 106.7,
+            "lat": 10.78,
+            "tag": "SÁT BIỂN ĐÔNG"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1790,
+      "durationFrames": 250,
+      "visual_module": "GeoMapV5",
+      "kicker": "BÒ HỌC ĐỊA LÝ · KẾT LUẬN",
+      "headline": "Thành Phố Bạn Đang Sống Cách Bờ Biển Bao Nhiêu Cây Số?",
+      "statCallout": "BẠN CÁCH BIỂN BAO XA?",
+      "narration": "Thành phố bạn đang sống cách bờ biển bao nhiêu cây số? Hãy thả tim, đăng ký kênh và bình luận bên dưới nhé.",
+      "highlight_words": [
+        "cách bờ biển",
+        "thả tim",
+        "đăng ký kênh",
+        "bình luận"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "orthographic",
+        "fromCenter": [
+          100.0,
+          16.0
+        ],
+        "center": [
+          108.0,
+          18.0
+        ],
+        "fromScale": 380,
+        "scale": 440,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Việt Nam",
+            "lon": 107.8,
+            "lat": 16.0,
+            "tag": "BẠN CÁCH BIỂN BAO XA?"
+          }
+        ]
+      }
+    }
+  ]
+}

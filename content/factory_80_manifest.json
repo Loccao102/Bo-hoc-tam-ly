@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "episode_id": "VS-S31",
+      "channel": "vn-sport",
+      "slug": "vs-s31-dem-istanbul-2005-benitez-3-5-2",
+      "score": 100,
+      "passed": true
+    },
+    {
+      "episode_id": "VL-S01",
+      "channel": "vn-lit",
+      "slug": "vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan",
+      "score": 0,
+      "passed": false,
+      "stage": "render_err"
+    }
+  ],
+  "total": 2
+}

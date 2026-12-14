@@ -1,0 +1,307 @@
+{
+  "id": "VL-S03",
+  "episodeId": "VL-S03",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Xuân Tóc Đỏ (Số Đỏ 1936): KOL thao túng truyền thông đầu tiên của Việt Nam!",
+  "subtitle": "BÒ HỌC VĂN · HỒ SƠ TRUYỀN THÔNG 1936 (VŨ TRỌNG PHỤNG)",
+  "fps": 30,
+  "totalFrames": 1710,
+  "audioFile": "audio/vl-s03-xuan-toc-do-so-do-thao-tung-truyen-thong-1936.wav",
+  "english_terms": [
+    "KOL"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
+      "headline": "Nhặt Bóng Sân Quần Vợt Hóa Vĩ Nhân",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Từ kẻ nhặt bóng sân quần vợt vô học, bỗng được tung hô thành vĩ nhân cứu quốc! Trong ba giây, đố bạn nhân vật nào khét tiếng như vậy?",
+      "highlight_words": [
+        "nhặt",
+        "bóng",
+        "vĩ",
+        "nhân",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s03-xuan-toc-do-so-do-thao-tung-truyen-thong-1936/hanoi_1930_aerial.jpg",
+      "source_credit": "Hà Nội thập niên 1930 · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Từ kẻ nhặt bóng sân quần vợt vô học, bỗng được tung hô thành vĩ nhân cứu quốc!",
+        "quoteLines": [
+          "Từ kẻ nhặt bóng vô học,",
+          "bỗng được tung hô thành",
+          "bác sĩ và vĩ nhân cứu quốc!"
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LẬT MỞ HỒ SƠ · HÀ NỘI BÁO 1936",
+      "headline": "Xuân Tóc Đỏ — Số Đỏ (Vũ Trọng Phụng, 1936)",
+      "statCallout": "HÀ NỘI BÁO · 1936",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "skeptical",
+      "narration": "Đó chính là Xuân Tóc Đỏ trong Số Đỏ của Vũ Trọng Phụng, đăng báo năm một nghìn chín trăm ba mươi sáu.",
+      "highlight_words": [
+        "Xuân",
+        "Tóc",
+        "Đỏ",
+        "Số",
+        "Đỏ",
+        "Vũ",
+        "Trọng",
+        "Phụng"
+      ],
+      "asset_path": "art/vl-s03-xuan-toc-do-so-do-thao-tung-truyen-thong-1936/hanoi_1930_aerial.jpg",
+      "cutout_path": "art/vl-s03-xuan-toc-do-so-do-thao-tung-truyen-thong-1936/vu_trong_phung_cutout.png",
+      "source_credit": "Nhà văn Vũ Trọng Phụng (1912–1939) · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "1936",
+        "storyTakeaway": "Đăng dài kỳ từ số 40 tuần báo Hà Nội Báo (7/10/1936), in sách năm 1938"
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "HÌNH MẪU PHÔNG BẠT ĐẦU TIÊN",
+      "headline": "KOL Thao Túng Truyền Thông Từ Thời Pháp Thuộc",
+      "statCallout": "KOL ĐẦU TIÊN",
+      "narration": "Trước khi mạng xã hội ra đời gần một thế kỷ, Vũ Trọng Phụng đã tạo ra hình mẫu KOL thao túng truyền thông đỉnh nhất văn học Việt.",
+      "highlight_words": [
+        "KOL",
+        "thao",
+        "túng",
+        "truyền",
+        "thông"
+      ],
+      "asset_path": "art/vl-s03-xuan-toc-do-so-do-thao-tung-truyen-thong-1936/so_do_1938_cover.jpg",
+      "source_credit": "Bìa sách Số Đỏ ấn bản đầu (1938) · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "SỐ ĐỎ",
+        "storyTakeaway": "Bức tranh biếm họa về xã hội chạy theo danh hão và truyền thông rẻ tiền"
+      },
+      "startFrame": 375
+    },
+    {
+      "id": "b04",
+      "durationFrames": 195,
+      "visual_module": "NewspaperZoom",
+      "kicker": "XUẤT THÂN THẬT · HÀ NỘI 1930s",
+      "headline": "Trèo Sấu, Rao Thuốc Lậu Và Nhặt Bóng Quần Vợt",
+      "statCallout": "VÔ HỌC · NHẢY VỌT",
+      "narration": "Xuân vốn vô học, từng trèo sấu, rao thuốc lậu và nhặt bóng ngoài sân quần vợt.",
+      "highlight_words": [
+        "vô",
+        "học",
+        "trèo",
+        "sấu",
+        "thuốc",
+        "lậu",
+        "nhặt",
+        "bóng"
+      ],
+      "keypoints": [
+        "Tái định vị bản thân nhờ 'tai nạn truyền thông' tại tiệm may Âu Hóa",
+        "Bị gọi nhầm thành 'sinh viên trường thuốc' rồi thành 'bác sĩ Xuân'"
+      ],
+      "visualProps": {
+        "masthead": "HÀ NỘI BÁO · CHUYÊN ĐỀ THỜI TRANG ÂU HÓA (1936)",
+        "date": "THÁNG 10/1936 · HÀ NỘI",
+        "docType": "HỒ SƠ NHÂN VẬT",
+        "headline": "Cú tẩy trắng lý lịch thần tốc tại tiệm may Âu Hóa",
+        "excerptBefore": "Chỉ nhờ mặc bộ đồ trắng đứng ở tiệm may Âu Hóa và học lỏm vài câu quảng cáo thuốc,",
+        "highlightedText": "Xuân lập tức được giới thượng lưu phong làm “sinh viên trường thuốc” rồi “bác sĩ”.",
+        "excerptAfter": "Không cần bằng cấp, chỉ cần bộ đồ hợp mốt và miệng lưỡi dẻo quẹo."
+      },
+      "startFrame": 570
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "THANG LEO ĐỊA VỊ",
+      "headline": "Cú Nhảy Vọt Từ Vỉa Hè Lên Vĩ Nhân",
+      "statCallout": "4 BƯỚC THẦN TỐC",
+      "narration": "Chỉ nhờ ăn theo mác sinh viên trường thuốc ở tiệm Âu Hóa, Xuân đổi đời ngay. Nhại vài câu sáo rỗng, hắn leo thẳng thành bác sĩ và nhà cải cách.",
+      "highlight_words": [
+        "Âu",
+        "Hóa",
+        "sáo",
+        "rỗng",
+        "bác",
+        "sĩ",
+        "cải",
+        "cách"
+      ],
+      "visualProps": {
+        "title": "Đường Cong Danh Xưng Của Xuân Tóc Đỏ",
+        "subtitle": "TỪ NHẶT BÓNG ĐẾN ANH HÙNG CỨU QUỐC (1936)",
+        "unit": "",
+        "points": [
+          {
+            "label": "Nhặt bóng",
+            "value": 10,
+            "callout": "Vỉa hè"
+          },
+          {
+            "label": "Âu Hóa",
+            "value": 38,
+            "callout": "Sinh viên rởm"
+          },
+          {
+            "label": "Bác sĩ",
+            "value": 68,
+            "callout": "Chữa bằng mồm"
+          },
+          {
+            "label": "Vĩ nhân",
+            "value": 100,
+            "callout": "Cứu quốc!",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 765
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CÚ TWIST XỬ LÝ KHỦNG HOẢNG",
+      "headline": "Cố Thua Trận Quần Vợt Nhưng Thành Anh Hùng",
+      "statCallout": "BẺ LÁI TRUYỀN THÔNG",
+      "cow_mood": "amazed",
+      "narration": "Đỉnh cao là màn cố thua trận quần vợt trước quán quân Xiêm. Vậy mà báo chí lại thổi phồng Xuân thành anh hùng giữ hòa khí ngoại giao.",
+      "highlight_words": [
+        "cố",
+        "thua",
+        "quần",
+        "vợt",
+        "thổi",
+        "phồng",
+        "ngoại",
+        "giao"
+      ],
+      "asset_path": "art/vl-s03-xuan-toc-do-so-do-thao-tung-truyen-thong-1936/lemur_fashion_1936.jpg",
+      "source_credit": "Thời trang tân thời Hà Nội năm 1936 · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "1936",
+        "storyTakeaway": "Đứng trên xe hơi diễn thuyết: biến thất bại thành 'hy sinh vì đại cục'"
+      },
+      "startFrame": 975
+    },
+    {
+      "id": "b07",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "CÔNG THỨC PHÔNG BẠT 1936",
+      "headline": "Ba Trụ Cột Tạo Nên Một Xuân Tóc Đỏ",
+      "statCallout": "0% THỰC LỰC",
+      "narration": "Xuân chẳng cần thực lực, chỉ cần ba thứ: danh xưng tự phong, truyền thông tung hô và đám đông dễ tin.",
+      "highlight_words": [
+        "thực",
+        "lực",
+        "danh",
+        "xưng",
+        "truyền",
+        "thông",
+        "đám",
+        "đông"
+      ],
+      "keypoints": [
+        "Càng nói chữ nghĩa mơ hồ, đám đông hám danh càng phục sát đất",
+        "Không ai kiểm chứng nguồn gốc — chỉ cần xuất hiện đủ ồn ào"
+      ],
+      "visualProps": {
+        "title": "Công Thức Thao Túng Đám Đông Năm 1936",
+        "subtitle": "CƠ CHẾ ĐÁNH BÓNG TÊN TUỔI TRONG SỐ ĐỎ",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Thực lực chuyên môn",
+            "value": 5,
+            "displayValue": "Gần 0%"
+          },
+          {
+            "label": "Danh xưng tự phong",
+            "value": 85,
+            "displayValue": "Bác sĩ / Giáo sư",
+            "isDanger": true
+          },
+          {
+            "label": "Báo chí & Đám đông hùa",
+            "value": 100,
+            "displayValue": "Thổi bùng",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 1185
+    },
+    {
+      "id": "b08",
+      "durationFrames": 150,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "GẦN 90 NĂM SAU",
+      "headline": "Từ 1936 Đến Hôm Nay, Kịch Bản Vẫn Y Nguyên",
+      "statCallout": "1936 ↔ 2026",
+      "narration": "Gần chín mươi năm qua, kịch bản đánh bóng tên tuổi trong Số Đỏ vẫn y nguyên ngoài đời.",
+      "highlight_words": [
+        "chín",
+        "mươi",
+        "năm",
+        "Số",
+        "Đỏ",
+        "y",
+        "nguyên"
+      ],
+      "asset_path": "art/vl-s03-xuan-toc-do-so-do-thao-tung-truyen-thong-1936/hanoi_satire_1930s.png",
+      "source_credit": "Tranh châm biếm Hà Nội thập niên 1930 · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "90 NĂM",
+        "storyTakeaway": "Vũ Trọng Phụng mất ở tuổi 27 nhưng để lại lời tiên tri về văn hóa phông bạt"
+      },
+      "startFrame": 1365
+    },
+    {
+      "id": "b09",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Số Đỏ Hài Hước Hay Đáng Sợ?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "skeptical",
+      "narration": "Bạn thấy Số Đỏ hài hước hay đáng sợ? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s03-xuan-toc-do-so-do-thao-tung-truyen-thong-1936/vu_trong_phung.jpg",
+      "source_credit": "Bò Học Văn · Hồ sơ văn học Việt Nam",
+      "visualProps": {
+        "storyTakeaway": "Bạn thấy Số Đỏ là tác phẩm hài hước hay lời cảnh báo đáng sợ?"
+      },
+      "startFrame": 1515
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "VS-S29",
+  "episodeId": "VS-S29",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Nghịch Lý VAR Ngoại Hạng Anh: Vì Sao Càng Công Nghệ Cao Lại Càng Tranh Cãi?",
+  "subtitle": "SKY SPORTS MNF × THE ATHLETIC STYLE · SA BÀN 90'",
+  "fps": 30,
+  "totalFrames": 2100,
+  "english_terms": [
+    "VAR", "Premier League", "Stockley Park", "PGMOL", "Howard Webb",
+    "SAOT", "Semi-Automated Offside", "fps", "clear and obvious", "Opta"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 270,
+      "visual_module": "BreakingNews",
+      "kicker": "PHÂN TÍCH CÔNG NGHỆ · PREMIER LEAGUE",
+      "headline": "30 Máy Quay & AI Vẫn Không Cứu Nổi Tranh Cãi VAR",
+      "statCallout": "50 FPS VS 100 FPS",
+      "narration": "Có tới ba mươi máy quay quanh sân và trí tuệ nhân tạo vẽ vạch từng milimét. Vậy mà cuối tuần nào Ngoại hạng Anh cũng nổ ra bão chỉ trích trọng tài. Vấn đề thực sự nằm ở đâu?",
+      "highlight_words": ["ba mươi máy quay", "Ngoại hạng Anh", "trọng tài"],
+      "asset_path": "art/vs-s29/tottenham_stadium.jpg",
+      "cutout_path": "art/vs-s29/howard_webb_cutout.png",
+      "source_credit": "Wikimedia Commons · Howard Webb & Tottenham Hotspur Stadium",
+      "visualProps": {
+        "badge": "NGHỊCH LÝ VAR · SAOT",
+        "desk": "SA BÀN 90' · PHÒNG TIN STOCKLEY PARK",
+        "depthText": "VAR",
+        "newsHeadline": "Vạch việt vị từng milimét nhưng mỗi vòng đấu vẫn nổ ra bão tranh cãi trọng tài",
+        "ticker": "TIN NÓNG SA BÀN 90'  ◆  30 CAMERA QUANG HỌC  ◆  SAI SỐ FRAME 50FPS  ◆  TIÊU CHUẨN CLEAR & OBVIOUS  ◆  ",
+        "facts": [
+          { "label": "CAMERA SAOT", "value": "30 × 100 FPS" },
+          { "label": "TRUYỀN HÌNH", "value": "50 FPS (20MS)" },
+          { "label": "TIẾT KIỆM", "value": "-31 GIÂY / LẦN" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 270,
+      "durationFrames": 270,
+      "visual_module": "NewspaperZoom",
+      "kicker": "HỒ SƠ STOCKLEY PARK · PGMOL",
+      "headline": "Tước Bàn Thắng Vì Mũi Giày Nhưng Bỏ Qua Lỗi Rõ Ràng",
+      "statCallout": "SAI SỐ 2CM VS CẢM TÍNH",
+      "narration": "Mỗi vòng đấu lại xuất hiện những bàn thắng bị tước vì đầu vai hay mũi giày nhô ra hai xăng ti mét. Trong khi đó, những pha phạt đền gây tranh cãi lại bị bỏ qua tại phòng Stockley Park.",
+      "highlight_words": ["hai xăng ti mét", "Stockley Park"],
+      "visualProps": {
+        "masthead": "PGMOL × SA BÀN 90' · BIÊN BẢN STOCKLEY PARK",
+        "date": "PREMIER LEAGUE · VAR HUB",
+        "headline": "Khi Vạch Kẻ Siêu Mảnh Va Chạm Cảm Tính Trọng Tài",
+        "excerptBefore": "Người hâm mộ ức chế vì ",
+        "highlightedText": "bàn thắng bị hủy do đầu vai nhô 2cm trong khi nhiều pha va chạm nặng lại trượt khỏi ngưỡng 'clear and obvious'",
+        "excerptAfter": " tại trung tâm điều hành Stockley Park."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 540,
+      "durationFrames": 360,
+      "visual_module": "TacticalPitch",
+      "kicker": "VẬT LÝ KHUNG HÌNH · KICK-POINT ERROR",
+      "headline": "Sai Số Mười Lăm Xăng Ti Mét Giữa Hai Khung Hình",
+      "statCallout": "50 FPS = 20MS / FRAME",
+      "narration": "Nút thắt đầu tiên nằm ở vật lý khung hình. Máy quay truyền hình năm mươi khung hình mỗi giây tạo ra khoảng trống hai mươi mili giây giữa hai ảnh. Một tiền đạo chạy nước rút có thể nhích thêm hơn mười lăm xăng ti mét trong chớp mắt đó.",
+      "highlight_words": ["vật lý khung hình", "hai mươi mili giây", "mười lăm xăng ti mét"],
+      "visualProps": {
+        "matchTitle": "SAI SỐ ĐIỂM CHẠM BÓNG (KICK-POINT · 50 FPS)",
+        "formation": "FRAME GAP 20MS",
+        "homeXg": 1.85,
+        "awayXg": 1.12,
+        "possessionHome": 54,
+        "statNote": "LỆCH 1 FRAME = +15CM SPRINT",
+        "telestratorNumbers": [8, 9],
+        "ballPath": [
+          { "t": 0.0, "x": 40, "y": 54, "loft": 0.1 },
+          { "t": 0.4, "x": 58, "y": 48, "loft": 0.25 },
+          { "t": 1.0, "x": 80, "y": 36, "loft": 0.35 }
+        ],
+        "players": [
+          { "number": 8, "label": "PASSER", "team": "home", "x": 40, "y": 54 },
+          { "number": 9, "label": "SPRINT", "team": "home", "keyframes": [{"t":0,"x":68,"y":36},{"t":0.5,"x":72,"y":36},{"t":1,"x":77,"y":36}] },
+          { "number": 4, "label": "CB", "team": "away", "x": 72, "y": 42 },
+          { "number": 6, "label": "CB", "team": "away", "x": 72, "y": 62 },
+          { "number": 1, "label": "GK", "team": "away", "x": 92, "y": 50 }
+        ],
+        "arrows": [
+          { "from": [68, 36], "to": [77, 36], "dashed": false, "label": "+15CM / 1 FRAME" },
+          { "from": [40, 54], "to": [76, 36], "dashed": true, "label": "KICK-POINT" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 900,
+      "durationFrames": 270,
+      "visual_module": "DramaQuote",
+      "kicker": "NGƯỠNG CAN THIỆP · CLEAR & OBVIOUS",
+      "headline": "Công Nghệ Không Tự Quyết Được Lỗi Va Chạm",
+      "statCallout": "CẢM TÍNH CON NGƯỜI",
+      "narration": "Nút thắt thứ hai là tiêu chuẩn rõ ràng và hiển nhiên. Công nghệ có thể đo vạch vôi, nhưng quyết định lỗi va chạm vẫn nằm hoàn toàn ở cảm tính con người.",
+      "highlight_words": ["rõ ràng và hiển nhiên", "cảm tính con người"],
+      "asset_path": "art/vs-s29/tottenham_stadium.jpg",
+      "cutout_path": "art/vs-s29/michael_oliver_cutout.png",
+      "source_credit": "Wikimedia Commons · Michael Oliver & Tottenham Hotspur Stadium",
+      "visualProps": {
+        "speaker": "TIÊU CHUẨN CLEAR & OBVIOUS",
+        "context": "PHÒNG VAR · STOCKLEY PARK",
+        "quoteBefore": "Máy móc chỉ vẽ được đường thẳng việt vị — ",
+        "quoteHighlight": "còn mức độ 'rõ ràng và hiển nhiên' ở các pha kéo áo hay chạm tay vẫn do con người tự diễn giải",
+        "quoteAfter": " dưới áp lực vài chục giây.",
+        "consequence": "Cùng một pha bóng, hai tổ VAR khác nhau vẫn có thể ra hai phán quyết trái ngược."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1170,
+      "durationFrames": 300,
+      "visual_module": "BarChart",
+      "kicker": "SO SÁNH HIỆU NĂNG · KẺ VẠCH VS SAOT",
+      "headline": "Việt Vị Bán Tự Động Nhanh Hơn Hơn Ba Mươi Giây",
+      "statCallout": "-31 GIÂY / MỖI PHA CHECK",
+      "narration": "Công nghệ việt vị bán tự động giúp rút ngắn trung bình hơn ba mươi giây mỗi lần kiểm tra. Tuy nhiên, nó vẫn chưa thể giải quyết những tranh cãi về lỗi chạm tay hay phạt đền.",
+      "highlight_words": ["việt vị bán tự động", "ba mươi giây"],
+      "visualProps": {
+        "title": "THỜI GIAN XỬ LÝ TRUNG BÌNH MỖI PHA VIỆT VỊ",
+        "subtitle": "PREMIER LEAGUE · MANUAL VAR VS SAOT (100 FPS)",
+        "bars": [
+          { "label": "Kẻ vạch thủ công (Manual VAR)", "value": 64, "displayValue": "~64 giây", "isDanger": true },
+          { "label": "Bán tự động (SAOT · 100fps)", "value": 33, "displayValue": "~33 giây (-31s)", "highlight": true }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1470,
+      "durationFrames": 330,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "GÓC NHÌN BẢN CHẤT · BÓNG ĐÁ & CÔNG NGHỆ",
+      "headline": "Đo Từng Milimét Nhưng Đánh Mất Cảm Xúc Tức Thì",
+      "statCallout": "10.000 ĐIỂM LƯỚI 3D",
+      "narration": "Càng cố đo chính xác tuyệt đối, bóng đá càng dễ đánh mất cảm xúc tự nhiên trên sân cỏ.",
+      "highlight_words": ["chính xác tuyệt đối", "cảm xúc tự nhiên"],
+      "asset_path": "art/vs-s29/var_monitor.jpg",
+      "source_credit": "Wikimedia Commons · Video Assistant Referee Monitor",
+      "visualProps": {
+        "depthText": "SAOT",
+        "caption": "Hệ thống 30 camera 100fps dựng mô hình 3D theo dõi 10.000 điểm cơ thể mỗi cầu thủ."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1800,
+      "durationFrames": 300,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Giữ VAR Soi Từng Milimét Hay Chỉ Bắt Lỗi Rõ Ràng?",
+      "statCallout": "34% VS 66%",
+      "narration": "Bạn muốn giữ VAR soi từng milimét hay chỉ dùng công nghệ cho lỗi rõ ràng? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": ["VAR", "lỗi rõ ràng"],
+      "asset_path": "art/vs-s29/tottenham_stadium.jpg",
+      "source_credit": "Wikimedia Commons · Tottenham Hotspur Stadium",
+      "visualProps": {
+        "question": "Nên giữ VAR đo từng milimét hay nới biên độ sai số cho tiền đạo?",
+        "proLabel": "CHẶT TỪNG MILIMÉT",
+        "conLabel": "NỚI SAI SỐ / LỖI LỚN",
+        "proPct": 34,
+        "votesLabel": "31.540 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "CĐV Công Bằng",
+            "handle": "@fairplay_epl",
+            "stance": "CHẶT TỪNG MILIMÉT",
+            "text": "Đã vẽ vạch thì việt vị 1cm cũng là việt vị — miễn sao SAOT ra kết quả trong 30 giây!",
+            "isPro": true
+          },
+          {
+            "author": "Tinh Thần Bóng Đá",
+            "handle": "@goal_emotion90",
+            "stance": "NỚI SAI SỐ",
+            "text": "Luật việt vị sinh ra để cấm tiền đạo đứng rình gôn, không phải để hủy siêu phẩm vì móng chân.",
+            "isPro": false
+          }
+        ]
+      }
+    }
+  ]
+}

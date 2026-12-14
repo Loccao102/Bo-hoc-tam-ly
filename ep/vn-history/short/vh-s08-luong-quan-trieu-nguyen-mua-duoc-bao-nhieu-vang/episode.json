@@ -1,0 +1,304 @@
+{
+  "id": "VH-S08",
+  "episodeId": "VH-S08",
+  "channel": "vn-history",
+  "format": "short",
+  "title": "Lương quan triều Nguyễn mua được bao nhiêu vàng? So thẳng với thu nhập Gen Z hôm nay!",
+  "subtitle": "KINH TẾ LỊCH SỬ · KHÂM ĐỊNH ĐẠI NAM HỘI ĐIỂN SỰ LỆ (1839)",
+  "fps": 30,
+  "totalFrames": 1425,
+  "audioFile": "audio/vh-s08-luong-quan-trieu-nguyen-mua-duoc-bao-nhieu-vang.wav",
+  "english_terms": [
+    "Gen Z"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
+      "headline": "Con ơi nhớ lấy câu này, cướp đêm là giặc, cướp ngày là quan",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Cướp đêm là giặc, cướp ngày là quan! Trong ba giây, bạn có đoán được lương quan triều Nguyễn thực tế mua nổi mấy chỉ vàng mỗi năm không?",
+      "highlight_words": [
+        "cướp",
+        "ngày",
+        "là",
+        "quan",
+        "triều",
+        "Nguyễn",
+        "chỉ",
+        "vàng"
+      ],
+      "asset_path": "art/vh-s08/minh_mang_emperor.jpg",
+      "source_credit": "Ca dao cổ & Tư liệu triều Minh Mạng (1839)",
+      "visualProps": {
+        "quote": "Con ơi nhớ lấy câu này — Cướp đêm là giặc, cướp ngày là quan.",
+        "quoteLines": [
+          "Con ơi nhớ lấy câu này,",
+          "Cướp đêm là giặc, cướp ngày là quan."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
+        "center": [
+          107.58,
+          16.47
+        ]
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 225,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHÍNH SỬ NĂM 1839 · MINH MẠNG THỨ 20",
+      "headline": "Quan Mới Vào Ngạch Lương Tiền Mặt Chưa Tới 3 Chỉ Vàng/Năm",
+      "statCallout": "KHÂM ĐỊNH ĐẠI NAM HỘI ĐIỂN",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "detective",
+      "narration": "Sự thật gây sốc là chưa mua nổi ba chỉ vàng! Theo Khâm Định Đại Nam Hội Điển Sự Lệ năm một nghìn tám trăm ba mươi chín, lương quan trả bằng tiền và gạo.",
+      "highlight_words": [
+        "ba",
+        "chỉ",
+        "vàng",
+        "Minh",
+        "Mạng",
+        "tiền",
+        "gạo"
+      ],
+      "visualProps": {
+        "masthead": "KHÂM ĐỊNH ĐẠI NAM HỘI ĐIỂN SỰ LỆ · 1839",
+        "date": "MINH MẠNG NĂM THỨ 20 (ÁP DỤNG TỪ 1840)",
+        "docType": "QUY CHẾ BỔNG LỘC CHÍNH THỨC",
+        "headline": "Cải cách bảng lương đồng niên: Quan tiền + Phương gạo + Tiền xuân phục",
+        "excerptBefore": "Theo quy chế cải cách lương bổng thời vua Minh Mạng, mỗi quan lại lĩnh kết hợp tiền mặt và gạo hằng năm:",
+        "highlightedText": "Chánh/Tòng cửu phẩm chỉ lĩnh 18 quan tiền + 16 phương gạo mỗi năm.",
+        "excerptAfter": "Bậc cao nhất là Chánh nhất phẩm lĩnh 400 quan tiền + 300 phương gạo + 70 quan tiền xuân phục."
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 195,
+      "visual_module": "GeoMapV5",
+      "kicker": "KINH ĐÔ HUẾ · HỆ THỐNG BỔNG LỘC",
+      "headline": "Từ Kinh Đô Huế Phát Bổng Lộc Khắp Cả Nước",
+      "statCallout": "BẮC KỲ – TRUNG KỲ – NAM KỲ",
+      "narration": "Ở bậc thấp nhất là Cửu phẩm, mỗi năm chỉ lĩnh mười tám quan tiền và mười sáu phương gạo, khoảng bốn trăm năm mươi ký gạo.",
+      "highlight_words": [
+        "Cửu",
+        "phẩm",
+        "mười",
+        "tám",
+        "quan",
+        "mười",
+        "sáu",
+        "phương"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.5,
+          16.0
+        ],
+        "center": [
+          107.58,
+          16.47
+        ],
+        "fromScale": 2800,
+        "scale": 4400,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Kinh đô Huế",
+            "lon": 107.58,
+            "lat": 16.47,
+            "tag": "TRIỀU ĐÌNH MINH MẠNG",
+            "isDanger": true
+          },
+          {
+            "label": "Hà Nội",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "BẮC KỲ"
+          },
+          {
+            "label": "Gia Định",
+            "lon": 106.7,
+            "lat": 10.78,
+            "tag": "NAM KỲ"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              107.58,
+              16.47
+            ],
+            "to": [
+              105.85,
+              21.03
+            ],
+            "label": "Phân cấp lương bổng",
+            "color": "#E59824"
+          },
+          {
+            "from": [
+              107.58,
+              16.47
+            ],
+            "to": [
+              106.7,
+              10.78
+            ],
+            "label": "Phân cấp lương bổng",
+            "color": "#E59824"
+          }
+        ]
+      },
+      "startFrame": 405
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "QUY ĐỔI SỨC MUA VÀNG · 1839",
+      "headline": "60–70 Quan Tiền Mới Đổi Được 1 Lạng Vàng",
+      "statCallout": "18 QUAN ≈ 2,8 CHỈ VÀNG/NĂM",
+      "narration": "Với tỷ giá sáu mươi đến bảy mươi quan đổi một lạng vàng, toàn bộ tiền lương cả năm của quan nhỏ chưa tới ba chỉ vàng, chỉ đủ ăn cơ bản.",
+      "highlight_words": [
+        "sáu",
+        "mươi",
+        "bảy",
+        "mươi",
+        "lạng",
+        "vàng",
+        "ba",
+        "chỉ"
+      ],
+      "asset_path": "art/vh-s08/minh_mang_coin.jpg",
+      "source_credit": "Tiền đồng cổ lưu hành thời phong kiến",
+      "visualProps": {
+        "center": [
+          107.58,
+          16.47
+        ],
+        "depthText": "2,8 CHỈ/NĂM",
+        "storyTakeaway": "Quan Cửu phẩm: 18 quan ÷ ~65 quan/lạng ≈ chưa tới 3 chỉ vàng tiền mặt cả năm!"
+      },
+      "startFrame": 600
+    },
+    {
+      "id": "b05",
+      "durationFrames": 225,
+      "visual_module": "BarChart",
+      "kicker": "ĐỐI CHIẾU THỰC TẾ · CHỈ VÀNG/NĂM",
+      "headline": "Quan Cửu Phẩm VS Gen Z Văn Phòng VS Chánh Nhất Phẩm",
+      "statCallout": "CHÊNH LỆCH HƠN 22 LẦN",
+      "cow_mood": "shocked",
+      "narration": "Ngược lại, quan Chánh nhất phẩm lĩnh bốn trăm quan tiền và ba trăm phương gạo. Tức hơn sáu lạng vàng cùng tám tấn gạo, gấp hai mươi hai lần cấp dưới.",
+      "highlight_words": [
+        "Chánh",
+        "nhất",
+        "phẩm",
+        "bốn",
+        "trăm",
+        "sáu",
+        "lạng",
+        "hai",
+        "mươi",
+        "hai"
+      ],
+      "visualProps": {
+        "title": "QUY ĐỔI LƯƠNG TIỀN MẶT RA CHỈ VÀNG MỖI NĂM",
+        "subtitle": "SỬ LIỆU 1839 VS THAM CHIẾU VĂN PHÒNG GEN Z",
+        "unit": " chỉ",
+        "bars": [
+          {
+            "label": "Quan Cửu phẩm (18 quan/năm)",
+            "value": 2.8,
+            "displayValue": "~2,8 chỉ/năm",
+            "isDanger": true
+          },
+          {
+            "label": "Gen Z VP tham chiếu (~11tr/th)",
+            "value": 13.0,
+            "displayValue": "~13 chỉ/năm"
+          },
+          {
+            "label": "Chánh nhất phẩm (400 quan/năm)",
+            "value": 62.0,
+            "displayValue": "~62 chỉ/năm",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 810
+    },
+    {
+      "id": "b06",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÀI HỌC KINH TẾ TRIỀU NGUYỄN",
+      "headline": "Vì Sao Triều Đình Phải Đặt Thêm Tiền Dưỡng Liêm?",
+      "statCallout": "ĐIỆN THÁI HÒA · ĐẠI NỘI HUẾ",
+      "narration": "Vì lương quan nhỏ quá eo hẹp so với gánh nặng nuôi gia nhân, triều Minh Mạng phải đặt thêm lệ tiền dưỡng liêm để hạn chế tham nhũng.",
+      "highlight_words": [
+        "eo",
+        "hẹp",
+        "dưỡng",
+        "liêm",
+        "tham",
+        "nhũng"
+      ],
+      "asset_path": "art/vh-s08/thai_hoa_palace.jpg",
+      "source_credit": "Điện Thái Hòa · Kinh thành Huế",
+      "visualProps": {
+        "center": [
+          107.58,
+          16.47
+        ],
+        "depthText": "DƯỠNG LIÊM",
+        "storyTakeaway": "Lương chính thức eo hẹp ở cấp thấp → Triều đình lập thêm tiền dưỡng liêm"
+      },
+      "startFrame": 1035
+    },
+    {
+      "id": "b07",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
+      "headline": "Làm Quan Xưa Hay Gen Z Văn Phòng Sướng Hơn?",
+      "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
+      "cow_mood": "explaining",
+      "narration": "So với thu nhập Gen Z hôm nay, làm quan xưa sướng hay khổ hơn? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": [
+        "Gen Z",
+        "quan",
+        "xưa",
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vh-s08/ngo_mon_hue.jpg",
+      "source_credit": "Ngọ Môn Huế · Bò Học Lịch Sử",
+      "visualProps": {
+        "center": [
+          107.58,
+          16.47
+        ],
+        "storyTakeaway": "Thu nhập quan Cửu phẩm xưa vs Gen Z văn phòng hôm nay — Bạn chọn bên nào?"
+      },
+      "startFrame": 1230
+    }
+  ]
+}

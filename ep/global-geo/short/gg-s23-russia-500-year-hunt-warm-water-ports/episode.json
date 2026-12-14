@@ -1,0 +1,581 @@
+{
+  "id": "GG-S23",
+  "episodeId": "GG-S23",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Why Russia Spent 500 Years Fighting for Warm-Water Ports",
+  "subtitle": "11 Time Zones Locked Behind Ice and 4 Foreign Straits",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/gg-s23-russia-500-year-hunt-warm-water-ports.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "EURASIAN GEOGRAPHY · 17.1 MILLION KM²",
+      "headline": "11 Time Zones. Zero Unblocked Oceans.",
+      "statCallout": "500 YEARS HUNTING ICE-FREE SEAS",
+      "narration": "Russia covers eleven time zones and one-eighth of Earth's inhabited land — yet for five hundred years, its rulers have fought desperate wars just to reach open, ice-free water.",
+      "highlight_words": [
+        "eleven",
+        "five",
+        "hundred",
+        "ice-free",
+        "water"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "RUSSIA'S MARITIME CURSE",
+        "subtitle": "LARGEST NATION, LOCKED BY ICE & STRAITS",
+        "fromCenter": [
+          75.0,
+          62.0
+        ],
+        "center": [
+          50.0,
+          58.0
+        ],
+        "fromScale": 250,
+        "scale": 340,
+        "dangerIsoCodes": [
+          "643"
+        ],
+        "pins": [
+          {
+            "label": "Murmansk (Arctic)",
+            "lon": 33.08,
+            "lat": 68.97,
+            "tag": "GIUK GATE",
+            "isDanger": true
+          },
+          {
+            "label": "St. Petersburg",
+            "lon": 30.31,
+            "lat": 59.93,
+            "tag": "WINTER ICE"
+          },
+          {
+            "label": "Sevastopol (Crimea)",
+            "lon": 33.52,
+            "lat": 44.61,
+            "tag": "BOSPHORUS LOCK",
+            "isDanger": true
+          },
+          {
+            "label": "Vladivostok (Pacific)",
+            "lon": 131.88,
+            "lat": 43.11,
+            "tag": "ICEBREAKERS"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b01_relief.jpg",
+          "bounds": [
+            0.0,
+            21.94305,
+            135.0,
+            82.67628
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 210,
+      "durationFrames": 150,
+      "visual_module": "BarChart",
+      "kicker": "THE FOUR NAVAL BOTTLENECKS",
+      "headline": "Every Fleet Faces a Choke Point",
+      "statCallout": "4 SEAS · 4 FOREIGN GATES",
+      "narration": "Zoom in on Moscow's coastline, and you spot the curse immediately.",
+      "highlight_words": [
+        "Moscow",
+        "coastline",
+        "curse"
+      ],
+      "visualProps": {
+        "title": "WIDTH OF STRAITS LOCKING RUSSIAN FLEETS",
+        "subtitle": "NARROWEST FOREIGN CHOKEPOINT (KM)",
+        "unit": " km",
+        "bars": [
+          {
+            "label": "Bosphorus (Black Sea)",
+            "value": 0.7,
+            "displayValue": "0.7 km (Turkey)",
+            "isDanger": true
+          },
+          {
+            "label": "Danish Straits (Baltic)",
+            "value": 4.0,
+            "displayValue": "4.0 km (Denmark)",
+            "highlight": true
+          },
+          {
+            "label": "Tsushima Strait (Pacific)",
+            "value": 47.0,
+            "displayValue": "47 km (Japan/Korea)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 360,
+      "durationFrames": 165,
+      "visual_module": "GeoMapV5",
+      "kicker": "ARCTIC COASTLINE",
+      "headline": "Frozen Most of the Year",
+      "statCallout": "37,650 KM COAST · MOSTLY ICEBOUND",
+      "narration": "Most of Russia's vast northern shore borders the frozen Arctic Ocean.",
+      "highlight_words": [
+        "northern",
+        "shore",
+        "frozen",
+        "Arctic"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          50.0,
+          58.0
+        ],
+        "center": [
+          60.0,
+          70.0
+        ],
+        "fromScale": 340,
+        "scale": 440,
+        "dangerIsoCodes": [
+          "643"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                35.0,
+                76.0
+              ],
+              [
+                160.0,
+                76.0
+              ],
+              [
+                160.0,
+                68.0
+              ],
+              [
+                35.0,
+                68.0
+              ]
+            ],
+            "fill": "rgba(94, 164, 196, 0.30)",
+            "stroke": "#5EA4C4",
+            "label": "SEASONAL PACK ICE"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Northern Sea Route",
+            "lon": 85.0,
+            "lat": 72.0,
+            "tag": "ICEBOUND"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b03_relief.jpg",
+          "bounds": [
+            0.0,
+            21.94305,
+            112.5,
+            82.67628
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 525,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "KOLA PENINSULA · 68°58′N",
+      "headline": "Murmansk & The NATO GIUK Gap",
+      "statCallout": "ICE-FREE YET BOTTLED IN",
+      "narration": "Murmansk stays ice-free thanks to the Gulf Stream, yet any warship leaving it must sail straight through NATO's Greenland-Iceland-UK naval gauntlet.",
+      "highlight_words": [
+        "Murmansk",
+        "Gulf",
+        "Stream",
+        "NATO",
+        "gauntlet"
+      ],
+      "asset_path": "art/gg-s23-russia-500-year-hunt-warm-water-ports/murmansk_port.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Murmansk)",
+      "visualProps": {
+        "center": [
+          33.08,
+          68.97
+        ],
+        "caption": "Murmansk — the world's largest city north of the Arctic Circle, kept ice-free by Gulf Stream waters."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 720,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "PETER THE GREAT'S WINDOW",
+      "headline": "Baltic Fleet Trapped by Denmark",
+      "statCallout": "ST. PETERSBURG FREEZES IN WINTER",
+      "narration": "In the Baltic Sea, St. Petersburg freezes every winter, and ships must squeeze past Denmark's narrow straits.",
+      "highlight_words": [
+        "Baltic",
+        "St.",
+        "Petersburg",
+        "Denmark"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          22.0,
+          58.0
+        ],
+        "center": [
+          19.0,
+          57.5
+        ],
+        "fromScale": 900,
+        "scale": 1400,
+        "highlightIsoCodes": [
+          "208",
+          "752",
+          "578"
+        ],
+        "dangerIsoCodes": [
+          "643"
+        ],
+        "pins": [
+          {
+            "label": "St. Petersburg",
+            "lon": 30.31,
+            "lat": 59.93,
+            "tag": "WINTER FREEZE"
+          },
+          {
+            "label": "Danish Straits",
+            "lon": 12.6,
+            "lat": 56.0,
+            "tag": "NATO LOCK",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              30.31,
+              59.93
+            ],
+            "via": [
+              19.0,
+              56.5
+            ],
+            "to": [
+              10.5,
+              57.8
+            ],
+            "label": "Baltic Exit",
+            "color": "#DC2626",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b05_relief.jpg",
+          "bounds": [
+            -45.0,
+            21.94305,
+            90.0,
+            82.67628
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 900,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PACIFIC FLEET · 43°07′N",
+      "headline": "Vladivostok Needs Winter Icebreakers",
+      "statCallout": "BOXED INSIDE THE SEA OF JAPAN",
+      "narration": "In the Pacific, Vladivostok needs icebreakers for months and sits boxed inside the Sea of Japan.",
+      "highlight_words": [
+        "Pacific",
+        "Vladivostok",
+        "icebreakers",
+        "Japan"
+      ],
+      "asset_path": "art/gg-s23-russia-500-year-hunt-warm-water-ports/vladivostok_bay.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Vladivostok)",
+      "visualProps": {
+        "center": [
+          131.88,
+          43.11
+        ],
+        "caption": "Vladivostok's Golden Horn Bay freezes in winter and exits only through Japanese and Korean straits."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1080,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CRIMEAN PENINSULA · BLACK SEA",
+      "headline": "Sevastopol: The Warm-Water Prize",
+      "statCallout": "WARM YEAR-ROUND DEEP HARBOR",
+      "narration": "That leaves the Black Sea — home to Sevastopol in Crimea, Russia's prized warm-water naval base.",
+      "highlight_words": [
+        "Black",
+        "Sea",
+        "Sevastopol",
+        "Crimea",
+        "warm-water"
+      ],
+      "asset_path": "art/gg-s23-russia-500-year-hunt-warm-water-ports/sevastopol_bay.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Sevastopol)",
+      "visualProps": {
+        "center": [
+          33.52,
+          44.61
+        ],
+        "caption": "Sevastopol Bay in Crimea — coveted for centuries as Russia's premier warm-water naval harbor."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1275,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "MONTREUX CONVENTION · TURKEY",
+      "headline": "Sealed by Turkey's Half-Mile Strait",
+      "statCallout": "BOSPHORUS: 700 METERS WIDE",
+      "narration": "Yet even from Sevastopol, every fleet must pass through Turkey's half-mile-wide Bosphorus Strait to reach the Mediterranean.",
+      "highlight_words": [
+        "Turkey",
+        "half-mile-wide",
+        "Bosphorus",
+        "Mediterranean"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "BOSPHORUS LOCK",
+        "subtitle": "BLACK SEA → MEDITERRANEAN",
+        "fromCenter": [
+          33.5,
+          44.6
+        ],
+        "center": [
+          29.1,
+          41.2
+        ],
+        "fromScale": 1400,
+        "scale": 3400,
+        "highlightIsoCodes": [
+          "792",
+          "804"
+        ],
+        "dangerIsoCodes": [
+          "643"
+        ],
+        "pins": [
+          {
+            "label": "Sevastopol",
+            "lon": 33.52,
+            "lat": 44.61,
+            "tag": "BLACK SEA",
+            "isDanger": true
+          },
+          {
+            "label": "Bosphorus (Istanbul)",
+            "lon": 29.05,
+            "lat": 41.12,
+            "tag": "0.4 MI GATE",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              33.52,
+              44.61
+            ],
+            "via": [
+              30.5,
+              42.5
+            ],
+            "to": [
+              26.2,
+              40.0
+            ],
+            "label": "Turkish Straits",
+            "color": "#DC2626",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b08_relief.jpg",
+          "bounds": [
+            -22.5,
+            0.0,
+            90.0,
+            74.01954
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1485,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "500 YEARS OF GEOPOLITICAL GRAVITY",
+      "headline": "A Giant Locked Behind Four Doors",
+      "statCallout": "GEOGRAPHY STILL DICTATES STRATEGY",
+      "narration": "Five centuries of expansion couldn't erase one stubborn map: Russia is a giant land empire locked behind other nations' gates.",
+      "highlight_words": [
+        "Five",
+        "centuries",
+        "giant",
+        "empire",
+        "gates"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          29.1,
+          41.2
+        ],
+        "center": [
+          45.0,
+          56.0
+        ],
+        "fromScale": 1100,
+        "scale": 440,
+        "highlightIsoCodes": [
+          "792",
+          "208",
+          "826"
+        ],
+        "dangerIsoCodes": [
+          "643"
+        ],
+        "pins": [
+          {
+            "label": "GIUK Gap",
+            "lon": -15.0,
+            "lat": 63.0,
+            "tag": "LOCK 1",
+            "isDanger": true
+          },
+          {
+            "label": "Danish Straits",
+            "lon": 12.6,
+            "lat": 56.0,
+            "tag": "LOCK 2",
+            "isDanger": true
+          },
+          {
+            "label": "Bosphorus",
+            "lon": 29.05,
+            "lat": 41.12,
+            "tag": "LOCK 3",
+            "isDanger": true
+          },
+          {
+            "label": "Vladivostok",
+            "lon": 131.88,
+            "lat": 43.11,
+            "tag": "LOCK 4",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b09_relief.jpg",
+          "bounds": [
+            -45.0,
+            0.0,
+            135.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "SUBSCRIBE FOR WEEKLY ATLAS EPISODES",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and comment which empire's geography we should decode next.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comment"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          45.0,
+          56.0
+        ],
+        "center": [
+          35.0,
+          48.0
+        ],
+        "fromScale": 440,
+        "scale": 680,
+        "highlightIsoCodes": [
+          "792",
+          "804"
+        ],
+        "dangerIsoCodes": [
+          "643"
+        ],
+        "pins": [
+          {
+            "label": "Bir Tawil (GG-S01)",
+            "lon": 33.74,
+            "lat": 21.87,
+            "tag": "WATCH PART 1"
+          },
+          {
+            "label": "Sevastopol (GG-S23)",
+            "lon": 33.52,
+            "lat": 44.61,
+            "tag": "WARM PORT",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b10_relief.jpg",
+          "bounds": [
+            -45.0,
+            0.0,
+            135.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    }
+  ]
+}

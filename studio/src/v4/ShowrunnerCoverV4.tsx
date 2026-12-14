@@ -48,12 +48,82 @@ export const ShowrunnerCoverV4: React.FC<ShowrunnerCoverV4Props> = ({
   const badgeText = statBadge || firstBeat?.statCallout || bundle.episodeId;
 
   /* ------------------------------------------------------------------------ */
+  /* 0. BÒ HỌC VĂN (vn-lit) — Aged Cream Literary Editorial Cover             */
+  /* ------------------------------------------------------------------------ */
+  if (bundle.channel === "vn-lit") {
+    const moodKey = bundle.beats.find((b) => b.cow_mood)?.cow_mood || "solemn";
+    const mapping = COW_MOOD_MAP[moodKey] || COW_MOOD_MAP.solemn;
+    const coverPhotoBeat = bundle.beats.find((b) => Boolean(b.asset_path));
+    const bgLitUrl = resolveAsset(coverPhotoBeat?.asset_path);
+
+    return (
+      <AbsoluteFill style={{ backgroundColor: "#F5EFE2", color: "#172554", fontFamily: "'Noto Serif', Georgia, serif", overflow: "hidden" }}>
+        <FontStyles />
+        {bgLitUrl && (
+          <Img
+            src={bgLitUrl}
+            style={{
+              position: "absolute",
+              inset: 0,
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              opacity: 0.24,
+              filter: "grayscale(0.55) sepia(0.42) contrast(1.12)",
+            }}
+          />
+        )}
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: "linear-gradient(180deg, rgba(245,239,226,0.92) 0%, rgba(234,224,204,0.68) 48%, rgba(245,239,226,0.96) 100%)",
+          }}
+        />
+        <AbsoluteFill style={{ padding: isLong ? "72px 84px" : "130px 56px 140px 56px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
+            <span style={{ padding: "8px 18px", borderRadius: 6, backgroundColor: "#881337", color: "#FAF6EE", fontFamily: MONO, fontSize: 20, fontWeight: 900, letterSpacing: 1.4 }}>
+              BÒ HỌC VĂN
+            </span>
+            <span style={{ fontFamily: MONO, fontSize: 18, fontWeight: 800, color: "#B45309", letterSpacing: 1.2 }}>
+              HỒ SƠ ĐỌC LẠI 22+
+            </span>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
+            <div style={{ fontSize: isLong ? 74 : 78, fontWeight: 900, lineHeight: 1.08, color: "#172554" }}>
+              {titleText}
+            </div>
+            <div style={{ width: 120, height: 6, backgroundColor: "#881337", borderRadius: 4 }} />
+          </div>
+
+          <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between" }}>
+            <div style={{ padding: "12px 22px", borderRadius: 10, border: "2.5px solid #881337", backgroundColor: "rgba(136,19,55,0.08)", fontFamily: MONO, fontSize: 24, fontWeight: 900, color: "#881337" }}>
+              {badgeText}
+            </div>
+            <div style={{ transform: "scale(0.88)", transformOrigin: "bottom right" }}>
+              <BullHost mood={mapping.mood} pose={mapping.pose} prop={mapping.prop} outfit="mind" lookAt={mapping.lookAt} mouthOpen={0.2} scale={1.15} />
+            </div>
+          </div>
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
+
+  /* ------------------------------------------------------------------------ */
   /* 1. BÒ BÓC GIÁ (vn-teardown) — CAD Blueprint + Price Split + BullHost     */
   /* ------------------------------------------------------------------------ */
   if (bundle.channel === "vn-teardown") {
     const splitVp = (splitBeat?.visualProps || {}) as Record<string, any>;
-    const leftVal = splitVp.left?.value || "65.000đ";
-    const rightVal = splitVp.right?.value || "11.800đ";
+    const costBeat = bundle.beats.find((b) => b.visual_module === "CostBreakdown");
+    const costVp = (costBeat?.visualProps || {}) as Record<string, any>;
+    const statParts = (firstBeat?.statCallout || "").split(/\s+vs\s+/i).map((s) => s.trim()).filter(Boolean);
+    const slices = Array.isArray(costVp.slices) ? costVp.slices : [];
+    const firstSliceAmt = slices.length > 0 ? Number(slices[0]?.amount || 0) : 0;
+    const retailNum = Number(costVp.retailPrice || 0);
+    const fmt = (n: number) => `${Math.round(n).toLocaleString("de-DE")}đ`;
+    const leftVal = splitVp.left?.value || (retailNum > 0 ? fmt(retailNum) : undefined) || statParts[0] || "65.000đ";
+    const rightVal = splitVp.right?.value || (firstSliceAmt > 0 ? fmt(firstSliceAmt) : undefined) || statParts[1] || "11.800đ";
     const moodKey = firstBeat?.cow_mood || "detective";
     const mapping = COW_MOOD_MAP[moodKey] || COW_MOOD_MAP.detective;
 

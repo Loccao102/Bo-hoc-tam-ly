@@ -1,0 +1,625 @@
+{
+  "id": "GG-S19",
+  "episodeId": "GG-S19",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Kaliningrad & The Suwalki Gap: NATO's 40-Mile Achilles Heel",
+  "subtitle": "The Only Land Bridge to the Baltic States",
+  "fps": 30,
+  "totalFrames": 1890,
+  "audioFile": "audio/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "EUROPEAN SECURITY · 54°06′N 23°10′E",
+      "headline": "40 Miles That Terrify NATO.",
+      "statCallout": "POLAND–LITHUANIA BORDER CORRIDOR",
+      "narration": "NATO's biggest nightmare in Europe isn't a city or a coastline — it is a forty-mile stretch of quiet farmland between Poland and Lithuania.",
+      "highlight_words": [
+        "NATO",
+        "forty-mile",
+        "Poland",
+        "Lithuania"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "THE SUWALKI GAP",
+        "subtitle": "BALTIC LAND CORRIDOR",
+        "fromCenter": [
+          21.0,
+          54.0
+        ],
+        "center": [
+          23.1,
+          54.15
+        ],
+        "fromScale": 1300,
+        "scale": 3400,
+        "highlightIsoCodes": [
+          "616",
+          "440",
+          "428",
+          "233"
+        ],
+        "dangerIsoCodes": [
+          "643",
+          "112"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                22.7,
+                54.45
+              ],
+              [
+                23.55,
+                54.45
+              ],
+              [
+                23.55,
+                53.85
+              ],
+              [
+                22.7,
+                53.85
+              ]
+            ],
+            "fill": "rgba(220, 38, 38, 0.30)",
+            "stroke": "#DC2626",
+            "label": "40-MILE SUWALKI GAP"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Kaliningrad (Russia)",
+            "lon": 20.5,
+            "lat": 54.71,
+            "tag": "RUSSIAN EXCLAVE",
+            "isDanger": true
+          },
+          {
+            "label": "Suwalki Gap",
+            "lon": 23.1,
+            "lat": 54.15,
+            "tag": "40 MILES",
+            "isDanger": true
+          },
+          {
+            "label": "Belarus",
+            "lon": 24.4,
+            "lat": 53.65,
+            "tag": "RUSSIAN ALLY",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b01_relief.jpg",
+          "bounds": [
+            -22.5,
+            21.94305,
+            67.5,
+            79.17133
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 210,
+      "durationFrames": 150,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE CORRIDOR TERRAIN",
+      "headline": "Welcome to the Suwalki Gap",
+      "statCallout": "65 KM OF FORESTS & FARMLAND",
+      "narration": "Military planners call it the Suwalki Gap.",
+      "highlight_words": [
+        "Suwalki",
+        "Gap"
+      ],
+      "asset_path": "art/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/suwalki_terrain.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Suwałki Gap)",
+      "visualProps": {
+        "center": [
+          23.1,
+          54.15
+        ],
+        "caption": "The narrow rural borderland separating Russia's Kaliningrad Oblast from Belarus."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 360,
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "POST-1945 EXCLAVE",
+      "headline": "Kaliningrad: Russia's Baltic Island",
+      "statCallout": "SEPARATED FROM MAINLAND RUSSIA BY 400 KM",
+      "narration": "Look just northwest at Kaliningrad: a tiny Russian exclave stranded on the Baltic Sea since World War Two, detached from mainland Russia.",
+      "highlight_words": [
+        "Kaliningrad",
+        "exclave",
+        "Baltic",
+        "detached"
+      ],
+      "asset_path": "art/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/kaliningrad_city.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Kaliningrad)",
+      "visualProps": {
+        "center": [
+          20.5,
+          54.71
+        ],
+        "caption": "Former Prussian Königsberg became Soviet Kaliningrad in 1945 — Russia's ice-free Baltic foothold."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 555,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "A2/AD MISSILE BASTION",
+      "headline": "Baltic Fleet & Iskander Missiles",
+      "statCallout": "500 KM MISSILE STRIKE RADIUS",
+      "narration": "Inside that coastal pocket sits Russia's Baltic Fleet, dense air defenses, and nuclear-capable Iskander missiles.",
+      "highlight_words": [
+        "Baltic",
+        "Fleet",
+        "Iskander",
+        "missiles"
+      ],
+      "asset_path": "art/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/baltiysk_fleet.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Baltiysk)",
+      "visualProps": {
+        "center": [
+          19.9,
+          54.65
+        ],
+        "caption": "Baltiysk naval base in Kaliningrad — homeport of Russia's Baltic Fleet."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 750,
+      "durationFrames": 165,
+      "visual_module": "GeoMapV5",
+      "kicker": "THE EASTERN JAW",
+      "headline": "Belarus Completes the Pincer",
+      "statCallout": "ONLY 65 KM FROM KALININGRAD TO BELARUS",
+      "narration": "Just forty miles southeast lies Belarus, Moscow's closest military ally.",
+      "highlight_words": [
+        "forty",
+        "miles",
+        "Belarus",
+        "ally"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          21.5,
+          54.3
+        ],
+        "center": [
+          23.2,
+          54.1
+        ],
+        "fromScale": 2500,
+        "scale": 4800,
+        "highlightIsoCodes": [
+          "616",
+          "440"
+        ],
+        "dangerIsoCodes": [
+          "643",
+          "112"
+        ],
+        "pins": [
+          {
+            "label": "Kaliningrad",
+            "lon": 21.8,
+            "lat": 54.5,
+            "tag": "NW JAW",
+            "isDanger": true
+          },
+          {
+            "label": "Grodno (Belarus)",
+            "lon": 23.83,
+            "lat": 53.68,
+            "tag": "SE JAW",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              22.2,
+              54.4
+            ],
+            "to": [
+              23.83,
+              53.68
+            ],
+            "label": "40-Mile Pinch",
+            "color": "#DC2626",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b05_relief.jpg",
+          "bounds": [
+            0.0,
+            40.9799,
+            45.0,
+            70.61261
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 915,
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "CORRIDOR COMPARISON",
+      "headline": "Narrower Than a Single Commute",
+      "statCallout": "65 KM WIDE · 1 HIGHWAY + 1 RAIL LINE",
+      "narration": "Between those two opposing jaws runs one narrow corridor of forests, lakes, and two-lane highways.",
+      "highlight_words": [
+        "narrow",
+        "corridor",
+        "forests",
+        "highways"
+      ],
+      "visualProps": {
+        "title": "CRITICAL NATO CHOKEPOINTS IN EUROPE",
+        "subtitle": "WIDTH IN KILOMETERS",
+        "unit": " km",
+        "bars": [
+          {
+            "label": "Suwalki Gap (Poland-Lithuania)",
+            "value": 65,
+            "displayValue": "65 km (40 mi)",
+            "isDanger": true
+          },
+          {
+            "label": "Fulda Gap (Cold War)",
+            "value": 100,
+            "displayValue": "~100 km",
+            "highlight": true
+          },
+          {
+            "label": "English Channel (Dover)",
+            "value": 34,
+            "displayValue": "34 km (sea)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1095,
+      "durationFrames": 195,
+      "visual_module": "GeoMapV5",
+      "kicker": "THE BALTIC LIFELINE",
+      "headline": "Only Ground Link to Three Nations",
+      "statCallout": "ESTONIA · LATVIA · LITHUANIA",
+      "narration": "That forty-mile strip is the only overland road and rail link connecting Estonia, Latvia, and Lithuania to the rest of NATO.",
+      "highlight_words": [
+        "Estonia",
+        "Latvia",
+        "Lithuania",
+        "NATO"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          23.2,
+          54.2
+        ],
+        "center": [
+          24.2,
+          56.2
+        ],
+        "fromScale": 3200,
+        "scale": 1650,
+        "highlightIsoCodes": [
+          "616",
+          "440",
+          "428",
+          "233"
+        ],
+        "dangerIsoCodes": [
+          "643",
+          "112"
+        ],
+        "pins": [
+          {
+            "label": "Warsaw",
+            "lon": 21.0,
+            "lat": 52.23,
+            "tag": "NATO CORE"
+          },
+          {
+            "label": "Vilnius",
+            "lon": 25.28,
+            "lat": 54.68,
+            "tag": "LITHUANIA"
+          },
+          {
+            "label": "Riga",
+            "lon": 24.1,
+            "lat": 56.95,
+            "tag": "LATVIA"
+          },
+          {
+            "label": "Tallinn",
+            "lon": 24.75,
+            "lat": 59.43,
+            "tag": "ESTONIA"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              21.0,
+              52.23
+            ],
+            "via": [
+              23.1,
+              54.15
+            ],
+            "to": [
+              24.75,
+              59.43
+            ],
+            "label": "Via Baltica Lifeline",
+            "color": "#D97706",
+            "movingIcon": "army"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b07_relief.jpg",
+          "bounds": [
+            -22.5,
+            21.94305,
+            67.5,
+            79.17133
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1290,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "ISOLATION SCENARIO",
+      "headline": "Cut Off in Hours",
+      "statCallout": "6 MILLION CITIZENS TURNED INTO AN ISLAND",
+      "narration": "If Russian and Belarusian forces ever closed this gap, three NATO nations would instantly become an isolated island cut off from ground rescue.",
+      "highlight_words": [
+        "closed",
+        "three",
+        "NATO",
+        "isolated",
+        "island"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "BALTIC PINCER RISK",
+        "subtitle": "KALININGRAD ↔ BELARUS AXIS",
+        "fromCenter": [
+          24.0,
+          56.0
+        ],
+        "center": [
+          23.0,
+          54.4
+        ],
+        "fromScale": 1800,
+        "scale": 3400,
+        "highlightIsoCodes": [
+          "440",
+          "428",
+          "233"
+        ],
+        "dangerIsoCodes": [
+          "643",
+          "112"
+        ],
+        "pins": [
+          {
+            "label": "Kaliningrad",
+            "lon": 20.5,
+            "lat": 54.71,
+            "tag": "STRIKE AXIS",
+            "isDanger": true
+          },
+          {
+            "label": "Suwalki Sealed",
+            "lon": 23.1,
+            "lat": 54.15,
+            "tag": "CUTOFF POINT",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              21.5,
+              54.5
+            ],
+            "to": [
+              23.1,
+              54.15
+            ],
+            "label": "West Pincer",
+            "color": "#DC2626",
+            "movingIcon": "army"
+          },
+          {
+            "from": [
+              24.5,
+              53.8
+            ],
+            "to": [
+              23.1,
+              54.15
+            ],
+            "label": "East Pincer",
+            "color": "#DC2626",
+            "movingIcon": "army"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b08_relief.jpg",
+          "bounds": [
+            -22.5,
+            21.94305,
+            67.5,
+            74.01954
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1500,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "STRATEGIC GEOGRAPHY",
+      "headline": "40 Miles Deciding Northern Europe",
+      "statCallout": "RAIL BALTICA + NATO REINFORCEMENTS",
+      "narration": "Forty miles of countryside still decides the defense of northern Europe.",
+      "highlight_words": [
+        "Forty",
+        "miles",
+        "northern",
+        "Europe"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          23.0,
+          54.4
+        ],
+        "center": [
+          22.5,
+          55.5
+        ],
+        "fromScale": 3200,
+        "scale": 1900,
+        "highlightIsoCodes": [
+          "616",
+          "440",
+          "428",
+          "233",
+          "752"
+        ],
+        "dangerIsoCodes": [
+          "643",
+          "112"
+        ],
+        "pins": [
+          {
+            "label": "Suwalki Gap",
+            "lon": 23.1,
+            "lat": 54.15,
+            "tag": "CRITICAL LINK",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b09_relief.jpg",
+          "bounds": [
+            -22.5,
+            21.94305,
+            67.5,
+            74.01954
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1680,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "NEXT: WHY 80% OF CANADA IS EMPTY",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and tell us in the comments which European border we should map next.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comments"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          22.5,
+          55.5
+        ],
+        "center": [
+          -45.0,
+          52.0
+        ],
+        "fromScale": 1400,
+        "scale": 420,
+        "pins": [
+          {
+            "label": "Suwalki Gap",
+            "lon": 23.1,
+            "lat": 54.15,
+            "tag": "40 MILES",
+            "isDanger": true
+          },
+          {
+            "label": "Canadian Shield",
+            "lon": -82.0,
+            "lat": 52.0,
+            "tag": "NEXT EPISODE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              23.1,
+              54.15
+            ],
+            "via": [
+              -30.0,
+              62.0
+            ],
+            "to": [
+              -82.0,
+              52.0
+            ],
+            "label": "Next: GG-S20",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b10_relief.jpg",
+          "bounds": [
+            -90.0,
+            0.0,
+            45.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    }
+  ]
+}

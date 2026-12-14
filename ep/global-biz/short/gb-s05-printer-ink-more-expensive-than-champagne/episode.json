@@ -1,0 +1,294 @@
+{
+  "id": "GB-S05",
+  "episodeId": "GB-S05",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "Why Printer Ink Costs More Per Liter Than Vintage Champagne",
+  "subtitle": "$4,000/Liter Dye & HP's Loss-Leader Printer Economics",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s05-printer-ink-more-expensive-than-champagne.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LIQUID GOLD ANOMALY",
+      "headline": "10X Pricier Than Vintage Champagne.",
+      "statCallout": "~$3,500/L VS $350/L",
+      "narration": "Brand-name inkjet ink costs three thousand five hundred dollars per liter — nearly ten times more than vintage Dom Perignon champagne.",
+      "highlight_words": [
+        "printer",
+        "ink",
+        "three",
+        "champagne"
+      ],
+      "asset_path": "art/gb-s05/inkjet_cartridge.jpg",
+      "source_credit": "Wikipedia · Inkjet Cartridge",
+      "visualProps": {
+        "depthText": "$3,500/L",
+        "caption": "High-yield OEM printer cartridges convert to $3,000–$4,000+ per liter."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE BENCHMARK POUR",
+      "headline": "Even Dom Pérignon Looks Cheap",
+      "statCallout": "$260 BOTTLE ≈ $347/LITER",
+      "narration": "A bottle of vintage Dom Perignon breaks down to three hundred forty-seven dollars a liter — cheap beside black ink.",
+      "highlight_words": [
+        "Dom",
+        "Perignon",
+        "three",
+        "bargain"
+      ],
+      "asset_path": "art/gb-s05/champagne_bottles.jpg",
+      "source_credit": "Wikipedia · Champagne",
+      "visualProps": {
+        "depthText": "$347/L",
+        "caption": "A 750ml vintage champagne bottle at $260 costs ~10x less per liter than OEM ink."
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "COST PER LITER AUDIT",
+      "headline": "The Most Expensive Liquid in Your Home",
+      "statCallout": "CONSUMER REPORTS BENCHMARK",
+      "narration": "Testing by Consumer Reports showed popular cartridges topping ninety dollars an ounce, outpricing luxury perfume, champagne, and even human blood.",
+      "highlight_words": [
+        "Consumer",
+        "Reports",
+        "ninety",
+        "perfume"
+      ],
+      "visualProps": {
+        "title": "RETAIL PRICE PER LITER (USD)",
+        "subtitle": "CONSUMER REPORTS & RETAIL BENCHMARKS",
+        "unit": "$",
+        "bars": [
+          {
+            "label": "Gasoline",
+            "value": 1,
+            "displayValue": "$1"
+          },
+          {
+            "label": "Champagne",
+            "value": 347,
+            "displayValue": "$347"
+          },
+          {
+            "label": "Printer Ink",
+            "value": 3500,
+            "displayValue": "$3,500+",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "HARDWARE LOSS LEADER",
+      "headline": "Why a $49 Printer Is Sold at a Loss",
+      "statCallout": "HP INC. · PRINTING STRATEGY",
+      "narration": "How do printer giants pull it off? They sell the forty-nine-dollar machine at a loss, because the box is only a razor handle.",
+      "highlight_words": [
+        "forty-nine-dollar",
+        "loss",
+        "razor",
+        "handle"
+      ],
+      "visualProps": {
+        "masthead": "SILICON VALLEY HARDWARE AUDIT",
+        "date": "FORM 10-K STRATEGY",
+        "docType": "LOSS-LEADER MODEL",
+        "headline": "Printer Hardware Subsidized to Capture High-Margin Supplies",
+        "excerptBefore": "Major printer executives openly acknowledge that low-end inkjet machines lose money at retail, ",
+        "highlightedText": "because recurring ink supplies drive the overwhelming share of Printing operating profit.",
+        "excerptAfter": " Firmware updates enforce strict cartridge authentication."
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "CARTRIDGE 4-PACK ECONOMICS",
+      "headline": "Inside $120 of Replacement Ink",
+      "statCallout": "88% R&D & MARGIN",
+      "narration": "Inside a one-hundred-twenty-dollar ink pack, plastic and dye cost fourteen dollars — leaving over a hundred in profit.",
+      "highlight_words": [
+        "hundred",
+        "twenty",
+        "fourteen",
+        "margin"
+      ],
+      "visualProps": {
+        "title": "$120 OEM INK CARTRIDGE SET",
+        "subtitle": "ESTIMATED MATERIALS VS MARKUP (USD)",
+        "currency": "USD",
+        "retailPrice": 120,
+        "slices": [
+          {
+            "label": "Plastic Shell & Microchip",
+            "amount": 9,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Pigment Dye & Packaging",
+            "amount": 5,
+            "color": "#818CF8"
+          },
+          {
+            "label": "IP, Subsidy Recovery & Profit (88%)",
+            "amount": 106,
+            "color": "#F59E0B",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE MAINTENANCE TAX",
+      "headline": "Up to Half Never Touches Paper",
+      "statCallout": "SELF-CLEANING CYCLES",
+      "narration": "Worse still, lab tests found up to half of your ink can vanish into automatic nozzle-cleaning cycles before it ever touches paper.",
+      "highlight_words": [
+        "half",
+        "vanish",
+        "cleaning",
+        "paper"
+      ],
+      "asset_path": "art/gb-s05/inkjet_printer.jpg",
+      "source_credit": "Wikipedia · Inkjet Printing",
+      "visualProps": {
+        "depthText": "50% LOST",
+        "caption": "Consumer Reports found frequent maintenance cycles flush pricey ink into waste pads."
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "3-YEAR OWNERSHIP TRAP",
+      "headline": "That $49 Printer Costs $650 by Year 3",
+      "statCallout": "13X STICKER PRICE",
+      "narration": "Print just moderately at home, and that forty-nine-dollar bargain turns into six hundred fifty dollars of ink within three years.",
+      "highlight_words": [
+        "forty-nine-dollar",
+        "six",
+        "hundred",
+        "three"
+      ],
+      "visualProps": {
+        "title": "CUMULATIVE HOME PRINTING COST ($)",
+        "subtitle": "$49 HARDWARE + $200/YR OEM INK",
+        "unit": "$",
+        "trendNegative": true,
+        "points": [
+          {
+            "label": "Day 1",
+            "value": 49,
+            "callout": "$49 PRINTER"
+          },
+          {
+            "label": "Yr 1",
+            "value": 249
+          },
+          {
+            "label": "Yr 2",
+            "value": 449
+          },
+          {
+            "label": "Yr 3",
+            "value": 649,
+            "callout": "$649 SPENT",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "FROM GARAGE TO SUBSCRIPTIONS",
+      "headline": "Now Ink Is a Monthly Subscription",
+      "statCallout": "HP INSTANT INK · DRM CHIPS",
+      "narration": "To lock out cheap third-party refills, HP added microchips and pivoted into monthly page subscriptions — charging you per printed sheet.",
+      "highlight_words": [
+        "HP",
+        "microchips",
+        "monthly",
+        "subscriptions"
+      ],
+      "asset_path": "art/gb-s05/hp_garage.jpg",
+      "source_credit": "Wikipedia · HP Garage, Palo Alto",
+      "visualProps": {
+        "depthText": "DRM LOCK",
+        "caption": "HP Instant Ink converts physical cartridges into a recurring monthly page meter."
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "LEDGER & LORE · THE MATH",
+      "headline": "Cheaper to Buy a New Printer?",
+      "statCallout": "STARTER CARTRIDGE TRICK",
+      "narration": "Even cheaper starter cartridges inside the box run dry fast, pushing shoppers toward refill subscriptions or brand-new eco-tank machines.",
+      "highlight_words": [
+        "starter",
+        "dry",
+        "eco-tank"
+      ],
+      "visualProps": {
+        "masthead": "CONSUMER ADVOCACY BRIEF",
+        "date": "PRICING AUDIT",
+        "docType": "RAZOR-BLADE PEAK",
+        "headline": "Why Starter Cartridges Arrive Partially Filled",
+        "excerptBefore": "Retailers discovered consumers replacing entire printers rather than buying ink, prompting ",
+        "highlightedText": "subscription lock-ins and higher upfront prices on ink-tank models.",
+        "excerptAfter": " Always check cost-per-page before buying hardware."
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · FORENSIC RULE",
+      "headline": "Always Price the Ink Before the Machine.",
+      "statCallout": "NEXT: MCDONALD'S REAL ESTATE",
+      "narration": "They sell desktop ATMs for ink. Drop a like, subscribe to Ledger and Lore, and comment your ink horror story.",
+      "highlight_words": [
+        "ATMs",
+        "like",
+        "subscribe",
+        "comment"
+      ],
+      "asset_path": "art/gb-s05/inkjet_cartridge.jpg",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "$3,500/L",
+        "caption": "Like, subscribe to @LedgerAndLore, and comment your ink horror story."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": "VT-S08",
+  "episodeId": "VT-S08",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Giày chạy bộ đế Carbon 5 triệu: Giá xuất xưởng tại nhà máy chỉ chiếm 17%? Bóc sạch lớp PEBA!",
+  "subtitle": "BÒ BÓC GIÁ · CÔNG NGHỆ SUPER SHOE",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s08-giay-chay-bo-de-carbon-5-trieu-gia-fob.wav",
+  "english_terms": [
+    "PEBA",
+    "EVA",
+    "carbon",
+    "superfoam",
+    "FOB",
+    "OEM",
+    "margin",
+    "RunRepeat",
+    "Solereview",
+    "polymer",
+    "marathon",
+    "runner",
+    "R&D"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÓC SIÊU GIÀY MARATHON",
+      "headline": "Siêu Giày 5 Triệu: Giá Xưởng Chỉ 17%?",
+      "statCallout": "5.000.000Đ VS 850.000Đ FOB",
+      "narration": "Đôi giày chạy bộ đế carbon bán giá năm triệu đồng. Nhưng giá xuất xưởng tại nhà máy chỉ chiếm khoảng mười bảy phần trăm số tiền bạn bỏ ra.",
+      "highlight_words": [
+        "carbon",
+        "năm",
+        "triệu",
+        "mười",
+        "bảy",
+        "phần",
+        "trăm"
+      ],
+      "asset_path": "art/vt-s08-giay-chay-bo-de-carbon-5-trieu-gia-fob/marathon_asphalt.jpg",
+      "source_credit": "Wikimedia Commons · Marathon Running",
+      "visualProps": {
+        "depthText": "FOB 17%",
+        "caption": "Bán lẻ 5.000.000đ · Giá xuất xưởng ~850.000đ"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "DỮ LIỆU MỔ XẺ VẬT LIỆU",
+      "headline": "Đắt Gấp Đôi Giày Thường Ngay Tại Xưởng",
+      "statCallout": "RUNREPEAT · SOLEREVIEW",
+      "narration": "Theo ước tính chuỗi cung ứng từ RunRepeat và Solereview, siêu giày đắt hơn hẳn giày phổ thông. Lý do nằm ở hai lớp vật liệu polymer và sợi carbon đặc biệt.",
+      "highlight_words": [
+        "RunRepeat",
+        "Solereview",
+        "carbon"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s08-giay-chay-bo-de-carbon-5-trieu-gia-fob/shoe_sole_closeup.jpg",
+      "source_credit": "Wikimedia Commons · Sneaker Midsole",
+      "visualProps": {
+        "caption": "Việt Nam là cứ điểm gia công giày chạy bộ hàng đầu thế giới"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "4 TẦNG SIÊU GIÀY 5 TRIỆU",
+      "headline": "Bóc Sạch Đệm PEBA Và Tấm Carbon 3D",
+      "statCallout": "TỔNG FOB: 850.000Đ",
+      "narration": "Đắt nhất là đệm bọt siêu tới hạn PEBA hoàn trả hơn tám mươi phần trăm lực, tầm hai trăm tám mươi nghìn. Kẹp giữa là tấm carbon đúc cong một trăm sáu mươi nghìn.",
+      "highlight_words": [
+        "PEBA",
+        "carbon",
+        "hai",
+        "trăm",
+        "tám",
+        "mươi"
+      ],
+      "visualProps": {
+        "productName": "BÓC 4 LỚP SIÊU GIÀY 5 TRIỆU",
+        "layers": [
+          {
+            "name": "Thân lưới dệt kỹ thuật",
+            "spec": "Siêu mỏng nhẹ, thoáng khí",
+            "costLabel": "130.000đ",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Đệm bọt siêu tới hạn PEBA",
+            "spec": "Hoàn trả >80% năng lượng",
+            "costLabel": "280.000đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Tấm Carbon đúc cong 3D",
+            "spec": "Tạo đòn bẩy sải chân",
+            "costLabel": "160.000đ",
+            "color": "#059669"
+          },
+          {
+            "name": "Cao su đế + Công dán + Hộp",
+            "spec": "Gia công tỉ mỉ thủ công",
+            "costLabel": "280.000đ",
+            "color": "#64748B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "ĐỐI CHIẾU GIÁ FOB",
+      "headline": "Đệm PEBA + Carbon Gấp 2,4 Lần Đệm EVA",
+      "statCallout": "350K VS 850K TẠI XƯỞNG",
+      "narration": "Thân lưới và đế cao su mất một trăm chín mươi nghìn, cộng công dán ghép thủ công hai trăm hai mươi nghìn. Tổng FOB là tám trăm năm mươi nghìn, gấp đôi giày đế EVA.",
+      "highlight_words": [
+        "FOB",
+        "EVA",
+        "tám",
+        "trăm",
+        "năm",
+        "mươi"
+      ],
+      "asset_path": "art/vt-s08-giay-chay-bo-de-carbon-5-trieu-gia-fob/carbon_plate.jpg",
+      "source_credit": "Wikimedia Commons · Carbon Composite",
+      "visualProps": {
+        "title": "GIÁ XƯỞNG FOB: GIÀY EVA VS SIÊU GIÀY PEBA",
+        "subtitle": "ƯỚC TÍNH SẢN XUẤT TẠI VIỆT NAM",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Giày đế EVA phổ thông",
+            "value": 350,
+            "displayValue": "350K"
+          },
+          {
+            "label": "Siêu giày PEBA + Carbon",
+            "value": 850,
+            "displayValue": "850K",
+            "highlight": true
+          },
+          {
+            "label": "Giá bán lẻ Siêu giày",
+            "value": 5000,
+            "displayValue": "5.000K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "83% GIÁ BÁN LẺ NẰM NGOÀI XƯỞNG",
+      "headline": "4,15 Triệu Còn Lại Rời Cảng Về Đâu?",
+      "statCallout": "83% CHUỖI PHÂN PHỐI",
+      "narration": "Dù vật liệu đắt gấp đôi giày thường, tám trăm năm mươi nghìn vẫn chỉ bằng mười bảy phần trăm giá bán. Hơn bốn triệu mốt còn lại chia cho cả hệ thống phía sau.",
+      "highlight_words": [
+        "mười",
+        "bảy",
+        "bốn",
+        "triệu",
+        "mốt"
+      ],
+      "cow_mood": "shocked",
+      "asset_path": "art/vt-s08-giay-chay-bo-de-carbon-5-trieu-gia-fob/container_port.jpg",
+      "source_credit": "Wikimedia Commons · Container Port",
+      "visualProps": {
+        "depthText": "83% NGOÀI XƯỞNG",
+        "caption": "Vận tải biển, thuế nhập khẩu và chiết khấu cửa hàng chiếm phần lớn"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHI PHÍ KHUÔN ÉP & R&D",
+      "headline": "Chiết Khấu Bán Lẻ 2 Triệu + Tài Trợ Giải Chạy",
+      "statCallout": "RETAIL 40% · R&D & SPONSOR",
+      "narration": "Cửa hàng bán lẻ lấy chiết khấu tới hai triệu đồng mỗi đôi. Phần còn lại trả thuế nhập khẩu, nghiên cứu khuôn ép bọt siêu tới hạn và tài trợ các giải marathon.",
+      "highlight_words": [
+        "bán",
+        "lẻ",
+        "hai",
+        "triệu",
+        "thuế",
+        "marathon"
+      ],
+      "asset_path": "art/vt-s08-giay-chay-bo-de-carbon-5-trieu-gia-fob/shoe_sole_closeup.jpg",
+      "source_credit": "Wikimedia Commons · Running Technology",
+      "visualProps": {
+        "masthead": "FOOTWEAR COST AUDIT · SUPER SHOE ECONOMICS",
+        "date": "MARATHON SERIES",
+        "docType": "FOB TO RETAIL",
+        "headline": "Tại sao siêu giày PEBA tốn 850K tại xưởng nhưng bán 5 triệu?",
+        "excerptBefore": "Vật liệu superfoam PEBA và khuôn carbon 3D nâng giá FOB lên 28–36 USD (~850K), nhưng ",
+        "highlightedText": "chiết khấu bán lẻ 40% (~2 triệu) + thuế + R&D",
+        "excerptAfter": " mới quyết định mức giá 5.000.000đ trên kệ."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "HÓA ĐƠN SIÊU GIÀY 5 TRIỆU",
+      "headline": "Cấu Trúc Đầy Đủ Đôi Giày Đế Carbon",
+      "statCallout": "FOB 17% · ĐẠI LÝ 40% · LÃI 13%",
+      "narration": "Tổng kết hóa đơn năm triệu, xưởng gia công nhận mười bảy phần trăm. Thuế, vận chuyển, cửa hàng, nghiên cứu và biên lãi hãng chiếm tám mươi ba phần trăm.",
+      "highlight_words": [
+        "mười",
+        "bảy",
+        "tám",
+        "mươi",
+        "ba"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH SIÊU GIÀY 5.000.000Đ",
+        "subtitle": "ĐỆM PEBA + TẤM CARBON 3D",
+        "currency": "VND",
+        "retailPrice": 5000000,
+        "slices": [
+          {
+            "label": "FOB Nhà máy VN (PEBA + Carbon) (17%)",
+            "amount": 850000,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Vận tải biển & Thuế nhập khẩu (9%)",
+            "amount": 450000,
+            "color": "#64748B"
+          },
+          {
+            "label": "Chiết khấu cửa hàng bán lẻ (40%)",
+            "amount": 2000000,
+            "color": "#D97706"
+          },
+          {
+            "label": "R&D khuôn, Tài trợ giải & Marketing (21%)",
+            "amount": 1050000,
+            "color": "#E11D48"
+          },
+          {
+            "label": "Lãi ròng thương hiệu (13%)",
+            "amount": 650000,
+            "color": "#059669",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Bạn Có Chi 5 Triệu Cho Giày Đế Carbon?",
+      "statCallout": "17% VẬT LIỆU · 83% HỆ THỐNG",
+      "narration": "Anh em runner có sẵn sàng chi năm triệu cho giày đế carbon không? Hãy thả tim, bấm đăng ký kênh và bình luận đôi giày bạn đang chạy bên dưới nhé!",
+      "highlight_words": [
+        "runner",
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "explaining",
+      "asset_path": "art/vt-s08-giay-chay-bo-de-carbon-5-trieu-gia-fob/marathon_asphalt.jpg",
+      "source_credit": "Bò Bóc Giá · Footwear Teardown",
+      "visualProps": {
+        "caption": "Công nghệ PEBA + Carbon đắt gấp 2,4 lần giày thường ngay tại xưởng"
+      }
+    }
+  ]
+}

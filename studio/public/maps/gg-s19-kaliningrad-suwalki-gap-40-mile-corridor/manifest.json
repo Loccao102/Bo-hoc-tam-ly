@@ -1,0 +1,62 @@
+{
+  "b01": {
+    "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b01_relief.jpg",
+    "bounds": [
+      -22.5,
+      21.94305,
+      67.5,
+      79.17133
+    ],
+    "zoom": 4
+  },
+  "b05": {
+    "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b05_relief.jpg",
+    "bounds": [
+      0.0,
+      40.9799,
+      45.0,
+      70.61261
+    ],
+    "zoom": 5
+  },
+  "b07": {
+    "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b07_relief.jpg",
+    "bounds": [
+      -22.5,
+      21.94305,
+      67.5,
+      79.17133
+    ],
+    "zoom": 4
+  },
+  "b08": {
+    "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b08_relief.jpg",
+    "bounds": [
+      -22.5,
+      21.94305,
+      67.5,
+      74.01954
+    ],
+    "zoom": 4
+  },
+  "b09": {
+    "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b09_relief.jpg",
+    "bounds": [
+      -22.5,
+      21.94305,
+      67.5,
+      74.01954
+    ],
+    "zoom": 4
+  },
+  "b10": {
+    "src": "maps/gg-s19-kaliningrad-suwalki-gap-40-mile-corridor/b10_relief.jpg",
+    "bounds": [
+      -90.0,
+      0.0,
+      45.0,
+      85.05113
+    ],
+    "zoom": 3
+  }
+}

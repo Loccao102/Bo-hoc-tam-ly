@@ -1,0 +1,537 @@
+{
+  "id": "GG-S08",
+  "episodeId": "GG-S08",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Suez Canal: How One Sideways Ship Froze $9.6 Billion a Day",
+  "subtitle": "120 Miles of Desert Carrying 12% of World Trade",
+  "fps": 30,
+  "totalFrames": 1860,
+  "audioFile": "audio/gg-s08-suez-canal-9-6-billion-a-day-trap.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "MARCH 2021 · SUPPLY CHAIN SHOCK",
+      "headline": "$9.6 Billion Frozen Every Day",
+      "statCallout": "400M VESSEL BLOCKED 420+ SHIPS",
+      "narration": "In March 2021, a single sideways container ship froze nine point six billion dollars of global trade every single day.",
+      "highlight_words": [
+        "sideways",
+        "nine",
+        "billion",
+        "global",
+        "trade"
+      ],
+      "asset_path": "art/gg-s08-suez-canal-9-6-billion-a-day-trap/ever_given_blockade.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (2021 Suez Canal obstruction)",
+      "visualProps": {
+        "center": [
+          32.58,
+          30.02
+        ],
+        "caption": "The 400-meter Ever Given wedged diagonally across the southern single-lane Suez Canal."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 195,
+      "durationFrames": 180,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "EGYPTIAN ISTHMUS · 30°35′N 32°16′E",
+      "headline": "A 120-Mile Desert Shortcut",
+      "statCallout": "PORT SAID TO GULF OF SUEZ",
+      "narration": "Welcome to the Suez Canal — a one-hundred-twenty-mile trench cut straight through Egypt's Sinai desert.",
+      "highlight_words": [
+        "Suez",
+        "Canal",
+        "Egypt",
+        "Sinai"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "SUEZ CANAL CORRIDOR",
+        "subtitle": "MEDITERRANEAN → RED SEA",
+        "fromCenter": [
+          31.5,
+          30.8
+        ],
+        "center": [
+          32.45,
+          30.55
+        ],
+        "fromScale": 1800,
+        "scale": 4500,
+        "highlightIsoCodes": [
+          "818"
+        ],
+        "pins": [
+          {
+            "label": "Port Said",
+            "lon": 32.3,
+            "lat": 31.26,
+            "tag": "NORTH GATE"
+          },
+          {
+            "label": "Great Bitter Lake",
+            "lon": 32.38,
+            "lat": 30.33,
+            "tag": "PASSING ZONE"
+          },
+          {
+            "label": "Port Tewfik (Suez)",
+            "lon": 32.56,
+            "lat": 29.95,
+            "tag": "SINGLE LANE",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              32.3,
+              31.26
+            ],
+            "via": [
+              32.38,
+              30.33
+            ],
+            "to": [
+              32.56,
+              29.95
+            ],
+            "label": "193 km Canal",
+            "color": "#D97706",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b02_relief.jpg",
+          "bounds": [
+            0.0,
+            0.0,
+            67.5,
+            66.51326
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 375,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "PRE-1869 MARITIME ROUTE",
+      "headline": "Before Suez: Around All of Africa",
+      "statCallout": "CAPE OF GOOD HOPE DETOUR",
+      "narration": "Before it opened in 1869, ships sailing from Asia to Europe had to loop thousands of miles around Africa's stormy Cape of Good Hope.",
+      "highlight_words": [
+        "1869",
+        "Africa",
+        "Cape",
+        "Good",
+        "Hope"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          20.0,
+          0.0
+        ],
+        "center": [
+          18.0,
+          -5.0
+        ],
+        "fromScale": 290,
+        "scale": 250,
+        "highlightIsoCodes": [
+          "818",
+          "710"
+        ],
+        "pins": [
+          {
+            "label": "Rotterdam (Europe)",
+            "lon": 4.47,
+            "lat": 51.92,
+            "tag": "DESTINATION"
+          },
+          {
+            "label": "Cape of Good Hope",
+            "lon": 18.47,
+            "lat": -34.35,
+            "tag": "+6,000 NM DETOUR",
+            "isDanger": true
+          },
+          {
+            "label": "Mumbai / Asia",
+            "lon": 72.87,
+            "lat": 19.07,
+            "tag": "ORIGIN"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              72.87,
+              19.07
+            ],
+            "via": [
+              18.47,
+              -34.35
+            ],
+            "to": [
+              4.47,
+              51.92
+            ],
+            "label": "Cape Route",
+            "color": "#DC2626",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b03_relief.jpg",
+          "bounds": [
+            -45.0,
+            -55.77657,
+            90.0,
+            40.9799
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 555,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "GEOGRAPHIC TOLLBOOTH",
+      "headline": "Two Weeks Shaved Off Every Voyage",
+      "statCallout": "$9B+ ANNUAL CANAL TRANSIT FEES",
+      "narration": "Suez sliced that voyage by nearly two weeks, turning Egypt into the tollbooth of the world economy.",
+      "highlight_words": [
+        "sliced",
+        "two",
+        "weeks",
+        "tollbooth"
+      ],
+      "asset_path": "art/gg-s08-suez-canal-9-6-billion-a-day-trap/suez_aerial.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Suez Canal)",
+      "visualProps": {
+        "center": [
+          32.35,
+          30.6
+        ],
+        "caption": "Aerial view of the artificial sea-level waterway bisecting desert sand dunes."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 735,
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "GLOBAL SHARE OF CARGO",
+      "headline": "30% of All Container Ships",
+      "statCallout": "12% OF ALL GLOBAL TRADE",
+      "narration": "Today, roughly twelve percent of all global trade and thirty percent of container shipping passes through this narrow ribbon of water.",
+      "highlight_words": [
+        "twelve",
+        "percent",
+        "thirty",
+        "container"
+      ],
+      "visualProps": {
+        "title": "SUEZ CANAL SHARE OF WORLD COMMERCE",
+        "subtitle": "GLOBAL MARITIME TRAFFIC TRANSITING EGYPT",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Global Container Volume",
+            "value": 30,
+            "displayValue": "~30% of containers",
+            "isDanger": true
+          },
+          {
+            "label": "Total Global Trade",
+            "value": 12,
+            "displayValue": "~12% of world trade",
+            "highlight": true
+          },
+          {
+            "label": "Global Maritime Oil",
+            "value": 9,
+            "displayValue": "~9% seaborne oil"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 915,
+      "durationFrames": 195,
+      "visual_module": "GeoMapV5",
+      "kicker": "SINGLE-LANE BOTTLENECK",
+      "headline": "300 Meters Wide for 400-Meter Ships",
+      "statCallout": "SOUTHERN CHANNEL HAS NO BYPASS LANE",
+      "narration": "Yet in its southern stretch, supertankers and megaships still squeeze through a single lane barely three hundred meters wide.",
+      "highlight_words": [
+        "southern",
+        "single",
+        "lane",
+        "three",
+        "hundred"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          32.45,
+          30.2
+        ],
+        "center": [
+          32.56,
+          30.02
+        ],
+        "fromScale": 4500,
+        "scale": 8800,
+        "highlightIsoCodes": [
+          "818"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                32.45,
+                30.22
+              ],
+              [
+                32.68,
+                30.22
+              ],
+              [
+                32.68,
+                29.92
+              ],
+              [
+                32.45,
+                29.92
+              ]
+            ],
+            "fill": "rgba(220, 38, 38, 0.30)",
+            "stroke": "#DC2626",
+            "label": "SINGLE-LANE TRAP"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Ever Given Grounding",
+            "lon": 32.58,
+            "lat": 30.02,
+            "tag": "300M CHANNEL",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b06_relief.jpg",
+          "bounds": [
+            16.875,
+            16.63619,
+            45.0,
+            40.9799
+          ],
+          "zoom": 6
+        }
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1110,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "SIX DAYS OF GRIDLOCK",
+      "headline": "400+ Vessels Stranded in Queue",
+      "statCallout": "$400 MILLION AN HOUR STALLED",
+      "narration": "When the four-hundred-meter Ever Given wedged into both banks, over four hundred ships piled up in six days.",
+      "highlight_words": [
+        "Ever",
+        "Given",
+        "four",
+        "hundred",
+        "ships"
+      ],
+      "asset_path": "art/gg-s08-suez-canal-9-6-billion-a-day-trap/suez_bridge.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Suez Canal Bridge)",
+      "visualProps": {
+        "center": [
+          32.32,
+          30.83
+        ],
+        "caption": "Container convoys traversing the Suez Canal under towering desert clearance bridges."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1290,
+      "durationFrames": 195,
+      "visual_module": "BarChart",
+      "kicker": "THE COST OF AVOIDING SUEZ",
+      "headline": "+12 Days Around South Africa",
+      "statCallout": "ASIA → EUROPE VOYAGE COMPARISON",
+      "narration": "The alternative is a ten-to-fourteen-day detour around Africa, burning millions in extra fuel.",
+      "highlight_words": [
+        "ten-to-fourteen-day",
+        "detour",
+        "Africa",
+        "fuel"
+      ],
+      "visualProps": {
+        "title": "SINGAPORE TO ROTTERDAM TRANSIT TIME",
+        "subtitle": "SUEZ CANAL VS CAPE OF GOOD HOPE",
+        "unit": " days",
+        "bars": [
+          {
+            "label": "Via Suez Canal",
+            "value": 24,
+            "displayValue": "~24 days",
+            "highlight": true
+          },
+          {
+            "label": "Via Cape of Good Hope",
+            "value": 36,
+            "displayValue": "~36 days (+12d)",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1485,
+      "durationFrames": 165,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "FRAGILE INFRASTRUCTURE",
+      "headline": "One Ditch, Every Supply Chain",
+      "statCallout": "FROM COFFEE TO MICROCHIPS",
+      "narration": "One desert ditch still holds the world's supply chain hostage.",
+      "highlight_words": [
+        "desert",
+        "ditch",
+        "supply",
+        "chain"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "SINAI CHOKEPOINT",
+        "subtitle": "GATEWAY OF EURASIAN TRADE",
+        "fromCenter": [
+          32.4,
+          30.5
+        ],
+        "center": [
+          33.5,
+          29.8
+        ],
+        "fromScale": 3500,
+        "scale": 1600,
+        "highlightIsoCodes": [
+          "818"
+        ],
+        "pins": [
+          {
+            "label": "Suez Canal",
+            "lon": 32.38,
+            "lat": 30.33,
+            "tag": "$9.6B / DAY",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b09_relief.jpg",
+          "bounds": [
+            -22.5,
+            0.0,
+            90.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1650,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "NEXT: NATO'S 40-MILE CORRIDOR",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and comment which chokepoint fascinates you most.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comment"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          32.38,
+          30.33
+        ],
+        "center": [
+          26.0,
+          44.0
+        ],
+        "fromScale": 1400,
+        "scale": 700,
+        "pins": [
+          {
+            "label": "Suez Canal",
+            "lon": 32.38,
+            "lat": 30.33,
+            "tag": "CHOKEPOINT",
+            "isDanger": true
+          },
+          {
+            "label": "Suwalki Gap",
+            "lon": 23.1,
+            "lat": 54.1,
+            "tag": "NEXT EPISODE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              32.38,
+              30.33
+            ],
+            "via": [
+              28.0,
+              42.0
+            ],
+            "to": [
+              23.1,
+              54.1
+            ],
+            "label": "Next: GG-S19",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s08-suez-canal-9-6-billion-a-day-trap/b10_relief.jpg",
+          "bounds": [
+            -45.0,
+            -40.9799,
+            90.0,
+            85.05113
+          ],
+          "zoom": 3
+        }
+      }
+    }
+  ]
+}

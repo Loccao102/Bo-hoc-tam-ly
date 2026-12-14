@@ -1,0 +1,217 @@
+{
+  "id": "GH-S06",
+  "episodeId": "GH-S06",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Napoleon's 1812 Disaster: Typhus & Logistics Killed Before Winter",
+  "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
+  "fps": 30,
+  "totalFrames": 1875,
+  "audioFile": "audio/gh-s06-napoleon-1812-russia-logistics-typhus.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "JUNE 24, 1812 · NEMAN RIVER",
+      "headline": "General Winter Didn't Kill Napoleon's Army",
+      "statCallout": "LOST BEFORE THE FIRST SNOWFLAKE",
+      "narration": "Everyone blames General Winter for destroying Napoleon's six-hundred-thousand-man army in Russia — yet most of his soldiers were dead or broken before the first snowflake fell.",
+      "highlight_words": ["General", "Winter", "six-hundred-thousand", "snowflake"],
+      "asset_path": "art/gh-s06-napoleon-1812-russia-logistics-typhus/napoleon_retreat.jpg",
+      "cutout_path": "art/gh-s06-napoleon-1812-russia-logistics-typhus/napoleon_portrait_cutout.png",
+      "source_credit": "Russian Campaign Painting & J.L. David Portrait of Napoleon (PD)",
+      "visualProps": {
+        "depthText": "1812",
+        "caption": "Logistics and disease destroyed the Grande Armee in scorching summer."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 210,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "NEMAN TO MOSCOW · 950 KILOMETERS",
+      "headline": "24 Days of Rations for a 950-Kilometer March",
+      "statCallout": "RUSSIAN SCORCHED EARTH",
+      "narration": "When the Grande Armee crossed the Neman River in June 1812, Napoleon carried only twenty-four days of rations, expecting one quick knockout battle.",
+      "highlight_words": ["Neman", "twenty-four", "rations"],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [24.0, 54.5],
+        "center": [31.5, 55.2],
+        "fromScale": 900,
+        "scale": 1600,
+        "highlightIsoCodes": ["440", "112"],
+        "dangerIsoCodes": ["643"],
+        "pins": [
+          { "lon": 23.88, "lat": 54.89, "label": "KAUNAS · JUNE 24", "tag": "422K MAIN FORCE", "isDanger": false },
+          { "lon": 32.04, "lat": 54.78, "label": "SMOLENSK · AUG", "tag": "ALREADY HALVED", "isDanger": true },
+          { "lon": 37.61, "lat": 55.75, "label": "MOSCOW · SEPT 14", "tag": "100K LEFT", "isDanger": true }
+        ],
+        "routes": [
+          { "from": [23.88, 54.89], "via": [32.04, 54.78], "to": [37.61, 55.75], "label": "SUMMER ATTRITION CORRIDOR", "color": "#EF4444", "movingIcon": "army" }
+        ],
+        "phases": [
+          { "timeTag": "JUNE", "label": "422K Cross Neman", "active": true },
+          { "timeTag": "SEPT", "label": "100K Reach Moscow", "active": false },
+          { "timeTag": "DEC", "label": "10K Return", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 450,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "JULY–AUGUST HEATWAVE · 30°C",
+      "headline": "Mud-Locked Wagons & Louse-Borne Typhus",
+      "statCallout": "5,000 MEN DYING PER DAY",
+      "narration": "Instead, Russian generals burned crops and vanished eastward. Heavy French supply wagons sank into rain-soaked dirt tracks while summer temperatures topped thirty degrees Celsius.",
+      "highlight_words": ["burned", "wagons", "thirty", "degrees"],
+      "asset_path": "art/gh-s06-napoleon-1812-russia-logistics-typhus/borodino_battle.jpg",
+      "source_credit": "Battle of Borodino · Franz Roubaud / Wikimedia Commons (PD)",
+      "visualProps": {
+        "depthText": "TYPHUS",
+        "caption": "Starving horses died by tens of thousands, stranding food miles behind."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 690,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "MEDICAL DISASTER · AUTUMN COLLAPSE",
+      "headline": "Half the Army Vanished Before a Single Frost",
+      "statCallout": "DYSENTERY + TYPHUS + DESERTION",
+      "narration": "Starving troops drank foul pond water and slept in filthy uniforms swarming with lice. Dysentery and typhus tore through the ranks at a horrifying pace.",
+      "highlight_words": ["lice", "Dysentery", "typhus"],
+      "visualProps": {
+        "masthead": "BARON LARREY · SURGEON-GENERAL REPORT",
+        "date": "SEPTEMBER 1812",
+        "docType": "FIELD MEDICAL LOG",
+        "headline": "Attrition of the Central Column Before Moscow",
+        "excerptBefore": "By September 14 — weeks before the first Russian frost — ",
+        "highlightedText": "heat, contaminated water, typhus, and starvation had stripped Napoleon's main column from 422,000 down to 100,000 effectives.",
+        "excerptAfter": " Only a fraction of the Grande Armee ever saw winter."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 930,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "MINARD'S 1869 DATAPROOF",
+      "headline": "The Central Column Died in Summer, Not December",
+      "statCallout": "76% LOST BEFORE MOSCOW",
+      "narration": "By the time Napoleon reached Moscow in September — months before winter — disease, heat, and desertion had already erased over half his invading force.",
+      "highlight_words": ["Moscow", "September", "erased"],
+      "visualProps": {
+        "title": "GRANDE ARMEE CENTRAL COLUMN SURVIVORS (1812)",
+        "subtitle": "CHARLES MINARD'S CARTE FIGURATIVE · VERIFIED TROOP COUNTS",
+        "unit": "SOLDIERS",
+        "bars": [
+          { "label": "June 24 · Crossed Neman", "value": 422000, "displayValue": "422,000" },
+          { "label": "Aug 16 · Smolensk (Pre-Winter)", "value": 175000, "displayValue": "175,000", "highlight": true },
+          { "label": "Sept 14 · Entered Moscow (Autumn)", "value": 100000, "displayValue": "100,000", "isDanger": true },
+          { "label": "Dec 14 · Returned to Neman", "value": 10000, "displayValue": "~10,000", "isDanger": true, "note": "97.6% total attrition" }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1170,
+      "durationFrames": 225,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "THE NOVEMBER–DECEMBER RETREAT",
+      "headline": "Winter Finished What Logistics Already Gutted",
+      "statCallout": "STARVING RETREAT AT -30°C",
+      "narration": "When freezing blizzards finally struck the retreat, they merely finished an army logistics had already gutted.",
+      "highlight_words": ["blizzards", "logistics", "gutted"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "cannae",
+          "sectorTitle": "BEREZINA CROSSING · RETREAT TRAP",
+          "riverLabel": "ICY BEREZINA RIVER",
+          "forceTicker": {
+            "allyName": "RETREATING REMNANT",
+            "allyStart": 95000,
+            "allyEnd": 22000,
+            "enemyName": "RUSSIAN PURSUIT",
+            "enemyStart": 110000,
+            "enemyEnd": 105000
+          },
+          "blocks": [
+            {
+              "label": "GRANDE ARMEE REMNANT",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "NO HORSES · NO FOOD",
+              "width": 170,
+              "keyframes": [
+                { "t": 0.0, "x": 680, "y": 510, "rot": 0 },
+                { "t": 1.0, "x": 220, "y": 510, "rot": 0 }
+              ]
+            },
+            {
+              "label": "KUTUZOV & WITTGENSTEIN",
+              "faction": "enemy",
+              "unitType": "cavalry",
+              "strength": "COSSACK HARASSMENT",
+              "width": 165,
+              "keyframes": [
+                { "t": 0.0, "x": 780, "y": 330, "rot": -22 },
+                { "t": 1.0, "x": 450, "y": 420, "rot": -15 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [660, 510], "to": [260, 510], "label": "FROZEN RETREAT", "color": "#F59E0B", "dashed": true, "delayFrames": 12 }
+          ],
+          "clashes": [
+            { "x": 260, "y": 510, "label": "BEREZINA CHAOS", "delayFrames": 28 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "JUNE", "label": "422K Cross Neman", "active": false },
+          { "timeTag": "SEPT", "label": "100K Reach Moscow", "active": false },
+          { "timeTag": "DEC", "label": "10K Return", "active": true }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1395,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THE COST OF OVEREXTENSION",
+      "headline": "Amateurs Study Tactics — Logistics Wins Wars",
+      "statCallout": "BARELY 10,000 RETURNED IN MAIN COLUMN",
+      "narration": "Out of over four hundred thousand in the main column, barely ten thousand staggered back.",
+      "highlight_words": ["four", "hundred", "ten", "thousand"],
+      "asset_path": "art/gh-s06-napoleon-1812-russia-logistics-typhus/berezina_crossing.jpg",
+      "source_credit": "Crossing the Berezina · Peter von Hess (Hermitage PD)",
+      "visualProps": {
+        "depthText": "2.4%",
+        "caption": "Supply chains decide empires long before winter arrives."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1635,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CHRONOS & CROWN · STRATEGIC LESSON",
+      "headline": "Supply Lines Break Empires Before Weather Does",
+      "statCallout": "LIKE · SUBSCRIBE · COMMENT",
+      "narration": "Drop a like, subscribe to Chronos and Crown, and comment what lesson modern empires still ignore.",
+      "highlight_words": ["like", "subscribe", "comment"],
+      "asset_path": "art/gh-s06-napoleon-1812-russia-logistics-typhus/napoleon_portrait.jpg",
+      "source_credit": "Jacques-Louis David · Napoleon in His Study (NGA PD)",
+      "visualProps": {
+        "caption": "Like & Subscribe to @ChronosAndCrown for tactical military history."
+      }
+    }
+  ]
+}

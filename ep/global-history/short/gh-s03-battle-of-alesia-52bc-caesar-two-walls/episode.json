@@ -1,0 +1,322 @@
+{
+  "id": "GH-S03",
+  "episodeId": "GH-S03",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Battle of Alesia (52 BC): How Caesar Built Two Walls to Win",
+  "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
+  "fps": 30,
+  "totalFrames": 1845,
+  "audioFile": "audio/gh-s03-battle-of-alesia-52bc-caesar-two-walls.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "SEPTEMBER 52 BC · BURGUNDY, GAUL",
+      "headline": "Trapped Between Two Armies, Caesar Built Two Walls",
+      "statCallout": "60,000 ROMANS VS 330,000 GAULS",
+      "narration": "Trapped between eighty thousand Gauls inside a fortress and a quarter-million warriors marching to crush him, Julius Caesar refused to retreat — he built two walls.",
+      "highlight_words": ["eighty", "quarter-million", "two", "walls"],
+      "asset_path": "art/gh-s03-battle-of-alesia-52bc-caesar-two-walls/vercingetorix_surrender.jpg",
+      "cutout_path": "art/gh-s03-battle-of-alesia-52bc-caesar-two-walls/caesar_bust_cutout.png",
+      "source_credit": "Alesia Contrevallation & Caesar Bust · Wikimedia Commons (PD)",
+      "visualProps": {
+        "depthText": "52 BC",
+        "caption": "Siege engineer versus pan-Gallic coalition at Mont Auxois."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "GALLIC WARS · MONT AUXOIS",
+      "headline": "Vercingetorix Fortified the High Plateau of Alesia",
+      "statCallout": "80,000 DEFENDERS ON HILLTOP",
+      "narration": "In 52 BC, Gallic war chief Vercingetorix fortified the hilltop of Alesia, waiting for every tribe in Gaul to relieve him.",
+      "highlight_words": ["Vercingetorix", "Alesia", "tribes"],
+      "visualProps": {
+        "forceOfflineFallback": true,
+        "regionTitle": "ALESIA · BURGUNDY PLATEAU",
+        "subtitle": "52 BC · MONT AUXOIS",
+        "fromCenter": [2.35, 48.85],
+        "center": [4.50, 47.54],
+        "zoom": 6.8,
+        "fromZoom": 4.8,
+        "highlightIsoCodes": ["250"],
+        "pins": [
+          { "lon": 4.500, "lat": 47.537, "label": "ALESIA OPPIDUM", "tag": "80,000 GAULS", "isDanger": true },
+          { "lon": 4.835, "lat": 45.764, "label": "RHONE CORRIDOR", "tag": "ROMAN SUPPLY", "isDanger": false }
+        ],
+        "routes": [
+          { "from": [3.08, 45.78], "to": [4.50, 47.54], "label": "GALLIC RELIEF", "color": "#EF4444", "dashed": true, "movingIcon": "army" },
+          { "from": [4.83, 45.76], "to": [4.50, 47.54], "label": "CAESAR LEGIONS", "color": "#D4AF37", "movingIcon": "army" }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 450,
+      "durationFrames": 225,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "WALL 1 · CIRCUMVALLATION",
+      "headline": "18 Kilometers of Trenches Sealed Alesia Shut",
+      "statCallout": "SPIKED DITCHES + 23 FORTS",
+      "narration": "Caesar responded with brutal Roman engineering. First, his fifty thousand soldiers dug an eighteen-kilometer inner ring of trenches, stakes, and watchtowers to starve Alesia dry.",
+      "highlight_words": ["eighteen-kilometer", "stakes", "starve"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "generic",
+          "sectorTitle": "STAGE 1 · INNER CIRCUMVALLATION (18 KM)",
+          "forceTicker": {
+            "allyName": "ROMAN LEGIONS",
+            "allyStart": 55000,
+            "allyEnd": 54500,
+            "enemyName": "TRAPPED GAULS",
+            "enemyStart": 80000,
+            "enemyEnd": 78000
+          },
+          "blocks": [
+            {
+              "label": "VERCINGETORIX",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "80,000 BESIEGED",
+              "width": 170,
+              "height": 72,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 500, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 500, "width": 150 }
+              ]
+            },
+            {
+              "label": "ROMAN INNER RING",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "18 KM WALL",
+              "width": 250,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 330, "rot": 0, "curve": 42 },
+                { "t": 1.0, "x": 500, "y": 355, "rot": 0, "curve": 52 }
+              ]
+            },
+            {
+              "label": "ROMAN SOUTH RING",
+              "faction": "ally",
+              "unitType": "infantry",
+              "width": 250,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 670, "rot": 0, "curve": -42 },
+                { "t": 1.0, "x": 500, "y": 645, "rot": 0, "curve": -52 }
+              ]
+            }
+          ],
+          "encirclement": { "cx": 500, "cy": 500, "rx": 155, "ry": 115, "label": "ALESIA STARVED" }
+        },
+        "phases": [
+          { "timeTag": "WALL 1", "label": "18km Inner", "active": true },
+          { "timeTag": "WALL 2", "label": "21km Outer", "active": false },
+          { "timeTag": "CLIMAX", "label": "Cavalry Sweep", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 675,
+      "durationFrames": 240,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "WALL 2 · CONTRAVALLATION",
+      "headline": "A 21-Kilometer Outer Wall Turned Siege Into Fortress",
+      "statCallout": "BESIEGERS BECAME BESIEGED",
+      "narration": "Then he turned his legions around and built a second twenty-one-kilometer outer wall facing the open countryside — locking his own army inside a fortified donut.",
+      "highlight_words": ["twenty-one-kilometer", "outer", "donut"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "generic",
+          "sectorTitle": "STAGE 2 · DUAL CONCENTRIC WALLS (18 + 21 KM)",
+          "forceTicker": {
+            "allyName": "ROMAN DONUT",
+            "allyStart": 54500,
+            "allyEnd": 52000,
+            "enemyName": "TOTAL GAULS",
+            "enemyStart": 330000,
+            "enemyEnd": 318000
+          },
+          "blocks": [
+            {
+              "label": "ALESIA GARRISON",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "80,000 INSIDE",
+              "width": 150,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 500, "rot": 0 },
+                { "t": 1.0, "x": 450, "y": 430, "rot": -20 }
+              ]
+            },
+            {
+              "label": "ROMAN OUTER WALL",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "21 KM FACING OUT",
+              "width": 290,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 295, "rot": 0, "curve": 45 },
+                { "t": 1.0, "x": 500, "y": 315, "rot": 0, "curve": 55 }
+              ]
+            },
+            {
+              "label": "GALLIC RELIEF HOST",
+              "faction": "enemy",
+              "unitType": "cavalry",
+              "strength": "250,000 OUTSIDE",
+              "width": 230,
+              "keyframes": [
+                { "t": 0.0, "x": 260, "y": 210, "rot": 22 },
+                { "t": 1.0, "x": 360, "y": 280, "rot": 22 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [275, 225], "to": [375, 305], "label": "OUTSIDE ASSAULT", "color": "#EF4444", "delayFrames": 12 },
+            { "from": [490, 485], "to": [415, 390], "label": "BREAKOUT", "color": "#EF4444", "delayFrames": 22 }
+          ],
+          "clashes": [
+            { "x": 385, "y": 335, "label": "NW WEAK SECTOR", "delayFrames": 30 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "WALL 1", "label": "18km Inner", "active": false },
+          { "timeTag": "WALL 2", "label": "21km Outer", "active": true },
+          { "timeTag": "CLIMAX", "label": "Cavalry Sweep", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 915,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "DOUBLE BREAKTHROUGH CRISIS",
+      "headline": "Both Walls Struck at Once on the Northwest Slope",
+      "statCallout": "ROMAN LINE NEAR COLLAPSE",
+      "narration": "When the relief army struck from outside and Vercingetorix charged from within, Rome's northwest rampart nearly buckled.",
+      "highlight_words": ["relief", "Vercingetorix", "buckled"],
+      "asset_path": "art/gh-s03-battle-of-alesia-52bc-caesar-two-walls/alesia_plateau.jpg",
+      "source_credit": "Alise-Sainte-Reine Battlefield Plateau · Wikimedia Commons (CC)",
+      "visualProps": {
+        "depthText": "CRISIS",
+        "caption": "Mont Rea's steep flank left one Roman camp exposed to high ground."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1125,
+      "durationFrames": 240,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "THE SCARLET CLOAK COUNTERSTROKE",
+      "headline": "Germanic Cavalry Slammed the Gallic Rear",
+      "statCallout": "ENCIRCLERS ENCIRCLED",
+      "narration": "At the breaking point, Caesar rode down in his scarlet cloak and hurled his Germanic cavalry behind the Gallic rear, shattering both assaults in one afternoon.",
+      "highlight_words": ["scarlet", "cloak", "Germanic", "cavalry"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "generic",
+          "sectorTitle": "CLIMAX · GERMANIC CAVALRY ENVELOPMENT",
+          "forceTicker": {
+            "allyName": "ROMAN + GERMANIC",
+            "allyStart": 52000,
+            "allyEnd": 49000,
+            "enemyName": "GALLIC RELIEF",
+            "enemyStart": 250000,
+            "enemyEnd": 60000
+          },
+          "blocks": [
+            {
+              "label": "GALLIC ASSAULT FORCE",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "PINNED ON WALL",
+              "width": 200,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 430, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 465, "rot": 0 }
+              ]
+            },
+            {
+              "label": "CAESAR RESERVE",
+              "faction": "ally",
+              "unitType": "infantry",
+              "width": 170,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 585, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 540, "rot": 0 }
+              ]
+            },
+            {
+              "label": "GERMANIC CAVALRY",
+              "faction": "ally",
+              "unitType": "cavalry",
+              "strength": "REAR CHARGE",
+              "width": 150,
+              "keyframes": [
+                { "t": 0.0, "x": 790, "y": 460, "rot": -25 },
+                { "t": 1.0, "x": 560, "y": 310, "rot": -45 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [780, 445], "to": [575, 345], "label": "REAR FLANK", "color": "#F59E0B", "dashed": true, "delayFrames": 14 }
+          ],
+          "clashes": [
+            { "x": 500, "y": 440, "label": "RELIEF ROUTED", "delayFrames": 30 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "WALL 1", "label": "18km Inner", "active": false },
+          { "timeTag": "WALL 2", "label": "21km Outer", "active": false },
+          { "timeTag": "CLIMAX", "label": "Cavalry Sweep", "active": true }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1365,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "DE BELLO GALLICO · SIEGE SCALE",
+      "headline": "Engineering Multiplied Roman Combat Power 5x",
+      "statCallout": "39 KM OF FORTIFICATIONS",
+      "narration": "Shovels and ditches defeated a five-to-one numerical disadvantage.",
+      "highlight_words": ["Shovels", "five-to-one", "numerical"],
+      "visualProps": {
+        "title": "ALESIA FORCE & FORTIFICATION BALANCE (52 BC)",
+        "subtitle": "CAESAR'S COMMENTARIES · ARCHAEOLOGICAL ESTIMATES",
+        "unit": "TROOPS",
+        "bars": [
+          { "label": "Gallic Relief Army (Claimed)", "value": 250000, "displayValue": "~250,000", "isDanger": true },
+          { "label": "Alesia Garrison", "value": 80000, "displayValue": "~80,000" },
+          { "label": "Roman Legions + Allies", "value": 55000, "displayValue": "~55,000", "highlight": true, "note": "Built 39 km of dual walls" }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1605,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "GAUL FALLS TO ROME",
+      "headline": "Vercingetorix Surrendered at Caesar's Feet",
+      "statCallout": "GAUL BECAME ROMAN FOR 500 YEARS",
+      "narration": "Vercingetorix surrendered, and Gaul fell to Rome. Drop a like, subscribe to Chronos and Crown, and tell us in the comments if Alesia was Caesar's greatest gamble.",
+      "highlight_words": ["surrendered", "like", "subscribe", "comments"],
+      "asset_path": "art/gh-s03-battle-of-alesia-52bc-caesar-two-walls/vercingetorix_statue.jpg",
+      "source_credit": "Vercingetorix Gold Stater · BnF Paris (PD)",
+      "visualProps": {
+        "caption": "Like & Subscribe to @ChronosAndCrown for tactical military history."
+      }
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "id": "VL-S05",
+  "episodeId": "VL-S05",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Truyện Kiều: 300 lạng bạc bán mình chuộc cha đổi ra tiền hôm nay là gần 1 TỶ ĐỒNG?",
+  "subtitle": "BÒ HỌC VĂN · KINH TẾ LỊCH SỬ TRONG VĂN CHƯƠNG (NGUYỄN DU)",
+  "fps": 30,
+  "totalFrames": 1500,
+  "audioFile": "audio/vl-s05-truyen-kieu-300-lang-bac-gia-bao-nhieu.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
+      "headline": "Có Ba Trăm Lạng Việc Này Mới Xuôi",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Tính bài lót đó luồn đây, có ba trăm lạng việc này mới xuôi. Trong ba giây, bạn có nhớ câu thơ bán mình chuộc cha này nằm trong kiệt tác nào không?",
+      "highlight_words": [
+        "ba",
+        "trăm",
+        "lạng",
+        "chuộc",
+        "cha",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s05-truyen-kieu-300-lang-bac-gia-bao-nhieu/kim_van_kieu_edition.jpg",
+      "source_credit": "Ấn bản cổ Truyện Kiều · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Tính bài lót đó luồn đây / Có ba trăm lạng việc này mới xuôi.",
+        "quoteLines": [
+          "Tính bài lót đó luồn đây,",
+          "Có ba trăm lạng việc này mới xuôi."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LẬT MỞ HỒ SƠ · NGUYỄN DU",
+      "headline": "Truyện Kiều — 300 Lạng Bạc Chuộc Cha Là Bao Nhiêu?",
+      "statCallout": "300 LẠNG BẠC",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó chính là Truyện Kiều của đại thi hào Nguyễn Du. Nhưng ba trăm lạng bạc năm xưa đổi ra tiền hôm nay là bao nhiêu?",
+      "highlight_words": [
+        "Truyện",
+        "Kiều",
+        "Nguyễn",
+        "Du",
+        "ba",
+        "trăm",
+        "lạng"
+      ],
+      "asset_path": "art/vl-s05-truyen-kieu-300-lang-bac-gia-bao-nhieu/rice_harvest.jpg",
+      "cutout_path": "art/vl-s05-truyen-kieu-300-lang-bac-gia-bao-nhieu/sycee_silver_ingot_cutout.png",
+      "source_credit": "Thỏi bạc nén cổ thời Minh · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "300 LẠNG",
+        "storyTakeaway": "Đoạn trường tân thanh — 3.254 câu lục bát mượn bối cảnh năm Gia Tĩnh (1522–1566)"
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "ÁN OAN GIA ĐÌNH HỌ VƯƠNG",
+      "headline": "Bọn Sai Nha Ra Giá Chạy Án 300 Lạng Bạc",
+      "statCallout": "MỘT ĐÊM KHÁNH KIỆT",
+      "narration": "Khi bọn sai nha vu oan cho Vương ông, chúng đòi đúng ba trăm lạng bạc để chạy án.",
+      "highlight_words": [
+        "sai",
+        "nha",
+        "Vương",
+        "ông",
+        "ba",
+        "trăm",
+        "lạng"
+      ],
+      "keypoints": [
+        "Vương ông bị thằng bán tơ vu oan, tài sản bị cướp sạch",
+        "Mã Giám Sinh sau đó mặc cả mua Kiều 'giá vàng ngoài bốn trăm'"
+      ],
+      "visualProps": {
+        "masthead": "ĐOẠN TRƯỜNG TÂN THANH · NGUYỄN DU",
+        "date": "BỐI CẢNH TRIỀU MINH · GIA TĨNH",
+        "docType": "TRÍCH DẪN NGUYÊN TÁC",
+        "headline": "Cái giá hối lộ để cứu cha và em khỏi ngục tù",
+        "excerptBefore": "Có quan phủ ở gần đây / Tính bài lót đó luồn đây:",
+        "highlightedText": "Có ba trăm lạng việc này mới xuôi.",
+        "excerptAfter": "Thúy Kiều buộc phải chọn bán mình chuộc cha trong cơn bĩ cực."
+      },
+      "startFrame": 375
+    },
+    {
+      "id": "b04",
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PHÉP TÍNH ĐO LƯỜNG CỔ",
+      "headline": "1 Lạng = 37,5 Gam → 300 Lạng = 11,25 Kg Bạc",
+      "statCallout": "11,25 KG BẠC",
+      "narration": "Theo đo lường xưa, một lạng nặng ba mươi bảy phẩy năm gam. Tức ba trăm lạng bằng hơn mười một cân bạc nguyên chất.",
+      "highlight_words": [
+        "ba",
+        "mươi",
+        "bảy",
+        "gam",
+        "mười",
+        "một",
+        "cân",
+        "bạc"
+      ],
+      "asset_path": "art/vl-s05-truyen-kieu-300-lang-bac-gia-bao-nhieu/sycee_silver_ingot.jpg",
+      "source_credit": "Nén bạc cổ Đông Á · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "11.25 KG",
+        "storyTakeaway": "Nếu chỉ nhân giá bạc kim loại hôm nay thì rơi vào một cái bẫy lớn"
+      },
+      "startFrame": 555
+    },
+    {
+      "id": "b05",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "CÁI BẪY QUY ĐỔI KIM LOẠI",
+      "headline": "Giá Bạc Thô Hôm Nay Chỉ Chừng 45–50 Triệu",
+      "statCallout": "SAI LỆCH 20 LẦN",
+      "cow_mood": "detective",
+      "narration": "Nếu nhân theo giá bạc thô hôm nay, số tiền này chỉ chừng bốn mươi lăm đến năm mươi triệu đồng. Nhưng kinh tế học lịch sử phải quy đổi qua sức mua gạo.",
+      "highlight_words": [
+        "bốn",
+        "mươi",
+        "lăm",
+        "triệu",
+        "sức",
+        "mua",
+        "gạo"
+      ],
+      "keypoints": [
+        "Kim loại bạc thời phong kiến khan hiếm hơn ngày nay rất nhiều",
+        "Chuẩn kinh tế lịch sử thời Minh–Thanh đo bằng sức mua lương thực"
+      ],
+      "visualProps": {
+        "title": "Bẫy Quy Đổi: Giá Bạc Thô vs Sức Mua Gạo",
+        "subtitle": "KINH TẾ HỌC LỊCH SỬ (ĐƠN VỊ: TRIỆU VNĐ)",
+        "unit": "tr",
+        "bars": [
+          {
+            "label": "Tính theo giá bạc nguyên liệu",
+            "value": 48,
+            "displayValue": "~45–50 triệu"
+          },
+          {
+            "label": "Tính theo sức mua 54 tấn gạo",
+            "value": 950,
+            "displayValue": "800tr – 1 tỷ",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 735
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "QUY ĐỔI SỨC MUA GẠO",
+      "headline": "300 Lạng Bạc = 54 Tấn Gạo ≈ Gần 1 Tỷ Đồng!",
+      "statCallout": "800TR – 1 TỶ VNĐ",
+      "narration": "Thời Gia Tĩnh nhà Minh, một lạng bạc mua được gần một trăm tám mươi cân gạo. Tức ba trăm lạng mua nổi năm mươi tư tấn gạo, tương đương tám trăm triệu đến một tỷ đồng hôm nay.",
+      "highlight_words": [
+        "một",
+        "trăm",
+        "tám",
+        "mươi",
+        "năm",
+        "mươi",
+        "tư",
+        "tấn",
+        "một",
+        "tỷ"
+      ],
+      "visualProps": {
+        "title": "Quy Đổi Sức Mua 300 Lạng Bạc (Thời Minh)",
+        "subtitle": "1 LẠNG ≈ 180 KG GẠO → 54 TẤN GẠO",
+        "currency": "VND",
+        "retailPrice": 972000000,
+        "slices": [
+          {
+            "label": "Giá trị 100 lạng đầu (18 tấn gạo)",
+            "amount": 324000000,
+            "color": "#172554"
+          },
+          {
+            "label": "Giá trị 100 lạng thứ hai (18 tấn)",
+            "amount": 324000000,
+            "color": "#B45309"
+          },
+          {
+            "label": "100 lạng cuối (18 tấn · Áp lực tổng)",
+            "amount": 324000000,
+            "color": "#881337",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 915
+    },
+    {
+      "id": "b07",
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "SỨC NẶNG ĐỒNG TIỀN",
+      "headline": "Gia Đình Trung Lưu Sụp Đổ Chỉ Sau Một Đêm",
+      "statCallout": "NGOÀI BỐN TRĂM LẠNG",
+      "narration": "Thảo nào gia đình trung lưu nhà họ Vương sụp đổ sau một đêm, Mã Giám Sinh còn ép giá lên ngoài bốn trăm lạng.",
+      "highlight_words": [
+        "trung",
+        "lưu",
+        "sụp",
+        "đổ",
+        "Mã",
+        "Giám",
+        "Sinh",
+        "bốn",
+        "trăm"
+      ],
+      "asset_path": "art/vl-s05-truyen-kieu-300-lang-bac-gia-bao-nhieu/nguyen_du_statue.jpg",
+      "source_credit": "Tượng đài đại thi hào Nguyễn Du · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "1 TỶ",
+        "storyTakeaway": "Trong tay đã sẵn đồng tiền / Dầu lòng đổi trắng thay đen khó gì"
+      },
+      "startFrame": 1125
+    },
+    {
+      "id": "b08",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Bạn Có Bất Ngờ Với Con Số Gần 1 Tỷ Này Không?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "amazed",
+      "narration": "Bạn có bất ngờ với con số gần một tỷ này không? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s05-truyen-kieu-300-lang-bac-gia-bao-nhieu/kim_van_kieu_edition.jpg",
+      "source_credit": "Bò Học Văn · Kinh tế học trong văn chương",
+      "visualProps": {
+        "storyTakeaway": "Bạn muốn Bò Học Văn quy đổi thêm con số kinh tế nào trong văn học?"
+      },
+      "startFrame": 1305
+    }
+  ]
+}

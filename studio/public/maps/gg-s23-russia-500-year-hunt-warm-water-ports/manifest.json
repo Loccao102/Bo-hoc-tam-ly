@@ -1,0 +1,62 @@
+{
+  "b01": {
+    "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b01_relief.jpg",
+    "bounds": [
+      0.0,
+      21.94305,
+      135.0,
+      82.67628
+    ],
+    "zoom": 4
+  },
+  "b03": {
+    "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b03_relief.jpg",
+    "bounds": [
+      0.0,
+      21.94305,
+      112.5,
+      82.67628
+    ],
+    "zoom": 4
+  },
+  "b05": {
+    "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b05_relief.jpg",
+    "bounds": [
+      -45.0,
+      21.94305,
+      90.0,
+      82.67628
+    ],
+    "zoom": 4
+  },
+  "b08": {
+    "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b08_relief.jpg",
+    "bounds": [
+      -22.5,
+      0.0,
+      90.0,
+      74.01954
+    ],
+    "zoom": 4
+  },
+  "b09": {
+    "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b09_relief.jpg",
+    "bounds": [
+      -45.0,
+      0.0,
+      135.0,
+      85.05113
+    ],
+    "zoom": 3
+  },
+  "b10": {
+    "src": "maps/gg-s23-russia-500-year-hunt-warm-water-ports/b10_relief.jpg",
+    "bounds": [
+      -45.0,
+      0.0,
+      135.0,
+      85.05113
+    ],
+    "zoom": 3
+  }
+}

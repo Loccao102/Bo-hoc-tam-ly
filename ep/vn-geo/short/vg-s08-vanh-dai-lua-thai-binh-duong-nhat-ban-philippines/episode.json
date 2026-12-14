@@ -1,0 +1,408 @@
+{
+  "id": "VG-S08",
+  "episodeId": "VG-S08",
+  "channel": "vn-geo",
+  "format": "short",
+  "title": "Vành đai lửa Thái Bình Dương: Vì sao Nhật Bản động đất liên tục còn Việt Nam lại né được?",
+  "subtitle": "BẢN ĐỒ KIẾN TẠO MẢNG · BÒ HỌC ĐỊA LÝ",
+  "fps": 30,
+  "totalFrames": 2040,
+  "audioFile": "audio/vg-s08-vanh-dai-lua-thai-binh-duong-nhat-ban-philippines.wav",
+  "english_terms": [
+    "Ring of Fire",
+    "USGS",
+    "Philippines",
+    "Indonesia",
+    "Manila"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "NGHỊCH LÝ KIẾN TẠO · TÂY THÁI BÌNH DƯƠNG",
+      "headline": "Cùng Ven Thái Bình Dương Nhưng Nhật Bản Rung Chuyển Còn Việt Nam Lại Êm",
+      "statCallout": "VÀNH ĐAI LỬA 40.000 KM",
+      "narration": "Cùng nằm ven Thái Bình Dương, sao Nhật Bản và Philippines rung chuyển liên tục, còn Việt Nam lại gần như né được siêu tâm chấn?",
+      "highlight_words": [
+        "Nhật Bản",
+        "Philippines",
+        "Việt Nam",
+        "siêu tâm chấn"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          115.0,
+          16.0
+        ],
+        "center": [
+          120.0,
+          18.0
+        ],
+        "fromScale": 620,
+        "scale": 760,
+        "highlightIsoCodes": [
+          "704",
+          "392",
+          "608"
+        ],
+        "dangerIsoCodes": [
+          "392",
+          "608"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Nhật Bản",
+            "lon": 138.2,
+            "lat": 36.2,
+            "tag": "NGÃ TƯ 4 MẢNG",
+            "isDanger": true
+          },
+          {
+            "label": "Philippines",
+            "lon": 121.8,
+            "lat": 13.4,
+            "tag": "RÃNH HÚT CHÌM",
+            "isDanger": true
+          },
+          {
+            "label": "Việt Nam",
+            "lon": 107.8,
+            "lat": 16.0,
+            "tag": "NỘI MẢNG ỔN ĐỊNH"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "VÒNG CUNG ĐỊA CHẤN HÀNH TINH",
+      "headline": "Vành Đai Lửa Thái Bình Dương Dài Bốn Mươi Nghìn Cây Số",
+      "statCallout": "PACIFIC RING OF FIRE",
+      "narration": "Đáp án nằm ở Vành đai lửa Thái Bình Dương dài bốn mươi nghìn cây số, ôm trọn lòng chảo đại dương từ Nam Mỹ tới Đông Nam Á.",
+      "highlight_words": [
+        "Vành đai lửa",
+        "bốn mươi nghìn cây số",
+        "Đông Nam Á"
+      ],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "projection": "orthographic",
+        "fromCenter": [
+          140.0,
+          14.0
+        ],
+        "center": [
+          175.0,
+          12.0
+        ],
+        "fromScale": 340,
+        "scale": 390,
+        "highlightIsoCodes": [
+          "704",
+          "392",
+          "608",
+          "360"
+        ],
+        "dangerIsoCodes": [
+          "392",
+          "608"
+        ],
+        "showVietnamIslands": true,
+        "routes": [
+          {
+            "from": [
+              120.0,
+              -8.0
+            ],
+            "via": [
+              142.0,
+              38.0
+            ],
+            "to": [
+              -150.0,
+              60.0
+            ],
+            "label": "Vành đai lửa 40.000 km",
+            "color": "#EF4444",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 450,
+      "durationFrames": 225,
+      "visual_module": "BarChart",
+      "kicker": "THỐNG KÊ ĐỊA CHẤN TOÀN CẦU · USGS",
+      "headline": "Gom 90% Động Đất Và 75% Núi Lửa Đang Hoạt Động Trên Trái Đất",
+      "statCallout": "90% ĐỘNG ĐẤT · 75% NÚI LỬA",
+      "narration": "Theo Cơ quan Địa chất Hoa Kỳ, nơi đây gom tới chín mươi phần trăm động đất và bảy mươi lăm phần trăm núi lửa toàn cầu.",
+      "highlight_words": [
+        "chín mươi phần trăm",
+        "bảy mươi lăm phần trăm",
+        "núi lửa"
+      ],
+      "keypoints": [
+        "Nguồn: Cơ quan Khảo sát Địa chất Hoa Kỳ (USGS)",
+        "Tập trung hơn 450 núi lửa dọc ranh giới các mảng kiến tạo Thái Bình Dương"
+      ],
+      "visualProps": {
+        "title": "Tỷ Trọng Địa Chấn Của Vành Đai Lửa Toàn Cầu",
+        "subtitle": "NGUỒN: CƠ QUAN ĐỊA CHẤT HOA KỲ (USGS)",
+        "unit": "% toàn cầu",
+        "bars": [
+          {
+            "label": "Tổng số trận động đất thế giới",
+            "value": 90,
+            "displayValue": "90%",
+            "isDanger": true,
+            "note": "Bao gồm hầu hết siêu động đất >8,0 độ"
+          },
+          {
+            "label": "Núi lửa đang hoạt động",
+            "value": 75,
+            "displayValue": "75%",
+            "highlight": true,
+            "note": "Hơn 450 miệng núi lửa hoạt động"
+          },
+          {
+            "label": "Phần còn lại của Trái Đất",
+            "value": 10,
+            "displayValue": "10%",
+            "note": "Rải rác nội mảng & Địa Trung Hải"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 675,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "NGÃ TƯ VA CHẠM · NHẬT BẢN",
+      "headline": "Đứng Ngay Điểm Đâm Nhau Của Bốn Mảng Kiến Tạo Khổng Lồ",
+      "statCallout": "4 MẢNG KIẾN TẠO",
+      "narration": "Trên bản đồ kiến tạo, Nhật Bản đứng ngay ngã tư va chạm của bốn mảng vỏ Trái Đất khổng lồ.",
+      "highlight_words": [
+        "Nhật Bản",
+        "ngã tư va chạm",
+        "bốn mảng"
+      ],
+      "asset_path": "art/vg-s08/mount_fuji_japan.jpg",
+      "source_credit": "Wikimedia Commons · Mount Fuji volcanic cone Japan",
+      "visualProps": {
+        "center": [
+          138.73,
+          35.36
+        ],
+        "highlightIsoCodes": [
+          "392"
+        ],
+        "caption": "Núi Phú Sĩ là biểu tượng địa chất của vùng va chạm 4 mảng kiến tạo quanh Nhật Bản."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 885,
+      "durationFrames": 215,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỚI HÚT CHÌM · PHILIPPINES & INDONESIA",
+      "headline": "Nằm Trực Diện Trên Các Rãnh Đại Dương Sâu Hơn Mười Nghìn Mét",
+      "statCallout": "RÃNH PHILIPPINES · SUNDA",
+      "narration": "Philippines và Indonesia cũng nằm trực diện trên các rãnh hút chìm sâu, nơi đá vỏ Trái Đất liên tục húc nhau.",
+      "highlight_words": [
+        "Philippines",
+        "Indonesia",
+        "rãnh hút chìm"
+      ],
+      "asset_path": "art/vg-s08/mayon_volcano.jpg",
+      "source_credit": "Wikimedia Commons · Mayon Volcano active stratovolcano Philippines",
+      "visualProps": {
+        "center": [
+          123.68,
+          13.25
+        ],
+        "highlightIsoCodes": [
+          "608"
+        ],
+        "caption": "Núi lửa Mayon tại Philippines hình thành trực tiếp dọc đới hút chìm Tây Thái Bình Dương."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1100,
+      "durationFrames": 235,
+      "visual_module": "GeoMapV5",
+      "kicker": "LÁ CHẮN BIỂN ĐÔNG · RÃNH MANILA",
+      "headline": "Việt Nam Lùi Sâu Trong Khối Á – Âu, Cách Rãnh Manila Hơn 1.000 Km",
+      "statCallout": "CÁCH RÃNH MANILA >1.000 KM",
+      "narration": "Còn Việt Nam may mắn nằm sâu trong khối ổn định của mảng Á Âu, cách rãnh Manila hơn một nghìn cây số qua Biển Đông.",
+      "highlight_words": [
+        "mảng Á Âu",
+        "rãnh Manila",
+        "một nghìn cây số"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          115.0,
+          16.0
+        ],
+        "center": [
+          113.5,
+          15.8
+        ],
+        "fromScale": 1250,
+        "scale": 1550,
+        "highlightIsoCodes": [
+          "704",
+          "608"
+        ],
+        "dangerIsoCodes": [
+          "608"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Việt Nam (Mảng Á–Âu)",
+            "lon": 107.8,
+            "lat": 16.0,
+            "tag": "KHỐI ĐỊA CHẤT ỔN ĐỊNH"
+          },
+          {
+            "label": "Rãnh Manila",
+            "lon": 119.3,
+            "lat": 15.5,
+            "tag": "RANH GIỚI HÚT CHÌM",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              119.3,
+              15.5
+            ],
+            "via": [
+              114.0,
+              15.8
+            ],
+            "to": [
+              108.5,
+              16.0
+            ],
+            "label": "Cách xa >1.000 km",
+            "dashed": true,
+            "color": "#22C55E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1335,
+      "durationFrames": 215,
+      "visual_module": "NewspaperZoom",
+      "kicker": "VIỆN VẬT LÝ ĐỊA CẦU VIỆT NAM",
+      "headline": "Vẫn Có Đứt Gãy Nội Mảng Tây Bắc Nhưng Hiếm Siêu Tâm Chấn",
+      "statCallout": "ĐỨT GÃY ĐIỆN BIÊN · SÔNG MÃ",
+      "narration": "Dù Tây Bắc vẫn có đứt gãy nội mảng như Điện Biên hay Lai Châu, Việt Nam gần như tránh được siêu động đất hủy diệt.",
+      "highlight_words": [
+        "Tây Bắc",
+        "đứt gãy nội mảng",
+        "tránh được"
+      ],
+      "keypoints": [
+        "Nguồn: USGS & Viện Vật lý Địa cầu Việt Nam",
+        "Đới đứt gãy Điện Biên – Lai Châu là hoạt động nội mảng, cường độ thấp hơn hẳn ranh giới mảng"
+      ],
+      "visualProps": {
+        "masthead": "BÁO CÁO ĐỊA CHẤN HỌC · USGS & VIỆN VẬT LÝ ĐỊA CẦU",
+        "date": "KIẾN TẠO ĐÔNG NAM Á",
+        "docType": "HỒ SƠ ĐỊA CHẤT",
+        "headline": "Vì sao Việt Nam hầu như không có núi lửa hoạt động và siêu động đất?",
+        "excerptBefore": "Nằm sâu trong khối địa khối Đông Dương – Sunda thuộc mảng Á–Âu, ",
+        "highlightedText": "Việt Nam cách rãnh hút chìm Manila hơn 1.000 km qua lòng chảo Biển Đông",
+        "excerptAfter": " nên năng lượng va chạm mảng không đánh trực diện vào đất liền."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1550,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LỢI THẾ KINH TẾ XÂY DỰNG",
+      "headline": "Tiết Kiệm Chi Phí Chống Động Đất Cho Đô Thị Cao Tầng",
+      "statCallout": "HẠ TẦNG ĐÔ THỊ VIỆT NAM",
+      "narration": "Nhờ nền địa chất vững chắc, chi phí xây dựng nhà cao tầng tại Việt Nam tiết kiệm hơn rất nhiều so với Nhật Bản.",
+      "highlight_words": [
+        "nhà cao tầng",
+        "tiết kiệm hơn",
+        "Nhật Bản"
+      ],
+      "asset_path": "art/vg-s08/hanoi_skyline.jpg",
+      "source_credit": "Wikimedia Commons · Ho Chi Minh City modern skyline Vietnam",
+      "visualProps": {
+        "center": [
+          106.7,
+          10.78
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Các tòa tháp hiện đại tại Việt Nam hưởng lợi từ nền kiến tạo nội mảng tương đối ổn định."
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1775,
+      "durationFrames": 265,
+      "visual_module": "GeoMapV5",
+      "kicker": "BÒ HỌC ĐỊA LÝ · KẾT LUẬN",
+      "headline": "Địa Lý Kiến Tạo Đã Che Chở Cho Dải Đất Hình Chữ S",
+      "statCallout": "BIỂN ĐÔNG · HOÀNG SA · TRƯỜNG SA",
+      "narration": "Lợi thế địa chất này giúp gì cho các siêu đô thị Việt Nam tương lai? Hãy thả tim, đăng ký kênh và bình luận nhé.",
+      "highlight_words": [
+        "siêu đô thị",
+        "thả tim",
+        "đăng ký kênh",
+        "bình luận"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          113.5,
+          15.8
+        ],
+        "center": [
+          109.5,
+          15.8
+        ],
+        "fromScale": 1550,
+        "scale": 1950,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Việt Nam",
+            "lon": 107.8,
+            "lat": 16.0,
+            "tag": "NÉ TÂM CHẤN"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "b01": {
+    "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b01_relief.jpg",
+    "bounds": [
+      67.5,
+      -74.01954,
+      180.0,
+      21.94305
+    ],
+    "zoom": 4
+  },
+  "b03": {
+    "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b03_relief.jpg",
+    "bounds": [
+      67.5,
+      -74.01954,
+      180.0,
+      21.94305
+    ],
+    "zoom": 4
+  },
+  "b04": {
+    "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b04_relief.jpg",
+    "bounds": [
+      67.5,
+      -74.01954,
+      180.0,
+      21.94305
+    ],
+    "zoom": 4
+  },
+  "b07": {
+    "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b07_relief.jpg",
+    "bounds": [
+      67.5,
+      -74.01954,
+      180.0,
+      21.94305
+    ],
+    "zoom": 4
+  },
+  "b09": {
+    "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b09_relief.jpg",
+    "bounds": [
+      67.5,
+      -74.01954,
+      180.0,
+      21.94305
+    ],
+    "zoom": 4
+  },
+  "b10": {
+    "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b10_relief.jpg",
+    "bounds": [
+      45.0,
+      -40.9799,
+      157.5,
+      55.77657
+    ],
+    "zoom": 4
+  }
+}

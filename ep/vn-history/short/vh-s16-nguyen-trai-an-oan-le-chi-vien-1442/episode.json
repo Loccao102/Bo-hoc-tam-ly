@@ -1,0 +1,300 @@
+{
+  "id": "VH-S16",
+  "episodeId": "VH-S16",
+  "channel": "vn-history",
+  "format": "short",
+  "title": "Nguyễn Trãi & Án oan Lệ Chi Viên (1442): Đem đại nghĩa để thắng hung tàn & 22 năm chờ minh oan",
+  "subtitle": "NHÂN VẬT SỬ VIỆT · ĐẠI VIỆT SỬ KÝ TOÀN THƯ (1442–1464)",
+  "fps": 30,
+  "totalFrames": 1425,
+  "audioFile": "audio/vh-s16-nguyen-trai-an-oan-le-chi-vien-1442.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
+      "headline": "Đem đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Đem đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo. Trong ba giây, bạn có biết tác giả hai câu bất hủ này chịu án oan thảm khốc nào không?",
+      "highlight_words": [
+        "đại",
+        "nghĩa",
+        "chí",
+        "nhân",
+        "án",
+        "oan",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vh-s16/binh_ngo_dai_cao.jpg",
+      "source_credit": "Văn bản mộc bản Bình Ngô Đại Cáo (1428)",
+      "visualProps": {
+        "quote": "Đem đại nghĩa để thắng hung tàn — Lấy chí nhân để thay cường bạo.",
+        "quoteLines": [
+          "Đem đại nghĩa để thắng hung tàn,",
+          "Lấy chí nhân để thay cường bạo."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
+        "center": [
+          106.38,
+          21.15
+        ]
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BI KỊCH KHAI QUỐC CÔNG THẦN · 1442",
+      "headline": "Nguyễn Trãi (Ức Trai) & Án Oan Lệ Chi Viên",
+      "statCallout": "NGUYỄN TRÃI · NĂM 1442",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "solemn",
+      "narration": "Đó là Nguyễn Trãi và án oan Lệ Chi Viên năm một nghìn bốn trăm bốn mươi hai! Ông từng giúp Lê Lợi đánh tan giặc Minh và viết Bình Ngô Đại Cáo.",
+      "highlight_words": [
+        "Nguyễn",
+        "Trãi",
+        "Lệ",
+        "Chi",
+        "Viên",
+        "Bình",
+        "Ngô",
+        "Đại",
+        "Cáo"
+      ],
+      "asset_path": "art/vh-s16/nguyen_trai_hd.jpg",
+      "source_credit": "Chân dung cổ Anh hùng dân tộc Nguyễn Trãi",
+      "visualProps": {
+        "center": [
+          106.38,
+          21.15
+        ],
+        "depthText": "ỨC TRAI",
+        "storyTakeaway": "Linh hồn kháng chiến Lam Sơn → Lui về Côn Sơn sống thanh bạch tránh phe phái"
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "THÁNG 8 ÂM LỊCH 1442 · CHUYẾN TUẦN DU MIỀN ĐÔNG",
+      "headline": "Đông Kinh → Côn Sơn → Lệ Chi Viên (Bắc Ninh)",
+      "statCallout": "VUA LÊ THÁI TÔNG ĐỘT NGỘT BĂNG HÀ",
+      "narration": "Vì chán ghét phe phái triều đình, ông từng lui về Côn Sơn ở ẩn. Thế nhưng tháng tám năm ấy, vua Lê Thái Tông đột ngột băng hà tại Lệ Chi Viên ở Bắc Ninh.",
+      "highlight_words": [
+        "Côn",
+        "Sơn",
+        "Lê",
+        "Thái",
+        "Tông",
+        "Lệ",
+        "Chi",
+        "Viên",
+        "Bắc",
+        "Ninh"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          105.9,
+          21.0
+        ],
+        "center": [
+          106.15,
+          21.08
+        ],
+        "fromScale": 5200,
+        "scale": 7800,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Đông Kinh (Thăng Long)",
+            "lon": 105.84,
+            "lat": 21.03,
+            "tag": "TRIỀU ĐÌNH LÊ SƠ"
+          },
+          {
+            "label": "Lệ Chi Viên (Gia Bình)",
+            "lon": 106.21,
+            "lat": 21.07,
+            "tag": "BIẾN CỐ 7/9/1442",
+            "isDanger": true
+          },
+          {
+            "label": "Côn Sơn (Chí Linh)",
+            "lon": 106.38,
+            "lat": 21.15,
+            "tag": "NƠI Ở ẨN"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.84,
+              21.03
+            ],
+            "via": [
+              106.38,
+              21.15
+            ],
+            "to": [
+              106.21,
+              21.07
+            ],
+            "label": "Tuyến tuần du miền Đông 1442",
+            "color": "#DC2626"
+          }
+        ]
+      },
+      "startFrame": 390
+    },
+    {
+      "id": "b04",
+      "durationFrames": 225,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHÍNH SỬ VS TRUYỀN THUYẾT DÂN GIAN",
+      "headline": "Không Phải Rắn Báo Oán — Mà Là Bi Kịch Phe Phái",
+      "statCallout": "ÁN CHU DI TAM TỘC (19/9/1442)",
+      "cow_mood": "detective",
+      "narration": "Phe quyền thần lập tức quy tội cho Nguyễn Trãi và bà Nguyễn Thị Lộ mưu sát vua. Cả ba họ phải chịu bản án chu di tam tộc đầy bi thảm.",
+      "highlight_words": [
+        "quyền",
+        "thần",
+        "Nguyễn",
+        "Thị",
+        "Lộ",
+        "chu",
+        "di",
+        "tam",
+        "tộc"
+      ],
+      "visualProps": {
+        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN XI",
+        "date": "19/9/1442 (16/8 ÂM LỊCH NHÂM TUẤT)",
+        "docType": "CHÍNH SỬ TRIỀU LÊ",
+        "headline": "Bản án chu di tam tộc sau cái chết đột ngột của vua Lê Thái Tông",
+        "excerptBefore": "Các sử gia hiện đại chỉ rõ giai thoại rắn báo oán là dã sử dân gian; bản chất vụ án bắt nguồn từ xung đột quyền lực cung đình,",
+        "highlightedText": "quy tội Nguyễn Trãi và Lễ nghi Học sĩ Nguyễn Thị Lộ mưu sát vua.",
+        "excerptAfter": "Tháng 7 năm Giáp Thân (1464), vua Lê Thánh Tông chính thức ban chiếu giải oan."
+      },
+      "startFrame": 600
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHIẾU MINH OAN NĂM 1464 · LÊ THÁNH TÔNG",
+      "headline": "Ức Trai Tâm Thượng Quang Khuê Tảo",
+      "statCallout": "22 NĂM CHỜ ĐỢI CÔNG LÝ",
+      "narration": "Phải hai mươi hai năm sau, vua Lê Thánh Tông mới xuống chiếu minh oan, ca ngợi tấm lòng Ức Trai sáng tựa sao Khuê.",
+      "highlight_words": [
+        "hai",
+        "mươi",
+        "hai",
+        "Lê",
+        "Thánh",
+        "Tông",
+        "minh",
+        "oan",
+        "sao",
+        "Khuê"
+      ],
+      "visualProps": {
+        "masthead": "CHIẾU MINH OAN CỦA VUA LÊ THÁNH TÔNG · 1464",
+        "date": "THÁNG 7 NĂM GIÁP THÂN (1464)",
+        "docType": "MINH OAN CHÍNH THỨC",
+        "headline": "Truy tặng Tán Trù bá, tìm con cháu còn sót lại ban quan chức",
+        "excerptBefore": "Sau 22 năm chịu tiếng oan ngàn đời, đến đời vua Lê Thánh Tông, công thần khai quốc Nguyễn Trãi được phục hồi danh dự và ngợi ca:",
+        "highlightedText": "Ức Trai tâm thượng quang Khuê tảo (Tấm lòng Ức Trai sáng tựa sao Khuê).",
+        "excerptAfter": "Năm 1980, UNESCO vinh danh Nguyễn Trãi là Danh nhân văn hóa thế giới."
+      },
+      "startFrame": 825
+    },
+    {
+      "id": "b06",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "DÒNG THỜI GIAN LỊCH SỬ",
+      "headline": "Từ Đỉnh Cao Bình Ngô Đến 22 Năm Chờ Minh Oan",
+      "statCallout": "1428 → 1442 → 1464",
+      "narration": "Tư tưởng nhân nghĩa và tấm lòng vì dân của Nguyễn Trãi vẫn tỏa sáng vượt lên mọi bi kịch chốn cung đình.",
+      "highlight_words": [
+        "nhân",
+        "nghĩa",
+        "Nguyễn",
+        "Trãi",
+        "tỏa",
+        "sáng",
+        "cung",
+        "đình"
+      ],
+      "visualProps": {
+        "title": "HÀNH TRÌNH ĐỜI NGUYỄN TRÃI & ÁN LỆ CHI VIÊN",
+        "subtitle": "SỬ LIỆU CHÍNH SỬ TOÀN THƯ (MỐC NĂM)",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Bình Ngô Đại Cáo (1428)",
+            "value": 1428,
+            "displayValue": "1428 · Đỉnh cao"
+          },
+          {
+            "label": "Biến cố Lệ Chi Viên (1442)",
+            "value": 1442,
+            "displayValue": "1442 · Án oan",
+            "isDanger": true
+          },
+          {
+            "label": "Lê Thánh Tông minh oan (1464)",
+            "value": 1464,
+            "displayValue": "1464 · +22 năm",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1035
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
+      "headline": "Bài Học Lớn Nhất Từ Lệ Chi Viên Là Gì?",
+      "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
+      "cow_mood": "explaining",
+      "narration": "Bạn có đoán đúng ngay ba giây đầu không? Hãy thả tim, bấm đăng ký kênh và bình luận bài học lớn nhất từ Lệ Chi Viên theo góc nhìn của bạn nhé.",
+      "highlight_words": [
+        "ba",
+        "giây",
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "Lệ",
+        "Chi",
+        "Viên"
+      ],
+      "asset_path": "art/vh-s16/le_thai_tong_lam_kinh.jpg",
+      "source_credit": "Di tích Lam Kinh · Di sản triều Lê sơ",
+      "visualProps": {
+        "center": [
+          106.38,
+          21.15
+        ],
+        "storyTakeaway": "Bài học lớn nhất từ bi kịch Lệ Chi Viên (1442) theo bạn là gì?"
+      },
+      "startFrame": 1215
+    }
+  ]
+}

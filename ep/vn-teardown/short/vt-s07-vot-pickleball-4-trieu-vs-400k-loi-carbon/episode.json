@@ -1,0 +1,293 @@
+{
+  "id": "VT-S07",
+  "episodeId": "VT-S07",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Vợt Pickleball 4 triệu vs 400K: Mổ xẻ lõi tổ ong sợi carbon — khác công nghệ hay khác logo?",
+  "subtitle": "BÒ BÓC GIÁ · THIẾT BỊ THỂ THAO OEM",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s07-vot-pickleball-4-trieu-vs-400k-loi-carbon.wav",
+  "english_terms": [
+    "Pickleball",
+    "carbon",
+    "Toray",
+    "thermoformed",
+    "OEM",
+    "USAPA",
+    "FOB",
+    "fiberglass",
+    "composite",
+    "R&D"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CƠN SỐT PICKLEBALL",
+      "headline": "Vợt 4 Triệu Có Đắt Gấp 10 Vợt 400K?",
+      "statCallout": "4.000.000Đ VS 550.000Đ FOB",
+      "narration": "Cây vợt Pickleball sợi carbon giá bốn triệu đồng có thật sự đắt gấp mười lần cây vợt bốn trăm nghìn? Trong khi giá xuất xưởng chỉ tầm năm trăm năm mươi nghìn.",
+      "highlight_words": [
+        "Pickleball",
+        "carbon",
+        "bốn",
+        "triệu",
+        "năm",
+        "trăm"
+      ],
+      "asset_path": "art/vt-s07-vot-pickleball-4-trieu-vs-400k-loi-carbon/pickleball_paddle.jpg",
+      "source_credit": "Wikimedia Commons · Pickleball Paddle",
+      "visualProps": {
+        "depthText": "FOB ~550K",
+        "caption": "Bán lẻ 4.000.000đ · Giá xuất xưởng < 14%"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CÔNG XƯỞNG COMPOSITE OEM",
+      "headline": "Hơn 80% Vợt Ra Lò Từ Cụm Xưởng OEM",
+      "statCallout": "80% THỊ PHẦN GIA CÔNG",
+      "narration": "Cùng Bò Bóc Giá mổ xẻ vật liệu theo báo giá từ các xưởng OEM composite. Cây vợt bốn trăm nghìn dùng mặt sợi thủy tinh ép nguội lên lõi tổ ong nhựa.",
+      "highlight_words": [
+        "OEM",
+        "sợi",
+        "thủy",
+        "tinh",
+        "tổ",
+        "ong"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s07-vot-pickleball-4-trieu-vs-400k-loi-carbon/honeycomb_core.jpg",
+      "source_credit": "Wikimedia Commons · Honeycomb Structure",
+      "visualProps": {
+        "caption": "Vợt phổ thông ép nguội lõi PP có giá FOB chỉ ~150.000đ"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "CẤU TẠO VỢT 4 TRIỆU",
+      "headline": "4 Nâng Cấp Thật Của Vợt Carbon Cao Cấp",
+      "statCallout": "FOB NÂNG CẤP: ~550.000Đ",
+      "narration": "Vợt bốn triệu có nâng cấp công nghệ thật sự. Mặt sợi carbon thô Toray tạo xoáy, lõi tổ ong mười sáu mi li mét bơm bọt viền và ép nhiệt nguyên khối thermoformed.",
+      "highlight_words": [
+        "carbon",
+        "Toray",
+        "thermoformed",
+        "tổ",
+        "ong"
+      ],
+      "visualProps": {
+        "productName": "BÓC 4 LỚP VỢT PICKLEBALL 4TR",
+        "layers": [
+          {
+            "name": "Mặt Carbon thô Toray T700",
+            "spec": "Tạo độ nhám xoáy bóng",
+            "costLabel": "160.000đ",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Lõi tổ ong PP dày 16mm",
+            "spec": "Kiểm soát độ nảy ổn định",
+            "costLabel": "120.000đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Bơm bọt viền + Ép nhiệt khối",
+            "spec": "Công nghệ Thermoformed",
+            "costLabel": "150.000đ",
+            "color": "#059669"
+          },
+          {
+            "name": "Cán bọc + Bao bì + Công lắp",
+            "spec": "Hoàn thiện xuất xưởng",
+            "costLabel": "120.000đ",
+            "color": "#64748B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "CHÊNH LỆCH GIÁ XƯỞNG",
+      "headline": "Nâng Cấp Công Nghệ Chỉ Thêm ~400K Tại Xưởng",
+      "statCallout": "150K VS 550K FOB",
+      "narration": "Toàn bộ nâng cấp vật liệu đó chỉ đẩy giá xuất xưởng từ một trăm năm mươi nghìn lên tầm năm trăm năm mươi nghìn. Tức chưa đầy mười bốn phần trăm giá bán lẻ.",
+      "highlight_words": [
+        "năm",
+        "trăm",
+        "năm",
+        "mươi",
+        "mười",
+        "bốn"
+      ],
+      "asset_path": "art/vt-s07-vot-pickleball-4-trieu-vs-400k-loi-carbon/carbon_fabric.jpg",
+      "source_credit": "Wikimedia Commons · Carbon Fiber Fabric",
+      "visualProps": {
+        "title": "GIÁ XƯỞNG FOB: PHỔ THÔNG VS CAO CẤP",
+        "subtitle": "BÁO GIÁ OEM QUẢNG ĐÔNG / PHÚC KIẾN",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Vợt 400K (FOB xưởng)",
+            "value": 150,
+            "displayValue": "150K"
+          },
+          {
+            "label": "Vợt 4TR (FOB T700)",
+            "value": 550,
+            "displayValue": "550K",
+            "highlight": true
+          },
+          {
+            "label": "Giá bán lẻ Vợt 4TR",
+            "value": 4000,
+            "displayValue": "4.000K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CÚ LẬT 3,45 TRIỆU CÒN LẠI",
+      "headline": "Đắt Nhất Nằm Ở Chuẩn Giải & Đại Lý",
+      "statCallout": "+3.450.000Đ PHÂN PHỐI",
+      "narration": "Hơn ba triệu bốn trăm năm mươi nghìn còn lại đi đâu? Phần lớn nằm ở phí chứng nhận giải đấu USAPA, vận chuyển, thuế và chiết khấu đại lý gần nửa giá bán.",
+      "highlight_words": [
+        "USAPA",
+        "thuế",
+        "đại",
+        "lý",
+        "ba",
+        "triệu"
+      ],
+      "cow_mood": "shocked",
+      "asset_path": "art/vt-s07-vot-pickleball-4-trieu-vs-400k-loi-carbon/pickleball_court.jpg",
+      "source_credit": "Wikimedia Commons · Court Sports",
+      "visualProps": {
+        "depthText": "LOGO & ĐẠI LÝ",
+        "caption": "Chiết khấu nhà phân phối & đại lý chiếm 40–45% giá niêm yết"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "TIÊU CHUẨN GIẢI ĐẤU",
+      "headline": "Phí Kiểm Định USAPA & Tài Trợ Vận Động Viên",
+      "statCallout": "USAPA CERTIFIED + R&D",
+      "narration": "Để gắn tem chuẩn thi đấu quốc tế, hãng phải đóng phí kiểm định khuôn mẫu rất đắt. Cộng thêm chi phí tài trợ vận động viên chuyên nghiệp để đẩy thương hiệu.",
+      "highlight_words": [
+        "kiểm",
+        "định",
+        "tài",
+        "trợ",
+        "vận",
+        "động",
+        "viên"
+      ],
+      "asset_path": "art/vt-s07-vot-pickleball-4-trieu-vs-400k-loi-carbon/carbon_fabric.jpg",
+      "source_credit": "Wikimedia Commons · Composite Material",
+      "visualProps": {
+        "masthead": "EQUIPMENT AUDIT · USAPA / OEM BENCHMARK",
+        "date": "COMPOSITE SUPPLY CHAIN",
+        "docType": "CERTIFICATION & CHANNEL",
+        "headline": "Vì sao vợt Carbon T700 đội giá gấp 7 lần từ xưởng ra sân?",
+        "excerptBefore": "Dù vật liệu Toray T700 và ép nhiệt nguyên khối chỉ nâng giá FOB thêm ~400K, chuỗi bán lẻ cộng thêm ",
+        "highlightedText": "42,5% chiết khấu đại lý + phí USAPA + tài trợ giải đấu",
+        "excerptAfter": " đẩy giá bán lẻ chạm mốc 4.000.000đ."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "CHIA BÁNH VỢT 4 TRIỆU",
+      "headline": "14% Vật Liệu · 86% Chuỗi Thương Mại",
+      "statCallout": "FOB: 550K · ĐẠI LÝ: 1,7TR",
+      "narration": "Vợt bốn triệu khác công nghệ thật so với vợt bốn trăm nghìn. Nhưng phần tiền lớn nhất bạn trả vẫn là cho hệ thống phân phối và logo trên mặt vợt.",
+      "highlight_words": [
+        "công",
+        "nghệ",
+        "phân",
+        "phối",
+        "logo"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH VỢT PICKLEBALL 4.000.000Đ",
+        "subtitle": "THERMOFORMED TORAY T700",
+        "currency": "VND",
+        "retailPrice": 4000000,
+        "slices": [
+          {
+            "label": "FOB Vật liệu T700 & Xưởng (13,8%)",
+            "amount": 550000,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Ship, Thuế & Chuẩn USAPA (8,7%)",
+            "amount": 350000,
+            "color": "#64748B"
+          },
+          {
+            "label": "Chiết khấu đại lý bán lẻ (42,5%)",
+            "amount": 1700000,
+            "color": "#D97706"
+          },
+          {
+            "label": "Tài trợ VĐV & R&D khuôn (18,8%)",
+            "amount": 750000,
+            "color": "#E11D48"
+          },
+          {
+            "label": "Lãi ròng thương hiệu (16,2%)",
+            "amount": 650000,
+            "color": "#059669",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Bạn Đang Chơi Vợt Tầm Giá Nào?",
+      "statCallout": "CÓ KHÁC CÔNG NGHỆ · ĐẮT Ở LOGO",
+      "narration": "Anh em ra sân đang cầm cây vợt tầm giá nào? Hãy thả tim, bấm đăng ký kênh và bình luận trải nghiệm của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "explaining",
+      "asset_path": "art/vt-s07-vot-pickleball-4-trieu-vs-400k-loi-carbon/pickleball_paddle.jpg",
+      "source_credit": "Bò Bóc Giá · Sports Gear Teardown",
+      "visualProps": {
+        "caption": "Khác biệt vật liệu thật: +400K · Chênh lệch bán lẻ: +3.600K"
+      }
+    }
+  ]
+}

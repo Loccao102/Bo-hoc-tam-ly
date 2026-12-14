@@ -21,6 +21,14 @@
   - **ĐỌC LẠI VĂN HỌC BẰNG ĐÔI MẮT NGƯỜI TRƯỞNG THÀNH (20–30 tuổi):** Giải mã tác phẩm kinh điển Việt Nam và thế giới như những **hồ sơ xã hội, hồ sơ kinh tế, hồ sơ truyền thông và hồ sơ thân phận con người**.
   - **Tại sao Gen Z xem và chia sẻ mạnh?** Thế hệ 18–28 tuổi từng bị "ám ảnh học thuộc dẫn chứng" thời cấp 3. Khi họ nhận ra *Chí Phèo* là một hồ sơ bị hệ thống nghiền nát, *Xuân Tóc Đỏ* là KOL thao túng truyền thông năm 1936, hay *300 lạng bạc* của Thúy Kiều tương đương gần 1 tỷ đồng sức mua gạo hôm nay, họ có cảm giác **"vỡ òa — hóa ra hồi đi học mình chưa hiểu hết tầm vóc của các cụ!"** → Tỷ lệ bình luận tranh luận và lưu lại (Save/Share) cực cao.
 
+#### Công Thức Mở Đầu Bắt Buộc (Dùng Chung Với Bò Học Lịch Sử): Literary Quote-Quiz 3–5 Giây (Active Recall)
+Đồng bộ 100% cơ chế mở màn với **`vn-history` (`HistoricalQuoteIntro`)** để tạo chữ ký nhận diện chéo giữa hai kênh Sử – Văn:
+- **Beat 1 (`0:00–0:05` — Quote-Quiz ẩn tác phẩm/nhân vật):** Đọc nguyên văn **1 câu văn, câu thơ hoặc lời thoại kinh điển** trong tác phẩm, **KHÔNG nêu tên tác phẩm hay nhân vật**, hỏi ngay: *"Trong ba giây, đố bạn câu này nằm trong tác phẩm nào / là của nhân vật nào?"* kèm `[pause 0.8s]` + `sfx_cue: "gong_reveal"` hoặc `"page_turn_boom"`.
+- **Màn hình Beat 1:** Hiện trích dẫn nổi từng dòng trên trang sách cổ, ẩn tên tác giả/tác phẩm thành `— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?` (tuyệt đối không đặt cameo mascot che chữ ở Beat 1).
+- **Beat 2 (`0:05` — Lật mở):** Công bố tác phẩm/tác giả ngay giây thứ 5 rồi mới dẫn vào góc nhìn hồ sơ tuổi 22+.
+  - *Ví dụ (`VL-S01` — Chí Phèo):* *"Ai cho tao lương thiện? Trong ba giây, bạn có nhớ câu hỏi xé lòng này của nhân vật nào không? [pause 0.8s]"* → lật mở **Chí Phèo (Nam Cao, 1941)**.
+  - *Ví dụ (`VL-S02` — Vợ Nhặt):* *"Ăn thật! Cắm đầu ăn một chặp bốn bát bánh đúc liền chẳng chuyện trò gì. Trong ba giây, đố bạn bốn bát bánh đúc này nằm trong tác phẩm nào? [pause 0.8s]"* → lật mở **Vợ Nhặt (Kim Lân, 1945)**.
+
 ### 1.2. Mixed-Media Literary Editorial Visual Identity (`ENGINE_F_LITERARY_EDITORIAL`)
 Khác biệt hoàn toàn với `vn-history` (giấy dó tối màu / chiến trường) và `bhtl` (zine tâm lý xanh ngọc):
 - **Surface / Texture:** Nền trang sách giấy kem ngả vàng cổ điển (`#F5EFE2` / `#EFE7D6`) có hạt giấy mịn (paper grain), vết gập gáy sách nhẹ, mờ số trang và đường kẻ lề.

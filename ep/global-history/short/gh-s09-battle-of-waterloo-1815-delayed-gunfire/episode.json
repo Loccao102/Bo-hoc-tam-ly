@@ -1,0 +1,228 @@
+{
+  "id": "GH-S09",
+  "episodeId": "GH-S09",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Battle of Waterloo (1815): The 4-Hour Delay That Ended Napoleon",
+  "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
+  "fps": 30,
+  "totalFrames": 1860,
+  "audioFile": "audio/gh-s09-battle-of-waterloo-1815-delayed-gunfire.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "JUNE 18, 1815 · SOUTH OF BRUSSELS",
+      "headline": "A 4-Hour Morning Delay Cost Napoleon Europe",
+      "statCallout": "11:30 AM FIRST CANNON SHOT",
+      "narration": "Napoleon waited four hours to fire his first cannon at Waterloo — and that single morning delay cost him Europe forever.",
+      "highlight_words": ["four", "hours", "Waterloo", "delay"],
+      "asset_path": "art/gh-s09-battle-of-waterloo-1815-delayed-gunfire/waterloo_battle.png",
+      "cutout_path": "art/gh-s09-battle-of-waterloo-1815-delayed-gunfire/wellington_portrait_cutout.png",
+      "source_credit": "Battle of Waterloo Painting & Duke of Wellington Portrait (PD)",
+      "visualProps": {
+        "depthText": "1815",
+        "caption": "Every hour lost waiting for mud to dry brought Prussia closer."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "OVERNIGHT STORM · JUNE 17–18",
+      "headline": "Why Napoleon Refused to Attack at Dawn",
+      "statCallout": "SOFT MUD KILLED CANNONBALL RICOCHET",
+      "narration": "After a biblical downpour soaked Belgium on June 17, 1815, Napoleon paused his dawn assault until eleven-thirty AM so the mud could dry enough for cannonballs to bounce.",
+      "highlight_words": ["downpour", "eleven-thirty", "bounce"],
+      "visualProps": {
+        "masthead": "GRAND BATTERY ARTILLERY BRIEFING",
+        "date": "JUNE 18, 1815 · 08:00 AM",
+        "docType": "ARTILLERY PHYSICS",
+        "headline": "Wet Clay Turns Solid Shot Into Dead Mud",
+        "excerptBefore": "Twelve-pounder round shot needed dry ground to skip like stones through infantry ranks. ",
+        "highlightedText": "Artillery commander Drouot warned mud would bury every ball on impact — so Napoleon waited.",
+        "excerptAfter": " That delay was the greatest gift Wellington ever received."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 465,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "WELLINGTON'S WESTERN ANCHOR",
+      "headline": "Hougoumont Farmhouse Swallowed an Entire Corps",
+      "statCallout": "68,000 ALLIES BEHIND THE RIDGE",
+      "narration": "Every minute he waited was a gift to the Duke of Wellington. Wellington hid his sixty-eight thousand men behind the reverse slope of Mont Saint-Jean and turned the stone farmhouse of Hougoumont into a meat grinder that swallowed an entire French corps.",
+      "highlight_words": ["Wellington", "reverse", "Hougoumont"],
+      "asset_path": "art/gh-s09-battle-of-waterloo-1815-delayed-gunfire/hougoumont_farm.jpg",
+      "source_credit": "Chateau d'Hougoumont · Waterloo Battlefield (CC)",
+      "visualProps": {
+        "depthText": "HOUGOUMONT",
+        "caption": "British Guards slammed the North Gate shut and held all day."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 705,
+      "durationFrames": 210,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "TWO CONVERGING ARMIES · BELGIUM",
+      "headline": "While France Charged, 50,000 Prussians Marched",
+      "statCallout": "BLÜCHER MARCHED FROM WAVRE",
+      "narration": "Away to the east, sixty-two-year-old Marshal Blucher drove fifty thousand Prussians through mud toward Napoleon's exposed right flank.",
+      "highlight_words": ["Blucher", "Prussians", "flank"],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [4.35, 50.55],
+        "center": [4.46, 50.69],
+        "fromScale": 4200,
+        "scale": 8800,
+        "highlightIsoCodes": ["056"],
+        "pins": [
+          { "lon": 4.412, "lat": 50.680, "label": "MONT SAINT-JEAN", "tag": "WELLINGTON 68K", "isDanger": false },
+          { "lon": 4.611, "lat": 50.717, "label": "WAVRE", "tag": "PRUSSIAN BASE", "isDanger": false },
+          { "lon": 4.432, "lat": 50.661, "label": "PLANCENOIT", "tag": "FLANK HIT", "isDanger": true }
+        ],
+        "routes": [
+          { "from": [4.41, 50.64], "to": [4.41, 50.68], "label": "NAPOLEON (72K)", "color": "#EF4444", "movingIcon": "army" },
+          { "from": [4.61, 50.71], "to": [4.43, 50.66], "label": "BLUCHER (50K+)", "color": "#D4AF37", "dashed": true, "movingIcon": "army" }
+        ],
+        "phases": [
+          { "timeTag": "11:30", "label": "Mud Delay", "active": false },
+          { "timeTag": "16:30", "label": "Blucher Arrives", "active": true },
+          { "timeTag": "20:00", "label": "Guard Breaks", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 915,
+      "durationFrames": 240,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "TWO-FRONT VISE · 4:30 TO 8:00 PM",
+      "headline": "Cavalry Broke on Squares — Then Prussia Hit the Flank",
+      "statCallout": "IMPERIAL GUARD REPULSED AT DUSK",
+      "narration": "French cavalry charged uphill into unbroken British squares without infantry support, while Blucher hit Plancenoit. By twilight, caught in a two-front vise, Napoleon's undefeated Imperial Guard broke for the first time in history.",
+      "highlight_words": ["squares", "two-front", "Imperial", "Guard"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "generic",
+          "sectorTitle": "WATERLOO · WELLINGTON RIDGE & PRUSSIAN VISE",
+          "forceTicker": {
+            "allyName": "ANGLO-PRUSSIANS",
+            "allyStart": 68000,
+            "allyEnd": 118000,
+            "enemyName": "ARMEE DU NORD",
+            "enemyStart": 72000,
+            "enemyEnd": 35000
+          },
+          "blocks": [
+            {
+              "label": "WELLINGTON SQUARES",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "REVERSE SLOPE",
+              "width": 250,
+              "keyframes": [
+                { "t": 0.0, "x": 470, "y": 330, "rot": 0 },
+                { "t": 1.0, "x": 470, "y": 340, "rot": 0 }
+              ]
+            },
+            {
+              "label": "NAPOLEON & IMPERIAL GUARD",
+              "faction": "enemy",
+              "unitType": "cavalry",
+              "strength": "TWO-FRONT VISE",
+              "width": 220,
+              "keyframes": [
+                { "t": 0.0, "x": 470, "y": 540, "rot": 0 },
+                { "t": 0.6, "x": 470, "y": 430, "rot": 0 },
+                { "t": 1.0, "x": 470, "y": 620, "rot": 0 }
+              ]
+            },
+            {
+              "label": "BLUCHER PRUSSIANS",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "50,000+ FLANK",
+              "width": 160,
+              "keyframes": [
+                { "t": 0.0, "x": 810, "y": 570, "rot": -20 },
+                { "t": 1.0, "x": 650, "y": 570, "rot": -90 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [800, 570], "to": [630, 570], "label": "PLANCENOIT FLANK", "color": "#F59E0B", "delayFrames": 14 }
+          ],
+          "clashes": [
+            { "x": 470, "y": 385, "label": "SQUARES HOLD", "delayFrames": 24 },
+            { "x": 585, "y": 570, "label": "VISE CLOSED", "delayFrames": 36 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "11:30", "label": "Mud Delay", "active": false },
+          { "timeTag": "16:30", "label": "Blucher Arrives", "active": false },
+          { "timeTag": "20:00", "label": "Guard Breaks", "active": true }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1155,
+      "durationFrames": 225,
+      "visual_module": "BarChart",
+      "kicker": "THE POWER OF TIMING",
+      "headline": "By 7 PM, France Was Outnumbered 118,000 to 72,000",
+      "statCallout": "TIMING BEAT NAPOLEON'S GENIUS",
+      "narration": "Rain, mud, and Prussian timing ended the Napoleonic era.",
+      "highlight_words": ["Rain", "mud", "Prussian", "timing"],
+      "visualProps": {
+        "title": "WATERLOO TROOP BALANCE AFTER 4-HOUR DELAY",
+        "subtitle": "JUNE 18, 1815 · 11:30 AM VS 19:00 PM",
+        "unit": "SOLDIERS",
+        "bars": [
+          { "label": "Wellington + Blucher Combined (19:00)", "value": 118000, "displayValue": "~118,000", "highlight": true },
+          { "label": "Napoleon Armee du Nord", "value": 72000, "displayValue": "~72,000", "isDanger": true },
+          { "label": "Wellington Alone at Dawn", "value": 68000, "displayValue": "~68,000", "note": "Outnumbered until Blucher arrived" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1380,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "“GIVE ME NIGHT OR GIVE ME BLÜCHER”",
+      "headline": "“The Nearest Run Thing You Ever Saw in Your Life”",
+      "statCallout": "EXILED TO ST. HELENA",
+      "narration": "Wellington himself admitted how razor-thin the margin of victory had been.",
+      "highlight_words": ["Wellington", "razor-thin", "victory"],
+      "asset_path": "art/gh-s09-battle-of-waterloo-1815-delayed-gunfire/blucher_portrait.jpg",
+      "source_credit": "Marshal Gebhard Leberecht von Blucher · Royal Collection (PD)",
+      "visualProps": {
+        "depthText": "1815",
+        "caption": "Blucher kept his promise to march through mud to Wellington's flank."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1620,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CHRONOS & CROWN · NAPOLEONIC FINALE",
+      "headline": "Four Hours of Mud Changed Century-Long Borders",
+      "statCallout": "LIKE · SUBSCRIBE · COMMENT",
+      "narration": "Drop a like, subscribe to Chronos and Crown, and tell us in the comments if Napoleon could ever have won Waterloo.",
+      "highlight_words": ["like", "subscribe", "comments"],
+      "asset_path": "art/gh-s09-battle-of-waterloo-1815-delayed-gunfire/wellington_portrait.jpg",
+      "source_credit": "Thomas Lawrence · Duke of Wellington (PD)",
+      "visualProps": {
+        "caption": "Like & Subscribe to @ChronosAndCrown for tactical military history."
+      }
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "id": "GB-S04",
+  "episodeId": "GB-S04",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "Why Movie Theaters Make Almost Zero Profit on Your Ticket",
+  "subtitle": "Studio Box Office Splits & AMC's 80%+ Popcorn Margin",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s04-movie-theater-popcorn-economics.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "TICKET MATH SHOCK",
+      "headline": "Theaters Barely Profit on Your Ticket.",
+      "statCallout": "$16 TICKET → ~55% TO STUDIOS",
+      "narration": "When you buy a sixteen-dollar movie ticket, the theater barely breaks even — because Hollywood studios take more than half.",
+      "highlight_words": [
+        "sixteen-dollar",
+        "breaks",
+        "even",
+        "half"
+      ],
+      "asset_path": "art/gb-s04/amc_theater.jpg",
+      "source_credit": "Wikipedia · AMC Theatres HQ",
+      "visualProps": {
+        "depthText": "$16",
+        "caption": "Studios claim roughly half to two-thirds of blockbuster ticket revenue."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "OPENING WEEKEND SPLIT",
+      "headline": "Blockbusters Take Up to 65% Cut",
+      "statCallout": "DISNEY · UNIVERSAL · WARNER",
+      "narration": "On opening weekend of a mega-blockbuster, studios like Disney and Universal can claim up to sixty percent of box office cash.",
+      "highlight_words": [
+        "Disney",
+        "Universal",
+        "sixty",
+        "percent"
+      ],
+      "visualProps": {
+        "title": "OPENING WEEKEND TICKET SPLIT (%)",
+        "subtitle": "HOLLYWOOD STUDIO VS EXHIBITOR SHARE",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Theater Keep",
+            "value": 40,
+            "displayValue": "40%"
+          },
+          {
+            "label": "Studio Cut",
+            "value": 60,
+            "displayValue": "60%",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "FIXED OVERHEAD TRAP",
+      "headline": "Rent & Projectors Eat the Rest",
+      "statCallout": "EMPTY SEATS = FIXED RENT",
+      "narration": "After paying mall rent, IMAX leases, power, and staff, the movie screen itself leaves almost zero profit.",
+      "highlight_words": [
+        "rent",
+        "IMAX",
+        "staff",
+        "zero"
+      ],
+      "asset_path": "art/gb-s04/movie_auditorium.jpg",
+      "source_credit": "Wikipedia · Movie Theater Auditorium",
+      "visualProps": {
+        "depthText": "~0%",
+        "caption": "Ticket splits plus massive auditorium rent wipe out pure exhibition profit."
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "SEC FORM 10-K · AMC",
+      "headline": "The Secret Inside AMC's Filing",
+      "statCallout": "80%+ CONCESSION MARGIN",
+      "narration": "So how do cinema chains survive? Open AMC's SEC Form ten-K, where food and beverage margins quietly top eighty percent.",
+      "highlight_words": [
+        "AMC",
+        "SEC",
+        "eighty",
+        "percent"
+      ],
+      "visualProps": {
+        "masthead": "SEC FORM 10-K · AMC ENTERTAINMENT",
+        "date": "FY2024 FILING",
+        "docType": "MARGIN DISCLOSURE",
+        "headline": "Food & Beverage Generates Outsized Gross Profit vs Admissions",
+        "excerptBefore": "While film exhibition costs consume roughly half of admissions revenue, ",
+        "highlightedText": "concession gross margins routinely exceed 80% across popcorn and fountain drinks.",
+        "excerptAfter": " Snacks fund rent, debt service, and projector upgrades."
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "CONCESSION UNIT ECONOMICS",
+      "headline": "Inside a $10 Popcorn Bucket",
+      "statCallout": "90% GROSS MARGIN",
+      "narration": "A ten-dollar tub of popcorn costs roughly one dollar in raw kernels, butter-flavored oil, and paper — leaving nine dollars in profit.",
+      "highlight_words": [
+        "ten-dollar",
+        "one",
+        "dollar",
+        "nine"
+      ],
+      "visualProps": {
+        "title": "$10 LARGE POPCORN ECONOMICS",
+        "subtitle": "RAW INGREDIENTS VS THEATER MARGIN (USD)",
+        "currency": "USD",
+        "retailPrice": 10,
+        "slices": [
+          {
+            "label": "Kernels, Oil, Salt & Tub",
+            "amount": 1,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Theater Gross Profit (90%)",
+            "amount": 9,
+            "color": "#10B981",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ONE BUCKET > TWO TICKETS",
+      "headline": "Popcorn Beats Two Movie Tickets",
+      "statCallout": "$9 SNACK PROFIT VS $6 TICKET",
+      "narration": "One tub of popcorn generates more gross profit for the theater than two full-price movie tickets combined.",
+      "highlight_words": [
+        "single",
+        "tub",
+        "two",
+        "tickets"
+      ],
+      "asset_path": "art/gb-s04/cinema_popcorn.jpg",
+      "source_credit": "Wikipedia · Popcorn",
+      "visualProps": {
+        "depthText": "90%",
+        "caption": "One $10 popcorn tub delivers ~$9 gross profit — beating two $16 admissions."
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "PROFIT ENGINE COMPARISON",
+      "headline": "Admissions vs Concessions Margin",
+      "statCallout": "46% VS 82% GROSS MARGIN",
+      "narration": "Before rent and payroll, ticket admissions keep roughly forty-six percent gross margin — while snacks and soda clear eighty-two percent.",
+      "highlight_words": [
+        "forty-six",
+        "snacks",
+        "eighty-two"
+      ],
+      "visualProps": {
+        "title": "GROSS MARGIN BY REVENUE LINE (%)",
+        "subtitle": "AMC ENTERTAINMENT 10-K BENCHMARK",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Box Office Tix",
+            "value": 46,
+            "displayValue": "46%"
+          },
+          {
+            "label": "Food & Drinks",
+            "value": 82,
+            "displayValue": "82%",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "PER-PATRON SPEND SURGE",
+      "headline": "Lobby Snack Spend Climbed Past $7.20",
+      "statCallout": "$5.35 (2019) → $7.25+ (2024)",
+      "narration": "Since twenty nineteen, average concession spend per moviegoer climbed from five thirty-five to over seven twenty-five — rescuing theaters.",
+      "highlight_words": [
+        "twenty",
+        "nineteen",
+        "seven",
+        "rescuing"
+      ],
+      "visualProps": {
+        "title": "AMC CONCESSION SPEND PER PATRON ($)",
+        "subtitle": "U.S. FOOD & BEVERAGE PER CAPITA",
+        "unit": "$",
+        "trendNegative": false,
+        "points": [
+          {
+            "label": "2019",
+            "value": 5.35,
+            "callout": "$5.35 BASE"
+          },
+          {
+            "label": "2021",
+            "value": 6.62
+          },
+          {
+            "label": "2022",
+            "value": 6.8
+          },
+          {
+            "label": "2023",
+            "value": 7.01
+          },
+          {
+            "label": "2024",
+            "value": 7.25,
+            "callout": "$7.25+ PEAK",
+            "isDanger": false
+          }
+        ]
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "THE LOBBY RULE",
+      "headline": "Why Outside Food Is Strictly Banned",
+      "statCallout": "PROTECTING THE CORE MARGIN",
+      "narration": "That is why outside snacks are banned at the door: the blockbuster on screen is just the bait to pull you past the popcorn counter.",
+      "highlight_words": [
+        "outside",
+        "snacks",
+        "bait",
+        "popcorn"
+      ],
+      "visualProps": {
+        "masthead": "EXHIBITION ECONOMICS · POLICY",
+        "date": "INDUSTRY STANDARD",
+        "docType": "REVENUE PROTECTION",
+        "headline": "Why Cinemas Ban Outside Snacks While Discounting Tuesday Tickets",
+        "excerptBefore": "Theaters gladly discount matinee seats to fill lobbies because ",
+        "highlightedText": "films are the customer acquisition funnel for high-margin concessions.",
+        "excerptAfter": " Without popcorn and soda, the modern multiplex collapses."
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · FORENSIC VERDICT",
+      "headline": "Cinemas Are Snack Retailers.",
+      "statCallout": "NEXT: INK VS CHAMPAGNE",
+      "narration": "Theaters are snack retailers with giant screens. Like, follow Ledger and Lore, and comment your go-to movie snack below.",
+      "highlight_words": [
+        "snack",
+        "Like",
+        "follow",
+        "comment"
+      ],
+      "asset_path": "art/gb-s04/cinema_popcorn.jpg",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "82%",
+        "caption": "Like, follow @LedgerAndLore, and comment your go-to movie snack below."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

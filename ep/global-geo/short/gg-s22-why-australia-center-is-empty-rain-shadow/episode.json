@@ -1,0 +1,543 @@
+{
+  "id": "GG-S22",
+  "episodeId": "GG-S22",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Why Almost Nobody Lives in Australia's Center",
+  "subtitle": "Rain Shadow, High Pressure & Zero Alpine Rivers",
+  "fps": 30,
+  "totalFrames": 1860,
+  "audioFile": "audio/gg-s22-why-australia-center-is-empty-rain-shadow.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 195,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "CONTINENTAL CONTRAST · 25°16′S 133°46′E",
+      "headline": "Size of America. Fewer People Than Texas.",
+      "statCallout": "7.7 MILLION KM² · ~27 MILLION PEOPLE",
+      "narration": "Australia is nearly the exact same size as the continental United States — yet fewer people live across that entire continent than in Texas alone.",
+      "highlight_words": [
+        "Australia",
+        "United",
+        "States",
+        "Texas"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "THE EMPTY CONTINENT",
+        "subtitle": "27M PEOPLE ON 7.7M KM²",
+        "fromCenter": [
+          134.0,
+          -24.0
+        ],
+        "center": [
+          134.5,
+          -25.5
+        ],
+        "fromScale": 420,
+        "scale": 680,
+        "highlightIsoCodes": [
+          "036"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                121.0,
+                -20.0
+              ],
+              [
+                141.0,
+                -20.0
+              ],
+              [
+                141.0,
+                -30.5
+              ],
+              [
+                121.0,
+                -30.5
+              ]
+            ],
+            "fill": "rgba(220, 38, 38, 0.28)",
+            "stroke": "#DC2626",
+            "label": "ARID RED CENTER"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Sydney",
+            "lon": 151.2,
+            "lat": -33.86,
+            "tag": "COASTAL RIM"
+          },
+          {
+            "label": "Melbourne",
+            "lon": 144.96,
+            "lat": -37.81,
+            "tag": "COASTAL RIM"
+          },
+          {
+            "label": "Alice Springs (Center)",
+            "lon": 133.88,
+            "lat": -23.7,
+            "tag": "NEARLY EMPTY",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b01_relief.jpg",
+          "bounds": [
+            67.5,
+            -74.01954,
+            180.0,
+            21.94305
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 195,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "COASTAL CLINGING",
+      "headline": "85%+ Live Within 30 Miles of Saltwater",
+      "statCallout": "THIN GREEN RIM AROUND A RED VOID",
+      "narration": "Over eighty-five percent of Australians cling to a thin green ribbon within thirty miles of the ocean, leaving a red void bigger than India almost empty.",
+      "highlight_words": [
+        "eighty-five",
+        "percent",
+        "thirty",
+        "miles",
+        "India"
+      ],
+      "asset_path": "art/gg-s22-why-australia-center-is-empty-rain-shadow/australia_coast.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Port Jackson)",
+      "visualProps": {
+        "center": [
+          151.2,
+          -33.86
+        ],
+        "caption": "Cities like Sydney and Melbourne pack Australia's population onto narrow humid coastal plains."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 390,
+      "durationFrames": 135,
+      "visual_module": "GeoMapV5",
+      "kicker": "THREE GEOGRAPHIC TRAPS",
+      "headline": "Why the Interior Never Greened",
+      "statCallout": "LATITUDE + RAIN SHADOW + EROSION",
+      "narration": "Three geographic traps built that desert wall.",
+      "highlight_words": [
+        "Three",
+        "geographic",
+        "traps"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          134.5,
+          -25.5
+        ],
+        "center": [
+          135.0,
+          -25.0
+        ],
+        "fromScale": 680,
+        "scale": 820,
+        "highlightIsoCodes": [
+          "036"
+        ],
+        "pins": [
+          {
+            "label": "Trap 1: 30°S Dry Belt",
+            "lon": 127.0,
+            "lat": -26.0,
+            "tag": "HIGH PRESSURE",
+            "isDanger": true
+          },
+          {
+            "label": "Trap 2: Dividing Range",
+            "lon": 149.5,
+            "lat": -28.0,
+            "tag": "RAIN SHADOW"
+          },
+          {
+            "label": "Trap 3: Flat Shield",
+            "lon": 135.0,
+            "lat": -23.0,
+            "tag": "NO SNOWPACK",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b03_relief.jpg",
+          "bounds": [
+            67.5,
+            -74.01954,
+            180.0,
+            21.94305
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 525,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "TRAP ONE · 20°–30° SOUTH",
+      "headline": "Sinking Air Burns Away Clouds",
+      "statCallout": "SUBTROPICAL HIGH-PRESSURE BELT",
+      "narration": "First, Australia sits directly under the planet's subtropical high-pressure belt, where dry sinking air burns away storm clouds year-round.",
+      "highlight_words": [
+        "subtropical",
+        "high-pressure",
+        "sinking",
+        "clouds"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          135.0,
+          -25.0
+        ],
+        "center": [
+          133.0,
+          -25.0
+        ],
+        "fromScale": 820,
+        "scale": 640,
+        "highlightIsoCodes": [
+          "036"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                114.0,
+                -20.0
+              ],
+              [
+                148.0,
+                -20.0
+              ],
+              [
+                148.0,
+                -31.0
+              ],
+              [
+                114.0,
+                -31.0
+              ]
+            ],
+            "fill": "rgba(217, 119, 6, 0.25)",
+            "stroke": "#D97706",
+            "label": "30°S DESERT BELT"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Great Victoria Desert",
+            "lon": 129.0,
+            "lat": -29.0,
+            "tag": "ARID CORE",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b04_relief.jpg",
+          "bounds": [
+            67.5,
+            -74.01954,
+            180.0,
+            21.94305
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 705,
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "TRAP TWO · THE RAIN SHADOW",
+      "headline": "Great Dividing Range Traps Pacific Rain",
+      "statCallout": "3,500 KM EASTERN MOISTURE WALL",
+      "narration": "Second, the Great Dividing Range runs twenty-two hundred miles down the east coast, forcing moist Pacific winds to dump their rain before ever reaching the interior.",
+      "highlight_words": [
+        "Great",
+        "Dividing",
+        "Range",
+        "Pacific",
+        "rain"
+      ],
+      "asset_path": "art/gg-s22-why-australia-center-is-empty-rain-shadow/great_dividing_range.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Great Dividing Range)",
+      "visualProps": {
+        "center": [
+          150.2,
+          -33.7
+        ],
+        "caption": "The Great Dividing Range intercepts humid Pacific winds, leaving the western interior bone-dry."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 915,
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "TRAP THREE · ANCIENT EROSION",
+      "headline": "Mountains Worn Flat Over 300M Years",
+      "statCallout": "HIGHEST PEAK ONLY 2,228 METERS",
+      "narration": "Third, unlike America's Rockies, Australia's ancient mountains eroded flat millions of years ago — its tallest peak stands barely above seven thousand feet.",
+      "highlight_words": [
+        "eroded",
+        "flat",
+        "tallest",
+        "seven",
+        "thousand"
+      ],
+      "asset_path": "art/gg-s22-why-australia-center-is-empty-rain-shadow/outback_desert.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Outback)",
+      "visualProps": {
+        "center": [
+          134.0,
+          -25.0
+        ],
+        "caption": "Flat, ancient iron-rich plains of the Outback: no high ranges exist to catch permanent snow."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1125,
+      "durationFrames": 180,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "ZERO CONTINENTAL RIVERS",
+      "headline": "No Snowpack, No Mississippi",
+      "statCallout": "LAKE EYRE BASIN EVAPORATES DRY",
+      "narration": "With no permanent alpine snowpack, no Mississippi-scale river can survive across the arid Outback.",
+      "highlight_words": [
+        "snowpack",
+        "Mississippi-scale",
+        "river",
+        "Outback"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "MURRAY-DARLING & LAKE EYRE",
+        "subtitle": "THE ONLY MAJOR RIVER SYSTEM",
+        "fromCenter": [
+          135.0,
+          -26.0
+        ],
+        "center": [
+          141.0,
+          -31.5
+        ],
+        "fromScale": 750,
+        "scale": 1350,
+        "highlightIsoCodes": [
+          "036"
+        ],
+        "pins": [
+          {
+            "label": "Lake Eyre (Salt Pan)",
+            "lon": 137.3,
+            "lat": -28.4,
+            "tag": "EVAPORATES",
+            "isDanger": true
+          },
+          {
+            "label": "Murray-Darling Basin",
+            "lon": 144.0,
+            "lat": -34.0,
+            "tag": "ONLY MAJOR RIVER"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b07_relief.jpg",
+          "bounds": [
+            67.5,
+            -74.01954,
+            180.0,
+            21.94305
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1305,
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "CONTINENTAL SCALE COMPARISON",
+      "headline": "US Area, 1/12th the Population",
+      "statCallout": "27 MILLION VS 335 MILLION",
+      "narration": "Compare the two continents: similar land area, yet thirteen times fewer people.",
+      "highlight_words": [
+        "similar",
+        "land",
+        "thirteen",
+        "times"
+      ],
+      "visualProps": {
+        "title": "CONTINENTAL US VS AUSTRALIA",
+        "subtitle": "POPULATION ON SIMILAR ~8M KM² LANDMASS",
+        "unit": "M",
+        "bars": [
+          {
+            "label": "Contiguous U.S. (8.1M km²)",
+            "value": 335,
+            "displayValue": "335M people",
+            "highlight": true
+          },
+          {
+            "label": "Australia (7.7M km²)",
+            "value": 27,
+            "displayValue": "27M people",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1485,
+      "durationFrames": 165,
+      "visual_module": "GeoMapV5",
+      "kicker": "RESOURCE GIANT",
+      "headline": "Mineral Giant Pinned to the Coast",
+      "statCallout": "#1 IRON ORE & LITHIUM EXPORTER",
+      "narration": "That leaves a continent rich in iron and lithium, yet forever pinned to its shoreline.",
+      "highlight_words": [
+        "iron",
+        "lithium",
+        "shoreline"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          141.0,
+          -31.5
+        ],
+        "center": [
+          134.0,
+          -25.0
+        ],
+        "fromScale": 1200,
+        "scale": 640,
+        "highlightIsoCodes": [
+          "036"
+        ],
+        "pins": [
+          {
+            "label": "Pilbara Iron Belt",
+            "lon": 118.5,
+            "lat": -22.5,
+            "tag": "MINERAL WEALTH"
+          },
+          {
+            "label": "Coastal Cities",
+            "lon": 151.2,
+            "lat": -33.86,
+            "tag": "85%+ POPULATION"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b09_relief.jpg",
+          "bounds": [
+            67.5,
+            -74.01954,
+            180.0,
+            21.94305
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1650,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "NEXT: RUSSIA'S 500-YEAR PORT HUNT",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and tell us in the comments which empty continent fascinates you most.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comments"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          134.0,
+          -25.0
+        ],
+        "center": [
+          70.0,
+          38.0
+        ],
+        "fromScale": 520,
+        "scale": 290,
+        "pins": [
+          {
+            "label": "Australian Outback",
+            "lon": 134.0,
+            "lat": -25.0,
+            "tag": "EMPTY CENTER",
+            "isDanger": true
+          },
+          {
+            "label": "Sevastopol / Russia",
+            "lon": 33.5,
+            "lat": 44.6,
+            "tag": "NEXT EPISODE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              134.0,
+              -25.0
+            ],
+            "via": [
+              85.0,
+              20.0
+            ],
+            "to": [
+              33.5,
+              44.6
+            ],
+            "label": "Next: GG-S23",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s22-why-australia-center-is-empty-rain-shadow/b10_relief.jpg",
+          "bounds": [
+            45.0,
+            -40.9799,
+            157.5,
+            55.77657
+          ],
+          "zoom": 4
+        }
+      }
+    }
+  ]
+}

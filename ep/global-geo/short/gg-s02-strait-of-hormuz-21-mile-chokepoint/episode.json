@@ -1,0 +1,609 @@
+{
+  "id": "GG-S02",
+  "episodeId": "GG-S02",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Strait of Hormuz: The 2-Mile Lane Holding 20% of Global Oil",
+  "subtitle": "21 Nautical Miles Between Iran and Oman",
+  "fps": 30,
+  "totalFrames": 1860,
+  "audioFile": "audio/gg-s02-strait-of-hormuz-21-mile-chokepoint.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 180,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "MARITIME CHOKEPOINT · 26°34′N 56°15′E",
+      "headline": "20% of Global Oil. One 2-Mile Lane.",
+      "statCallout": "21 MILLION BARRELS PER DAY",
+      "narration": "Twenty percent of the world's petroleum squeezes through two shipping lanes each barely two miles wide.",
+      "highlight_words": [
+        "Twenty",
+        "percent",
+        "petroleum",
+        "two",
+        "miles"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "STRAIT OF HORMUZ",
+        "subtitle": "PERSIAN GULF → GULF OF OMAN",
+        "fromCenter": [
+          52.0,
+          27.5
+        ],
+        "center": [
+          56.25,
+          26.55
+        ],
+        "fromScale": 1150,
+        "scale": 3400,
+        "highlightIsoCodes": [
+          "512",
+          "784"
+        ],
+        "dangerIsoCodes": [
+          "364"
+        ],
+        "pins": [
+          {
+            "label": "Iran",
+            "lon": 56.1,
+            "lat": 27.2,
+            "tag": "NORTH SHORE",
+            "isDanger": true
+          },
+          {
+            "label": "Strait of Hormuz",
+            "lon": 56.28,
+            "lat": 26.56,
+            "tag": "21 NM WIDE",
+            "isDanger": true
+          },
+          {
+            "label": "Oman (Musandam)",
+            "lon": 56.3,
+            "lat": 26.15,
+            "tag": "SOUTH SHORE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              51.5,
+              26.8
+            ],
+            "via": [
+              55.4,
+              26.4
+            ],
+            "to": [
+              58.5,
+              24.8
+            ],
+            "label": "Tanker Corridor",
+            "color": "#DC2626",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b01_relief.jpg",
+          "bounds": [
+            0.0,
+            -21.94305,
+            112.5,
+            74.01954
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 180,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "ORBITAL PERSPECTIVE · NASA",
+      "headline": "The Razor-Thin Water Gate",
+      "statCallout": "IRAN VS OMAN & UAE",
+      "narration": "Welcome to the Strait of Hormuz — the razor-thin water gate separating Iran from Oman and the United Arab Emirates.",
+      "highlight_words": [
+        "Strait",
+        "Hormuz",
+        "Iran",
+        "Oman"
+      ],
+      "asset_path": "art/gg-s02-strait-of-hormuz-21-mile-chokepoint/hormuz_satellite.jpg",
+      "source_credit": "Wikimedia Commons / NASA Earth Observatory (Strait of Hormuz)",
+      "visualProps": {
+        "center": [
+          56.25,
+          26.55
+        ],
+        "caption": "Satellite view of the Strait of Hormuz linking the Persian Gulf to the open Indian Ocean."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 360,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "BOTTLENECK GEOMETRY",
+      "headline": "Only 21 Nautical Miles Across",
+      "statCallout": "21 NM (39 KM) TOTAL WIDTH",
+      "narration": "At its tightest bottleneck, this entire strait measures only twenty-one nautical miles from shore to shore.",
+      "highlight_words": [
+        "twenty-one",
+        "nautical",
+        "miles"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          56.1,
+          26.6
+        ],
+        "center": [
+          56.35,
+          26.52
+        ],
+        "fromScale": 3600,
+        "scale": 7800,
+        "highlightIsoCodes": [
+          "512"
+        ],
+        "dangerIsoCodes": [
+          "364"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                55.9,
+                26.75
+              ],
+              [
+                56.65,
+                26.75
+              ],
+              [
+                56.65,
+                26.25
+              ],
+              [
+                55.9,
+                26.25
+              ]
+            ],
+            "fill": "rgba(220, 38, 38, 0.28)",
+            "stroke": "#DC2626",
+            "label": "21 NM CHOKEPOINT"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Qeshm Island (Iran)",
+            "lon": 55.85,
+            "lat": 26.85,
+            "tag": "NORTH",
+            "isDanger": true
+          },
+          {
+            "label": "Khasab (Oman)",
+            "lon": 56.25,
+            "lat": 26.18,
+            "tag": "SOUTH"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              56.25,
+              26.78
+            ],
+            "to": [
+              56.25,
+              26.22
+            ],
+            "label": "21 Nautical Miles",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b03_relief.jpg",
+          "bounds": [
+            39.375,
+            11.1784,
+            73.125,
+            40.9799
+          ],
+          "zoom": 6
+        }
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 540,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "TRAFFIC SEPARATION SCHEME",
+      "headline": "Two-Mile Lanes for Giants",
+      "statCallout": "2-MILE INBOUND · 2-MILE OUTBOUND",
+      "narration": "Shallow reefs force inbound and outbound supertankers into twin two-mile-wide corridors separated by a two-mile buffer.",
+      "highlight_words": [
+        "supertankers",
+        "two-mile-wide",
+        "corridors"
+      ],
+      "asset_path": "art/gg-s02-strait-of-hormuz-21-mile-chokepoint/supertanker.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Oil tanker)",
+      "visualProps": {
+        "center": [
+          56.35,
+          26.52
+        ],
+        "caption": "Ultra-large crude carriers must thread tightly policed two-mile shipping lanes."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 735,
+      "durationFrames": 195,
+      "visual_module": "BarChart",
+      "kicker": "U.S. EIA CHOKEPOINT BRIEF",
+      "headline": "No Strait Moves More Oil",
+      "statCallout": "~21M BARRELS/DAY + 20% GLOBAL LNG",
+      "narration": "Every single day, roughly twenty-one million barrels of oil and a fifth of the world's liquefied natural gas transit right here.",
+      "highlight_words": [
+        "twenty-one",
+        "million",
+        "liquefied",
+        "natural",
+        "gas"
+      ],
+      "visualProps": {
+        "title": "DAILY OIL TRANSIT BY CHOKEPOINT",
+        "subtitle": "MILLION BARRELS PER DAY (EIA)",
+        "unit": "M bpd",
+        "bars": [
+          {
+            "label": "Strait of Hormuz",
+            "value": 21.0,
+            "displayValue": "21.0M bpd (20% Global)",
+            "isDanger": true
+          },
+          {
+            "label": "Strait of Malacca",
+            "value": 16.0,
+            "displayValue": "16.0M bpd",
+            "highlight": true
+          },
+          {
+            "label": "Suez & SUMED",
+            "value": 5.5,
+            "displayValue": "5.5M bpd"
+          },
+          {
+            "label": "Bab el-Mandeb",
+            "value": 6.2,
+            "displayValue": "6.2M bpd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 930,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "ENERGY DEPENDENCY",
+      "headline": "Asia's Economic Lifeline",
+      "statCallout": "80%+ BOUND FOR ASIAN MARKETS",
+      "narration": "More than eighty percent of that crude sails east to power China, India, Japan, and South Korea.",
+      "highlight_words": [
+        "eighty",
+        "percent",
+        "China",
+        "India",
+        "Japan"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          64.0,
+          24.0
+        ],
+        "center": [
+          85.0,
+          22.0
+        ],
+        "fromScale": 780,
+        "scale": 580,
+        "highlightIsoCodes": [
+          "156",
+          "392",
+          "410"
+        ],
+        "dangerIsoCodes": [
+          "364"
+        ],
+        "pins": [
+          {
+            "label": "Hormuz Exit",
+            "lon": 56.3,
+            "lat": 26.5,
+            "tag": "ORIGIN",
+            "isDanger": true
+          },
+          {
+            "label": "India",
+            "lon": 72.8,
+            "lat": 19.1,
+            "tag": "TOP BUYER"
+          },
+          {
+            "label": "China",
+            "lon": 114.1,
+            "lat": 22.3,
+            "tag": "#1 IMPORTER"
+          },
+          {
+            "label": "Japan",
+            "lon": 139.7,
+            "lat": 35.6,
+            "tag": "ENERGY RELIANT"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              56.3,
+              26.5
+            ],
+            "via": [
+              76.0,
+              8.0
+            ],
+            "to": [
+              114.1,
+              22.3
+            ],
+            "label": "80%+ Crude Flow",
+            "color": "#D97706",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b06_relief.jpg",
+          "bounds": [
+            0.0,
+            -21.94305,
+            135.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1110,
+      "durationFrames": 195,
+      "visual_module": "BarChart",
+      "kicker": "BYPASS LIMITATIONS",
+      "headline": "Pipelines Cannot Replace the Sea",
+      "statCallout": "21M BPD FLOW VS ~4.2M SPARE PIPE",
+      "narration": "Saudi Arabia and the Emirates built overland pipelines to bypass Hormuz — yet spare pipeline capacity covers barely a fifth of that flow.",
+      "highlight_words": [
+        "overland",
+        "pipelines",
+        "barely",
+        "fifth"
+      ],
+      "visualProps": {
+        "title": "HORMUZ FLOW VS BYPASS SPARE CAPACITY",
+        "subtitle": "SAUDI EAST-WEST & UAE FUJAIRAH PIPELINES",
+        "unit": "M bpd",
+        "bars": [
+          {
+            "label": "Hormuz Daily Oil Flow",
+            "value": 21.0,
+            "displayValue": "21.0M bpd",
+            "isDanger": true
+          },
+          {
+            "label": "Spare Pipeline Bypass",
+            "value": 4.2,
+            "displayValue": "~4.2M bpd",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1305,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "HIGH GROUND ADVANTAGE",
+      "headline": "Cliffs Overlooking Every Hull",
+      "statCallout": "MUSANDAM & IRANIAN COASTAL BATTERIES",
+      "narration": "Towering cliffs on Oman's Musandam Peninsula put tankers within easy reach of shore missiles and naval mines.",
+      "highlight_words": [
+        "Musandam",
+        "missiles",
+        "naval",
+        "mines"
+      ],
+      "asset_path": "art/gg-s02-strait-of-hormuz-21-mile-chokepoint/musandam_fjords.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Musandam Peninsula)",
+      "visualProps": {
+        "center": [
+          56.3,
+          26.2
+        ],
+        "caption": "Jagged limestone cliffs on the Musandam Peninsula overlook the narrow shipping lanes."
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1485,
+      "durationFrames": 165,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "GEOGRAPHIC VETO POWER",
+      "headline": "One Strait, Global Shockwave",
+      "statCallout": "NO EASY ALTERNATIVE ROUTE",
+      "narration": "One narrow stretch of water still holds veto power over the global economy.",
+      "highlight_words": [
+        "veto",
+        "power",
+        "global",
+        "economy"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "PERSIAN GULF EXIT",
+        "subtitle": "GLOBAL ENERGY CHOKEPOINT",
+        "fromCenter": [
+          56.3,
+          26.5
+        ],
+        "center": [
+          53.5,
+          25.5
+        ],
+        "fromScale": 4200,
+        "scale": 1650,
+        "highlightIsoCodes": [
+          "682",
+          "784",
+          "634",
+          "512"
+        ],
+        "dangerIsoCodes": [
+          "364"
+        ],
+        "pins": [
+          {
+            "label": "Qatar LNG",
+            "lon": 51.5,
+            "lat": 25.9,
+            "tag": "20% WORLD LNG"
+          },
+          {
+            "label": "Hormuz Gate",
+            "lon": 56.3,
+            "lat": 26.5,
+            "tag": "LOCKED",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              51.5,
+              25.9
+            ],
+            "via": [
+              56.3,
+              26.5
+            ],
+            "to": [
+              60.0,
+              24.5
+            ],
+            "label": "LNG + Crude",
+            "color": "#DC2626",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b09_relief.jpg",
+          "bounds": [
+            0.0,
+            -21.94305,
+            90.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1650,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "NEXT: THE ALPINE FORTRESS",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and tell us in the comments which chokepoint could break global trade next.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comments"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          56.3,
+          26.5
+        ],
+        "center": [
+          35.0,
+          35.0
+        ],
+        "fromScale": 1800,
+        "scale": 780,
+        "pins": [
+          {
+            "label": "Strait of Hormuz",
+            "lon": 56.3,
+            "lat": 26.5,
+            "tag": "CHOKEPOINT",
+            "isDanger": true
+          },
+          {
+            "label": "Swiss Alps",
+            "lon": 8.6,
+            "lat": 46.6,
+            "tag": "NEXT EPISODE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              56.3,
+              26.5
+            ],
+            "via": [
+              30.0,
+              38.0
+            ],
+            "to": [
+              8.6,
+              46.6
+            ],
+            "label": "Next: GG-S03",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b10_relief.jpg",
+          "bounds": [
+            -22.5,
+            -21.94305,
+            112.5,
+            74.01954
+          ],
+          "zoom": 4
+        }
+      }
+    }
+  ]
+}

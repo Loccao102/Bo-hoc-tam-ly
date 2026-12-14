@@ -144,7 +144,7 @@ def synth_bgm_track(total_sec: float, channel: str) -> np.ndarray:
     stem_file: Path | None = None
     if ch == "vn-history" and (BGM_DIR / "history_cello.wav").is_file():
         stem_file = BGM_DIR / "history_cello.wav"
-    elif ch == "vn-geo" and (BGM_DIR / "geo_piano.wav").is_file():
+    elif ch in {"vn-geo", "vn-lit"} and (BGM_DIR / "geo_piano.wav").is_file():
         stem_file = BGM_DIR / "geo_piano.wav"
 
     if stem_file is not None:

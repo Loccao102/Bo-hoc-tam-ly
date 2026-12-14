@@ -80,7 +80,7 @@ export const EditorialHeaderV6: React.FC<EditorialHeaderV6Props> = ({
     <div
       style={{
         position: "absolute",
-        top: isLong ? 38 : isImperial ? 74 : 68,
+        top: isLong ? 38 : isImperial ? 80 : 84,
         left: isLong ? 110 : 44,
         right: isLong ? 110 : 44,
         display: "flex",

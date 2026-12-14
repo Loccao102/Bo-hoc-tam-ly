@@ -12,15 +12,25 @@
   "beats": [
     {
       "id": "b01",
-      "startFrame": 0,
       "durationFrames": 180,
       "visual_module": "ParallaxArchive25D",
       "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
       "headline": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo!",
       "statCallout": "— ???",
       "sfx_cue": "gong_reveal",
-      "narration": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo! Trong ba giây, bạn có biết chủ nhân thật sự của câu nói này là ai không? [pause 0.8s]",
-      "highlight_words": ["Đầu", "thần", "chưa", "rơi", "đừng", "lo", "ba", "giây"],
+      "pauseAfter": 0.8,
+      "narration": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo! Trong ba giây, bạn có biết chủ nhân thật sự của câu nói này là ai không?",
+      "highlight_words": [
+        "Đầu",
+        "thần",
+        "chưa",
+        "rơi",
+        "đừng",
+        "lo",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vh-s12/thang_long_citadel.jpg",
       "source_credit": "Đại Việt Sử Ký Toàn Thư (1258)",
       "visualProps": {
         "quote": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo!",
@@ -31,21 +41,32 @@
         "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
         "sealText": "SỬ VIỆT",
         "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
-        "center": [105.85, 21.03]
-      }
+        "center": [
+          105.85,
+          21.03
+        ]
+      },
+      "startFrame": 0
     },
     {
       "id": "b02",
-      "startFrame": 180,
       "durationFrames": 240,
       "visual_module": "NewspaperZoom",
       "kicker": "ĐÍNH CHÍNH SỬ LIỆU · 1258",
       "headline": "Không Phải Trần Hưng Đạo — Mà Là Thái Sư Trần Thủ Độ!",
       "statCallout": "THÁI SƯ TRẦN THỦ ĐỘ",
       "sfx_cue": "boom_subtle",
-      "narration": "Không phải Trần Hưng Đạo đâu, mà chính là Thái sư Trần Thủ Độ! Nhiều người chỉ nhớ ông qua những nước cờ cứng rắn khi chuyển giao ngôi báu Lý sang Trần.",
-      "highlight_words": ["Trần", "Thủ", "Độ", "cứng", "rắn", "Lý", "Trần"],
       "cow_mood": "skeptical",
+      "narration": "Không phải Trần Hưng Đạo đâu, mà chính là Thái sư Trần Thủ Độ! Nhiều người chỉ nhớ ông qua những nước cờ cứng rắn khi chuyển giao ngôi báu Lý sang Trần.",
+      "highlight_words": [
+        "Trần",
+        "Thủ",
+        "Độ",
+        "cứng",
+        "rắn",
+        "Lý",
+        "Trần"
+      ],
       "visualProps": {
         "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN V",
         "date": "1225 – 1258 · TRIỀU TRẦN",
@@ -54,158 +75,319 @@
         "excerptBefore": "Sử thần Ngô Sĩ Liên phê bình thẳng thắn các biện pháp sắt đá khi chuyển giao Lý – Trần, nhưng sử cũ cũng ghi rõ năm 1258 chính Trần Thủ Độ tâu:",
         "highlightedText": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo!",
         "excerptAfter": "Còn câu của Trần Hưng Đạo năm 1285 là: Nếu bệ hạ muốn hàng, xin hãy chém đầu thần trước đã."
-      }
+      },
+      "startFrame": 180
     },
     {
       "id": "b03",
-      "startFrame": 420,
       "durationFrames": 240,
       "visual_module": "BarChart",
       "kicker": "NỀN MÓNG 175 NĂM · 1225–1400",
       "headline": "Kiến Trúc Sư Dựng Nền Hưng Thịnh Triều Trần",
       "statCallout": "175 NĂM TRIỀU TRẦN",
       "narration": "Nhưng nhìn công bằng, chính Trần Thủ Độ là kiến trúc sư đặt nền móng kỷ cương cho một trăm bảy mươi lăm năm triều Trần rực rỡ.",
-      "highlight_words": ["kiến", "trúc", "sư", "một", "trăm", "bảy", "mươi", "lăm"],
-      "cow_mood": "calculating",
+      "highlight_words": [
+        "kiến",
+        "trúc",
+        "sư",
+        "một",
+        "trăm",
+        "bảy",
+        "mươi",
+        "lăm"
+      ],
       "visualProps": {
         "title": "Độ Bền Vững Các Vương Triều Lớn Của Đại Việt",
         "subtitle": "CHÍNH SỬ ĐẠI VIỆT · ĐƠN VỊ: NĂM",
         "unit": " năm",
         "bars": [
-          { "label": "Nhà Lý (1009–1225)", "value": 216, "displayValue": "216 năm" },
-          { "label": "Nhà Trần (1225–1400 · 3 lần thắng Nguyên)", "value": 175, "displayValue": "175 năm", "highlight": true },
-          { "label": "Nhà Lê sơ (1428–1527)", "value": 99, "displayValue": "99 năm" }
+          {
+            "label": "Nhà Lý (1009–1225)",
+            "value": 216,
+            "displayValue": "216 năm"
+          },
+          {
+            "label": "Nhà Trần (1225–1400 · 3 lần thắng Nguyên)",
+            "value": 175,
+            "displayValue": "175 năm",
+            "highlight": true
+          },
+          {
+            "label": "Nhà Lê sơ (1428–1527)",
+            "value": 99,
+            "displayValue": "99 năm"
+          }
         ]
-      }
+      },
+      "startFrame": 420
     },
     {
       "id": "b04",
-      "startFrame": 660,
       "durationFrames": 240,
       "visual_module": "ParallaxArchive25D",
       "kicker": "KỶ CƯƠNG THÉP · KHÔNG NGOẠI LỆ",
       "headline": "Vợ Xin Chức Nhỏ Cho Người Thân Cũng Bị Gạt Bỏ",
       "statCallout": "PHÉP NƯỚC NGHIÊM MINH",
       "narration": "Ông giữ phép nước cực kỳ nghiêm minh: ngay cả vợ mình là Linh Từ Quốc mẫu xin chức quan nhỏ cho họ hàng, ông cũng thẳng thừng từ chối.",
-      "highlight_words": ["phép", "nước", "nghiêm", "minh", "thẳng", "thừng", "từ", "chối"],
-      "cow_mood": "detective",
-      "source_credit": "Đại Việt Sử Ký Toàn Thư · Đền Trần (Hưng Hà, Thái Bình)",
+      "highlight_words": [
+        "phép",
+        "nước",
+        "nghiêm",
+        "minh",
+        "thẳng",
+        "thừng",
+        "từ",
+        "chối"
+      ],
+      "asset_path": "art/vh-s12/den_tran_thai_binh.jpg",
+      "source_credit": "Đền Trần Hưng Hà, Thái Bình · Nơi thờ tổ tiên nhà Trần",
       "visualProps": {
-        "center": [106.21, 20.59],
+        "center": [
+          106.21,
+          20.59
+        ],
         "depthText": "PHÉP NƯỚC",
         "storyTakeaway": "Vợ xin chức câu đương cho người thân → Ông dứt khoát từ chối để giữ kỷ cương!"
-      }
+      },
+      "startFrame": 660
     },
     {
       "id": "b05",
-      "startFrame": 900,
       "durationFrames": 240,
       "visual_module": "GeoMapV5",
       "kicker": "THÁNG GIÊNG 1258 · KHÁNG CHIẾN LẦN I",
       "headline": "Quân Mông Cổ Tràn Vào Thăng Long",
       "statCallout": "NGUY BIẾN CẬN KỀ",
-      "narration": "Đỉnh cao nhất là tháng giêng năm một nghìn hai trăm năm mươi tám, khi quân Mông Cổ đánh chiếm Thăng Long, vua Trần Thái Tông lo âu hỏi kế.",
-      "highlight_words": ["một", "nghìn", "hai", "trăm", "năm", "mươi", "tám", "Mông", "Cổ", "Thăng", "Long"],
-      "cow_mood": "shocked",
+      "narration": "Đỉnh cao nhất là tháng giêng năm một nghìn hai trăm năm mươi tám. Khi quân Mông Cổ đánh chiếm Thăng Long, vua Trần Thái Tông lo âu hỏi kế.",
+      "highlight_words": [
+        "một",
+        "nghìn",
+        "hai",
+        "trăm",
+        "năm",
+        "mươi",
+        "tám",
+        "Mông",
+        "Cổ",
+        "Thăng",
+        "Long"
+      ],
       "visualProps": {
         "projection": "vietnam",
-        "fromCenter": [105.45, 21.45],
-        "center": [105.78, 21.08],
+        "fromCenter": [
+          105.45,
+          21.45
+        ],
+        "center": [
+          105.78,
+          21.08
+        ],
         "fromScale": 3400,
         "scale": 5200,
-        "highlightIsoCodes": ["704"],
+        "highlightIsoCodes": [
+          "704"
+        ],
         "showVietnamIslands": true,
         "pins": [
-          { "label": "Bình Lệ Nguyên", "lon": 105.62, "lat": 21.28, "tag": "PHÒNG TUYẾN VỠ", "isDanger": true },
-          { "label": "Thăng Long", "lon": 105.85, "lat": 21.03, "tag": "GIẶC TRÀN VÀO", "isDanger": true },
-          { "label": "Thiên Mạc", "lon": 105.92, "lat": 20.76, "tag": "TRIỀU ĐÌNH RÚT LUI" }
+          {
+            "label": "Bình Lệ Nguyên",
+            "lon": 105.62,
+            "lat": 21.28,
+            "tag": "PHÒNG TUYẾN VỠ",
+            "isDanger": true
+          },
+          {
+            "label": "Thăng Long",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "GIẶC TRÀN VÀO",
+            "isDanger": true
+          },
+          {
+            "label": "Thiên Mạc",
+            "lon": 105.92,
+            "lat": 20.76,
+            "tag": "TRIỀU ĐÌNH RÚT LUI"
+          }
         ],
         "routes": [
           {
-            "from": [105.35, 21.55],
-            "via": [105.62, 21.28],
-            "to": [105.85, 21.03],
+            "from": [
+              105.35,
+              21.55
+            ],
+            "via": [
+              105.62,
+              21.28
+            ],
+            "to": [
+              105.85,
+              21.03
+            ],
             "label": "Ngột Lương Hợp Thai tiến xuống",
             "color": "#DC2626"
           }
         ]
-      }
+      },
+      "startFrame": 900
     },
     {
       "id": "b06",
-      "startFrame": 1140,
       "durationFrames": 240,
       "visual_module": "TacticalBattleV5",
       "kicker": "29/1/1258 · ĐÔNG BỘ ĐẦU",
       "headline": "Câu Tâu Thép Mở Màn Trận Phản Công Thần Tốc",
       "statCallout": "ĐẠI THẮNG ĐÔNG BỘ ĐẦU",
-      "narration": "Chính câu tâu thép của Trần Thủ Độ đã xốc lại tinh thần cả triều đình, mở màn trận Đông Bộ Đầu phản công quét sạch giặc khỏi kinh thành.",
-      "highlight_words": ["câu", "tâu", "thép", "Đông", "Bộ", "Đầu", "quét", "sạch"],
       "cow_mood": "strategist",
+      "narration": "Chính câu tâu thép của Trần Thủ Độ đã xốc lại tinh thần cả triều đình, mở màn trận Đông Bộ Đầu phản công quét sạch giặc khỏi kinh thành.",
+      "highlight_words": [
+        "câu",
+        "tâu",
+        "thép",
+        "Đông",
+        "Bộ",
+        "Đầu",
+        "quét",
+        "sạch"
+      ],
       "visualProps": {
         "projection": "vietnam",
-        "fromCenter": [105.92, 20.76],
-        "center": [105.85, 21.03],
+        "fromCenter": [
+          105.92,
+          20.76
+        ],
+        "center": [
+          105.85,
+          21.03
+        ],
         "fromScale": 6200,
         "scale": 9200,
-        "highlightIsoCodes": ["704"],
+        "highlightIsoCodes": [
+          "704"
+        ],
         "showVietnamIslands": true,
         "pins": [
-          { "label": "Thiên Mạc", "lon": 105.92, "lat": 20.76, "tag": "XUẤT PHÁT PHẢN CÔNG" },
-          { "label": "Đông Bộ Đầu", "lon": 105.85, "lat": 21.04, "tag": "ĐẠI THẮNG 1258", "isDanger": true }
+          {
+            "label": "Thiên Mạc",
+            "lon": 105.92,
+            "lat": 20.76,
+            "tag": "XUẤT PHÁT PHẢN CÔNG"
+          },
+          {
+            "label": "Đông Bộ Đầu",
+            "lon": 105.85,
+            "lat": 21.04,
+            "tag": "ĐẠI THẮNG 1258",
+            "isDanger": true
+          }
         ],
         "clashes": [
-          { "lon": 105.85, "lat": 21.04, "label": "ĐÔNG BỘ ĐẦU", "delayFrames": 34 }
+          {
+            "lon": 105.85,
+            "lat": 21.04,
+            "label": "ĐÔNG BỘ ĐẦU",
+            "delayFrames": 34
+          }
         ],
         "routes": [
           {
-            "from": [105.92, 20.76],
-            "via": [105.89, 20.90],
-            "to": [105.85, 21.04],
+            "from": [
+              105.92,
+              20.76
+            ],
+            "via": [
+              105.89,
+              20.9
+            ],
+            "to": [
+              105.85,
+              21.04
+            ],
             "label": "Quân Trần đánh ngược sông Hồng",
             "color": "#FCD34D"
           }
         ],
         "phases": [
-          { "timeTag": "1225", "label": "Dựng nền nhà Trần", "active": false },
-          { "timeTag": "1/1258", "label": "Câu tâu giữ vững tinh thần", "active": false },
-          { "timeTag": "29/1/1258", "label": "Đại thắng Đông Bộ Đầu", "active": true }
+          {
+            "timeTag": "1225",
+            "label": "Dựng nền nhà Trần",
+            "active": false
+          },
+          {
+            "timeTag": "1/1258",
+            "label": "Câu tâu giữ vững tinh thần",
+            "active": false
+          },
+          {
+            "timeTag": "29/1/1258",
+            "label": "Đại thắng Đông Bộ Đầu",
+            "active": true
+          }
         ]
-      }
+      },
+      "startFrame": 1140
     },
     {
       "id": "b07",
-      "startFrame": 1380,
       "durationFrames": 240,
       "visual_module": "ParallaxArchive25D",
       "kicker": "DI SẢN ĐA CHIỀU · SỬ VIỆT",
       "headline": "Lịch Sử Cần Cái Nhìn Công Bằng & Tỉnh Táo",
       "statCallout": "175 NĂM HÀO KHÍ ĐÔNG A",
       "narration": "Một con người có cả ánh sáng lẫn bóng tối, nhưng không thể phủ nhận bản lĩnh thép của ông đã cứu vận nước ngay trong thử thách đầu tiên.",
-      "highlight_words": ["ánh", "sáng", "bóng", "tối", "bản", "lĩnh", "thép", "cứu", "vận", "nước"],
-      "cow_mood": "solemn",
-      "source_credit": "Đại Việt Sử Ký Toàn Thư · Hoàng thành Thăng Long",
+      "highlight_words": [
+        "ánh",
+        "sáng",
+        "bóng",
+        "tối",
+        "bản",
+        "lĩnh",
+        "thép",
+        "cứu",
+        "vận",
+        "nước"
+      ],
+      "asset_path": "art/vh-s12/thang_long_citadel.jpg",
+      "source_credit": "Hoàng thành Thăng Long · Hà Nội",
       "visualProps": {
-        "center": [105.85, 21.03],
+        "center": [
+          105.85,
+          21.03
+        ],
         "storyTakeaway": "Có cả tranh cãi lẫn công lớn — Bản lĩnh 1258 đặt nền cho 3 lần thắng Nguyên Mông!"
-      }
+      },
+      "startFrame": 1380
     },
     {
       "id": "b08",
-      "startFrame": 1620,
       "durationFrames": 240,
       "visual_module": "ParallaxArchive25D",
       "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
       "headline": "Quyền Thần Cứng Rắn Hay Đại Công Thần?",
-      "statCallout": "BÌNH LUẬN NGAY",
-      "narration": "Bạn có đoán đúng Trần Thủ Độ ở ba giây đầu không? Và với bạn, ông là quyền thần cứng rắn hay đại công thần giữ nước? Bình luận nhé.",
-      "highlight_words": ["Trần", "Thủ", "Độ", "ba", "giây", "quyền", "thần", "công", "thần"],
+      "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
       "cow_mood": "explaining",
-      "source_credit": "Bò Học Lịch Sử · Trụ cột 1: Nhân vật",
+      "narration": "Bạn có đoán đúng Trần Thủ Độ ở ba giây đầu không? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn về nhân vật đặc biệt này nhé.",
+      "highlight_words": [
+        "Trần",
+        "Thủ",
+        "Độ",
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vh-s12/den_tran_thai_binh.jpg",
+      "source_credit": "Bò Học Lịch Sử · @BoHocLichSu",
       "visualProps": {
-        "center": [106.21, 20.59],
+        "center": [
+          106.21,
+          20.59
+        ],
         "storyTakeaway": "Với bạn: Trần Thủ Độ là quyền thần cứng rắn hay đại công thần giữ nước?"
-      }
+      },
+      "startFrame": 1620
     }
   ]
 }

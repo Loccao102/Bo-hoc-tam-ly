@@ -1,0 +1,32 @@
+{
+  "b02": {
+    "src": "maps/vh-s01-tran-bach-dang-938-bua-toan-thuy-trieu/b02_relief.jpg",
+    "bounds": [
+      98.4375,
+      13.9234,
+      115.3125,
+      29.53523
+    ],
+    "zoom": 7
+  },
+  "b06": {
+    "src": "maps/vh-s01-tran-bach-dang-938-bua-toan-thuy-trieu/b06_relief.jpg",
+    "bounds": [
+      102.65625,
+      17.97873,
+      111.09375,
+      24.52713
+    ],
+    "zoom": 8
+  },
+  "b07": {
+    "src": "maps/vh-s01-tran-bach-dang-938-bua-toan-thuy-trieu/b07_relief.jpg",
+    "bounds": [
+      104.0625,
+      17.97873,
+      109.6875,
+      23.24135
+    ],
+    "zoom": 8
+  }
+}

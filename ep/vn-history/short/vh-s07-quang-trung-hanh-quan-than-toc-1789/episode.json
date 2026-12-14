@@ -1,0 +1,383 @@
+{
+  "id": "VH-S07",
+  "episodeId": "VH-S07",
+  "channel": "vn-history",
+  "format": "short",
+  "title": "Quang Trung hành quân thần tốc 5 ngày Tết Kỷ Dậu 1789: Kỷ luật logistics kinh ngạc",
+  "subtitle": "BIÊN NIÊN SỬ QUÂN SỰ · HOÀNG LÊ NHẤT THỐNG CHÍ (1789)",
+  "fps": 30,
+  "totalFrames": 1455,
+  "audioFile": "audio/vh-s07-quang-trung-hanh-quan-than-toc-1789.wav",
+  "english_terms": [
+    "logistics"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
+      "headline": "Đánh cho để dài tóc, đánh cho để đen răng",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Đánh cho để dài tóc, đánh cho để đen răng! Trong ba giây, bạn có biết lời hịch xuất quân bất hủ này của vị hoàng đế nào không?",
+      "highlight_words": [
+        "dài",
+        "tóc",
+        "đen",
+        "răng",
+        "lời",
+        "hịch",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vh-s07/quang_trung_statue.jpg",
+      "source_credit": "Lời hiệu dụ xuất quân · Xuân Kỷ Dậu 1789",
+      "visualProps": {
+        "quote": "Đánh cho để dài tóc, đánh cho để đen răng — Đánh cho nó chích luân bất phản, phiến giáp bất hoàn.",
+        "quoteLines": [
+          "Đánh cho để dài tóc, đánh cho để đen răng,",
+          "Đánh cho nó chích luân bất phản, phiến giáp bất hoàn."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
+        "center": [
+          105.84,
+          21.03
+        ]
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "XUÂN KỶ DẬU 1789 · PHÚ XUÂN → TAM ĐIỆP",
+      "headline": "Hoàng Đế Quang Trung & Đòn Thần Tốc Phá 29 Vạn Quân Thanh",
+      "statCallout": "SỚM HƠN HẸN 2 NGÀY",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "amazed",
+      "narration": "Đó chính là Hoàng đế Quang Trung! Hẹn quân sĩ mùng bảy Tết ăn mừng tại Thăng Long, nhưng vua đã quét sạch hai mươi chín vạn quân Thanh ngay trưa mùng năm.",
+      "highlight_words": [
+        "Quang",
+        "Trung",
+        "mùng",
+        "bảy",
+        "hai",
+        "mươi",
+        "chín",
+        "mùng",
+        "năm"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.2,
+          17.5
+        ],
+        "center": [
+          106.5,
+          18.8
+        ],
+        "fromScale": 3000,
+        "scale": 4200,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Phú Xuân (Huế)",
+            "lon": 107.59,
+            "lat": 16.46,
+            "tag": "LÊN NGÔI 12/1788"
+          },
+          {
+            "label": "Nghệ An",
+            "lon": 105.68,
+            "lat": 18.67,
+            "tag": "TUYỂN QUÂN"
+          },
+          {
+            "label": "Tam Điệp",
+            "lon": 105.92,
+            "lat": 20.16,
+            "tag": "TẬP KẾT 10 VẠN",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              107.59,
+              16.46
+            ],
+            "via": [
+              105.68,
+              18.67
+            ],
+            "to": [
+              105.92,
+              20.16
+            ],
+            "label": "Hành quân ~550 km thần tốc",
+            "color": "#E59824"
+          }
+        ]
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "KỶ LUẬT LOGISTICS KINH NGẠC",
+      "headline": "Tổ Chức Ba Người Một Võng Suốt Ngày Đêm",
+      "statCallout": "3 NGƯỜI · 1 VÕNG",
+      "cow_mood": "detective",
+      "narration": "Bí mật của Tết Kỷ Dậu năm một nghìn bảy trăm tám mươi chín là kỷ luật logistics. Suốt hàng trăm cây số, vua chia tốp ba người một võng luân phiên ngày đêm.",
+      "highlight_words": [
+        "logistics",
+        "ba",
+        "người",
+        "một",
+        "võng",
+        "luân",
+        "phiên"
+      ],
+      "asset_path": "art/vh-s07/quang_trung_museum.jpg",
+      "source_credit": "Bảo tàng Quang Trung · Tây Sơn, Bình Định",
+      "visualProps": {
+        "center": [
+          105.82,
+          21.01
+        ],
+        "depthText": "3 NGƯỜI 1 VÕNG",
+        "storyTakeaway": "2 người khiêng chạy, 1 người nằm nghỉ luân phiên — Mười vạn quân tới nơi vẫn sung sức!"
+      },
+      "startFrame": 405
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "HOÀNG LÊ NHẤT THỐNG CHÍ · HỒI XIV",
+      "headline": "Ăn Tết Sớm Tại Tam Điệp, Hẹn Mùng 7 Khai Tiệc",
+      "statCallout": "NGÀY 30 TẾT XUẤT KÍCH",
+      "narration": "Tại Tam Điệp, nhà vua cho quân ăn Tết sớm, chia năm đạo xuất kích đêm ba mươi. Nhờ vậy, mười vạn quân giữ nguyên thể lực khi áp sát kinh thành.",
+      "highlight_words": [
+        "Tam",
+        "Điệp",
+        "ăn",
+        "Tết",
+        "năm",
+        "đạo",
+        "đêm",
+        "ba",
+        "mươi"
+      ],
+      "visualProps": {
+        "masthead": "HOÀNG LÊ NHẤT THỐNG CHÍ · HỒI XIV",
+        "date": "THÁNG CHẠP MẬU THÂN · XUÂN KỶ DẬU 1789",
+        "docType": "TƯ LIỆU SỬ HỌC",
+        "headline": "Lời thề ăn Tết sớm tại phòng tuyến Tam Điệp – Biện Sơn",
+        "excerptBefore": "Quang Trung truyền lệnh cho quân sĩ làm lễ ăn Tết Nguyên Đán trước vào ngày cuối năm và tuyên bố:",
+        "highlightedText": "đến ngày mùng bảy vào thành Thăng Long sẽ mở tiệc lớn ăn mừng.",
+        "excerptAfter": "Đêm 30 Tết, 5 đạo quân Tây Sơn đồng loạt xuất kích vượt sông Gián Khẩu."
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 240,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "5 NGÀY TỔNG TẤN CÔNG · 1789",
+      "headline": "Đêm 30 Gián Khẩu → Mùng 3 Hà Hồi → Sáng Mùng 5 Ngọc Hồi",
+      "statCallout": "PHÁ NGỌC HỒI · HẠ ĐỐNG ĐA",
+      "narration": "Chỉ năm ngày, quân Tây Sơn xóa sổ Gián Khẩu, đêm mùng ba bức hàng Hà Hồi không tốn máu. Sáng mùng năm dùng ván gỗ bọc rơm ướt phá tan Ngọc Hồi và Đống Đa.",
+      "highlight_words": [
+        "Gián",
+        "Khẩu",
+        "Hà",
+        "Hồi",
+        "rơm",
+        "ướt",
+        "Ngọc",
+        "Hồi",
+        "Đống",
+        "Đa"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          105.92,
+          20.4
+        ],
+        "center": [
+          105.84,
+          20.98
+        ],
+        "fromScale": 9000,
+        "scale": 16500,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Gián Khẩu (30 Tết)",
+            "lon": 105.92,
+            "lat": 20.34,
+            "tag": "DIỆT TIỀN TIÊU"
+          },
+          {
+            "label": "Hà Hồi (Mùng 3)",
+            "lon": 105.87,
+            "lat": 20.87,
+            "tag": "BỨC HÀNG KHÔNG MÁU"
+          },
+          {
+            "label": "Ngọc Hồi – Đống Đa",
+            "lon": 105.84,
+            "lat": 20.98,
+            "tag": "MÙNG 5 TẾT",
+            "isDanger": true
+          }
+        ],
+        "clashes": [
+          {
+            "lon": 105.84,
+            "lat": 20.94,
+            "label": "NGỌC HỒI",
+            "delayFrames": 30
+          },
+          {
+            "lon": 105.82,
+            "lat": 21.01,
+            "label": "ĐỐNG ĐA",
+            "delayFrames": 48
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.92,
+              20.34
+            ],
+            "via": [
+              105.87,
+              20.87
+            ],
+            "to": [
+              105.84,
+              20.98
+            ],
+            "label": "Đạo chủ lực Quang Trung",
+            "color": "#FCD34D"
+          },
+          {
+            "from": [
+              105.85,
+              21.03
+            ],
+            "to": [
+              106.25,
+              21.35
+            ],
+            "label": "Tôn Sĩ Nghị tháo chạy",
+            "color": "#DC2626",
+            "dashed": true
+          }
+        ],
+        "phases": [
+          {
+            "timeTag": "30 TẾT",
+            "label": "Phá Gián Khẩu",
+            "active": false
+          },
+          {
+            "timeTag": "MÙNG 3",
+            "label": "Bức hàng Hà Hồi",
+            "active": false
+          },
+          {
+            "timeTag": "MÙNG 5",
+            "label": "Đại thắng Thăng Long",
+            "active": true
+          }
+        ]
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "VƯỢT MỤC TIÊU TRƯỚC 2 NGÀY",
+      "headline": "Hẹn Mùng 7, Trưa Mùng 5 Đã Tiến Vào Thăng Long",
+      "statCallout": "TÔN SĨ NGHỊ BỎ ẤN TÍN CHẠY",
+      "narration": "Tổng chỉ huy Tôn Sĩ Nghị hoảng loạn bỏ cả ấn tín tháo chạy về nước. Quang Trung hoàn thành chiến dịch sớm hơn lời hẹn ban đầu hai ngày.",
+      "highlight_words": [
+        "Tôn",
+        "Sĩ",
+        "Nghị",
+        "ấn",
+        "tín",
+        "sớm",
+        "hai",
+        "ngày"
+      ],
+      "visualProps": {
+        "title": "TIẾN ĐỘ CHIẾN DỊCH XUÂN KỶ DẬU 1789",
+        "subtitle": "CAM KẾT TAM ĐIỆP VS THỰC TẾ CHIẾN TRƯỜNG",
+        "unit": " ngày Tết",
+        "bars": [
+          {
+            "label": "Lời hẹn ban đầu (Mùng 7 Tết)",
+            "value": 7,
+            "displayValue": "7 ngày"
+          },
+          {
+            "label": "Thực tế toàn thắng (Mùng 5 Tết)",
+            "value": 5,
+            "displayValue": "5 ngày (Vượt 2 ngày)",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1080
+    },
+    {
+      "id": "b07",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
+      "headline": "Kỷ Luật Hành Quân Hay Đòn Đánh Ngày Tết Đỉnh Hơn?",
+      "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
+      "cow_mood": "explaining",
+      "narration": "Theo bạn, kỷ luật hành quân hay đòn đánh bất ngờ dịp Tết đỉnh hơn? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": [
+        "kỷ",
+        "luật",
+        "hành",
+        "quân",
+        "thả",
+        "tim",
+        "đăng",
+        "ký"
+      ],
+      "asset_path": "art/vh-s07/go_dong_da.jpg",
+      "source_credit": "Di tích Gò Đống Đa · Hà Nội",
+      "visualProps": {
+        "center": [
+          105.82,
+          21.01
+        ],
+        "storyTakeaway": "Bí quyết Quang Trung: Kỷ luật 3 người 1 võng hay đòn đánh bất ngờ đêm 30 Tết?"
+      },
+      "startFrame": 1260
+    }
+  ]
+}

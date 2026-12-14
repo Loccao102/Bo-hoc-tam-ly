@@ -397,16 +397,16 @@
       "id": "b09",
       "startFrame": 1725,
       "durationFrames": 210,
-      "visual_module": "ParallaxArchive25D",
+      "visual_module": "KenBurnsPhoto",
       "kicker": "THE PARADOX OF VICTORY",
       "headline": "A Battle Can Break an Army — Not an Empire",
       "statCallout": "ROME REFUSED TO SURRENDER",
-      "narration": "Every military academy from Napoleon onward studied Cannae. Yet Rome refused peace — proving willpower survives when armies fall.",
-      "highlight_words": ["Napoleon", "Cannae", "willpower"],
+      "narration": "Every military academy from Napoleon onward studied Cannae. Yet Rome refused peace — proving willpower survives when armies fall. Drop a like, subscribe to Chronos and Crown, and tell us what you think in the comments below.",
+      "highlight_words": ["Napoleon", "Cannae", "willpower", "subscribe"],
       "asset_path": "art/gh-s01/gh_v8_encirclement_aftermath.png",
       "source_credit": "Chronos & Crown Historical Archive",
       "visualProps": {
-        "caption": "Subscribe to @ChronosAndCrown for tactical military history."
+        "caption": "Like & Subscribe to @ChronosAndCrown for tactical military history."
       }
     }
   ]

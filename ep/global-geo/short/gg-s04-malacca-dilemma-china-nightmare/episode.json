@@ -1,0 +1,580 @@
+{
+  "id": "GG-S04",
+  "episodeId": "GG-S04",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "The Malacca Dilemma: China's 1.7-Mile Geopolitical Nightmare",
+  "subtitle": "90,000 Ships a Year Through Phillips Channel",
+  "fps": 30,
+  "totalFrames": 1860,
+  "audioFile": "audio/gg-s04-malacca-dilemma-china-nightmare.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 195,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "INDO-PACIFIC CHOKEPOINT · 1°12′N 103°35′E",
+      "headline": "80% of China's Oil. 1.7 Miles Wide.",
+      "statCallout": "PHILLIPS CHANNEL NEAR SINGAPORE",
+      "narration": "Nearly eighty percent of China's oil imports must squeeze through a shipping channel just one point seven miles wide.",
+      "highlight_words": [
+        "eighty",
+        "percent",
+        "China",
+        "one",
+        "point",
+        "seven"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "STRAIT OF MALACCA",
+        "subtitle": "INDIAN OCEAN → SOUTH CHINA SEA",
+        "fromCenter": [
+          99.0,
+          4.5
+        ],
+        "center": [
+          103.5,
+          1.3
+        ],
+        "fromScale": 1350,
+        "scale": 3400,
+        "highlightIsoCodes": [
+          "156",
+          "702"
+        ],
+        "dangerIsoCodes": [
+          "458",
+          "360"
+        ],
+        "pins": [
+          {
+            "label": "Malaysia",
+            "lon": 102.2,
+            "lat": 2.8,
+            "tag": "NORTH BANK"
+          },
+          {
+            "label": "Sumatra (Indonesia)",
+            "lon": 100.8,
+            "lat": 1.2,
+            "tag": "SOUTH BANK"
+          },
+          {
+            "label": "Singapore / Phillips",
+            "lon": 103.7,
+            "lat": 1.18,
+            "tag": "1.7 NM PINCH",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              95.0,
+              6.0
+            ],
+            "via": [
+              101.2,
+              2.2
+            ],
+            "to": [
+              105.5,
+              2.5
+            ],
+            "label": "16M bpd Oil Route",
+            "color": "#DC2626",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b01_relief.jpg",
+          "bounds": [
+            45.0,
+            -40.9799,
+            157.5,
+            55.77657
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 195,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BUSIEST MARITIME HIGHWAY",
+      "headline": "Between Malaysia, Sumatra & Singapore",
+      "statCallout": "500-MILE STRATEGIC FUNNEL",
+      "narration": "Wedged between Malaysia, Indonesia, and Singapore sits the Strait of Malacca — the busiest maritime highway on Earth.",
+      "highlight_words": [
+        "Malaysia",
+        "Indonesia",
+        "Singapore",
+        "Malacca"
+      ],
+      "asset_path": "art/gg-s04-malacca-dilemma-china-nightmare/malacca_strait.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Strait of Malacca)",
+      "visualProps": {
+        "center": [
+          101.5,
+          2.5
+        ],
+        "caption": "Every supertanker sailing from the Middle East to East Asia funnels through Malacca."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 375,
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "GLOBAL MARITIME TRAFFIC",
+      "headline": "90,000 Vessels Every Year",
+      "statCallout": "~30% OF GLOBAL SEABORNE TRADE",
+      "narration": "More than ninety thousand vessels pass through it every year, carrying a third of all global seaborne trade.",
+      "highlight_words": [
+        "ninety",
+        "thousand",
+        "vessels",
+        "third"
+      ],
+      "visualProps": {
+        "title": "SHARE OF GLOBAL OIL TRANSIT BY STRAIT",
+        "subtitle": "CHINA OIL IMPORT DEPENDENCY VS GLOBAL SHARE",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "China Crude via Malacca",
+            "value": 78,
+            "displayValue": "~78% of China imports",
+            "isDanger": true
+          },
+          {
+            "label": "Global Seaborne Trade",
+            "value": 30,
+            "displayValue": "~30% global trade",
+            "highlight": true
+          },
+          {
+            "label": "Global Maritime Oil",
+            "value": 16,
+            "displayValue": "~16M bpd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 555,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PHILLIPS CHANNEL · 2.8 KM",
+      "headline": "The Tightest Bottleneck Near Singapore",
+      "statCallout": "1.7 NAUTICAL MILES WIDE",
+      "narration": "At the Phillips Channel near Singapore, deep-water ships narrow into a choke point barely three kilometers across.",
+      "highlight_words": [
+        "Phillips",
+        "Channel",
+        "three",
+        "kilometers"
+      ],
+      "asset_path": "art/gg-s04-malacca-dilemma-china-nightmare/singapore_port.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Port of Singapore)",
+      "visualProps": {
+        "center": [
+          103.8,
+          1.25
+        ],
+        "caption": "Container ships queuing outside Singapore where the shipping lane narrows to 1.7 nautical miles."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 735,
+      "durationFrames": 165,
+      "visual_module": "GeoMapV5",
+      "kicker": "2003 STRATEGIC DOCTRINE",
+      "headline": "Beijing's Malacca Dilemma",
+      "statCallout": "SINGLE POINT OF ENERGY FAILURE",
+      "narration": "In 2003, Chinese leader Hu Jintao gave this vulnerability a name: the Malacca Dilemma.",
+      "highlight_words": [
+        "2003",
+        "Malacca",
+        "Dilemma"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          103.8,
+          1.25
+        ],
+        "center": [
+          108.0,
+          14.0
+        ],
+        "fromScale": 3200,
+        "scale": 1050,
+        "highlightIsoCodes": [
+          "156"
+        ],
+        "dangerIsoCodes": [
+          "702"
+        ],
+        "pins": [
+          {
+            "label": "Malacca Pinch",
+            "lon": 103.7,
+            "lat": 1.2,
+            "tag": "BLOCKADE RISK",
+            "isDanger": true
+          },
+          {
+            "label": "Guangzhou / Shanghai",
+            "lon": 118.0,
+            "lat": 27.0,
+            "tag": "REFINERIES"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              103.7,
+              1.2
+            ],
+            "via": [
+              112.0,
+              12.0
+            ],
+            "to": [
+              121.4,
+              31.2
+            ],
+            "label": "Energy Lifeline",
+            "color": "#DC2626",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b05_relief.jpg",
+          "bounds": [
+            45.0,
+            -40.9799,
+            180.0,
+            55.77657
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 900,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "NAVAL VULNERABILITY",
+      "headline": "One Blockade Starves the Coast",
+      "statCallout": "NO EASY SEA DETOUR WITHOUT HUGE COST",
+      "narration": "In any major Pacific crisis, a single naval blockade near Singapore could starve China's refineries within weeks.",
+      "highlight_words": [
+        "naval",
+        "blockade",
+        "starve",
+        "refineries"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          105.0,
+          4.0
+        ],
+        "center": [
+          104.5,
+          1.5
+        ],
+        "fromScale": 1800,
+        "scale": 4200,
+        "highlightIsoCodes": [
+          "702",
+          "458"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                103.2,
+                1.4
+              ],
+              [
+                104.2,
+                1.4
+              ],
+              [
+                104.2,
+                0.9
+              ],
+              [
+                103.2,
+                0.9
+              ]
+            ],
+            "fill": "rgba(220, 38, 38, 0.34)",
+            "stroke": "#DC2626",
+            "label": "NAVAL CHOKEPOINT"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Changi / Singapore",
+            "lon": 103.9,
+            "lat": 1.3,
+            "tag": "CHOKE ZONE",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b06_relief.jpg",
+          "bounds": [
+            67.5,
+            -40.9799,
+            157.5,
+            40.9799
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1080,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "BELT & ROAD BYPASSES",
+      "headline": "Pipelines Through Myanmar & Pakistan",
+      "statCallout": "$60B+ CPEC + KYAUKPYU PIPELINE",
+      "narration": "To escape the trap, Beijing poured billions into pipelines across Myanmar and a sixty-billion-dollar corridor through Pakistan to Gwadar Port.",
+      "highlight_words": [
+        "Myanmar",
+        "Pakistan",
+        "Gwadar",
+        "Port"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "OVERLAND BYPASS CORRIDORS",
+        "subtitle": "CPEC (GWADAR) & MYANMAR PIPELINE",
+        "fromCenter": [
+          88.0,
+          22.0
+        ],
+        "center": [
+          83.0,
+          27.0
+        ],
+        "fromScale": 900,
+        "scale": 780,
+        "highlightIsoCodes": [
+          "156",
+          "586",
+          "104"
+        ],
+        "pins": [
+          {
+            "label": "Gwadar Port",
+            "lon": 62.3,
+            "lat": 25.1,
+            "tag": "CPEC ($60B+)"
+          },
+          {
+            "label": "Kyaukpyu",
+            "lon": 93.5,
+            "lat": 19.4,
+            "tag": "MYANMAR PIPE"
+          },
+          {
+            "label": "Kashgar / Kunming",
+            "lon": 98.5,
+            "lat": 27.5,
+            "tag": "INLAND CHINA"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              62.3,
+              25.1
+            ],
+            "via": [
+              74.0,
+              35.0
+            ],
+            "to": [
+              76.0,
+              39.5
+            ],
+            "label": "CPEC Route",
+            "color": "#D97706",
+            "dashed": true
+          },
+          {
+            "from": [
+              93.5,
+              19.4
+            ],
+            "to": [
+              102.7,
+              25.0
+            ],
+            "label": "Oil Pipeline",
+            "color": "#D97706",
+            "movingIcon": "dot"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b07_relief.jpg",
+          "bounds": [
+            22.5,
+            -21.94305,
+            157.5,
+            74.01954
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1290,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE CAPACITY REALITY",
+      "headline": "Highways Cannot Match Supertankers",
+      "statCallout": "PIPELINE ~440K BPD VS 16M SEA",
+      "narration": "Yet mountain highways and inland pipes still carry only a tiny fraction of what supertankers move by sea.",
+      "highlight_words": [
+        "mountain",
+        "highways",
+        "tiny",
+        "fraction"
+      ],
+      "asset_path": "art/gg-s04-malacca-dilemma-china-nightmare/gwadar_port.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Karakoram Highway)",
+      "visualProps": {
+        "center": [
+          74.6,
+          36.2
+        ],
+        "caption": "The Karakoram Highway corridor to Gwadar: high-altitude passes limit how much freight can bypass Malacca."
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1485,
+      "durationFrames": 165,
+      "visual_module": "BarChart",
+      "kicker": "GEOGRAPHY WINS",
+      "headline": "Sea Volume Dwarfs Overland Pipes",
+      "statCallout": "MALACCA REMAINS IRREPLACEABLE",
+      "narration": "Even superpowers cannot easily outbuild the map.",
+      "highlight_words": [
+        "superpowers",
+        "outbuild",
+        "map"
+      ],
+      "visualProps": {
+        "title": "SEA VS OVERLAND OIL CAPACITY",
+        "subtitle": "MILLION BARRELS PER DAY",
+        "unit": "M bpd",
+        "bars": [
+          {
+            "label": "Malacca Sea Route",
+            "value": 16.0,
+            "displayValue": "16.0M bpd",
+            "isDanger": true
+          },
+          {
+            "label": "Myanmar-China Pipe",
+            "value": 0.44,
+            "displayValue": "0.44M bpd",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1650,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "NEXT: THE $9.6B SUEZ TRAP",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and comment which chokepoint could reshape Asia next.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comment"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          103.5,
+          1.3
+        ],
+        "center": [
+          65.0,
+          20.0
+        ],
+        "fromScale": 1100,
+        "scale": 540,
+        "pins": [
+          {
+            "label": "Malacca",
+            "lon": 103.7,
+            "lat": 1.2,
+            "tag": "1.7 MILES",
+            "isDanger": true
+          },
+          {
+            "label": "Suez Canal",
+            "lon": 32.3,
+            "lat": 30.6,
+            "tag": "NEXT EPISODE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              103.7,
+              1.2
+            ],
+            "via": [
+              70.0,
+              10.0
+            ],
+            "to": [
+              32.3,
+              30.6
+            ],
+            "label": "Next: GG-S08",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b10_relief.jpg",
+          "bounds": [
+            22.5,
+            -40.9799,
+            157.5,
+            55.77657
+          ],
+          "zoom": 4
+        }
+      }
+    }
+  ]
+}

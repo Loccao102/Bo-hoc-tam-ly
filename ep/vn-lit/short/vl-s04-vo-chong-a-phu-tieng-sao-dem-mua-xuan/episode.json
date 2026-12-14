@@ -1,0 +1,296 @@
+{
+  "id": "VL-S04",
+  "episodeId": "VL-S04",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Vợ Chồng A Phủ: Không phải A Phủ — chính tiếng sáo đêm tình mùa xuân đã đánh thức Mỵ!",
+  "subtitle": "BÒ HỌC VĂN · CHI TIẾT 1 DÒNG (TÔ HOÀI, 1952)",
+  "fps": 30,
+  "totalFrames": 1680,
+  "audioFile": "audio/vl-s04-vo-chong-a-phu-tieng-sao-dem-mua-xuan.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
+      "headline": "Con Rùa Trong Xó Cửa & Tiếng Sáo Đêm Xuân",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Sống lùi lũi như con rùa nuôi trong xó cửa, bỗng một đêm xuân nghe tiếng sáo gọi bạn tình vọng vào. Trong ba giây, bạn có nhớ nhân vật nào không?",
+      "highlight_words": [
+        "con",
+        "rùa",
+        "xó",
+        "cửa",
+        "tiếng",
+        "sáo",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s04-vo-chong-a-phu-tieng-sao-dem-mua-xuan/sapa_mountains.jpg",
+      "source_credit": "Núi cao Tây Bắc trong sương · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Sống lùi lũi như con rùa nuôi trong xó cửa, bỗng một đêm xuân nghe tiếng sáo vọng vào.",
+        "quoteLines": [
+          "Sống lùi lũi như con rùa",
+          "nuôi trong xó cửa,",
+          "bỗng một đêm xuân nghe tiếng sáo..."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "LẬT MỞ HỒ SƠ · NĂM 1952",
+      "headline": "Mỵ Trong Vợ Chồng A Phủ (Tô Hoài, 1952)",
+      "statCallout": "TRUYỆN TÂY BẮC · 1953",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó chính là Mỵ trong truyện ngắn Vợ Chồng A Phủ năm một nghìn chín trăm năm mươi hai của Tô Hoài.",
+      "highlight_words": [
+        "Mỵ",
+        "Vợ",
+        "Chồng",
+        "A",
+        "Phủ",
+        "Tô",
+        "Hoài"
+      ],
+      "keypoints": [
+        "Sáng tác sau chuyến thực tế 8 tháng cùng bộ đội Tây Bắc (1952)",
+        "Giải Nhất giải thưởng Hội Văn nghệ Việt Nam 1954–1955"
+      ],
+      "visualProps": {
+        "masthead": "TẬP TRUYỆN TÂY BẮC · TÔ HOÀI (1953)",
+        "date": "SÁNG TÁC 1952 · HỒNG NGÀI",
+        "docType": "HỒ SƠ TÁC PHẨM",
+        "headline": "Người đánh thức Mỵ không phải A Phủ — mà là chính cô",
+        "excerptBefore": "Nhiều độc giả chỉ nhớ đoạn Mỵ cắt dây mây cứu A Phủ đêm mùa đông, nhưng bước ngoặt thật sự nằm ở",
+        "highlightedText": "đêm tình mùa xuân với tiếng sáo ngoài đầu núi.",
+        "excerptAfter": "Từ đó, sức sống tiềm tàng trong Mỵ đã âm thầm quay lại."
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "LẬT NGƯỢC CÁCH ĐỌC CŨ",
+      "headline": "Sự Tê Liệt Bên Ô Cửa Sổ Vuông Bằng Bàn Tay",
+      "statCallout": "NHÀ THỐNG LÝ PÁ TRA",
+      "narration": "Nhiều người nhớ Mỵ vùng lên vì thương A Phủ bị trói, nhưng thứ thật sự đánh thức Mỵ lại là tiếng sáo đêm tình mùa xuân.",
+      "highlight_words": [
+        "thức",
+        "tỉnh",
+        "tiếng",
+        "sáo",
+        "đêm",
+        "tình",
+        "mùa",
+        "xuân"
+      ],
+      "asset_path": "art/vl-s04-vo-chong-a-phu-tieng-sao-dem-mua-xuan/mu_cang_chai_valley.jpg",
+      "source_credit": "Thung lũng vùng cao Tây Bắc · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "HỒNG NGÀI",
+        "storyTakeaway": "Mỵ từng trẻ trung, thổi sáo giỏi — trước khi bị bắt về làm dâu gạt nợ"
+      },
+      "startFrame": 360
+    },
+    {
+      "id": "b04",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHI TIẾT NGỤC TÙ TINH THẦN",
+      "headline": "Không Rõ Ngoài Kia Là Sương Hay Là Nắng",
+      "statCallout": "LỖ VUÔNG BẰNG BÀN TAY",
+      "narration": "Kiếp dâu gạt nợ bào mòn Mỵ đến mức buồng cô chỉ có một lỗ vuông bằng bàn tay, nhìn ra mờ trắng không rõ sương hay nắng.",
+      "highlight_words": [
+        "dâu",
+        "gạt",
+        "nợ",
+        "lỗ",
+        "vuông",
+        "sương",
+        "nắng"
+      ],
+      "asset_path": "art/vl-s04-vo-chong-a-phu-tieng-sao-dem-mua-xuan/sapa_mountains.jpg",
+      "source_credit": "Sương mù núi cao Tây Bắc · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "MỜ TRẮNG",
+        "storyTakeaway": "Ở lâu trong bóng tối khiến con người mất luôn cảm giác về thời gian"
+      },
+      "startFrame": 555
+    },
+    {
+      "id": "b05",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BƯỚC NGOẶT ÂM THANH",
+      "headline": "Tiếng Sáo Từ Đầu Núi Bay Thẳng Vào Tâm Trí",
+      "statCallout": "RẬP RỜN TIẾNG SÁO",
+      "narration": "Thế rồi đêm xuân đến. Tiếng sáo đầu núi vọng thẳng vào tâm trí Mỵ, kéo về tuổi trẻ cô từng thổi sáo rất giỏi.",
+      "highlight_words": [
+        "đêm",
+        "xuân",
+        "tiếng",
+        "sáo",
+        "tuổi",
+        "trẻ"
+      ],
+      "asset_path": "art/vl-s04-vo-chong-a-phu-tieng-sao-dem-mua-xuan/bamboo_flute.jpg",
+      "source_credit": "Ống sáo trúc truyền thống · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "TIẾNG SÁO",
+        "storyTakeaway": "Từ ngoài đầu núi → lọt qua khe vách → 'Trong đầu Mỵ đang rập rờn tiếng sáo'"
+      },
+      "startFrame": 750
+    },
+    {
+      "id": "b06",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHI TIẾT ĐẮT NHẤT TÁC PHẨM",
+      "headline": "Xắn Một Miếng Mỡ Bỏ Vào Đĩa Đèn Cho Sáng",
+      "statCallout": "TỰ BẬT ĐÈN CHO MÌNH",
+      "cow_mood": "amazed",
+      "narration": "Chi tiết đắt nhất là lúc Mỵ lặng lẽ xắn một miếng mỡ bỏ thêm vào đĩa đèn cho sáng. Giây phút ấy, cô tự bật đèn cho đời mình.",
+      "highlight_words": [
+        "xắn",
+        "miếng",
+        "mỡ",
+        "đĩa",
+        "đèn",
+        "tự",
+        "bật",
+        "đèn"
+      ],
+      "asset_path": "art/vl-s04-vo-chong-a-phu-tieng-sao-dem-mua-xuan/oil_lamp_vn.jpg",
+      "source_credit": "Đèn dầu cổ Việt Nam · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "ĐĨA ĐÈN",
+        "storyTakeaway": "Ánh sáng đầu tiên Mỵ tự thắp lên sau nhiều năm sống trong buồng tối"
+      },
+      "startFrame": 945
+    },
+    {
+      "id": "b07",
+      "durationFrames": 180,
+      "visual_module": "LineChart",
+      "kicker": "ĐƯỜNG CONG HỒI SINH",
+      "headline": "A Sử Trói Được Thân Xác, Không Trói Được Tâm Hồn",
+      "statCallout": "NGỌN LỬA KHÔNG TẮT",
+      "narration": "Dù đêm đó A Sử trói đứng bằng thúng sợi đay, ngọn lửa trong Mỵ không thể tắt nữa.",
+      "highlight_words": [
+        "A",
+        "Sử",
+        "trói",
+        "đứng",
+        "ngọn",
+        "lửa"
+      ],
+      "visualProps": {
+        "title": "Đường Cong Sức Sống Nội Tâm Của Mỵ",
+        "subtitle": "PHÂN TÍCH TÂM LÝ NHÂN VẬT (TÔ HOÀI)",
+        "unit": "%",
+        "points": [
+          {
+            "label": "Dâu gạt nợ",
+            "value": 12,
+            "callout": "Tê liệt",
+            "isDanger": true
+          },
+          {
+            "label": "Tiếng sáo",
+            "value": 68,
+            "callout": "Ký ức trở về"
+          },
+          {
+            "label": "Đĩa đèn sáng",
+            "value": 85,
+            "callout": "Tự thắp sáng"
+          },
+          {
+            "label": "Cắt dây mây",
+            "value": 100,
+            "callout": "Giải phóng"
+          }
+        ]
+      },
+      "startFrame": 1140
+    },
+    {
+      "id": "b08",
+      "durationFrames": 165,
+      "visual_module": "BarChart",
+      "kicker": "HAI LẦN CỞI TRÓI",
+      "headline": "Cứu A Phủ Thực Chất Là Tự Cứu Chính Mình",
+      "statCallout": "ĐÊM XUÂN → ĐÊM ĐÔNG",
+      "narration": "Nên đêm đông cắt dây cứu A Phủ, thực chất là Mỵ tự cứu chính mình.",
+      "highlight_words": [
+        "đêm",
+        "đông",
+        "cắt",
+        "dây",
+        "tự",
+        "cứu"
+      ],
+      "keypoints": [
+        "Đêm xuân: Cởi trói tinh thần nhờ tiếng sáo và ngọn đèn",
+        "Đêm đông: Cởi trói thể xác bằng lưỡi dao cắt dây mây"
+      ],
+      "visualProps": {
+        "title": "Hai Bước Giải Phóng Của Nhân Vật Mỵ",
+        "subtitle": "LIÊN KẾT NHÂN QUẢ TRONG CẤU TRÚC TRUYỆN",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Đêm tình mùa xuân (Tự thức tỉnh)",
+            "value": 95,
+            "displayValue": "Cội nguồn"
+          },
+          {
+            "label": "Đêm đông (Cắt dây cứu A Phủ)",
+            "value": 100,
+            "displayValue": "Hành động",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 1320
+    },
+    {
+      "id": "b09",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Bạn Nhớ Chi Tiết Nào Nhất Ở Nhân Vật Mỵ?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "solemn",
+      "narration": "Bạn nhớ chi tiết nào nhất ở nhân vật Mỵ? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s04-vo-chong-a-phu-tieng-sao-dem-mua-xuan/mu_cang_chai_valley.jpg",
+      "source_credit": "Bò Học Văn · Chi tiết 1 dòng thay đổi cả tác phẩm",
+      "visualProps": {
+        "storyTakeaway": "Chi tiết nào ở nhân vật Mỵ khiến bạn nhớ mãi không quên?"
+      },
+      "startFrame": 1485
+    }
+  ]
+}

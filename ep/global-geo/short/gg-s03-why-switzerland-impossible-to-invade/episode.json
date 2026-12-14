@@ -1,0 +1,569 @@
+{
+  "id": "GG-S03",
+  "episodeId": "GG-S03",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Why Nobody Can Invade Switzerland (The Alpine Fortress Plan)",
+  "subtitle": "3,000 Rigged Bridges & 100%+ Nuclear Bunker Coverage",
+  "fps": 30,
+  "totalFrames": 1860,
+  "audioFile": "audio/gg-s03-why-switzerland-impossible-to-invade.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 195,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "THE ALPINE REDOUBT · 46°48′N 8°13′E",
+      "headline": "3,000 Bridges Wired to Blow.",
+      "statCallout": "WIRED FOR 70+ YEARS UNTIL 2014",
+      "narration": "For seventy years, Switzerland secretly wired over three thousand bridges, tunnels, and mountain roads with explosives — just to stay neutral.",
+      "highlight_words": [
+        "three",
+        "thousand",
+        "explosives",
+        "neutral"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "SWISS ALPS FORTRESS",
+        "subtitle": "CENTRAL EUROPEAN MOUNTAIN WALL",
+        "fromCenter": [
+          8.2,
+          47.2
+        ],
+        "center": [
+          8.55,
+          46.65
+        ],
+        "fromScale": 1800,
+        "scale": 4400,
+        "highlightIsoCodes": [
+          "756"
+        ],
+        "dangerIsoCodes": [
+          "276",
+          "380",
+          "250",
+          "040"
+        ],
+        "pins": [
+          {
+            "label": "Bern (Capital)",
+            "lon": 7.45,
+            "lat": 46.95,
+            "tag": "LOWLANDS"
+          },
+          {
+            "label": "Gotthard Redoubt",
+            "lon": 8.57,
+            "lat": 46.55,
+            "tag": "ALPS CORE",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              7.45,
+              46.95
+            ],
+            "to": [
+              8.57,
+              46.55
+            ],
+            "label": "1940 Retreat",
+            "color": "#DC2626",
+            "movingIcon": "army"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s03-why-switzerland-impossible-to-invade/b01_relief.jpg",
+          "bounds": [
+            -45.0,
+            21.94305,
+            45.0,
+            74.01954
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 195,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "JULY 1940 · ENCIRCLEMENT",
+      "headline": "Surrounded on Every Border",
+      "statCallout": "SURROUNDED BY AXIS POWERS",
+      "narration": "In 1940, surrounded by Axis armies, General Henri Guisan ordered Switzerland to abandon open lowlands and retreat into the Alps.",
+      "highlight_words": [
+        "1940",
+        "surrounded",
+        "Axis",
+        "Alps"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          8.5,
+          46.8
+        ],
+        "center": [
+          8.3,
+          46.8
+        ],
+        "fromScale": 4200,
+        "scale": 2100,
+        "highlightIsoCodes": [
+          "756"
+        ],
+        "dangerIsoCodes": [
+          "276",
+          "380",
+          "250",
+          "040"
+        ],
+        "pins": [
+          {
+            "label": "Germany (North)",
+            "lon": 9.2,
+            "lat": 48.2,
+            "tag": "AXIS",
+            "isDanger": true
+          },
+          {
+            "label": "Italy (South)",
+            "lon": 9.2,
+            "lat": 45.4,
+            "tag": "AXIS",
+            "isDanger": true
+          },
+          {
+            "label": "Swiss Alps",
+            "lon": 8.3,
+            "lat": 46.6,
+            "tag": "REDOUBT"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s03-why-switzerland-impossible-to-invade/b02_relief.jpg",
+          "bounds": [
+            -22.5,
+            21.94305,
+            45.0,
+            66.51326
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 375,
+      "durationFrames": 150,
+      "visual_module": "BarChart",
+      "kicker": "COLD WAR DEMOLITION GRID",
+      "headline": "An Entire Country Rigged",
+      "statCallout": "3,000+ ENGINEERED CHOKEPOINTS",
+      "narration": "Military planners called it the National Redoubt.",
+      "highlight_words": [
+        "National",
+        "Redoubt"
+      ],
+      "visualProps": {
+        "title": "COLD WAR SWISS DEFENSE INFRASTRUCTURE",
+        "subtitle": "FEDERAL CIVIL PROTECTION & ARMY ARCHIVES",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Rigged Bridges & Tunnels",
+            "value": 3000,
+            "displayValue": "3,000+ sites",
+            "isDanger": true
+          },
+          {
+            "label": "Hidden Cliff Bunkers",
+            "value": 26000,
+            "displayValue": "26,000+ forts",
+            "highlight": true
+          },
+          {
+            "label": "Fallout Shelters",
+            "value": 360000,
+            "displayValue": "360,000+ shelters"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 525,
+      "durationFrames": 195,
+      "visual_module": "GeoMapV5",
+      "kicker": "VERTICAL KILL ZONES",
+      "headline": "Gotthard, Simplon & St. Bernard",
+      "statCallout": "ONLY 3 MAJOR ALPINE CORRIDORS",
+      "narration": "If invaded, defenders would detonate key mountain passes like Gotthard and Simplon, trapping enemy armor inside narrow Alpine kill zones.",
+      "highlight_words": [
+        "detonate",
+        "Gotthard",
+        "Simplon",
+        "kill",
+        "zones"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          8.2,
+          46.6
+        ],
+        "center": [
+          8.2,
+          46.4
+        ],
+        "fromScale": 3500,
+        "scale": 6800,
+        "highlightIsoCodes": [
+          "756"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                7.0,
+                46.1
+              ],
+              [
+                9.4,
+                46.1
+              ],
+              [
+                9.4,
+                46.8
+              ],
+              [
+                7.0,
+                46.8
+              ]
+            ],
+            "fill": "rgba(217, 119, 6, 0.24)",
+            "stroke": "#D97706",
+            "label": "ALPINE REDOUBT ZONE"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Gotthard Pass",
+            "lon": 8.56,
+            "lat": 46.55,
+            "tag": "BLAST POINT",
+            "isDanger": true
+          },
+          {
+            "label": "Simplon Pass",
+            "lon": 8.03,
+            "lat": 46.25,
+            "tag": "BLAST POINT",
+            "isDanger": true
+          },
+          {
+            "label": "Great St. Bernard",
+            "lon": 7.17,
+            "lat": 45.87,
+            "tag": "BLAST POINT",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s03-why-switzerland-impossible-to-invade/b04_relief.jpg",
+          "bounds": [
+            -11.25,
+            31.95216,
+            33.75,
+            61.6064
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 720,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CAMOUFLAGED ARTILLERY",
+      "headline": "Fake Chalets With Hidden Cannons",
+      "statCallout": "CARVED INSIDE SOLID GRANITE",
+      "narration": "Inside those cliffs, Swiss engineers carved secret artillery fortresses — some disguised as harmless wooden mountain chalets.",
+      "highlight_words": [
+        "artillery",
+        "fortresses",
+        "wooden",
+        "chalets"
+      ],
+      "asset_path": "art/gg-s03-why-switzerland-impossible-to-invade/alpine_fortress.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (National Redoubt Switzerland)",
+      "visualProps": {
+        "center": [
+          8.56,
+          46.55
+        ],
+        "caption": "Camouflaged Swiss mountain bunkers concealed heavy artillery inside sheer Alpine rock."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 915,
+      "durationFrames": 165,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "HIGH ALTITUDE BOTTLENECK",
+      "headline": "Last Explosives Removed in 2014",
+      "statCallout": "TERRAIN STILL DOES THE WORK",
+      "narration": "Today, the demolition charges are gone, yet Switzerland's fortress strategy never disappeared.",
+      "highlight_words": [
+        "demolition",
+        "fortress",
+        "strategy"
+      ],
+      "asset_path": "art/gg-s03-why-switzerland-impossible-to-invade/gotthard_pass.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Gotthard Pass)",
+      "visualProps": {
+        "center": [
+          8.56,
+          46.55
+        ],
+        "caption": "The 2,106-meter Gotthard Pass: sheer granite switchbacks leave invading columns nowhere to deploy."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1080,
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "CIVIL DEFENSE LAW",
+      "headline": "Bunkers for Over 100% of Citizens",
+      "statCallout": "360,000+ NUCLEAR FALLOUT SHELTERS",
+      "narration": "The country still maintains over three hundred sixty thousand nuclear fallout shelters — enough capacity for more than one hundred percent of its population.",
+      "highlight_words": [
+        "three",
+        "hundred",
+        "sixty",
+        "thousand",
+        "fallout"
+      ],
+      "visualProps": {
+        "title": "NUCLEAR SHELTER POPULATION COVERAGE",
+        "subtitle": "% OF NATIONAL POPULATION WITH BUNKER SPACE",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Switzerland",
+            "value": 107,
+            "displayValue": ">100% (360K+ bunkers)",
+            "highlight": true
+          },
+          {
+            "label": "Finland",
+            "value": 85,
+            "displayValue": "~85%"
+          },
+          {
+            "label": "Sweden",
+            "value": 70,
+            "displayValue": "~70%"
+          },
+          {
+            "label": "United States",
+            "value": 5,
+            "displayValue": "<5%",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1290,
+      "durationFrames": 180,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "COST OF CONQUEST",
+      "headline": "Deterrence Written in Rock",
+      "statCallout": "ARMED NEUTRALITY BY TOPOGRAPHY",
+      "narration": "Combine universal military service with towering vertical geography, and invading costs far more than any prize.",
+      "highlight_words": [
+        "universal",
+        "military",
+        "vertical",
+        "geography"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "ALPINE BARRIER",
+        "subtitle": "SWISS PLATEAU TO HIGH ALPS",
+        "fromCenter": [
+          7.5,
+          47.0
+        ],
+        "center": [
+          8.6,
+          46.5
+        ],
+        "fromScale": 3200,
+        "scale": 5600,
+        "highlightIsoCodes": [
+          "756"
+        ],
+        "pins": [
+          {
+            "label": "Zurich",
+            "lon": 8.54,
+            "lat": 47.37,
+            "tag": "FINANCIAL CORE"
+          },
+          {
+            "label": "Alpine Wall",
+            "lon": 8.4,
+            "lat": 46.5,
+            "tag": "3,000M+ PEAKS",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s03-why-switzerland-impossible-to-invade/b08_relief.jpg",
+          "bounds": [
+            -11.25,
+            31.95216,
+            33.75,
+            61.6064
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1470,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "GEOPOLITICAL LESSON",
+      "headline": "Neutrality Backed by Math",
+      "statCallout": "TERRAIN IS THE ULTIMATE SHIELD",
+      "narration": "Neutrality only survives when geography makes conquest too expensive.",
+      "highlight_words": [
+        "Neutrality",
+        "geography",
+        "expensive"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          8.5,
+          46.5
+        ],
+        "center": [
+          8.3,
+          46.8
+        ],
+        "fromScale": 4800,
+        "scale": 2500,
+        "highlightIsoCodes": [
+          "756"
+        ],
+        "pins": [
+          {
+            "label": "Switzerland",
+            "lon": 8.23,
+            "lat": 46.82,
+            "tag": "ARMED NEUTRAL"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s03-why-switzerland-impossible-to-invade/b09_relief.jpg",
+          "bounds": [
+            -22.5,
+            21.94305,
+            33.75,
+            66.51326
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1650,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "NEXT: THE MALACCA DILEMMA",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and tell us in the comments which fortress nation we should map next.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comments"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          8.3,
+          46.8
+        ],
+        "center": [
+          60.0,
+          22.0
+        ],
+        "fromScale": 1800,
+        "scale": 520,
+        "pins": [
+          {
+            "label": "Switzerland",
+            "lon": 8.23,
+            "lat": 46.82,
+            "tag": "ALPINE FORTRESS"
+          },
+          {
+            "label": "Strait of Malacca",
+            "lon": 103.5,
+            "lat": 1.2,
+            "tag": "NEXT EPISODE",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              8.23,
+              46.82
+            ],
+            "via": [
+              55.0,
+              22.0
+            ],
+            "to": [
+              103.5,
+              1.2
+            ],
+            "label": "Next: GG-S04",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s03-why-switzerland-impossible-to-invade/b10_relief.jpg",
+          "bounds": [
+            -45.0,
+            -40.9799,
+            90.0,
+            79.17133
+          ],
+          "zoom": 3
+        }
+      }
+    }
+  ]
+}

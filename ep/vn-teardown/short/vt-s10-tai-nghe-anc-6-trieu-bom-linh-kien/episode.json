@@ -1,0 +1,298 @@
+{
+  "id": "VT-S10",
+  "episodeId": "VT-S10",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Tai nghe chống ồn ANC 6 triệu: Bóc sạch chip, driver, micro — linh kiện thật sự chỉ 1,5 triệu?",
+  "subtitle": "BÒ BÓC GIÁ · LINH KIỆN ÂM THANH BoM",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s10-tai-nghe-anc-6-trieu-bom-linh-kien.wav",
+  "english_terms": [
+    "ANC",
+    "driver",
+    "Bluetooth",
+    "BoM",
+    "firmware",
+    "margin",
+    "TechInsights",
+    "Omdia",
+    "lithium",
+    "DSP",
+    "chip"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THÁO MÁY TAI NGHE ANC",
+      "headline": "Tai Nghe 6 Triệu, Linh Kiện Chỉ 1,5 Triệu?",
+      "statCallout": "6.000.000Đ VS 1.500.000Đ BoM",
+      "narration": "Chiếc tai nghe chống ồn bán giá sáu triệu đồng. Nhưng tháo tung toàn bộ chip, màng loa và pin bên trong, tổng linh kiện chỉ tầm một triệu rưỡi.",
+      "highlight_words": [
+        "sáu",
+        "triệu",
+        "chip",
+        "một",
+        "triệu",
+        "rưỡi"
+      ],
+      "asset_path": "art/vt-s10-tai-nghe-anc-6-trieu-bom-linh-kien/anc_headphones.jpg",
+      "source_credit": "Wikimedia Commons · Noise-Cancelling Headphones",
+      "visualProps": {
+        "depthText": "BoM ~1,5TR",
+        "caption": "Bán lẻ 6.000.000đ · Tổng phần cứng ~25%"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BÁO CÁO THÁO MÁY BoM",
+      "headline": "Số Liệu Từ TechInsights Và Omdia",
+      "statCallout": "BoM ~55–68 USD",
+      "narration": "Theo báo cáo tháo máy của TechInsights và Omdia với dòng ANC cao cấp, phần cứng không đắt bằng phần mềm. Linh kiện đắt nhất lại chỉ nhỏ bằng móng tay.",
+      "highlight_words": [
+        "TechInsights",
+        "Omdia",
+        "ANC",
+        "phần",
+        "mềm"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s10-tai-nghe-anc-6-trieu-bom-linh-kien/pcb_microchip.jpg",
+      "source_credit": "Wikimedia Commons · Printed Circuit Board",
+      "visualProps": {
+        "masthead": "HARDWARE TEARDOWN · TECHINSIGHTS & OMDIA",
+        "date": "ANC FLAGSHIP SEGMENT",
+        "docType": "BILL OF MATERIALS",
+        "headline": "Tổng chi phí phần cứng + lắp ráp chỉ đạt 23–28% giá bán",
+        "excerptBefore": "Trong phân khúc tai nghe ANC ~250–300 USD (~6 triệu đồng), ",
+        "highlightedText": "tổng BoM linh kiện dao động 55–68 USD (~1,4–1,7 triệu)",
+        "excerptAfter": ", trong đó cụm chip xử lý ANC & Bluetooth là thành phần đắt nhất."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "BÓC 4 TẦNG LINH KIỆN",
+      "headline": "Chi Tiết Từng Linh Kiện Bên Trong Tai Nghe",
+      "statCallout": "TỔNG BoM: 1.500.000Đ",
+      "narration": "Đắt nhất là chip Bluetooth và vi xử lý chống ồn thời gian thực, hết bốn trăm năm mươi nghìn. Cụm driver loa cùng tám micro khử ồn tốn ba trăm năm mươi nghìn.",
+      "highlight_words": [
+        "chip",
+        "Bluetooth",
+        "driver",
+        "tám",
+        "micro"
+      ],
+      "visualProps": {
+        "productName": "BÓC 4 TẦNG TAI NGHE ANC 6TR",
+        "layers": [
+          {
+            "name": "Chip ANC & Bluetooth SoC",
+            "spec": "Xử lý chống ồn thời gian thực",
+            "costLabel": "450.000đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Driver + 8 Micro & Cảm biến",
+            "spec": "Thu tạp âm & phát âm thanh",
+            "costLabel": "350.000đ",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Pin Lithium & Mạch sạc",
+            "spec": "Mạch quản lý nguồn không dây",
+            "costLabel": "180.000đ",
+            "color": "#059669"
+          },
+          {
+            "name": "Vỏ, hộp sạc & Công lắp ráp",
+            "spec": "Hoàn thiện chuẩn kháng nước",
+            "costLabel": "520.000đ",
+            "color": "#64748B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "PHẦN CỨNG VS GIÁ BÁN",
+      "headline": "Phần Cứng Chỉ Chiếm 25% Giá Bán Lẻ",
+      "statCallout": "1,5 TRIỆU VS 6 TRIỆU",
+      "narration": "Pin lithium và mạch sạc tốn một trăm tám mươi nghìn. Vỏ ngoài, hộp sạc và công lắp ráp tốn năm trăm hai mươi nghìn. Tổng phần cứng đúng hai mươi lăm phần trăm.",
+      "highlight_words": [
+        "lithium",
+        "một",
+        "trăm",
+        "tám",
+        "hai",
+        "mươi",
+        "lăm"
+      ],
+      "asset_path": "art/vt-s10-tai-nghe-anc-6-trieu-bom-linh-kien/lithium_battery.jpg",
+      "source_credit": "Wikimedia Commons · Lithium-ion Battery",
+      "visualProps": {
+        "title": "LINH KIỆN BoM VS GIÁ BÁN LẺ",
+        "subtitle": "TAI NGHE CHỐNG ỒN CHỦ ĐỘNG",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Chip + Driver + Pin",
+            "value": 980,
+            "displayValue": "980K"
+          },
+          {
+            "label": "Tổng BoM (cả Vỏ & Lắp)",
+            "value": 1500,
+            "displayValue": "1.500K",
+            "highlight": true
+          },
+          {
+            "label": "Giá bán lẻ niêm yết",
+            "value": 6000,
+            "displayValue": "6.000K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "GIÁ TRỊ PHÒNG TIÊU ÂM",
+      "headline": "Thứ Đắt Tiền Là Thuật Toán DSP & Firmware",
+      "statCallout": "R&D ÂM HỌC · FIRMWARE",
+      "narration": "Vậy bốn triệu rưỡi còn lại trả cho gì? Câu trả lời là phòng tiêu âm, hàng triệu đô nghiên cứu thuật toán chống ồn DSP, phần mềm firmware và bản quyền âm thanh.",
+      "highlight_words": [
+        "DSP",
+        "firmware",
+        "bốn",
+        "triệu",
+        "rưỡi",
+        "thuật",
+        "toán"
+      ],
+      "cow_mood": "calculating",
+      "asset_path": "art/vt-s10-tai-nghe-anc-6-trieu-bom-linh-kien/anechoic_chamber.jpg",
+      "source_credit": "Wikimedia Commons · Anechoic Chamber",
+      "visualProps": {
+        "depthText": "DSP & FIRMWARE",
+        "caption": "Thuật toán triệt tiêu sóng ồn tạo khác biệt giữa tai nghe 1TR và 6TR"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BIÊN LỢI NHUẬN NGÀNH ÂM THANH",
+      "headline": "Lãi Gộp 45–60% Gấp Đôi Điện Thoại",
+      "statCallout": "GROSS MARGIN 45–60%",
+      "narration": "Bên cạnh đó là thuế, chi phí bảo hành đổi mới và chiết khấu bán lẻ hai mươi phần trăm. Ngành âm thanh cá nhân cũng nổi tiếng với biên lợi nhuận gộp rất dày.",
+      "highlight_words": [
+        "thuế",
+        "bảo",
+        "hành",
+        "hai",
+        "mươi",
+        "biên",
+        "lợi",
+        "nhuận"
+      ],
+      "asset_path": "art/vt-s10-tai-nghe-anc-6-trieu-bom-linh-kien/pcb_microchip.jpg",
+      "source_credit": "Wikimedia Commons · SiP Audio Chipset",
+      "visualProps": {
+        "caption": "Biên lãi gộp tai nghe ANC cao cấp cao hơn nhiều điện thoại tầm trung"
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "CHIA BÁNH TAI NGHE 6 TRIỆU",
+      "headline": "25% Phần Cứng · 75% Phần Mềm & Phân Phối",
+      "statCallout": "BoM: 1,5TR · LÃI & MKTG: 1,65TR",
+      "narration": "Trên hóa đơn sáu triệu, phần cứng chiếm đúng một phần tư. Ba phần tư còn lại trả cho thuật toán chống ồn, bảo hành, hệ thống bán lẻ và biên lãi của hãng.",
+      "highlight_words": [
+        "hóa",
+        "đơn",
+        "sáu",
+        "triệu",
+        "một",
+        "phần",
+        "tư"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH TAI NGHE ANC 6.000.000Đ",
+        "subtitle": "PHÂN KHÚC CHỐNG ỒN CAO CẤP",
+        "currency": "VND",
+        "retailPrice": 6000000,
+        "slices": [
+          {
+            "label": "BoM Linh kiện & Lắp ráp (25%)",
+            "amount": 1500000,
+            "color": "#0284C7"
+          },
+          {
+            "label": "R&D Thuật toán ANC & Bản quyền (15%)",
+            "amount": 900000,
+            "color": "#7C3AED"
+          },
+          {
+            "label": "Chiết khấu đại lý bán lẻ (20%)",
+            "amount": 1200000,
+            "color": "#D97706"
+          },
+          {
+            "label": "Thuế, Ship & Bảo hành đổi mới (12,5%)",
+            "amount": 750000,
+            "color": "#64748B"
+          },
+          {
+            "label": "Marketing & Lãi hãng (27,5%)",
+            "amount": 1650000,
+            "color": "#059669",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Tai Nghe 6 Triệu Có Đáng Nâng Cấp Không?",
+      "statCallout": "1,5TR PHẦN CỨNG · 4,5TR THUẬT TOÁN & HÃNG",
+      "narration": "Theo bạn tai nghe chống ồn sáu triệu có đáng nâng cấp không? Hãy thả tim, bấm đăng ký kênh và bình luận mẫu tai nghe bạn đang dùng bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "skeptical",
+      "asset_path": "art/vt-s10-tai-nghe-anc-6-trieu-bom-linh-kien/anc_headphones.jpg",
+      "source_credit": "Bò Bóc Giá · Hardware Teardown",
+      "visualProps": {
+        "caption": "Phần cứng 25% — Giá trị chênh lệch nằm ở thuật toán DSP & hệ sinh thái"
+      }
+    }
+  ]
+}

@@ -3,31 +3,71 @@
   "episodeId": "VH-S01",
   "channel": "vn-history",
   "format": "short",
-  "title": "Ngô Quyền 938: Cú tính thủy triều Bạch Đằng",
-  "subtitle": "HỒ SƠ CHIẾN DỊCH · ĐẠI VIỆT SỬ KÝ TOÀN THƯ",
+  "title": "Ngô Quyền 938: Cú tính thủy triều Bạch Đằng xóa sổ 2 vạn quân Nam Hán",
+  "subtitle": "HỒ SƠ CHIẾN DỊCH · ĐẠI VIỆT SỬ KÝ TOÀN THƯ (938)",
   "fps": 30,
-  "totalFrames": 1650,
+  "totalFrames": 1950,
   "audioFile": "audio/vh-s01-tran-bach-dang-938-bua-toan-thuy-trieu.wav",
   "english_terms": [],
   "beats": [
     {
       "id": "b01",
-      "startFrame": 0,
-      "durationFrames": 135,
-      "visual_module": "VietnamMap",
-      "kicker": "HỒ SƠ SỬ VIỆT · NĂM 938",
-      "headline": "BÀI TOÁN THỦY TRIỀU XÓA SỔ 2 VẠN QUÂN",
-      "statCallout": "1 BUỔI CHIỀU · CỬA SÔNG BẠCH ĐẰNG",
-      "narration": "Chỉ bằng một bài toán thủy triều, năm chín trăm ba mươi tám, Ngô Quyền đã xóa sổ hai vạn thủy quân Nam Hán trong đúng một buổi chiều.",
-      "keypoints": [
-        "Thời điểm: Cuối năm 938 (Mậu Tuất)",
-        "Địa điểm: Cửa sông Bạch Đằng (Quảng Ninh – Hải Phòng)"
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
+      "headline": "Đợi triều lên nhử vào, đánh lúc nước rút",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Đợi lúc triều lên, ngầm đóng cọc sắt rồi đánh lúc nước rút! Trong ba giây, bạn có biết mưu kế thủy chiến bất hủ này của ai không?",
+      "highlight_words": [
+        "triều",
+        "lên",
+        "cọc",
+        "sắt",
+        "nước",
+        "rút",
+        "ba",
+        "giây"
       ],
+      "asset_path": "art/vh-s01/cua_song_bach_dang.jpg",
+      "source_credit": "Đại Việt Sử Ký Toàn Thư · Ngoại Kỷ Quyển V",
+      "visualProps": {
+        "quote": "Đợi lúc triều lên, ngầm đóng cọc lớn đầu bịt sắt, nhử giặc vào rồi đánh lúc nước rút.",
+        "quoteLines": [
+          "Đợi lúc triều lên, ngầm đóng cọc lớn đầu bịt sắt,",
+          "nhử giặc vào rồi đánh lúc nước rút."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
+        "center": [
+          106.8,
+          20.93
+        ]
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 240,
+      "visual_module": "GeoMapV5",
+      "kicker": "MÙA ĐÔNG 938 · CỬA SÔNG BẠCH ĐẰNG",
+      "headline": "Ngô Quyền: Bài Toán Thủy Triều Xóa Sổ 2 Vạn Quân",
+      "statCallout": "NGÔ QUYỀN · NĂM 938",
+      "sfx_cue": "boom_subtle",
       "cow_mood": "strategist",
+      "narration": "Đó chính là Ngô Quyền năm chín trăm ba mươi tám! Chỉ bằng một bài toán thủy triều, ông đã xóa sổ hai vạn quân Nam Hán trong đúng một buổi chiều.",
+      "highlight_words": [
+        "Ngô",
+        "Quyền",
+        "thủy",
+        "triều",
+        "Nam",
+        "Hán"
+      ],
       "visualProps": {
         "projection": "vietnam",
-        "regionTitle": "CHIẾN TRƯỜNG CỬA SÔNG BẠCH ĐẰNG (938)",
-        "subtitle": "HƯỚNG TIẾN CÔNG THỦY QUÂN NAM HÁN",
         "fromCenter": [
           106.0,
           20.9
@@ -36,12 +76,12 @@
           106.75,
           21.0
         ],
-        "fromScale": 9000,
-        "scale": 22000,
+        "fromScale": 7500,
+        "scale": 16000,
         "highlightIsoCodes": [
           "704"
         ],
-        "showVietnamIslands": false,
+        "showVietnamIslands": true,
         "pins": [
           {
             "label": "Hải Môn (Vua Nam Hán)",
@@ -78,55 +118,69 @@
               20.93
             ],
             "label": "2 vạn quân Hoằng Tháo",
-            "color": "#991B1B",
-            "dashed": false
+            "color": "#DC2626"
           }
-        ]
-      }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-s01-tran-bach-dang-938-bua-toan-thuy-trieu/b02_relief.jpg",
+          "bounds": [
+            98.4375,
+            13.9234,
+            115.3125,
+            29.53523
+          ],
+          "zoom": 7
+        }
+      },
+      "startFrame": 180
     },
     {
-      "id": "b02",
-      "startFrame": 135,
-      "durationFrames": 135,
+      "id": "b03",
+      "durationFrames": 180,
       "visual_module": "NewspaperZoom",
-      "kicker": "CHÍNH SỬ GHI CHÉP",
-      "headline": "HOẰNG THÁO VƯỢT BIỂN TIẾN VÀO BẠCH ĐẰNG",
-      "statCallout": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · NGOẠI KỶ QUYỂN V",
+      "kicker": "CHÍNH SỬ GHI CHÉP · 938",
+      "headline": "Hoằng Tháo Vượt Biển Tiến Vào Bạch Đằng",
+      "statCallout": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ",
       "narration": "Cuối năm chín trăm ba mươi tám, vua Nam Hán sai con trai là Hoằng Tháo dẫn đại quân vượt biển tiến vào cửa sông Bạch Đằng.",
-      "keypoints": [
-        "Lưu Cung phong con là Hoằng Tháo làm Giao Vương",
-        "Vua Nam Hán đóng quân tiếp ứng ngay tại Hải Môn"
+      "highlight_words": [
+        "Hoằng",
+        "Tháo",
+        "vượt",
+        "biển",
+        "Bạch",
+        "Đằng"
       ],
-      "cow_mood": "explaining",
       "visualProps": {
         "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · NGÔ SĨ LIÊN",
         "date": "MÙA ĐÔNG NĂM MẬU TUẤT · 938",
         "docType": "NGOẠI KỶ QUYỂN V",
         "headline": "Vua Nam Hán sai Vạn Vương Hoằng Tháo đem thủy quân sang đánh",
-        "excerptBefore": "Ngô Quyền nhận định trước tướng sĩ rằng Hoằng Tháo là kẻ trẻ dại, đem quân từ xa đến mệt mỏi, ",
-        "highlightedText": "nếu ta sai người đem cọc lớn đóng ngầm ở cửa biển trước, vạt nhọn đầu mà bịt sắt, đợi nước triều lên nhử vào rồi đánh lúc triều rút thì không gì không thắng.",
-        "excerptAfter": " Vua Nam Hán Lưu Cung tự cầm quân đóng ở Hải Môn để làm thanh viện."
-      }
+        "excerptBefore": "Ngô Quyền nhận định trước tướng sĩ rằng Hoằng Tháo là kẻ trẻ dại, đem quân từ xa đến mệt mỏi,",
+        "highlightedText": "đem cọc lớn đóng ngầm ở cửa biển trước, vạt nhọn đầu bịt sắt, đợi triều lên nhử vào rồi đánh lúc triều rút.",
+        "excerptAfter": "Vua Nam Hán Lưu Cung tự cầm quân đóng ở Hải Môn để làm thanh viện."
+      },
+      "startFrame": 420
     },
     {
-      "id": "b03",
-      "startFrame": 270,
-      "durationFrames": 165,
+      "id": "b04",
+      "durationFrames": 210,
       "visual_module": "LineChart",
       "kicker": "THỦY VĂN VỊNH BẮC BỘ",
-      "headline": "BIÊN ĐỘ THỦY TRIỀU CHÊNH LỆCH TỚI 3 MÉT",
-      "statCallout": "NHẬT TRIỀU ĐỀU · LÊN CHẬM – RÚT XIẾT",
-      "narration": "Theo Đại Việt Sử Ký Toàn Thư, Ngô Quyền đã đọc vị hoàn hảo thủy văn vùng cửa biển này, nơi mực nước giữa triều lên và triều rút chênh nhau tới ba mét.",
-      "keypoints": [
-        "Triều cường (Sáng–Trưa): nước dâng ~3,2m che kín đầu cọc",
-        "Triều kiệt (Chiều): nước rút mạnh xuống ~0,5m, dòng chảy xiết"
+      "headline": "Biên Độ Thủy Triều Chênh Lệch Tới 3 Mét",
+      "statCallout": "LÊN CHẬM · RÚT XIẾT",
+      "narration": "Theo Đại Việt Sử Ký Toàn Thư, Ngô Quyền đọc vị hoàn hảo thủy văn cửa biển này. Mực nước triều lên và triều rút chênh nhau tới ba mét.",
+      "highlight_words": [
+        "thủy",
+        "văn",
+        "mực",
+        "nước",
+        "ba",
+        "mét"
       ],
-      "cow_mood": "calculating",
       "visualProps": {
         "title": "BIỂU ĐỒ MỰC NƯỚC THỦY TRIỀU SÔNG BẠCH ĐẰNG (MÉT)",
         "subtitle": "CƠ CHẾ ĐỒNG HỒ THỦY TRIỀU TRONG 1 NGÀY",
         "unit": "m",
-        "trendNegative": true,
         "points": [
           {
             "label": "06:00",
@@ -152,63 +206,77 @@
             "isDanger": true
           }
         ]
-      }
-    },
-    {
-      "id": "b04",
-      "startFrame": 435,
-      "durationFrames": 150,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "TRẬN ĐỊA CỌC NGẦM",
-      "headline": "GỖ LỚN ĐẼO NHỌN ĐẦU, BỊT SẮT DƯỚI LÒNG SÔNG",
-      "statCallout": "VŨ KHÍ ĐỊA HÌNH CHÍ MẠNG",
-      "narration": "Ông sai quân chặt gỗ lớn, đẽo nhọn đầu, bịt sắt rồi đóng ngầm thành bãi cọc dày đặc dưới lòng sông.",
-      "keypoints": [
-        "Cọc gỗ lim/táu chắc khỏe, vạt nhọn bọc mũi sắt",
-        "Đóng chênh lệch độ cao khớp chính xác mực triều"
-      ],
-      "cow_mood": "detective",
-      "visualProps": {
-        "caption": "Trận địa cọc gỗ đầu bịt sắt cắm ngầm ở hai bên cửa biển Bạch Đằng",
-        "credit": "BÒ HỌC LỊCH SỬ · TƯ LIỆU CHIẾN DỊCH 938"
-      }
+      },
+      "startFrame": 600
     },
     {
       "id": "b05",
-      "startFrame": 585,
-      "durationFrames": 150,
-      "visual_module": "VietnamMap",
-      "kicker": "PHA 1 · TRIỀU DÂNG",
-      "headline": "THUYỀN NHẸ KHIÊU CHIẾN, GIẢ THUA NHỬ ĐỊCH",
-      "statCallout": "MẶT NƯỚC PHẲNG LẶNG CHE KÍN BÃI CỌC",
-      "narration": "Đúng giờ nước triều dâng cao che kín mũi cọc, Ngô Quyền tung thuyền nhẹ ra khiêu chiến rồi giả vờ thua chạy.",
-      "keypoints": [
-        "Thuyền nhẹ Đại Việt mớn nước nông, cơ động cao",
-        "Giả thua rút ngược dòng kéo quân địch qua bãi cọc"
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "TRẬN ĐỊA CỌC NGẦM",
+      "headline": "Gỗ Lớn Đẽo Nhọn Đầu, Bịt Sắt Dưới Lòng Sông",
+      "statCallout": "VŨ KHÍ ĐỊA HÌNH CHÍ MẠNG",
+      "narration": "Ông sai quân chặt gỗ lớn, đẽo nhọn đầu, bịt sắt rồi đóng ngầm thành bãi cọc dày đặc dưới lòng sông.",
+      "highlight_words": [
+        "gỗ",
+        "lớn",
+        "bịt",
+        "sắt",
+        "bãi",
+        "cọc"
       ],
-      "cow_mood": "strategist",
+      "asset_path": "art/vh-s01/bach_dang_stakes.jpg",
+      "source_credit": "Tư liệu hiện vật · Cọc gỗ Bạch Đằng",
+      "visualProps": {
+        "center": [
+          106.8,
+          20.93
+        ],
+        "depthText": "CỌC BỊT SẮT",
+        "storyTakeaway": "Cọc gỗ lim đẽo nhọn đầu, bọc sắt đóng ngầm theo đúng mực triều"
+      },
+      "startFrame": 810
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "PHA 1 · TRIỀU DÂNG",
+      "headline": "Thuyền Nhẹ Khiêu Chiến, Giả Thua Nhử Địch",
+      "statCallout": "CHỦ ĐỘNG KHÓA BẪY",
+      "cow_mood": "detective",
+      "narration": "Đúng giờ triều dâng che kín mũi cọc, Ngô Quyền tung thuyền nhẹ ra khiêu chiến rồi giả thua. Hoằng Tháo trúng kế, thúc thuyền nặng vượt qua bãi cọc.",
+      "highlight_words": [
+        "triều",
+        "dâng",
+        "thuyền",
+        "nhẹ",
+        "giả",
+        "thua",
+        "trúng",
+        "kế"
+      ],
       "visualProps": {
         "projection": "vietnam",
-        "regionTitle": "PHA 1: NHỬ ĐỊCH LÚC TRIỀU CƯỜNG",
-        "subtitle": "THUYỀN NHẸ ĐẠI VIỆT KÉO ĐỊCH VÀO SÂU TRONG SÔNG",
         "fromCenter": [
-          106.75,
-          21.0
+          106.82,
+          20.93
         ],
         "center": [
-          106.75,
-          20.98
+          106.78,
+          20.95
         ],
-        "fromScale": 22000,
-        "scale": 26000,
+        "fromScale": 18000,
+        "scale": 24000,
         "highlightIsoCodes": [
           "704"
         ],
+        "showVietnamIslands": true,
         "pins": [
           {
             "label": "Cửa biển Bạch Đằng",
-            "lon": 106.98,
-            "lat": 20.85,
+            "lon": 106.95,
+            "lat": 20.86,
             "tag": "TRIỀU LÊN"
           },
           {
@@ -219,125 +287,107 @@
             "isDanger": true
           },
           {
-            "label": "Thượng lưu (Phục binh)",
-            "lon": 106.62,
-            "lat": 21.02,
-            "tag": "NGÔ QUYỀN"
+            "label": "Thượng lưu",
+            "lon": 106.64,
+            "lat": 21.01,
+            "tag": "PHỤC BINH"
           }
         ],
         "routes": [
           {
             "from": [
-              106.98,
-              20.85
+              106.95,
+              20.86
             ],
             "via": [
               106.8,
               20.93
             ],
             "to": [
-              106.65,
-              21.0
+              106.67,
+              20.99
             ],
             "label": "Hoằng Tháo đuổi theo",
-            "color": "#991B1B",
-            "dashed": false
+            "color": "#DC2626"
           },
           {
             "from": [
-              106.88,
-              20.89
-            ],
-            "via": [
-              106.74,
-              20.97
+              106.86,
+              20.9
             ],
             "to": [
-              106.62,
-              21.02
+              106.64,
+              21.01
             ],
             "label": "Thuyền nhẹ giả thua",
-            "color": "#D97706",
+            "color": "#F59E0B",
             "dashed": true
           }
-        ]
-      }
-    },
-    {
-      "id": "b06",
-      "startFrame": 735,
-      "durationFrames": 150,
-      "visual_module": "SplitCompare",
-      "kicker": "TƯƠNG QUAN THỦY CHIẾN",
-      "headline": "THUYỀN LỚN ĐÁY SÂU VS THUYỀN NHẸ CƠ ĐỘNG",
-      "statCallout": "ƯU THẾ CHIẾN THUYỀN BIẾN THÀNH TỬ HUYỆT",
-      "narration": "Hoằng Tháo trúng kế, thúc toàn bộ chiến thuyền hạng nặng vượt qua bãi cọc mà không hề hay biết.",
-      "keypoints": [
-        "Thuyền Nam Hán lớn, mớn nước sâu, khó quay đầu khi nước cạn",
-        "Thuyền Đại Việt nhỏ gọn, lướt dễ dàng qua khe cọc"
-      ],
-      "cow_mood": "skeptical",
-      "visualProps": {
-        "title": "SO SÁNH CHIẾN THUYỀN TRÊN SÔNG BẠCH ĐẰNG",
-        "left": {
-          "title": "THỦY QUÂN NAM HÁN",
-          "badge": "2 VẠN QUÂN",
-          "value": "ĐÁY SÂU",
-          "bullets": [
-            "Chiến thuyền biển cỡ lớn, cồng kềnh",
-            "Mớn nước sâu, cực kỳ khó xoay trở",
-            "Chủ quan đuổi sâu vào cửa sông lạ"
-          ]
-        },
-        "right": {
-          "title": "QUÂN NGÔ QUYỀN",
-          "badge": "CHỦ ĐỘNG ĐỊA HÌNH",
-          "value": "CƠ ĐỘNG",
-          "bullets": [
-            "Thuyền nhẹ mớn nước nông, luồn lách nhanh",
-            "Nắm chắc vị trí khe hở giữa bãi cọc",
-            "Khóa chặt thời điểm triều rút buổi chiều"
+        ],
+        "phases": [
+          {
+            "timeTag": "PHA 1",
+            "label": "Triều lên nhử địch",
+            "active": true
+          },
+          {
+            "timeTag": "PHA 2",
+            "label": "Triều rút phản công",
+            "active": false
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-s01-tran-bach-dang-938-bua-toan-thuy-trieu/b06_relief.jpg",
+          "bounds": [
+            102.65625,
+            17.97873,
+            111.09375,
+            24.52713
           ],
-          "isWinner": true
+          "zoom": 8
         }
-      }
+      },
+      "startFrame": 990
     },
     {
       "id": "b07",
-      "startFrame": 885,
-      "durationFrames": 165,
-      "visual_module": "VietnamMap",
+      "durationFrames": 210,
+      "visual_module": "TacticalBattleV5",
       "kicker": "PHA 2 · TRIỀU RÚT BUỔI CHIỀU",
-      "headline": "PHẢN CÔNG TỔNG LỰC — KHÓA CHẶT ĐƯỜNG RÚT",
-      "statCallout": "THUẬN DÒNG ĐÁNH XUÔI · PHỤC BINH 2 BỜ",
-      "narration": "Đợi đến buổi chiều khi nước triều rút xiết, Ngô Quyền phát lệnh phản công tổng lực từ thượng lưu đánh xuống.",
-      "keypoints": [
-        "Chủ lực Ngô Quyền đánh xuôi dòng từ thượng lưu",
-        "Phục binh hai bờ đổ ra chặn đường thoát về biển"
+      "headline": "Phản Công Tổng Lực — Khóa Chặt Đường Rút",
+      "statCallout": "THUYỀN ĐỊCH VỠ TAN TRÊN CỌC",
+      "narration": "Đợi chiều đến khi nước rút xiết, Ngô Quyền phát lệnh phản công từ thượng lưu đánh xuống. Thuyền lớn Nam Hán đâm thẳng vào bãi cọc vỡ tan tành.",
+      "highlight_words": [
+        "nước",
+        "rút",
+        "phản",
+        "công",
+        "bãi",
+        "cọc",
+        "vỡ",
+        "tan"
       ],
-      "cow_mood": "amazed",
       "visualProps": {
         "projection": "vietnam",
-        "regionTitle": "PHA 2: TỔNG PHẢN CÔNG LÚC TRIỀU RÚT",
-        "subtitle": "DÒNG NƯỚC RÚT XIẾT ĐẨY THUYỀN ĐỊCH VÀO BÃI CỌC",
         "fromCenter": [
-          106.75,
-          20.98
+          106.78,
+          20.95
         ],
         "center": [
-          106.78,
-          20.96
+          106.8,
+          20.93
         ],
-        "fromScale": 26000,
-        "scale": 28000,
+        "fromScale": 24000,
+        "scale": 27000,
         "highlightIsoCodes": [
           "704"
         ],
+        "showVietnamIslands": true,
         "pins": [
           {
             "label": "Chủ lực Ngô Quyền",
-            "lon": 106.62,
-            "lat": 21.02,
+            "lon": 106.64,
+            "lat": 21.01,
             "tag": "XUÔI DÒNG"
           },
           {
@@ -346,70 +396,74 @@
             "lat": 20.93,
             "tag": "SẬP BẪY",
             "isDanger": true
-          },
+          }
+        ],
+        "clashes": [
           {
-            "label": "Đường ra biển bị khóa",
-            "lon": 106.98,
-            "lat": 20.85,
-            "tag": "VỠ TRẬN",
-            "isDanger": true
+            "lon": 106.8,
+            "lat": 20.93,
+            "label": "CHẶN ĐỨNG NAM HÁN",
+            "delayFrames": 32
           }
         ],
         "routes": [
           {
             "from": [
-              106.62,
-              21.02
-            ],
-            "via": [
-              106.71,
-              20.97
+              106.64,
+              21.01
             ],
             "to": [
               106.8,
               20.93
             ],
             "label": "Phản công xuôi dòng",
-            "color": "#D97706",
-            "dashed": false
+            "color": "#FCD34D"
+          }
+        ],
+        "phases": [
+          {
+            "timeTag": "PHA 1",
+            "label": "Triều lên nhử địch",
+            "active": false
           },
           {
-            "from": [
-              106.7,
-              21.08
-            ],
-            "via": [
-              106.76,
-              21.0
-            ],
-            "to": [
-              106.8,
-              20.93
-            ],
-            "label": "Phục binh bờ Bắc",
-            "color": "#F59E0B",
-            "dashed": true
+            "timeTag": "PHA 2",
+            "label": "Triều rút phản công",
+            "active": true
           }
-        ]
-      }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-s01-tran-bach-dang-938-bua-toan-thuy-trieu/b07_relief.jpg",
+          "bounds": [
+            104.0625,
+            17.97873,
+            109.6875,
+            23.24135
+          ],
+          "zoom": 8
+        }
+      },
+      "startFrame": 1200
     },
     {
       "id": "b08",
-      "startFrame": 1050,
-      "durationFrames": 150,
+      "durationFrames": 180,
       "visual_module": "BarChart",
-      "kicker": "CÚ SẬP BẪY KHỦNG KHIẾP",
-      "headline": "THUYỀN VỠ TAN TRÊN BÃI CỌC SẮT",
-      "statCallout": "QUÂN NAM HÁN CHẾT QUÁ NỬA",
-      "narration": "Chiến thuyền Nam Hán cồng kềnh bị dòng nước đẩy ngược, đâm thẳng vào hàng cọc sắt vỡ tan tành.",
-      "keypoints": [
-        "Thuyền lớn mắc cạn, nghiêng lật và thủng đáy hàng loạt",
-        "Không kịp triển khai đội hình chiến đấu"
+      "kicker": "KẾT CỤC CHIẾN DỊCH · 938",
+      "headline": "Hoằng Tháo Tử Trận, Quân Nam Hán Chết Quá Nửa",
+      "statCallout": "VIỆN BINH KHÔNG KỊP CỨU",
+      "narration": "Hoằng Tháo tử trận ngay trên sông, quân Nam Hán chết quá nửa. Vua Nam Hán ngoài Hải Môn nghe tin đành khóc thương rút quân về nước.",
+      "highlight_words": [
+        "Hoằng",
+        "Tháo",
+        "tử",
+        "trận",
+        "rút",
+        "quân"
       ],
-      "cow_mood": "shocked",
       "visualProps": {
-        "title": "HIỆU ỨNG BÃI CỌC KHI TRIỀU RÚT (ƯỚC TÍNH CHIẾN DỊCH)",
-        "subtitle": "BIÊN ĐỘ NƯỚC RÚT & TỔN THẤT THỦY QUÂN NAM HÁN",
+        "title": "HIỆU ỨNG BÃI CỌC KHI TRIỀU RÚT (CHIẾN DỊCH 938)",
+        "subtitle": "BIÊN ĐỘ NƯỚC & TỔN THẤT THỦY QUÂN NAM HÁN",
         "unit": "%",
         "bars": [
           {
@@ -436,89 +490,67 @@
             "isDanger": true
           }
         ]
-      }
+      },
+      "startFrame": 1410
     },
     {
       "id": "b09",
-      "startFrame": 1200,
-      "durationFrames": 150,
-      "visual_module": "NewspaperZoom",
-      "kicker": "KẾT CỤC CHIẾN DỊCH",
-      "headline": "HOẰNG THÁO TỬ TRẬN, VUA NAM HÁN KHÓC RÚT QUÂN",
-      "statCallout": "VIỆN BINH HẢI MÔN KHÔNG KỊP CỨU",
-      "narration": "Hoằng Tháo tử trận, quân Nam Hán chết quá nửa, vua Nam Hán ngoài Hải Môn đành khóc thương rút quân về nước.",
-      "keypoints": [
-        "Lưu Hoằng Tháo chết ngay trên sông Bạch Đằng",
-        "Lưu Cung ở Hải Môn thu tàn quân rút chạy, bỏ hẳn mộng xâm lược"
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BƯỚC NGOẶT NGÀN NĂM",
+      "headline": "Khép Lại Hơn 1.000 Năm Bắc Thuộc",
+      "statCallout": "MỞ KỶ NGUYÊN ĐỘC LẬP (939)",
+      "narration": "Chiến thắng chớp nhoáng này đã khép lại hơn một nghìn năm Bắc thuộc. Từ đây, dân tộc Việt Nam bước vào kỷ nguyên độc lập tự chủ lâu dài.",
+      "highlight_words": [
+        "một",
+        "nghìn",
+        "năm",
+        "Bắc",
+        "thuộc",
+        "độc",
+        "lập"
       ],
-      "cow_mood": "solemn",
+      "asset_path": "art/vh-s01/den_ngo_quyen.jpg",
+      "source_credit": "Di tích Đền Ngô Quyền · Đường Lâm",
       "visualProps": {
-        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · KỶ NHÀ NGÔ",
-        "date": "NĂM 938 – 939",
-        "docType": "KẾT CỤC TRẬN BẠCH ĐẰNG",
-        "headline": "Hoằng Tháo tử trận, nhà Nam Hán chấm dứt mộng xâm lấn Giao Châu",
-        "excerptBefore": "Nước triều xuống mạnh, thuyền giặc mắc cọc lật úp, quân Nam Hán chết quá nửa. ",
-        "highlightedText": "Hoằng Tháo tử trận. Vua Nam Hán nghe tin thương khóc, thu nhặt quân còn sót rút về.",
-        "excerptAfter": " Mùa xuân năm Kỷ Hợi (939), Ngô Quyền xưng Vương, đóng đô ở Cổ Loa."
-      }
+        "center": [
+          105.88,
+          21.11
+        ],
+        "depthText": "938 · ĐỘC LẬP",
+        "storyTakeaway": "Năm 939, Ngô Quyền xưng Vương, định đô Cổ Loa — mở nền tự chủ!"
+      },
+      "startFrame": 1590
     },
     {
       "id": "b10",
-      "startFrame": 1350,
-      "durationFrames": 165,
-      "visual_module": "SplitCompare",
-      "kicker": "BƯỚC NGOẶT LỊCH SỬ",
-      "headline": "KHÉP LẠI HƠN 1.000 NĂM BẮC THUỘC",
-      "statCallout": "MỞ RA KỶ NGUYÊN ĐỘC LẬP TỰ CHỦ (939)",
-      "narration": "Chiến thắng chớp nhoáng này đã khép lại hơn một nghìn năm Bắc thuộc, mở ra kỷ nguyên độc lập tự chủ của dân tộc.",
-      "keypoints": [
-        "Năm 939: Ngô Quyền xưng Vương, định đô Cổ Loa",
-        "Bạch Đằng 938 trở thành mẫu mực nghệ thuật thủy chiến Đại Việt"
-      ],
-      "cow_mood": "amazed",
-      "visualProps": {
-        "title": "TRƯỚC VÀ SAU TRẬN BẠCH ĐẰNG NĂM 938",
-        "left": {
-          "title": "TRƯỚC NĂM 938",
-          "badge": "179 TCN – 938",
-          "value": ">1.000 NĂM",
-          "bullets": [
-            "Hơn một thiên niên kỷ Bắc thuộc",
-            "Liên tục bị các triều đại phương Bắc đô hộ",
-            "Chính quyền tự chủ họ Khúc, họ Dương còn non trẻ"
-          ]
-        },
-        "right": {
-          "title": "SAU NĂM 938",
-          "badge": "TỪ 939 TRỞ ĐI",
-          "value": "ĐỘC LẬP",
-          "bullets": [
-            "Ngô Quyền xưng Vương, lập triều đại chính thống",
-            "Khẳng định chủ quyền vững chắc suốt nghìn năm",
-            "Đặt nền móng cho Đinh – Lê – Lý – Trần"
-          ],
-          "isWinner": true
-        }
-      }
-    },
-    {
-      "id": "b11",
-      "startFrame": 1515,
-      "durationFrames": 135,
-      "visual_module": "KenBurnsPhoto",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
       "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
-      "headline": "TRẬN THỦY CHIẾN VĨ ĐẠI NHẤT SỬ VIỆT?",
-      "statCallout": "BÌNH LUẬN BÊN DƯỚI & FOLLOW BÒ HỌC LỊCH SỬ",
-      "narration": "Theo bạn, trận thủy chiến nào vĩ đại nhất lịch sử Việt Nam? Bình luận bên dưới nhé.",
-      "keypoints": [
-        "Bạch Đằng 938 (Ngô Quyền) · Bạch Đằng 1288 (Trần Hưng Đạo)",
-        "Rạch Gầm – Xoài Mút 1785 (Nguyễn Huệ)"
-      ],
+      "headline": "Trận Thủy Chiến Vĩ Đại Nhất Sử Việt?",
+      "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
       "cow_mood": "explaining",
+      "narration": "Theo bạn, trận thủy chiến nào vĩ đại nhất lịch sử Việt Nam? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": [
+        "thủy",
+        "chiến",
+        "vĩ",
+        "đại",
+        "thả",
+        "tim",
+        "đăng",
+        "ký"
+      ],
+      "asset_path": "art/vh-s01/vietnam_relief_map.jpg",
+      "source_credit": "Bò Học Lịch Sử · @BoHocLichSu",
       "visualProps": {
-        "caption": "Bạch Đằng 938, Bạch Đằng 1288 hay Rạch Gầm – Xoài Mút 1785?",
-        "credit": "@BOHOCLICHSU · VH-S01"
-      }
+        "center": [
+          106.8,
+          20.93
+        ],
+        "storyTakeaway": "Bạch Đằng 938, Bạch Đằng 1288 hay Rạch Gầm – Xoài Mút 1785?"
+      },
+      "startFrame": 1770
     }
   ]
 }

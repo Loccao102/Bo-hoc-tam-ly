@@ -1,0 +1,62 @@
+{
+  "b01": {
+    "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b01_relief.jpg",
+    "bounds": [
+      -180.0,
+      0.0,
+      0.0,
+      85.05113
+    ],
+    "zoom": 3
+  },
+  "b03": {
+    "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b03_relief.jpg",
+    "bounds": [
+      -180.0,
+      0.0,
+      0.0,
+      85.05113
+    ],
+    "zoom": 3
+  },
+  "b05": {
+    "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b05_relief.jpg",
+    "bounds": [
+      -180.0,
+      0.0,
+      0.0,
+      85.05113
+    ],
+    "zoom": 3
+  },
+  "b08": {
+    "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b08_relief.jpg",
+    "bounds": [
+      -157.5,
+      21.94305,
+      -22.5,
+      82.67628
+    ],
+    "zoom": 4
+  },
+  "b09": {
+    "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b09_relief.jpg",
+    "bounds": [
+      -180.0,
+      0.0,
+      0.0,
+      85.05113
+    ],
+    "zoom": 3
+  },
+  "b10": {
+    "src": "maps/gg-s20-why-nobody-lives-in-80-pct-of-canada-shield/b10_relief.jpg",
+    "bounds": [
+      -135.0,
+      0.0,
+      0.0,
+      85.05113
+    ],
+    "zoom": 3
+  }
+}

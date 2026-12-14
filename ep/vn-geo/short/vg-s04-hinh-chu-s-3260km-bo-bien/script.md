@@ -2,9 +2,8 @@
 
 - **Episode ID:** `VG-S04`
 - **Channel:** `vn-geo` — **Bò Học Địa Lý** (`@BoHocDiaLy`)
-- **Engine:** `ENGINE_C_GEO_CARTOGRAPHY` (v6 Mixed-Media)
-- **Format:** `SHORT` (9:16 · ~58s · VieNeu-TTS 1.12x)
-- **Word Count:** ~170 từ
+- **Engine:** `ENGINE_C_GEO_CARTOGRAPHY` (v8 Mixed-Media)
+- **Format:** `SHORT` (9:16 · ~68s · VieNeu-TTS 1.12x)
 - **English Terms:** `["logistics", "container", "Singapore", "GDP", "DWT"]`
 - **Verified Evidence & Sources:**
   - Đường bờ biển Việt Nam dài **3.260 km** (Móng Cái – Hà Tiên), chiều dài Bắc – Nam ~**1.650 km**, nơi hẹp nhất tại **Quảng Bình** chưa đầy **50 km**; hai quần đảo **Hoàng Sa** và **Trường Sa** án ngữ Biển Đông.
@@ -13,13 +12,14 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (8 Beats)
+## TTS-Ready Vietnamese Narration (9 Beats)
 
-1. Sở hữu hơn ba nghìn hai trăm cây số bờ biển sát tuyến tàu nhộn nhịp nhất thế giới, nhưng chi phí vận chuyển ở Việt Nam vẫn cao hơn trung bình toàn cầu. Đó là nghịch lý của dáng hình chữ S.
-2. Nhìn từ biển, Việt Nam là mỏ vàng logistics. Mặt tiền hướng thẳng ra Biển Đông, với các cảng nước sâu như Lạch Huyện hay Cái Mép Thị Vải đón tàu container đi thẳng sang Mỹ và châu Âu.
-3. Nhờ luồng nước sâu tự nhiên hiếm có, siêu tàu trọng tải hai trăm nghìn tấn có thể cập thẳng cảng Việt Nam mà không cần trung chuyển qua Singapore.
-4. Nhưng nhìn vào đất liền, dải đất kéo dài hơn một nghìn sáu trăm cây số, chỗ hẹp nhất ở Quảng Bình chưa tới năm mươi cây số, cộng dãy Trường Sơn chạy sát biển lại là thử thách lớn.
-5. Mọi luồng hàng giữa hai cực kinh tế Hà Nội và Thành phố Hồ Chí Minh chủ yếu chạy xe tải theo trục dọc hẹp, vượt liên tiếp đèo dốc miền Trung khiến chi phí vận tải đội lên rất cao.
-6. Kết quả là chi phí logistics của Việt Nam lên tới gần mười bảy phần trăm GDP, cao hơn đáng kể so với mức trung bình thế giới chỉ khoảng mười một phần trăm.
-7. Để biến dáng chữ S thành mỏ vàng thực thụ, vận tải biển ven bờ kết nối cảng Bắc Trung Nam cùng hệ thống đường sắt tốc độ cao đang là hai lời giải chiến lược nhất.
-8. Theo bạn, đường sắt tốc độ cao hay vận tải biển ven bờ sẽ giải bài toán chi phí logistics của Việt Nam nhanh hơn? Bình luận bên dưới nhé.
+1. Việt Nam có hơn ba nghìn hai trăm cây số bờ biển sát tuyến tàu nhộn nhịp nhất thế giới. Nhưng phí vận chuyển vẫn cao hơn trung bình toàn cầu.
+2. Nhìn từ biển, Việt Nam là mỏ vàng vận tải. Mặt tiền hướng thẳng Biển Đông với các cảng nước sâu đi thẳng Mỹ và châu Âu.
+3. Từ Lạch Huyện đến Cái Mép, siêu tàu hai trăm nghìn tấn có thể cập thẳng mà không cần trung chuyển qua Singapore.
+4. Nhưng trong đất liền, dải đất dài hơn một nghìn sáu trăm cây số lại là thử thách. Nơi hẹp nhất ở Quảng Bình chưa tới năm mươi cây số.
+5. Hàng hóa giữa Hà Nội và Thành phố Hồ Chí Minh chủ yếu chạy xe tải vượt liên tiếp đèo dốc miền Trung, đẩy chi phí tăng vọt.
+6. Kết quả là chi phí logistics của Việt Nam lên tới gần mười bảy phần trăm GDP, cao hơn hẳn mức mười một phần trăm của thế giới.
+7. Để mở khóa mỏ vàng chữ S, vận tải biển ven bờ kết nối ba miền và đường sắt tốc độ cao là hai lời giải chiến lược.
+8. Chuyển dịch hàng hóa từ xe tải sang đường sắt và đường biển sẽ tiết kiệm hàng chục tỷ đô la mỗi năm.
+9. Theo bạn, đường sắt tốc độ cao hay vận tải biển ven bờ sẽ giảm phí nhanh hơn? Hãy thả tim, đăng ký kênh và bình luận nhé.

@@ -1,0 +1,229 @@
+{
+  "id": "VS-S02",
+  "episodeId": "VS-S02",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Gegenpressing Của Klopp: Vì Sao Mất Bóng Xong Cướp Lại Ngay Lại Nguy Hiểm Hơn Cả Số 10?",
+  "subtitle": "SKY SPORTS MNF × THE ATHLETIC STYLE · SA BÀN 90'",
+  "fps": 30,
+  "totalFrames": 2070,
+  "english_terms": [
+    "Jurgen Klopp", "Gegenpressing", "Liverpool", "Anfield", "Borussia Dortmund",
+    "Premier League", "Mohamed Salah", "Roberto Firmino", "Sadio Mane",
+    "Pep Guardiola", "PPDA", "counter-press", "playmaker", "xG", "Opta", "FBref"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 270,
+      "visual_module": "BreakingNews",
+      "kicker": "PHÂN TÍCH CHIẾN THUẬT · PREMIER LEAGUE",
+      "headline": "Không Số 10 Nào Kiến Tạo Giỏi Bằng Gegenpressing",
+      "statCallout": "GEGENPRESSING · 6 GIÂY",
+      "narration": "Jurgen Klopp từng nói không có số mười nào trên thế giới giỏi kiến tạo bằng chiến thuật Gegenpressing. Và số liệu thực tế chứng minh ông đúng hoàn toàn.",
+      "highlight_words": ["Jurgen Klopp", "Gegenpressing"],
+      "asset_path": "art/vs-s02/anfield_stadium.jpg",
+      "cutout_path": "art/vs-s02/mohamed_salah_cutout.png",
+      "source_credit": "Wikimedia Commons · Mohamed Salah & Anfield",
+      "visualProps": {
+        "badge": "VŨ KHÍ GEGENPRESSING",
+        "desk": "SA BÀN 90' · PHÒNG TIN NGOẠI HẠNG ANH",
+        "depthText": "PRESS",
+        "newsHeadline": "Mất bóng xong cướp lại ngay: Biến sai lầm thành đường kiến tạo sắc lẹm nhất",
+        "ticker": "TIN NÓNG SA BÀN 90'  ◆  LIVERPOOL PPDA < 9  ◆  BẪY VÂY ÉP 5-6 GIÂY  ◆  DẪN ĐẦU HIGH TURNOVERS  ◆  ",
+        "facts": [
+          { "label": "KHỞI NGUỒN", "value": "DORTMUND" },
+          { "label": "PPDA 19/20", "value": "8.1 (<9)" },
+          { "label": "ĐIỂM VÔ ĐỊCH", "value": "99 ĐIỂM" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 270,
+      "durationFrames": 270,
+      "visual_module": "DramaQuote",
+      "kicker": "TRIẾT LÝ TỪ NƯỚC ĐỨC · BORUSSIA DORTMUND",
+      "headline": "Phản Pressing Ngay Khoảnh Khắc Vừa Mất Bóng",
+      "statCallout": "COUNTER-PRESS",
+      "narration": "Gegenpressing trong tiếng Đức nghĩa là phản pressing ngay lập tức sau khi mất bóng. Thông thường, khi mất bóng, cả đội sẽ chạy lùi về sân nhà lập hàng phòng ngự.",
+      "highlight_words": ["Gegenpressing", "pressing", "mất bóng"],
+      "asset_path": "art/vs-s02/westfalenstadion.jpg",
+      "cutout_path": "art/vs-s02/sadio_mane_cutout.png",
+      "source_credit": "Wikimedia Commons · Westfalenstadion & Sadio Mané",
+      "visualProps": {
+        "speaker": "JÜRGEN KLOPP · TRIẾT LÝ PHẢN PRESSING",
+        "context": "BORUSSIA DORTMUND → LIVERPOOL",
+        "quoteBefore": "\"No playmaker in the world can be as good as ",
+        "quoteHighlight": "a good counter-pressing situation right after losing possession",
+        "quoteAfter": "\" — chân chuyền nguy hiểm nhất chính là khoảnh khắc cướp lại bóng.",
+        "consequence": "Thay vì chạy lùi về sân nhà, cả khối đội hình lao thẳng vào người cầm bóng."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 540,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "SA BÀN 2.5D · BẪY BẦY SÓI 5–6 GIÂY",
+      "headline": "Ba Đến Bốn Cầu Thủ Khóa Chặt Mọi Góc Chuyền",
+      "statCallout": "QUY TẮC 5–6 GIÂY",
+      "narration": "Nhưng Klopp làm ngược lại. Trong năm đến sáu giây đầu tiên sau khi mất bóng, ba đến bốn cầu thủ gần nhất lập tức áp sát khóa mọi góc chuyền của đối thủ.",
+      "highlight_words": ["Klopp", "năm đến sáu giây", "khóa mọi góc chuyền"],
+      "visualProps": {
+        "matchTitle": "BẪY COUNTER-PRESS 5–6 GIÂY TẦM CAO",
+        "formation": "4-3-3 WOLFPACK",
+        "homeXg": 2.52,
+        "awayXg": 0.64,
+        "possessionHome": 60,
+        "statNote": "3–4 CẦU THỦ ĐÓNG KÍN GÓC CHUYỀN",
+        "boxLinkNumbers": [9, 10, 11],
+        "telestratorNumbers": [9, 11],
+        "ballPath": [
+          { "t": 0.0, "x": 74, "y": 48, "loft": 0.1 },
+          { "t": 0.4, "x": 76, "y": 50, "loft": 0.1 },
+          { "t": 1.0, "x": 83, "y": 38, "loft": 0.2 }
+        ],
+        "players": [
+          { "number": 11, "label": "SALAH", "team": "home", "keyframes": [{"t":0,"x":70,"y":72},{"t":0.5,"x":74,"y":58},{"t":1,"x":76,"y":52}] },
+          { "number": 9, "label": "FIRMINO", "team": "home", "keyframes": [{"t":0,"x":78,"y":42},{"t":0.5,"x":77,"y":46},{"t":1,"x":78,"y":48}] },
+          { "number": 10, "label": "MANE", "team": "home", "keyframes": [{"t":0,"x":70,"y":24},{"t":0.5,"x":74,"y":36},{"t":1,"x":82,"y":38}] },
+          { "number": 14, "label": "HENDERSON", "team": "home", "x": 62, "y": 62, "endX": 68, "endY": 58 },
+          { "number": 6, "label": "OPP6", "team": "away", "x": 76, "y": 50 },
+          { "number": 4, "label": "OPP4", "team": "away", "x": 86, "y": 36, "endX": 88, "endY": 28 },
+          { "number": 5, "label": "OPP5", "team": "away", "x": 86, "y": 64, "endX": 88, "endY": 72 }
+        ],
+        "arrows": [
+          { "from": [70, 72], "to": [76, 52], "dashed": false, "label": "ÉP HƯỚNG" },
+          { "from": [78, 42], "to": [77, 48], "dashed": false, "label": "KHÓA TRỤC" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 870,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "KHOA HỌC CHUYỂN TRẠNG · KHOẢNG TRỐNG MỞ RỘNG",
+      "headline": "Hàng Thủ Đối Phương Vừa Mở Đội Hình Là Bị Đâm Thẳng",
+      "statCallout": "1–2 NHỊP ĐỐI MẶT GK",
+      "narration": "Lý do cực kỳ khoa học. Đúng khoảnh khắc đối thủ vừa cướp bóng, đội hình họ bắt đầu mở rộng để phản công. Khoảng trống giữa các trung vệ lộ ra lớn nhất.",
+      "highlight_words": ["khoa học", "mở rộng", "trung vệ"],
+      "visualProps": {
+        "matchTitle": "KHOẢNG TRỐNG GIỮA 2 TRUNG VỆ KHI ĐỐI THỦ MỞ BÓNG",
+        "formation": "HIGH TURNOVER",
+        "homeXg": 2.84,
+        "awayXg": 0.59,
+        "possessionHome": 61,
+        "statNote": "CƯỚP BÓNG → 2 NHỊP DỨT ĐIỂM",
+        "telestratorNumbers": [9, 11],
+        "ballPath": [
+          { "t": 0.0, "x": 76, "y": 50, "loft": 0.1 },
+          { "t": 0.45, "x": 84, "y": 48, "loft": 0.15 },
+          { "t": 1.0, "x": 93, "y": 50, "loft": 0.25 }
+        ],
+        "players": [
+          { "number": 9, "label": "FIRMINO", "team": "home", "x": 76, "y": 50 },
+          { "number": 11, "label": "SALAH", "team": "home", "keyframes": [{"t":0,"x":76,"y":64},{"t":0.5,"x":86,"y":56},{"t":1,"x":93,"y":50}] },
+          { "number": 10, "label": "MANE", "team": "home", "keyframes": [{"t":0,"x":74,"y":30},{"t":0.5,"x":85,"y":36},{"t":1,"x":90,"y":42}] },
+          { "number": 4, "label": "CB", "team": "away", "x": 86, "y": 28, "endX": 88, "endY": 20 },
+          { "number": 5, "label": "CB", "team": "away", "x": 86, "y": 72, "endX": 88, "endY": 80 },
+          { "number": 1, "label": "GK", "team": "away", "x": 96, "y": 50 }
+        ],
+        "arrows": [
+          { "from": [76, 50], "to": [92, 50], "dashed": false, "label": "XUYÊN KHE 2 TRUNG VỆ" }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1200,
+      "durationFrames": 270,
+      "visual_module": "PlayerStatCard",
+      "kicker": "MŨI NHỌN KẾT LIỄU · MOHAMED SALAH",
+      "headline": "Một Đến Hai Đường Chuyền Là Đối Mặt Thủ Môn",
+      "statCallout": "CHỈ SỐ TẠO CƠ HỘI TẦM CAO",
+      "narration": "Nếu bạn cướp lại bóng ngay tại một phần ba cuối sân lúc đó, chỉ cần một đến hai đường chuyền là đối mặt thủ môn. Hàng thủ đối phương hoàn toàn chưa kịp định hình.",
+      "highlight_words": ["một phần ba cuối sân", "đối mặt thủ môn"],
+      "asset_path": "art/vs-s02/anfield_stadium.jpg",
+      "cutout_path": "art/vs-s02/mohamed_salah_cutout.png",
+      "source_credit": "Wikimedia Commons · Mohamed Salah & Anfield",
+      "visualProps": {
+        "playerName": "MOHAMED SALAH",
+        "jerseyNumber": "11",
+        "clubSeason": "LIVERPOOL · ĐỈNH CAO 2019–20",
+        "rating": "9.3",
+        "axes": [
+          { "label": "Pressing tầm cao", "value": 91 },
+          { "label": "Bứt tốc chuyển trạng", "value": 97 },
+          { "label": "Dứt điểm đối mặt", "value": 94 },
+          { "label": "Chọn vị trí khe CB", "value": 95 },
+          { "label": "Kiến tạo 1 chạm", "value": 89 },
+          { "label": "Cường độ cả trận", "value": 92 }
+        ],
+        "kpis": [
+          { "label": "PPDA ĐỘI BÓNG", "value": "8.1 (<9)", "accent": true },
+          { "label": "ĐIỂM VÔ ĐỊCH", "value": "99 PTS" },
+          { "label": "BÀN THẮNG", "value": "85 BÀN" }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1470,
+      "durationFrames": 300,
+      "visual_module": "BarChart",
+      "kicker": "DỮ LIỆU OPTA & FBREF · LIVERPOOL 2019–20",
+      "headline": "Đứng Đầu Ngoại Hạng Anh Về Cướp Bóng Tầm Cao",
+      "statCallout": "PPDA < 9 · 99 ĐIỂM",
+      "narration": "Mùa giải vô địch hai nghìn không trăm mười chín hai mươi, Liverpool đạt chỉ số PPDA dưới chín. Họ đứng đầu Ngoại hạng Anh về số cú sút từ các pha cướp bóng tầm cao.",
+      "highlight_words": ["Liverpool", "PPDA", "Ngoại hạng Anh"],
+      "visualProps": {
+        "title": "HIỆU SUẤT CƯỚP BÓNG TẦM CAO & PRESSING (OPTA)",
+        "subtitle": "CÚ SÚT TỪ HIGH TURNOVERS · PREMIER LEAGUE 2019–20",
+        "bars": [
+          { "label": "Liverpool (PPDA ~8.1)", "value": 92, "displayValue": "#1 Cú sút tầm cao", "highlight": true },
+          { "label": "Man City", "value": 79, "displayValue": "#2 Cú sút tầm cao" },
+          { "label": "Trung bình Premier League", "value": 46, "displayValue": "Mặt bằng giải" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1770,
+      "durationFrames": 300,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Gegenpressing Của Klopp Hay Kiểm Soát Của Pep?",
+      "statCallout": "53% VS 47%",
+      "narration": "Bạn thích bóng đá tốc độ Gegenpressing của Klopp hay kiểm soát bóng của Pep hơn? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": ["Gegenpressing", "Klopp", "Pep"],
+      "asset_path": "art/vs-s02/anfield_stadium.jpg",
+      "source_credit": "Wikimedia Commons · Anfield Stadium",
+      "visualProps": {
+        "question": "Bạn thích bóng đá tốc độ Gegenpressing của Klopp hay kiểm soát của Pep?",
+        "proLabel": "GEGENPRESSING (KLOPP)",
+        "conLabel": "KIỂM SOÁT (PEP)",
+        "proPct": 53,
+        "votesLabel": "27.310 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "Quỷ Đỏ Vùng Merseyside",
+            "handle": "@anfield_heavy_metal",
+            "stance": "KLOPP",
+            "text": "Bóng đá heavy-metal của Klopp mang lại cảm xúc vỡ òa nhất lịch sử Ngoại hạng Anh!",
+            "isPro": true
+          },
+          {
+            "author": "Học Viện Positional",
+            "handle": "@pep_control",
+            "stance": "PEP",
+            "text": "Kiểm soát toàn bộ 90 phút mới là công thức vô địch bền vững qua nhiều mùa liên tiếp.",
+            "isPro": false
+          }
+        ]
+      }
+    }
+  ]
+}

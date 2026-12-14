@@ -5,7 +5,8 @@ export type EngineGroupId =
   | "ENGINE_B_DARK_TECH"
   | "ENGINE_C_GEO_CARTOGRAPHY"
   | "ENGINE_D_HISTORY_WAR_ROOM"
-  | "ENGINE_E_BIZ_SPORT_TEARDOWN";
+  | "ENGINE_E_BIZ_SPORT_TEARDOWN"
+  | "ENGINE_F_LITERARY_EDITORIAL";
 
 export interface ChannelIsolationRule {
   channelId: ShowrunnerChannelId | "bhtl" | "mindbull" | "loccao";
@@ -166,5 +167,19 @@ export const CHANNEL_ISOLATION_MATRIX: Record<string, ChannelIsolationRule> = {
     allowedModules: ["ExplodedLayer", "CostBreakdown", "BarChart", "LineChart", "NewspaperZoom", "KenBurnsPhoto", "ParallaxArchive25D"],
     forbiddenModules: ["GeoMapV5", "MapLibre3DFlyover", "TacticalBattleV5", "TacticalPitch", "SplitCompare"],
     primaryLibraries: ["remotion", "ExplodedLayer", "CostBreakdown"],
+  },
+  "vn-lit": {
+    channelId: "vn-lit",
+    brandName: "Bò Học Văn",
+    lang: "vi",
+    engineGroup: "ENGINE_F_LITERARY_EDITORIAL",
+    sourceRoot: "studio/src/v5/channels/BoHocVanV5.tsx",
+    compositionId: "ShowrunnerShort9x16 / ShowrunnerLong16x9",
+    ttsEngine: "VieNeu-TTS",
+    voiceProfile: "assets/voice_ref/bo_hoc_tam_ly_ref.wav",
+    usesMascot: true,
+    allowedModules: ["ParallaxArchive25D", "NewspaperZoom", "KenBurnsPhoto", "CostBreakdown", "BarChart", "LineChart"],
+    forbiddenModules: ["GeoMapV5", "MapLibre3DFlyover", "TacticalBattleV5", "TacticalPitch", "ExplodedLayer", "SplitCompare"],
+    primaryLibraries: ["remotion", "@remotion/google-fonts", "@remotion/transitions"],
   },
 };

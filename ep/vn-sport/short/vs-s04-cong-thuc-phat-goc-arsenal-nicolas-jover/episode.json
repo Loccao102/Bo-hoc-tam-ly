@@ -1,0 +1,226 @@
+{
+  "id": "VS-S04",
+  "episodeId": "VS-S04",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Bí Mật Phạt Góc Của Arsenal & Nicolas Jover: Dàn Xếp Như Bóng Rổ Khiến Cả Ngoại Hạng Anh Bó Tay!",
+  "subtitle": "SKY SPORTS MNF × THE ATHLETIC STYLE · SA BÀN 90'",
+  "fps": 30,
+  "totalFrames": 2040,
+  "english_terms": [
+    "Arsenal", "Nicolas Jover", "Mikel Arteta", "Premier League",
+    "Bukayo Saka", "Declan Rice", "Gabriel", "Saliba", "Havertz",
+    "set-piece", "inswinger", "back post", "blocker", "xG", "Opta"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 270,
+      "visual_module": "BreakingNews",
+      "kicker": "PHÂN TÍCH TÌNH HUỐNG CỐ ĐỊNH · PREMIER LEAGUE",
+      "headline": "Arsenal Biến Phạt Góc Thành Vũ Khí Đáng Sợ Nhất Giải",
+      "statCallout": "30+ BÀN PHẠT GÓC",
+      "narration": "Hơn ba mươi bàn thắng từ phạt góc chỉ trong chưa đầy hai mùa giải. Arsenal đã biến tình huống cố định thành vũ khí ghi bàn đáng sợ nhất Ngoại hạng Anh.",
+      "highlight_words": ["ba mươi bàn thắng", "Arsenal", "Ngoại hạng Anh"],
+      "asset_path": "art/vs-s04/emirates_stadium.jpg",
+      "cutout_path": "art/vs-s04/bukayo_saka_cutout.png",
+      "source_credit": "Wikimedia Commons · Bukayo Saka & Emirates Stadium",
+      "visualProps": {
+        "badge": "VŨ KHÍ PHẠT GÓC ARSENAL",
+        "desk": "SA BÀN 90' · PHÒNG TIN NGOẠI HẠNG ANH",
+        "depthText": "CORNER",
+        "newsHeadline": "Hơn 30 bàn từ phạt góc chưa đầy 2 mùa: Arsenal dàn xếp như chiến thuật bóng rổ",
+        "ticker": "TIN NÓNG SA BÀN 90'  ◆  NICOLAS JOVER SET-PIECE LAB  ◆  INSWINGER SAKA & RICE  ◆  CHẶN NGƯỜI NHƯ BÓNG RỔ  ◆  ",
+        "facts": [
+          { "label": "PHẠT GÓC", "value": "30+ BÀN" },
+          { "label": "KIẾN TRÚC SƯ", "value": "NICOLAS JOVER" },
+          { "label": "XẾP HẠNG PL", "value": "#1 SET-PIECE" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 270,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BỘ NÃO SET-PIECE · NICOLAS JOVER",
+      "headline": "Dàn Xếp Phạt Góc Theo Nguyên Lý Chặn Người Bóng Rổ",
+      "statCallout": "SCREEN & ROLL BÓNG ĐÁ",
+      "narration": "Đằng sau cỗ máy set-piece này là chuyên gia phạt góc Nicolas Jover. Thay vì tạt bổng cầu may, Arsenal dàn xếp phạt góc theo đúng nguyên lý chặn người của bóng rổ.",
+      "highlight_words": ["set-piece", "Nicolas Jover", "bóng rổ"],
+      "asset_path": "art/vs-s04/emirates_stadium.jpg",
+      "cutout_path": "art/vs-s04/declan_rice_cutout.png",
+      "source_credit": "Wikimedia Commons · Declan Rice & Emirates Stadium",
+      "visualProps": {
+        "depthText": "JOVER",
+        "caption": "Declan Rice & Bukayo Saka thực hiện những cú đá xoáy inswinger vào vùng cấm 5m50."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 510,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "BƯỚC 1 · GOM CỤM CỘT XA BACK POST",
+      "headline": "Năm Cầu Thủ Cao To Kéo Dạt Toàn Bộ Hàng Thủ Đối Phương",
+      "statCallout": "BACK POST CLUSTER",
+      "narration": "Bước một, năm cầu thủ cao to như Gabriel, Saliba và Havertz tụ lại thành một cụm ở cột xa back post. Nhờ vậy, họ kéo toàn bộ hậu vệ kèm người của đối thủ dạt ra ngoài.",
+      "highlight_words": ["Gabriel", "Saliba", "Havertz", "back post"],
+      "visualProps": {
+        "matchTitle": "BƯỚC 1: TỤ CỤM CỘT XA KÉO HẬU VỆ RA NGOÀI",
+        "formation": "BACK POST STACK",
+        "homeXg": 2.31,
+        "awayXg": 0.58,
+        "possessionHome": 61,
+        "statNote": "KÉO TRỐNG KHU VỰC 5M50",
+        "boxLinkNumbers": [6, 2, 29],
+        "telestratorNumbers": [7, 6],
+        "ballPath": [
+          { "t": 0.0, "x": 96, "y": 8, "loft": 0.1 },
+          { "t": 0.5, "x": 94, "y": 32, "loft": 0.7 },
+          { "t": 1.0, "x": 91, "y": 54, "loft": 0.35 }
+        ],
+        "players": [
+          { "number": 7, "label": "SAKA", "team": "home", "x": 96, "y": 8 },
+          { "number": 4, "label": "WHITE", "team": "home", "x": 92, "y": 46 },
+          { "number": 6, "label": "GABRIEL", "team": "home", "keyframes": [{"t":0,"x":82,"y":68},{"t":0.6,"x":86,"y":62},{"t":1,"x":91,"y":54}] },
+          { "number": 2, "label": "SALIBA", "team": "home", "keyframes": [{"t":0,"x":82,"y":76},{"t":0.6,"x":86,"y":66},{"t":1,"x":90,"y":58}] },
+          { "number": 29, "label": "HAVERTZ", "team": "home", "keyframes": [{"t":0,"x":80,"y":72},{"t":0.6,"x":84,"y":58},{"t":1,"x":89,"y":48}] },
+          { "number": 1, "label": "GK", "team": "away", "x": 96, "y": 50 },
+          { "number": 4, "label": "CB", "team": "away", "x": 85, "y": 66 },
+          { "number": 5, "label": "CB", "team": "away", "x": 85, "y": 74 }
+        ],
+        "arrows": [
+          { "from": [82, 70], "to": [90, 54], "dashed": false, "label": "BỨT TỐC CẮT MẶT" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 840,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "BƯỚC 2 & 3 · BLOCKER CHẮN THỦ MÔN",
+      "headline": "Khóa Đường Băng Ra Của Thủ Môn Trong Vòng 5M50",
+      "statCallout": "INSWINGER + BLOCKER",
+      "narration": "Bước hai, khi Saka hoặc Declan Rice đá xoáy vào trong inswinger, một cầu thủ đóng vai trò blocker chắn đường thủ môn. Bước ba, cả nhóm từ cột xa đồng loạt bứt tốc cắt vào khu vực năm mét năm mươi.",
+      "highlight_words": ["Saka", "Declan Rice", "inswinger", "blocker"],
+      "visualProps": {
+        "matchTitle": "BƯỚC 2–3: BLOCKER KHÓA GK + CẮT VÀO 5M50",
+        "formation": "SCREEN & ATTACK",
+        "homeXg": 2.65,
+        "awayXg": 0.52,
+        "possessionHome": 62,
+        "statNote": "QUỸ ĐẠO XOÁY SÁT XÀ NGANG",
+        "telestratorNumbers": [4, 6],
+        "ballPath": [
+          { "t": 0.0, "x": 96, "y": 92, "loft": 0.1 },
+          { "t": 0.45, "x": 93, "y": 70, "loft": 0.8 },
+          { "t": 1.0, "x": 92, "y": 48, "loft": 0.35 }
+        ],
+        "players": [
+          { "number": 41, "label": "RICE", "team": "home", "x": 96, "y": 92 },
+          { "number": 4, "label": "BLOCKER", "team": "home", "x": 93, "y": 46, "endX": 94, "endY": 48 },
+          { "number": 6, "label": "GABRIEL", "team": "home", "keyframes": [{"t":0,"x":82,"y":30},{"t":0.55,"x":88,"y":40},{"t":1,"x":92,"y":48}] },
+          { "number": 2, "label": "SALIBA", "team": "home", "keyframes": [{"t":0,"x":82,"y":22},{"t":0.55,"x":87,"y":36},{"t":1,"x":90,"y":44}] },
+          { "number": 1, "label": "GK", "team": "away", "x": 96, "y": 50 },
+          { "number": 5, "label": "CB", "team": "away", "x": 85, "y": 34 }
+        ],
+        "arrows": [
+          { "from": [96, 92], "to": [92, 48], "dashed": true, "label": "XOÁY INSWINGER" },
+          { "from": [82, 30], "to": [92, 48], "dashed": false, "label": "ĐÁNH ĐẦU 5M50" }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1170,
+      "durationFrames": 270,
+      "visual_module": "PlayerStatCard",
+      "kicker": "CHÂN TẠT BÓNG · ĐỘ CHÍNH XÁC PHẪU THUẬT",
+      "headline": "Một Cú Chạm Nhẹ Là Lưới Rung Lên",
+      "statCallout": "XOÁY SÁT XÀ NGANG",
+      "narration": "Trung vệ đối phương bị kẹt người hoàn toàn không thể bật nhảy tranh chấp. Nhờ quỹ đạo bóng xoáy sát xà ngang cực khó chịu, chỉ cần một cú chạm nhẹ là lưới rung lên.",
+      "highlight_words": ["quỹ đạo bóng xoáy", "chạm nhẹ"],
+      "asset_path": "art/vs-s04/emirates_stadium.jpg",
+      "cutout_path": "art/vs-s04/bukayo_saka_cutout.png",
+      "source_credit": "Wikimedia Commons · Bukayo Saka & Emirates Stadium",
+      "visualProps": {
+        "playerName": "BUKAYO SAKA",
+        "jerseyNumber": "07",
+        "clubSeason": "ARSENAL · SET-PIECE ENGINE",
+        "rating": "9.0",
+        "axes": [
+          { "label": "Độ xoáy inswinger", "value": 96 },
+          { "label": "Điểm rơi 5m50", "value": 95 },
+          { "label": "Tạo xG cố định", "value": 93 },
+          { "label": "Kiến tạo góc", "value": 92 },
+          { "label": "Đột phá 1v1", "value": 91 },
+          { "label": "Ổn định nhịp", "value": 90 }
+        ],
+        "kpis": [
+          { "label": "BÀN PHẠT GÓC", "value": "30+ / 2 MÙA", "accent": true },
+          { "label": "HẠNG PL", "value": "#1 SET-PIECE" },
+          { "label": "CHÂN ĐÁ", "value": "SAKA / RICE" }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1440,
+      "durationFrames": 270,
+      "visual_module": "BarChart",
+      "kicker": "THỐNG KÊ OPTA · PREMIER LEAGUE",
+      "headline": "Mỗi Quả Phạt Góc Nguy Hiểm Không Kém Gì Phạt Đền",
+      "statCallout": "#1 NGOẠI HẠNG ANH",
+      "narration": "Tính từ đầu mùa hai nghìn không trăm hai mươi ba hai mươi bốn, Arsenal dẫn đầu Ngoại hạng Anh về số bàn thắng từ phạt góc. Mỗi quả phạt góc của họ giờ nguy hiểm không kém gì phạt đền.",
+      "highlight_words": ["Arsenal", "Ngoại hạng Anh", "phạt góc"],
+      "visualProps": {
+        "title": "HIỆU SUẤT GHI BÀN TỪ PHẠT GÓC PREMIER LEAGUE",
+        "subtitle": "OPTA DATA · TỪ ĐẦU MÙA 2023–24 ĐẾN 2024–25",
+        "bars": [
+          { "label": "Arsenal (Nicolas Jover)", "value": 30, "displayValue": "30+ bàn (#1)", "highlight": true },
+          { "label": "Nhóm bám đuổi Top 4", "value": 18, "displayValue": "~18 bàn" },
+          { "label": "Trung bình Premier League", "value": 11, "displayValue": "~11 bàn" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1710,
+      "durationFrames": 330,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Phòng Ngự Khu Vực Hay Kèm Người Để Chống Arsenal?",
+      "statCallout": "56% VS 44%",
+      "narration": "Theo bạn, các đội Ngoại hạng Anh nên phòng ngự khu vực hay kèm người để chống phạt góc của Arsenal? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": ["phòng ngự khu vực", "kèm người", "Arsenal"],
+      "asset_path": "art/vs-s04/emirates_stadium.jpg",
+      "source_credit": "Wikimedia Commons · Emirates Stadium",
+      "visualProps": {
+        "question": "Cách tốt nhất để hóa giải bài phạt góc của Arsenal là gì?",
+        "proLabel": "PHÒNG NGỰ KHU VỰC",
+        "conLabel": "KÈM NGƯỜI 1v1",
+        "proPct": 56,
+        "votesLabel": "21.640 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "Phân Tích Bóng Chết",
+            "handle": "@setpiece_pro",
+            "stance": "KHU VỰC",
+            "text": "Kèm 1v1 rất dễ bị màn chắn blocker của Arsenal khóa cứng. Phải bố trí người chắn vùng 5m50 trước mặt thủ môn!",
+            "isPro": true
+          },
+          {
+            "author": "Trung Vệ Cổ Điển",
+            "handle": "@cb_duel90",
+            "stance": "KÈM NGƯỜI",
+            "text": "Khu vực mà để Gabriel chạy lấy đà tự do từ cột xa thì bật nhảy cũng không thắng nổi!",
+            "isPro": false
+          }
+        ]
+      }
+    }
+  ]
+}

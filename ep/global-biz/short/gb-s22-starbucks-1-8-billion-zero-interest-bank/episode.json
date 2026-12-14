@@ -1,0 +1,299 @@
+{
+  "id": "GB-S22",
+  "episodeId": "GB-S22",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "How Starbucks Turned Your Coffee Balance Into a $1.8B Zero-Interest Bank",
+  "subtitle": "SEC 10-K Float Forensics: $1.78B Stored Value Liability & $200M+ Breakage",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s22-starbucks-1-8-billion-zero-interest-bank.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "SHADOW BANKING DISGUISE",
+      "headline": "A $1.8 Billion Zero-Interest Bank.",
+      "statCallout": "$1.78B PREPAID FLOAT",
+      "narration": "Starbucks holds nearly one point eight billion dollars of customers' prepaid coffee money — making it bigger than thousands of actual American banks.",
+      "highlight_words": [
+        "Starbucks",
+        "one",
+        "eight",
+        "banks"
+      ],
+      "asset_path": "art/gb-s22/pike_place_starbucks.jpg",
+      "source_credit": "Wikipedia · Original Starbucks, Seattle",
+      "visualProps": {
+        "depthText": "$1.78B",
+        "caption": "Prepaid app and gift-card balances sit at $1.78B on Starbucks' FY2024 balance sheet."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "SEC FORM 10-K · FY2024",
+      "headline": "Buried in the Balance Sheet Liabilities",
+      "statCallout": "$1,781.2M STORED VALUE",
+      "narration": "Check Starbucks' twenty-twenty-four SEC filing: stored value card and loyalty balances hit one point seven eight billion dollars.",
+      "highlight_words": [
+        "SEC",
+        "stored",
+        "value",
+        "billion"
+      ],
+      "visualProps": {
+        "masthead": "SEC FORM 10-K · STARBUCKS CORP.",
+        "date": "FY2024 BALANCE SHEET",
+        "docType": "STORED VALUE FLOAT",
+        "headline": "Stored Value Card Liability Reaches $1,781.2 Million",
+        "excerptBefore": "During FY2024, customers loaded $15.8 billion onto Starbucks Cards and mobile apps, leaving ",
+        "highlightedText": "$1.78 billion in unredeemed cash sitting interest-free inside Starbucks.",
+        "excerptAfter": " Unlike commercial banks, Starbucks pays 0.0% interest to depositors."
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "HOW THE FLOAT WORKS",
+      "headline": "Load $25 Today. Get Zero Interest.",
+      "statCallout": "$15.8B LOADED IN FY2024",
+      "narration": "Every time you reload twenty-five dollars onto the app for bonus Stars, you hand Starbucks an interest-free cash loan.",
+      "highlight_words": [
+        "twenty-five",
+        "Stars",
+        "interest-free",
+        "loan"
+      ],
+      "asset_path": "art/gb-s22/starbucks_coffee.jpg",
+      "source_credit": "Wikipedia · Starbucks Beverage",
+      "visualProps": {
+        "depthText": "0.0% APY",
+        "caption": "Gamified Star rewards incentivize $15.8B/yr in upfront prepaid reloads."
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "BANKING REALITY CHECK",
+      "headline": "Cheaper Capital Than the Federal Reserve",
+      "statCallout": "0% VS 5.3% BORROWING COST",
+      "narration": "Traditional banks pay depositors interest or borrow near five percent; Starbucks borrows from caffeine fans at zero percent.",
+      "highlight_words": [
+        "traditional",
+        "five",
+        "percent",
+        "zero"
+      ],
+      "visualProps": {
+        "title": "ANNUAL COST OF CAPITAL COMPARISON (%)",
+        "subtitle": "PREPAID FLOAT VS TREASURY / CORPORATE DEBT",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Starbucks Float",
+            "value": 0.2,
+            "displayValue": "0.0%",
+            "highlight": true
+          },
+          {
+            "label": "US Bank CD Avg",
+            "value": 4.2,
+            "displayValue": "4.2%"
+          },
+          {
+            "label": "Corp Bond Yield",
+            "value": 5.3,
+            "displayValue": "5.3%",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "SEATTLE HEADQUARTERS",
+      "headline": "Free Cash That Funds Store Expansion",
+      "statCallout": "NOT FDIC INSURED",
+      "narration": "Starbucks can invest that idle cash, pay down debt, or build new drive-thrus — without paying a single cent of interest back to you.",
+      "highlight_words": [
+        "idle",
+        "cash",
+        "drive-thrus",
+        "interest"
+      ],
+      "asset_path": "art/gb-s22/starbucks_hq.jpg",
+      "source_credit": "Wikipedia · Starbucks Center, Seattle",
+      "visualProps": {
+        "depthText": "FREE FLOAT",
+        "caption": "Stored value cash sits inside corporate working capital at 0% interest."
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "INSIDE $100 IN GIFT CARDS",
+      "headline": "Plus the $200M Forgotten Card Bonus",
+      "statCallout": "~$200M+ ANNUAL BREAKAGE",
+      "narration": "Better yet, roughly two hundred million dollars in forgotten gift cards go unredeemed yearly — pure breakage profit.",
+      "highlight_words": [
+        "two",
+        "hundred",
+        "forgotten",
+        "breakage"
+      ],
+      "visualProps": {
+        "title": "ANNUAL GIFT CARD FLOAT BREAKDOWN ($M)",
+        "subtitle": "FY2024 PREPAID ECOSYSTEM SCALE",
+        "currency": "USD",
+        "retailPrice": 1781,
+        "slices": [
+          {
+            "label": "Active App & Card Balances",
+            "amount": 1574,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Unredeemed Breakage (~$207M/yr)",
+            "amount": 207,
+            "color": "#10B981",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "GROWTH OF THE COFFEE BANK",
+      "headline": "From $1.2B to $1.78B in Five Years",
+      "statCallout": "+48% BALANCE SHEET FLOAT",
+      "narration": "Over the past five years, Starbucks' stored-value float climbed steadily from one point two billion to nearly one point eight billion dollars.",
+      "highlight_words": [
+        "five",
+        "years",
+        "one",
+        "eight"
+      ],
+      "visualProps": {
+        "title": "STORED VALUE & DEFERRED FLOAT ($M)",
+        "subtitle": "STARBUCKS FORM 10-K (FY2019–FY2024)",
+        "unit": "M",
+        "trendNegative": false,
+        "points": [
+          {
+            "label": "2019",
+            "value": 1269,
+            "callout": "$1.27B"
+          },
+          {
+            "label": "2020",
+            "value": 1456
+          },
+          {
+            "label": "2021",
+            "value": 1596
+          },
+          {
+            "label": "2022",
+            "value": 1647
+          },
+          {
+            "label": "2023",
+            "value": 1700
+          },
+          {
+            "label": "2024",
+            "value": 1781,
+            "callout": "$1.78B PEAK",
+            "isDanger": false
+          }
+        ]
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LOCK-IN LOOP",
+      "headline": "Prepaid Cash Forces Repeat Visits",
+      "statCallout": "SUNK COST COFFEE HABIT",
+      "narration": "Once seven dollars sit trapped inside your Starbucks wallet, you walk past rival cafes just to spend down your own balance.",
+      "highlight_words": [
+        "trapped",
+        "wallet",
+        "rival",
+        "balance"
+      ],
+      "asset_path": "art/gb-s22/starbucks_pike.jpg",
+      "source_credit": "Wikipedia · Starbucks Center Entrance",
+      "visualProps": {
+        "depthText": "LOCKED IN",
+        "caption": "Residual balances create sunk-cost loyalty even when competitors offer lower prices."
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "SHADOW BANKING MODEL",
+      "headline": "Why Every App Begs You to Preload",
+      "statCallout": "STARBUCKS · CHICK-FIL-A · DUNKIN",
+      "narration": "Every fast-food app pushes prepaid wallets to turn coffee change into zero-interest corporate liquidity.",
+      "highlight_words": [
+        "wallets",
+        "morning",
+        "zero-interest",
+        "liquidity"
+      ],
+      "visualProps": {
+        "masthead": "CORPORATE TREASURY · AUDIT",
+        "date": "RETAIL BANKING PLAYBOOK",
+        "docType": "ZERO-COST FLOAT",
+        "headline": "Why Stored-Value Wallets Are Retail's Cheapest Source of Cash",
+        "excerptBefore": "By pairing gamified loyalty points with digital stored value, ",
+        "highlightedText": "consumer brands capture $1.8B in interest-free deposits without bank regulation.",
+        "excerptAfter": " Forgotten balances add pure high-margin breakage."
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · FORENSIC VERDICT",
+      "headline": "You Are Their Depositor.",
+      "statCallout": "LEDGER & LORE SEASON 1",
+      "narration": "Starbucks turned pocket change into a billion-dollar zero-interest bank. Like, follow Ledger and Lore, and comment your current app balance.",
+      "highlight_words": [
+        "depositor",
+        "Like",
+        "follow",
+        "comment"
+      ],
+      "asset_path": "art/gb-s22/pike_place_starbucks.jpg",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "$1.78B",
+        "caption": "Like, follow @LedgerAndLore, and comment your app balance below."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "GH-S05",
+  "episodeId": "GH-S05",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Constantinople (1453): How Mehmed II Dragged 70 Warships Over a Hill",
+  "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
+  "fps": 30,
+  "totalFrames": 1875,
+  "audioFile": "audio/gh-s05-fall-of-constantinople-1453-warships-overland.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "APRIL 22, 1453 · CONSTANTINOPLE",
+      "headline": "70 Warships Sailed Over Dry Land Overnight",
+      "statCallout": "IRON CHAIN BYPASSED IN 1 NIGHT",
+      "narration": "When a massive iron chain locked the Ottoman navy out of Constantinople's harbor, twenty-one-year-old Sultan Mehmed did the impossible — he sailed seventy warships over dry land.",
+      "highlight_words": ["iron", "chain", "Mehmed", "seventy", "land"],
+      "asset_path": "art/gh-s05-fall-of-constantinople-1453-warships-overland/constantinople_fall.jpg",
+      "cutout_path": "art/gh-s05-fall-of-constantinople-1453-warships-overland/mehmed_bellini_cutout.png",
+      "source_credit": "Jean Le Tavernier (1455) & Gentile Bellini Portrait of Mehmed II (PD)",
+      "visualProps": {
+        "depthText": "1453",
+        "caption": "Mehmed II solved a thousand-year fortress with sheer engineering."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "FORTRESS IMPREGNABLE FOR 1,100 YEARS",
+      "headline": "Triple Walls & a Giant Harbor Chain",
+      "statCallout": "GOLDEN HORN SEALED BY IRON",
+      "narration": "For centuries, the triple Theodosian Walls had defied every invader, while a giant floating boom chain sealed the Golden Horn against enemy fleets.",
+      "highlight_words": ["Theodosian", "Walls", "Golden", "Horn"],
+      "asset_path": "art/gh-s05-fall-of-constantinople-1453-warships-overland/theodosian_walls.jpg",
+      "source_credit": "Theodosian Walls of Constantinople · Wikimedia Commons (CC)",
+      "visualProps": {
+        "depthText": "WALLS",
+        "caption": "22 kilometers of triple stone ramparts guarded the Byzantine capital."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 465,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "THE BOSPHORUS & GALATA DETOUR",
+      "headline": "Going Around the Chain Meant Climbing a Mountain",
+      "statCallout": "1.6 KM OVERLAND PORTAGE",
+      "narration": "Unwilling to bleed out against stone alone, Mehmed ordered engineers to lay a greased wooden plank road over the steep hill behind Genoese Galata.",
+      "highlight_words": ["greased", "plank", "Galata"],
+      "visualProps": {
+        "forceOfflineFallback": true,
+        "regionTitle": "GOLDEN HORN & GALATA RIDGE",
+        "subtitle": "APRIL 1453 · BOSPHORUS",
+        "fromCenter": [29.02, 40.98],
+        "center": [28.975, 41.025],
+        "zoom": 9.2,
+        "fromZoom": 7.4,
+        "highlightIsoCodes": ["792"],
+        "pins": [
+          { "lon": 28.976, "lat": 41.018, "label": "IRON BOOM CHAIN", "tag": "BLOCKED", "isDanger": true },
+          { "lon": 28.974, "lat": 41.028, "label": "GALATA RIDGE", "tag": "WOODEN SLIPWAY", "isDanger": false }
+        ],
+        "routes": [
+          { "from": [28.995, 41.036], "via": [28.978, 41.034], "to": [28.958, 41.028], "label": "70 SHIPS OVERLAND", "color": "#D4AF37", "dashed": true, "movingIcon": "ship" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 675,
+      "durationFrames": 270,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "THE NIGHT OF APRIL 22, 1453",
+      "headline": "Oxen, Grease & Wheeled Cradles Climbed the Ridge",
+      "statCallout": "SAILS HOISTED ON DRY LAND",
+      "narration": "On the night of April 22, 1453, thousands of soldiers and teams of oxen dragged roughly seventy ships on wheeled cradles up the ridge — sails hoisted and drums pounding — before sliding them down into the harbor behind the chain.",
+      "highlight_words": ["oxen", "seventy", "ships", "cradles"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "cannae",
+          "sectorTitle": "OVERLAND PORTAGE · BYPASSING THE CHAIN",
+          "riverLabel": "GOLDEN HORN (BEHIND CHAIN)",
+          "forceTicker": {
+            "allyName": "OTTOMAN FLEET",
+            "allyStart": 0,
+            "allyEnd": 70,
+            "enemyName": "BYZANTINE DEFENDERS",
+            "enemyStart": 7000,
+            "enemyEnd": 7000
+          },
+          "blocks": [
+            {
+              "label": "BYZANTINE IRON CHAIN",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "MOUTH BLOCKED",
+              "width": 200,
+              "keyframes": [
+                { "t": 0.0, "x": 380, "y": 720, "rot": 0 },
+                { "t": 1.0, "x": 380, "y": 720, "rot": 0 }
+              ]
+            },
+            {
+              "label": "70 WARSHIPS ON SKIDS",
+              "faction": "ally",
+              "unitType": "cavalry",
+              "strength": "GALATA PORTAGE",
+              "width": 175,
+              "keyframes": [
+                { "t": 0.0, "x": 790, "y": 540, "rot": -25 },
+                { "t": 0.5, "x": 540, "y": 330, "rot": -10 },
+                { "t": 1.0, "x": 270, "y": 440, "rot": 15 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [780, 510], "to": [560, 340], "label": "UP GALATA HILL", "color": "#F59E0B", "dashed": true, "delayFrames": 10 },
+            { "from": [520, 340], "to": [280, 425], "label": "INTO GOLDEN HORN", "color": "#F59E0B", "delayFrames": 30 }
+          ],
+          "clashes": [
+            { "x": 270, "y": 440, "label": "HARBOR BREACHED", "delayFrames": 46 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "STEP 1", "label": "Chain Blocks Bay", "active": false },
+          { "timeTag": "STEP 2", "label": "Greased Slipway", "active": true },
+          { "timeTag": "STEP 3", "label": "Two-Front Siege", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 945,
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "NICOLÒ BARBARO · VENETIAN EYEWITNESS",
+      "headline": "“A Thing Never Before Seen Since Creation”",
+      "statCallout": "DAWN SHOCK INSIDE THE HARBOR",
+      "narration": "At dawn, horrified Byzantines saw an Ottoman fleet floating inside their own safe harbor.",
+      "highlight_words": ["dawn", "Ottoman", "fleet", "harbor"],
+      "visualProps": {
+        "masthead": "GIORNALE DELL'ASSEDIO · VENICE ARCHIVE",
+        "date": "APRIL 22, 1453",
+        "docType": "SIEGE DIARY",
+        "headline": "Eyewitness Report of the Overland Fleet",
+        "excerptBefore": "During the night the Turks hauled seventy galleys over two miles of steep hillside ",
+        "highlightedText": "into our closed harbor while defenders watched in helpless disbelief.",
+        "excerptAfter": " Every tower along the sea wall suddenly required men we did not have."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1155,
+      "durationFrames": 225,
+      "visual_module": "BarChart",
+      "kicker": "TWO-FRONT STRETCH · MAY 1453",
+      "headline": "7,000 Defenders Could Not Guard Both Sides",
+      "statCallout": "11-TO-1 NUMERICAL CRUSH",
+      "narration": "Constantine the Eleventh had to pull precious defenders from the battered land walls, sealing the city's fate five weeks later.",
+      "highlight_words": ["Constantine", "defenders", "battered", "fate"],
+      "visualProps": {
+        "title": "SIEGE OF CONSTANTINOPLE FORCE RATIO (1453)",
+        "subtitle": "LAND + HARBOR FRONTS OPENED AFTER APRIL 22",
+        "unit": "SOLDIERS",
+        "bars": [
+          { "label": "Ottoman Imperial Army", "value": 80000, "displayValue": "~80,000", "isDanger": true },
+          { "label": "Byzantine + Allied Garrison", "value": 7000, "displayValue": "~7,000", "highlight": true, "note": "Forced onto sea + land walls" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1380,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "MAY 29, 1453 · END OF AN ERA",
+      "headline": "Byzantium Fell — Redrawing World Trade Forever",
+      "statCallout": "SPARKED THE AGE OF DISCOVERY",
+      "narration": "In one night, engineering broke a millennium-old empire and forced Europe to sail west.",
+      "highlight_words": ["engineering", "millennium-old", "sail"],
+      "asset_path": "art/gh-s05-fall-of-constantinople-1453-warships-overland/bosphorus_strait.jpg",
+      "source_credit": "Bosphorus Strait · Wikimedia Commons (CC)",
+      "visualProps": {
+        "depthText": "MAY 29",
+        "caption": "Ottoman control of the Bosphorus reshaped global maritime trade."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1620,
+      "durationFrames": 255,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CHRONOS & CROWN · MILITARY ENGINEERING",
+      "headline": "When Stone Holds, Terrain Engineering Wins",
+      "statCallout": "LIKE · SUBSCRIBE · COMMENT",
+      "narration": "If you love audacious engineering in history, drop a like, subscribe to Chronos and Crown, and share your thoughts in the comments.",
+      "highlight_words": ["like", "subscribe", "comments"],
+      "asset_path": "art/gh-s05-fall-of-constantinople-1453-warships-overland/mehmed_bellini.jpg",
+      "source_credit": "Gentile Bellini · Sultan Mehmed II (National Gallery PD)",
+      "visualProps": {
+        "caption": "Like & Subscribe to @ChronosAndCrown for tactical military history."
+      }
+    }
+  ]
+}

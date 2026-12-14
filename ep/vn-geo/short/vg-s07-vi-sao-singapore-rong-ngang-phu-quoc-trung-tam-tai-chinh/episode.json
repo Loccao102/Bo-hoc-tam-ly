@@ -1,0 +1,493 @@
+{
+  "id": "VG-S07",
+  "episodeId": "VG-S07",
+  "channel": "vn-geo",
+  "format": "short",
+  "title": "Vì sao Singapore chỉ rộng ngang Phú Quốc nhưng lại giàu bậc nhất châu Á?",
+  "subtitle": "BẢN ĐỒ ĐỊA KINH TẾ & KHÍ HẬU · BÒ HỌC ĐỊA LÝ",
+  "fps": 30,
+  "totalFrames": 2100,
+  "audioFile": "audio/vg-s07-vi-sao-singapore-rong-ngang-phu-quoc-trung-tam-tai-chinh.wav",
+  "english_terms": [
+    "Singapore",
+    "Malacca",
+    "Coriolis",
+    "container",
+    "Tokyo",
+    "London",
+    "New York",
+    "TEU",
+    "GDP"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 200,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "NGHỊCH LÝ ĐẢO QUỐC · ĐÔNG NAM Á",
+      "headline": "Rộng Ngang Đảo Phú Quốc Nhưng Giàu Bậc Nhất Châu Á",
+      "statCallout": "735 KM² ≈ PHÚ QUỐC",
+      "narration": "Singapore chỉ rộng ngang đảo Phú Quốc và không có tài nguyên. Nhưng sao nơi đây lại giàu bậc nhất châu Á?",
+      "highlight_words": [
+        "đảo Phú Quốc",
+        "không có tài nguyên",
+        "giàu bậc nhất"
+      ],
+      "asset_path": "art/vg-s07/singapore_marina_bay.jpg",
+      "source_credit": "Wikimedia Commons · Marina Bay Singapore skyline aerial",
+      "visualProps": {
+        "center": [
+          103.85,
+          1.28
+        ],
+        "highlightIsoCodes": [
+          "702"
+        ],
+        "caption": "Đường chân trời Marina Bay của quốc đảo chỉ rộng 735 km vuông."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 200,
+      "durationFrames": 215,
+      "visual_module": "GeoMapV5",
+      "kicker": "SO SÁNH TRÊN BẢN ĐỒ · ĐÔNG NAM Á",
+      "headline": "Án Ngữ Đúng Cửa Ngõ Phía Đông Eo Biển Malacca",
+      "statCallout": "PHÚ QUỐC 589 KM² · SINGAPORE 735 KM²",
+      "narration": "Bí mật đầu tiên nằm ngay trên bản đồ. Đảo quốc bảy trăm ba mươi lăm cây số vuông này án ngữ miệng phía Đông eo Malacca.",
+      "highlight_words": [
+        "bảy trăm cây số vuông",
+        "eo biển Malacca"
+      ],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          104.0,
+          8.5
+        ],
+        "center": [
+          104.5,
+          5.8
+        ],
+        "fromScale": 1500,
+        "scale": 2150,
+        "highlightIsoCodes": [
+          "702",
+          "704"
+        ],
+        "dangerIsoCodes": [
+          "702"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Đảo Phú Quốc (589 km²)",
+            "lon": 103.98,
+            "lat": 10.22,
+            "tag": "VIỆT NAM"
+          },
+          {
+            "label": "Singapore (735 km²)",
+            "lon": 103.82,
+            "lat": 1.35,
+            "tag": "CỬA NGÕ MALACCA",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 415,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "NGÃ TƯ HÀNG HẢI VÀNG",
+      "headline": "Hơn Chín Mươi Nghìn Tàu Biển Đi Qua Mỗi Năm",
+      "statCallout": "25% THƯƠNG MẠI BIỂN",
+      "narration": "Mỗi năm có hơn chín mươi nghìn tàu biển nối châu Âu với Đông Á đi qua đây, chiếm một phần tư thương mại biển toàn cầu.",
+      "highlight_words": [
+        "chín mươi nghìn",
+        "một phần tư",
+        "toàn cầu"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          100.0,
+          4.0
+        ],
+        "center": [
+          105.5,
+          6.0
+        ],
+        "fromScale": 1600,
+        "scale": 1900,
+        "highlightIsoCodes": [
+          "702",
+          "704",
+          "458"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Singapore",
+            "lon": 103.82,
+            "lat": 1.35,
+            "tag": "90.000 TÀU / NĂM",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              94.0,
+              6.5
+            ],
+            "via": [
+              101.0,
+              2.6
+            ],
+            "to": [
+              103.82,
+              1.35
+            ],
+            "label": "Từ châu Âu & Trung Đông",
+            "color": "#F59E0B",
+            "movingIcon": "ship"
+          },
+          {
+            "from": [
+              103.82,
+              1.35
+            ],
+            "via": [
+              110.5,
+              10.5
+            ],
+            "to": [
+              115.0,
+              21.5
+            ],
+            "label": "Sang Đông Á",
+            "color": "#38BDF8",
+            "movingIcon": "ship"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 640,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "SIÊU CẢNG TRUNG CHUYỂN SỐ 1",
+      "headline": "Bốc Dỡ Bốn Mươi Triệu Container Mỗi Năm",
+      "statCallout": "~40 TRIỆU TEU / NĂM",
+      "narration": "Nhờ ngã tư vàng đó, cảng Singapore xử lý khoảng bốn mươi triệu container mỗi năm, giữ ngôi trung chuyển hàng đầu thế giới.",
+      "highlight_words": [
+        "bốn mươi triệu",
+        "container",
+        "hàng đầu thế giới"
+      ],
+      "asset_path": "art/vg-s07/singapore_port_containers.jpg",
+      "source_credit": "Wikimedia Commons · Port of Singapore PSA terminal",
+      "visualProps": {
+        "center": [
+          103.82,
+          1.26
+        ],
+        "highlightIsoCodes": [
+          "702"
+        ],
+        "caption": "Hệ thống cần cẩu tự động hóa dày đặc tại cảng container Singapore."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 850,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "VŨ KHÍ KHÍ HẬU ÍT AI BIẾT",
+      "headline": "Nằm Ngay Vĩ Độ Một Phẩy Ba Độ Bắc Sát Đường Xích Đạo",
+      "statCallout": "VĨ ĐỘ 1,3° BẮC",
+      "narration": "Chưa hết, Singapore còn có vũ khí khí hậu cực hiếm: nằm ở vĩ độ một phẩy ba độ Bắc sát đường xích đạo.",
+      "highlight_words": [
+        "vũ khí khí hậu",
+        "một phẩy ba độ Bắc",
+        "xích đạo"
+      ],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          108.0,
+          6.0
+        ],
+        "center": [
+          112.0,
+          8.0
+        ],
+        "fromScale": 1400,
+        "scale": 1200,
+        "highlightIsoCodes": [
+          "702",
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Singapore (1,3°B)",
+            "lon": 103.82,
+            "lat": 1.35,
+            "tag": "MIỄN NHIỄM BÃO"
+          },
+          {
+            "label": "Vành đai bão (>8°B)",
+            "lon": 118.0,
+            "lat": 14.5,
+            "tag": "CORIOLIS MẠNH",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              95.0,
+              0.0
+            ],
+            "to": [
+              128.0,
+              0.0
+            ],
+            "label": "Đường Xích đạo (0°)",
+            "dashed": true,
+            "color": "#22C55E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1060,
+      "durationFrames": 215,
+      "visual_module": "NewspaperZoom",
+      "kicker": "LỰC CORIOLIS GẦN BẰNG KHÔNG",
+      "headline": "Cảng Hoạt Động Thông Suốt 365 Ngày Không Lo Bão Lớn",
+      "statCallout": "365 NGÀY KHÔNG BÃO",
+      "narration": "Ở đây lực Coriolis gần bằng không nên bão lớn hầu như không ghé thăm. Cảng vận hành suốt ba trăm sáu mươi lăm ngày.",
+      "highlight_words": [
+        "Coriolis",
+        "bằng không",
+        "ba trăm sáu mươi lăm ngày"
+      ],
+      "keypoints": [
+        "Nguồn: Cơ quan Hàng hải & Cảng vụ Singapore (MPA)",
+        "Bão nhiệt đới chỉ xoáy mạnh ở vĩ độ >5° khi lực Coriolis đủ lớn"
+      ],
+      "visualProps": {
+        "masthead": "HỒ SƠ KHÍ HẬU & HÀNG HẢI SINGAPORE · MPA",
+        "date": "VĨ ĐỘ 1,3° BẮC",
+        "docType": "CƠ CHẾ ĐỊA LÝ",
+        "headline": "Vì sao siêu cảng Singapore hầu như không bao giờ đóng cửa vì bão?",
+        "excerptBefore": "Tọa lạc sát xích đạo nơi lực Coriolis gần bằng không, ",
+        "highlightedText": "bão nhiệt đới không thể hình thành xoáy mạnh tại Singapore",
+        "excerptAfter": " — giúp lịch trình tàu container toàn cầu duy trì chính xác quanh năm."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1275,
+      "durationFrames": 205,
+      "visual_module": "BarChart",
+      "kicker": "GDP BÌNH QUÂN ĐẦU NGƯỜI (IMF 2024)",
+      "headline": "Thu Nhập Gần Chín Mươi Nghìn Đô La Mỹ Mỗi Năm",
+      "statCallout": "~89.000 USD / NGƯỜI",
+      "narration": "Thu nhập bình quân của Singapore đạt gần chín mươi nghìn đô la Mỹ mỗi năm, bỏ xa nhiều nền kinh tế khu vực.",
+      "highlight_words": [
+        "chín mươi nghìn đô la",
+        "Singapore",
+        "khu vực"
+      ],
+      "keypoints": [
+        "Nguồn: IMF World Economic Outlook & World Bank (2024–2025)",
+        "Đứng đầu Đông Nam Á và nhóm cao nhất toàn cầu"
+      ],
+      "visualProps": {
+        "title": "GDP Bình Quân Đầu Người Khu Vực (Nghìn USD)",
+        "subtitle": "NGUỒN: IMF & WORLD BANK (2024–2025)",
+        "unit": "nghìn USD",
+        "bars": [
+          {
+            "label": "Singapore",
+            "value": 89,
+            "displayValue": "~89k",
+            "highlight": true,
+            "note": "Số 1 Đông Nam Á"
+          },
+          {
+            "label": "Nhật Bản",
+            "value": 34,
+            "displayValue": "~34k",
+            "note": "Cường quốc công nghiệp Đông Á"
+          },
+          {
+            "label": "Malaysia",
+            "value": 13,
+            "displayValue": "~13k",
+            "note": "Láng giềng eo Malacca"
+          },
+          {
+            "label": "Việt Nam",
+            "value": 4.7,
+            "displayValue": "~4,7k",
+            "note": "Đang tăng trưởng nhanh"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1480,
+      "durationFrames": 205,
+      "visual_module": "GeoMapV5",
+      "kicker": "MÚI GIỜ TÀI CHÍNH VÀNG · GMT+8",
+      "headline": "Nối Nhịp Giao Dịch Toàn Cầu Giữa Tokyo, London Và New York",
+      "statCallout": "MÚI GIỜ GMT+8",
+      "narration": "Múi giờ cộng tám giúp sàn tài chính nơi đây nối nhịp liền mạch giữa Tokyo, London và New York.",
+      "highlight_words": [
+        "Múi giờ",
+        "Tokyo",
+        "London",
+        "New York"
+      ],
+      "visualProps": {
+        "projection": "orthographic",
+        "fromCenter": [
+          55.0,
+          22.0
+        ],
+        "center": [
+          75.0,
+          22.0
+        ],
+        "fromScale": 340,
+        "scale": 390,
+        "highlightIsoCodes": [
+          "702",
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "London",
+            "lon": -0.12,
+            "lat": 51.5,
+            "tag": "PHIÊN ÂU"
+          },
+          {
+            "label": "Singapore",
+            "lon": 103.82,
+            "lat": 1.35,
+            "tag": "CẦU NỐI GMT+8",
+            "isDanger": true
+          },
+          {
+            "label": "Tokyo",
+            "lon": 139.69,
+            "lat": 35.68,
+            "tag": "PHIÊN Á"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              -0.12,
+              51.5
+            ],
+            "via": [
+              55.0,
+              25.0
+            ],
+            "to": [
+              103.82,
+              1.35
+            ],
+            "label": "Phiên Âu → Á",
+            "color": "#38BDF8",
+            "movingIcon": "arrow"
+          },
+          {
+            "from": [
+              103.82,
+              1.35
+            ],
+            "to": [
+              139.69,
+              35.68
+            ],
+            "label": "Nối nhịp Tokyo",
+            "color": "#F59E0B",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1685,
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỊA LÝ + THỂ CHẾ = SIÊU TRUNG TÂM",
+      "headline": "Biến Vị Trí Địa Lý Thành Cỗ Máy Thu Hút Vốn Toàn Cầu",
+      "statCallout": "RAFFLES PLACE · MARINA BAY",
+      "narration": "Kết hợp vị trí vàng với thể chế minh bạch, hòn đảo bé bằng Phú Quốc hóa thành cỗ máy hút vốn toàn cầu.",
+      "highlight_words": [
+        "thể chế minh bạch",
+        "hút vốn toàn cầu"
+      ],
+      "asset_path": "art/vg-s07/singapore_raffles_place.jpg",
+      "source_credit": "Wikimedia Commons · Marina Bay & Financial District Singapore",
+      "visualProps": {
+        "center": [
+          103.85,
+          1.28
+        ],
+        "highlightIsoCodes": [
+          "702"
+        ],
+        "caption": "Khu tài chính Raffles Place và Marina Bay tập trung hàng trăm định chế tài chính toàn cầu."
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1880,
+      "durationFrames": 220,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC ĐỊA LÝ · GÓC NHÌN VIỆT NAM",
+      "headline": "Việt Nam Có Thể Học Mô Hình Cảng Trung Chuyển Nào Từ Singapore?",
+      "statCallout": "PHÚ QUỐC · CẦN GIỜ",
+      "narration": "Việt Nam có thể học mô hình cảng trung chuyển nào từ Singapore? Hãy thả tim, đăng ký kênh và bình luận góc nhìn của bạn nhé.",
+      "highlight_words": [
+        "cảng trung chuyển",
+        "thả tim",
+        "đăng ký kênh",
+        "bình luận"
+      ],
+      "cow_mood": "amazed",
+      "asset_path": "art/vg-s07/phu_quoc_island.jpg",
+      "source_credit": "Wikimedia Commons · Phu Quoc Island Southern Vietnam",
+      "visualProps": {
+        "center": [
+          103.98,
+          10.22
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Đảo ngọc Phú Quốc và vùng biển phía Nam Việt Nam nằm sát trục hàng hải quốc tế."
+      }
+    }
+  ]
+}

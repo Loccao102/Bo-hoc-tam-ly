@@ -1,0 +1,323 @@
+{
+  "id": "GB-S02",
+  "episodeId": "GB-S02",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "Why Razor Companies Practically Give Away the Handle",
+  "subtitle": "Bait-and-Hook Unit Economics & The $6.6B Gillette Engine",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s02-razor-blade-trap-gillette.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "PRICING ANOMALY · 1904–2024",
+      "headline": "Cents to Stamp. Twenty Dollars a Pack.",
+      "statCallout": "$1 FACTORY → $20 RETAIL",
+      "narration": "A pack of five-blade razor cartridges costs a dollar to stamp, yet brands charge you twenty dollars for four.",
+      "highlight_words": [
+        "cartridges",
+        "dollar",
+        "twenty",
+        "four"
+      ],
+      "asset_path": "art/gb-s02/safety_razor.jpg",
+      "source_credit": "Wikipedia · Safety Razor Design",
+      "visualProps": {
+        "depthText": "$20",
+        "caption": "Precision steel blades cost cents per unit to manufacture — the retail four-pack sells near $20."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE INVENTOR · 1901",
+      "headline": "King Gillette Invented the Lock.",
+      "statCallout": "PATENT #775,134 (1904)",
+      "narration": "Welcome to capitalism's oldest pricing trap, perfected in nineteen oh four by traveling salesman King Camp Gillette.",
+      "highlight_words": [
+        "capitalism",
+        "nineteen",
+        "King",
+        "Gillette"
+      ],
+      "asset_path": "art/gb-s02/king_gillette.jpg",
+      "source_credit": "Wikipedia · King C. Gillette",
+      "visualProps": {
+        "depthText": "1904",
+        "caption": "King C. Gillette patented the disposable safety blade system in November 1904."
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "U.S. PATENT ARCHIVE",
+      "headline": "The Handle Was Never the Product",
+      "statCallout": "PROPRIETARY FIT LOCK-IN",
+      "narration": "Brands sell the sleek metal handle at cost — or even a loss — because that handle is not a product. It is a lock.",
+      "highlight_words": [
+        "handle",
+        "loss",
+        "lock"
+      ],
+      "visualProps": {
+        "masthead": "U.S. PATENT OFFICE · ARCHIVE",
+        "date": "NOVEMBER 15, 1904",
+        "docType": "PATENT NO. 775,134",
+        "headline": "Razor Handle Engineered for Exclusive Blade Geometry",
+        "excerptBefore": "By subsidizing the durable metal frame, manufacturers ensure that ",
+        "highlightedText": "only proprietary replacement blades will snap onto the consumer's handle.",
+        "excerptAfter": " Competitors are locked out at the bathroom sink."
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "REFILL UNIT ECONOMICS",
+      "headline": "Inside a $20 Four-Pack Refill",
+      "statCallout": "85%+ GROSS MARGIN",
+      "narration": "Once that handle sits on your sink, every four-pack refill hands the brand roughly seventeen dollars in pure gross margin.",
+      "highlight_words": [
+        "seventeen",
+        "dollars",
+        "margin"
+      ],
+      "visualProps": {
+        "title": "$20 RAZOR CARTRIDGE 4-PACK",
+        "subtitle": "ESTIMATED UNIT COST VS RETAIL (USD)",
+        "currency": "USD",
+        "retailPrice": 20,
+        "slices": [
+          {
+            "label": "Steel Blades & Molding",
+            "amount": 2,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Blister Pack & Freight",
+            "amount": 1,
+            "color": "#818CF8"
+          },
+          {
+            "label": "Brand & Retail Markup (85%)",
+            "amount": 17,
+            "color": "#F59E0B",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "CUMULATIVE LOCK-IN MATH",
+      "headline": "The $12 Handle Costs $320 Over 5 Years",
+      "statCallout": "26X HARDWARE PRICE",
+      "narration": "Over five years of weekly shaves, that twelve-dollar starter kit quietly extracts over three hundred dollars in replacement blades.",
+      "highlight_words": [
+        "five",
+        "years",
+        "twelve-dollar",
+        "three",
+        "hundred"
+      ],
+      "visualProps": {
+        "title": "5-YEAR CONSUMER SPEND ($ USD)",
+        "subtitle": "$12 HANDLE + $60/YR REFILL ANNUITY",
+        "unit": "$",
+        "trendNegative": true,
+        "points": [
+          {
+            "label": "Yr 0",
+            "value": 12,
+            "callout": "$12 HANDLE"
+          },
+          {
+            "label": "Yr 1",
+            "value": 72
+          },
+          {
+            "label": "Yr 2",
+            "value": 132
+          },
+          {
+            "label": "Yr 3",
+            "value": 192
+          },
+          {
+            "label": "Yr 4",
+            "value": 252
+          },
+          {
+            "label": "Yr 5",
+            "value": 312,
+            "callout": "$312 TOTAL",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "SEC FORM 10-K · FY2024",
+      "headline": "P&G's $6.6 Billion Grooming Machine",
+      "statCallout": "$6.6B NET SALES",
+      "narration": "Look at Procter and Gamble's SEC filing: their Grooming division pulls six point six billion dollars a year at elite margins.",
+      "highlight_words": [
+        "Procter",
+        "Gamble",
+        "six",
+        "billion"
+      ],
+      "visualProps": {
+        "masthead": "SEC FORM 10-K · PROCTER & GAMBLE",
+        "date": "FY2024 FILING",
+        "docType": "SEGMENT REPORT",
+        "headline": "Grooming Division Posts $6.6B Net Sales on Gillette Portfolio",
+        "excerptBefore": "Anchored by proprietary Fusion and Mach3 blade ecosystems, P&G's Grooming unit ",
+        "highlightedText": "generates $6.6 billion annually with margins outpacing household staples.",
+        "excerptAfter": " Recurring consumables insulate cash flow across economic cycles."
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE CORPORATE ENGINE",
+      "headline": "Higher Margins Than Soap or Detergents",
+      "statCallout": "CINCINNATI HQ · $57B DEAL",
+      "narration": "Procter and Gamble paid fifty-seven billion dollars to acquire Gillette precisely because locked-in refills beat ordinary grocery staples.",
+      "highlight_words": [
+        "fifty-seven",
+        "billion",
+        "Gillette"
+      ],
+      "asset_path": "art/gb-s02/pg_hq.jpg",
+      "source_credit": "Wikipedia · Procter & Gamble HQ",
+      "visualProps": {
+        "depthText": "$57B",
+        "caption": "P&G acquired The Gillette Company in 2005 for $57 billion to own its blade annuity."
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "COPYCAT PLAYBOOK",
+      "headline": "Every Industry Copied the Trap",
+      "statCallout": "UP TO 85% REFILL MARGIN",
+      "narration": "It is the exact same playbook behind cheap inkjet printers with pricey cartridges, and budget brewers tied to proprietary coffee pods.",
+      "highlight_words": [
+        "printers",
+        "cartridges",
+        "coffee",
+        "pods"
+      ],
+      "visualProps": {
+        "title": "ESTIMATED GROSS MARGIN BY MODEL (%)",
+        "subtitle": "CONSUMABLES VS STANDARD RETAIL",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Grocery",
+            "value": 26,
+            "displayValue": "26%"
+          },
+          {
+            "label": "Coffee Pods",
+            "value": 65,
+            "displayValue": "65%"
+          },
+          {
+            "label": "Printer Ink",
+            "value": 80,
+            "displayValue": "80%"
+          },
+          {
+            "label": "Razor Blades",
+            "value": 85,
+            "displayValue": "85%",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "THE DISRUPTOR PROOF · 2016",
+      "headline": "Why Dollar Shave Club Sold for $1B",
+      "statCallout": "$1B UNILEVER EXIT",
+      "narration": "When Dollar Shave Club attacked those blade markups, Unilever bought them for one billion dollars just to break Gillette's grip.",
+      "highlight_words": [
+        "Dollar",
+        "Shave",
+        "one",
+        "billion"
+      ],
+      "visualProps": {
+        "title": "RAZOR DISRUPTION VALUATION ($M)",
+        "subtitle": "CHALLENGER EXITS VS LEGACY GIANT",
+        "unit": "M",
+        "bars": [
+          {
+            "label": "2012 Launch",
+            "value": 1,
+            "displayValue": "$1M"
+          },
+          {
+            "label": "2015 Revenue",
+            "value": 152,
+            "displayValue": "$152M"
+          },
+          {
+            "label": "2016 Exit",
+            "value": 1000,
+            "displayValue": "$1.0B",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · FORENSIC RULE",
+      "headline": "Cheap Hardware? Check the Refill.",
+      "statCallout": "NEXT: EYEWEAR MONOPOLY",
+      "narration": "Whenever a brand discounts hardware, check the refill first. Like, subscribe to Ledger and Lore, and comment which trap got you.",
+      "highlight_words": [
+        "refill",
+        "like",
+        "subscribe",
+        "comment"
+      ],
+      "asset_path": "art/gb-s02/safety_razor.jpg",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "85%",
+        "caption": "Like, subscribe to @LedgerAndLore, and comment your worst refill trap."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

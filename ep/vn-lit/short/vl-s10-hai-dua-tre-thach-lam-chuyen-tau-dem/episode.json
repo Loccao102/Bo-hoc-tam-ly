@@ -1,0 +1,274 @@
+{
+  "id": "VL-S10",
+  "episodeId": "VL-S10",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Hai Đứa Trẻ (Thạch Lam 1938): Chuyến tàu đêm qua phố huyện & nỗi sợ mắc kẹt của tuổi trẻ",
+  "subtitle": "BÒ HỌC VĂN · HỒ SƠ ĐỌC LẠI TUỔI 22+ (THẠCH LAM, 1938)",
+  "fps": 30,
+  "totalFrames": 1545,
+  "audioFile": "audio/vl-s10-hai-dua-tre-thach-lam-chuyen-tau-dem.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
+      "headline": "Đoàn Tàu Rầm Rộ Đi Qua Phố Huyện",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Đoàn tàu rầm rộ đi qua phố huyện, để lại những đốm than đỏ bay tung lên rồi mất hút vào bóng tối! Trong ba giây, đố bạn hình ảnh ấy nằm trong truyện ngắn nào?",
+      "highlight_words": [
+        "đoàn",
+        "tàu",
+        "phố",
+        "huyện",
+        "đốm",
+        "than",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s10-hai-dua-tre-thach-lam-chuyen-tau-dem/cam_giang_station.jpg",
+      "source_credit": "Ga Cẩm Giàng, Hải Dương · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Đoàn tàu rầm rộ đi qua phố huyện, để lại những đốm than đỏ bay tung lên rồi mất hút vào bóng tối.",
+        "quoteLines": [
+          "Đoàn tàu rầm rộ đi qua phố huyện,",
+          "để lại đốm than đỏ bay tung lên",
+          "rồi mất hút vào bóng tối."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 195,
+      "visual_module": "NewspaperZoom",
+      "kicker": "LẬT MỞ HỒ SƠ · NĂM 1938",
+      "headline": "Hai Đứa Trẻ — Thạch Lam (Nắng Trong Vườn, 1938)",
+      "statCallout": "GA CẨM GIÀNG · 1938",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó là Hai Đứa Trẻ của Thạch Lam, in trong tập Nắng Trong Vườn năm một nghìn chín trăm ba mươi tám.",
+      "highlight_words": [
+        "Hai",
+        "Đứa",
+        "Trẻ",
+        "Thạch",
+        "Lam",
+        "Nắng",
+        "Trong",
+        "Vườn"
+      ],
+      "keypoints": [
+        "Nguyên mẫu từ phố huyện và ga Cẩm Giàng (Hải Dương) — quê ngoại Thạch Lam",
+        "Truyện ngắn 'không có cốt truyện' nhưng dày đặc tâm trạng chờ đợi"
+      ],
+      "visualProps": {
+        "masthead": "TẬP TRUYỆN NẮNG TRONG VƯỜN · THẠCH LAM (1938)",
+        "date": "NHÀ XUẤT BẢN ĐỜI NAY · HÀ NỘI",
+        "docType": "HỒ SƠ TÁC PHẨM",
+        "headline": "Nỗi buồn không tên nơi phố huyện chạng vạng",
+        "excerptBefore": "Chiều, chiều rồi. Một chiều êm ả như ru, văng vẳng tiếng ếch nhái kêu ran ngoài đồng ruộng",
+        "highlightedText": "theo gió nhẹ đưa vào. Hai chị em Liên và An ngồi lặng yên trước cửa hàng tạp hóa nhỏ.",
+        "excerptAfter": "Mỗi ngày lặp lại hệt nhau dưới ngọn đèn dầu leo lét."
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "ĐỌC LẠI KHI TRƯỞNG THÀNH",
+      "headline": "Không Có Án Mạng — Chỉ Có Nỗi Sợ Mắc Kẹt",
+      "statCallout": "TUỔI 22+ · MẮC KẸT",
+      "narration": "Hồi phổ thông, ta tưởng đây chỉ là truyện buồn nhẹ về hai chị em Liên và An ở ga Cẩm Giàng. Nhưng đọc lại khi đã trưởng thành, truyện đáng sợ vì một cảm giác quen thuộc: mắc kẹt.",
+      "highlight_words": [
+        "Cẩm",
+        "Giàng",
+        "trưởng",
+        "thành",
+        "mắc",
+        "kẹt"
+      ],
+      "asset_path": "art/vl-s10-hai-dua-tre-thach-lam-chuyen-tau-dem/cam_giang_station.jpg",
+      "source_credit": "Nhà ga Cẩm Giàng · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "MẮC KẸT",
+        "storyTakeaway": "Từng sống ở Hà Nội sáng trưng rồi gia đình sa sút phải về quê bán tạp hóa"
+      },
+      "startFrame": 375
+    },
+    {
+      "id": "b04",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "VÒNG LẶP PHỐ HUYỆN",
+      "headline": "Những Kiếp Người Tồn Tại Trong Bóng Tối Tù Đọng",
+      "statCallout": "NGỌN ĐÈN LEO LÉT",
+      "narration": "Cả phố huyện sống trong vòng lặp tù đọng. Chị Tí dọn hàng nước vắng khách, bác phở Siêu lửa leo lét, gia đình bác xẩm ngồi manh chiếu rách.",
+      "highlight_words": [
+        "vòng",
+        "lặp",
+        "chị",
+        "Tí",
+        "phở",
+        "Siêu",
+        "bác",
+        "xẩm"
+      ],
+      "asset_path": "art/vl-s10-hai-dua-tre-thach-lam-chuyen-tau-dem/oil_lamp_stall.jpg",
+      "source_credit": "Ngọn đèn dầu chốn quê xưa · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "VÒNG LẶP",
+        "storyTakeaway": "Họ thức khuya không để làm giàu — chỉ để tìm chút hy vọng mơ hồ cuối ngày"
+      },
+      "startFrame": 570
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "30 GIÂY ÁNH SÁNG",
+      "headline": "Đoàn Tàu Từ Hà Nội Là Ký Ức Về Một Cuộc Đời Khác",
+      "statCallout": "CHUYẾN TÀU ĐÊM",
+      "narration": "Mỗi tối, Liên đều cố giữ mắt khỏi díp lại để chờ đúng một khoảnh khắc: chuyến tàu đêm từ Hà Nội chạy ngang qua. Chị không chờ bán thêm bao thuốc, mà chờ ba mươi giây ánh sáng rực rỡ nhắc nhớ về một Hà Nội sáng trưng chị từng sống trước khi sa sút.",
+      "highlight_words": [
+        "chuyến",
+        "tàu",
+        "đêm",
+        "ba",
+        "mươi",
+        "giây",
+        "Hà",
+        "Nội",
+        "sáng",
+        "trưng"
+      ],
+      "asset_path": "art/vl-s10-hai-dua-tre-thach-lam-chuyen-tau-dem/steam_locomotive.jpg",
+      "source_credit": "Đầu máy xe lửa hơi nước · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "30 GIÂY",
+        "storyTakeaway": "Đoàn tàu mang theo thế giới rực rỡ — nhưng không dừng lại đón ai lên"
+      },
+      "startFrame": 765
+    },
+    {
+      "id": "b06",
+      "durationFrames": 180,
+      "visual_module": "LineChart",
+      "kicker": "NHỊP ÁNH SÁNG GIỮA ĐÊM",
+      "headline": "Lóe Lên Vài Chục Giây Rồi Trả Lại Màn Đêm Dày Đặc",
+      "statCallout": "LÓE SÁNG → TẮT NGỤM",
+      "cow_mood": "amazed",
+      "narration": "Đoàn tàu lướt qua rất nhanh, trả phố huyện về lại màn đêm dày đặc.",
+      "highlight_words": [
+        "lướt",
+        "qua",
+        "màn",
+        "đêm",
+        "dày",
+        "đặc"
+      ],
+      "visualProps": {
+        "title": "Đường Cong Ánh Sáng & Hy Vọng Trong Phố Huyện",
+        "subtitle": "NHỊP THỜI GIAN TỪ CHẬP TỐI ĐẾN NỬA ĐÊM",
+        "unit": "%",
+        "points": [
+          {
+            "label": "Chập tối",
+            "value": 20,
+            "callout": "Chợ tàn"
+          },
+          {
+            "label": "21 giờ",
+            "value": 12,
+            "callout": "Đèn dầu leo lét",
+            "isDanger": true
+          },
+          {
+            "label": "Tàu qua (30s)",
+            "value": 98,
+            "callout": "Rực rỡ nhất!"
+          },
+          {
+            "label": "Sau tàu",
+            "value": 8,
+            "callout": "Đêm sâu hơn",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 975
+    },
+    {
+      "id": "b07",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "TÂM LÝ NGƯỜI TRẺ HÔM NAY",
+      "headline": "Biết Ngoài Kia Có Ánh Sáng Nhưng Không Bước Lên Tàu Được",
+      "statCallout": "VÙNG AN TOÀN TÙ TÚNG",
+      "narration": "Ám ảnh nhất không phải bóng tối, mà là việc người ta vẫn biết ngoài kia có ánh sáng, nhưng chân lại không bước lên tàu được.",
+      "highlight_words": [
+        "ánh",
+        "sáng",
+        "bước",
+        "lên",
+        "tàu"
+      ],
+      "keypoints": [
+        "Khổ nhất là từng biết thế giới rộng lớn nhưng bị giữ chân ở góc hẹp",
+        "Nhiều người trẻ 25 tuổi cũng đang đứng ở sân ga nhìn cơ hội lướt qua"
+      ],
+      "visualProps": {
+        "title": "Nghịch Lý Của Sự Mắc Kẹt Trong Hai Đứa Trẻ",
+        "subtitle": "KHOẢNG CÁCH GIỮA NHẬN THỨC VÀ HÀNH ĐỘNG",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Khát khao đổi đời & ánh sáng",
+            "value": 90,
+            "displayValue": "Thức đợi mỗi đêm"
+          },
+          {
+            "label": "Khả năng bước khỏi phố huyện",
+            "value": 12,
+            "displayValue": "Bị trói chân",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 1155
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Chuyến Tàu Đêm Mà Bạn Đang Thức Đợi Là Gì?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "solemn",
+      "narration": "Chuyến tàu đêm mà bạn đang thức đợi để thoát khỏi vùng an toàn của mình là gì? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s10-hai-dua-tre-thach-lam-chuyen-tau-dem/bac_ninh_railway_bridge.jpg",
+      "source_credit": "Bò Học Văn · Đọc lại Hai Đứa Trẻ ở tuổi 22+",
+      "visualProps": {
+        "storyTakeaway": "Chuyến tàu đêm mà bạn đang chờ để thay đổi hiện tại là gì?"
+      },
+      "startFrame": 1335
+    }
+  ]
+}

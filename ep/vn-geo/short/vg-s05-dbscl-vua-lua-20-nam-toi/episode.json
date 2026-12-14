@@ -6,7 +6,7 @@
   "title": "ĐBSCL — Vựa lúa nuôi 100 triệu người và gọng kìm địa lý trong 20 năm tới",
   "subtitle": "BẢN ĐỒ CHÂU THỔ & KHÍ HẬU · BÒ HỌC ĐỊA LÝ",
   "fps": 30,
-  "totalFrames": 1740,
+  "totalFrames": 2040,
   "audioFile": "audio/vg-s05-dbscl-vua-lua-20-nam-toi.wav",
   "english_terms": [
     "Nature Communications",
@@ -16,97 +16,39 @@
     {
       "id": "b01",
       "startFrame": 0,
-      "durationFrames": 225,
-      "visual_module": "GeoMapV5",
+      "durationFrames": 215,
+      "visual_module": "ParallaxArchive25D",
       "kicker": "GỌNG KÌM ĐỊA LÝ · CHÂU THỔ CỬU LONG",
       "headline": "Vựa Lúa Nuôi Một Trăm Triệu Người Đang Bị Kẹp Từ Hai Phía",
       "statCallout": "18 TRIỆU DÂN MIỀN TÂY",
-      "narration": "Vựa lúa nuôi sống một trăm triệu người Việt đang bị kẹp trong một gọng kìm địa lý lớn từ cả thượng nguồn lẫn ngoài biển.",
+      "narration": "Vựa lúa nuôi sống một trăm triệu người Việt đang bị kẹp trong gọng kìm địa lý từ cả thượng nguồn lẫn ngoài biển.",
       "highlight_words": [
         "một trăm triệu người",
         "gọng kìm địa lý",
         "thượng nguồn"
       ],
-      "cow_mood": "solemn",
+      "asset_path": "art/vg-s05/mekong_rice_fields.jpg",
+      "source_credit": "Wikimedia Commons · Mekong Delta landscape Vietnam",
       "visualProps": {
-        "projection": "vietnam",
-        "fromCenter": [
-          106.4,
-          11.2
-        ],
         "center": [
           105.75,
           10.15
         ],
-        "fromScale": 4200,
-        "scale": 8200,
         "highlightIsoCodes": [
           "704"
         ],
-        "showVietnamIslands": true,
-        "pins": [
-          {
-            "label": "Thượng nguồn sông Tiền – Hậu",
-            "lon": 105.12,
-            "lat": 10.95,
-            "tag": "THIẾU PHÙ SA",
-            "isDanger": true
-          },
-          {
-            "label": "Bờ biển Cửu Long",
-            "lon": 106.35,
-            "lat": 9.35,
-            "tag": "MẶN LẤN SÂU",
-            "isDanger": true
-          }
-        ],
-        "routes": [
-          {
-            "from": [
-              104.9,
-              11.55
-            ],
-            "via": [
-              105.35,
-              10.65
-            ],
-            "to": [
-              105.78,
-              10.04
-            ],
-            "label": "Thiếu phù sa thượng nguồn",
-            "color": "#F59E0B",
-            "movingIcon": "arrow"
-          },
-          {
-            "from": [
-              107.0,
-              9.1
-            ],
-            "via": [
-              106.35,
-              9.55
-            ],
-            "to": [
-              105.82,
-              9.98
-            ],
-            "label": "Biển Đông xâm nhập mặn",
-            "color": "#EF4444",
-            "movingIcon": "arrow"
-          }
-        ]
+        "caption": "Đồng bằng sông Cửu Long giữ vai trò vựa lúa trọng yếu của cả nước."
       }
     },
     {
       "id": "b02",
-      "startFrame": 225,
-      "durationFrames": 215,
+      "startFrame": 215,
+      "durationFrames": 230,
       "visual_module": "BarChart",
       "kicker": "TRỤ CỘT LƯƠNG THỰC QUỐC GIA",
       "headline": "Hơn 50% Lúa Cả Nước Và Trên 90% Gạo Xuất Khẩu Đến Từ Đây",
       "statCallout": ">90% GẠO XUẤT KHẨU",
-      "narration": "Đồng bằng sông Cửu Long đóng góp hơn năm mươi phần trăm sản lượng lúa, trên chín mươi phần trăm gạo xuất khẩu và khoảng sáu mươi lăm phần trăm thủy sản trái cây cả nước.",
+      "narration": "Đồng bằng sông Cửu Long đóng góp hơn nửa sản lượng lúa, trên chín mươi phần trăm gạo xuất khẩu và sáu mươi lăm phần trăm thủy sản.",
       "highlight_words": [
         "năm mươi phần trăm",
         "chín mươi phần trăm",
@@ -146,19 +88,18 @@
     },
     {
       "id": "b03",
-      "startFrame": 440,
-      "durationFrames": 210,
+      "startFrame": 445,
+      "durationFrames": 215,
       "visual_module": "MapLibre3DFlyover",
       "kicker": "ĐỊA HÌNH CHÂU THỔ SIÊU THẤP",
       "headline": "Vùng Đất Phẳng Lì Chỉ Cao Trung Bình Không Phẩy Tám Mét",
       "statCallout": "CAO ĐỘ TB ~0,8 MÉT",
-      "narration": "Nhưng vùng châu thổ này cao trung bình chỉ khoảng không phẩy tám mét so với mặt biển, lại đang phải gánh cùng lúc ba cú đánh địa lý khắc nghiệt.",
+      "narration": "Nhưng châu thổ này cao trung bình chỉ không phẩy tám mét so với mặt biển, lại đang gánh ba cú đánh khắc nghiệt.",
       "highlight_words": [
         "không phẩy tám mét",
         "mặt biển",
         "ba cú đánh"
       ],
-      "cow_mood": "detective",
       "visualProps": {
         "regionTitle": "CHÂU THỔ SÔNG CỬU LONG · CẦN THƠ → BIỂN ĐÔNG",
         "subtitle": "CAO ĐỘ TRUNG BÌNH CHỈ ~0,8 MÉT SO VỚI MỰC NƯỚC BIỂN",
@@ -218,19 +159,18 @@
     },
     {
       "id": "b04",
-      "startFrame": 650,
-      "durationFrames": 225,
+      "startFrame": 660,
+      "durationFrames": 230,
       "visual_module": "GeoMapV5",
       "kicker": "CÚ ĐÁNH THỨ NHẤT · LƯU VỰC MÊ KÔNG",
       "headline": "Đập Thủy Điện Thượng Nguồn Và Hút Cát Chặn Đứng Dòng Phù Sa",
       "statCallout": "SÔNG MÊ KÔNG 4.350 KM",
-      "narration": "Thứ nhất, chuỗi đập thủy điện trên thượng nguồn sông Mê Kông kết hợp nạn hút cát lòng sông đã chặn phần lớn lượng phù sa bồi đắp, khiến bờ sông bờ biển sạt lở nhanh hơn.",
+      "narration": "Thứ nhất, đập thủy điện thượng nguồn sông Mê Kông và nạn hút cát chặn mất phù sa, làm bờ sông bờ biển sạt lở nhanh hơn.",
       "highlight_words": [
         "đập thủy điện",
         "hút cát",
         "phù sa"
       ],
-      "cow_mood": "strategist",
       "visualProps": {
         "projection": "mercator",
         "fromCenter": [
@@ -287,13 +227,13 @@
     },
     {
       "id": "b05",
-      "startFrame": 875,
-      "durationFrames": 215,
+      "startFrame": 890,
+      "durationFrames": 225,
       "visual_module": "NewspaperZoom",
       "kicker": "CÚ ĐÁNH THỨ HAI · NGHIÊN CỨU ĐẠI HỌC UTRECHT",
       "headline": "Khai Thác Nước Ngầm Khiến Nền Đất Lún Trung Bình 1 Cm Mỗi Năm",
       "statCallout": "LÚN ~1 CM / NĂM",
-      "narration": "Thứ hai, khai thác nước ngầm quá mức khiến nền đất phù sa yếu tại đây đang lún trung bình khoảng một xăng ti mét mỗi năm, nhiều vùng ven biển còn lún nhanh hơn nữa.",
+      "narration": "Thứ hai, bơm hút nước ngầm quá mức khiến nền đất phù sa yếu đang lún khoảng một xăng ti mét mỗi năm.",
       "highlight_words": [
         "nước ngầm",
         "một xăng ti mét",
@@ -316,19 +256,18 @@
     },
     {
       "id": "b06",
-      "startFrame": 1090,
-      "durationFrames": 225,
+      "startFrame": 1115,
+      "durationFrames": 230,
       "visual_module": "GeoMapV5",
       "kicker": "CÚ ĐÁNH THỨ BA · XÂM NHẬP MẶN MÙA KHÔ",
       "headline": "Nước Biển Mặn Lấn Sâu Vào Đất Liền Tới Gần Một Trăm Cây Số",
       "statCallout": "MẶN LẤN 50–100 KM",
-      "narration": "Thứ ba, khi dòng nước ngọt đầu nguồn yếu đi, nước biển mặn mùa khô có thể lấn sâu tới gần một trăm cây số vào các tỉnh ven biển, đe dọa trực tiếp ruộng lúa và vườn cây ăn trái.",
+      "narration": "Thứ ba, khi dòng ngọt yếu đi, nước biển mặn mùa khô lấn sâu gần một trăm cây số vào ruộng lúa và vườn cây.",
       "highlight_words": [
         "nước biển mặn",
         "một trăm cây số",
         "ruộng lúa"
       ],
-      "cow_mood": "shocked",
       "visualProps": {
         "projection": "vietnam",
         "fromCenter": [
@@ -384,19 +323,47 @@
     },
     {
       "id": "b07",
-      "startFrame": 1315,
+      "startFrame": 1345,
       "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "NHỊP SỐNG SÔNG NƯỚC · 18 TRIỆU DÂN",
+      "headline": "Sông Tiền Và Sông Hậu Đang Đứng Trước Mùa Khô Khắc Nghiệt Hơn",
+      "statCallout": "CHỢ NỔI CẦN THƠ",
+      "narration": "Dòng sông Tiền và sông Hậu nuôi mười tám triệu dân miền Tây nay đối mặt mùa khô khốc liệt chưa từng có.",
+      "highlight_words": [
+        "mười tám triệu dân",
+        "mùa khô",
+        "miền Tây"
+      ],
+      "asset_path": "art/vg-s05/can_tho_floating_market.jpg",
+      "source_credit": "Wikimedia Commons · Cai Rang floating market Can Tho",
+      "visualProps": {
+        "center": [
+          105.78,
+          10.04
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Sinh kế giao thương trên sông Hậu gắn chặt với nhịp lũ và nguồn nước ngọt Cửu Long."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1555,
+      "durationFrames": 225,
       "visual_module": "ParallaxArchive25D",
       "kicker": "CHUYỂN ĐỔI THUẬN THIÊN",
       "headline": "Sống Chung Với Mặn Bằng Rừng Ngập Mặn Và Mô Hình Tôm – Lúa",
       "statCallout": "THÍCH ỨNG 20 NĂM TỚI",
-      "narration": "Trước bài toán địa lý lớn nhất thế kỷ, nhiều vùng miền Tây đang xoay trục sang trữ nước ngọt, phục hồi rừng ngập mặn và nhân rộng mô hình tôm lúa thuận thiên.",
+      "narration": "Trước bài toán thế kỷ, nhiều vùng đang xoay trục trữ nước ngọt, phục hồi rừng ngập mặn và làm tôm lúa thuận thiên.",
       "highlight_words": [
         "rừng ngập mặn",
         "tôm lúa",
         "thuận thiên"
       ],
-      "cow_mood": "explaining",
+      "asset_path": "art/vg-s05/ca_mau_mangrove.jpg",
+      "source_credit": "Wikimedia Commons · Coastal mangrove embankment in Ca Mau",
       "visualProps": {
         "center": [
           105.15,
@@ -409,20 +376,21 @@
       }
     },
     {
-      "id": "b08",
-      "startFrame": 1525,
-      "durationFrames": 215,
+      "id": "b09",
+      "startFrame": 1780,
+      "durationFrames": 260,
       "visual_module": "GeoMapV5",
       "kicker": "BÒ HỌC ĐỊA LÝ · TƯƠNG LAI MIỀN TÂY",
       "headline": "Giữ Chuyên Canh Lúa Hay Chuyển Mạnh Sang Tôm Lúa Thuận Thiên?",
       "statCallout": "TẦM NHÌN 20 NĂM",
-      "narration": "Trong hai mươi năm tới, theo bạn miền Tây nên giữ vững chuyên canh lúa hay chuyển mạnh sang mô hình tôm lúa thuận thiên? Bình luận chia sẻ góc nhìn nhé.",
+      "narration": "Hai mươi năm tới, miền Tây nên giữ chuyên canh lúa hay chuyển sang tôm lúa thuận thiên? Hãy thả tim, đăng ký kênh và bình luận nhé.",
       "highlight_words": [
-        "hai mươi năm tới",
-        "chuyên canh lúa",
-        "tôm lúa thuận thiên"
+        "tôm lúa thuận thiên",
+        "thả tim",
+        "đăng ký kênh",
+        "bình luận"
       ],
-      "cow_mood": "strategist",
+      "cow_mood": "explaining",
       "visualProps": {
         "projection": "vietnam",
         "fromCenter": [

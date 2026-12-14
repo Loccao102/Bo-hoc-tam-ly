@@ -1,0 +1,299 @@
+{
+  "id": "VL-S02",
+  "episodeId": "VL-S02",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Vợ Nhặt (Kim Lân): Vì sao chỉ 4 bát bánh đúc đủ để một người phụ nữ đánh cược cả đời?",
+  "subtitle": "BÒ HỌC VĂN · CHI TIẾT 1 DÒNG (KIM LÂN, BỐI CẢNH 1945)",
+  "fps": 30,
+  "totalFrames": 1710,
+  "audioFile": "audio/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
+      "headline": "Bốn Bát Bánh Đúc Đổi Cả Cuộc Đời",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Ăn thật! Cắm đầu ăn một chặp bốn bát bánh đúc liền chẳng chuyện trò gì. Trong ba giây, đố bạn chi tiết này nằm trong tác phẩm nào?",
+      "highlight_words": [
+        "bốn",
+        "bát",
+        "bánh",
+        "đúc",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/banh_duc.jpg",
+      "source_credit": "Món bánh đúc dân dã Bắc Bộ · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Ăn thật! Cắm đầu ăn một chặp bốn bát bánh đúc liền chẳng chuyện trò gì.",
+        "quoteLines": [
+          "Ăn thật! Cắm đầu ăn một chặp",
+          "bốn bát bánh đúc liền",
+          "chẳng chuyện trò gì."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "LẬT MỞ HỒ SƠ · NĂM 1945",
+      "headline": "Vợ Nhặt (Kim Lân) — Bối Cảnh Nạn Đói Ất Dậu",
+      "statCallout": "KIM LÂN · 1945",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó là Vợ Nhặt của nhà văn Kim Lân, lấy bối cảnh nạn đói năm một nghìn chín trăm bốn mươi lăm.",
+      "highlight_words": [
+        "Vợ",
+        "Nhặt",
+        "Kim",
+        "Lân",
+        "nạn",
+        "đói"
+      ],
+      "keypoints": [
+        "Tiền thân từ tiểu thuyết Xóm ngụ cư viết ngay sau năm 1945",
+        "In hoàn chỉnh trong tập Con chó xấu xí (1962)"
+      ],
+      "visualProps": {
+        "masthead": "VĂN HỌC HIỆN THỰC · TẬP CON CHÓ XẤU XÍ (1962)",
+        "date": "BỐI CẢNH XUÂN ẤT DẬU 1945",
+        "docType": "HỒ SƠ TÁC PHẨM",
+        "headline": "Chi tiết bốn bát bánh đúc tại cổng chợ tỉnh",
+        "excerptBefore": "Thị sà xuống ăn thật.",
+        "highlightedText": "Thị cắm đầu ăn một chặp bốn bát bánh đúc liền chẳng chuyện trò gì.",
+        "excerptAfter": "Ăn xong thị cầm dọc đôi đũa quệt ngang miệng, thở: Hà, ngon! Về chị ấy thấy hụt tiền thì bỏ bố."
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PHÁ ĐỊNH KIẾN TUỔI ĐI HỌC",
+      "headline": "Không Phải Dễ Dãi — Đó Là Sinh Tồn",
+      "statCallout": "ĐỌC LẠI KHI LỚN",
+      "narration": "Đọc lướt thời đi học, nhiều người nghĩ cô vợ nhặt quá dễ dãi và vội vàng.",
+      "highlight_words": [
+        "thời",
+        "đi",
+        "học",
+        "vội",
+        "vàng"
+      ],
+      "asset_path": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/banh_duc.jpg",
+      "source_credit": "Bánh đúc đồng quê Bắc Bộ · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "4 BÁT",
+        "storyTakeaway": "Tưởng chuyện cười ra nước mắt — thực chất là bản năng giành sự sống"
+      },
+      "startFrame": 360
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "TƯ LIỆU LỊCH SỬ · NẠN ĐÓI 1945",
+      "headline": "Xuân Ất Dậu Cướp Đi Gần 2 Triệu Sinh Mạng",
+      "statCallout": "~2 TRIỆU NGƯỜI",
+      "narration": "Nhưng đặt bốn bát bánh đúc vào mùa xuân Ất Dậu, nạn đói đã cướp đi gần hai triệu sinh mạng. Người chết như ngả rạ ngoài đường, một mảnh chiếu rách cũng không đủ đắp.",
+      "highlight_words": [
+        "Ất",
+        "Dậu",
+        "hai",
+        "triệu",
+        "chiếu",
+        "rách"
+      ],
+      "asset_path": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/famine_1945.jpg",
+      "source_credit": "Ảnh phóng sự nạn đói 1945 (Võ An Ninh) · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "1945",
+        "storyTakeaway": "Ước tính 1–2 triệu người Bắc Kỳ chết đói đầu năm 1945"
+      },
+      "startFrame": 540
+    },
+    {
+      "id": "b05",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "BÀI TOÁN SINH TỒN 1945",
+      "headline": "Bốn Bát Bánh Đúc Nặng Hơn Mọi Sính Lễ",
+      "statCallout": "PHAO CỨU SINH",
+      "narration": "Lúc đó, bốn bát bánh đúc không phải đồ ăn, mà là phao cứu sinh giữ lại hơi thở.",
+      "highlight_words": [
+        "phao",
+        "cứu",
+        "sinh",
+        "hơi",
+        "thở"
+      ],
+      "keypoints": [
+        "Một bữa ăn no lúc đó là ranh giới trực tiếp giữa sống và chết",
+        "Không sính lễ, không cưới xin — chỉ có hai con người bám vào nhau"
+      ],
+      "visualProps": {
+        "title": "Thước Đo Giá Trị Giữa Nạn Đói 1945",
+        "subtitle": "SO SÁNH MỨC ĐỘ CẤP BÁCH SINH TỒN",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "4 bát bánh đúc (Giữ mạng)",
+            "value": 100,
+            "displayValue": "Sống còn",
+            "isDanger": true
+          },
+          {
+            "label": "Nồi chè khoán cám đắng",
+            "value": 80,
+            "displayValue": "Cầm cự"
+          },
+          {
+            "label": "Thể diện & sính lễ",
+            "value": 5,
+            "displayValue": "Bằng không"
+          }
+        ]
+      },
+      "startFrame": 750
+    },
+    {
+      "id": "b06",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHI TIẾT TÀN NHẪN",
+      "headline": "Vì Sao Nhân Vật Không Có Nổi Một Cái Tên?",
+      "statCallout": "VÔ DANH",
+      "cow_mood": "detective",
+      "narration": "Cô thậm chí không có nổi một cái tên, vì cái đói xóa nhòa hàng triệu phận người vô danh.",
+      "highlight_words": [
+        "cái",
+        "tên",
+        "phận",
+        "người",
+        "vô",
+        "danh"
+      ],
+      "keypoints": [
+        "Xuyên suốt tác phẩm chỉ gọi là 'thị' hoặc 'người đàn bà'",
+        "Đại diện cho hàng triệu số phận phụ nữ Việt Nam năm 1945"
+      ],
+      "visualProps": {
+        "masthead": "HỒ SƠ NHÂN VẬT · TRUYỆN NGẮN VỢ NHẶT",
+        "date": "KHÔNG TÊN TUỔI · KHÔNG QUÊ QUÁN",
+        "docType": "PHÂN TÍCH DỤNG Ý",
+        "headline": "Chủ đích tước bỏ danh tính của Kim Lân",
+        "excerptBefore": "Từ đầu đến cuối truyện, người vợ nhặt chỉ xuất hiện dưới đại từ",
+        "highlightedText": "“thị” — không họ, không tên, không gia cảnh.",
+        "excerptAfter": "Cái đói 1945 không chỉ giết thể xác, nó xóa sạch tên tuổi của hàng triệu con người."
+      },
+      "startFrame": 930
+    },
+    {
+      "id": "b07",
+      "durationFrames": 225,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CÚ LẬT PHẨM GIÁ · SÁNG HÔM SAU",
+      "headline": "Quét Sân, Gánh Nước, Ăn Cám Đắng Không Bỏ Cuộc",
+      "statCallout": "KHÁT VỌNG SỐNG",
+      "narration": "Vậy mà sáng hôm sau về nhà Tràng, cô dậy sớm quét sân, gánh nước, cùng bà cụ Tứ ăn bát cháo cám đắng mà không bỏ cuộc.",
+      "highlight_words": [
+        "quét",
+        "sân",
+        "gánh",
+        "nước",
+        "cháo",
+        "cám",
+        "đắng"
+      ],
+      "asset_path": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/tonkin_road_1930s.jpg",
+      "source_credit": "Làng quê Bắc Bộ thập niên 1930–1940 · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "PHẨM GIÁ",
+        "storyTakeaway": "Tối hôm trước tưởng đánh cược rẻ mạt → Sáng hôm sau thành người vun vén mái ấm"
+      },
+      "startFrame": 1110
+    },
+    {
+      "id": "b08",
+      "durationFrames": 165,
+      "visual_module": "LineChart",
+      "kicker": "ĐƯỜNG CONG NHÂN PHẨM",
+      "headline": "Từ Tuyệt Vọng Đến Điểm Tựa Của Cả Gia Đình",
+      "statCallout": "BÁM LẤY SỰ SỐNG",
+      "narration": "Đó không phải rẻ mạt, mà là phẩm giá bám lấy sự sống giữa đáy tuyệt vọng.",
+      "highlight_words": [
+        "phẩm",
+        "giá",
+        "sự",
+        "sống",
+        "tuyệt",
+        "vọng"
+      ],
+      "visualProps": {
+        "title": "Đường Cong Phẩm Giá Nhân Vật Người Vợ Nhặt",
+        "subtitle": "BIẾN CHUYỂN TÂM THẾ QUA 24 GIỜ",
+        "unit": "",
+        "points": [
+          {
+            "label": "Đói rách",
+            "value": 15,
+            "callout": "Bị dồn đáy",
+            "isDanger": true
+          },
+          {
+            "label": "Chợ tỉnh",
+            "value": 40,
+            "callout": "4 bát bánh đúc"
+          },
+          {
+            "label": "Về nhà Tràng",
+            "value": 65,
+            "callout": "Ngượng nghịu"
+          },
+          {
+            "label": "Sáng hôm sau",
+            "value": 95,
+            "callout": "Quét sân, vun vén"
+          }
+        ]
+      },
+      "startFrame": 1335
+    },
+    {
+      "id": "b09",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Bạn Thấy Thương Hay Nể Nhân Vật Này Hơn?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "solemn",
+      "narration": "Bạn thấy thương hay thấy nể nhân vật này hơn? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/rice_congee_bowl.jpg",
+      "source_credit": "Bò Học Văn · Đọc lại Vợ Nhặt bằng đôi mắt tuổi 22+",
+      "visualProps": {
+        "storyTakeaway": "Bạn thấy thương hay thấy nể người vợ nhặt hơn?"
+      },
+      "startFrame": 1500
+    }
+  ]
+}

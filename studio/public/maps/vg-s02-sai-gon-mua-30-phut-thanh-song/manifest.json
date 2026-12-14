@@ -1,0 +1,52 @@
+{
+  "b02": {
+    "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b02_relief.jpg",
+    "bounds": [
+      101.25,
+      5.61599,
+      112.5,
+      16.63619
+    ],
+    "zoom": 7
+  },
+  "b03": {
+    "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b03_relief.jpg",
+    "bounds": [
+      101.25,
+      5.61599,
+      112.5,
+      16.63619
+    ],
+    "zoom": 7
+  },
+  "b05": {
+    "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b05_relief.jpg",
+    "bounds": [
+      102.65625,
+      7.01367,
+      111.09375,
+      13.9234
+    ],
+    "zoom": 8
+  },
+  "b07": {
+    "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b07_relief.jpg",
+    "bounds": [
+      102.65625,
+      7.01367,
+      111.09375,
+      15.28419
+    ],
+    "zoom": 8
+  },
+  "b09": {
+    "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b09_relief.jpg",
+    "bounds": [
+      90.0,
+      -5.61599,
+      123.75,
+      27.05913
+    ],
+    "zoom": 6
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "id": "GB-S10",
+  "episodeId": "GB-S10",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "Why McDonald's Isn't a Burger Company — It's a $40B Real Estate Empire",
+  "subtitle": "SEC 10-K Proof: $10B+ Annual Franchise Rent & 44B Property Cost",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s10-mcdonalds-40b-real-estate-empire.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BUSINESS MODEL ILLUSION",
+      "headline": "Not Burgers. Commercial Real Estate.",
+      "statCallout": "$44B PROPERTY PORTFOLIO",
+      "narration": "McDonald's sells billions of burgers every year, yet its actual business is being one of the richest real estate landlords on Earth.",
+      "highlight_words": [
+        "McDonald's",
+        "burgers",
+        "real",
+        "estate"
+      ],
+      "asset_path": "art/gb-s10/mcdonalds_first_store.jpg",
+      "cutout_path": "art/gb-s10/big_mac_cutout.png",
+      "source_credit": "Wikipedia · Original McDonald's & Big Mac",
+      "visualProps": {
+        "depthText": "$44B",
+        "caption": "Behind every Big Mac sits $44.2B in property and equipment at cost."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "SEC FORM 10-K · FY2024",
+      "headline": "The $10 Billion Rent Line",
+      "statCallout": "$15.7B FRANCHISED REVENUE",
+      "narration": "Check McDonald's twenty-twenty-four SEC filing: of twenty-five point nine billion in revenue, nearly sixteen billion is franchise rent and fees.",
+      "highlight_words": [
+        "SEC",
+        "twenty-five",
+        "sixteen",
+        "rent"
+      ],
+      "visualProps": {
+        "masthead": "SEC FORM 10-K · MCDONALD'S CORP.",
+        "date": "FY2024 FILING",
+        "docType": "REVENUE BREAKDOWN",
+        "headline": "Franchised Rent Exceeds $10 Billion Annually",
+        "excerptBefore": "Of McDonald's $15.7 billion in franchised revenues, ",
+        "highlightedText": "roughly $10.0 billion came directly from rent paid by restaurant operators.",
+        "excerptAfter": " McDonald's owns ~45% of the land and ~70% of buildings at conventional franchise sites."
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "REVENUE ARCHITECTURE · FY2024",
+      "headline": "Where McDonald's $25.9B Really Comes From",
+      "statCallout": "61% FROM FRANCHISEES",
+      "narration": "Company-owned restaurants bring in ten billion, while franchisees pay nearly sixteen billion — ten billion in rent alone, plus royalties.",
+      "highlight_words": [
+        "Company-owned",
+        "ten",
+        "billion",
+        "royalties"
+      ],
+      "visualProps": {
+        "title": "MCDONALD'S FY2024 REVENUE ($B)",
+        "subtitle": "SEC FORM 10-K CONSOLIDATED MIX",
+        "currency": "USD",
+        "retailPrice": 26,
+        "slices": [
+          {
+            "label": "Company-Operated Sales",
+            "amount": 10,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Franchise Royalties & Fees",
+            "amount": 6,
+            "color": "#818CF8"
+          },
+          {
+            "label": "Franchisee Rent (~$10B)",
+            "amount": 10,
+            "color": "#F59E0B",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE 1956 PIVOT · RAY KROC",
+      "headline": "How Ray Kroc Flipped the Model",
+      "statCallout": "FRANCHISE REALTY CORP.",
+      "narration": "Back in the nineteen fifties, Ray Kroc realized thin burger royalties could never scale fast enough — so he bought the dirt underneath.",
+      "highlight_words": [
+        "fifties",
+        "Ray",
+        "Kroc",
+        "dirt"
+      ],
+      "asset_path": "art/gb-s10/mcdonalds_first_store.jpg",
+      "source_credit": "Wikipedia · McDonald's No. 1 Store Museum",
+      "visualProps": {
+        "depthText": "1956",
+        "caption": "CFO Harry Sonneborn told Ray Kroc: you are not in the burger business — you are in real estate."
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PRIME CORNER ARBITRAGE",
+      "headline": "Franchisees Pay Up to 10%+ Rent",
+      "statCallout": "45% LAND · 70% BUILDINGS",
+      "narration": "McDonald's buys or leases prime street corners, builds the restaurant, and leases it to franchisees for a percentage of every sale.",
+      "highlight_words": [
+        "prime",
+        "corners",
+        "leases",
+        "percentage"
+      ],
+      "asset_path": "art/gb-s10/commercial_real_estate.jpg",
+      "source_credit": "Wikipedia · Commercial Real Estate",
+      "visualProps": {
+        "depthText": "70%",
+        "caption": "McDonald's holds title to ~45% of land and ~70% of buildings across conventional sites."
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "THE MARGIN CHASM",
+      "headline": "Why Franchise Income Destroys Flipping Burgers",
+      "statCallout": "15% VS 84% MARGIN",
+      "narration": "Operating its own restaurants earns roughly fifteen percent margin. Collecting franchise rent and royalties clears over eighty percent.",
+      "highlight_words": [
+        "fifteen",
+        "percent",
+        "rent",
+        "eighty"
+      ],
+      "visualProps": {
+        "title": "OPERATING MARGIN BY SEGMENT (%)",
+        "subtitle": "COMPANY STORES VS FRANCHISED RENT",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Company Stores",
+            "value": 15,
+            "displayValue": "15%"
+          },
+          {
+            "label": "Franchised Model",
+            "value": 84,
+            "displayValue": "84%",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "ASSET SCALE · BALANCE SHEET",
+      "headline": "$44.2 Billion in Property at Cost",
+      "statCallout": "$44.2B GROSS PROPERTY",
+      "narration": "On its balance sheet, McDonald's holds forty-four billion dollars in property at cost — spanning forty-three thousand prime locations worldwide.",
+      "highlight_words": [
+        "forty-four",
+        "billion",
+        "forty-three",
+        "thousand"
+      ],
+      "visualProps": {
+        "title": "FRANCHISED REVENUE GROWTH ($ BILLIONS)",
+        "subtitle": "MCDONALD'S SEC FORM 10-K (2019–2024)",
+        "unit": "B",
+        "trendNegative": false,
+        "points": [
+          {
+            "label": "2019",
+            "value": 11.7,
+            "callout": "$11.7B"
+          },
+          {
+            "label": "2020",
+            "value": 10.7
+          },
+          {
+            "label": "2021",
+            "value": 13.1
+          },
+          {
+            "label": "2022",
+            "value": 14.1
+          },
+          {
+            "label": "2023",
+            "value": 15.4
+          },
+          {
+            "label": "2024",
+            "value": 15.7,
+            "callout": "$15.7B PEAK",
+            "isDanger": false
+          }
+        ]
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHICAGO HEADQUARTERS",
+      "headline": "Your Fries Fund Mortgage Equity",
+      "statCallout": "43,000+ GLOBAL SITES",
+      "narration": "Every time a franchisee sells fries, they pay down McDonald's land mortgage while McDonald's keeps the appreciating real estate forever.",
+      "highlight_words": [
+        "franchisee",
+        "fries",
+        "mortgage",
+        "forever"
+      ],
+      "asset_path": "art/gb-s10/chicago_loop.jpg",
+      "source_credit": "Wikipedia · Chicago Loop",
+      "visualProps": {
+        "depthText": "43,000+",
+        "caption": "Franchisees fund operations; McDonald's keeps long-term property appreciation."
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "INFLATION HEDGE",
+      "headline": "Why Burgers Rise With Rent",
+      "statCallout": "AUTOMATIC INFLATION SHIELD",
+      "narration": "Because rent scales with sales, every inflation menu hike boosts McDonald's rental check without flipping an extra burger.",
+      "highlight_words": [
+        "gross",
+        "sales",
+        "inflation",
+        "spatula"
+      ],
+      "visualProps": {
+        "masthead": "CORPORATE REAL ESTATE BRIEF",
+        "date": "LEASE MECHANICS",
+        "docType": "INFLATION CAPTURE",
+        "headline": "Percentage-of-Sales Leases Turn Food Inflation Into Rent Growth",
+        "excerptBefore": "Unlike fixed landlords waiting years to reset leases, McDonald's ",
+        "highlightedText": "captures instant upside on every menu price increase via sales-linked rent.",
+        "excerptAfter": " Burgers are simply the tenant's business model."
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · FORENSIC VERDICT",
+      "headline": "Burgers Pay the Mortgage.",
+      "statCallout": "NEXT: AIRLINE MILES BANKS",
+      "narration": "McDonald's is a forty-billion-dollar landlord disguised as fast food. Like, follow Ledger and Lore, and comment which company hides its model best.",
+      "highlight_words": [
+        "landlord",
+        "Like",
+        "follow",
+        "comment"
+      ],
+      "asset_path": "art/gb-s10/commercial_real_estate.jpg",
+      "cutout_path": "art/gb-s10/big_mac_cutout.png",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "$10B/YR",
+        "caption": "Like, follow @LedgerAndLore, and comment below."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

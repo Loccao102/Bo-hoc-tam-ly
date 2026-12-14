@@ -1,0 +1,52 @@
+{
+  "b01": {
+    "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b01_relief.jpg",
+    "bounds": [
+      45.0,
+      -40.9799,
+      157.5,
+      55.77657
+    ],
+    "zoom": 4
+  },
+  "b05": {
+    "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b05_relief.jpg",
+    "bounds": [
+      45.0,
+      -40.9799,
+      180.0,
+      55.77657
+    ],
+    "zoom": 4
+  },
+  "b06": {
+    "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b06_relief.jpg",
+    "bounds": [
+      67.5,
+      -40.9799,
+      157.5,
+      40.9799
+    ],
+    "zoom": 4
+  },
+  "b07": {
+    "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b07_relief.jpg",
+    "bounds": [
+      22.5,
+      -21.94305,
+      157.5,
+      74.01954
+    ],
+    "zoom": 4
+  },
+  "b10": {
+    "src": "maps/gg-s04-malacca-dilemma-china-nightmare/b10_relief.jpg",
+    "bounds": [
+      22.5,
+      -40.9799,
+      157.5,
+      55.77657
+    ],
+    "zoom": 4
+  }
+}

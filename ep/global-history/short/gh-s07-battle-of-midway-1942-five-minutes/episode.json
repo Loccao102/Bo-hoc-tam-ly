@@ -1,0 +1,233 @@
+{
+  "id": "GH-S07",
+  "episodeId": "GH-S07",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Battle of Midway (1942): The Five Minutes That Turned World War II",
+  "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
+  "fps": 30,
+  "totalFrames": 1830,
+  "audioFile": "audio/gh-s07-battle-of-midway-1942-five-minutes.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "JUNE 4, 1942 · CENTRAL PACIFIC",
+      "headline": "5 Minutes Turned the Entire Pacific War Upside Down",
+      "statCallout": "4 JAPANESE CARRIERS SUNK",
+      "narration": "In June 1942, four undefeated Japanese aircraft carriers ruled the Pacific — until five minutes of chaos flipped World War Two.",
+      "highlight_words": ["four", "carriers", "five", "minutes"],
+      "asset_path": "art/gh-s07-battle-of-midway-1942-five-minutes/midway_yorktown.jpg",
+      "cutout_path": "art/gh-s07-battle-of-midway-1942-five-minutes/admiral_nimitz_cutout.png",
+      "source_credit": "US Navy Archive · Battle of Midway & Admiral Nimitz (PD)",
+      "visualProps": {
+        "depthText": "10:22",
+        "caption": "Intelligence plus split-second timing shattered the Kido Butai."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 255,
+      "visual_module": "NewspaperZoom",
+      "kicker": "STATION HYPO · PEARL HARBOR",
+      "headline": "A Fake Water-Shortage Broadcast Exposed Target “AF”",
+      "statCallout": "JN-25 NAVAL CODE BROKEN",
+      "narration": "Admiral Yamamoto planned a secret ambush at Midway Atoll. What he didn't know was that US codebreakers in Hawaii had cracked Japan's naval code — and tricked Tokyo into confirming Midway with a fake water-shortage radio message.",
+      "highlight_words": ["codebreakers", "cracked", "water-shortage"],
+      "visualProps": {
+        "masthead": "STATION HYPO · COMINT DECRYPT",
+        "date": "MAY 1942",
+        "docType": "NAVAL INTELLIGENCE",
+        "headline": "The Trap That Unmasked Japan's Secret Target",
+        "excerptBefore": "Suspecting target 'AF' was Midway, US officers sent an uncoded cable claiming ",
+        "highlightedText": "Midway's fresh-water evaporator had failed — days later Tokyo radioed: 'AF is short of water.'",
+        "excerptAfter": " Admiral Nimitz sailed his three carriers into ambush position."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "POINT LUCK · NORTH OF MIDWAY",
+      "headline": "Nimitz Ambush Fleet Waited Outside Japanese Search",
+      "statCallout": "3 US CARRIERS IN AMBUSH",
+      "narration": "Admiral Nimitz sprung a counter-trap north of Midway Atoll.",
+      "highlight_words": ["Nimitz", "counter-trap", "Midway"],
+      "visualProps": {
+        "forceOfflineFallback": true,
+        "regionTitle": "MIDWAY ATOLL · CENTRAL PACIFIC",
+        "subtitle": "JUNE 4, 1942 · POINT LUCK",
+        "fromCenter": [-160.0, 23.0],
+        "center": [-177.38, 28.21],
+        "zoom": 5.8,
+        "fromZoom": 4.2,
+        "highlightIsoCodes": ["840"],
+        "pins": [
+          { "lon": -177.375, "lat": 28.207, "label": "MIDWAY ATOLL", "tag": "TARGET AF", "isDanger": false },
+          { "lon": -175.8, "lat": 30.2, "label": "TASK FORCE 16 & 17", "tag": "US AMBUSH", "isDanger": false },
+          { "lon": -179.2, "lat": 30.4, "label": "KIDO BUTAI", "tag": "4 IJN CARRIERS", "isDanger": true }
+        ],
+        "routes": [
+          { "from": [-157.8, 21.3], "to": [-175.8, 30.2], "label": "US CARRIERS", "color": "#D4AF37", "movingIcon": "ship" },
+          { "from": [140.0, 34.0], "to": [-179.2, 30.4], "label": "NAGUMO FLEET", "color": "#EF4444", "movingIcon": "ship" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 690,
+      "durationFrames": 240,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "PHASE 1 · TORPEDO SACRIFICE",
+      "headline": "Low Torpedo Planes Pulled Japanese Fighters Down",
+      "statCallout": "ZEROES DROPPED TO WAVE HEIGHT",
+      "narration": "On June 4, low-flying American torpedo squadrons sacrificed themselves, pulling every Japanese fighter down to wave-top height.",
+      "highlight_words": ["torpedo", "sacrificed", "wave-top"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "generic",
+          "sectorTitle": "09:30–10:20 AM · THE TWO-LAYER AIR TRAP",
+          "forceTicker": {
+            "allyName": "US AIR WINGS",
+            "allyStart": 105,
+            "allyEnd": 68,
+            "enemyName": "IJN CARRIERS",
+            "enemyStart": 4,
+            "enemyEnd": 4
+          },
+          "blocks": [
+            {
+              "label": "AKAGI · KAGA · SORYU",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "ARMED DECKS",
+              "width": 230,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 540, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 540, "rot": 0 }
+              ]
+            },
+            {
+              "label": "IJN ZERO CAP",
+              "faction": "enemy",
+              "unitType": "cavalry",
+              "strength": "PULLED LOW",
+              "width": 165,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 350, "rot": 0 },
+                { "t": 1.0, "x": 320, "y": 690, "rot": 25 }
+              ]
+            },
+            {
+              "label": "US TORPEDO PLANES",
+              "faction": "ally",
+              "unitType": "archers",
+              "strength": "DECOY AT SEA LEVEL",
+              "width": 175,
+              "keyframes": [
+                { "t": 0.0, "x": 190, "y": 730, "rot": 0 },
+                { "t": 1.0, "x": 360, "y": 690, "rot": 0 }
+              ]
+            },
+            {
+              "label": "SBD DAUNTLESS (19,000 FT)",
+              "faction": "ally",
+              "unitType": "cavalry",
+              "strength": "CLEAR SKY ABOVE",
+              "width": 190,
+              "keyframes": [
+                { "t": 0.0, "x": 760, "y": 230, "rot": -25 },
+                { "t": 1.0, "x": 540, "y": 360, "rot": -35 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [740, 250], "to": [520, 495], "label": "10:22 AM DIVE", "color": "#F59E0B", "delayFrames": 18 }
+          ],
+          "clashes": [
+            { "x": 500, "y": 530, "label": "5-MIN INFERNO", "delayFrames": 36 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "07:00", "label": "Code Ambush", "active": false },
+          { "timeTag": "09:40", "label": "CAP Pulled Low", "active": true },
+          { "timeTag": "10:22", "label": "3 Carriers Hit", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 930,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THE WAKE OF THE DESTROYER ARASHI",
+      "headline": "A Lone Destroyer's White Wake Guided US Bombers",
+      "statCallout": "10:22 AM · HIGH-ALTITUDE DIVE",
+      "narration": "High above, lost US dive bombers spotted a lone Japanese destroyer speeding back to its fleet — and followed its white wake straight to four carriers.",
+      "highlight_words": ["destroyer", "wake", "carriers"],
+      "asset_path": "art/gh-s07-battle-of-midway-1942-five-minutes/sbd_dauntless.jpg",
+      "source_credit": "Douglas SBD Dauntless Dive Bomber · Wikimedia Commons (CC)",
+      "visualProps": {
+        "depthText": "SBD",
+        "caption": "Wade McClusky's Dauntless squadrons followed Arashi straight to Nagumo."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1170,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "10:22 TO 10:27 AM · FIVE MINUTES",
+      "headline": "Akagi, Kaga & Soryu Burned in Five Minutes",
+      "statCallout": "DECKS PACKED WITH FUEL & BOMBS",
+      "narration": "At ten twenty-two AM, SBD Dauntless bombers plunged onto flight decks packed with fueled planes and live bombs. Within five minutes, Akagi, Kaga, and Soryu erupted into floating infernos, with Hiryu sunk by dusk.",
+      "highlight_words": ["ten", "twenty-two", "five", "minutes", "infernos"],
+      "asset_path": "art/gh-s07-battle-of-midway-1942-five-minutes/hiryu_burning.jpg",
+      "source_credit": "Imperial Japanese Carrier Hiryu · Naval Archive (PD)",
+      "visualProps": {
+        "depthText": "4 SUNK",
+        "caption": "Secondary explosions from torpedoes and fuel lines doomed all four carriers."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1395,
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "PACIFIC BALANCE REVERSED",
+      "headline": "Japan Never Replaced Its Elite Carrier Core",
+      "statCallout": "4 CARRIERS & 248 AIRCRAFT LOST",
+      "narration": "Codebreakers and sheer timing shattered Japan's naval supremacy forever.",
+      "highlight_words": ["Codebreakers", "timing", "supremacy"],
+      "visualProps": {
+        "title": "BATTLE OF MIDWAY CARRIER & AIRCRAFT LOSSES",
+        "subtitle": "JUNE 4–7, 1942 · VERIFIED NAVAL LOSSES",
+        "unit": "AIRCRAFT",
+        "bars": [
+          { "label": "Japanese Aircraft Lost (4 Carriers)", "value": 248, "displayValue": "248 + 4 Carriers", "isDanger": true },
+          { "label": "US Aircraft Lost (1 Carrier)", "value": 150, "displayValue": "150 + 1 Carrier", "highlight": true }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1605,
+      "durationFrames": 225,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CHRONOS & CROWN · PACIFIC ARCHIVE",
+      "headline": "Intelligence Won Before the First Bomb Dropped",
+      "statCallout": "LIKE · SUBSCRIBE · COMMENT",
+      "narration": "Drop a like, subscribe to Chronos and Crown, and tell us in the comments which turning point shaped the Pacific most.",
+      "highlight_words": ["like", "subscribe", "comments"],
+      "asset_path": "art/gh-s07-battle-of-midway-1942-five-minutes/admiral_nimitz.jpg",
+      "source_credit": "Fleet Admiral Chester W. Nimitz · US Navy Archive (PD)",
+      "visualProps": {
+        "caption": "Like & Subscribe to @ChronosAndCrown for tactical military history."
+      }
+    }
+  ]
+}

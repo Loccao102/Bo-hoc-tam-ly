@@ -1,0 +1,228 @@
+{
+  "id": "GH-S10",
+  "episodeId": "GH-S10",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Battle of Red Cliffs (208 AD): How Fire Ships Burned Cao Cao's Fleet",
+  "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
+  "fps": 30,
+  "totalFrames": 1845,
+  "audioFile": "audio/gh-s10-battle-of-red-cliffs-208ad-river-fire.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "WINTER 208 AD · YANGTZE RIVER",
+      "headline": "800,000 Claimed Troops Met a Wall of Fire",
+      "statCallout": "IRON CHAINS SEALED THEIR FATE",
+      "narration": "Warlord Cao Cao boasted eight hundred thousand troops to conquer southern China — so his enemies turned the Yangtze River into a roaring wall of fire.",
+      "highlight_words": ["Cao", "Cao", "Yangtze", "fire"],
+      "asset_path": "art/gh-s10-battle-of-red-cliffs-208ad-river-fire/red_cliffs_art.jpg",
+      "cutout_path": "art/gh-s10-battle-of-red-cliffs-208ad-river-fire/cao_cao_cutout.png",
+      "source_credit": "Chibi / Red Cliffs Scenic Site & Sancai Tuhui Portrait of Cao Cao (PD)",
+      "visualProps": {
+        "depthText": "208 AD",
+        "caption": "One structural mistake on the river forged the Three Kingdoms era."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 240,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "THREE KINGDOMS PRELUDE · CHIBI",
+      "headline": "50,000 Southern Allies Blocked Cao Cao's March",
+      "statCallout": "SUN QUAN + LIU BEI ALLIANCE",
+      "narration": "In the winter of 208 AD, Cao Cao swept south to crush the outnumbered alliance of Sun Quan and Liu Bei, who fielded barely fifty thousand men under commander Zhou Yu.",
+      "highlight_words": ["Sun", "Quan", "Liu", "Bei", "Zhou", "Yu"],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [114.2, 33.5],
+        "center": [113.62, 29.87],
+        "fromScale": 1100,
+        "scale": 2900,
+        "highlightIsoCodes": ["156"],
+        "pins": [
+          { "lon": 113.62, "lat": 29.87, "label": "RED CLIFFS (CHIBI)", "tag": "YANGTZE CHOKE", "isDanger": true },
+          { "lon": 114.30, "lat": 30.59, "label": "JINGZHOU CORRIDOR", "tag": "NORTHERN THRUST", "isDanger": false }
+        ],
+        "routes": [
+          { "from": [113.6, 34.7], "via": [112.2, 30.3], "to": [113.62, 29.87], "label": "CAO CAO SOUTHWARD", "color": "#EF4444", "movingIcon": "army" },
+          { "from": [115.9, 29.7], "to": [113.62, 29.87], "label": "ZHOU YU RIVER FLEET", "color": "#D4AF37", "movingIcon": "ship" }
+        ],
+        "phases": [
+          { "timeTag": "STEP 1", "label": "Chained Fleet", "active": true },
+          { "timeTag": "STEP 2", "label": "Southeast Wind", "active": false },
+          { "timeTag": "STEP 3", "label": "Inferno", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 465,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THE FATAL ENGINEERING FIX",
+      "headline": "He Bolted His Warboats Together With Iron Chains",
+      "statCallout": "SOLVED SEASICKNESS · CREATED A TRAP",
+      "narration": "There was just one fatal flaw. Cao Cao's northern cavalrymen grew violently seasick on river swells — so he bolted his warships together with heavy iron chains, turning his armada into a steady wooden platform.",
+      "highlight_words": ["seasick", "iron", "chains", "platform"],
+      "asset_path": "art/gh-s10-battle-of-red-cliffs-208ad-river-fire/zhou_yu.jpg",
+      "source_credit": "Portrait of Southern Commander Zhou Yu · Qing Palace Archive (PD)",
+      "visualProps": {
+        "depthText": "CHAINS",
+        "caption": "Commander Zhou Yu immediately spotted the vulnerability in Cao Cao's linked hulls."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 705,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "RECORDS OF THE THREE KINGDOMS · CHEN SHOU",
+      "headline": "A Fake Defection & an Unseasonal Southeast Wind",
+      "statCallout": "HUANG GAI'S FIRE-SHIP GAMBIT",
+      "narration": "It was a catastrophic mistake. Waiting for an unseasonal winter wind blowing from the southeast straight toward Cao Cao's camp, veteran general Huang Gai feigned defection and sailed ten oil-soaked fire-ships straight into the northern vanguard.",
+      "highlight_words": ["southeast", "Huang", "Gai", "fire-ships"],
+      "visualProps": {
+        "masthead": "SANGUOZHI · CHEN SHOU CHRONICLE",
+        "date": "WINTER 208 AD",
+        "docType": "OFFICIAL HISTORY",
+        "headline": "Huang Gai's Surrender Letter & Fire Attack",
+        "excerptBefore": "Seeing Cao Cao's vessels linked bow to stern, ",
+        "highlightedText": "Huang Gai packed ten swift galleys with dry reeds and fish oil, sailed under false flags on a sudden southeast gale, and ignited them at point-blank range.",
+        "excerptAfter": " Sparks jumped straight onto Cao Cao's shore camps."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 945,
+      "durationFrames": 240,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "YANGTZE RIVER · CHAINED INFERNO",
+      "headline": "Chained Bow to Stern, The Armada Could Not Scatter",
+      "statCallout": "WIND + CHAINS = TOTAL ANNIHILATION",
+      "narration": "Chained bow to stern, Cao Cao's ships could not scatter.",
+      "highlight_words": ["Chained", "scatter"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "cannae",
+          "sectorTitle": "RED CLIFFS · FIRE-SHIP STRIKE ON CHAINED FLEET",
+          "riverLabel": "YANGTZE RIVER (SE WIND)",
+          "encirclement": { "cx": 420, "cy": 380, "rx": 185, "ry": 115, "label": "CHAINED ARMADA ABLAZE" },
+          "forceTicker": {
+            "allyName": "SOUTHERN ALLIES",
+            "allyStart": 50000,
+            "allyEnd": 47000,
+            "enemyName": "CAO CAO FORCE",
+            "enemyStart": 220000,
+            "enemyEnd": 90000
+          },
+          "blocks": [
+            {
+              "label": "CAO CAO CHAINED FLEET",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "LOCKED TOGETHER",
+              "width": 265,
+              "height": 64,
+              "keyframes": [
+                { "t": 0.0, "x": 420, "y": 380, "rot": 0 },
+                { "t": 1.0, "x": 420, "y": 380, "width": 230 }
+              ]
+            },
+            {
+              "label": "HUANG GAI FIRE-SHIPS",
+              "faction": "ally",
+              "unitType": "cavalry",
+              "strength": "10 OIL-PACKED SHIPS",
+              "width": 165,
+              "keyframes": [
+                { "t": 0.0, "x": 740, "y": 650, "rot": -42 },
+                { "t": 1.0, "x": 495, "y": 430, "rot": -42 }
+              ]
+            },
+            {
+              "label": "ZHOU YU MAIN FLEET",
+              "faction": "ally",
+              "unitType": "archers",
+              "strength": "50,000 ALLIES",
+              "width": 195,
+              "keyframes": [
+                { "t": 0.0, "x": 580, "y": 730, "rot": 0 },
+                { "t": 1.0, "x": 540, "y": 560, "rot": 0 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [725, 635], "to": [505, 435], "label": "SE WIND · FIRE", "color": "#F59E0B", "delayFrames": 10 }
+          ],
+          "clashes": [
+            { "x": 430, "y": 380, "label": "FLEET ENGULFED", "delayFrames": 28 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "STEP 1", "label": "Chained Fleet", "active": false },
+          { "timeTag": "STEP 2", "label": "Southeast Wind", "active": false },
+          { "timeTag": "STEP 3", "label": "Inferno", "active": true }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1185,
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "PROPAGANDA VS HISTORICAL ESTIMATE",
+      "headline": "Outnumbered 4 to 1, Fire & Disease Shattered the North",
+      "statCallout": "BIRTH OF THE THREE KINGDOMS",
+      "narration": "Flame leaped across the river, scorching the red cliffs and locking China into three rival kingdoms for decades.",
+      "highlight_words": ["Flame", "red", "cliffs", "three", "kingdoms"],
+      "visualProps": {
+        "title": "RED CLIFFS FORCE BALANCE (208 AD)",
+        "subtitle": "CLAIMED PROPAGANDA VS MODERN ESTIMATES",
+        "unit": "TROOPS",
+        "bars": [
+          { "label": "Cao Cao Claimed Force", "value": 800000, "displayValue": "800,000 (Claimed)" },
+          { "label": "Cao Cao Historical Estimate", "value": 220000, "displayValue": "~220,000", "isDanger": true },
+          { "label": "Sun-Liu Southern Allies", "value": 50000, "displayValue": "~50,000", "highlight": true }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1395,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "HUA RONG ESCAPE & THREE KINGDOMS",
+      "headline": "China Stayed Divided for Nearly Sixty Years",
+      "statCallout": "WEI · SHU · WU TRINITY",
+      "narration": "One wind shift preserved the southern kingdoms and shaped East Asian history forever.",
+      "highlight_words": ["wind", "southern", "shaped"],
+      "asset_path": "art/gh-s10-battle-of-red-cliffs-208ad-river-fire/zhuge_liang.jpg",
+      "source_credit": "Portrait of Zhuge Liang · Nanxun Hall Ming Scroll (PD)",
+      "visualProps": {
+        "depthText": "CHIBI",
+        "caption": "Wei, Shu, and Wu emerged directly from Cao Cao's defeat on the Yangtze."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1605,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CHRONOS & CROWN · EAST ASIAN ARCHIVE",
+      "headline": "Never Solve One Weakness With a Bigger Trap",
+      "statCallout": "LIKE · SUBSCRIBE · COMMENT",
+      "narration": "Drop a like, subscribe to Chronos and Crown, and comment below your favorite strategic upset in history.",
+      "highlight_words": ["like", "subscribe", "comment"],
+      "asset_path": "art/gh-s10-battle-of-red-cliffs-208ad-river-fire/cao_cao.jpg",
+      "source_credit": "Portrait of Cao Cao · Sancai Tuhui (PD)",
+      "visualProps": {
+        "caption": "Like & Subscribe to @ChronosAndCrown for tactical military history."
+      }
+    }
+  ]
+}

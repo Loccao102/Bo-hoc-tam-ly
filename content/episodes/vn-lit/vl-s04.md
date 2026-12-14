@@ -26,23 +26,25 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 168 từ)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — Quote-Quiz 3–5s + CTA · ~195 từ)
+
+Sống lùi lũi như con rùa nuôi trong xó cửa, bỗng một đêm xuân nghe tiếng sáo gọi bạn tình vọng vào. Trong ba giây, bạn có nhớ nhân vật nào không? [pause 0.8s]
+
+Đó chính là Mỵ trong truyện ngắn Vợ Chồng A Phủ năm một nghìn chín trăm năm mươi hai của Tô Hoài.
 
 Nhiều người nhớ Mỵ vùng lên vì thương A Phủ bị trói, nhưng thứ thật sự đánh thức Mỵ lại là tiếng sáo đêm tình mùa xuân.
 
-Trong truyện năm một chín năm hai của Tô Hoài, kiếp dâu gạt nợ bào mòn Mỵ đến mức sống lùi lũi như con rùa xó cửa.
+Kiếp dâu gạt nợ bào mòn Mỵ đến mức buồng cô chỉ có một lỗ vuông bằng bàn tay, nhìn ra mờ trắng không rõ sương hay nắng.
 
-Buồng cô chỉ có lỗ vuông bằng bàn tay, nhìn ra mờ trắng, không rõ sương hay nắng.
+Thế rồi đêm xuân đến. Tiếng sáo đầu núi vọng thẳng vào tâm trí Mỵ, kéo về tuổi trẻ cô từng thổi sáo rất giỏi.
 
-Thế rồi đêm xuân đến. Tiếng sáo đầu núi vọng thẳng vào đầu Mỵ, kéo về tuổi trẻ cô thổi sáo rất giỏi.
-
-Chi tiết đắt nhất là lúc Mỵ lặng lẽ xắn miếng mỡ bỏ vào đĩa đèn cho sáng.
+Chi tiết đắt nhất là lúc Mỵ lặng lẽ xắn một miếng mỡ bỏ thêm vào đĩa đèn cho sáng.
 
 Giây phút ấy, cô tự bật đèn cho đời mình. Dù đêm đó A Sử trói đứng bằng thúng sợi đay, ngọn lửa trong Mỵ không thể tắt nữa.
 
-Nên đêm đông cắt dây cứu A Phủ, thực chất là Mỵ tự cứu mình.
+Nên đêm đông cắt dây cứu A Phủ, thực chất là Mỵ tự cứu chính mình.
 
-Bạn nhớ chi tiết nào nhất ở Mỵ? Bình luận nhé.
+Bạn nhớ chi tiết nào nhất ở nhân vật Mỵ? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!
 
 ---
 

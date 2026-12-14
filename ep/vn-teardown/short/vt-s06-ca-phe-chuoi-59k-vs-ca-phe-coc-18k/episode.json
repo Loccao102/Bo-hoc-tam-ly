@@ -1,0 +1,299 @@
+{
+  "id": "VT-S06",
+  "episodeId": "VT-S06",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Cà phê chuỗi 59K vs cà phê cóc 18K: Tiền hạt chỉ chênh 3K, vậy 41K còn lại trả cho cái gì?",
+  "subtitle": "BÒ BÓC GIÁ · KINH TẾ CHUỖI CÀ PHÊ",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s06-ca-phe-chuoi-59k-vs-ca-phe-coc-18k.wav",
+  "english_terms": [
+    "Robusta",
+    "Arabica",
+    "espresso",
+    "EBITDA",
+    "margin",
+    "wifi",
+    "Jollibee",
+    "Masan"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐI ĐẦU CÀ PHÊ VIỆT",
+      "headline": "59K Vs 18K: Tiền Hạt Chỉ Chênh 3.000Đ?",
+      "statCallout": "59.000Đ VS 18.000Đ",
+      "narration": "Một ly cà phê chuỗi năm mươi chín nghìn đắt gấp ba cà phê cóc mười tám nghìn. Thế nhưng tiền hạt bên trong chỉ chênh đúng ba nghìn đồng.",
+      "highlight_words": [
+        "năm",
+        "mươi",
+        "chín",
+        "mười",
+        "tám",
+        "ba",
+        "nghìn"
+      ],
+      "asset_path": "art/vt-s06-ca-phe-chuoi-59k-vs-ca-phe-coc-18k/vn_iced_coffee.jpg",
+      "source_credit": "Wikimedia Commons · Vietnamese Iced Coffee",
+      "visualProps": {
+        "depthText": "CHÊNH 3.000Đ",
+        "caption": "Chênh lệch 41.000đ giá bán nhưng tiền hạt chỉ lệch 3.000đ"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "ĐỊNH LƯỢNG HẠT RANG XAY",
+      "headline": "Cùng 18–20 Gam Hạt Mỗi Ly",
+      "statCallout": "3.500Đ VS 6.500Đ HẠT",
+      "narration": "Theo ước tính chuỗi cung ứng Việt Nam, mỗi ly dùng gần hai mươi gam hạt rang xay. Quán cóc dùng hạt Robusta sỉ ba nghìn rưỡi, chuỗi pha thêm Arabica sáu nghìn rưỡi.",
+      "highlight_words": [
+        "Robusta",
+        "Arabica",
+        "hai",
+        "mươi",
+        "gam"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s06-ca-phe-chuoi-59k-vs-ca-phe-coc-18k/coffee_beans.jpg",
+      "source_credit": "Wikimedia Commons · Roasted Coffee Beans",
+      "visualProps": {
+        "caption": "Giá sỉ cà phê rang xay 180K–320K/kg tại Việt Nam"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "GIÁ VỐN LY CHUỖI 59K",
+      "headline": "Cốt Nguyên Liệu Ly Chuỗi Chỉ 14.000Đ",
+      "statCallout": "COGS CHUỖI: 14.000Đ",
+      "narration": "Quán cóc cộng thêm sữa đặc và ly nhựa hết ba nghìn rưỡi, tổng vốn bảy nghìn. Ly chuỗi dùng hạt pha trộn, sữa tươi và ly in logo cũng chỉ hết mười bốn nghìn.",
+      "highlight_words": [
+        "sữa",
+        "tươi",
+        "bảy",
+        "nghìn",
+        "mười",
+        "bốn",
+        "nghìn"
+      ],
+      "visualProps": {
+        "productName": "BÓC 4 LỚP CÀ PHÊ CHUỖI 59K",
+        "layers": [
+          {
+            "name": "Hạt pha Arabica & Robusta",
+            "spec": "18–20g rang xay chuẩn chuỗi",
+            "costLabel": "6.500đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Sữa tươi / Kem béo",
+            "spec": "Pha chế máy Espresso Ý",
+            "costLabel": "4.500đ",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Ly in logo, nắp & ống hút",
+            "spec": "Bao bì nhận diện thương hiệu",
+            "costLabel": "3.000đ",
+            "color": "#64748B"
+          },
+          {
+            "name": "So với Quán Cóc 18K",
+            "spec": "Tổng cốt quán cóc chỉ 7.000đ",
+            "costLabel": "7.000đ",
+            "color": "#059669"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "SO SÁNH GIÁ VỐN COGS",
+      "headline": "41 Nghìn Chênh Lệch Đến Từ Hạ Tầng",
+      "statCallout": "7K VS 14K NGUYÊN LIỆU",
+      "narration": "Chênh lệch nguyên liệu chỉ có bảy nghìn đồng. Nhưng giá bán lại vọt từ mười tám nghìn lên năm mươi chín nghìn, cách nhau tới bốn mươi mốt nghìn đồng.",
+      "highlight_words": [
+        "bảy",
+        "nghìn",
+        "bốn",
+        "mươi",
+        "mốt",
+        "nghìn"
+      ],
+      "asset_path": "art/vt-s06-ca-phe-chuoi-59k-vs-ca-phe-coc-18k/espresso_machine.jpg",
+      "source_credit": "Wikimedia Commons · Espresso Machine",
+      "visualProps": {
+        "title": "COGS VS GIÁ BÁN: CÓC VS CHUỖI",
+        "subtitle": "PHÂN TÍCH ĐƠN VỊ LY CÀ PHÊ",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "COGS Quán cóc",
+            "value": 7,
+            "displayValue": "7K"
+          },
+          {
+            "label": "Bán lẻ Quán cóc",
+            "value": 18,
+            "displayValue": "18K",
+            "highlight": true
+          },
+          {
+            "label": "COGS Quán chuỗi",
+            "value": 14,
+            "displayValue": "14K"
+          },
+          {
+            "label": "Bán lẻ Quán chuỗi",
+            "value": 59,
+            "displayValue": "59K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHI PHÍ MẶT BẰNG & ĐIỀU HÒA",
+      "headline": "Bạn Trả Tiền Cho Mặt Bằng, Wifi & Ổ Cắm",
+      "statCallout": "-37.000Đ ĐỊNH PHÍ HẠ TẦNG",
+      "narration": "Báo cáo mặt bằng ngã tư chiếm hai mươi phần trăm doanh thu, tầm mười hai nghìn. Nhân sự, điều hòa và ổ cắm ngốn thêm hơn hai mươi lăm nghìn.",
+      "highlight_words": [
+        "mặt",
+        "bằng",
+        "điều",
+        "hòa",
+        "hai",
+        "mươi",
+        "lăm"
+      ],
+      "cow_mood": "calculating",
+      "asset_path": "art/vt-s06-ca-phe-chuoi-59k-vs-ca-phe-coc-18k/modern_cafe.jpg",
+      "source_credit": "Wikimedia Commons · Modern Coffeehouse",
+      "visualProps": {
+        "depthText": "45K HẠ TẦNG",
+        "caption": "Khấu hao máy pha Ý 200TR + Nội thất + Điện lạnh 15h/ngày"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BÁO CÁO TÀI CHÍNH CÔNG KHAI",
+      "headline": "Gross Margin 70% Nhưng Lãi Ròng Chỉ ~11%",
+      "statCallout": "EBITDA ~21% · NET ~11%",
+      "narration": "Báo cáo của Jollibee và Masan cho thấy biên lãi gộp chuỗi cà phê đạt gần bảy mươi phần trăm. Nhưng trừ sạch định phí, lãi ròng chỉ còn sáu đến tám nghìn mỗi ly.",
+      "highlight_words": [
+        "Jollibee",
+        "Masan",
+        "bảy",
+        "mươi",
+        "sáu",
+        "tám"
+      ],
+      "asset_path": "art/vt-s06-ca-phe-chuoi-59k-vs-ca-phe-coc-18k/espresso_machine.jpg",
+      "source_credit": "Wikimedia Commons · Commercial Espresso",
+      "visualProps": {
+        "masthead": "FINANCIAL FILING · HIGHLANDS & PHÚC LONG",
+        "date": "PUBLIC EARNINGS",
+        "docType": "EBITDA & NET MARGIN",
+        "headline": "Cơ cấu chi phí chuỗi cà phê lớn tại Việt Nam",
+        "excerptBefore": "Dù Gross Margin đạt ~68–70% và EBITDA khoảng 21–22%, gánh nặng thuê góc ngã tư và nhân sự 15h/ngày kéo ",
+        "highlightedText": "biên lãi ròng thực tế về mức 10–12% (~6–8K/ly)",
+        "excerptAfter": " — tương đương số tiền lãi mỗi ly của quán cóc vỉa hè."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "CHIA BÁNH LY CHUỖI 59K",
+      "headline": "14K Cà Phê · 38K Mặt Bằng & Vận Hành",
+      "statCallout": "LÃI RÒNG: 7.000Đ (12%)",
+      "narration": "Nên cầm ly cà phê năm mươi chín nghìn, bạn chỉ trả mười bốn nghìn cho đồ uống. Phần lớn còn lại trả cho chỗ ngồi điều hòa, wifi và ổ cắm điện.",
+      "highlight_words": [
+        "năm",
+        "mươi",
+        "chín",
+        "mười",
+        "bốn",
+        "wifi"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH CÀ PHÊ CHUỖI 59.000Đ",
+        "subtitle": "UNIT ECONOMICS QUÁN CHUỖI",
+        "currency": "VND",
+        "retailPrice": 59000,
+        "slices": [
+          {
+            "label": "Hạt, sữa & ly in logo (24%)",
+            "amount": 14000,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Mặt bằng góc ngã tư (20%)",
+            "amount": 12000,
+            "color": "#D97706"
+          },
+          {
+            "label": "Nhân sự chạy ca 15h/ngày (19%)",
+            "amount": 11000,
+            "color": "#7C3AED"
+          },
+          {
+            "label": "Điều hòa, Wifi, Khấu hao (25%)",
+            "amount": 15000,
+            "color": "#E11D48"
+          },
+          {
+            "label": "Lãi ròng chủ chuỗi (12%)",
+            "amount": 7000,
+            "color": "#059669",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Team Cà Phê Cóc 18K Hay Ngồi Điều Hòa 59K?",
+      "statCallout": "CẢ HAI LÃI ~7K / LY!",
+      "narration": "Mỗi sáng đi làm bạn chọn cà phê cóc hay ngồi quán chuỗi có điều hòa? Hãy thả tim, bấm đăng ký kênh và bình luận lựa chọn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "explaining",
+      "asset_path": "art/vt-s06-ca-phe-chuoi-59k-vs-ca-phe-coc-18k/vn_iced_coffee.jpg",
+      "source_credit": "Bò Bóc Giá · Coffee Economics",
+      "visualProps": {
+        "caption": "Quán chuỗi bán không gian làm việc · Quán cóc bán tốc độ & sự gọn nhẹ"
+      }
+    }
+  ]
+}

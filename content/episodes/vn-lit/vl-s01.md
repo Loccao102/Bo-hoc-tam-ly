@@ -26,23 +26,27 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 161 từ)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — Quote-Quiz 3–5s + CTA · ~192 từ)
 
-Hồi đi học, ta nhớ Chí Phèo là gã say rạch mặt ăn vạ, nhưng đọc lại tuổi hai hai mới thấy đây là hồ sơ nạn nhân bị xã hội bóp méo.
+Ai cho tao lương thiện? Trong ba giây, bạn có nhớ câu hỏi xé lòng này của nhân vật nào không? [pause 0.8s]
 
-Trong nguyên tác năm một chín bốn mốt của Nam Cao, Chí Phèo năm hai mươi tuổi là anh canh điền hiền như đất.
+Đó chính là Chí Phèo, trong truyện ngắn năm một nghìn chín trăm bốn mươi mốt của Nam Cao.
 
-Hắn biết thấy nhục khi bà Ba gọi bóp chân, chỉ mơ chồng cày thuê, vợ dệt vải.
+Hồi đi học, ta nhớ Chí Phèo là gã say rạch mặt ăn vạ. Nhưng đọc lại ở tuổi hai mươi hai mới thấy đây là hồ sơ một nạn nhân bị hệ thống nghiền nát.
 
-Nhưng cơn ghen Bá Kiến đẩy hắn vào tù bảy tám năm không một bản án.
+Trong nguyên tác, Chí Phèo năm hai mươi tuổi là anh canh điền hiền như đất.
 
-Nhà tù không cải tạo con người, nó đúc ra công cụ đòi nợ đầy sẹo mặt.
+Hắn biết thấy nhục khi bà Ba gọi bóp chân, chỉ mơ chồng cuốc mướn cày thuê, vợ dệt vải.
 
-Đau nhất là khi bát cháo hành Thị Nở đánh thức phần người, cả làng Vũ Đại đã khóa chặt đường về.
+Nhưng cơn ghen của Bá Kiến đẩy hắn vào tù bảy tám năm không một bản án.
+
+Nhà tù thực dân không cải tạo con người, nó đúc ra công cụ đòi nợ đầy sẹo mặt.
+
+Đau nhất là khi bát cháo hành của Thị Nở đánh thức phần người, cả làng Vũ Đại đã khóa chặt đường về.
 
 Câu hỏi ai cho tao lương thiện là bản cáo trạng xã hội cướp mất quyền làm lại.
 
-Chi tiết nào trong Chí Phèo ám ảnh bạn nhất? Bình luận nhé.
+Chi tiết nào trong Chí Phèo ám ảnh bạn nhất? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!
 
 ---
 

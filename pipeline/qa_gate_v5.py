@@ -56,6 +56,10 @@ CHANNEL_RULES: dict[str, dict[str, Any]] = {
         "uses_mascot": True,
         "allowed": {"ExplodedLayer", "CostBreakdown", "BarChart", "LineChart", "NewspaperZoom", "ParallaxArchive25D", "KenBurnsPhoto"},
     },
+    "vn-lit": {
+        "uses_mascot": True,
+        "allowed": {"ParallaxArchive25D", "NewspaperZoom", "KenBurnsPhoto", "CostBreakdown", "BarChart", "LineChart"},
+    },
 }
 
 

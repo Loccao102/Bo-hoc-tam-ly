@@ -1,0 +1,297 @@
+{
+  "id": "VL-S07",
+  "episodeId": "VL-S07",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Tắt Đèn (1939): Sưu thuế 2 đồng 7 nặng cỡ nào mà chị Dậu phải bán cả con lẫn chó?",
+  "subtitle": "BÒ HỌC VĂN · KINH TẾ XÃ HỘI ĐÔNG DƯƠNG 1939 (NGÔ TẤT TỐ)",
+  "fps": 30,
+  "totalFrames": 1755,
+  "audioFile": "audio/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
+      "headline": "Mày Trói Ngay Chồng Bà Đi!",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Mày trói ngay chồng bà đi, bà cho mày xem! Trong ba giây, đố bạn câu phản kháng này nằm trong tác phẩm nào?",
+      "highlight_words": [
+        "trói",
+        "ngay",
+        "chồng",
+        "bà",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/tonkin_farmers.jpg",
+      "source_credit": "Nông dân Bắc Kỳ · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Mày trói ngay chồng bà đi, bà cho mày xem!",
+        "quoteLines": [
+          "Mày trói ngay chồng bà đi,",
+          "bà cho mày xem!"
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LẬT MỞ HỒ SƠ · NĂM 1939",
+      "headline": "Tắt Đèn (Ngô Tất Tố) — Bản Cáo Trạng Sưu Thuế",
+      "statCallout": "NGÔ TẤT TỐ · 1939",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó chính là Tắt Đèn của Ngô Tất Tố, in sách năm một nghìn chín trăm ba mươi chín.",
+      "highlight_words": [
+        "Tắt",
+        "Đèn",
+        "Ngô",
+        "Tất",
+        "Tố"
+      ],
+      "asset_path": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/tonkin_farmers.jpg",
+      "cutout_path": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/ngo_tat_to_portrait_cutout.png",
+      "source_credit": "Nhà văn Ngô Tất Tố (1893–1954) · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "1939",
+        "storyTakeaway": "Đăng báo Việt Nữ năm 1937, xuất bản thành sách năm 1939"
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "ĐỌC LẠI KHI ĐÃ ĐI LÀM",
+      "headline": "Phía Sau Cảnh Đánh Cai Lệ Là Bài Toán Tiền Nong",
+      "statCallout": "2 ĐỒNG 7 HÀO",
+      "narration": "Hồi đi học, ta nhớ nhất cảnh chị Dậu quật ngã tên cai lệ. Nhưng đọc lại khi đã đi làm, thứ làm ta lạnh người lại là bài toán tiền nong phía sau.",
+      "highlight_words": [
+        "cai",
+        "lệ",
+        "bài",
+        "toán",
+        "tiền",
+        "nong"
+      ],
+      "asset_path": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/indochina_piastre_1928.png",
+      "source_credit": "Đồng bạc Đông Dương năm 1928 · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "2Đ 7 HÀO",
+        "storyTakeaway": "Suất sưu thân của một đinh nam nhà nghèo giữa mùa thuế"
+      },
+      "startFrame": 375
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "SỨC NẶNG ĐỒNG BẠC ĐÔNG DƯƠNG",
+      "headline": "Suất Sưu 2 Đồng 7 Nuốt Trọn Nửa Tháng Công Nhật",
+      "statCallout": "20–30 XU / NGÀY",
+      "narration": "Anh Dậu ốm liệt giường vẫn bị cùm vì thiếu một suất thuế thân hai đồng bảy hào. Hai đồng bảy hào nghe tưởng ít, nhưng thời đó công nhật nông dân Bắc Kỳ chỉ chừng hai mươi đến ba mươi xu một ngày.",
+      "highlight_words": [
+        "hai",
+        "đồng",
+        "bảy",
+        "hào",
+        "công",
+        "nhật",
+        "hai",
+        "mươi",
+        "ba",
+        "mươi"
+      ],
+      "keypoints": [
+        "1 đồng = 10 hào = 100 xu; công nhật nông nghiệp ~20–35 xu/ngày",
+        "2 đồng 7 hào = 8 đến 14 ngày lao động không ăn không tiêu"
+      ],
+      "visualProps": {
+        "title": "Áp Lực Thuế Thân So Với Tiền Công Lao Động 1939",
+        "subtitle": "ĐƠN VỊ: XU ĐÔNG DƯƠNG (1 ĐỒNG = 100 XU)",
+        "unit": " xu",
+        "bars": [
+          {
+            "label": "Công nhật nông dân (1 ngày)",
+            "value": 25,
+            "displayValue": "20–30 xu"
+          },
+          {
+            "label": "Bán 2 gánh khoai lang",
+            "value": 50,
+            "displayValue": "50 xu (5 hào)"
+          },
+          {
+            "label": "1 suất thuế thân (sưu)",
+            "value": 270,
+            "displayValue": "270 xu (2đ7)",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 585
+    },
+    {
+      "id": "b05",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THỰC TẾ TÀN KHỐC",
+      "headline": "Nửa Tháng Làm Thuê Không Được Phép Ăn",
+      "statCallout": "KHÔNG LỐI THOÁT",
+      "narration": "Nghĩa là một suất sưu nuốt trọn nửa tháng làm thuê không ăn không uống.",
+      "highlight_words": [
+        "nửa",
+        "tháng",
+        "không",
+        "ăn",
+        "không",
+        "uống"
+      ],
+      "asset_path": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/kerosene_lamp_night.jpg",
+      "cutout_path": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/indochina_piastre_1908_cutout.png",
+      "source_credit": "Đồng bạc hoa xòe Đông Dương · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "270 XU",
+        "storyTakeaway": "Gia đình đói ăn quanh năm không bao giờ tích nổi 2 đồng 7 tiền mặt"
+      },
+      "startFrame": 795
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "CUỘC MUA BÁN XÉ LÒNG · NHÀ NGHỊ QUẾ",
+      "headline": "Bán Cả Bé Tý 7 Tuổi + Ổ Chó + Khoai Vẫn Thiếu",
+      "statCallout": "VẪN THIẾU 2 HÀO",
+      "cow_mood": "detective",
+      "narration": "Để gom đủ tiền, chị Dậu bán hai gánh khoai được năm hào, rồi đứt ruột bán bé Tý bảy tuổi cùng ổ chó non lấy tròn hai đồng bạc.",
+      "highlight_words": [
+        "năm",
+        "hào",
+        "bé",
+        "Tý",
+        "ổ",
+        "chó",
+        "hai",
+        "đồng"
+      ],
+      "visualProps": {
+        "title": "Bảng Gom Tiền Nộp Sưu Của Chị Dậu (2,7 Đồng)",
+        "subtitle": "BÁN TẤT CẢ VẪN CHƯA ĐỦ SUẤT SƯU",
+        "currency": "VND",
+        "retailPrice": 270,
+        "slices": [
+          {
+            "label": "Bán bé Tý (7 tuổi) + ổ chó non",
+            "amount": 200,
+            "color": "#172554"
+          },
+          {
+            "label": "Bán 2 gánh khoai lang",
+            "amount": 50,
+            "color": "#B45309"
+          },
+          {
+            "label": "Còn thiếu hụt (chưa tính sưu em chồng)",
+            "amount": 20,
+            "color": "#881337",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 975
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CÚ ĐÒN CHÍ MẠNG CỦA LÝ TRƯỞNG",
+      "headline": "Bắt Nộp Sưu Cho Cả Người Đã Chết Từ Năm Trước",
+      "statCallout": "SUẤT SƯU MA",
+      "narration": "Tổng cộng mới hai đồng rưỡi, vẫn thiếu hai hào. Cay đắng hơn, lý trưởng còn ép chị nộp thêm suất sưu cho người em chồng đã chết từ năm trước.",
+      "highlight_words": [
+        "hai",
+        "đồng",
+        "rưỡi",
+        "thiếu",
+        "hai",
+        "hào",
+        "đã",
+        "chết"
+      ],
+      "keypoints": [
+        "Người chết vẫn nằm trong sổ đinh nếu làng chưa khai tử lên phủ",
+        "Bán con xong vẫn bị trói chồng — hệ thống ép đến đường cùng"
+      ],
+      "visualProps": {
+        "masthead": "TIỂU THUYẾT TẮT ĐÈN · NGÔ TẤT TỐ (CHƯƠNG XVIII)",
+        "date": "LÀNG ĐÔNG XÁ · MÙA SƯU THUẾ",
+        "docType": "HỒ SƠ BẤT CÔNG",
+        "headline": "Nghịch lý tàn nhẫn nhất cuối trang sách Tắt Đèn",
+        "excerptBefore": "Vừa nộp xong 2 đồng 7 cho chồng, chị Dậu chết lặng khi nghe lệnh:",
+        "highlightedText": "còn suất sưu của chú Hợi đã chết từ năm ngoái cũng phải đóng nốt!",
+        "excerptAfter": "Không còn gì để bán, chị buộc phải bỏ con chạy vào đêm tối mịt mùng."
+      },
+      "startFrame": 1185
+    },
+    {
+      "id": "b08",
+      "durationFrames": 165,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CÂU KẾT ÁM ẢNH NHẤT",
+      "headline": "Tối Như Mực Và Như Cái Tiền Đồ Của Chị",
+      "statCallout": "KHÓA SẠCH LỐI SỐNG",
+      "narration": "Khi chị chạy ra ngoài đêm tối như cái tiền đồ của chị, đó là lúc cả hệ thống khóa sạch lối sống của người nghèo.",
+      "highlight_words": [
+        "đêm",
+        "tối",
+        "tiền",
+        "đồ",
+        "khóa",
+        "sạch"
+      ],
+      "asset_path": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/kerosene_lamp_night.jpg",
+      "source_credit": "Ánh đèn dầu trong đêm tối · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "TẮT ĐÈN",
+        "storyTakeaway": "Tắt Đèn không chỉ kể chuyện một người đàn bà — đó là bản án của cả cơ chế thuế khóa"
+      },
+      "startFrame": 1395
+    },
+    {
+      "id": "b09",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Cảnh Nào Trong Tắt Đèn Khiến Bạn Xót Xa Nhất?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "solemn",
+      "narration": "Đọc Tắt Đèn lúc trưởng thành, bạn thấy cảnh nào xót xa hơn cả đoạn đánh cai lệ? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/ngo_tat_to_portrait.jpg",
+      "source_credit": "Bò Học Văn · Hồ sơ kinh tế trong văn học",
+      "visualProps": {
+        "storyTakeaway": "Cảnh nào trong Tắt Đèn khiến bạn nghẹn lại khi đọc lại khi lớn?"
+      },
+      "startFrame": 1560
+    }
+  ]
+}

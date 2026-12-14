@@ -1,0 +1,222 @@
+{
+  "id": "VS-S03",
+  "episodeId": "VS-S03",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Bẫy Việt Vị Điên Rồ Của Hansi Flick Ở Barca: Vì Sao Đối Thủ Dính Bẫy Liên Tục?",
+  "subtitle": "SKY SPORTS MNF × THE ATHLETIC STYLE · SA BÀN 90'",
+  "fps": 30,
+  "totalFrames": 2040,
+  "english_terms": [
+    "Barcelona", "Barca", "Hansi Flick", "Real Madrid", "El Clasico", "Bernabeu",
+    "Kylian Mbappe", "Cubarsi", "Inigo Martinez", "Raphinha", "La Liga",
+    "high line", "offside trap", "pressing", "compactness", "xG", "Opta"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 270,
+      "visual_module": "BreakingNews",
+      "kicker": "PHÂN TÍCH CHIẾN THUẬT · LA LIGA",
+      "headline": "Hàng Thủ Barca Dâng Cao Tới Tận Vạch Giữa Sân",
+      "statCallout": "12 LẦN VIỆT VỊ / 1 TRẬN",
+      "narration": "Hàng thủ Barcelona dưới thời Hansi Flick đứng cao tới tận vạch giữa sân. Trông như tự sát, nhưng lại khiến Real Madrid dính mười hai lần việt vị chỉ trong một trận El Clasico.",
+      "highlight_words": ["Barcelona", "Hansi Flick", "Real Madrid", "El Clasico"],
+      "asset_path": "art/vs-s03/camp_nou.jpg",
+      "cutout_path": "art/vs-s03/hansi_flick_cutout.png",
+      "source_credit": "Wikimedia Commons · Hansi Flick & Camp Nou",
+      "visualProps": {
+        "badge": "BẪY VIỆT VỊ HIGH LINE",
+        "desk": "SA BÀN 90' · PHÒNG TIN LA LIGA",
+        "depthText": "12x",
+        "newsHeadline": "Đứng cao cách cầu môn 40m: Canh bạc biến hàng công Real Madrid thành khán giả",
+        "ticker": "TIN NÓNG SA BÀN 90'  ◆  EL CLASICO 4-0 BERNABEU  ◆  REAL MADRID DÍNH 12 VIỆT VỊ  ◆  MBAPPE 8 LẦN SẬP BẪY  ◆  ",
+        "facts": [
+          { "label": "EL CLASICO", "value": "12 OFFSIDE" },
+          { "label": "RIÊNG MBAPPE", "value": "8 LẦN" },
+          { "label": "TỶ SỐ", "value": "BARCA 4-0" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 270,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "HỒ SƠ EL CLASICO · 26/10/2024",
+      "headline": "Đêm Bernabeu Khiến Hàng Công Real Madrid Tê Liệt",
+      "statCallout": "MBAPPE · 8 LẦN VIỆT VỊ",
+      "narration": "Bí mật nằm ở cách vận hành bẫy việt vị high line cực kỳ kỷ luật. Riêng Kylian Mbappe trận đó bị thổi việt vị tới tám lần.",
+      "highlight_words": ["high line", "Kylian Mbappe", "tám lần"],
+      "visualProps": {
+        "masthead": "THE ATHLETIC × SA BÀN 90' · HỒ SƠ BERNABEU",
+        "date": "26/10/2024 · LA LIGA",
+        "headline": "High Line 40 Mét Phá Vỡ Mũi Nhọn Tốc Độ Nhất Thế Giới",
+        "excerptBefore": "Tại Santiago Bernabeu, Barcelona thắng 4–0 và ",
+        "highlightedText": "khiến Real Madrid sập bẫy việt vị 12 lần — riêng Kylian Mbappe mắc bẫy tới 8 lần",
+        "excerptAfter": " trước khi kịp tung cú sút hợp lệ."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 510,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "SA BÀN 2.5D · CỰ LY ĐỘI HÌNH 25 MÉT",
+      "headline": "Đường Thẳng Tắp Cách Khung Thành Bốn Mươi Mét",
+      "statCallout": "COMPACTNESS 25M",
+      "narration": "Bốn hậu vệ Barca như Cubarsi và Inigo Martinez giữ một đường thẳng tắp cách khung thành bốn mươi mét. Họ thu hẹp toàn bộ cự ly đội hình xuống chỉ còn hai mươi lăm mét.",
+      "highlight_words": ["Cubarsi", "Inigo Martinez", "bốn mươi mét"],
+      "visualProps": {
+        "matchTitle": "KHỐI COMPACTNESS 25M · HIGH LINE 40M",
+        "formation": "4-2-3-1 HIGH LINE",
+        "homeXg": 2.48,
+        "awayXg": 0.92,
+        "possessionHome": 59,
+        "statNote": "CỰ LY 10 CẦU THỦ CHỈ 25 MÉT",
+        "telestratorNumbers": [2, 5],
+        "ballPath": [
+          { "t": 0.0, "x": 62, "y": 50, "loft": 0.1 },
+          { "t": 0.5, "x": 56, "y": 46, "loft": 0.2 },
+          { "t": 1.0, "x": 38, "y": 32, "loft": 0.6 }
+        ],
+        "players": [
+          { "number": 13, "label": "GK", "team": "home", "x": 20, "y": 50, "endX": 23, "endY": 50 },
+          { "number": 23, "label": "RB", "team": "home", "x": 45, "y": 18, "endX": 47, "endY": 18 },
+          { "number": 2, "label": "CUBARSI", "team": "home", "x": 45, "y": 39, "endX": 47, "endY": 39 },
+          { "number": 5, "label": "INIGO", "team": "home", "x": 45, "y": 61, "endX": 47, "endY": 61 },
+          { "number": 3, "label": "LB", "team": "home", "x": 45, "y": 82, "endX": 47, "endY": 82 },
+          { "number": 8, "label": "PEDRI", "team": "home", "x": 57, "y": 38, "endX": 59, "endY": 40 },
+          { "number": 17, "label": "CASADO", "team": "home", "x": 57, "y": 60, "endX": 59, "endY": 58 },
+          { "number": 19, "label": "LW", "team": "home", "x": 68, "y": 22 },
+          { "number": 9, "label": "ST", "team": "home", "x": 70, "y": 50 },
+          { "number": 11, "label": "RAPHINHA", "team": "home", "x": 68, "y": 78 },
+          { "number": 9, "label": "MBAPPE", "team": "away", "x": 44, "y": 35, "endX": 38, "endY": 32 },
+          { "number": 7, "label": "VINI", "team": "away", "x": 44, "y": 70, "endX": 40, "endY": 68 }
+        ],
+        "arrows": [
+          { "from": [45, 20], "to": [45, 80], "dashed": false, "label": "ĐƯỜNG THẲNG 40M" },
+          { "from": [68, 50], "to": [47, 50], "dashed": true, "label": "ÉP CỰ LY 25M" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 840,
+      "durationFrames": 300,
+      "visual_module": "TacticalPitch",
+      "kicker": "CHÌA KHÓA HỆ THỐNG · PRESSING NGƯỜI CHUYỀN",
+      "headline": "Bẫy Chỉ Hoạt Động Khi Tuyến Giữa Bóp Nghẹt Người Chuyền",
+      "statCallout": "ÁP SÁT MỌI ĐƯỜNG PHẤT",
+      "narration": "Điều kiện sống còn không chỉ nằm ở bốn hậu vệ, mà nằm ở áp lực lên người chuyền bóng. Khi tiền vệ đối thủ cúi đầu định phất bóng dài, tuyến giữa Barca lập tức áp sát.",
+      "highlight_words": ["người chuyền bóng", "tuyến giữa Barca"],
+      "visualProps": {
+        "matchTitle": "NHỊP TRIGGER: ÁP SÁT NGƯỜI CẦM BÓNG",
+        "formation": "PRESS TRIGGER",
+        "homeXg": 2.61,
+        "awayXg": 0.85,
+        "possessionHome": 60,
+        "statNote": "LÀM CHẬM BÓNG 0.5 GIÂY",
+        "telestratorNumbers": [8, 17],
+        "ballPath": [
+          { "t": 0.0, "x": 64, "y": 52, "loft": 0.1 },
+          { "t": 0.65, "x": 61, "y": 48, "loft": 0.1 },
+          { "t": 1.0, "x": 40, "y": 30, "loft": 0.7 }
+        ],
+        "players": [
+          { "number": 23, "label": "RB", "team": "home", "keyframes": [{"t":0,"x":45,"y":18},{"t":0.6,"x":45,"y":18},{"t":1,"x":49,"y":18}] },
+          { "number": 2, "label": "CUBARSI", "team": "home", "keyframes": [{"t":0,"x":45,"y":39},{"t":0.6,"x":45,"y":39},{"t":1,"x":49,"y":39}] },
+          { "number": 5, "label": "INIGO", "team": "home", "keyframes": [{"t":0,"x":45,"y":61},{"t":0.6,"x":45,"y":61},{"t":1,"x":49,"y":61}] },
+          { "number": 3, "label": "LB", "team": "home", "keyframes": [{"t":0,"x":45,"y":82},{"t":0.6,"x":45,"y":82},{"t":1,"x":49,"y":82}] },
+          { "number": 8, "label": "PEDRI", "team": "home", "keyframes": [{"t":0,"x":57,"y":38},{"t":0.5,"x":61,"y":46},{"t":1,"x":62,"y":48}] },
+          { "number": 17, "label": "CASADO", "team": "home", "keyframes": [{"t":0,"x":57,"y":62},{"t":0.5,"x":61,"y":54},{"t":1,"x":62,"y":53}] },
+          { "number": 8, "label": "PASSER", "team": "away", "x": 64, "y": 50 },
+          { "number": 9, "label": "MBAPPE", "team": "away", "keyframes": [{"t":0,"x":45,"y":33},{"t":0.6,"x":42,"y":31},{"t":1,"x":39,"y":30}] }
+        ],
+        "arrows": [
+          { "from": [57, 38], "to": [63, 49], "dashed": false, "label": "CHẶN GÓC PHẤT" },
+          { "from": [45, 39], "to": [49, 39], "dashed": true, "label": "ĐỒNG LOẠT BƯỚC LÊN" }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1140,
+      "durationFrames": 330,
+      "visual_module": "DramaQuote",
+      "kicker": "NGUYÊN LÝ ĐỒNG BỘ · 0.5 GIÂY ĐỊNH MỆNH",
+      "headline": "Nửa Nhịp Chậm Khiến Tiền Đạo Tự Đâm Đầu Vào Bẫy",
+      "statCallout": "CHÊNH 0.5 GIÂY = VIỆT VỊ",
+      "narration": "Đường chuyền bị chậm lại đúng nửa nhịp. Chính nửa giây chênh lệch đó giúp hàng thủ Barca đồng loạt bước lên một bước chân. Toàn bộ tiền đạo đối phương lập tức sập bẫy trước khi bóng rời chân.",
+      "highlight_words": ["nửa nhịp", "nửa giây", "sập bẫy"],
+      "asset_path": "art/vs-s03/camp_nou.jpg",
+      "cutout_path": "art/vs-s03/kylian_mbappe_cutout.png",
+      "source_credit": "Wikimedia Commons · Kylian Mbappé & Camp Nou",
+      "visualProps": {
+        "speaker": "ĐỒNG HỒ SINH HỌC · HIGH LINE",
+        "context": "EL CLASICO · BERNABEU 2024",
+        "quoteBefore": "Khi tiền vệ đối phương cúi đầu tránh áp lực, ",
+        "quoteHighlight": "4 hậu vệ Barca đồng loạt tiến 1 bước — biến pha bứt tốc của Mbappe thành thế việt vị ngay trước khi bóng rời chân",
+        "quoteAfter": ".",
+        "consequence": "Chỉ cần sai số nửa nhịp, toàn bộ mũi nhọn phản công của đối thủ lập tức vô hiệu."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1470,
+      "durationFrames": 270,
+      "visual_module": "BarChart",
+      "kicker": "DỮ LIỆU OPTA · TOP 5 GIẢI CHÂU ÂU",
+      "headline": "Gấp Đôi Mức Trung Bình Năm Giải Hàng Đầu Châu Âu",
+      "statCallout": ">6.0 VIỆT VỊ / TRẬN",
+      "narration": "Kết quả mùa hai nghìn không trăm hai mươi bốn hai mươi lăm, Barca bẫy việt vị trung bình hơn sáu lần mỗi trận. Con số này gấp đôi mức trung bình năm giải hàng đầu châu Âu.",
+      "highlight_words": ["Barca", "sáu lần", "năm giải hàng đầu châu Âu"],
+      "visualProps": {
+        "title": "TRUNG BÌNH BẪY VIỆT VỊ MỖI TRẬN (OPTA 2024–25)",
+        "subtitle": "BARCELONA VS MẶT BẰNG TOP 5 GIẢI CHÂU ÂU",
+        "bars": [
+          { "label": "Barcelona (Hansi Flick)", "value": 6.4, "displayValue": "6.4 / trận", "highlight": true },
+          { "label": "Nhóm đầu La Liga & PL", "value": 3.5, "displayValue": "3.5 / trận" },
+          { "label": "Trung bình Top 5 châu Âu", "value": 2.9, "displayValue": "2.9 / trận" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1740,
+      "durationFrames": 300,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Đội Bóng Nào Đủ Sức Phá Giải Bẫy Việt Vị Của Hansi Flick?",
+      "statCallout": "62% VS 38%",
+      "narration": "Theo bạn, đội bóng nào có thể phá giải được bẫy việt vị của Hansi Flick? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": ["bẫy việt vị", "Hansi Flick"],
+      "asset_path": "art/vs-s03/camp_nou.jpg",
+      "source_credit": "Wikimedia Commons · Camp Nou",
+      "visualProps": {
+        "question": "Bẫy việt vị 40m của Hansi Flick là thiên tài kỷ luật hay canh bạc rủi ro?",
+        "proLabel": "THIÊN TÀI KỶ LUẬT",
+        "conLabel": "CANH BẠC MẠO HIỂM",
+        "proPct": 62,
+        "votesLabel": "24.190 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "Tín Đồ La Liga",
+            "handle": "@barca_tactics90",
+            "stance": "THIÊN TÀI",
+            "text": "Ép cự ly cả đội còn 25m khiến đối thủ không kịp ngẩng đầu phất bóng. Quá đồng bộ!",
+            "isPro": true
+          },
+          {
+            "author": "Phân Tích Phản Công",
+            "handle": "@counter_zone14",
+            "stance": "RỦI RO",
+            "text": "Gặp đội có tiền vệ chuyền một chạm xuất sắc từ tuyến dưới, chỉ cần trễ 1 bước là đối mặt thủ môn.",
+            "isPro": false
+          }
+        ]
+      }
+    }
+  ]
+}

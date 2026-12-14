@@ -97,3 +97,4 @@ python pipeline/render_v5.py <slug> --mode short9x16 --concurrency 6 --skip-tts
 1. Tạo project [supabase.com](https://supabase.com) → chạy lần lượt `supabase/migrations/001_media_factory.sql` và `supabase/seed_episodes.sql`.
 2. Deploy `apps/dashboard` lên Vercel với `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `NEXT_PUBLIC_GITHUB_REPO`, `NEXT_PUBLIC_DRIVE_ROOT_URL`.
 3. Chạy worker trên từng máy: `python worker/media_worker.py --machine-name "PC-Main" --concurrency 6`.
+thể thao phải chia thành các kiểu: NEWS là cái làm mới hàng ngày, phân tích chiến thuật, nostagia, chuyển nhượng, ... cầu thủ đặc biệt, mở rộng ra giúp tôi, chia rõ các khía cạnh, cac phần kịch bản làm trước là làm về các cái cũ, chứ ko thể làm cái mới được

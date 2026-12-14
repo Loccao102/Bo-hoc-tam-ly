@@ -193,6 +193,25 @@
       "hashtag_long": "#BoBocGia #BocGia #GiaVon #ChuoiCungUng #Teardown",
       "drive_parent_id": null,
       "schedule_file": "content/schedule_vn-teardown.json"
+    },
+    {
+      "id": "vn-lit",
+      "name": "Bò Học Văn",
+      "handle": "@BoHocVan",
+      "group": "expansion-v6",
+      "engine_group": "ENGINE_F_LITERARY_EDITORIAL",
+      "lang": "vi",
+      "default_mode": "SHORT",
+      "tts_engine": "VieNeu-TTS",
+      "mascot": "BullHost",
+      "dot_color": "bg-rose-700",
+      "palette": { "bg": "#F5EFE2", "surface": "#EAE0CC", "ink": "#172554", "accent": "#881337", "gold": "#B45309" },
+      "yt_category_id": "27",
+      "tags": ["Bò Học Văn", "văn học Việt Nam", "phân tích văn học", "đọc lại kinh điển", "hồ sơ tuổi 22"],
+      "hashtag_short": "#BoHocVan #VanHocVietNam #PhanTichVanHoc #DocLaiKinhDien #Shorts",
+      "hashtag_long": "#BoHocVan #VanHocVietNam #PhanTichVanHoc #DocLaiKinhDien",
+      "drive_parent_id": null,
+      "schedule_file": "content/schedule_vn-lit.json"
     }
   ]
 }

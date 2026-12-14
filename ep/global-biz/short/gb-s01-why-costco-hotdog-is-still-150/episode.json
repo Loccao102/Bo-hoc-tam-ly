@@ -291,11 +291,12 @@
       "kicker": "LEDGER & LORE · FORENSIC AUDIT",
       "headline": "The Cheapest Retention Ad on Earth.",
       "statCallout": "NEXT: RAZOR & BLADE TRAP",
-      "narration": "Costco never sold cheap hot dogs — it sold trust, then billed the world every year for it. Follow Ledger and Lore.",
+      "narration": "Costco never sold cheap hot dogs — it sold trust, then billed the world every year for it. Drop a like, follow Ledger and Lore, and comment below if you think they will ever raise that price.",
       "highlight_words": [
         "trust",
-        "Ledger",
-        "Lore"
+        "like",
+        "follow",
+        "comment"
       ],
       "asset_path": "art/gb-s01/gb_v8_hotdog_counter.png",
       "cutout_path": "art/gb-s01/costco_hotdog_combo_cutout.png",

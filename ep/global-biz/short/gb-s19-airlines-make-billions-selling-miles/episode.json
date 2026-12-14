@@ -1,0 +1,308 @@
+{
+  "id": "GB-S19",
+  "episodeId": "GB-S19",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "How Airlines Lose Money Flying Planes — Yet Make Billions Selling Frequent-Flyer Points",
+  "subtitle": "Delta's $7.4B Amex Engine & The Airline Loyalty Bank",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s19-airlines-make-billions-selling-miles.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "AVIATION PARADOX",
+      "headline": "Planes Lose Money. Points Print Billions.",
+      "statCallout": "$7.4B FROM AMEX ALONE",
+      "narration": "Major airlines often lose money flying actual passengers — yet pocket billions of dollars a year printing invisible frequent-flyer points.",
+      "highlight_words": [
+        "airlines",
+        "lose",
+        "billions",
+        "points"
+      ],
+      "asset_path": "art/gb-s19/delta_jet.jpg",
+      "source_credit": "Wikipedia · Delta Air Lines",
+      "visualProps": {
+        "depthText": "$7.4B",
+        "caption": "Delta received $7.4B in American Express remuneration in FY2024 alone."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "PASSENGER TICKET REALITY",
+      "headline": "Why Flying Planes Barely Breaks Even",
+      "statCallout": "FUEL · CREW · LEASE BURN",
+      "narration": "Buying jets, jet fuel, pilot labor, and airport fees leaves passenger airlines with razor-thin operating margins.",
+      "highlight_words": [
+        "jets",
+        "fuel",
+        "pilots",
+        "razor-thin"
+      ],
+      "visualProps": {
+        "title": "$400 DOMESTIC FLIGHT ECONOMICS",
+        "subtitle": "TYPICAL PASSENGER TICKET COST STACK (USD)",
+        "currency": "USD",
+        "retailPrice": 400,
+        "slices": [
+          {
+            "label": "Crew, Labor & Maintenance",
+            "amount": 156,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Jet Fuel & Aircraft Leases",
+            "amount": 148,
+            "color": "#818CF8"
+          },
+          {
+            "label": "Airport Fees & Taxes",
+            "amount": 80,
+            "color": "#64748B"
+          },
+          {
+            "label": "Core Flying Margin (~4%)",
+            "amount": 16,
+            "color": "#10B981",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "SEC FORM 10-K · DELTA AIR LINES",
+      "headline": "The $7.4 Billion Amex Pipeline",
+      "statCallout": "DELTA + AMERICAN EXPRESS",
+      "narration": "Check Delta's twenty-twenty-four SEC filing: American Express paid Delta seven point four billion dollars for bulk SkyMiles.",
+      "highlight_words": [
+        "Delta",
+        "American",
+        "Express",
+        "seven"
+      ],
+      "visualProps": {
+        "masthead": "SEC FORM 10-K · DELTA AIR LINES",
+        "date": "FY2024 FILING",
+        "docType": "LOYALTY DISCLOSURE",
+        "headline": "American Express Remuneration Reaches $7.4 Billion",
+        "excerptBefore": "Under its co-branded credit card partnership, ",
+        "highlightedText": "American Express paid Delta $7.4 billion in 2024 for SkyMiles awarded on everyday card spend.",
+        "excerptAfter": " Management targets $10 billion annually long-term."
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "WALL STREET'S FAVORITE CURRENCY",
+      "headline": "Banks Buy Miles for Cash Upfront",
+      "statCallout": "EVERY COFFEE SWIPE = CASH",
+      "narration": "Every time you swipe a co-branded credit card for groceries or coffee, the bank pays the airline real cash upfront for digital miles.",
+      "highlight_words": [
+        "swipe",
+        "credit",
+        "card",
+        "cash"
+      ],
+      "asset_path": "art/gb-s19/credit_card.jpg",
+      "source_credit": "Wikipedia · Payment Cards",
+      "visualProps": {
+        "depthText": "CASH UPFRONT",
+        "caption": "Banks buy miles wholesale at ~1.4¢ each before cardholders ever book a seat."
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE TOWER BEHIND THE TICKET",
+      "headline": "An Unregulated Central Bank in the Sky",
+      "statCallout": "200 VESEY STREET · NYC",
+      "narration": "Airlines act like private central banks: they create miles out of thin air, sell them to Wall Street, and control how many points a seat costs.",
+      "highlight_words": [
+        "central",
+        "banks",
+        "thin",
+        "air"
+      ],
+      "asset_path": "art/gb-s19/amex_tower.jpg",
+      "source_credit": "Wikipedia · American Express Tower",
+      "visualProps": {
+        "depthText": "1.4¢ → 1.1¢",
+        "caption": "Airlines monetize the spread between selling miles to banks and seat redemption cost."
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "VALUATION SHOCK · 2020",
+      "headline": "Loyalty Worth More Than the Airline",
+      "statCallout": "$20B+ SKYMILES VALUATION",
+      "narration": "In twenty twenty, Wall Street valued loyalty programs like SkyMiles above twenty billion dollars — worth more than entire airlines.",
+      "highlight_words": [
+        "twenty",
+        "twenty",
+        "loyalty",
+        "airlines"
+      ],
+      "visualProps": {
+        "title": "LOYALTY PROGRAM STANDALONE VALUE ($B)",
+        "subtitle": "2020 DEBT-BACKED VALUATIONS VS MARKET CAP",
+        "unit": "B",
+        "bars": [
+          {
+            "label": "American AAdvantage",
+            "value": 24,
+            "displayValue": "$24B"
+          },
+          {
+            "label": "United MileagePlus",
+            "value": 22,
+            "displayValue": "$22B"
+          },
+          {
+            "label": "Delta SkyMiles",
+            "value": 26,
+            "displayValue": "$26B",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "AMEX CASH PIPELINE",
+      "headline": "Heading Straight Toward $10 Billion",
+      "statCallout": "$4.1B (2019) → $7.4B (2024)",
+      "narration": "Delta's cash intake from American Express jumped from four point one billion in twenty nineteen to seven point four billion in twenty twenty-four.",
+      "highlight_words": [
+        "four",
+        "nineteen",
+        "seven",
+        "twenty-four"
+      ],
+      "visualProps": {
+        "title": "DELTA AMEX REMUNERATION ($ BILLIONS)",
+        "subtitle": "DELTA SEC 10-K ANNUAL DISCLOSURES",
+        "unit": "B",
+        "trendNegative": false,
+        "points": [
+          {
+            "label": "2019",
+            "value": 4.1,
+            "callout": "$4.1B"
+          },
+          {
+            "label": "2020",
+            "value": 2.9
+          },
+          {
+            "label": "2021",
+            "value": 4.1
+          },
+          {
+            "label": "2022",
+            "value": 5.5
+          },
+          {
+            "label": "2023",
+            "value": 6.8
+          },
+          {
+            "label": "2024",
+            "value": 7.4,
+            "callout": "$7.4B PEAK",
+            "isDanger": false
+          }
+        ]
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BREAKAGE + DEVALUATION",
+      "headline": "Unclaimed Points Equal Pure Profit",
+      "statCallout": "~$9B DEFERRED POOL",
+      "narration": "Delta holds nearly nine billion dollars in unredeemed miles — every expired point drops straight to pure profit.",
+      "highlight_words": [
+        "nine",
+        "billion",
+        "expired",
+        "profit"
+      ],
+      "asset_path": "art/gb-s19/atlanta_airport.jpg",
+      "source_credit": "Wikipedia · Atlanta Hub Terminal",
+      "visualProps": {
+        "depthText": "$8.8B",
+        "caption": "Unredeemed miles sit as ~$8.8B deferred revenue until flown or forfeited."
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "THE REAL BUSINESS",
+      "headline": "Airplanes Are Just Marketing",
+      "statCallout": "PLANES = CARD ACQUISITION",
+      "narration": "Airlines fly noisy metal tubes across the sky mostly to keep you chasing gold status — and swiping their lucrative credit cards.",
+      "highlight_words": [
+        "metal",
+        "tubes",
+        "status",
+        "credit"
+      ],
+      "visualProps": {
+        "masthead": "AVIATION FINANCE · AUDIT",
+        "date": "INDUSTRY THESIS",
+        "docType": "PROFIT ENGINE",
+        "headline": "Why Legacy Carriers Cannot Survive Without Co-Brand Card Banks",
+        "excerptBefore": "Because fuel and labor absorb nearly all base ticket revenue, ",
+        "highlightedText": "airlines operate as financial loyalty issuers attached to low-margin transit fleets.",
+        "excerptAfter": " Status perks keep cardholders locked into the points loop."
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · FORENSIC VERDICT",
+      "headline": "Banks With Wings Attached.",
+      "statCallout": "NEXT: IKEA'S 1-MILE MAZE",
+      "narration": "Major airlines are credit card banks with wings. Like, subscribe to Ledger and Lore, and comment your unused miles balance.",
+      "highlight_words": [
+        "banks",
+        "like",
+        "subscribe",
+        "comment"
+      ],
+      "asset_path": "art/gb-s19/delta_jet.jpg",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "$7.4B/YR",
+        "caption": "Like, subscribe to @LedgerAndLore, and comment your miles balance below."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

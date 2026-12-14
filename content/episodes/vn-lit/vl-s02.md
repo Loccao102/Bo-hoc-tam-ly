@@ -27,25 +27,27 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 174 từ)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — Quote-Quiz 3–5s + CTA · ~198 từ)
 
-Nghe qua thật khó tin, sao chỉ bốn bát bánh đúc đủ để một phụ nữ đánh cược cả đời theo người đàn ông xa lạ?
+Ăn thật! Cắm đầu ăn một chặp bốn bát bánh đúc liền chẳng chuyện trò gì. Trong ba giây, đố bạn chi tiết này nằm trong tác phẩm nào? [pause 0.8s]
 
-Đọc lướt thời đi học, nhiều người nghĩ cô vợ nhặt trong truyện Kim Lân quá vội vàng.
+Đó là Vợ Nhặt của nhà văn Kim Lân, lấy bối cảnh nạn đói năm một nghìn chín trăm bốn mươi lăm.
 
-Nhưng đặt bốn bát bánh đúc vào xuân năm một chín bốn lăm, nạn đói Ất Dậu cướp gần hai triệu sinh mạng.
+Đọc lướt thời đi học, nhiều người nghĩ cô vợ nhặt quá dễ dãi và vội vàng.
 
-Người chết như ngả rạ ngoài đường, mảnh chiếu rách không đủ đắp.
+Nhưng đặt bốn bát bánh đúc vào mùa xuân Ất Dậu, nạn đói đã cướp đi gần hai triệu sinh mạng.
 
-Lúc đó, bốn bát bánh đúc không phải đồ ăn, mà là phao cứu sinh giữ hơi thở.
+Người chết như ngả rạ ngoài đường, một mảnh chiếu rách cũng không đủ đắp.
 
-Cô thậm chí không có nổi cái tên, vì cái đói xóa nhòa hàng triệu phận người vô danh.
+Lúc đó, bốn bát bánh đúc không phải đồ ăn, mà là phao cứu sinh giữ lại hơi thở.
+
+Cô thậm chí không có nổi một cái tên, vì cái đói xóa nhòa hàng triệu phận người vô danh.
 
 Vậy mà sáng hôm sau về nhà Tràng, cô dậy sớm quét sân, gánh nước, cùng bà cụ Tứ ăn bát cháo cám đắng mà không bỏ cuộc.
 
 Đó không phải rẻ mạt, mà là phẩm giá bám lấy sự sống giữa đáy tuyệt vọng.
 
-Bạn thấy thương hay nể nhân vật này hơn? Bình luận nhé.
+Bạn thấy thương hay thấy nể nhân vật này hơn? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!
 
 ---
 

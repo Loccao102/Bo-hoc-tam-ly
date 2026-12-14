@@ -14,6 +14,8 @@ import { FontStyles } from "../../components/PaperElements";
 import { V5_FONTS } from "../../v5/fontsV5";
 import { KineticCaptionV5 } from "../../v5/KineticCaptionV5";
 import { ParallaxArchive25D } from "../../v5/engines/history/ParallaxArchive25D";
+import { AnimatedBarChartV5 } from "../../v5/engines/editorial/AnimatedBarChartV5";
+import { NewspaperZoomV5 } from "../../v5/engines/editorial/NewspaperZoomV5";
 import {
   COW_MOOD_MAP,
   CowMood,
@@ -502,13 +504,31 @@ const DEFAULT_BOBA_LAYERS: TeardownLayer[] = [
   { name: "Trân châu đen", spec: "60g topping", costLabel: "2.200đ", color: "#E11D48" },
 ];
 
+function parseCostAmount(raw?: string): number {
+  const s = (raw || "").trim().toLowerCase();
+  if (!s) return 0;
+  let mul = 1;
+  if (s.includes("tr")) mul = 1_000_000;
+  else if (s.includes("k")) mul = 1_000;
+  const numPart = s.replace(/[^0-9.,]/g, "");
+  if (!numPart) return 0;
+  if (/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(numPart)) {
+    return (parseFloat(numPart.replace(/\./g, "").replace(",", ".")) || 0) * mul;
+  }
+  return (parseFloat(numPart.replace(",", ".")) || 0) * mul;
+}
+
+const EXPLODED_PASTEL_FILLS = ["#CBD5E1", "#7DD3FC", "#FCD34D", "#6EE7B7", "#C4B5FD", "#FDA4AF"];
+
 const CartoonExplodedCup: React.FC<{
   productName?: string;
   layers?: TeardownLayer[];
+  statCallout?: string;
   compact: boolean;
 }> = ({
   productName = "BÓC 6 LỚP LY 700ML",
   layers = DEFAULT_BOBA_LAYERS,
+  statCallout,
   compact,
 }) => {
   const frame = useCurrentFrame();
@@ -517,22 +537,39 @@ const CartoonExplodedCup: React.FC<{
   const reveal = spring({ frame, fps, config: { damping: 16, stiffness: 88 } });
   const floatY = Math.sin(frame * 0.08) * 5;
 
-  const cupLayers = [
-    { topY: 84, h: 66, wTop: 224, wBot: 212, fill: "#CBD5E1", tag: "2.300đ" },
-    { topY: 160, h: 74, wTop: 210, wBot: 196, fill: "#7DD3FC", tag: "700đ" },
-    { topY: 244, h: 108, wTop: 194, wBot: 174, fill: "#FCD34D", tag: "3.900đ" },
-    { topY: 362, h: 94, wTop: 172, wBot: 154, fill: "#6EE7B7", tag: "1.800đ" },
-    { topY: 466, h: 64, wTop: 152, wBot: 140, fill: "#C4B5FD", tag: "900đ" },
-    { topY: 540, h: 94, wTop: 138, wBot: 118, fill: "#FDA4AF", tag: "2.200đ" },
-  ];
+  const isDrink = /(ly|trà|matcha|cà phê|boba|nước|latte)/i.test(productName);
+  const parsedCosts = items.map((l) => parseCostAmount(l.costLabel));
+  const maxCost = Math.max(...parsedCosts, 0);
+  const sumCost = parsedCosts.reduce((a, b) => a + b, 0);
+
+  const count = Math.max(1, items.length);
+  const startY = isDrink ? 96 : 64;
+  const availH = isDrink ? 528 : 560;
+  const gapY = count > 4 ? 10 : 14;
+  const rowH = (availH - gapY * (count - 1)) / count;
+
+  const cupLayers = items.map((layer, idx) => {
+    const t0 = idx / count;
+    const t1 = (idx + 1) / count;
+    const wTop = isDrink ? 224 - t0 * 88 : 228;
+    const wBot = isDrink ? 224 - t1 * 88 : 228;
+    return {
+      topY: startY + idx * (rowH + gapY),
+      h: rowH,
+      wTop,
+      wBot,
+      fill: EXPLODED_PASTEL_FILLS[idx % EXPLODED_PASTEL_FILLS.length],
+      tag: layer.costLabel || "",
+    };
+  });
 
   const cx = 152;
 
   return (
     <ComicStageCard bg="#FFFDF8" padding={compact ? "20px 20px" : "20px 24px"}>
       {/* Header Strip */}
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-        <div style={{ fontSize: compact ? 30 : 26, fontWeight: 900, color: ZINE.ink }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
+        <div style={{ fontSize: compact ? 28 : 24, fontWeight: 900, color: ZINE.ink }}>
           {productName}
         </div>
         <div
@@ -545,36 +582,53 @@ const CartoonExplodedCup: React.FC<{
             fontSize: 20,
             fontWeight: 900,
             color: ZINE.ink,
+            flexShrink: 0,
           }}
         >
-          6 LỚP
+          {items.length} LỚP
         </div>
       </div>
 
-      {/* Left Cartoon Cup + Right Chunky Comic Cards */}
+      {/* Left Cartoon Diagram + Right Chunky Comic Cards */}
       <div style={{ flex: 1, display: "flex", alignItems: "center", gap: 16, minHeight: 0, marginTop: 10 }}>
         <svg viewBox="0 0 304 660" style={{ width: compact ? "38%" : "34%", height: "100%", overflow: "visible" }}>
           <g transform={`translate(0, ${floatY})`}>
-            {/* Thick Cartoon Straw */}
-            <rect x={cx + 16} y={6} width={22} height={115} rx={6} fill={ZINE.coral} stroke={ZINE.ink} strokeWidth={4.5} transform={`rotate(10, ${cx + 24}, 80)`} />
-            {/* Lid */}
-            <ellipse cx={cx} cy={78} rx={118} ry={20} fill="#FFFDF8" stroke={ZINE.ink} strokeWidth={5} />
+            {isDrink && (
+              <>
+                <rect x={cx + 16} y={6} width={22} height={115} rx={6} fill={ZINE.coral} stroke={ZINE.ink} strokeWidth={4.5} transform={`rotate(10, ${cx + 24}, 80)`} />
+                <ellipse cx={cx} cy={78} rx={118} ry={20} fill="#FFFDF8" stroke={ZINE.ink} strokeWidth={5} />
+              </>
+            )}
 
-            {/* 6 Exploding Cartoon Layers */}
+            {/* Dynamic Exploding Cartoon Layers */}
             {cupLayers.map((cl, idx) => {
               const rowAnim = spring({ frame: Math.max(0, frame - idx * 4), fps, config: { damping: 14, stiffness: 95 } });
               const dy = interpolate(rowAnim, [0, 1], [-24, 0]);
-              const pathD = `M ${cx - cl.wTop / 2} ${cl.topY + dy} L ${cx + cl.wTop / 2} ${cl.topY + dy} L ${cx + cl.wBot / 2} ${cl.topY + cl.h + dy} L ${cx - cl.wBot / 2} ${cl.topY + cl.h + dy} Z`;
+              const pathD = isDrink
+                ? `M ${cx - cl.wTop / 2} ${cl.topY + dy} L ${cx + cl.wTop / 2} ${cl.topY + dy} L ${cx + cl.wBot / 2} ${cl.topY + cl.h + dy} L ${cx - cl.wBot / 2} ${cl.topY + cl.h + dy} Z`
+                : "";
               return (
                 <g key={idx} opacity={rowAnim}>
-                  <path d={pathD} fill={cl.fill} stroke={ZINE.ink} strokeWidth={4.5} strokeLinejoin="round" />
-                  {/* Little decorative cartoon bubbles on tapioca & ice layers */}
-                  {idx === 5 && (
+                  {isDrink ? (
+                    <path d={pathD} fill={cl.fill} stroke={ZINE.ink} strokeWidth={4.5} strokeLinejoin="round" />
+                  ) : (
+                    <rect
+                      x={cx - cl.wTop / 2}
+                      y={cl.topY + dy}
+                      width={cl.wTop}
+                      height={cl.h}
+                      rx={14}
+                      fill={cl.fill}
+                      stroke={ZINE.ink}
+                      strokeWidth={4.5}
+                    />
+                  )}
+                  {isDrink && idx === cupLayers.length - 1 && cl.h >= 52 && (
                     <g fill={ZINE.ink} opacity={0.85}>
-                      <circle cx={cx - 38} cy={cl.topY + cl.h - 22 + dy} r={9} />
-                      <circle cx={cx - 12} cy={cl.topY + cl.h - 18 + dy} r={9} />
-                      <circle cx={cx + 18} cy={cl.topY + cl.h - 22 + dy} r={9} />
-                      <circle cx={cx + 42} cy={cl.topY + cl.h - 19 + dy} r={8} />
+                      <circle cx={cx - 38} cy={cl.topY + cl.h - 20 + dy} r={8} />
+                      <circle cx={cx - 12} cy={cl.topY + cl.h - 16 + dy} r={8} />
+                      <circle cx={cx + 18} cy={cl.topY + cl.h - 20 + dy} r={8} />
+                      <circle cx={cx + 42} cy={cl.topY + cl.h - 17 + dy} r={7} />
                     </g>
                   )}
                   <rect
@@ -604,12 +658,13 @@ const CartoonExplodedCup: React.FC<{
           </g>
         </svg>
 
-        {/* Right Breakdown Cards (HUGE, Clean, Zero Micro-text!) */}
+        {/* Right Breakdown Cards */}
         <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between", height: "96%", gap: 10 }}>
           {items.map((layer, idx) => {
             const rowAnim = spring({ frame: Math.max(0, frame - idx * 4), fps, config: { damping: 14, stiffness: 105 } });
             const col = layer.color || ZINE.amber;
-            const isHot = (layer.costLabel || "").includes("3.900") || (layer.costLabel || "").includes("2.300");
+            const amt = parsedCosts[idx] || 0;
+            const isHot = maxCost > 0 ? amt >= maxCost * 0.75 : idx === 0;
             return (
               <div
                 key={idx}
@@ -669,11 +724,11 @@ const CartoonExplodedCup: React.FC<{
           opacity: reveal,
         }}
       >
-        <span style={{ fontSize: compact ? 24 : 20, fontWeight: 900, color: "#FDE68A" }}>
-          TỔNG NGUYÊN LIỆU (18,2%)
+        <span style={{ fontSize: compact ? 22 : 18, fontWeight: 900, color: "#FDE68A" }}>
+          {statCallout && statCallout.length <= 28 ? statCallout : "TỔNG GIÁ VỐN BÓC TÁCH"}
         </span>
-        <span style={{ fontFamily: FONT_MONO, fontSize: compact ? 42 : 34, fontWeight: 900, color: "#FCD34D" }}>
-          11.800Đ
+        <span style={{ fontFamily: FONT_MONO, fontSize: compact ? 40 : 32, fontWeight: 900, color: "#FCD34D" }}>
+          {sumCost > 0 ? formatVnd(sumCost) : statCallout || "TỔNG BOM"}
         </span>
       </div>
     </ComicStageCard>
@@ -1032,6 +1087,8 @@ const CartoonReceiptV9: React.FC<{ vp: Record<string, any>; compact: boolean }> 
   const total = Number(vp.retailPrice) || 65000;
   const currency = vp.currency === "USD" ? "USD" : "VND";
   const profitAmount = slices.find((x) => x.isMarkup)?.amount ?? 9800;
+  const netPct = total > 0 ? ((profitAmount / total) * 100).toFixed(1).replace(".", ",") : "0";
+  const isBeverageReceipt = /(ly|trà|matcha|cà phê|boba|nước|latte)/i.test(String(vp.title || ""));
 
   return (
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", gap: 16 }}>
@@ -1168,10 +1225,10 @@ const CartoonReceiptV9: React.FC<{ vp: Record<string, any>; compact: boolean }> 
         >
           <div>
             <div style={{ fontSize: compact ? 22 : 18, fontWeight: 900, color: ZINE.inkSoft }}>
-              THỰC BỎ TÚI / LY
+              {isBeverageReceipt ? "THỰC BỎ TÚI / LY" : "LÃI RÒNG THỰC TẾ"}
             </div>
             <div style={{ fontSize: compact ? 20 : 16, fontWeight: 800, color: ZINE.emerald }}>
-              BIÊN LÃI RÒNG 15,1%
+              BIÊN LÃI RÒNG {netPct}%
             </div>
           </div>
           <div
@@ -1199,7 +1256,13 @@ const CartoonReceiptV9: React.FC<{ vp: Record<string, any>; compact: boolean }> 
 /* Scene 7: Cartoon Break-Even Graph (Paper-Zine P&L Curve v9)                */
 /* -------------------------------------------------------------------------- */
 
-const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }> = ({ vp, compact }) => {
+const CartoonBreakEvenV9: React.FC<{
+  vp: Record<string, any>;
+  subtitle?: string;
+  statCallout?: string;
+  punchline?: string;
+  compact: boolean;
+}> = ({ vp, subtitle, statCallout, punchline, compact }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const draw = interpolate(frame, [4, 44], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -1215,8 +1278,10 @@ const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }
           { label: "350 ly", value: 98, callout: "+98TR" },
         ];
 
-  const minV = Math.min(...points.map((p) => p.value), -34);
-  const maxV = Math.max(...points.map((p) => p.value), 100) * 1.18;
+  const rawMin = Math.min(...points.map((p) => p.value));
+  const rawMax = Math.max(...points.map((p) => p.value));
+  const minV = rawMin < 0 ? rawMin * 1.15 : Math.min(0, rawMin);
+  const maxV = Math.max(rawMax * 1.18, minV + 10);
   const span = Math.max(1, maxV - minV);
 
   const vbW = 900;
@@ -1227,7 +1292,7 @@ const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }
   const padB = 86;
   const plotW = vbW - padL - padR;
   const plotH = vbH - padT - padB;
-  const zeroY = padT + plotH - ((0 - minV) / span) * plotH;
+  const zeroY = Math.max(padT, Math.min(padT + plotH, padT + plotH - ((0 - minV) / span) * plotH));
 
   const coords = points.map((p, i) => ({
     ...p,
@@ -1235,6 +1300,10 @@ const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }
     y: padT + plotH - ((p.value - minV) / span) * plotH,
   }));
   const dLine = coords.map((c, i) => `${i === 0 ? "M" : "L"} ${c.x} ${c.y}`).join(" ");
+  const kpiText =
+    statCallout ||
+    points[points.length - 1]?.callout ||
+    `${points[points.length - 1]?.value ?? 0}${vp.unit || ""}`;
 
   return (
     <ComicStageCard bg="#FFFDF6" padding={compact ? "22px 22px" : "20px 24px"}>
@@ -1244,6 +1313,7 @@ const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
+          gap: 14,
           padding: "16px 22px",
           borderRadius: 18,
           backgroundColor: ZINE.amberSoft,
@@ -1251,12 +1321,12 @@ const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }
           boxShadow: COMIC_SHADOW_SM,
         }}
       >
-        <div>
-          <div style={{ fontSize: compact ? 22 : 18, fontWeight: 900, color: ZINE.coral }}>
-            NGƯỠNG SINH TỬ MỖI NGÀY
+        <div style={{ flex: 1 }}>
+          <div style={{ fontSize: compact ? 20 : 17, fontWeight: 900, color: ZINE.coral, textTransform: "uppercase" }}>
+            {subtitle || vp.subtitle || "BIỂU ĐỒ TÀI CHÍNH"}
           </div>
-          <div style={{ fontSize: compact ? 28 : 24, fontWeight: 900, color: ZINE.ink, marginTop: 2 }}>
-            {vp.title || "LỢI NHUẬN THÁNG THEO SỐ LY"}
+          <div style={{ fontSize: compact ? 27 : 23, fontWeight: 900, color: ZINE.ink, marginTop: 2 }}>
+            {vp.title || "PHÂN TÍCH ĐƯỜNG CONG GIÁ TRỊ"}
           </div>
         </div>
         <div
@@ -1267,21 +1337,31 @@ const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }
             border: `3.5px solid ${ZINE.ink}`,
             textAlign: "center",
             color: "#FFFFFF",
+            flexShrink: 0,
+            maxWidth: 260,
           }}
         >
-          <div style={{ fontFamily: FONT_MONO, fontSize: compact ? 38 : 30, fontWeight: 900, lineHeight: 1 }}>
-            180 LY
+          <div
+            style={{
+              fontFamily: FONT_MONO,
+              fontSize: kpiText.length > 10 ? (compact ? 24 : 20) : compact ? 34 : 28,
+              fontWeight: 900,
+              lineHeight: 1.1,
+            }}
+          >
+            {kpiText}
           </div>
-          <div style={{ fontFamily: FONT_MONO, fontSize: 16, fontWeight: 800 }}>/ NGÀY</div>
         </div>
       </div>
 
       {/* Illustrated Paper-Grid Graph */}
       <svg viewBox={`0 0 ${vbW} ${vbH}`} style={{ width: "100%", flex: 1, overflow: "visible", marginTop: 14 }}>
         {/* Profit Zone Top Tint */}
-        <rect x={padL} y={padT} width={plotW} height={zeroY - padT} rx={10} fill="rgba(16, 185, 129, 0.11)" />
+        <rect x={padL} y={padT} width={plotW} height={Math.max(0, zeroY - padT)} rx={10} fill="rgba(16, 185, 129, 0.11)" />
         {/* Danger Loss Zone Bottom Tint */}
-        <rect x={padL} y={zeroY} width={plotW} height={padT + plotH - zeroY} rx={10} fill="rgba(225, 29, 72, 0.14)" />
+        {minV < 0 && (
+          <rect x={padL} y={zeroY} width={plotW} height={Math.max(0, padT + plotH - zeroY)} rx={10} fill="rgba(225, 29, 72, 0.14)" />
+        )}
 
         {/* Subtle Notebook Grid Lines */}
         {[0.25, 0.5, 0.75].map((t, i) => (
@@ -1293,11 +1373,15 @@ const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }
         <line x1={padL} y1={padT + plotH} x2={vbW - padR} y2={padT + plotH} stroke={ZINE.ink} strokeWidth={5} strokeLinecap="round" />
 
         {/* Break-Even Zero Line */}
-        <line x1={padL} y1={zeroY} x2={vbW - padR} y2={zeroY} stroke={ZINE.coral} strokeWidth={4.5} strokeDasharray="14 10" />
-        <rect x={padL + 14} y={zeroY - 38} width={250} height={32} rx={8} fill={ZINE.coral} stroke={ZINE.ink} strokeWidth={3} />
-        <text x={padL + 139} y={zeroY - 15} textAnchor="middle" fill="#FFFFFF" fontSize={19} fontWeight={900} fontFamily={FONT_MONO}>
-          MỐC HÒA VỐN (0Đ)
-        </text>
+        {minV < 0 && (
+          <>
+            <line x1={padL} y1={zeroY} x2={vbW - padR} y2={zeroY} stroke={ZINE.coral} strokeWidth={4.5} strokeDasharray="14 10" />
+            <rect x={padL + 14} y={zeroY - 38} width={250} height={32} rx={8} fill={ZINE.coral} stroke={ZINE.ink} strokeWidth={3} />
+            <text x={padL + 139} y={zeroY - 15} textAnchor="middle" fill="#FFFFFF" fontSize={19} fontWeight={900} fontFamily={FONT_MONO}>
+              MỐC HÒA VỐN (0Đ)
+            </text>
+          </>
+        )}
 
         {/* Big Bold Hand-Inked Curve */}
         <path
@@ -1360,7 +1444,7 @@ const CartoonBreakEvenV9: React.FC<{ vp: Record<string, any>; compact: boolean }
           color: ZINE.coral,
         }}
       >
-        Bán dưới 180 ly/ngày = ĐÔNG KHÁCH VẪN LỖ NẶNG!
+        {vp.punchline || punchline || "CHI PHÍ CỐ ĐỊNH QUYẾT ĐỊNH ĐIỂM HÒA VỐN"}
       </div>
     </ComicStageCard>
   );
@@ -1507,13 +1591,59 @@ const renderCartoonModule = (bundle: ShowrunnerBundle, beat: ExtendedBeat, compa
         <CartoonExplodedCup
           productName={vp.productName}
           layers={vp.layers}
+          statCallout={beat.statCallout}
           compact={compact}
         />
       );
     case "CostBreakdown":
       return <CartoonReceiptV9 vp={vp} compact={compact} />;
     case "LineChart":
-      return <CartoonBreakEvenV9 vp={vp} compact={compact} />;
+      return (
+        <CartoonBreakEvenV9
+          vp={vp}
+          subtitle={vp.subtitle || beat.kicker}
+          statCallout={beat.statCallout}
+          punchline={beat.keypoints?.[0]}
+          compact={compact}
+        />
+      );
+    case "BarChart":
+      return (
+        <ComicStageCard bg="#EFE7D6" padding="8px">
+          <div style={{ flex: 1, borderRadius: 16, overflow: "hidden", border: `3px solid ${ZINE.ink}` }}>
+            <AnimatedBarChartV5
+              stylePreset="parchment"
+              title={vp.title || beat.headline}
+              subtitle={vp.subtitle || beat.kicker}
+              unit={vp.unit}
+              bars={vp.bars}
+              keypoints={beat.keypoints}
+              compact={compact}
+              cardEmbedded={true}
+            />
+          </div>
+        </ComicStageCard>
+      );
+    case "NewspaperZoom":
+      return (
+        <ComicStageCard bg="#1A1512" padding="8px">
+          <div style={{ flex: 1, borderRadius: 16, overflow: "hidden", border: `3px solid ${ZINE.ink}` }}>
+            <NewspaperZoomV5
+              stylePreset="parchment"
+              masthead={vp.masthead}
+              date={vp.date}
+              docType={vp.docType}
+              headline={vp.headline || beat.headline}
+              excerptBefore={vp.excerptBefore}
+              highlightedText={vp.highlightedText}
+              excerptAfter={vp.excerptAfter}
+              keypoints={beat.keypoints}
+              compact={compact}
+              cardEmbedded={true}
+            />
+          </div>
+        </ComicStageCard>
+      );
     default:
       return (
         <ComicStageCard bg="#FFFDF8" padding="14px">

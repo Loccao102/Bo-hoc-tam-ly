@@ -21,6 +21,7 @@ export interface AnimatedBarChartV5Props {
   statCallout?: string;
   keypoints?: string[];
   compact?: boolean;
+  cardEmbedded?: boolean;
 }
 
 const PRINT_STYLES: Record<
@@ -90,6 +91,7 @@ export const AnimatedBarChartV5: React.FC<AnimatedBarChartV5Props> = ({
   bars = [],
   keypoints = [],
   compact = false,
+  cardEmbedded = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -112,11 +114,11 @@ export const AnimatedBarChartV5: React.FC<AnimatedBarChartV5Props> = ({
         height: "100%",
         backgroundColor: p.bg,
         color: p.ink,
-        padding: compact ? "290px 64px 260px 64px" : "140px 120px 150px 120px",
+        padding: cardEmbedded ? (compact ? "28px 30px" : "24px 36px") : compact ? "290px 64px 260px 64px" : "140px 120px 150px 120px",
         display: "flex",
         flexDirection: "column",
         justifyContent: "center",
-        gap: compact ? 42 : 30,
+        gap: cardEmbedded ? 22 : compact ? 42 : 30,
         position: "relative",
         overflow: "hidden",
         fontFamily: V5_FONTS.sans,

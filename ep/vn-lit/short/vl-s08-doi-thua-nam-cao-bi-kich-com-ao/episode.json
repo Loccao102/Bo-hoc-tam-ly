@@ -1,0 +1,279 @@
+{
+  "id": "VL-S08",
+  "episodeId": "VL-S08",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Đời Thừa (Nam Cao 1943): Cơn ác mộng \"chết mòn vì cơm áo\" của người trẻ từng mơ viết kiệt tác",
+  "subtitle": "BÒ HỌC VĂN · HỒ SƠ ĐỌC LẠI TUỔI 25 (NAM CAO, 1943)",
+  "fps": 30,
+  "totalFrames": 1605,
+  "audioFile": "audio/vl-s08-doi-thua-nam-cao-bi-kich-com-ao.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
+      "headline": "Sự Cẩu Thả Trong Văn Chương Là Đê Tiện",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Sự cẩu thả trong bất cứ nghề gì cũng là một sự bất lương rồi. Nhưng sự cẩu thả trong văn chương thì thật là đê tiện. Trong ba giây, bạn có biết câu này nằm trong tác phẩm nào không?",
+      "highlight_words": [
+        "cẩu",
+        "thả",
+        "bất",
+        "lương",
+        "đê",
+        "tiện",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s08-doi-thua-nam-cao-bi-kich-com-ao/fountain_pen_manuscript.jpg",
+      "source_credit": "Bút máy và bản thảo · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Sự cẩu thả trong bất cứ nghề gì cũng là một sự bất lương rồi. Nhưng sự cẩu thả trong văn chương thì thật là đê tiện.",
+        "quoteLines": [
+          "Sự cẩu thả trong bất cứ nghề gì",
+          "cũng là một sự bất lương rồi.",
+          "Nhưng trong văn chương thì thật là đê tiện."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LẬT MỞ HỒ SƠ · NĂM 1943",
+      "headline": "Đời Thừa — Nam Cao (Tiểu Thuyết Thứ Bảy, 1943)",
+      "statCallout": "NAM CAO · 1943",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó là Đời Thừa của Nam Cao, đăng báo năm một nghìn chín trăm bốn mươi ba.",
+      "highlight_words": [
+        "Đời",
+        "Thừa",
+        "Nam",
+        "Cao"
+      ],
+      "asset_path": "art/vl-s08-doi-thua-nam-cao-bi-kich-com-ao/hanoi_1930_street.jpg",
+      "cutout_path": "art/vl-s08-doi-thua-nam-cao-bi-kich-com-ao/nam_cao_portrait_cutout.png",
+      "source_credit": "Nhà văn Nam Cao (1915–1951) · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "1943",
+        "storyTakeaway": "Đăng lần đầu trên Tiểu Thuyết Thứ Bảy số 489 (4/12/1943)"
+      },
+      "startFrame": 195
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "TẤM GƯƠNG TUỔI 25 ĐI LÀM",
+      "headline": "Đọc Lúc 18 Thấy Buồn — Đọc Lúc 25 Thấy Chính Mình",
+      "statCallout": "TUỔI 25+",
+      "narration": "Hồi học sinh, ta thấy truyện hơi chậm và buồn. Nhưng ở tuổi hai lăm, khi vừa ôm ước mơ nghề nghiệp vừa lo tiền trọ hàng tháng, Đời Thừa giống một tấm gương soi thẳng vào ta.",
+      "highlight_words": [
+        "hai",
+        "lăm",
+        "ước",
+        "mơ",
+        "tiền",
+        "trọ",
+        "tấm",
+        "gương"
+      ],
+      "asset_path": "art/vl-s08-doi-thua-nam-cao-bi-kich-com-ao/vintage_typewriter.jpg",
+      "source_credit": "Máy đánh chữ cổ · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "CƠM ÁO",
+        "storyTakeaway": "Bi kịch không còn là đói rách thể xác — mà là cái chết mòn của lý tưởng"
+      },
+      "startFrame": 390
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "TỪ TRĂNG SÁNG (1942) ĐẾN ĐỜI THỪA (1943)",
+      "headline": "Nghệ Thuật Không Cần Là Ánh Trăng Lừa Dối",
+      "statCallout": "KHÁT VỌNG KIỆT TÁC",
+      "narration": "Nhân vật Hộ từng khát khao viết một tác phẩm vượt mọi giới hạn. Đúng như tuyên ngôn nghệ thuật không cần là ánh trăng lừa dối của Nam Cao.",
+      "highlight_words": [
+        "Hộ",
+        "tác",
+        "phẩm",
+        "ánh",
+        "trăng",
+        "lừa",
+        "dối"
+      ],
+      "keypoints": [
+        "1942 (Trăng sáng): Nghệ thuật phải thoát ra từ những kiếp sống lầm than",
+        "1943 (Đời thừa): Hộ mơ tác phẩm chung cho cả loài người — nhưng mắc kẹt hóa đơn"
+      ],
+      "visualProps": {
+        "masthead": "TIỂU THUYẾT THỨ BẢY · SỐ 489 (1943)",
+        "date": "NAM CAO · TUYÊN NGÔN NGHỆ THUẬT",
+        "docType": "TRÍCH ĐOẠN NGUYÊN TÁC",
+        "headline": "Giấc mơ lớn của nhà văn Hộ trước khi bị cơm áo bẻ gãy",
+        "excerptBefore": "Một tác phẩm thật giá trị, phải vượt lên trên tất cả các bờ cõi và giới hạn...",
+        "highlightedText": "Nó ca tụng lòng thương, tình bác ái, sự công bình... Nó làm cho người gần người hơn.",
+        "excerptAfter": "Nhưng rồi Hộ lấy Từ, sinh liền mấy đứa con, và mọi giấc mơ chạm mặt hóa đơn."
+      },
+      "startFrame": 600
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "KHI LÝ TƯỞNG GẶP HÓA ĐƠN",
+      "headline": "Buộc Phải Viết Vội Để Mua Sữa Cho Con",
+      "statCallout": "ĐỌC RỒI QUÊN NGAY",
+      "narration": "Nhưng rồi Hộ lấy vợ, có con, gánh nặng cơm áo ập xuống. Để có tiền trả nợ và mua sữa cho con, anh buộc phải viết vội những cuốn sách nhạt nhẽo để người ta đọc rồi quên ngay.",
+      "highlight_words": [
+        "cơm",
+        "áo",
+        "trả",
+        "nợ",
+        "mua",
+        "sữa",
+        "viết",
+        "vội"
+      ],
+      "asset_path": "art/vl-s08-doi-thua-nam-cao-bi-kich-com-ao/hanoi_1930_street.jpg",
+      "cutout_path": "art/vl-s08-doi-thua-nam-cao-bi-kich-com-ao/vintage_typewriter_cutout.png",
+      "source_credit": "Máy đánh chữ cũ · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "VIẾT THUÊ",
+        "storyTakeaway": "Tài năng bị bán lẻ từng trang để đổi lấy gạo, tiền nhà và thuốc cho con"
+      },
+      "startFrame": 810
+    },
+    {
+      "id": "b06",
+      "durationFrames": 195,
+      "visual_module": "LineChart",
+      "kicker": "CƠN ÁC MỘNG TỰ KHINH BỈ",
+      "headline": "Càng Nhận Tiền Nhuận Bút, Hộ Càng Ghê Tởm Mình",
+      "statCallout": "CHẾT MÒN",
+      "cow_mood": "skeptical",
+      "narration": "Mỗi lần nhận tiền nhuận bút cho thứ văn chương cẩu thả ấy, Hộ lại tự khinh bỉ mình, say xỉn rồi làm tổn thương chính gia đình anh yêu.",
+      "highlight_words": [
+        "nhuận",
+        "bút",
+        "cẩu",
+        "thả",
+        "khinh",
+        "bỉ",
+        "tổn",
+        "thương"
+      ],
+      "visualProps": {
+        "title": "Xung Đột Giữa Khát Vọng Nghề Nghiệp & Áp Lực Mưu Sinh",
+        "subtitle": "BI KỊCH TRÍ THỨC TRONG ĐỜI THỪA (1943)",
+        "unit": "%",
+        "points": [
+          {
+            "label": "Độc thân",
+            "value": 92,
+            "callout": "Mơ kiệt tác"
+          },
+          {
+            "label": "Có gia đình",
+            "value": 64,
+            "callout": "Áp lực nợ nần"
+          },
+          {
+            "label": "Viết vội",
+            "value": 28,
+            "callout": "Đê tiện với nghề",
+            "isDanger": true
+          },
+          {
+            "label": "Tự khinh bỉ",
+            "value": 10,
+            "callout": "Đời thừa",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 1020
+    },
+    {
+      "id": "b07",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "GIẢI PHẪU BI KỊCH",
+      "headline": "Không Phải Lười Biếng — Mà Là Tự Trọng Bị Bóp Nghẹt",
+      "statCallout": "HAI THẾ LỰC GIẰNG XÉ",
+      "narration": "Bi kịch của Hộ không phải lười biếng, mà là nỗi đau của người có tự trọng nhưng bị cơm áo bóp nghẹt lý tưởng.",
+      "highlight_words": [
+        "tự",
+        "trọng",
+        "cơm",
+        "áo",
+        "bóp",
+        "nghẹt"
+      ],
+      "keypoints": [
+        "Kẻ vô tâm viết ẩu không bao giờ đau — chỉ người còn lòng tự trọng mới dằn vặt",
+        "Nam Cao sau này đặt tên tiểu thuyết cùng chủ đề là 'Sống mòn' (Chết mòn)"
+      ],
+      "visualProps": {
+        "title": "Vì Sao Nhân Vật Hộ Rơi Vào Bi Kịch 'Đời Thừa'?",
+        "subtitle": "PHÂN TÍCH TÂM LÝ NGHỀ NGHIỆP",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Tiêu chuẩn nghệ thuật bản thân",
+            "value": 95,
+            "displayValue": "Rất cao"
+          },
+          {
+            "label": "Áp lực chi phí nuôi gia đình",
+            "value": 100,
+            "displayValue": "Quá tải",
+            "isDanger": true
+          },
+          {
+            "label": "Thời gian dành cho tác phẩm thật",
+            "value": 12,
+            "displayValue": "Bị bóp nghẹt"
+          }
+        ]
+      },
+      "startFrame": 1215
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Bạn Từng Thấy Bóng Dáng Của Hộ Trong Mình Chưa?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "solemn",
+      "narration": "Giữa làm việc để tự hào và làm việc để trả hóa đơn, bạn từng thấy bóng dáng của Hộ trong mình chưa? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s08-doi-thua-nam-cao-bi-kich-com-ao/nam_cao_portrait.jpg",
+      "source_credit": "Bò Học Văn · Đọc lại Nam Cao ở tuổi trưởng thành",
+      "visualProps": {
+        "storyTakeaway": "Làm việc để tự hào vs làm việc để trả hóa đơn — bạn cân bằng thế nào?"
+      },
+      "startFrame": 1395
+    }
+  ]
+}

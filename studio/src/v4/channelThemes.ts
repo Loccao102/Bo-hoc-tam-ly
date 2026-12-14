@@ -7,7 +7,8 @@ export type ShowrunnerChannelId =
   | "vn-sport"
   | "vn-history"
   | "global-history"
-  | "vn-teardown";
+  | "vn-teardown"
+  | "vn-lit";
 
 export type VisualModuleType =
   | "KenBurnsPhoto"
@@ -224,6 +225,29 @@ export const CHANNEL_THEMES: Record<ShowrunnerChannelId, ChannelTheme> = {
     defaultOutfit: "tech",
     usesBullHost: true,
     badgeText: "BÒ BÓC GIÁ",
+  },
+  "vn-lit": {
+    id: "vn-lit",
+    name: "Bò Học Văn",
+    tagline: "HỒ SƠ VĂN HỌC TUỔI 22+",
+    lang: "vi",
+    engine: "v5-history",
+    bg: "#F5EFE2",
+    bgSecondary: "#EAE0CC",
+    surface: "#EAE0CC",
+    surfaceAlt: "#F5EFE2",
+    gridColor: "rgba(23, 37, 84, 0.08)",
+    text: "#172554",
+    textMuted: "#475569",
+    accent: "#881337",
+    accentSecondary: "#B45309",
+    danger: "#881337",
+    positive: "#B45309",
+    border: "rgba(136, 19, 55, 0.28)",
+    isDark: false,
+    defaultOutfit: "mind",
+    usesBullHost: true,
+    badgeText: "BÒ HỌC VĂN",
   },
 };
 

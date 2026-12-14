@@ -1,0 +1,211 @@
+{
+  "id": "VS-S28",
+  "episodeId": "VS-S28",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Lamine Yamal Tuổi 17 Đang Phá Vỡ Đường Cong Bóng Đá Ra Sao?",
+  "subtitle": "SKY SPORTS MNF × THE ATHLETIC STYLE · SA BÀN 90'",
+  "fps": 30,
+  "totalFrames": 2100,
+  "english_terms": [
+    "Lamine Yamal", "Barcelona", "Euro", "Lionel Messi", "Kylian Mbappe",
+    "Pedri", "Ansu Fati", "La Liga", "half-space", "xG", "Opta"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 270,
+      "visual_module": "BreakingNews",
+      "kicker": "HIỆN TƯỢNG THẾ KỶ · LA LIGA & EURO",
+      "headline": "Tuổi 17 Thống Trị Hành Lang Phải Barcelona",
+      "statCallout": "TUỔI 17 · ĐỘT BIẾN LỊCH SỬ",
+      "narration": "Ở tuổi mười bảy, khi đa số cầu thủ còn đá đội trẻ, Lamine Yamal đã nâng cúp Euro và thống trị hành lang phải Barcelona. Nhưng đằng sau kỳ tích đó là một rủi ro lịch sử.",
+      "highlight_words": ["Lamine Yamal", "Euro", "Barcelona"],
+      "asset_path": "art/vs-s03/camp_nou.jpg",
+      "cutout_path": "art/vs-s28/lamine_yamal_cutout.png",
+      "source_credit": "Wikimedia Commons · Lamine Yamal & Camp Nou",
+      "visualProps": {
+        "badge": "THẦN ĐỒNG TUỔI 17",
+        "desk": "SA BÀN 90' · PHÒNG TIN LA LIGA",
+        "depthText": "17YO",
+        "newsHeadline": "Vô địch Euro, đá gần 100 trận đỉnh cao trước tuổi 18: Kỳ tích hay báo động quá tải?",
+        "ticker": "TIN NÓNG SA BÀN 90'  ◆  LAMINE YAMAL TUỔI 17  ◆  VƯỢT TỐC ĐỘ MESSI & MBAPPE  ◆  BÀI HỌC TỪ PEDRI & ANSU FATI  ◆  ",
+        "facts": [
+          { "label": "TRẬN ĐỈNH CAO", "value": "~100 TRẬN" },
+          { "label": "G + A TUỔI 17", "value": "50+ ĐÓNG GÓP" },
+          { "label": "DANH HIỆU", "value": "EURO 2024" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 270,
+      "durationFrames": 300,
+      "visual_module": "BarChart",
+      "kicker": "ĐỐI CHIẾU LỊCH SỬ · TUỔI 17",
+      "headline": "Đóng Góp Bàn Thắng Vượt Xa Messi Cùng Độ Tuổi",
+      "statCallout": "~100 TRẬN VS 9 TRẬN",
+      "narration": "Đặt lên bàn cân ở tuổi mười bảy, Lionel Messi mới đá chín trận đội một với một bàn thắng. Còn Lamine Yamal đã chạm mốc gần một trăm trận đỉnh cao với hơn hai mươi bàn và gần ba mươi kiến tạo.",
+      "highlight_words": ["Lionel Messi", "Lamine Yamal", "kiến tạo"],
+      "visualProps": {
+        "title": "SỐ TRẬN ĐỈNH CAO & ĐÓNG GÓP G+A TRƯỚC TUỔI 18",
+        "subtitle": "OPTA / TRANSFERMARKT · CÙNG ĐỘ TUỔI",
+        "bars": [
+          { "label": "Lamine Yamal (G+A trước 18 tuổi)", "value": 50, "displayValue": "~50 G+A / ~100 trận", "highlight": true },
+          { "label": "Kylian Mbappé (Đầu giai đoạn Monaco)", "value": 36, "displayValue": "~36 G+A / ~60 trận" },
+          { "label": "Lionel Messi (Trước sinh nhật 18)", "value": 1, "displayValue": "1 bàn / 9 trận" }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 570,
+      "durationFrames": 330,
+      "visual_module": "TacticalPitch",
+      "kicker": "SA BÀN 2.5D · HÀNH LANG PHẢI HALF-SPACE",
+      "headline": "Bám Vạch Vôi Rồi Ngoặt Chân Trái Cứa Lòng Cột Xa",
+      "statCallout": "INVERTED WINGER #19",
+      "narration": "Trên sa bàn, Yamal nhận bóng sát vạch vôi cánh phải để kéo giãn hậu vệ biên. Chỉ một nhịp đảo chân, cậu ngoặt vào hành lang trong half-space rồi tung đường cứa lòng hoặc chuyền chéo cột xa.",
+      "highlight_words": ["Yamal", "half-space", "cột xa"],
+      "visualProps": {
+        "matchTitle": "YAMAL: BÁM BIÊN PHẢI → NGOẶT VÀO HALF-SPACE",
+        "formation": "RIGHT ISOLATION",
+        "homeXg": 2.45,
+        "awayXg": 0.78,
+        "possessionHome": 63,
+        "statNote": "CẮT TRONG TẠO GÓC SÚT & TRIVELA",
+        "telestratorNumbers": [19, 11],
+        "ballPath": [
+          { "t": 0.0, "x": 64, "y": 88, "loft": 0.1 },
+          { "t": 0.45, "x": 76, "y": 72, "loft": 0.1 },
+          { "t": 1.0, "x": 91, "y": 36, "loft": 0.55 }
+        ],
+        "players": [
+          { "number": 8, "label": "PEDRI", "team": "home", "x": 58, "y": 64 },
+          { "number": 19, "label": "YAMAL", "team": "home", "keyframes": [{"t":0,"x":64,"y":88},{"t":0.5,"x":76,"y":72},{"t":1,"x":80,"y":66}] },
+          { "number": 9, "label": "ST", "team": "home", "x": 85, "y": 50, "endX": 90, "endY": 48 },
+          { "number": 11, "label": "RAPHINHA", "team": "home", "keyframes": [{"t":0,"x":72,"y":24},{"t":0.55,"x":84,"y":30},{"t":1,"x":91,"y":36}] },
+          { "number": 3, "label": "LB", "team": "away", "x": 74, "y": 82, "endX": 78, "endY": 74 },
+          { "number": 4, "label": "CB", "team": "away", "x": 82, "y": 58 },
+          { "number": 6, "label": "CB", "team": "away", "x": 82, "y": 40 }
+        ],
+        "arrows": [
+          { "from": [64, 88], "to": [76, 72], "dashed": false, "label": "NGOẶT HALF-SPACE" },
+          { "from": [76, 72], "to": [91, 36], "dashed": true, "label": "CHUYỀN CHÉO CỘT XA" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 900,
+      "durationFrames": 270,
+      "visual_module": "PlayerStatCard",
+      "kicker": "CHỈ SỐ SÁNG TẠO · TUỔI TEEN",
+      "headline": "Tạo Cơ Hội Vượt Cả Kylian Mbappé Đầu Sự Nghiệp",
+      "statCallout": "KIẾN TẠO HÀNG ĐẦU",
+      "narration": "Không chỉ rê bóng qua người, chỉ số tạo cơ hội của Yamal thậm chí vượt cả Kylian Mbappe ở giai đoạn đầu sự nghiệp.",
+      "highlight_words": ["Yamal", "Kylian Mbappe"],
+      "asset_path": "art/vs-s03/camp_nou.jpg",
+      "cutout_path": "art/vs-s28/lionel_messi_cutout.png",
+      "source_credit": "Wikimedia Commons · Lionel Messi & Camp Nou",
+      "visualProps": {
+        "playerName": "LAMINE YAMAL",
+        "jerseyNumber": "19",
+        "clubSeason": "BARCELONA · TUỔI 17",
+        "rating": "9.2",
+        "axes": [
+          { "label": "Rê bóng 1v1", "value": 95 },
+          { "label": "Kiến tạo biên", "value": 96 },
+          { "label": "Cứa lòng chân trái", "value": 90 },
+          { "label": "Tầm nhìn cột xa", "value": 94 },
+          { "label": "Chịu áp lực lớn", "value": 92 },
+          { "label": "Số phút tích lũy", "value": 98 }
+        ],
+        "kpis": [
+          { "label": "KIẾN TẠO TEEN", "value": "VƯỢT MBAPPE", "accent": true },
+          { "label": "EURO 2024", "value": "CẦU THỦ TRẺ #1" },
+          { "label": "THỜI LƯỢNG", "value": "60+ TRẬN/NĂM" }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1170,
+      "durationFrames": 330,
+      "visual_module": "DramaQuote",
+      "kicker": "CẢNH BÁO QUÁ TẢI · BÀI HỌC PEDRI & ANSU FATI",
+      "headline": "Rủi Ro Sinh Học Từ Lịch Thi Đấu Bảy Mươi Trận Một Năm",
+      "statCallout": "BÁO ĐỘNG ĐỎ THỂ LỰC",
+      "narration": "Nhưng hồi chuông cảnh báo đã reo từ chính phòng thay đồ Barcelona. Pedri từng cày hơn bảy mươi trận một mùa còn Ansu Fati đứt quãng vì chấn thương đầu gối sau khi quá tải ở tuổi đôi mươi.",
+      "highlight_words": ["Barcelona", "Pedri", "Ansu Fati"],
+      "asset_path": "art/vs-s03/camp_nou.jpg",
+      "cutout_path": "art/vs-s28/pedri_cutout.png",
+      "source_credit": "Wikimedia Commons · Pedri & Camp Nou",
+      "visualProps": {
+        "speaker": "BÀI HỌC QUÁ TẢI TẠI BARCELONA",
+        "context": "PEDRI (73 TRẬN 2020–21) · ANSU FATI",
+        "quoteBefore": "Cơ thể cầu thủ tuổi 17 chưa hoàn thiện hệ gân cơ — ",
+        "quoteHighlight": "ép đá liên tục 60–70 trận/mùa có thể lặp lại vết xe đổ chấn thương của Pedri và Ansu Fati",
+        "quoteAfter": " ngay trước ngưỡng 20 tuổi.",
+        "consequence": "Quản lý số phút thi đấu quan trọng không kém bất kỳ bàn thắng nào."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1500,
+      "durationFrames": 270,
+      "visual_module": "LineChart",
+      "kicker": "ĐƯỜNG CONG PHÚT THI ĐẤU · TÍCH LŨY ĐỈNH CAO",
+      "headline": "Đường Cong Số Phút Đang Dựng Đứng Bất Thường",
+      "statCallout": "PHÁ VỠ ĐƯỜNG CONG",
+      "narration": "Đường cong số phút thi đấu của Yamal đang dựng đứng vượt xa giới hạn sinh học bình thường.",
+      "highlight_words": ["Yamal", "giới hạn sinh học"],
+      "visualProps": {
+        "title": "TỔNG PHÚT THI ĐẤU CHUYÊN NGHIỆP TÍCH LŨY (NGHÌN PHÚT)",
+        "subtitle": "LAMINE YAMAL TĂNG TỐC SỚM TRƯỚC NGƯỠNG 18 TUỔI",
+        "points": [
+          { "label": "15 tuổi", "value": 0.4 },
+          { "label": "16 tuổi", "value": 3.2, "callout": "ĐÁ CHÍNH BARCA" },
+          { "label": "17 tuổi", "value": 7.6, "callout": "EURO + ~100 TRẬN" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1770,
+      "durationFrames": 330,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Chạm Đỉnh Messi Hay Cần Phanh Lại Để Bảo Vệ Đôi Chân?",
+      "statCallout": "69% VS 31%",
+      "narration": "Lamine Yamal sẽ chạm đỉnh Lionel Messi hay Barcelona cần phanh lại để bảo vệ đôi chân này? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
+      "highlight_words": ["Lamine Yamal", "Lionel Messi", "Barcelona"],
+      "asset_path": "art/vs-s03/camp_nou.jpg",
+      "source_credit": "Wikimedia Commons · Camp Nou",
+      "visualProps": {
+        "question": "Barcelona có nên giảm tải số phút thi đấu cho Lamine Yamal ngay lúc này?",
+        "proLabel": "CẦN GIẢM TẢI NGAY",
+        "conLabel": "ĐANG ĐỈNH PHẢI ĐÁ",
+        "proPct": 69,
+        "votesLabel": "26.800 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "Y Học Thể Thao",
+            "handle": "@sportsmed_vn",
+            "stance": "GIẢM TẢI",
+            "text": "Messi tới 19 tuổi mới đá chính đều. Đừng đốt cạn sụn khớp của viên ngọc 17 tuổi như cách từng làm với Pedri!",
+            "isPro": true
+          },
+          {
+            "author": "Fan Culé Nhiệt Thành",
+            "handle": "@barca_la_liga",
+            "stance": "PHẢI ĐÁ",
+            "text": "Cậu ấy đang là cầu thủ hay nhất hành lang phải Barca. Muốn đua Champions League thì không thể cất lên ghế dự bị!",
+            "isPro": false
+          }
+        ]
+      }
+    }
+  ]
+}

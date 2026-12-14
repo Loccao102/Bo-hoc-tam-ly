@@ -1,0 +1,296 @@
+{
+  "id": "VL-S06",
+  "episodeId": "VL-S06",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Hoàng Tử Bé: Vì sao hồi nhỏ đọc thấy nhạt, 25 tuổi đọc lại chương con Cáo lại thấy đau?",
+  "subtitle": "BÒ HỌC VĂN · HỒ SƠ ĐỌC LẠI TUỔI 25 (SAINT-EXUPÉRY, 1943)",
+  "fps": 30,
+  "totalFrames": 1695,
+  "audioFile": "audio/vl-s06-hoang-tu-be-chuong-con-cao-tuoi-25.wav",
+  "english_terms": [
+    "Saint Exupéry",
+    "apprivoiser"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC THẾ GIỚI",
+      "headline": "Điều Cốt Yếu Thì Vô Hình Trước Mắt Thường",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Người ta chỉ nhìn rõ bằng trái tim, điều cốt yếu thì vô hình trước mắt thường. Trong ba giây, đố bạn câu nói nổi tiếng này nằm trong cuốn sách nào?",
+      "highlight_words": [
+        "trái",
+        "tim",
+        "vô",
+        "hình",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s06-hoang-tu-be-chuong-con-cao-tuoi-25/sahara_desert.jpg",
+      "source_credit": "Sa mạc Sahara · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Người ta chỉ nhìn rõ bằng trái tim. Điều cốt yếu thì vô hình trước mắt thường.",
+        "quoteLines": [
+          "Người ta chỉ nhìn rõ bằng trái tim.",
+          "Điều cốt yếu thì vô hình",
+          "trước mắt thường."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LẬT MỞ HỒ SƠ · NĂM 1943",
+      "headline": "Hoàng Tử Bé — Antoine de Saint-Exupéry (1943)",
+      "statCallout": "NEW YORK · 1943",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó chính là Hoàng Tử Bé, xuất bản năm một nghìn chín trăm bốn mươi ba bởi phi công Pháp Saint Exupéry.",
+      "highlight_words": [
+        "Hoàng",
+        "Tử",
+        "Bé",
+        "Saint",
+        "Exupéry"
+      ],
+      "asset_path": "art/vl-s06-hoang-tu-be-chuong-con-cao-tuoi-25/sahara_desert.jpg",
+      "cutout_path": "art/vl-s06-hoang-tu-be-chuong-con-cao-tuoi-25/saint_exupery_1920_cutout.png",
+      "source_credit": "Phi công nhà văn Antoine de Saint-Exupéry · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "1943",
+        "storyTakeaway": "Một trong những tác phẩm được dịch nhiều nhất lịch sử (>500 ngôn ngữ)"
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "KHOẢNG CÁCH TUỔI TÁC",
+      "headline": "10 Tuổi Thấy Nhạt — 25 Tuổi Sống Mũi Cay Xè",
+      "statCallout": "CHƯƠNG 21 · CON CÁO",
+      "narration": "Hồi nhỏ đọc cuốn sách này thấy truyện cổ tích thật nhạt. Nhưng đến tuổi hai mươi lăm đọc lại chương con Cáo, nhiều người bỗng cay xè sống mũi.",
+      "highlight_words": [
+        "hai",
+        "mươi",
+        "lăm",
+        "chương",
+        "con",
+        "Cáo",
+        "cay",
+        "xè"
+      ],
+      "asset_path": "art/vl-s06-hoang-tu-be-chuong-con-cao-tuoi-25/little_prince_cover.jpg",
+      "source_credit": "Bìa ấn bản Hoàng Tử Bé · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "TUỔI 25",
+        "storyTakeaway": "Cuốn sách không viết cho trẻ con — viết cho người lớn từng đánh mất điều quý giá"
+      },
+      "startFrame": 375
+    },
+    {
+      "id": "b04",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "NGUYÊN TÁC ĐỀ TẶNG",
+      "headline": "Mọi Người Lớn Đều Từng Là Trẻ Con",
+      "statCallout": "LỜI ĐỀ TẶNG 1943",
+      "narration": "Cuốn sách này chưa bao giờ viết cho trẻ con, mà viết cho những người lớn từng đánh mất điều quý giá.",
+      "highlight_words": [
+        "người",
+        "lớn",
+        "đánh",
+        "mất",
+        "quý",
+        "giá"
+      ],
+      "keypoints": [
+        "Đề tặng Léon Werth hồi ông còn là một cậu bé",
+        "'Tất cả người lớn đều từng là trẻ con, nhưng ít ai nhớ điều đó'"
+      ],
+      "visualProps": {
+        "masthead": "LE PETIT PRINCE · ANTOINE DE SAINT-EXUPÉRY (1943)",
+        "date": "NEW YORK · THÁNG 4/1943",
+        "docType": "LỜI ĐỀ TẶNG ĐẦU SÁCH",
+        "headline": "Vì sao đây là cuốn sách dành cho người trưởng thành?",
+        "excerptBefore": "Tôi xin lỗi lũ trẻ vì đã đề tặng cuốn sách này cho một người lớn.",
+        "highlightedText": "Mọi người lớn đều từng là trẻ con — nhưng ít ai còn nhớ được điều ấy.",
+        "excerptAfter": "Khi bước vào đời, ta mải đếm những con số mà quên mất cách nhìn bằng trái tim."
+      },
+      "startFrame": 585
+    },
+    {
+      "id": "b05",
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÔNG HỒNG GIỮA ĐÁM ĐÔNG",
+      "headline": "5.000 Bông Hồng Giống Hệt Nhau Ngoài Kia",
+      "statCallout": "5.000 BÔNG HỒNG",
+      "narration": "Ở tuổi hai lăm, bạn nhận ra ngoài kia có năm nghìn bông hồng giống hệt nhau, như hàng nghìn gương mặt lướt qua mỗi ngày.",
+      "highlight_words": [
+        "năm",
+        "nghìn",
+        "bông",
+        "hồng",
+        "lướt",
+        "qua"
+      ],
+      "asset_path": "art/vl-s06-hoang-tu-be-chuong-con-cao-tuoi-25/red_rose.jpg",
+      "source_credit": "Hoa hồng cổ điển · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "DUY NHẤT",
+        "storyTakeaway": "Giữa thế giới hàng nghìn lựa chọn, điều gì khiến một người trở nên đặc biệt?"
+      },
+      "startFrame": 765
+    },
+    {
+      "id": "b06",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "TỪ KHÓA ĐẮT GIÁ · CHƯƠNG 21",
+      "headline": "Apprivoiser — Cảm Hóa Và Tạo Ra Sự Ràng Buộc",
+      "statCallout": "APPRIVOISER",
+      "cow_mood": "detective",
+      "narration": "Rồi con Cáo dạy Hoàng Tử Bé từ apprivoiser, nghĩa là cảm hóa và tạo ra sự ràng buộc. Chính thời gian bạn bỏ ra cho bông hồng của mình khiến nó trở thành duy nhất.",
+      "highlight_words": [
+        "apprivoiser",
+        "cảm",
+        "hóa",
+        "ràng",
+        "buộc",
+        "thời",
+        "gian",
+        "duy",
+        "nhất"
+      ],
+      "asset_path": "art/vl-s06-hoang-tu-be-chuong-con-cao-tuoi-25/fennec_fox.jpg",
+      "source_credit": "Cáo sa mạc Fennec (nguyên mẫu cảm hứng con Cáo) · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "CẢM HÓA",
+        "storyTakeaway": "Thời gian bạn bỏ ra chính là thứ biến một người xa lạ thành duy nhất"
+      },
+      "startFrame": 945
+    },
+    {
+      "id": "b07",
+      "durationFrames": 195,
+      "visual_module": "LineChart",
+      "kicker": "CÁI GIÁ CỦA SỰ GẮN BÓ",
+      "headline": "Càng Thật Lòng, Nguy Cơ Tổn Thương Càng Cao",
+      "statCallout": "NGUY CƠ PHẢI KHÓC",
+      "narration": "Nhưng câu làm người lớn đau nhất nằm ở cuối chương hai mươi mốt: nếu để mình bị cảm hóa, bạn sẽ có nguy cơ phải khóc đôi chút.",
+      "highlight_words": [
+        "chương",
+        "hai",
+        "mươi",
+        "mốt",
+        "nguy",
+        "cơ",
+        "khóc"
+      ],
+      "visualProps": {
+        "title": "Nghịch Lý Của Việc 'Cảm Hóa' (Chương 21)",
+        "subtitle": "CÀNG BỎ NHIỀU THỜI GIAN → CÀNG DỄ TỔN THƯƠNG",
+        "unit": "%",
+        "points": [
+          {
+            "label": "Xa lạ",
+            "value": 10,
+            "callout": "An toàn"
+          },
+          {
+            "label": "Làm quen",
+            "value": 42,
+            "callout": "Bắt đầu nhớ"
+          },
+          {
+            "label": "Cảm hóa",
+            "value": 85,
+            "callout": "Thành duy nhất"
+          },
+          {
+            "label": "Chia ly",
+            "value": 98,
+            "callout": "Khóc đôi chút",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 1140
+    },
+    {
+      "id": "b08",
+      "durationFrames": 165,
+      "visual_module": "BarChart",
+      "kicker": "HAI LẦN ĐỌC SÁCH",
+      "headline": "Lớn Lên Mới Hiểu Cái Giá Của Việc Thật Lòng",
+      "statCallout": "TRƯỞNG THÀNH",
+      "narration": "Lớn lên mới hiểu cái giá của việc thật lòng thương một ai đó.",
+      "highlight_words": [
+        "cái",
+        "giá",
+        "thật",
+        "lòng",
+        "thương"
+      ],
+      "keypoints": [
+        "10 tuổi: Đọc câu chuyện phiêu lưu ngoài hành tinh",
+        "25 tuổi: Thấy bài học về trách nhiệm, gắn bó và mất mát"
+      ],
+      "visualProps": {
+        "title": "Độ Thấm Tác Phẩm Theo Trải Nghiệm Tuổi Tác",
+        "subtitle": "SO SÁNH CẢM NHẬN ĐỘC GIẢ",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "10 tuổi (Đọc cốt truyện cổ tích)",
+            "value": 25,
+            "displayValue": "Thấy nhạt"
+          },
+          {
+            "label": "25+ tuổi (Đọc sau chia ly)",
+            "value": 95,
+            "displayValue": "Cay mắt",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 1335
+    },
+    {
+      "id": "b09",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Năm Bao Nhiêu Tuổi Bạn Mới Thấm Hoàng Tử Bé?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "solemn",
+      "narration": "Năm bao nhiêu tuổi bạn mới thật sự thấm Hoàng Tử Bé? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s06-hoang-tu-be-chuong-con-cao-tuoi-25/red_fox.jpg",
+      "source_credit": "Bò Học Văn · Hồ sơ đọc lại tuổi 25",
+      "visualProps": {
+        "storyTakeaway": "Năm bao nhiêu tuổi bạn mới thật sự hiểu chương con Cáo?"
+      },
+      "startFrame": 1500
+    }
+  ]
+}

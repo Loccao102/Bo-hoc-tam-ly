@@ -1,0 +1,311 @@
+{
+  "id": "GB-S21",
+  "episodeId": "GB-S21",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "How LVMH & Hermès Engineered 70% Margins by Restricting Supply",
+  "subtitle": "Birkin Quotas, Veblen Pricing & The Ultra-Luxury Profit Moat",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s21-lvmh-hermes-70-pct-scarcity-margins.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LUXURY PARADOX",
+      "headline": "They Refuse to Sell You Their Bag.",
+      "statCallout": "70.3% GROSS MARGIN",
+      "narration": "Walk into Hermes with ten thousand dollars for a Birkin, and they politely say no — protecting seventy-percent margins.",
+      "highlight_words": [
+        "Hermes",
+        "Birkin",
+        "no",
+        "seventy"
+      ],
+      "asset_path": "art/gb-s21/hermes_paris.jpg",
+      "cutout_path": "art/gb-s21/birkin_bag_cutout.png",
+      "source_credit": "Wikipedia · Hermès Paris & Birkin Bag",
+      "visualProps": {
+        "depthText": "70.3%",
+        "caption": "Hermès turns away cash buyers for Birkins — protecting a 70.3% gross margin."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "FY2024 EARNINGS · PARIS",
+      "headline": "Numbers Tech Giants Envy",
+      "statCallout": "40.5% OPERATING MARGIN",
+      "narration": "In twenty twenty-four, Hermes hit seventy point three percent gross margin and kept forty point five percent operating profit.",
+      "highlight_words": [
+        "Hermes",
+        "seventy",
+        "forty",
+        "operating"
+      ],
+      "visualProps": {
+        "masthead": "EURONEXT PARIS · HERMÈS INTL",
+        "date": "FY2024 FINANCIAL REPORT",
+        "docType": "PROFITABILITY RECORD",
+        "headline": "Hermès Delivers €6.15B Operating Income on €15.17B Sales",
+        "excerptBefore": "Despite global luxury slowdowns, vertical French leather craftsmanship pushed ",
+        "highlightedText": "gross margin to 70.3% and recurring operating margin to an elite 40.5%.",
+        "excerptAfter": " Zero seasonal outlet discounting."
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "LVMH'S PROFIT MACHINE",
+      "headline": "Bernard Arnault Scaled the Playbook",
+      "statCallout": "37.1% FASHION & LEATHER MARGIN",
+      "narration": "Across town, Bernard Arnault's LVMH runs Louis Vuitton and Dior on the same rule: never discount, never dump inventory, and raise prices every year.",
+      "highlight_words": [
+        "Bernard",
+        "Arnault",
+        "LVMH",
+        "Louis",
+        "Vuitton"
+      ],
+      "asset_path": "art/gb-s21/bernard_arnault.jpg",
+      "source_credit": "Wikipedia · Bernard Arnault",
+      "visualProps": {
+        "depthText": "€41.1B",
+        "caption": "LVMH Fashion & Leather Goods earned €15.23B operating profit in FY2024 (37.1% margin)."
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "OPERATING MARGIN SHOWDOWN",
+      "headline": "Handbags Beat Almost Every Industry",
+      "statCallout": "40.5% VS 4% GROCERY",
+      "narration": "Compare operating margins: grocery chains keep four percent, carmakers earn eight percent, yet LVMH leather hits thirty-seven and Hermes clears forty.",
+      "highlight_words": [
+        "grocery",
+        "carmakers",
+        "thirty-seven",
+        "forty"
+      ],
+      "visualProps": {
+        "title": "FY2024 OPERATING PROFIT MARGIN (%)",
+        "subtitle": "HERMÈS & LVMH VS REAL-ECONOMY SECTORS",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Grocery",
+            "value": 4,
+            "displayValue": "4%"
+          },
+          {
+            "label": "Automakers",
+            "value": 8,
+            "displayValue": "8%"
+          },
+          {
+            "label": "LVMH Leather",
+            "value": 37.1,
+            "displayValue": "37%"
+          },
+          {
+            "label": "Hermès",
+            "value": 40.5,
+            "displayValue": "40.5%",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "BIRKIN 25 UNIT ECONOMICS",
+      "headline": "Inside an $11,400 Handbag",
+      "statCallout": "88%+ LEATHER TO RETAIL SPREAD",
+      "narration": "French calfskin and twenty hours of stitching cost thirteen hundred dollars on an eleven-thousand-dollar bag.",
+      "highlight_words": [
+        "French",
+        "stitching",
+        "thirteen",
+        "eleven-thousand"
+      ],
+      "visualProps": {
+        "title": "$11,400 BIRKIN BAG BREAKDOWN",
+        "subtitle": "ESTIMATED CRAFT COST VS RETAIL (USD)",
+        "currency": "USD",
+        "retailPrice": 11400,
+        "slices": [
+          {
+            "label": "Calfskin Leather & Palladium Hardware",
+            "amount": 750,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "French Artisan Labor (~20 hrs)",
+            "amount": 550,
+            "color": "#818CF8"
+          },
+          {
+            "label": "Flagship Rent, Brand & Profit (89%)",
+            "amount": 10100,
+            "color": "#F59E0B",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE QUOTA FUNNEL",
+      "headline": "The Pre-Spend Ladder Trap",
+      "statCallout": "SCARVES · SHOES · WATCHES FIRST",
+      "narration": "To get offered a quota bag, clients quietly buy thousands in scarves, shoes, and homeware first — subsidizing the entire boutique.",
+      "highlight_words": [
+        "quota",
+        "scarves",
+        "shoes",
+        "boutique"
+      ],
+      "asset_path": "art/gb-s21/louis_vuitton_paris.jpg",
+      "source_credit": "Wikipedia · Louis Vuitton Champs-Élysées",
+      "visualProps": {
+        "depthText": "2 / YEAR",
+        "caption": "Strict purchase quotas shift high-margin accessory sales onto loyal waitlist clients."
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "VEBLEN PRICING POWER",
+      "headline": "Higher Prices Actually Boost Demand",
+      "statCallout": "+8% ANNUAL PRICE HIKES",
+      "narration": "In classic economics, higher prices shrink demand. In ultra-luxury, raising prices eight percent a year makes the bag even more desirable.",
+      "highlight_words": [
+        "classic",
+        "economics",
+        "eight",
+        "desirable"
+      ],
+      "visualProps": {
+        "title": "HERMÈS REVENUE TRAJECTORY (€ BILLIONS)",
+        "subtitle": "ANNUAL REPORTS (2019–2024)",
+        "unit": "B",
+        "trendNegative": false,
+        "points": [
+          {
+            "label": "2019",
+            "value": 6.9,
+            "callout": "€6.9B"
+          },
+          {
+            "label": "2020",
+            "value": 6.4
+          },
+          {
+            "label": "2021",
+            "value": 9.0
+          },
+          {
+            "label": "2022",
+            "value": 11.6
+          },
+          {
+            "label": "2023",
+            "value": 13.4
+          },
+          {
+            "label": "2024",
+            "value": 15.2,
+            "callout": "€15.2B (+120%)",
+            "isDanger": false
+          }
+        ]
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CONTROLLED SUPPLY",
+      "headline": "Slow Artisans Equal High Multiples",
+      "statCallout": "40% REVENUE = PURE PROFIT",
+      "narration": "By training artisans for years and capping output tightly, Hermes ensures global demand always outruns factory supply — protecting resale value.",
+      "highlight_words": [
+        "training",
+        "capping",
+        "demand",
+        "resale"
+      ],
+      "asset_path": "art/gb-s21/hermes_paris.jpg",
+      "source_credit": "Wikipedia · Rue du Faubourg Saint-Honoré",
+      "visualProps": {
+        "depthText": "SCARCITY",
+        "caption": "Secondary-market premiums above retail prove demand exceeds factory supply."
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "THE ANTI-VOLUME LAW",
+      "headline": "Never Flood the Market",
+      "statCallout": "SCARCITY > SCALE",
+      "narration": "Most brands chase volume into coupon wars. Ultra-luxury wins by guarding scarcity harder than gold.",
+      "highlight_words": [
+        "volume",
+        "coupon",
+        "scarcity",
+        "gold"
+      ],
+      "visualProps": {
+        "masthead": "LUXURY EQUITIES · PARIS AUDIT",
+        "date": "PRICING DOCTRINE",
+        "docType": "VEBLEN MOAT",
+        "headline": "Why Refusing Demand Creates the Highest Margins in Retail",
+        "excerptBefore": "By operating 100% controlled boutiques and restricting iconic bag allocations, ",
+        "highlightedText": "Hermès and LVMH convert artificial scarcity into 37%–40% operating margins.",
+        "excerptAfter": " Supply discipline is the entire moat."
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · FORENSIC VERDICT",
+      "headline": "Sell the Waitlist, Not the Leather.",
+      "statCallout": "NEXT: THE STARBUCKS BANK",
+      "narration": "Hermes monetized the art of saying no. Like, subscribe to Ledger and Lore, and comment if scarcity is genius or absurd.",
+      "highlight_words": [
+        "saying",
+        "like",
+        "subscribe",
+        "comment"
+      ],
+      "asset_path": "art/gb-s21/hermes_paris.jpg",
+      "cutout_path": "art/gb-s21/birkin_bag_cutout.png",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "70.3%",
+        "caption": "Like, subscribe to @LedgerAndLore, and comment your take below."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

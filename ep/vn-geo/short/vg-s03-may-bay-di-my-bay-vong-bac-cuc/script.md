@@ -1,10 +1,9 @@
-# Script & Production Brief — VG-S03: Vì Sao Máy Bay Đi Mỹ Hay Châu Âu Không Bay Đường Thẳng Mà Toàn Bay Vòng Lên Bắc Cực?
+# Script & Production Brief — VG-S03: Vì Sao Máy Bay Đi Mỹ Toàn Bay Vòng Lên Bắc Cực Thay Vì Bay Đường Thẳng?
 
 - **Episode ID:** `VG-S03`
 - **Channel:** `vn-geo` — **Bò Học Địa Lý** (`@BoHocDiaLy`)
-- **Engine:** `ENGINE_C_GEO_CARTOGRAPHY` (v6 Mixed-Media)
-- **Format:** `SHORT` (9:16 · ~58s · VieNeu-TTS 1.12x)
-- **Word Count:** ~173 từ
+- **Engine:** `ENGINE_C_GEO_CARTOGRAPHY` (v8 Mixed-Media)
+- **Format:** `SHORT` (9:16 · ~68s · VieNeu-TTS 1.12x)
 - **English Terms:** `["Mercator", "Great Circle", "Jet Stream", "ETOPS", "New York", "Greenland", "Alaska", "San Francisco"]`
 - **Verified Evidence & Sources:**
   - Phép chiếu Mercator (Gerardus Mercator, 1569) kéo giãn diện tích vùng gần cực; đường ngắn nhất trên mặt cầu Trái Đất (bán kính 6.371 km) là đường vòng cung lớn (*Great Circle*).
@@ -13,13 +12,14 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (8 Beats)
+## TTS-Ready Vietnamese Narration (9 Beats)
 
-1. Nhìn màn hình trên máy bay đi Mỹ, ai cũng tưởng phi công bay vòng lên Bắc Cực cho tốn xăng, nhưng sự thật hoàn toàn ngược lại.
-2. Đường cong đó mới là đường ngắn nhất. Thủ phạm đánh lừa mắt bạn là bản đồ phẳng Mercator treo trong lớp học. Khi ép quả cầu Trái Đất thành hình chữ nhật, bản đồ này kéo giãn vùng gần hai cực rộng gấp nhiều lần thực tế.
-3. Thử xoay quả địa cầu lên nhìn từ đỉnh Bắc Cực. Sợi dây căng thẳng tắp từ Hà Nội sang New York hóa ra lại vắt thẳng qua vùng cực Bắc, không hề đi vòng chút nào.
-4. Bay thẳng trên bản đồ phẳng sẽ dài hơn mười bảy nghìn cây số. Nhưng bay theo đường vòng cung lớn lên vùng Bắc Cực, quãng đường chỉ còn hơn mười ba nghìn cây số, tiết kiệm gần bốn nghìn cây số và hàng chục tấn nhiên liệu.
-5. Ngoài ra, bay ở vĩ độ cao phía Bắc còn giúp phi công bắt trúng luồng gió tia Jet Stream thổi mạnh từ Tây sang Đông, đẩy tốc độ máy bay vọt nhanh hơn mà vẫn tiết kiệm nhiên liệu.
-6. Quan trọng không kém là tiêu chuẩn an toàn hàng không ETOPS. Bay ven Nhật Bản và Alaska giúp máy bay luôn nằm gần các sân bay dự bị khẩn cấp thay vì đơn độc giữa Thái Bình Dương mênh mông.
-7. Một đường cong tưởng chừng vô lý trên màn hình ghế ngồi, hóa ra lại hội tụ cả ba yếu tố: ngắn nhất, nhanh nhất và an toàn nhất.
-8. Lần tới ngồi trên chuyến bay đường dài, nhìn đường cong vươn lên Bắc Cực, bạn sẽ thấy mình hiểu bản đồ hơn hẳn rồi đấy. Bạn từng thắc mắc điều này khi đi máy bay chưa? Bình luận nhé.
+1. Nhìn màn hình trên máy bay đi Mỹ, ai cũng tưởng phi công bay vòng lên Bắc Cực cho tốn xăng. Nhưng sự thật hoàn toàn ngược lại.
+2. Đường cong đó mới là lối ngắn nhất. Thủ phạm đánh lừa bạn là bản đồ phẳng Mercator, vốn kéo giãn vùng cực rộng gấp nhiều lần thực tế.
+3. Xoay quả địa cầu nhìn từ đỉnh Bắc Cực sẽ thấy sợi dây từ Hà Nội sang New York vắt thẳng qua cực Bắc.
+4. Bay thẳng trên bản đồ phẳng dài hơn mười bảy nghìn cây số. Nhưng bay vòng cung lớn qua Bắc Cực chỉ còn hơn mười ba nghìn cây số.
+5. Bay ở vĩ độ cao còn giúp phi công bắt luồng gió tia Jet Stream từ Tây sang Đông, đẩy tốc độ vọt nhanh và tiết kiệm xăng.
+6. Đường bay qua Greenland và Alaska còn đáp ứng chuẩn an toàn ETOPS, giúp máy bay luôn gần các sân bay dự bị khẩn cấp.
+7. Nhờ bám sát Nhật Bản và Alaska, tổ bay tránh được cảnh đơn độc giữa Thái Bình Dương mênh mông khi gặp sự cố.
+8. Một đường cong tưởng chừng vô lý hóa ra hội tụ cả ba yếu tố: ngắn nhất, nhanh nhất và an toàn nhất.
+9. Lần tới bay đường dài, nhìn đường cong vươn lên Bắc Cực, bạn sẽ hiểu bản đồ hơn hẳn. Bạn từng thắc mắc điều này chưa? Hãy thả tim, đăng ký kênh và bình luận nhé.

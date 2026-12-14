@@ -1,0 +1,352 @@
+{
+  "id": "VH-S14",
+  "episodeId": "VH-S14",
+  "channel": "vn-history",
+  "format": "short",
+  "title": "Nữ tướng Bùi Thị Xuân: Câu ca đất võ & người phụ nữ luyện đội tượng binh Tây Sơn bất khuất đến phút cuối",
+  "subtitle": "NHÂN VẬT SỬ VIỆT · ĐẠI NAM CHÍNH BIÊN LIỆT TRUYỆN (1802)",
+  "fps": 30,
+  "totalFrames": 1410,
+  "audioFile": "audio/vh-s14-nu-tuong-bui-thi-xuan-tuong-binh-tay-son.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
+      "headline": "Ai về Bình Định mà coi, con gái Bình Định bỏ roi đi quyền",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Ai về Bình Định mà coi, con gái Bình Định bỏ roi đi quyền. Trong ba giây, bạn có biết câu ca đất võ này gợi nhớ nữ tướng huyền thoại nào không?",
+      "highlight_words": [
+        "Bình",
+        "Định",
+        "bỏ",
+        "roi",
+        "đi",
+        "quyền",
+        "nữ",
+        "tướng"
+      ],
+      "asset_path": "art/vh-s14/bui_thi_xuan.jpg",
+      "source_credit": "Tượng Nữ Đô đốc Bùi Thị Xuân · Bảo tàng Quang Trung",
+      "visualProps": {
+        "quote": "Ai về Bình Định mà coi — Con gái Bình Định bỏ roi đi quyền.",
+        "quoteLines": [
+          "Ai về Bình Định mà coi,",
+          "Con gái Bình Định bỏ roi đi quyền."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
+        "center": [
+          108.92,
+          13.92
+        ]
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ĐẤT VÕ BÌNH ĐỊNH → LŨY TRẤN NINH",
+      "headline": "Nữ Đô Đốc Bùi Thị Xuân — Chủ Soái Tượng Binh Tây Sơn",
+      "statCallout": "NỮ ĐÔ ĐỐC TÂY SƠN",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "amazed",
+      "narration": "Đó chính là Nữ Đô đốc Bùi Thị Xuân, biểu tượng bất khuất của nhà Tây Sơn! Sinh ra trên đất võ Bình Định, bà nổi tiếng với tài luyện đội tượng binh voi chiến.",
+      "highlight_words": [
+        "Bùi",
+        "Thị",
+        "Xuân",
+        "Tây",
+        "Sơn",
+        "tượng",
+        "binh"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          108.2,
+          14.8
+        ],
+        "center": [
+          107.8,
+          15.6
+        ],
+        "fromScale": 2800,
+        "scale": 3800,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Tây Sơn (Bình Định)",
+            "lon": 108.92,
+            "lat": 13.92,
+            "tag": "QUÊ HƯƠNG ĐẤT VÕ"
+          },
+          {
+            "label": "Phú Xuân (Huế)",
+            "lon": 107.59,
+            "lat": 16.46,
+            "tag": "KINH ĐÔ TÂY SƠN"
+          },
+          {
+            "label": "Lũy Trấn Ninh (Quảng Bình)",
+            "lon": 106.62,
+            "lat": 17.47,
+            "tag": "TRẬN 1802",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              108.92,
+              13.92
+            ],
+            "via": [
+              107.59,
+              16.46
+            ],
+            "to": [
+              106.62,
+              17.47
+            ],
+            "label": "Hành trình chiến đấu của nữ tướng",
+            "color": "#E59824"
+          }
+        ]
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHÍNH SỬ VS DÃ SỬ TÂY SƠN",
+      "headline": "Thuần Hóa & Huấn Luyện Đội Voi Chiến Tinh Nhuệ",
+      "statCallout": "TƯỢNG BINH TÂY SƠN",
+      "narration": "Đội voi chiến dưới tay bà là lực lượng xung kích đáng gờm bậc nhất thời bấy giờ, gieo rắc kinh hoàng trên khắp các chiến trường.",
+      "highlight_words": [
+        "voi",
+        "chiến",
+        "xung",
+        "kích",
+        "đáng",
+        "gờm"
+      ],
+      "asset_path": "art/vh-s14/quang_trung_museum.jpg",
+      "source_credit": "Bảo tàng Quang Trung · Tây Sơn, Bình Định (Chú thích: Ngũ Phụng Thư thuộc dã sử)",
+      "visualProps": {
+        "center": [
+          108.92,
+          13.92
+        ],
+        "depthText": "TƯỢNG BINH",
+        "storyTakeaway": "Tài chỉ huy voi chiến là chính sử; danh xưng Ngũ Phụng Thư thuộc dã sử dân gian"
+      },
+      "startFrame": 390
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHÍNH SỬ TRIỀU NGUYỄN XÁC NHẬN · 1802",
+      "headline": "Cưỡi Voi Đánh Trống Thúc Quân Tại Lũy Trấn Ninh",
+      "statCallout": "ĐẠI NAM CHÍNH BIÊN LIỆT TRUYỆN",
+      "narration": "Chính sử Đại Nam Liệt Truyện ghi rõ đầu năm một nghìn tám trăm linh hai, bà trực tiếp chỉ huy voi chiến trong trận Trấn Ninh.",
+      "highlight_words": [
+        "Đại",
+        "Nam",
+        "Liệt",
+        "Truyện",
+        "Trấn",
+        "Ninh",
+        "voi",
+        "chiến"
+      ],
+      "visualProps": {
+        "masthead": "ĐẠI NAM CHÍNH BIÊN LIỆT TRUYỆN · SƠ TẬP QUYỂN 30",
+        "date": "ĐẦU NĂM NHÂM TUẤT (1802)",
+        "docType": "CHÍNH SỬ TRIỀU NGUYỄN",
+        "headline": "Chính sử của đối thủ ghi nhận khí phách nữ tướng Bùi Thị Xuân",
+        "excerptBefore": "Tại trận đánh lũy Trấn Ninh (Quảng Bình) bảo vệ Phú Xuân, khi thế trận Tây Sơn suy yếu,",
+        "highlightedText": "Bùi Thị Xuân đích thân cưỡi voi đánh trống thúc quân xông trận hết sức dũng mãnh.",
+        "excerptAfter": "Thư từ giáo sĩ phương Tây đương thời (1802) cũng ghi lại sự bất khuất của bà khi bị hành hình tại Huế."
+      },
+      "startFrame": 585
+    },
+    {
+      "id": "b05",
+      "durationFrames": 225,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "TRẬN LŨY TRẤN NINH · 1802",
+      "headline": "Xông Thẳng Vào Làn Mưa Đạn Giữ Chốt Phú Xuân",
+      "statCallout": "QUẢNG BÌNH · NĂM 1802",
+      "cow_mood": "strategist",
+      "narration": "Giữa lúc quân Tây Sơn bất lợi, bà đánh trống thúc voi xông thẳng vào trận địa, làm chao đảo đội hình đối phương đến tận phút cuối.",
+      "highlight_words": [
+        "đánh",
+        "trống",
+        "thúc",
+        "voi",
+        "xông",
+        "thẳng",
+        "phút",
+        "cuối"
+      ],
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.0,
+          17.1
+        ],
+        "center": [
+          106.62,
+          17.47
+        ],
+        "fromScale": 6500,
+        "scale": 10500,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Lũy Trấn Ninh",
+            "lon": 106.62,
+            "lat": 17.47,
+            "tag": "ĐỘI TƯỢNG BINH XUNG PHONG",
+            "isDanger": true
+          },
+          {
+            "label": "Cửa Nhật Lệ",
+            "lon": 106.65,
+            "lat": 17.48,
+            "tag": "CHIẾN THUYỀN"
+          }
+        ],
+        "clashes": [
+          {
+            "lon": 106.62,
+            "lat": 17.47,
+            "label": "TRẬN TRẤN NINH 1802",
+            "delayFrames": 32
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              106.75,
+              17.3
+            ],
+            "to": [
+              106.62,
+              17.47
+            ],
+            "label": "Tượng binh Bùi Thị Xuân phản kích",
+            "color": "#FCD34D"
+          }
+        ],
+        "phases": [
+          {
+            "timeTag": "BÌNH ĐỊNH",
+            "label": "Luyện đội tượng binh",
+            "active": false
+          },
+          {
+            "timeTag": "1802",
+            "label": "Xông trận Trấn Ninh",
+            "active": true
+          },
+          {
+            "timeTag": "PHÚ XUÂN",
+            "label": "Giữ trọn khí tiết",
+            "active": false
+          }
+        ]
+      },
+      "startFrame": 795
+    },
+    {
+      "id": "b06",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "BA DẤU ẤN BẤT TỬ",
+      "headline": "Võ Nghệ Đất Võ · Chủ Soái Tượng Binh · Khí Tiết Hiên Ngang",
+      "statCallout": "KHÔNG KHUẤT PHỤC TẠI PHÚ XUÂN",
+      "narration": "Khi thất thế bị bắt đưa về Phú Xuân, đối mặt cái chết thảm khốc, nữ tướng vẫn hiên ngang không hề khuất phục.",
+      "highlight_words": [
+        "Phú",
+        "Xuân",
+        "cái",
+        "chết",
+        "hiên",
+        "ngang",
+        "khuất",
+        "phục"
+      ],
+      "visualProps": {
+        "title": "BA DẤU ẤN LÀM NÊN TƯỢNG ĐÀI BÙI THỊ XUÂN",
+        "subtitle": "SỬ LIỆU CHÍNH SỬ & DÂN GIAN ĐẤT VÕ BÌNH ĐỊNH",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Võ nghệ & tài thuần hóa voi chiến",
+            "value": 100,
+            "displayValue": "Bậc thầy"
+          },
+          {
+            "label": "Dũng khí Trấn Ninh (1802)",
+            "value": 100,
+            "displayValue": "Chính sử ghi",
+            "highlight": true
+          },
+          {
+            "label": "Khí tiết hiên ngang tại Phú Xuân",
+            "value": 100,
+            "displayValue": "Bất khuất"
+          }
+        ]
+      },
+      "startFrame": 1020
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
+      "headline": "Điều Gì Khiến Bạn Khâm Phục Nhất Ở Bà?",
+      "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
+      "cow_mood": "solemn",
+      "narration": "Bạn có đoán đúng Bùi Thị Xuân ngay ba giây đầu không? Hãy thả tim, bấm đăng ký kênh và bình luận điều khiến bạn khâm phục nhất ở nữ tướng nhé.",
+      "highlight_words": [
+        "Bùi",
+        "Thị",
+        "Xuân",
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vh-s14/hue_citadel_river.jpg",
+      "source_credit": "Sông Hương – Kinh thành Huế · Nơi lưu dấu lịch sử 1802",
+      "visualProps": {
+        "center": [
+          107.59,
+          16.46
+        ],
+        "storyTakeaway": "Điều gì đáng khâm phục nhất ở Nữ Đô đốc Bùi Thị Xuân?"
+      },
+      "startFrame": 1200
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "id": "VH-S13",
+  "episodeId": "VH-S13",
+  "channel": "vn-history",
+  "format": "short",
+  "title": "Bến Nhà Rồng 5/6/1911: Chàng trai 21 tuổi, hai bàn tay phụ bếp và hành trình 30 năm tìm đường cứu nước",
+  "subtitle": "NHÂN VẬT & HÀO KHÍ · HỒ SƠ HÀNG HẢI & BẢO TÀNG HỒ CHÍ MINH (1911)",
+  "fps": 30,
+  "totalFrames": 1680,
+  "audioFile": "audio/vh-s13-ben-nha-rong-1911-nguyen-tat-thanh.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
+      "headline": "Tôi muốn đi ra ngoài, xem họ làm thế nào...",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Tôi muốn đi ra ngoài, xem họ làm thế nào, rồi trở về giúp đồng bào chúng ta. Trong ba giây, bạn có biết câu nói này gắn với bước ngoặt nào không?",
+      "highlight_words": [
+        "ra",
+        "ngoài",
+        "đồng",
+        "bào",
+        "bước",
+        "ngoặt",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vh-s13/ben_nha_rong.jpg",
+      "source_credit": "Tư liệu lịch sử · Bến Nhà Rồng (5/6/1911)",
+      "visualProps": {
+        "quote": "Tôi muốn đi ra ngoài, xem họ làm thế nào, rồi trở về giúp đồng bào chúng ta.",
+        "quoteLines": [
+          "Tôi muốn đi ra ngoài, xem họ làm thế nào,",
+          "rồi trở về giúp đồng bào chúng ta."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
+        "center": [
+          106.71,
+          10.77
+        ]
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "NGÀY 5/6/1911 · BẾN NHÀ RỒNG",
+      "headline": "Nguyễn Tất Thành (21 Tuổi) Lên Tàu Buôn Pháp",
+      "statCallout": "NGÀY 5/6/1911 · 21 TUỔI",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó là ngày mùng năm tháng sáu năm một nghìn chín trăm mười một tại bến Nhà Rồng. Chàng trai hai mươi mốt tuổi Nguyễn Tất Thành bước lên tàu buôn Pháp.",
+      "highlight_words": [
+        "Nhà",
+        "Rồng",
+        "hai",
+        "mươi",
+        "mốt",
+        "Nguyễn",
+        "Tất",
+        "Thành"
+      ],
+      "asset_path": "art/vh-s13/ben_nha_rong.jpg",
+      "source_credit": "Bến Nhà Rồng · Cảng Sài Gòn",
+      "visualProps": {
+        "center": [
+          106.71,
+          10.77
+        ],
+        "depthText": "5/6/1911",
+        "storyTakeaway": "21 tuổi · Bến Nhà Rồng · Không tiền bạc, chỉ có khát vọng cứu nước"
+      },
+      "startFrame": 195
+    },
+    {
+      "id": "b03",
+      "durationFrames": 195,
+      "visual_module": "NewspaperZoom",
+      "kicker": "NGUỒN HỒI KÝ LỊCH SỬ · 1911",
+      "headline": "Giơ Hai Bàn Tay Khẳng Định: Đây, Tiền Đây!",
+      "statCallout": "HỒI KÝ LỊCH SỬ (1948)",
+      "narration": "Khi bạn thân hỏi lấy tiền đâu mà đi, anh giơ hai bàn tay lên khẳng định: tiền ở đây, làm bất cứ việc gì để sống và đi.",
+      "highlight_words": [
+        "tiền",
+        "ở",
+        "đây",
+        "hai",
+        "bàn",
+        "tay",
+        "sống",
+        "và",
+        "đi"
+      ],
+      "visualProps": {
+        "masthead": "TƯ LIỆU HỒI KÝ LỊCH SỬ · TRẦN DÂN TIÊN (1948)",
+        "date": "SÀI GÒN · THÁNG 6 NĂM 1911",
+        "docType": "TRÍCH LỤC HỒI KÝ",
+        "headline": "Cuộc trò chuyện trước giờ tàu nhổ neo tại cảng Sài Gòn",
+        "excerptBefore": "Người bạn hỏi lấy tiền đâu mà đi sang tận phương Tây. Nguyễn Tất Thành giơ hai bàn tay lên đáp:",
+        "highlightedText": "Đây, tiền đây! Chúng ta sẽ làm việc, chúng ta sẽ làm bất cứ việc gì để sống và để đi.",
+        "excerptAfter": "Chi tiết đối thoại được ghi lại trong hồi ký; hồ sơ hàng hải Pháp xác nhận tên đăng ký trên tàu."
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "VƯỢT QUA LỐI CŨ TIỀN BỐI",
+      "headline": "Kính Trọng Đông Du & Duy Tân — Nhưng Tìm Lối Đi Mới",
+      "statCallout": "PHAN BỘI CHÂU · PHAN CHÂU TRINH",
+      "narration": "Anh kính trọng các bậc tiền bối như Phan Bội Châu hay Phan Châu Trinh, nhưng quyết tìm một lối đi hoàn toàn mới.",
+      "highlight_words": [
+        "Phan",
+        "Bội",
+        "Châu",
+        "Phan",
+        "Châu",
+        "Trinh",
+        "lối",
+        "đi",
+        "mới"
+      ],
+      "asset_path": "art/vh-s13/phan_chau_trinh.jpg",
+      "source_credit": "Ảnh tư liệu cụ Phan Châu Trinh (Sài Gòn)",
+      "visualProps": {
+        "center": [
+          107.59,
+          16.46
+        ],
+        "depthText": "LỐI ĐI MỚI",
+        "storyTakeaway": "Khâm phục lòng yêu nước của các bậc tiền bối nhưng muốn khảo sát tận gốc phương Tây"
+      },
+      "startFrame": 615
+    },
+    {
+      "id": "b05",
+      "durationFrames": 225,
+      "visual_module": "NewspaperZoom",
+      "kicker": "HỒ SƠ LƯU TRỮ HÀNG HẢI PHÁP",
+      "headline": "Sổ Lương Thủy Thủ Ghi Tên Văn Ba — Phụ Bếp",
+      "statCallout": "CHỨC DANH: PHỤ BẾP",
+      "cow_mood": "detective",
+      "narration": "Trong sổ lương tàu Pháp, anh đăng ký tên Văn Ba, làm phụ bếp khuân than, rửa chảo giữa lòng tàu nóng rực suốt một tháng vượt đại dương.",
+      "highlight_words": [
+        "Văn",
+        "Ba",
+        "phụ",
+        "bếp",
+        "khuân",
+        "than",
+        "vượt",
+        "đại",
+        "dương"
+      ],
+      "visualProps": {
+        "masthead": "ARCHIVES NATIONALES D'OUTRE-MER · SỔ LƯƠNG TÀU",
+        "date": "KHỞI HÀNH 5/6/1911 — CẬP CẢNG 6/7/1911",
+        "docType": "HỒ SƠ LƯU TRỮ CHÍNH THỨC",
+        "headline": "Tàu Amiral Latouche-Tréville (Hãng Chargeurs Réunis)",
+        "excerptBefore": "Sổ lương thủy thủ ghi nhận một người Việt Nam trẻ tuổi lên tàu tại cảng Sài Gòn ngày 5/6/1911:",
+        "highlightedText": "Tên đăng ký: Văn Ba · Công việc: Phụ bếp (aide-cuisinier).",
+        "excerptAfter": "Hải trình đầu tiên vượt qua Singapore, Colombo, Djibouti, kênh đào Suez tới cảng Marseille (Pháp)."
+      },
+      "startFrame": 825
+    },
+    {
+      "id": "b06",
+      "durationFrames": 240,
+      "visual_module": "GeoMapV5",
+      "kicker": "HẢI TRÌNH VƯỢT ĐẠI DƯƠNG · 6/1911",
+      "headline": "Từ Bến Nhà Rồng Qua Kênh Đào Suez Tới Cảng Pháp",
+      "statCallout": "30 NĂM BÔN BA (1911–1941)",
+      "narration": "Từ hai bàn tay trắng ấy, hành trình ba mươi năm tìm đường cứu nước bắt đầu, mở ra bước ngoặt cho cả dân tộc.",
+      "highlight_words": [
+        "hai",
+        "bàn",
+        "tay",
+        "ba",
+        "mươi",
+        "năm",
+        "cứu",
+        "nước"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          96.0,
+          14.0
+        ],
+        "center": [
+          55.0,
+          24.0
+        ],
+        "fromScale": 750,
+        "scale": 480,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Bến Nhà Rồng (5/6/1911)",
+            "lon": 106.71,
+            "lat": 10.77,
+            "tag": "KHỞI HÀNH",
+            "isDanger": true
+          },
+          {
+            "label": "Colombo",
+            "lon": 79.86,
+            "lat": 6.93,
+            "tag": "ẤN ĐỘ DƯƠNG"
+          },
+          {
+            "label": "Kênh Suez",
+            "lon": 32.3,
+            "lat": 31.26,
+            "tag": "ĐỊA TRUNG HẢI"
+          },
+          {
+            "label": "Marseille (6/7/1911)",
+            "lon": 5.37,
+            "lat": 43.3,
+            "tag": "CẬP CẢNG PHÁP"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              106.71,
+              10.77
+            ],
+            "via": [
+              79.86,
+              6.93
+            ],
+            "to": [
+              5.37,
+              43.3
+            ],
+            "label": "Hải trình 5/6 – 6/7/1911",
+            "color": "#E59824"
+          }
+        ]
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "NHỮNG CON SỐ ĐỊNH MỆNH",
+      "headline": "Tuổi 21 Khởi Hành · 30 Năm Bôn Ba · Gần 30 Quốc Gia",
+      "statCallout": "1911 → 1941 → 1945",
+      "narration": "Ba mươi năm đi qua gần ba mươi quốc gia, Người trở về Tổ quốc và dẫn dắt dân tộc giành lại độc lập năm một nghìn chín trăm bốn mươi lăm.",
+      "highlight_words": [
+        "ba",
+        "mươi",
+        "quốc",
+        "gia",
+        "độc",
+        "lập"
+      ],
+      "visualProps": {
+        "title": "DẤU MỐC HÀNH TRÌNH TÌM ĐƯỜNG CỨU NƯỚC",
+        "subtitle": "TỪ NGƯỜI PHỤ BẾP VĂN BA ĐẾN TUYÊN NGÔN ĐỘC LẬP",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Tuổi rời Bến Nhà Rồng (1911)",
+            "value": 21,
+            "displayValue": "21 tuổi"
+          },
+          {
+            "label": "Số năm bôn ba tìm đường (1911–1941)",
+            "value": 30,
+            "displayValue": "30 năm",
+            "highlight": true
+          },
+          {
+            "label": "Quốc gia & vùng lãnh thổ đặt chân",
+            "value": 28,
+            "displayValue": "~28 nước"
+          }
+        ]
+      },
+      "startFrame": 1290
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
+      "headline": "Ở Tuổi 21, Điều Gì Làm Bạn Xúc Động Nhất?",
+      "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
+      "cow_mood": "solemn",
+      "narration": "Bạn có đoán đúng ngay ba giây đầu không? Hãy thả tim, bấm đăng ký kênh và bình luận điều làm bạn xúc động nhất ở quyết định năm ấy nhé.",
+      "highlight_words": [
+        "ba",
+        "giây",
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vh-s13/marseille_old_port.jpg",
+      "source_credit": "Cảng Marseille (Pháp) · Điểm đặt chân đầu tiên (6/7/1911)",
+      "visualProps": {
+        "center": [
+          106.71,
+          10.77
+        ],
+        "storyTakeaway": "Ở tuổi 21, điều gì khiến bạn ấn tượng nhất ở quyết định ngày 5/6/1911?"
+      },
+      "startFrame": 1470
+    }
+  ]
+}

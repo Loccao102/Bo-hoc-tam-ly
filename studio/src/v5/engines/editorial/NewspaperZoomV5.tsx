@@ -16,6 +16,7 @@ export interface NewspaperZoomV5Props {
   keypoints?: string[];
   statCallout?: string;
   compact?: boolean;
+  cardEmbedded?: boolean;
 }
 
 const DESK_STYLES: Record<
@@ -89,6 +90,7 @@ export const NewspaperZoomV5: React.FC<NewspaperZoomV5Props> = ({
   excerptAfter = "",
   keypoints = [],
   compact = false,
+  cardEmbedded = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -111,7 +113,7 @@ export const NewspaperZoomV5: React.FC<NewspaperZoomV5Props> = ({
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        padding: compact ? "260px 44px 250px 44px" : "120px 180px 140px 180px",
+        padding: cardEmbedded ? (compact ? "22px 24px" : "20px 36px") : compact ? "260px 44px 250px 44px" : "120px 180px 140px 180px",
         fontFamily: V5_FONTS.sans,
       }}
     >

@@ -1,0 +1,304 @@
+{
+  "id": "GB-S20",
+  "episodeId": "GB-S20",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "Why IKEA Forces You Through a 1-Mile Maze And Sells $1 Hotdogs",
+  "subtitle": "The Gruen Transfer, Peak-End Rule & €45.1B Retail Psychology",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s20-ikea-one-mile-maze-hotdog-economics.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "RETAIL LABYRINTH",
+      "headline": "One Lamp. One Mile. Thirty Impulses.",
+      "statCallout": "40–60% UNPLANNED BUYS",
+      "narration": "You walk into IKEA for one ten-dollar lamp, get trapped in a one-mile maze, and leave carrying two hundred dollars of stuff.",
+      "highlight_words": [
+        "IKEA",
+        "one-mile",
+        "maze",
+        "two",
+        "hundred"
+      ],
+      "asset_path": "art/gb-s20/ikea_store.jpg",
+      "source_credit": "Wikipedia · IKEA Hub",
+      "visualProps": {
+        "depthText": "1 MILE",
+        "caption": "IKEA's winding one-way floorplan turns quick errands into 40+ showroom exposures."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "FOUNDER'S BLUEPRINT · SWEDEN",
+      "headline": "Ingvar Kamprad Weaponized Floorplans",
+      "statCallout": "1943 · ÄLMHULT ORIGINS",
+      "narration": "Nothing inside that blue box is accidental. Swedish founder Ingvar Kamprad engineered the layout to make turning back feel exhausting.",
+      "highlight_words": [
+        "Swedish",
+        "Ingvar",
+        "Kamprad",
+        "layout"
+      ],
+      "asset_path": "art/gb-s20/ingvar_kamprad.jpg",
+      "source_credit": "Wikipedia · Ingvar Kamprad",
+      "visualProps": {
+        "depthText": "1943",
+        "caption": "Founder Ingvar Kamprad paired flat-pack logistics with high-exposure showroom paths."
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BEHAVIORAL ECONOMICS",
+      "headline": "The Gruen Transfer in Action",
+      "statCallout": "DISORIENT → IMPULSE BUY",
+      "narration": "Retail psychologists call it the Gruen transfer: winding paths pull you past staged bedrooms until your list dissolves.",
+      "highlight_words": [
+        "Gruen",
+        "transfer",
+        "dream",
+        "dissolves"
+      ],
+      "visualProps": {
+        "masthead": "RETAIL ARCHITECTURE · UCL STUDY",
+        "date": "SPATIAL SYNTAX AUDIT",
+        "docType": "GRUEN TRANSFER",
+        "headline": "Why Winding Showrooms Multiply Unplanned Basket Size",
+        "excerptBefore": "By removing straight sightlines and placing small trinkets right at eye level, ",
+        "highlightedText": "shoppers lose spatial orientation and shift from mission-buying into impulse browsing.",
+        "excerptAfter": " Shortcuts exist, yet remain intentionally subtle."
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "THE MARKET HALL TRAP",
+      "headline": "Staged Rooms Sell Candles and Rugs",
+      "statCallout": "HIGH-MARGIN ACCESSORIES",
+      "narration": "Big furniture lures you in at thin markups — while baskets of tealight candles, rugs, and kitchen gadgets deliver the real profit.",
+      "highlight_words": [
+        "furniture",
+        "candles",
+        "gadgets",
+        "profit"
+      ],
+      "asset_path": "art/gb-s20/ikea_furniture.jpg",
+      "source_credit": "Wikipedia · IKEA Billy Bookcase",
+      "visualProps": {
+        "depthText": "MARKET HALL",
+        "caption": "Low-ticket decor and Market Hall goods drive disproportionate basket margins."
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "THE $200 CHECKOUT BASKET",
+      "headline": "Why You Spent $190 Extra",
+      "statCallout": "65% UNPLANNED EXTRAS",
+      "narration": "On a two-hundred-dollar trip, your planned item costs seventy dollars — while impulse Market Hall goods swallow the rest.",
+      "highlight_words": [
+        "two-hundred-dollar",
+        "planned",
+        "seventy",
+        "impulse"
+      ],
+      "visualProps": {
+        "title": "TYPICAL $200 IKEA CART",
+        "subtitle": "PLANNED MISSION VS MAZE IMPULSE (USD)",
+        "currency": "USD",
+        "retailPrice": 200,
+        "slices": [
+          {
+            "label": "Planned Furniture Item",
+            "amount": 70,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Lighting, Rugs & Storage Add-ons",
+            "amount": 68,
+            "color": "#818CF8"
+          },
+          {
+            "label": "Market Hall Impulse Bins",
+            "amount": 62,
+            "color": "#F59E0B",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THE EXIT PSYCHOLOGY",
+      "headline": "And Then... The $1 Hot Dog",
+      "statCallout": "PEAK-END RULE HACK",
+      "narration": "Then, right after you haul heavy boxes through checkout, IKEA hands you a one-dollar hot dog at the exit bistro.",
+      "highlight_words": [
+        "checkout",
+        "one-dollar",
+        "hot",
+        "dog"
+      ],
+      "asset_path": "art/gb-s20/ikea_store.jpg",
+      "cutout_path": "art/gb-s20/hot_dog_cutout.png",
+      "source_credit": "Wikipedia · IKEA & Hot Dog",
+      "visualProps": {
+        "depthText": "$1.00",
+        "caption": "Sold at break-even right past the registers to anchor final value perception."
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "INTER IKEA GROUP · FY2024",
+      "headline": "45 Billion Euros in Global Sales",
+      "statCallout": "€45.1B RETAIL · €2.2B NET PROFIT",
+      "narration": "Maze psychology plus cheap food drove forty-five billion euros in retail sales and over two billion in net profit.",
+      "highlight_words": [
+        "forty-five",
+        "billion",
+        "two",
+        "profit"
+      ],
+      "visualProps": {
+        "title": "INTER IKEA GROUP FY2024 (€ BILLIONS)",
+        "subtitle": "FY2024 ANNUAL REPORT METRICS",
+        "unit": "B",
+        "bars": [
+          {
+            "label": "Net Profit",
+            "value": 2.2,
+            "displayValue": "€2.2B"
+          },
+          {
+            "label": "Group Revenue",
+            "value": 26.5,
+            "displayValue": "€26.5B"
+          },
+          {
+            "label": "Total Retail",
+            "value": 45.1,
+            "displayValue": "€45.1B",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "THE PEAK-END MEMORY CURVE",
+      "headline": "How $1 Erases Two Hours of Fatigue",
+      "statCallout": "CHECKOUT LOW → BISTRO HIGH",
+      "narration": "Behavioral economists call this the Peak-End Rule: you judge the whole two-hour trek by how happy you felt eating that cheap hot dog.",
+      "highlight_words": [
+        "Peak-End",
+        "Rule",
+        "two-hour",
+        "happy"
+      ],
+      "visualProps": {
+        "title": "SHOPPER MOOD ACROSS IKEA JOURNEY (0–100)",
+        "subtitle": "BEHAVIORAL PEAK-END MEMORY MODEL",
+        "unit": "",
+        "trendNegative": false,
+        "points": [
+          {
+            "label": "Entrance",
+            "value": 65
+          },
+          {
+            "label": "Showroom",
+            "value": 78,
+            "callout": "DREAM ROOMS"
+          },
+          {
+            "label": "Warehouse",
+            "value": 42,
+            "callout": "FATIGUE DIP",
+            "isDanger": true
+          },
+          {
+            "label": "Checkout",
+            "value": 35
+          },
+          {
+            "label": "$1 Bistro",
+            "value": 88,
+            "callout": "$1 HOT DOG HIGH",
+            "isDanger": false
+          }
+        ]
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "THE IKEA EFFECT",
+      "headline": "Build It Yourself, Value It More",
+      "statCallout": "FLAT-PACK SHIPPING SAVINGS",
+      "narration": "Even assembling the flat-pack shelf at home boosts how much you value it — while saving IKEA billions in shipping air.",
+      "highlight_words": [
+        "assembling",
+        "flat-pack",
+        "value",
+        "shipping"
+      ],
+      "visualProps": {
+        "masthead": "HARVARD BUSINESS REVIEW · RESEARCH",
+        "date": "THE IKEA EFFECT",
+        "docType": "LABOR + LOGISTICS",
+        "headline": "Why Self-Assembly Cuts Freight Costs and Boosts Customer Pride",
+        "excerptBefore": "Shipping disassembled wood planks packs 6x more units per container, while ",
+        "highlightedText": "customers who build furniture themselves attach disproportionately higher value to it.",
+        "excerptAfter": " Zero assembly labor on the balance sheet."
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · FORENSIC VERDICT",
+      "headline": "A Maze Wrapped in a Bargain.",
+      "statCallout": "NEXT: HERMÈS 70% MARGINS",
+      "narration": "IKEA turned human psychology into a forty-five-billion-euro loop. Like, follow Ledger and Lore, and comment your weirdest IKEA impulse buy.",
+      "highlight_words": [
+        "psychology",
+        "Like",
+        "follow",
+        "comment"
+      ],
+      "asset_path": "art/gb-s20/ikea_store.jpg",
+      "cutout_path": "art/gb-s20/hot_dog_cutout.png",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "€45.1B",
+        "caption": "Like, follow @LedgerAndLore, and comment your IKEA impulse buy."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

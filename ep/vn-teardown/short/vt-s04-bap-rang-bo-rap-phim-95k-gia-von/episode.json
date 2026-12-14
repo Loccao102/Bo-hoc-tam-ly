@@ -1,0 +1,286 @@
+{
+  "id": "VT-S04",
+  "episodeId": "VT-S04",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Bắp rang bơ rạp phim 95K giá vốn chỉ 8.500đ? Bí mật mô hình kinh doanh rạp chiếu!",
+  "subtitle": "BÒ BÓC GIÁ · KINH TẾ RẠP CHIẾU PHIM",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s04-bap-rang-bo-rap-phim-95k-gia-von.wav",
+  "english_terms": [
+    "combo",
+    "margin",
+    "COGS",
+    "box office",
+    "caramel",
+    "AMC",
+    "CGV"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÍ MẬT QUẦY BẮP NƯỚC",
+      "headline": "Hộp Bắp 95K, Tiền Hạt Chưa Tới 9K?",
+      "statCallout": "95.000Đ VS 8.500Đ",
+      "narration": "Một hộp bắp rang bơ ở rạp bán giá chín mươi lăm nghìn đồng. Nhưng toàn bộ tiền hạt bắp và bơ bên trong chỉ tốn chưa tới chín nghìn đồng.",
+      "highlight_words": [
+        "chín",
+        "mươi",
+        "lăm",
+        "chín",
+        "nghìn"
+      ],
+      "asset_path": "art/vt-s04-bap-rang-bo-rap-phim-95k-gia-von/popcorn_cinema.jpg",
+      "source_credit": "Wikimedia Commons · Cinema Popcorn",
+      "visualProps": {
+        "depthText": "COGS 8.500Đ",
+        "caption": "Giá bán 95.000đ · Giá vốn nguyên liệu < 9%"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "ĐỊNH LƯỢNG NGUYÊN LIỆU",
+      "headline": "70 Gam Hạt Bắp Nổ Cho Một Hộp Lớn",
+      "statCallout": "70G HẠT = 2.800Đ",
+      "narration": "Bò Bóc Giá bóc tách theo định mức chuỗi cung ứng rạp chiếu tại Việt Nam. Mỗi hộp bắp lớn chỉ dùng khoảng bảy mươi gam hạt bắp nổ nhập khẩu.",
+      "highlight_words": [
+        "Bò",
+        "Bóc",
+        "Giá",
+        "bảy",
+        "mươi",
+        "gam"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s04-bap-rang-bo-rap-phim-95k-gia-von/popcorn_kernels.jpg",
+      "source_credit": "Wikimedia Commons · Maize Kernels",
+      "visualProps": {
+        "caption": "Hạt bắp nổ nở gấp 30–40 lần thể tích ban đầu"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "GIÁ VỐN · 3 LỚP",
+      "headline": "Cả Hộp Bắp Cộng Lại Chỉ 8.500 Đồng",
+      "statCallout": "COGS: 8.500Đ (8,9%)",
+      "narration": "Bảy mươi gam hạt bắp chỉ tốn hai nghìn tám trăm đồng. Dầu nổ, bơ và bột caramel tốn hai nghìn bảy. Hộp giấy in màu thêm ba nghìn đồng.",
+      "highlight_words": [
+        "caramel",
+        "hai",
+        "nghìn",
+        "tám",
+        "ba",
+        "nghìn"
+      ],
+      "visualProps": {
+        "productName": "BÓC HỘP BẮP RẠP PHIM 95K",
+        "layers": [
+          {
+            "name": "70g hạt bắp nổ nhập khẩu",
+            "spec": "Nở đầy hộp size lớn",
+            "costLabel": "2.800đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Dầu nổ, bơ & bột Caramel",
+            "spec": "Tạo mùi thơm bơ đường",
+            "costLabel": "2.700đ",
+            "color": "#F59E0B"
+          },
+          {
+            "name": "Hộp giấy in màu chống thấm",
+            "spec": "Đắt hơn cả tiền bắp!",
+            "costLabel": "3.000đ",
+            "color": "#64748B"
+          },
+          {
+            "name": "Điện máy nổ bắp & Hao hụt",
+            "spec": "Chi phí vận hành quầy",
+            "costLabel": "1.500đ",
+            "color": "#0284C7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "SO SÁNH BIÊN LÃI",
+      "headline": "Bắp Nước Lãi Gấp Nhiều Lần Vé Phim",
+      "statCallout": "MARGIN ~82% VS VÉ PHIM",
+      "narration": "Tổng giá vốn nguyên liệu chỉ tám nghìn năm trăm đồng, chưa tới chín phần trăm giá bán. Khoan vội kết luận rạp lời khổng lồ vì bí mật nằm ở tấm vé.",
+      "highlight_words": [
+        "tám",
+        "nghìn",
+        "năm",
+        "trăm",
+        "tấm",
+        "vé"
+      ],
+      "asset_path": "art/vt-s04-bap-rang-bo-rap-phim-95k-gia-von/cinema_lobby.jpg",
+      "source_credit": "Wikimedia Commons · Concession Stand",
+      "visualProps": {
+        "title": "GIÁ VỐN HỘP BẮP VS GIÁ BÁN",
+        "subtitle": "CONCESSION UNIT ECONOMICS",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Hạt bắp + Bơ + Hộp",
+            "value": 8.5,
+            "displayValue": "8,5K",
+            "highlight": true
+          },
+          {
+            "label": "Giá bán quầy rạp",
+            "value": 95,
+            "displayValue": "95K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CÚ LẬT MÔ HÌNH KINH DOANH",
+      "headline": "Tiền Vé 100K Phải Chia Đôi Cho Hãng Phim",
+      "statCallout": "-50% DOANH THU VÉ",
+      "narration": "Với mỗi tấm vé một trăm nghìn bạn mua, rạp phải chia ngay khoảng năm mươi phần trăm cho nhà phát hành phim. Phần còn lại mới trả tiền thuê mặt bằng.",
+      "highlight_words": [
+        "năm",
+        "mươi",
+        "phần",
+        "trăm",
+        "mặt",
+        "bằng"
+      ],
+      "cow_mood": "shocked",
+      "asset_path": "art/vt-s04-bap-rang-bo-rap-phim-95k-gia-von/movie_theater.jpg",
+      "source_credit": "Wikimedia Commons · Movie Theater",
+      "visualProps": {
+        "depthText": "CHIA 50% VÉ",
+        "caption": "45–55% doanh thu box office chuyển về studio & nhà phát hành"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BÁO CÁO TÀI CHÍNH RẠP",
+      "headline": "Rạp Sống Nhờ Quầy Bắp Nước Lãi 80%",
+      "statCallout": "CONCESSION MARGIN ~80%",
+      "narration": "Theo báo cáo tài chính các chuỗi rạp như AMC hay CGV, tiền vé chỉ vừa đủ gánh máy chiếu và mặt bằng. Quầy bắp nước biên lãi trên tám mươi phần trăm mới nuôi sống rạp.",
+      "highlight_words": [
+        "AMC",
+        "CGV",
+        "tám",
+        "mươi",
+        "phần",
+        "trăm"
+      ],
+      "asset_path": "art/vt-s04-bap-rang-bo-rap-phim-95k-gia-von/cinema_lobby.jpg",
+      "source_credit": "Wikimedia Commons · Cinema Concession",
+      "visualProps": {
+        "masthead": "ANNUAL FILING · AMC & CJ CGV BENCHMARK",
+        "date": "BOX OFFICE VS F&B",
+        "docType": "REVENUE MIX",
+        "headline": "Vé phim kéo lưu lượng — Bắp nước tạo lợi nhuận gộp",
+        "excerptBefore": "Chuỗi rạp chiếu phải chia 45–55% doanh thu phòng vé cho hãng phim, nhưng mảng combo F&B giữ lại ",
+        "highlightedText": "biên lãi gộp 75–85%",
+        "excerptAfter": " giúp bù đắp định phí thuê mặt bằng trung tâm thương mại."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "CHIA BÁNH HỘP BẮP 95K",
+      "headline": "95K Gánh Cả Tiền Thuê Mặt Bằng Trung Tâm",
+      "statCallout": "LÃI GỘP QUẦY: 86.500Đ",
+      "narration": "Trừ tám nghìn rưỡi tiền bắp và hộp giấy, phần tiền còn lại không hề nhỏ. Nó phải gánh điều hòa phòng chiếu, nhân sự và tiền thuê mặt bằng trung tâm.",
+      "highlight_words": [
+        "điều",
+        "hòa",
+        "nhân",
+        "sự",
+        "trung",
+        "tâm"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH HỘP BẮP 95.000Đ",
+        "subtitle": "MÔ HÌNH KINH DOANH RẠP CHIẾU",
+        "currency": "VND",
+        "retailPrice": 95000,
+        "slices": [
+          {
+            "label": "Hạt bắp, bơ, caramel & hộp (9%)",
+            "amount": 8500,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Mặt bằng TTTM & Máy chiếu (36%)",
+            "amount": 34200,
+            "color": "#D97706"
+          },
+          {
+            "label": "Nhân sự quầy, điện lạnh (20%)",
+            "amount": 19000,
+            "color": "#64748B"
+          },
+          {
+            "label": "Thuế & Chi phí vận hành (10%)",
+            "amount": 9500,
+            "color": "#7C3AED"
+          },
+          {
+            "label": "Lãi ròng gánh doanh thu rạp (25%)",
+            "amount": 23800,
+            "color": "#059669",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Rạp Chiếu Thực Chất Là Quán Bắp Có Màn Hình?",
+      "statCallout": "8,5K COGS · ~80% GROSS MARGIN",
+      "narration": "Đi xem phim bạn có hay mua combo bắp nước không? Hãy thả tim, bấm đăng ký kênh và bình luận thói quen của bạn bên dưới nhé!",
+      "highlight_words": [
+        "combo",
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "explaining",
+      "asset_path": "art/vt-s04-bap-rang-bo-rap-phim-95k-gia-von/popcorn_cinema.jpg",
+      "source_credit": "Bò Bóc Giá · Business Model Series",
+      "visualProps": {
+        "caption": "Quầy F&B là trụ cột lợi nhuận của ngành rạp chiếu phim"
+      }
+    }
+  ]
+}

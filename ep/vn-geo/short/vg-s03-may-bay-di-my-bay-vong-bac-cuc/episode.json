@@ -6,7 +6,7 @@
   "title": "Vì sao máy bay đi Mỹ toàn bay vòng lên Bắc Cực thay vì bay đường thẳng?",
   "subtitle": "BẢN ĐỒ HÀNG KHÔNG & HÌNH HỌC CẦU · BÒ HỌC ĐỊA LÝ",
   "fps": 30,
-  "totalFrames": 1740,
+  "totalFrames": 2040,
   "audioFile": "audio/vg-s03-may-bay-di-my-bay-vong-bac-cuc.wav",
   "english_terms": [
     "Mercator",
@@ -23,127 +23,70 @@
       "id": "b01",
       "startFrame": 0,
       "durationFrames": 220,
-      "visual_module": "GeoMapV5",
+      "visual_module": "ParallaxArchive25D",
       "kicker": "ẢO GIÁC BẢN ĐỒ HÀNG KHÔNG",
       "headline": "Tưởng Phi Công Bay Vòng Lên Bắc Cực Cho Tốn Xăng?",
       "statCallout": "SỰ THẬT NGƯỢC LẠI",
-      "narration": "Nhìn màn hình trên máy bay đi Mỹ, ai cũng tưởng phi công bay vòng lên Bắc Cực cho tốn xăng, nhưng sự thật hoàn toàn ngược lại.",
+      "narration": "Nhìn màn hình trên máy bay đi Mỹ, ai cũng tưởng phi công bay vòng lên Bắc Cực cho tốn xăng. Nhưng sự thật hoàn toàn ngược lại.",
       "highlight_words": [
         "máy bay đi Mỹ",
         "Bắc Cực",
         "ngược lại"
       ],
-      "cow_mood": "skeptical",
+      "asset_path": "art/vg-s03/boeing_787_airliner.jpg",
+      "source_credit": "Wikimedia Commons · Boeing 787 long-haul airliner",
       "visualProps": {
-        "projection": "orthographic",
-        "fromCenter": [
-          145.0,
-          22.0
-        ],
         "center": [
           172.0,
           36.0
         ],
-        "fromScale": 320,
-        "scale": 390,
         "highlightIsoCodes": [
           "704",
           "840"
         ],
-        "showVietnamIslands": true,
-        "pins": [
-          {
-            "label": "TP.HCM (SGN)",
-            "lon": 106.65,
-            "lat": 10.82,
-            "tag": "KHỞI HÀNH"
-          },
-          {
-            "label": "San Francisco (SFO)",
-            "lon": -122.38,
-            "lat": 37.62,
-            "tag": "ĐÍCH ĐẾN"
-          }
-        ],
-        "routes": [
-          {
-            "from": [
-              106.65,
-              10.82
-            ],
-            "to": [
-              -122.38,
-              37.62
-            ],
-            "label": "Đường thẳng Mercator",
-            "color": "#94A3B8",
-            "dashed": true
-          },
-          {
-            "from": [
-              106.65,
-              10.82
-            ],
-            "via": [
-              158.0,
-              54.0
-            ],
-            "to": [
-              -122.38,
-              37.62
-            ],
-            "label": "Đường bay thực tế",
-            "color": "#F59E0B",
-            "movingIcon": "arrow"
-          }
-        ]
+        "caption": "Những chuyến bay xuyên Thái Bình Dương thường xuyên vạch cung cong lên sát vùng Bắc Cực."
       }
     },
     {
       "id": "b02",
       "startFrame": 220,
-      "durationFrames": 240,
-      "visual_module": "NewspaperZoom",
+      "durationFrames": 250,
+      "visual_module": "ParallaxArchive25D",
       "kicker": "PHÉP CHIẾU MERCATOR · 1569",
       "headline": "Bản Đồ Phẳng Kéo Giãn Vùng Cực Rộng Gấp Nhiều Lần Thực Tế",
       "statCallout": "MÉO HÌNH HỌC CẦU",
-      "narration": "Đường cong đó mới là đường ngắn nhất. Thủ phạm đánh lừa mắt bạn là bản đồ phẳng Mercator treo trong lớp học. Khi ép quả cầu Trái Đất thành hình chữ nhật, bản đồ này kéo giãn vùng gần hai cực rộng gấp nhiều lần thực tế.",
+      "narration": "Đường cong đó mới là lối ngắn nhất. Thủ phạm đánh lừa bạn là bản đồ phẳng Mercator, vốn kéo giãn vùng cực rộng gấp nhiều lần thực tế.",
       "highlight_words": [
         "ngắn nhất",
         "Mercator",
         "kéo giãn"
       ],
       "cow_mood": "detective",
-      "keypoints": [
-        "Gerardus Mercator tạo ra phép chiếu năm 1569 để đi biển",
-        "Đảo Greenland trông to ngang châu Phi dù thực tế nhỏ hơn 14 lần"
-      ],
+      "asset_path": "art/vg-s03/mercator_world_map.jpg",
+      "source_credit": "Wikimedia Commons · Gerardus Mercator portrait with globe",
       "visualProps": {
-        "masthead": "GIẢI MÃ PHÉP CHIẾU BẢN ĐỒ · MERCATOR 1569",
-        "date": "HÌNH HỌC CẦU TRÁI ĐẤT",
-        "docType": "NGUYÊN LÝ ĐỊA LÝ",
-        "headline": "Vì sao đường thẳng trên giấy lại là đường vòng ngoài đời thực?",
-        "excerptBefore": "Khi trải mặt cầu bán kính 6.371 km lên hình chữ nhật, ",
-        "highlightedText": "vùng càng gần cực càng bị phóng đại diện tích và bẻ cong đường đi ngắn nhất",
-        "excerptAfter": " — đường ngắn nhất giữa hai điểm trên Trái Đất luôn là cung tròn lớn (Great Circle)."
+        "center": [
+          4.0,
+          51.0
+        ],
+        "caption": "Gerardus Mercator sáng tạo phép chiếu năm 1569 khiến Greenland trông to ngang châu Phi."
       }
     },
     {
       "id": "b03",
-      "startFrame": 460,
+      "startFrame": 470,
       "durationFrames": 240,
       "visual_module": "GeoMapV5",
       "kicker": "GÓC NHÌN QUẢ ĐỊA CẦU 3D",
       "headline": "Trên Mặt Cầu, Tuyến Hà Nội – New York Đi Thẳng Qua Cực Bắc",
       "statCallout": "13.158 KM · GREAT CIRCLE",
-      "narration": "Thử xoay quả địa cầu lên nhìn từ đỉnh Bắc Cực. Sợi dây căng thẳng tắp từ Hà Nội sang New York hóa ra lại vắt thẳng qua vùng cực Bắc, không hề đi vòng chút nào.",
+      "narration": "Xoay quả địa cầu nhìn từ đỉnh Bắc Cực sẽ thấy sợi dây từ Hà Nội sang New York vắt thẳng qua cực Bắc.",
       "highlight_words": [
         "quả địa cầu",
         "Hà Nội",
         "New York",
         "cực Bắc"
       ],
-      "cow_mood": "amazed",
       "visualProps": {
         "projection": "orthographic",
         "fromCenter": [
@@ -160,6 +103,7 @@
           "704",
           "840"
         ],
+        "showVietnamIslands": true,
         "pins": [
           {
             "label": "Hà Nội (HAN)",
@@ -197,13 +141,13 @@
     },
     {
       "id": "b04",
-      "startFrame": 700,
-      "durationFrames": 225,
+      "startFrame": 710,
+      "durationFrames": 230,
       "visual_module": "BarChart",
       "kicker": "SO SÁNH CỰ LY · HÀ NỘI → NEW YORK",
       "headline": "Bay Qua Bắc Cực Tiết Kiệm Gần Bốn Nghìn Cây Số",
       "statCallout": "-3.987 KM · ~5 GIỜ BAY",
-      "narration": "Bay thẳng trên bản đồ phẳng sẽ dài hơn mười bảy nghìn cây số. Nhưng bay theo đường vòng cung lớn lên vùng Bắc Cực, quãng đường chỉ còn hơn mười ba nghìn cây số, tiết kiệm gần bốn nghìn cây số và hàng chục tấn nhiên liệu.",
+      "narration": "Bay thẳng trên bản đồ phẳng dài hơn mười bảy nghìn cây số. Nhưng bay vòng cung lớn qua Bắc Cực chỉ còn hơn mười ba nghìn cây số.",
       "highlight_words": [
         "mười bảy nghìn",
         "mười ba nghìn",
@@ -238,19 +182,18 @@
     },
     {
       "id": "b05",
-      "startFrame": 925,
-      "durationFrames": 210,
+      "startFrame": 940,
+      "durationFrames": 225,
       "visual_module": "GeoMapV5",
       "kicker": "LỢI THẾ KHÍ QUYỂN · JET STREAM",
       "headline": "Bám Luồng Gió Tia Đẩy Tốc Độ Thêm 250 Cây Số Một Giờ",
       "statCallout": "JET STREAM 250+ KM/H",
-      "narration": "Ngoài ra, bay ở vĩ độ cao phía Bắc còn giúp phi công bắt trúng luồng gió tia Jet Stream thổi mạnh từ Tây sang Đông, đẩy tốc độ máy bay vọt nhanh hơn mà vẫn tiết kiệm nhiên liệu.",
+      "narration": "Bay ở vĩ độ cao còn giúp phi công bắt luồng gió tia Jet Stream từ Tây sang Đông, đẩy tốc độ vọt nhanh và tiết kiệm xăng.",
       "highlight_words": [
         "gió tia",
         "Jet Stream",
         "tiết kiệm nhiên liệu"
       ],
-      "cow_mood": "strategist",
       "visualProps": {
         "projection": "orthographic",
         "fromCenter": [
@@ -267,6 +210,7 @@
           "392",
           "840"
         ],
+        "showVietnamIslands": true,
         "pins": [
           {
             "label": "Nhật Bản",
@@ -304,19 +248,42 @@
     },
     {
       "id": "b06",
-      "startFrame": 1135,
+      "startFrame": 1165,
       "durationFrames": 215,
-      "visual_module": "GeoMapV5",
+      "visual_module": "ParallaxArchive25D",
       "kicker": "QUY CHUẨN AN TOÀN · ETOPS",
-      "headline": "Luôn Bám Gần Các Sân Bay Dự Bị Thay Vì Bay Giữa Đại Dương",
-      "statCallout": "AN TOÀN KHẨN CẤP",
-      "narration": "Quan trọng không kém là tiêu chuẩn an toàn hàng không ETOPS. Bay ven Nhật Bản và Alaska giúp máy bay luôn nằm gần các sân bay dự bị khẩn cấp thay vì đơn độc giữa Thái Bình Dương mênh mông.",
+      "headline": "Đường Bay Qua Greenland Và Alaska Luôn Gần Sân Bay Dự Bị",
+      "statCallout": "TIÊU CHUẨN ETOPS",
+      "narration": "Đường bay qua Greenland và Alaska còn đáp ứng chuẩn an toàn ETOPS, giúp máy bay luôn gần các sân bay dự bị khẩn cấp.",
       "highlight_words": [
-        "ETOPS",
+        "Greenland",
         "Alaska",
-        "sân bay dự bị"
+        "ETOPS"
       ],
-      "cow_mood": "detective",
+      "asset_path": "art/vg-s03/greenland_arctic_aerial.jpg",
+      "source_credit": "Wikimedia Commons · Greenland ice sheet Arctic aerial",
+      "visualProps": {
+        "center": [
+          -42.0,
+          72.0
+        ],
+        "caption": "Hành lang cực Bắc giúp phi cơ hai động cơ luôn trong bán kính hạ cánh khẩn cấp an toàn."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1380,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "HÀNH LANG BẮC THÁI BÌNH DƯƠNG",
+      "headline": "Tránh Cô Độc Giữa Đại Dương Nhờ Chuỗi Sân Bay Ven Cực",
+      "statCallout": "TOKYO · ANCHORAGE",
+      "narration": "Nhờ bám sát Nhật Bản và Alaska, tổ bay tránh được cảnh đơn độc giữa Thái Bình Dương mênh mông khi gặp sự cố.",
+      "highlight_words": [
+        "Nhật Bản",
+        "Alaska",
+        "Thái Bình Dương"
+      ],
       "visualProps": {
         "projection": "orthographic",
         "fromCenter": [
@@ -334,6 +301,7 @@
           "840",
           "124"
         ],
+        "showVietnamIslands": true,
         "pins": [
           {
             "label": "Tokyo (NRT)",
@@ -370,45 +338,47 @@
       }
     },
     {
-      "id": "b07",
-      "startFrame": 1350,
-      "durationFrames": 190,
-      "visual_module": "ParallaxArchive25D",
+      "id": "b08",
+      "startFrame": 1590,
+      "durationFrames": 200,
+      "visual_module": "NewspaperZoom",
       "kicker": "BỘ BA CÔNG THỨC HÀNG KHÔNG",
       "headline": "Ngắn Nhất · Nhanh Nhất · An Toàn Nhất",
       "statCallout": "GREAT CIRCLE + JET STREAM",
-      "narration": "Một đường cong tưởng chừng vô lý trên màn hình ghế ngồi, hóa ra lại hội tụ cả ba yếu tố: ngắn nhất, nhanh nhất và an toàn nhất.",
+      "narration": "Một đường cong tưởng chừng vô lý hóa ra hội tụ cả ba yếu tố: ngắn nhất, nhanh nhất và an toàn nhất.",
       "highlight_words": [
         "ngắn nhất",
         "nhanh nhất",
         "an toàn nhất"
       ],
-      "cow_mood": "explaining",
+      "keypoints": [
+        "Gerardus Mercator (1569) tạo phép chiếu kéo giãn vùng cực trên bản đồ phẳng",
+        "Great Circle + Jet Stream + ETOPS định hình mọi đường bay xuyên lục địa"
+      ],
       "visualProps": {
-        "center": [
-          150.0,
-          52.0
-        ],
-        "highlightIsoCodes": [
-          "704",
-          "840"
-        ],
-        "caption": "Đường bay thực tế kết hợp hình học cầu Great Circle, luồng gió tia Jet Stream và chuẩn ETOPS."
+        "masthead": "NGUYÊN LÝ HÀNG KHÔNG QUỐC TẾ · ICAO & FAA",
+        "date": "HÌNH HỌC CẦU TRÁI ĐẤT",
+        "docType": "HỒ SƠ ĐỊA LÝ",
+        "headline": "Vì sao đường thẳng trên giấy lại là đường vòng ngoài đời thực?",
+        "excerptBefore": "Trên mặt cầu bán kính 6.371 km, ",
+        "highlightedText": "cung tròn lớn (Great Circle) kết hợp luồng gió tia và chuẩn ETOPS",
+        "excerptAfter": " giúp rút ngắn gần 4.000 km giữa Hà Nội và New York."
       }
     },
     {
-      "id": "b08",
-      "startFrame": 1540,
-      "durationFrames": 200,
+      "id": "b09",
+      "startFrame": 1790,
+      "durationFrames": 250,
       "visual_module": "GeoMapV5",
       "kicker": "BÒ HỌC ĐỊA LÝ · KẾT LUẬN",
       "headline": "Lần Tới Bay Đường Dài, Bạn Sẽ Nhìn Bản Đồ Khác Đi Chứ?",
       "statCallout": "VIỆT NAM → TOÀN CẦU",
-      "narration": "Lần tới ngồi trên chuyến bay đường dài, nhìn đường cong vươn lên Bắc Cực, bạn sẽ thấy mình hiểu bản đồ hơn hẳn rồi đấy. Bạn từng thắc mắc điều này khi đi máy bay chưa? Bình luận nhé.",
+      "narration": "Lần tới bay đường dài, nhìn đường cong vươn lên Bắc Cực, bạn sẽ hiểu bản đồ hơn hẳn. Bạn từng thắc mắc điều này chưa? Hãy thả tim, đăng ký kênh và bình luận nhé.",
       "highlight_words": [
-        "chuyến bay đường dài",
         "Bắc Cực",
-        "Bình luận"
+        "thả tim",
+        "đăng ký kênh",
+        "bình luận"
       ],
       "cow_mood": "amazed",
       "visualProps": {

@@ -1,0 +1,62 @@
+{
+  "b01": {
+    "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b01_relief.jpg",
+    "bounds": [
+      -22.5,
+      -40.9799,
+      112.5,
+      66.51326
+    ],
+    "zoom": 4
+  },
+  "b04": {
+    "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b04_relief.jpg",
+    "bounds": [
+      28.125,
+      -5.61599,
+      61.875,
+      27.05913
+    ],
+    "zoom": 6
+  },
+  "b06": {
+    "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b06_relief.jpg",
+    "bounds": [
+      11.25,
+      -11.1784,
+      67.5,
+      40.9799
+    ],
+    "zoom": 5
+  },
+  "b08": {
+    "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b08_relief.jpg",
+    "bounds": [
+      -22.5,
+      -40.9799,
+      90.0,
+      55.77657
+    ],
+    "zoom": 4
+  },
+  "b09": {
+    "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b09_relief.jpg",
+    "bounds": [
+      11.25,
+      -11.1784,
+      67.5,
+      40.9799
+    ],
+    "zoom": 5
+  },
+  "b10": {
+    "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b10_relief.jpg",
+    "bounds": [
+      0.0,
+      -40.9799,
+      135.0,
+      55.77657
+    ],
+    "zoom": 4
+  }
+}

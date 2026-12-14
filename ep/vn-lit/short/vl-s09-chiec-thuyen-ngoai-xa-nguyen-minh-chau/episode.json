@@ -1,0 +1,254 @@
+{
+  "id": "VL-S09",
+  "episodeId": "VL-S09",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Chiếc Thuyền Ngoài Xa (1983): Vì sao bức ảnh đẹp nhất lại giấu một sự thật bạo hành?",
+  "subtitle": "BÒ HỌC VĂN · CHI TIẾT 1 DÒNG (NGUYỄN MINH CHÂU, 1983)",
+  "fps": 30,
+  "totalFrames": 1530,
+  "audioFile": "audio/vl-s09-chiec-thuyen-ngoai-xa-nguyen-minh-chau.wav",
+  "english_terms": [
+    "Praktica"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
+      "headline": "Bức Tranh Mực Tàu Của Danh Họa Thời Cổ",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "pauseAfter": 0.8,
+      "narration": "Trước mặt tôi là một bức tranh mực tàu của một danh họa thời cổ! Trong ba giây, bạn có nhớ bức ảnh đẹp như mơ này nằm trong tác phẩm nào không?",
+      "highlight_words": [
+        "bức",
+        "tranh",
+        "mực",
+        "tàu",
+        "ba",
+        "giây"
+      ],
+      "asset_path": "art/vl-s09-chiec-thuyen-ngoai-xa-nguyen-minh-chau/ha_long_mist.jpg",
+      "source_credit": "Sương mù trên biển Việt Nam · Wikimedia Commons",
+      "visualProps": {
+        "sceneType": "literary_quote",
+        "quote": "Trước mặt tôi là một bức tranh mực tàu của một danh họa thời cổ.",
+        "quoteLines": [
+          "Trước mặt tôi là một",
+          "bức tranh mực tàu của một",
+          "danh họa thời cổ."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "VĂN HỌC",
+        "eraTag": "THỬ THÁCH VĂN HỌC · 3 GIÂY"
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 195,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LẬT MỞ HỒ SƠ · NĂM 1983",
+      "headline": "Chiếc Thuyền Ngoài Xa (Nguyễn Minh Châu, 1983)",
+      "statCallout": "NGUYỄN MINH CHÂU · 1983",
+      "sfx_cue": "boom_subtle",
+      "cow_mood": "explaining",
+      "narration": "Đó chính là Chiếc Thuyền Ngoài Xa của Nguyễn Minh Châu, viết năm một nghìn chín trăm tám mươi ba.",
+      "highlight_words": [
+        "Chiếc",
+        "Thuyền",
+        "Ngoài",
+        "Xa",
+        "Nguyễn",
+        "Minh",
+        "Châu"
+      ],
+      "asset_path": "art/vl-s09-chiec-thuyen-ngoai-xa-nguyen-minh-chau/cua_lo_sea.jpg",
+      "cutout_path": "art/vl-s09-chiec-thuyen-ngoai-xa-nguyen-minh-chau/praktica_camera_cutout.png",
+      "source_credit": "Máy ảnh phim Praktica & Biển Cửa Lò · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "1983",
+        "storyTakeaway": "Sáng tác tháng 8/1983 tại vùng biển miền Trung, in trong tập Bến quê (1985)"
+      },
+      "startFrame": 180
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CẢNH ĐẮT TRỜI CHO QUA ỐNG KÍNH",
+      "headline": "Khoảnh Khắc Hoàn Hảo Trong Sương Sớm Pha Nắng Hồng",
+      "statCallout": "MÁY ẢNH PRAKTICA",
+      "narration": "Nhiếp ảnh gia Phùng săn mãi mới chớp được khoảnh khắc hoàn hảo bằng chiếc máy ảnh Praktica. Chiếc thuyền lưới vó ẩn hiện trong sương sớm pha nắng hồng. Anh từng ngỡ cái đẹp toàn bích ấy chính là đạo đức, là chân lý trong ngần.",
+      "highlight_words": [
+        "Praktica",
+        "lưới",
+        "vó",
+        "sương",
+        "sớm",
+        "đạo",
+        "đức",
+        "chân",
+        "lý"
+      ],
+      "asset_path": "art/vl-s09-chiec-thuyen-ngoai-xa-nguyen-minh-chau/mui_ne_boats.jpg",
+      "source_credit": "Làng chài ven biển Việt Nam · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "TOÀN BÍCH",
+        "storyTakeaway": "Bấm liên thanh 1/4 cuộn phim vì tưởng cái đẹp thẩm mỹ đồng nhất với đạo đức"
+      },
+      "startFrame": 375
+    },
+    {
+      "id": "b04",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CÚ ĐẢO CHIỀU TÀN NHẪN",
+      "headline": "Thuyền Cập Bờ: Lớp Sương Lãng Mạn Tan Biến",
+      "statCallout": "CẠN BỜ · SỰ THẬT",
+      "narration": "Nhưng vài phút sau, khi thuyền cập bờ, lớp sương lãng mạn tan biến. Gã đàn ông rút thắt lưng đánh vợ tàn nhẫn, còn đứa con lao vào cứu mẹ.",
+      "highlight_words": [
+        "tiến",
+        "sát",
+        "bờ",
+        "thắt",
+        "lưng",
+        "cứu",
+        "mẹ"
+      ],
+      "asset_path": "art/vl-s09-chiec-thuyen-ngoai-xa-nguyen-minh-chau/thuyen_thung_vn.jpg",
+      "source_credit": "Thuyền đánh cá dân dã Việt Nam · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "SỰ THẬT",
+        "storyTakeaway": "Từ xa là bức tranh mực tàu — lại gần là bi kịch đói nghèo và bạo hành"
+      },
+      "startFrame": 585
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "PHIÊN TÒA ÁN HUYỆN · CÚ SỐC THỨ HAI",
+      "headline": "Vì Sao Người Đàn Bà Nhất Quyết Không Ly Hôn?",
+      "statCallout": "NGHỊCH LÝ MƯU SINH",
+      "cow_mood": "detective",
+      "narration": "Cú sốc lớn hơn nằm ở tòa án huyện. Người vợ nhất quyết không ly hôn, vì giữa biển động, gia đình đông con buộc phải có người đàn ông chèo chống.",
+      "highlight_words": [
+        "tòa",
+        "án",
+        "huyện",
+        "không",
+        "ly",
+        "hôn",
+        "chèo",
+        "chống"
+      ],
+      "keypoints": [
+        "Phùng và chánh án Đẩu từng nhìn đời quá đơn giản, lý thuyết",
+        "Trên thuyền đánh cá có hàng chục miệng ăn đối diện sóng dữ quanh năm"
+      ],
+      "visualProps": {
+        "masthead": "TẬP TRUYỆN BẾN QUÊ · NGUYỄN MINH CHÂU (1985)",
+        "date": "PHIÊN TÒA ÁN HUYỆN MIỀN BIỂN",
+        "docType": "TRÍCH ĐOẠN ĐỐI THOẠI",
+        "headline": "Câu nói làm cả chánh án Đẩu và Phùng sững sờ",
+        "excerptBefore": "Quý tòa bắt tội con cũng được, phạt tù con cũng được,",
+        "highlightedText": "đừng bắt con bỏ nó! Trên thuyền phải có một người đàn ông chèo chống khi phong ba...",
+        "excerptAfter": "Cái thiện và cái ác ngoài đời không tách rời giản đơn như một tấm ảnh nghệ thuật."
+      },
+      "startFrame": 780
+    },
+    {
+      "id": "b06",
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "KHOẢNG CÁCH QUAN SÁT",
+      "headline": "Khoảng Cách Càng Xa, Khung Hình Càng Lung Linh",
+      "statCallout": "XA vs GẦN",
+      "narration": "Nguyễn Minh Châu nhắc người trưởng thành một bài học tàn nhẫn. Khoảng cách càng xa thì khung hình càng lung linh. Nhưng sự thật chỉ hiện rõ khi bạn dám bước lại gần.",
+      "highlight_words": [
+        "khoảng",
+        "cách",
+        "lung",
+        "linh",
+        "bước",
+        "lại",
+        "gần"
+      ],
+      "keypoints": [
+        "Ống kính từ xa lọc bỏ bùn lầy, giữ lại đường nét hài hòa",
+        "Chỉ khi bước sát bến thuyền mới thấy trọn vết xước của đời sống"
+      ],
+      "visualProps": {
+        "title": "Độ Lệch Giữa Bề Mặt Thẩm Mỹ Và Sự Thật Đời Sống",
+        "subtitle": "BÀI HỌC GÓC NHÌN ĐA CHIỀU (1983)",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Nhìn từ xa (Bức ảnh mực tàu)",
+            "value": 98,
+            "displayValue": "100% lãng mạn"
+          },
+          {
+            "label": "Nhìn sát bờ (Tại bến thuyền & tòa án)",
+            "value": 92,
+            "displayValue": "Đầy vết xước",
+            "isDanger": true
+          }
+        ]
+      },
+      "startFrame": 990
+    },
+    {
+      "id": "b07",
+      "durationFrames": 165,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "KẾT THÚC ÁM ẢNH",
+      "headline": "Trong Tấm Ảnh Đen Trắng Vẫn Thấy Người Đàn Bà Bước Ra",
+      "statCallout": "ĐỌC LẠI THỜI MẠNG XÃ HỘI",
+      "narration": "Mỗi lần ngắm tấm ảnh nghệ thuật đen trắng, Phùng vẫn thấy người đàn bà hàng chài bước ra từ sương mù.",
+      "highlight_words": [
+        "tấm",
+        "ảnh",
+        "đen",
+        "trắng",
+        "người",
+        "đàn",
+        "bà"
+      ],
+      "asset_path": "art/vl-s09-chiec-thuyen-ngoai-xa-nguyen-minh-chau/pha_tam_giang.jpg",
+      "source_credit": "Đầm phá miền Trung · Wikimedia Commons",
+      "visualProps": {
+        "depthText": "ĐA CHIỀU",
+        "storyTakeaway": "Tác phẩm mở đường cho văn học đổi mới — không tô hồng hiện thực"
+      },
+      "startFrame": 1170
+    },
+    {
+      "id": "b08",
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ HỌC VĂN · THẢO LUẬN",
+      "headline": "Có Bao Nhiêu 'Chiếc Thuyền Ngoài Xa' Trên Mạng Hôm Nay?",
+      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
+      "cow_mood": "solemn",
+      "narration": "Ngoài đời hay trên mạng hôm nay, có bao nhiêu bức ảnh đẹp che giấu một sự thật đầy vết xước? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "asset_path": "art/vl-s09-chiec-thuyen-ngoai-xa-nguyen-minh-chau/praktica_camera.jpg",
+      "source_credit": "Bò Học Văn · Chi tiết 1 dòng thay đổi cả tác phẩm",
+      "visualProps": {
+        "storyTakeaway": "Đừng phán xét một cuộc đời chỉ qua một khung hình đẹp từ xa"
+      },
+      "startFrame": 1335
+    }
+  ]
+}

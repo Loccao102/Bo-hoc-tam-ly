@@ -1,0 +1,589 @@
+{
+  "id": "GG-S21",
+  "episodeId": "GG-S21",
+  "channel": "global-geo",
+  "format": "short",
+  "title": "Bab el-Mandeb: The 16-Mile Strait That Rerouted World Trade",
+  "subtitle": "How the Gate of Grief Unplugged the Red Sea",
+  "fps": 30,
+  "totalFrames": 1860,
+  "audioFile": "audio/gg-s21-bab-el-mandeb-16-mile-red-sea-strait.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 195,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "RED SEA CHOKEPOINT · 12°35′N 43°20′E",
+      "headline": "Suez's Real Lock Lies 1,400 Miles South.",
+      "statCallout": "BAB EL-MANDEB · GATE OF GRIEF",
+      "narration": "Everyone knows the Suez Canal — yet its real lock sits fourteen hundred miles south at a narrow strait called the Gate of Grief.",
+      "highlight_words": [
+        "Suez",
+        "fourteen",
+        "hundred",
+        "Gate",
+        "Grief"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "BAB EL-MANDEB STRAIT",
+        "subtitle": "RED SEA ↔ GULF OF ADEN",
+        "fromCenter": [
+          37.0,
+          22.0
+        ],
+        "center": [
+          43.3,
+          12.6
+        ],
+        "fromScale": 1100,
+        "scale": 3400,
+        "highlightIsoCodes": [
+          "262",
+          "232",
+          "818"
+        ],
+        "dangerIsoCodes": [
+          "887"
+        ],
+        "pins": [
+          {
+            "label": "Suez Canal (North)",
+            "lon": 32.5,
+            "lat": 29.9,
+            "tag": "1,400 MI NORTH"
+          },
+          {
+            "label": "Bab el-Mandeb",
+            "lon": 43.33,
+            "lat": 12.58,
+            "tag": "THE REAL LOCK",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              43.33,
+              12.58
+            ],
+            "via": [
+              38.0,
+              21.0
+            ],
+            "to": [
+              32.5,
+              29.9
+            ],
+            "label": "Red Sea Corridor",
+            "color": "#DC2626",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b01_relief.jpg",
+          "bounds": [
+            -22.5,
+            -40.9799,
+            112.5,
+            66.51326
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 195,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "ARABIA MEETS AFRICA",
+      "headline": "Wedged Between Yemen & Djibouti",
+      "statCallout": "20 MILES BETWEEN TWO CONTINENTS",
+      "narration": "Known as Bab el-Mandeb, this chokepoint squeezes between war-torn Yemen on the Arabian shore and tiny Djibouti in Africa.",
+      "highlight_words": [
+        "Bab",
+        "el-Mandeb",
+        "Yemen",
+        "Djibouti"
+      ],
+      "asset_path": "art/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/bab_el_mandeb.jpg",
+      "source_credit": "Wikimedia Commons / NASA (Bab al-Mandab Strait)",
+      "visualProps": {
+        "center": [
+          43.33,
+          12.58
+        ],
+        "caption": "Orbital view of Bab el-Mandeb where the Red Sea narrows between Yemen and the Horn of Africa."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 375,
+      "durationFrames": 180,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "VOLCANIC SPLITTER",
+      "headline": "Perim Island Splits the Strait",
+      "statCallout": "16–18 MILES TOTAL · 2-MILE EAST LANE",
+      "narration": "At its tightest point, the strait is only sixteen to eighteen miles wide, split down the middle by volcanic Perim Island.",
+      "highlight_words": [
+        "sixteen",
+        "eighteen",
+        "Perim",
+        "Island"
+      ],
+      "asset_path": "art/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/perim_island.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Perim)",
+      "visualProps": {
+        "center": [
+          43.42,
+          12.65
+        ],
+        "caption": "Perim Island sits inside the Bab el-Mandeb throat, forcing shipping into tight coastal channels."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 555,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "2-MILE EAST CHANNEL",
+      "headline": "Within Sight of Coastal Cliffs",
+      "statCallout": "CARGO SHIPS 2 MILES FROM SHORE",
+      "narration": "Inbound cargo ships must thread a deep-water channel barely two miles across, well within sight of Yemen's coastal cliffs.",
+      "highlight_words": [
+        "two",
+        "miles",
+        "Yemen",
+        "cliffs"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          43.3,
+          12.65
+        ],
+        "center": [
+          43.4,
+          12.63
+        ],
+        "fromScale": 4200,
+        "scale": 8800,
+        "highlightIsoCodes": [
+          "262"
+        ],
+        "dangerIsoCodes": [
+          "887"
+        ],
+        "zones": [
+          {
+            "points": [
+              [
+                43.1,
+                12.8
+              ],
+              [
+                43.6,
+                12.8
+              ],
+              [
+                43.6,
+                12.4
+              ],
+              [
+                43.1,
+                12.4
+              ]
+            ],
+            "fill": "rgba(220, 38, 38, 0.30)",
+            "stroke": "#DC2626",
+            "label": "2-MILE CHANNEL"
+          }
+        ],
+        "pins": [
+          {
+            "label": "Perim Island",
+            "lon": 43.42,
+            "lat": 12.65,
+            "tag": "SPLITTER",
+            "isDanger": true
+          },
+          {
+            "label": "Yemen Coast",
+            "lon": 43.52,
+            "lat": 12.7,
+            "tag": "2 MI AWAY",
+            "isDanger": true
+          },
+          {
+            "label": "Djibouti",
+            "lon": 43.15,
+            "lat": 12.45,
+            "tag": "AFRICA SHORE"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b04_relief.jpg",
+          "bounds": [
+            28.125,
+            -5.61599,
+            61.875,
+            27.05913
+          ],
+          "zoom": 6
+        }
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 735,
+      "durationFrames": 195,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "ENERGY & CARGO ARTERY",
+      "headline": "12% of World Trade Forced North",
+      "statCallout": "~9 MILLION BARRELS/DAY PRE-CRISIS",
+      "narration": "Before late 2023, roughly twelve percent of global trade and nine million barrels of oil a day flowed through this Red Sea door toward Suez.",
+      "highlight_words": [
+        "twelve",
+        "percent",
+        "nine",
+        "million",
+        "Suez"
+      ],
+      "asset_path": "art/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/red_sea_aden.jpg",
+      "source_credit": "Wikimedia Commons / Wikipedia (Gulf of Aden)",
+      "visualProps": {
+        "center": [
+          45.0,
+          12.5
+        ],
+        "caption": "Every Asia-to-Europe ship exiting Suez must pass through the Gulf of Aden and Bab el-Mandeb."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 930,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "2023–2024 RED SEA CRISIS",
+      "headline": "Shore Missiles Close the Gate",
+      "statCallout": "DRONES + ANTI-SHIP BALLISTIC MISSILES",
+      "narration": "Then Houthi forces in Yemen began launching cheap drones and anti-ship missiles straight from shore.",
+      "highlight_words": [
+        "Houthi",
+        "Yemen",
+        "drones",
+        "missiles"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          43.4,
+          12.6
+        ],
+        "center": [
+          43.5,
+          13.5
+        ],
+        "fromScale": 3500,
+        "scale": 2400,
+        "highlightIsoCodes": [
+          "262",
+          "232"
+        ],
+        "dangerIsoCodes": [
+          "887"
+        ],
+        "pins": [
+          {
+            "label": "Houthi Launch Zone",
+            "lon": 43.9,
+            "lat": 14.5,
+            "tag": "SHORE BATTERIES",
+            "isDanger": true
+          },
+          {
+            "label": "Shipping Lane",
+            "lon": 43.2,
+            "lat": 12.8,
+            "tag": "TARGETED",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              44.1,
+              14.4
+            ],
+            "to": [
+              43.2,
+              13.0
+            ],
+            "label": "Missile Arc",
+            "color": "#DC2626",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b06_relief.jpg",
+          "bounds": [
+            11.25,
+            -11.1784,
+            67.5,
+            40.9799
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1110,
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "MARITIME COLLAPSE",
+      "headline": "Red Sea Container Volume Crashed 60%+",
+      "statCallout": "GLOBAL CARRIERS ABANDONED SUEZ",
+      "narration": "Within months, Red Sea container traffic plunged over sixty percent as shipping giants fled around the southern tip of Africa.",
+      "highlight_words": [
+        "container",
+        "traffic",
+        "sixty",
+        "percent",
+        "Africa"
+      ],
+      "visualProps": {
+        "title": "BAB EL-MANDEB CONTAINER TRAFFIC INDEX",
+        "subtitle": "2023 PRE-CRISIS BASELINE VS 2024 REROUTING",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "2023 Baseline Volume",
+            "value": 100,
+            "displayValue": "100% normal flow",
+            "highlight": true
+          },
+          {
+            "label": "2024 Crisis Flow",
+            "value": 36,
+            "displayValue": "~36% (-64% drop)",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1290,
+      "durationFrames": 180,
+      "visual_module": "GeoMapV5",
+      "kicker": "THE 6,000-MILE DETOUR",
+      "headline": "Forced Around Cape of Good Hope",
+      "statCallout": "+10 TO 14 DAYS PER VOYAGE",
+      "narration": "Rerouting via the Cape of Good Hope added up to two weeks per voyage and spiked global freight rates.",
+      "highlight_words": [
+        "Cape",
+        "Good",
+        "Hope",
+        "two",
+        "weeks"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          43.0,
+          12.0
+        ],
+        "center": [
+          22.0,
+          -6.0
+        ],
+        "fromScale": 780,
+        "scale": 260,
+        "highlightIsoCodes": [
+          "710",
+          "818"
+        ],
+        "dangerIsoCodes": [
+          "887"
+        ],
+        "pins": [
+          {
+            "label": "Bab el-Mandeb Blocked",
+            "lon": 43.3,
+            "lat": 12.6,
+            "tag": "AVOIDED",
+            "isDanger": true
+          },
+          {
+            "label": "Cape of Good Hope",
+            "lon": 18.47,
+            "lat": -34.35,
+            "tag": "REROUTED +14D"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              72.8,
+              19.0
+            ],
+            "via": [
+              18.47,
+              -34.35
+            ],
+            "to": [
+              4.5,
+              51.9
+            ],
+            "label": "Cape Detour",
+            "color": "#D97706",
+            "movingIcon": "ship"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b08_relief.jpg",
+          "bounds": [
+            -22.5,
+            -40.9799,
+            90.0,
+            55.77657
+          ],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1470,
+      "durationFrames": 180,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "ASYMMETRIC GEOGRAPHY",
+      "headline": "High Ground Beats Billion-Dollar Fleets",
+      "statCallout": "16 MILES THAT GOVERN WORLD TRADE",
+      "narration": "You don't need a blue-water navy to break global shipping — just high ground beside a narrow sea.",
+      "highlight_words": [
+        "blue-water",
+        "navy",
+        "high",
+        "ground"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "regionTitle": "GATE OF GRIEF",
+        "subtitle": "RED SEA STRATEGIC THROAT",
+        "fromCenter": [
+          43.3,
+          12.6
+        ],
+        "center": [
+          43.8,
+          13.0
+        ],
+        "fromScale": 2400,
+        "scale": 4200,
+        "highlightIsoCodes": [
+          "262"
+        ],
+        "dangerIsoCodes": [
+          "887"
+        ],
+        "pins": [
+          {
+            "label": "Bab el-Mandeb",
+            "lon": 43.33,
+            "lat": 12.58,
+            "tag": "16 MILES",
+            "isDanger": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b09_relief.jpg",
+          "bounds": [
+            11.25,
+            -11.1784,
+            67.5,
+            40.9799
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 1650,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "ATLAS & ASH · GEOPOLITICS",
+      "headline": "Borders That Break the Map.",
+      "statCallout": "NEXT: WHY AUSTRALIA'S CENTER IS EMPTY",
+      "narration": "Drop a like, subscribe to Atlas and Ash, and comment which maritime gate we should cover next.",
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "Atlas",
+        "Ash",
+        "comment"
+      ],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          43.33,
+          12.58
+        ],
+        "center": [
+          95.0,
+          -8.0
+        ],
+        "fromScale": 820,
+        "scale": 340,
+        "pins": [
+          {
+            "label": "Bab el-Mandeb",
+            "lon": 43.33,
+            "lat": 12.58,
+            "tag": "GATE OF GRIEF",
+            "isDanger": true
+          },
+          {
+            "label": "Australian Outback",
+            "lon": 134.0,
+            "lat": -25.0,
+            "tag": "NEXT EPISODE"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              43.33,
+              12.58
+            ],
+            "via": [
+              92.0,
+              -10.0
+            ],
+            "to": [
+              134.0,
+              -25.0
+            ],
+            "label": "Next: GG-S22",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gg-s21-bab-el-mandeb-16-mile-red-sea-strait/b10_relief.jpg",
+          "bounds": [
+            0.0,
+            -40.9799,
+            135.0,
+            55.77657
+          ],
+          "zoom": 4
+        }
+      }
+    }
+  ]
+}

@@ -29,23 +29,27 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 174 từ)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — Quote-Quiz 3–5s + CTA · ~194 từ)
 
-Thúy Kiều bán mình chuộc cha giá ba trăm lạng bạc, nhưng quy theo sức mua thực tế hôm nay, con số đó gần một tỷ đồng.
+Tính bài lót đó luồn đây, có ba trăm lạng việc này mới xuôi. Trong ba giây, bạn có nhớ câu thơ bán mình chuộc cha này nằm trong kiệt tác nào không? [pause 0.8s]
 
-Trong Truyện Kiều của Nguyễn Du, bọn sai nha vu oan Vương ông rồi ra giá: có ba trăm lạng việc này mới xuôi.
+Đó chính là Truyện Kiều của đại thi hào Nguyễn Du. Nhưng ba trăm lạng bạc năm xưa đổi ra tiền hôm nay là bao nhiêu?
 
-Theo đo lường xưa, một lạng nặng ba mươi bảy phẩy năm gam, tức ba trăm lạng bằng hơn mười một cân bạc, nhân giá bạc hôm nay chỉ chừng bốn mươi lăm triệu.
+Khi bọn sai nha vu oan cho Vương ông, chúng đòi đúng ba trăm lạng bạc để chạy án.
 
-Nhưng kinh tế lịch sử phải quy đổi qua gạo.
+Theo đo lường xưa, một lạng nặng ba mươi bảy phẩy năm gam. Tức ba trăm lạng bằng hơn mười một cân bạc nguyên chất.
 
-Thời Gia Tĩnh nhà Minh, một lạng bạc mua gần một trăm tám mươi cân gạo.
+Nếu nhân theo giá bạc thô hôm nay, số tiền này chỉ chừng bốn mươi lăm đến năm mươi triệu đồng.
+
+Nhưng kinh tế học lịch sử phải quy đổi qua sức mua gạo.
+
+Thời Gia Tĩnh nhà Minh, một lạng bạc mua được gần một trăm tám mươi cân gạo.
 
 Tức ba trăm lạng mua nổi năm mươi tư tấn gạo, tương đương tám trăm triệu đến một tỷ đồng hôm nay.
 
-Thảo nào gia đình trung lưu nhà họ Vương sụp đổ sau một đêm, Mã Giám Sinh còn ép lên ngoài bốn trăm lạng.
+Thảo nào gia đình trung lưu nhà họ Vương sụp đổ sau một đêm, Mã Giám Sinh còn ép giá lên ngoài bốn trăm lạng.
 
-Đọc Kiều bằng con số mới thấy sức nặng đồng tiền. Bạn thấy sao? Bình luận nhé.
+Bạn có bất ngờ với con số gần một tỷ này không? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé!
 
 ---
 

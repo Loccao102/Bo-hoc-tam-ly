@@ -1,0 +1,390 @@
+{
+  "id": "VS-S31",
+  "episodeId": "VS-S31",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Đêm Istanbul 2005: AC Milan Dẫn 3-0 & Cú Đổi Sơ Đồ 3-5-2 Điên Rồ Của Rafa Benítez",
+  "subtitle": "PHÂN TÍCH CHIẾN THUẬT & HOÀI NIỆM · SA BÀN 90'",
+  "fps": 30,
+  "totalFrames": 3000,
+  "audioFile": "audio/vs-s31-dem-istanbul-2005-benitez-3-5-2.wav",
+  "english_terms": [
+    "Champions League",
+    "Istanbul",
+    "AC Milan",
+    "Liverpool",
+    "Rafa Benitez",
+    "Carlo Ancelotti",
+    "Steven Gerrard",
+    "Kaka",
+    "Pirlo",
+    "Maldini",
+    "Crespo",
+    "Didi Hamann",
+    "Xabi Alonso",
+    "Smicer",
+    "Riise",
+    "Shevchenko",
+    "Jerzy Dudek",
+    "Serginho",
+    "Traore",
+    "Carragher",
+    "Hyypia",
+    "You'll Never Walk Alone"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "HOÀI NIỆM CHAMPIONS LEAGUE · 25/05/2005",
+      "headline": "Phút 45 Đêm Istanbul: Thua 0–3 Và Giọt Nước Mắt Của The Kop",
+      "statCallout": "MILAN 3–0 LIVERPOOL (HT)",
+      "narration": "Phút bốn mươi lăm đêm chung kết Istanbul năm hai nghìn lẻ năm, Liverpool bị AC Milan dẫn trước ba không. Nhiều cổ động viên bật khóc đòi bỏ về, không ngờ sáu phút điên rồ nhất lịch sử bóng đá sắp nổ ra.",
+      "highlight_words": [
+        "Istanbul",
+        "Liverpool",
+        "AC Milan",
+        "sáu phút điên rồ"
+      ],
+      "asset_path": "art/vs-s31-dem-istanbul-2005-benitez-3-5-2/ataturk_stadium.jpg",
+      "cutout_path": "art/vs-s31-dem-istanbul-2005-benitez-3-5-2/steven_gerrard_cutout.png",
+      "source_credit": "Wikimedia Commons · Atatürk Olympic Stadium & Steven Gerrard",
+      "visualProps": {
+        "depthText": "0 - 3",
+        "caption": "Sân Atatürk đêm 25/05/2005: Tỉ số 0–3 sau 45 phút tưởng như đã đặt dấu chấm hết."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 255,
+      "visual_module": "DramaQuote",
+      "kicker": "DÀN SAO GALACTICOS ÁO ĐỎ ĐEN · CARLO ANCELOTTI",
+      "headline": "Maldini, Pirlo, Kaká, Crespo Nghiền Nát Hiệp Một",
+      "statCallout": "BÀN THẮNG GIÂY 51",
+      "narration": "Khi đó AC Milan mạnh như một cỗ máy hoàn hảo. Maldini mở tỉ số ngay giây thứ năm mươi mốt, Pirlo điều tiết nhịp độ, còn Kaká nhảy múa dọn cỗ để Crespo lập cú đúp.",
+      "highlight_words": [
+        "AC Milan",
+        "Maldini",
+        "Pirlo",
+        "Kaka",
+        "Crespo"
+      ],
+      "asset_path": "art/vs-s31-dem-istanbul-2005-benitez-3-5-2/kaka_milan.jpg",
+      "source_credit": "Wikimedia Commons · Kaká",
+      "visualProps": {
+        "speaker": "HIỆP MỘT HOÀN HẢO CỦA AC MILAN",
+        "context": "MALDINI (1') · CRESPO (39', 44')",
+        "quoteBefore": "\"Milan dẫn trước 3–0 với thế trận một chiều, đến mức hàng phòng ngự trứ danh ",
+        "quoteHighlight": "Maldini – Nesta – Stam – Cafu tưởng như đã chạm cả hai tay vào chiếc cúp tai voi",
+        "quoteAfter": ".\"",
+        "consequence": "Khoảng cách đẳng cấp giữa hai đội hình khi tiếng còi nghỉ giữa hiệp vang lên là quá lớn."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 495,
+      "durationFrames": 300,
+      "visual_module": "TacticalPitch",
+      "kicker": "SA BÀN 2.5D · TỬ HUYỆT HIỆP MỘT (4-4-1-1)",
+      "headline": "Khoảng Trống Mệnh Tử Trước Hai Trung Vệ Để Xổng Kaká",
+      "statCallout": "MẤT TUYẾN GIỮA",
+      "narration": "Nhìn trên sa bàn sẽ thấy tử huyệt chí mạng của Liverpool trong hiệp một. Hai tiền vệ trung tâm dâng quá cao, để lộ nguyên khoảng trống mênh mông cho Kaká nhận bóng chọc khe xé toang hàng thủ.",
+      "highlight_words": [
+        "sa bàn",
+        "Kaka",
+        "khoảng trống",
+        "chọc khe"
+      ],
+      "visualProps": {
+        "matchTitle": "HIỆP 1: MILAN KHAI THÁC KHE HALF-SPACE TRƯỚC CẶP CB",
+        "formation": "LIVERPOOL 4-4-1-1 BỊ XÉ TOANG",
+        "homeXg": 0.35,
+        "awayXg": 2.48,
+        "possessionHome": 42,
+        "statNote": "KAKÁ TỰ DO XOAY NGƯỜI GIỮA 2 TUYẾN",
+        "telestratorNumbers": [22, 11],
+        "ballPath": [
+          { "t": 0.0, "x": 46, "y": 50, "loft": 0.1 },
+          { "t": 0.45, "x": 64, "y": 48, "loft": 0.1 },
+          { "t": 1.0, "x": 85, "y": 36, "loft": 0.2 }
+        ],
+        "players": [
+          { "number": 21, "label": "PIRLO", "team": "away", "x": 46, "y": 50 },
+          { "number": 22, "label": "KAKA", "team": "away", "keyframes": [{"t":0,"x":60,"y":54},{"t":0.5,"x":64,"y":48},{"t":1,"x":68,"y":45}] },
+          { "number": 11, "label": "CRESPO", "team": "away", "keyframes": [{"t":0,"x":74,"y":38},{"t":0.5,"x":80,"y":37},{"t":1,"x":86,"y":36}] },
+          { "number": 7, "label": "SHEVA", "team": "away", "x": 78, "y": 64, "endX": 85, "endY": 62 },
+          { "number": 8, "label": "GERRARD", "team": "home", "x": 54, "y": 62 },
+          { "number": 14, "label": "ALONSO", "team": "home", "x": 52, "y": 38 },
+          { "number": 23, "label": "CARRAGHER", "team": "home", "x": 80, "y": 40 },
+          { "number": 4, "label": "HYYPIA", "team": "home", "x": 80, "y": 60 }
+        ],
+        "arrows": [
+          { "from": [46, 50], "to": [64, 48], "dashed": false, "label": "XUYÊN TUYẾN" },
+          { "from": [64, 48], "to": [86, 36], "dashed": false, "label": "CHỌC KHE KAKÁ" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 795,
+      "durationFrames": 270,
+      "visual_module": "NewspaperZoom",
+      "kicker": "PHÒNG THAY ĐỒ ISTANBUL · BẢN LĨNH KHÔNG ĐẦU HÀNG",
+      "headline": "Tiếng Hát Trên Khán Đài Và Canh Bạc Của Benítez",
+      "statCallout": "YOU'LL NEVER WALK ALONE",
+      "narration": "Trong phòng thay đồ chết lặng giữa giờ nghỉ, âm thanh bốn vạn cổ động viên Anh đồng thanh hát bài ca truyền thống vọng xuyên qua tường đá. Đúng lúc ấy, Rafa Benítez quyết định lật ngửa ván bài.",
+      "highlight_words": [
+        "Rafa Benitez",
+        "phòng thay đồ",
+        "lật ngửa ván bài"
+      ],
+      "keypoints": [
+        "40.000 CĐV Liverpool đồng thanh hát You'll Never Walk Alone ngay lúc bị dẫn 0–3",
+        "Rafa Benítez gạt bỏ sự an toàn, vẽ lại toàn bộ sơ đồ chiến thuật trong 15 phút"
+      ],
+      "visualProps": {
+        "masthead": "ISTANBUL ARCHIVE · 25 MAY 2005 · HALF-TIME BRIEF",
+        "date": "ATATÜRK DRESSING ROOM",
+        "docType": "CHIẾN THUẬT GIỮA HIỆP",
+        "headline": "Canh bạc lớn nhất sự nghiệp cầm quân của Rafa Benítez",
+        "excerptBefore": "Trước nguy cơ vỡ trận hoàn toàn, huấn luyện viên người Tây Ban Nha rút hậu vệ phải Steve Finnan để tung ",
+        "highlightedText": "tiền vệ đánh chặn Didi Hamann vào sân, chuyển hệ thống sang 3-5-2",
+        "excerptAfter": " nhằm khóa chặt Kaká và đẩy Steven Gerrard lên sát vòng cấm Milan."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1065,
+      "durationFrames": 300,
+      "visual_module": "TacticalPitch",
+      "kicker": "SA BÀN 2.5D · NƯỚC CỜ 3-5-2 & DIDI HAMANN",
+      "headline": "Ba Trung Vệ Khóa Chết Kaká Để Giải Phóng Gerrard",
+      "statCallout": "ĐỔI HỆ THỐNG 3-5-2",
+      "narration": "Benítez tung Didi Hamann vào đá sơ đồ ba trung vệ. Hamann như cái bóng kèm chết Kaká ở trục giữa, nhờ vậy Steven Gerrard được giải phóng hoàn toàn để lao thẳng về phía trước.",
+      "highlight_words": [
+        "Didi Hamann",
+        "ba trung vệ",
+        "Steven Gerrard"
+      ],
+      "visualProps": {
+        "matchTitle": "HIỆP 2: HAMANN ĐÓNG KHÓA KAKÁ · GERRARD ĐƯỢC GIẢI PHÓNG",
+        "formation": "LIVERPOOL 3-5-2",
+        "homeXg": 1.95,
+        "awayXg": 0.42,
+        "possessionHome": 54,
+        "statNote": "16 HAMANN KHÓA 22 KAKÁ · 8 GERRARD DÂNG CAO",
+        "boxLinkNumbers": [8, 14, 16],
+        "telestratorNumbers": [16, 8],
+        "ballPath": [
+          { "t": 0.0, "x": 54, "y": 50, "loft": 0.1 },
+          { "t": 0.5, "x": 66, "y": 42, "loft": 0.1 },
+          { "t": 1.0, "x": 78, "y": 24, "loft": 0.15 }
+        ],
+        "players": [
+          { "number": 23, "label": "CARRA", "team": "home", "x": 32, "y": 28 },
+          { "number": 4, "label": "HYYPIA", "team": "home", "x": 30, "y": 50 },
+          { "number": 21, "label": "TRAORE", "team": "home", "x": 32, "y": 72 },
+          { "number": 16, "label": "HAMANN", "team": "home", "keyframes": [{"t":0,"x":50,"y":52},{"t":0.5,"x":53,"y":50},{"t":1,"x":55,"y":49}] },
+          { "number": 14, "label": "ALONSO", "team": "home", "x": 54, "y": 35 },
+          { "number": 8, "label": "GERRARD", "team": "home", "keyframes": [{"t":0,"x":60,"y":60},{"t":0.5,"x":72,"y":48},{"t":1,"x":82,"y":42}] },
+          { "number": 6, "label": "RIISE", "team": "home", "x": 68, "y": 18, "endX": 82, "endY": 16 },
+          { "number": 22, "label": "KAKA", "team": "away", "x": 58, "y": 49 }
+        ],
+        "arrows": [
+          { "from": [50, 52], "to": [57, 49], "dashed": true, "label": "KÈM CHẾT KAKÁ" },
+          { "from": [60, 60], "to": [82, 42], "dashed": false, "label": "GERRARD TỰ DO" }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1365,
+      "durationFrames": 315,
+      "visual_module": "TacticalPitch",
+      "kicker": "SA BÀN 2.5D · SÁU PHÚT LÀM RUNG CHUYỂN CHÂU ÂU (54'–60')",
+      "headline": "Gerrard, Smicer, Alonso: Ba Nhát Kiếm Chỉ Trong Sáu Phút",
+      "statCallout": "54' · 56' · 60' → 3–3",
+      "narration": "Từ phút năm mươi bốn đến phút sáu mươi, phép màu bùng nổ. Riise tạt cánh cho Gerrard đánh đầu rút ngắn tỉ số, Smicer sút xa cháy lưới, rồi chính Gerrard kiếm phạt đền để Alonso san bằng ba đều.",
+      "highlight_words": [
+        "Gerrard",
+        "Smicer",
+        "Alonso",
+        "Riise"
+      ],
+      "visualProps": {
+        "matchTitle": "CHUỖI TẤN CÔNG PHÚT 54'–60': ĐÁNH SẬP HÀNG THỦ MILAN",
+        "formation": "6 PHÚT KHÔNG TƯỞNG",
+        "homeXg": 2.38,
+        "awayXg": 0.31,
+        "possessionHome": 58,
+        "statNote": "54' GERRARD 1–3 · 56' SMICER 2–3 · 60' ALONSO 3–3",
+        "telestratorNumbers": [6, 8],
+        "ballPath": [
+          { "t": 0.0, "x": 78, "y": 14, "loft": 0.15 },
+          { "t": 0.55, "x": 91, "y": 44, "loft": 0.4 },
+          { "t": 1.0, "x": 98, "y": 50, "loft": 0.1 }
+        ],
+        "players": [
+          { "number": 6, "label": "RIISE", "team": "home", "x": 78, "y": 14 },
+          { "number": 8, "label": "GERRARD", "team": "home", "keyframes": [{"t":0,"x":72,"y":56},{"t":0.5,"x":88,"y":46},{"t":1,"x":91,"y":44}] },
+          { "number": 11, "label": "SMICER", "team": "home", "x": 73, "y": 68, "endX": 77, "endY": 62 },
+          { "number": 14, "label": "ALONSO", "team": "home", "x": 74, "y": 46, "endX": 84, "endY": 49 },
+          { "number": 3, "label": "MALDINI", "team": "away", "x": 90, "y": 38 },
+          { "number": 13, "label": "NESTA", "team": "away", "x": 91, "y": 56 },
+          { "number": 1, "label": "DIDA", "team": "away", "x": 97, "y": 50 }
+        ],
+        "arrows": [
+          { "from": [78, 14], "to": [91, 44], "dashed": false, "label": "54' RIISE TẠT BÓNG" },
+          { "from": [72, 56], "to": [91, 44], "dashed": true, "label": "ĐÁNH ĐẦU 1–3" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1680,
+      "durationFrames": 270,
+      "visual_module": "PlayerStatCard",
+      "kicker": "NGƯỜI ĐỘI TRƯỞNG VĨ ĐẠI · STEVEN GERRARD",
+      "headline": "Một Cầu Thủ Gánh Đủ Ba Vị Trí Trong Một Đêm Chung Kết",
+      "statCallout": "ĐỘI TRƯỞNG #8",
+      "narration": "Đêm ấy Steven Gerrard một mình đá ba vai trò. Hiệp một là tiền vệ trung tâm, hiệp hai bùng nổ như hộ công, và hiệp phụ lùi về làm hậu vệ phải khóa chặt cánh của Serginho.",
+      "highlight_words": [
+        "Steven Gerrard",
+        "hộ công",
+        "hậu vệ phải"
+      ],
+      "asset_path": "art/vs-s31-dem-istanbul-2005-benitez-3-5-2/ataturk_stadium.jpg",
+      "cutout_path": "art/vs-s31-dem-istanbul-2005-benitez-3-5-2/steven_gerrard_cutout.png",
+      "source_credit": "Wikimedia Commons · Steven Gerrard",
+      "visualProps": {
+        "playerName": "STEVEN GERRARD",
+        "jerseyNumber": "8",
+        "clubSeason": "LIVERPOOL CAPTAIN · ISTANBUL 2005",
+        "rating": "9.8",
+        "axes": [
+          { "label": "Thủ lĩnh tinh thần", "value": 100 },
+          { "label": "Xâm nhập vòng cấm", "value": 94 },
+          { "label": "Đa năng chiến thuật", "value": 97 },
+          { "label": "Bền bỉ 120 phút", "value": 96 },
+          { "label": "Phòng ngự cánh phải", "value": 90 },
+          { "label": "Chuyển trạng thái", "value": 92 }
+        ],
+        "kpis": [
+          { "label": "BÀN MỞ CỬA", "value": "54' (1–3)", "accent": true },
+          { "label": "KIẾM PENALTY", "value": "60' (3–3)" },
+          { "label": "VAI TRÒ", "value": "3 VỊ TRÍ" }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1950,
+      "durationFrames": 255,
+      "visual_module": "BarChart",
+      "kicker": "SỐ LIỆU THẬT · CHUNG KẾT C1 2005",
+      "headline": "Milan Áp Đảo Toàn Trận — Nhưng Thua Đúng Sáu Phút Mất Trục",
+      "statCallout": "22 VS 15 CÚ SÚT",
+      "narration": "Xét toàn trận, AC Milan tung ra tới hai mươi hai cú sút và áp đảo hoàn toàn về thế trận. Nhưng chính sáu phút mất kiểm soát trục giữa trước sơ đồ ba năm hai đã đánh sập gã khổng lồ nước Ý.",
+      "highlight_words": [
+        "hai mươi hai",
+        "ba năm hai",
+        "trục giữa"
+      ],
+      "visualProps": {
+        "title": "SO SÁNH THÔNG SỐ CHUNG KẾT ISTANBUL 2005",
+        "subtitle": "AC MILAN 3–3 LIVERPOOL (LIVERPOOL THẮNG LUÂN LƯU 3–2)",
+        "unit": "",
+        "bars": [
+          { "label": "Tổng số cú sút — AC Milan", "value": 22, "displayValue": "22 cú sút", "isDanger": true },
+          { "label": "Tổng số cú sút — Liverpool", "value": 15, "displayValue": "15 cú sút", "highlight": true },
+          { "label": "Khoảng thời gian ghi 3 bàn gỡ", "value": 6, "displayValue": "6 phút (54'–60')", "highlight": true }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 2205,
+      "durationFrames": 270,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "PHÚT 117 & LUÂN LƯU · JERZY DUDEK",
+      "headline": "Cú Cứu Thua Không Tưởng Và Điệu Nhảy Mì Sợi Huyền Thoại",
+      "statCallout": "PHÚT 117 · CỰ LY 2M",
+      "narration": "Cao trào nghẹt thở nhất rơi vào phút một trăm mười bảy hiệp phụ. Cú đá bồi cận thành ở cự ly chưa đầy hai mét của Shevchenko bị Jerzy Dudek đẩy ra, mở đường cho điệu nhảy mì sợi trên chấm luân lưu.",
+      "highlight_words": [
+        "Shevchenko",
+        "Jerzy Dudek",
+        "luân lưu"
+      ],
+      "asset_path": "art/vs-s31-dem-istanbul-2005-benitez-3-5-2/rafa_benitez.jpg",
+      "source_credit": "Wikimedia Commons · Rafa Benítez",
+      "visualProps": {
+        "depthText": "117'",
+        "caption": "Phút 117: Phản xạ siêu thực của Dudek giữ Liverpool sống sót tới loạt sút 11m."
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 2475,
+      "durationFrames": 255,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "DƯ ÂM HOÀI NIỆM · CÚP TAI VOI LẦN THỨ NĂM",
+      "headline": "Khi Nước Cờ Chiến Thuật Gặp Tinh Thần Không Bao Giờ Bỏ Cuộc",
+      "statCallout": "VÔ ĐỊCH CHÂU ÂU 2005",
+      "narration": "Hơn hai mươi năm trôi qua, bóng đá ngày nay ngập tràn dữ liệu và máy tính. Thế nhưng đêm Istanbul mãi nhắc ta rằng một nước cờ sa bàn táo bạo kết hợp cùng niềm tin không tắt có thể tạo ra phép màu.",
+      "highlight_words": [
+        "Istanbul",
+        "sa bàn",
+        "phép màu"
+      ],
+      "asset_path": "art/vs-s31-dem-istanbul-2005-benitez-3-5-2/ucl_trophy.jpg",
+      "source_credit": "Wikimedia Commons · UEFA Champions League Trophy",
+      "visualProps": {
+        "caption": "Đêm 25/05/2005: Liverpool nâng cao chiếc cúp tai voi thứ năm sau màn ngược dòng kinh điển nhất."
+      }
+    },
+    {
+      "id": "b11",
+      "startFrame": 2730,
+      "durationFrames": 270,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Istanbul 2005 Có Phải Chung Kết Hay Nhất Lịch Sử?",
+      "statCallout": "BẠN CHỌN TRẬN NÀO?",
+      "narration": "Theo bạn, đêm Istanbul hai nghìn lẻ năm có phải trận chung kết vĩ đại nhất lịch sử bóng đá không? Hãy thả tim, bấm đăng ký Sa Bàn Chín Mươi Phút và bình luận trận cầu hoài niệm bạn muốn phân tích tiếp theo nhé.",
+      "highlight_words": [
+        "Istanbul",
+        "thả tim",
+        "đăng ký",
+        "bình luận"
+      ],
+      "asset_path": "art/vs-s31-dem-istanbul-2005-benitez-3-5-2/anfield_kop_fans.jpg",
+      "source_credit": "Wikimedia Commons · Anfield",
+      "visualProps": {
+        "question": "Trận chung kết Champions League cảm xúc nhất lịch sử?",
+        "proLabel": "ISTANBUL 2005 (3–3)",
+        "conLabel": "CAMP NOU 1999 (2–1)",
+        "proPct": 68,
+        "votesLabel": "41.800 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "Hoài Niệm Bóng Đá 2000s",
+            "handle": "@vintage_ucl",
+            "stance": "ISTANBUL 2005",
+            "text": "0–3 trước Milan của Maldini, Pirlo, Kaká mà vẫn gỡ 3–3 rồi thắng luân lưu — kịch bản không tưởng!",
+            "isPro": true
+          },
+          {
+            "author": "Chiến Thuật Sa Bàn",
+            "handle": "@saban_tactics",
+            "stance": "3-5-2 BENITEZ",
+            "text": "Tung Hamann vào kèm Kaká để giải phóng Gerrard là quyết định thay đổi cục diện hay nhất lịch sử.",
+            "isPro": false
+          }
+        ]
+      }
+    }
+  ]
+}

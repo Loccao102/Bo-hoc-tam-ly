@@ -1,0 +1,218 @@
+{
+  "id": "GH-S08",
+  "episodeId": "GH-S08",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Battle of Agincourt (1415): How Mud & Longbows Crushed French Knights",
+  "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
+  "fps": 30,
+  "totalFrames": 1845,
+  "audioFile": "audio/gh-s08-battle-of-agincourt-1415-mud-and-longbows.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "OCTOBER 25, 1415 · NORTHERN FRANCE",
+      "headline": "Starving Archers Crushed Europe's Elite Knights",
+      "statCallout": "OUTNUMBERED IN KNEE-DEEP MUD",
+      "narration": "Starving, dysentery-ridden, and outnumbered nearly three to one, Henry the Fifth's ragged English army faced Europe's deadliest armored knights — and won because of freshly plowed mud.",
+      "highlight_words": ["Henry", "armored", "knights", "mud"],
+      "asset_path": "art/gh-s08-battle-of-agincourt-1415-mud-and-longbows/agincourt_manuscript.jpg",
+      "cutout_path": "art/gh-s08-battle-of-agincourt-1415-mud-and-longbows/henry_v_portrait_cutout.png",
+      "source_credit": "St. Albans Chronicle & Corpus Christi MS 213 Portrait of Henry V (PD)",
+      "visualProps": {
+        "depthText": "1415",
+        "caption": "St. Crispin's Day proved terrain and missile fire beat heavy armor."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 210,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "HUNDRED YEARS' WAR · PAS-DE-CALAIS",
+      "headline": "Blocked on the Road to Calais",
+      "statCallout": "6,000 ENGLISH VS 20,000+ FRENCH",
+      "narration": "On October 25, 1415, at Agincourt, Henry wedged his six thousand troops — mostly commoner longbowmen — between two dense forests that pinched the battlefield into a narrow clay funnel.",
+      "highlight_words": ["Agincourt", "six", "thousand", "funnel"],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [0.8, 49.8],
+        "center": [2.14, 50.46],
+        "fromScale": 1800,
+        "scale": 4800,
+        "highlightIsoCodes": ["826"],
+        "dangerIsoCodes": ["250"],
+        "pins": [
+          { "lon": 2.142, "lat": 50.464, "label": "AGINCOURT", "tag": "900-YD FUNNEL", "isDanger": true },
+          { "lon": 1.858, "lat": 50.951, "label": "CALAIS", "tag": "ENGLISH PORT", "isDanger": false }
+        ],
+        "routes": [
+          { "from": [1.5, 49.9], "to": [2.14, 50.46], "label": "HENRY V MARCH", "color": "#D4AF37", "movingIcon": "army" },
+          { "from": [2.7, 50.2], "to": [2.14, 50.46], "label": "FRENCH BLOCKADE", "color": "#EF4444", "movingIcon": "army" }
+        ],
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "900-Yd Funnel", "active": true },
+          { "timeTag": "PHASE 2", "label": "Arrow Storm", "active": false },
+          { "timeTag": "PHASE 3", "label": "Mud Crush", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 450,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "OCTOBER RAINS · PLOWED CLAY",
+      "headline": "Freshly Plowed Clay Became Knee-Deep Quicksand",
+      "statCallout": "60 LBS OF STEEL PER KNIGHT",
+      "narration": "Torrential rain overnight had turned the freshly plowed field into knee-deep quicksand.",
+      "highlight_words": ["rain", "plowed", "quicksand"],
+      "asset_path": "art/gh-s08-battle-of-agincourt-1415-mud-and-longbows/azincourt_field.jpg",
+      "source_credit": "Azincourt Battlefield Terrain · Wikimedia Commons (CC)",
+      "visualProps": {
+        "depthText": "CLAY",
+        "caption": "Heavy warhorses and armored knights sank inches with every stride."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 660,
+      "durationFrames": 240,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "THE YEW LONGBOW STORM",
+      "headline": "6,000 Longbows Fired 60,000 Arrows a Minute",
+      "statCallout": "SHARPENED STAKES STOPPED CAVALRY",
+      "narration": "When French heavy cavalry charged, six thousand yew longbows unleashed tens of thousands of armor-piercing arrows every minute, while sharpened wooden stakes impaled panicking horses.",
+      "highlight_words": ["longbows", "arrows", "stakes", "horses"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "chilang",
+          "sectorTitle": "AGINCOURT · WOODED CLAY FUNNEL",
+          "leftCliffLabel": "AGINCOURT WOODS",
+          "rightCliffLabel": "TRAMECOURT WOODS",
+          "swampLabel": "KNEE-DEEP MUD",
+          "forceTicker": {
+            "allyName": "ENGLISH LINE",
+            "allyStart": 6500,
+            "allyEnd": 6100,
+            "enemyName": "FRENCH VANGUARD",
+            "enemyStart": 20000,
+            "enemyEnd": 12000
+          },
+          "blocks": [
+            {
+              "label": "FRENCH KNIGHTS (1ST & 2ND)",
+              "faction": "enemy",
+              "unitType": "cavalry",
+              "strength": "CRUSHED IN MUD",
+              "width": 235,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 245, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 445, "rot": 0 }
+              ]
+            },
+            {
+              "label": "LONGBOWMEN & STAKES",
+              "faction": "ally",
+              "unitType": "archers",
+              "strength": "6,000 ARCHERS",
+              "width": 240,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 605, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 575, "rot": 0 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [430, 560], "to": [460, 465], "label": "BODKIN VOLLEY", "color": "#F59E0B", "delayFrames": 10 },
+            { "from": [570, 560], "to": [540, 465], "color": "#F59E0B", "delayFrames": 16 }
+          ],
+          "clashes": [
+            { "x": 500, "y": 475, "label": "PILE-UP IN MUD", "delayFrames": 30 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "900-Yd Funnel", "active": false },
+          { "timeTag": "PHASE 2", "label": "Arrow Storm", "active": true },
+          { "timeTag": "PHASE 3", "label": "Mud Crush", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 900,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THE FATAL COLLISION",
+      "headline": "Knights Crushed Each Other Before Reaching the Line",
+      "statCallout": "SUFFOCATED IN PLATE ARMOR",
+      "narration": "Dismounted knights wearing sixty pounds of steel sank into the mire, crushed shoulder-to-shoulder as their own second wave shoved them forward from behind.",
+      "highlight_words": ["sixty", "pounds", "mire", "shoved"],
+      "asset_path": "art/gh-s08-battle-of-agincourt-1415-mud-and-longbows/english_longbow.jpg",
+      "source_credit": "Froissart's Chronicles · Medieval Longbowmen (BnF PD)",
+      "visualProps": {
+        "depthText": "160 LBS",
+        "caption": "Heavy yew warbows required up to 160 pounds of draw weight."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1140,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "GESTA HENRICI QUINTI · 1417",
+      "headline": "Light Archers Charged With Lead Mallets & Daggers",
+      "statCallout": "UNARMOURED MOBILITY WON",
+      "narration": "Light-footed English archers dropped their bows, grabbed mallets and daggers, and overwhelmed the immobile French nobility.",
+      "highlight_words": ["archers", "mallets", "immobile"],
+      "visualProps": {
+        "masthead": "GESTA HENRICI QUINTI · ROYAL CHRONICLE",
+        "date": "OCTOBER 1415",
+        "docType": "EYEWITNESS ACCOUNT",
+        "headline": "Collapse of the French Men-at-Arms",
+        "excerptBefore": "When the French stumbled three deep in sticky mud, ",
+        "highlightedText": "our unencumbered archers leaped over their stakes with hatchets and lead mauls into the helpless tangle of steel.",
+        "excerptAfter": " French dead rose into heaps taller than a man."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1380,
+      "durationFrames": 225,
+      "visual_module": "BarChart",
+      "kicker": "HISTORICAL CASUALTY GAP",
+      "headline": "6,000+ French Losses vs Hundreds of English",
+      "statCallout": "DECIMATED FRENCH NOBILITY",
+      "narration": "Thousands of knights fell while England lost barely a few hundred men.",
+      "highlight_words": ["Thousands", "hundred"],
+      "visualProps": {
+        "title": "AGINCOURT ESTIMATED FATALITIES (OCT 25, 1415)",
+        "subtitle": "MODERN CONSENSUS · ANNE CURRY / JULIET BARKER",
+        "unit": "DEAD",
+        "bars": [
+          { "label": "French Dead (Incl. 3 Dukes, 90+ Lords)", "value": 6000, "displayValue": "~6,000", "isDanger": true },
+          { "label": "English Dead (Mostly Men-at-Arms)", "value": 450, "displayValue": "~400–600", "highlight": true }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1605,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "CHRONOS & CROWN · MEDIEVAL WARFARE",
+      "headline": "Mud & Yew Bows Ended the Age of Heavy Cavalry",
+      "statCallout": "LIKE · SUBSCRIBE · COMMENT",
+      "narration": "Drop a like, subscribe to Chronos and Crown, and comment below whether terrain or firepower won Agincourt.",
+      "highlight_words": ["like", "subscribe", "comment"],
+      "asset_path": "art/gh-s08-battle-of-agincourt-1415-mud-and-longbows/henry_v_portrait.png",
+      "source_credit": "Henry V of England · Corpus Christi College MS 213 (PD)",
+      "visualProps": {
+        "caption": "Like & Subscribe to @ChronosAndCrown for tactical military history."
+      }
+    }
+  ]
+}

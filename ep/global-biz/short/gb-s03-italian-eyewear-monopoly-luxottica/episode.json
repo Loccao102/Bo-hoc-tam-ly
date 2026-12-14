@@ -1,0 +1,301 @@
+{
+  "id": "GB-S03",
+  "episodeId": "GB-S03",
+  "channel": "global-biz",
+  "format": "short",
+  "title": "How One Italian Company Quietly Took Over Your Sunglasses",
+  "subtitle": "The Illusion of Choice & EssilorLuxottica's €25.4B Empire",
+  "fps": 30,
+  "totalFrames": 2070,
+  "audioFile": "audio/gb-s03-italian-eyewear-monopoly-luxottica.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ILLUSION OF CHOICE",
+      "headline": "Four Rivals. One Single Owner.",
+      "statCallout": "RAY-BAN · OAKLEY · PRADA · CHANEL",
+      "narration": "Ray-Ban, Oakley, Prada, and Chanel look like fierce rivals on the shelf, until you realize one European company makes all of them.",
+      "highlight_words": [
+        "Ray-Ban",
+        "Oakley",
+        "Prada",
+        "one"
+      ],
+      "asset_path": "art/gb-s03/rayban_sunglasses.jpg",
+      "source_credit": "Wikipedia · Ray-Ban",
+      "visualProps": {
+        "depthText": "1 TITAN",
+        "caption": "Four competing shelf displays — all manufactured and distributed by one conglomerate."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "ANNUAL REPORT · FY2024",
+      "headline": "Meet the $28 Billion Eyewear Giant",
+      "statCallout": "€26.5B CONSOLIDATED REVENUE",
+      "narration": "Meet EssilorLuxottica, the twenty-eight-billion-dollar eyewear empire that quietly dominates nearly every link of your vision supply chain.",
+      "highlight_words": [
+        "EssilorLuxottica",
+        "twenty-eight",
+        "billion"
+      ],
+      "visualProps": {
+        "masthead": "EURONEXT PARIS · ANNUAL FILING",
+        "date": "FY2024 RECORD",
+        "docType": "CONSOLIDATED REVENUE",
+        "headline": "EssilorLuxottica Posts €26.5B (~$28B) Across 150 Countries",
+        "excerptBefore": "Following the landmark 2018 mega-merger of frame giant Luxottica and lens maker Essilor, ",
+        "highlightedText": "one vertically integrated group controls frames, lenses, retail chains, and vision insurance.",
+        "excerptAfter": " Gross margins consistently top 63% across global markets."
+      },
+      "startFrame": 210
+    },
+    {
+      "id": "b03",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "OWNED POWERHOUSE BRANDS",
+      "headline": "They Bought the Icons Outright",
+      "statCallout": "RAY-BAN · OAKLEY · PERSOL",
+      "narration": "First, it owns iconic brands outright — buying Ray-Ban, Italian heritage label Persol, and California sports giant Oakley.",
+      "highlight_words": [
+        "Ray-Ban",
+        "Persol",
+        "Oakley"
+      ],
+      "asset_path": "art/gb-s03/oakley_sunglasses.jpg",
+      "source_credit": "Wikipedia · Oakley, Inc.",
+      "visualProps": {
+        "depthText": "$2.1B",
+        "caption": "Luxottica acquired Ray-Ban in 1999 and Oakley in 2007 for $2.1 billion."
+      },
+      "startFrame": 420
+    },
+    {
+      "id": "b04",
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "LUXURY LICENSING MOAT",
+      "headline": "Same Factory, Different Luxury Logo",
+      "statCallout": "CHANEL · PRADA · ARMANI",
+      "narration": "Then it locks up exclusive manufacturing licenses for Chanel, Prada, Versace, and Armani inside the exact same Italian factories.",
+      "highlight_words": [
+        "Chanel",
+        "Prada",
+        "Versace",
+        "Armani"
+      ],
+      "asset_path": "art/gb-s03/persol_eyewear.jpg",
+      "source_credit": "Wikipedia · Persol",
+      "visualProps": {
+        "depthText": "LICENSED",
+        "caption": "Luxury fashion houses outsource frame design, tooling, and global retail to Luxottica."
+      },
+      "startFrame": 630
+    },
+    {
+      "id": "b05",
+      "durationFrames": 210,
+      "visual_module": "CostBreakdown",
+      "kicker": "FRAME UNIT ECONOMICS",
+      "headline": "Why Designer Sunglasses Cost $280",
+      "statCallout": "88% BRAND & RETAIL MARKUP",
+      "narration": "When a designer frame sells for two hundred eighty dollars, raw acetate, screws, and hinges cost barely thirty-five dollars.",
+      "highlight_words": [
+        "two",
+        "hundred",
+        "eighty",
+        "thirty-five"
+      ],
+      "visualProps": {
+        "title": "$280 DESIGNER FRAME BREAKDOWN",
+        "subtitle": "ESTIMATED PRODUCTION VS RETAIL (USD)",
+        "currency": "USD",
+        "retailPrice": 280,
+        "slices": [
+          {
+            "label": "Acetate, Hinges & Assembly",
+            "amount": 22,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Lens Blank & Coating",
+            "amount": 13,
+            "color": "#818CF8"
+          },
+          {
+            "label": "License, Brand & Store Markup (88%)",
+            "amount": 245,
+            "color": "#F59E0B",
+            "isMarkup": true
+          }
+        ]
+      },
+      "startFrame": 840
+    },
+    {
+      "id": "b06",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "RETAIL SHELF CONTROL",
+      "headline": "They Own the Mall Storefront Too",
+      "statCallout": "18,000+ GLOBAL STORES",
+      "narration": "When you walk into Sunglass Hut, LensCrafters, or Pearle Vision to compare prices, EssilorLuxottica owns the store itself.",
+      "highlight_words": [
+        "Sunglass",
+        "Hut",
+        "LensCrafters",
+        "store"
+      ],
+      "asset_path": "art/gb-s03/sunglass_hut.jpg",
+      "source_credit": "Wikipedia · Sunglass Hut",
+      "visualProps": {
+        "depthText": "18,000+",
+        "caption": "Sunglass Hut, LensCrafters, Pearle Vision & Target Optical all sit under one parent."
+      },
+      "startFrame": 1050
+    },
+    {
+      "id": "b07",
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "VERTICAL INTEGRATION STACK",
+      "headline": "Four Layers Captured Under One Roof",
+      "statCallout": "FACTORY → INSURER",
+      "narration": "Upgrade to prescription lenses, and their Essilor division makes the glass. Swipe EyeMed insurance, and they own the insurer too.",
+      "highlight_words": [
+        "Essilor",
+        "EyeMed",
+        "insurance",
+        "insurer"
+      ],
+      "visualProps": {
+        "title": "REVENUE BY VERTICAL PILLAR (€B)",
+        "subtitle": "ESSILORLUXOTTICA CONSOLIDATED SCALE",
+        "unit": "B",
+        "bars": [
+          {
+            "label": "Insurance/Other",
+            "value": 2.4,
+            "displayValue": "€2.4B"
+          },
+          {
+            "label": "Lenses & Tech",
+            "value": 8.8,
+            "displayValue": "€8.8B"
+          },
+          {
+            "label": "Direct Retail",
+            "value": 15.3,
+            "displayValue": "€15.3B",
+            "highlight": true
+          }
+        ]
+      },
+      "startFrame": 1260
+    },
+    {
+      "id": "b08",
+      "durationFrames": 210,
+      "visual_module": "LineChart",
+      "kicker": "POST-MERGER TRAJECTORY",
+      "headline": "How the 2018 Merger Doubled Scale",
+      "statCallout": "€16.2B → €26.5B",
+      "narration": "Since the two-thousand-eighteen merger of Essilor and Luxottica, annual revenue surged past twenty-six billion euros with zero real rival.",
+      "highlight_words": [
+        "eighteen",
+        "twenty-six",
+        "billion",
+        "rival"
+      ],
+      "visualProps": {
+        "title": "ESSILORLUXOTTICA REVENUE (€ BILLIONS)",
+        "subtitle": "ANNUAL REPORTS (2018–2024)",
+        "unit": "B",
+        "trendNegative": false,
+        "points": [
+          {
+            "label": "2018",
+            "value": 16.2,
+            "callout": "€16.2B MERGER"
+          },
+          {
+            "label": "2020",
+            "value": 14.4
+          },
+          {
+            "label": "2021",
+            "value": 21.5
+          },
+          {
+            "label": "2022",
+            "value": 24.5
+          },
+          {
+            "label": "2023",
+            "value": 25.4
+          },
+          {
+            "label": "2024",
+            "value": 26.5,
+            "callout": "€26.5B",
+            "isDanger": false
+          }
+        ]
+      },
+      "startFrame": 1470
+    },
+    {
+      "id": "b09",
+      "durationFrames": 180,
+      "visual_module": "NewspaperZoom",
+      "kicker": "COMPETITION ILLUSION",
+      "headline": "Medical Necessity, Luxury Margins",
+      "statCallout": "63%+ GROSS MARGIN",
+      "narration": "By owning the factory, the brand, the mall rack, and the insurance card, they turned eyesight into a luxury-margin tollbooth.",
+      "highlight_words": [
+        "factory",
+        "mall",
+        "eyesight",
+        "luxury-margin"
+      ],
+      "visualProps": {
+        "masthead": "ANTITRUST & RETAIL DOSSIER",
+        "date": "GLOBAL MARKET AUDIT",
+        "docType": "VERTICAL MOAT",
+        "headline": "Every Dollar Loops Back to One Parent Balance Sheet",
+        "excerptBefore": "Whether shoppers choose Ray-Ban, Oakley, or Prada at LensCrafters using EyeMed, ",
+        "highlightedText": "vertical ownership insulates 63%+ gross margins from true price competition.",
+        "excerptAfter": " Rivals must pay rent to the same distribution kingpin."
+      },
+      "startFrame": 1680
+    },
+    {
+      "id": "b10",
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "LEDGER & LORE · CORPORATE FORENSICS",
+      "headline": "Competition Is Often a Logo Swap.",
+      "statCallout": "NEXT: POPCORN ECONOMICS",
+      "narration": "Next time you browse ten sunglass brands, remember they are mostly one logo swap. Like, follow Ledger and Lore, and comment your favorite frame.",
+      "highlight_words": [
+        "logo",
+        "Like",
+        "follow",
+        "comment"
+      ],
+      "asset_path": "art/gb-s03/rayban_sunglasses.jpg",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "visualProps": {
+        "depthText": "€26.5B",
+        "caption": "Like, follow @LedgerAndLore, and comment below if this surprised you."
+      },
+      "startFrame": 1860
+    }
+  ]
+}

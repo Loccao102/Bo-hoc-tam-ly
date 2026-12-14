@@ -1,0 +1,52 @@
+{
+  "b01": {
+    "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b01_relief.jpg",
+    "bounds": [
+      0.0,
+      -21.94305,
+      112.5,
+      74.01954
+    ],
+    "zoom": 4
+  },
+  "b03": {
+    "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b03_relief.jpg",
+    "bounds": [
+      39.375,
+      11.1784,
+      73.125,
+      40.9799
+    ],
+    "zoom": 6
+  },
+  "b06": {
+    "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b06_relief.jpg",
+    "bounds": [
+      0.0,
+      -21.94305,
+      135.0,
+      66.51326
+    ],
+    "zoom": 4
+  },
+  "b09": {
+    "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b09_relief.jpg",
+    "bounds": [
+      0.0,
+      -21.94305,
+      90.0,
+      66.51326
+    ],
+    "zoom": 4
+  },
+  "b10": {
+    "src": "maps/gg-s02-strait-of-hormuz-21-mile-chokepoint/b10_relief.jpg",
+    "bounds": [
+      -22.5,
+      -21.94305,
+      112.5,
+      74.01954
+    ],
+    "zoom": 4
+  }
+}

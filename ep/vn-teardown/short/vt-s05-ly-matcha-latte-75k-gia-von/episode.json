@@ -1,0 +1,291 @@
+{
+  "id": "VT-S05",
+  "episodeId": "VT-S05",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Ly Matcha Latte 75K thực tế tốn bao nhiêu tiền bột Nhật, sữa và mặt bằng? Bóc giá từng gam!",
+  "subtitle": "BÒ BÓC GIÁ · ĐỊNH MỨC PHA CHẾ F&B",
+  "fps": 30,
+  "totalFrames": 1950,
+  "audioFile": "audio/vt-s05-ly-matcha-latte-75k-gia-von.wav",
+  "english_terms": [
+    "matcha",
+    "latte",
+    "syrup",
+    "margin",
+    "COGS",
+    "app",
+    "PET"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÓC GIÁ ĐỒ UỐNG HOT",
+      "headline": "Ly Matcha Latte 75K, Cốt Chỉ 16K?",
+      "statCallout": "75.000Đ VS 16.000Đ",
+      "narration": "Bạn trả bảy mươi lăm nghìn cho một ly matcha latte đang sốt. Thế nhưng toàn bộ bột trà, sữa tươi và ly nhựa chỉ tốn khoảng mười sáu nghìn.",
+      "highlight_words": [
+        "matcha",
+        "latte",
+        "bảy",
+        "mươi",
+        "lăm",
+        "mười",
+        "sáu"
+      ],
+      "asset_path": "art/vt-s05-ly-matcha-latte-75k-gia-von/iced_matcha_latte.jpg",
+      "source_credit": "Wikimedia Commons · Matcha Latte",
+      "visualProps": {
+        "depthText": "COGS 16K",
+        "caption": "Bán lẻ 75.000đ · Giá vốn nguyên liệu ~21,3%"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "ĐỊNH LƯỢNG BỘT NHẬT",
+      "headline": "Đúng 4 Gam Bột Matcha Nhật Cho 1 Ly",
+      "statCallout": "1,7TR / KG = 7.000Đ / LY",
+      "narration": "Cùng Bò Bóc Giá cân từng gam theo định mức ngành pha chế Việt Nam. Đắt nhất là bốn gam bột matcha Nhật giá sỉ một triệu bảy một ký, tầm bảy nghìn đồng.",
+      "highlight_words": [
+        "matcha",
+        "bốn",
+        "gam",
+        "bảy",
+        "nghìn"
+      ],
+      "cow_mood": "detective",
+      "asset_path": "art/vt-s05-ly-matcha-latte-75k-gia-von/matcha_powder.jpg",
+      "source_credit": "Wikimedia Commons · Japanese Tea",
+      "visualProps": {
+        "caption": "Bột Matcha dòng pha quán giá sỉ ~1,5–2,2 triệu/kg"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "BÓC 4 LỚP NGUYÊN LIỆU",
+      "headline": "Cả 4 Lớp Ly Matcha Latte Chỉ 16.000Đ",
+      "statCallout": "COGS: 16.000Đ (21%)",
+      "narration": "Sữa tươi một trăm năm mươi mi li lít hết năm nghìn đồng. Sữa đặc và syrup tốn một nghìn rưỡi. Ly nhựa PET, nắp cầu và đá viên tốn hai nghìn rưỡi.",
+      "highlight_words": [
+        "syrup",
+        "PET",
+        "năm",
+        "nghìn",
+        "hai",
+        "nghìn",
+        "rưỡi"
+      ],
+      "visualProps": {
+        "productName": "BÓC 4 LỚP MATCHA LATTE 75K",
+        "layers": [
+          {
+            "name": "Bột Matcha Nhật (4 gam)",
+            "spec": "Giá sỉ ~1,7 triệu/kg",
+            "costLabel": "7.000đ",
+            "color": "#059669"
+          },
+          {
+            "name": "Sữa tươi thanh trùng (150ml)",
+            "spec": "Giá sỉ ~35.000đ/lít",
+            "costLabel": "5.000đ",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Syrup & Sữa đặc tạo béo",
+            "spec": "Cân bằng độ ngậy",
+            "costLabel": "1.500đ",
+            "color": "#D97706"
+          },
+          {
+            "name": "Ly PET, nắp, ống hút & đá",
+            "spec": "Bao bì mang đi",
+            "costLabel": "2.500đ",
+            "color": "#64748B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 750,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "TỶ TRỌNG GIÁ VỐN",
+      "headline": "Nguyên Liệu Chiếm Đúng 21,3% Giá Bán",
+      "statCallout": "16.000Đ VS 75.000Đ",
+      "narration": "Tổng cốt nguyên liệu chỉ mười sáu nghìn đồng, chiếm khoảng hai mươi mốt phần trăm giá bán. Vậy năm mươi chín nghìn đồng còn lại đang chảy đi đâu?",
+      "highlight_words": [
+        "mười",
+        "sáu",
+        "hai",
+        "mươi",
+        "mốt",
+        "năm",
+        "mươi",
+        "chín"
+      ],
+      "asset_path": "art/vt-s05-ly-matcha-latte-75k-gia-von/milk_pour_cafe.jpg",
+      "source_credit": "Wikimedia Commons · Milk Latte",
+      "visualProps": {
+        "title": "NGUYÊN LIỆU VS ĐỊNH PHÍ QUÁN",
+        "subtitle": "LY MATCHA LATTE 75.000Đ",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Bột Matcha + Sữa + Ly",
+            "value": 16,
+            "displayValue": "16K",
+            "highlight": true
+          },
+          {
+            "label": "Định phí & Lãi (phần còn lại)",
+            "value": 59,
+            "displayValue": "59K",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 990,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỊNH PHÍ QUÁN TRUNG TÂM",
+      "headline": "Mặt Bằng, Nhân Sự & App Ngốn Gần 50K",
+      "statCallout": "-49.000Đ VẬN HÀNH",
+      "narration": "Tiền thuê mặt bằng góc phố trung tâm ngốn mười tám nghìn đồng mỗi ly. Lương nhân sự, máy lạnh, khấu hao máy móc và phí app giao hàng cắt thêm gần ba mươi nghìn.",
+      "highlight_words": [
+        "app",
+        "mặt",
+        "bằng",
+        "mười",
+        "tám",
+        "ba",
+        "mươi"
+      ],
+      "cow_mood": "calculating",
+      "asset_path": "art/vt-s05-ly-matcha-latte-75k-gia-von/cafe_barista.jpg",
+      "source_credit": "Wikimedia Commons · Espresso Bar",
+      "visualProps": {
+        "depthText": "-49.000Đ",
+        "caption": "Mặt bằng 18K + Nhân sự 14K + Điện, khấu hao & app 17K"
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1230,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BIÊN LỢI NHUẬN NGÀNH F&B",
+      "headline": "Lãi Gộp 79% Nhưng Lãi Ròng Chỉ ~13%",
+      "statCallout": "NET MARGIN: 11–15%",
+      "narration": "Dù biên lãi gộp trông rất cao gần tám mươi phần trăm, chi phí vận hành bào mòn phần lớn. Sau khi trừ đủ khoản, chủ quán chỉ thực lãi khoảng mười nghìn mỗi ly.",
+      "highlight_words": [
+        "biên",
+        "lãi",
+        "tám",
+        "mươi",
+        "mười",
+        "nghìn"
+      ],
+      "asset_path": "art/vt-s05-ly-matcha-latte-75k-gia-von/milk_pour_cafe.jpg",
+      "source_credit": "Wikimedia Commons · Barista Pouring",
+      "visualProps": {
+        "masthead": "VIETNAM F&B BENCHMARK · UNIT ECONOMICS",
+        "date": "2025–2026 AUDIT",
+        "docType": "OPEX RATIO",
+        "headline": "Khoảng cách giữa Gross Margin và Net Margin quán cà phê",
+        "excerptBefore": "Mặt bằng chiếm 18–25% và nhân sự chiếm 15–20% doanh thu khiến biên lãi gộp 79% co lại còn ",
+        "highlightedText": "lãi ròng thực tế 10–15% (~8–11K/ly)",
+        "excerptAfter": " sau khấu hao máy pha và hoa hồng ứng dụng giao đồ ăn."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1470,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "HÓA ĐƠN CUỐI CÙNG",
+      "headline": "Chia Bánh Đầy Đủ Ly Matcha Latte 75K",
+      "statCallout": "LÃI RÒNG: 10.000Đ (13%)",
+      "narration": "Trên tờ hóa đơn bảy mươi lăm nghìn, nguyên liệu chiếm mười sáu nghìn và định phí chiếm bốn mươi chín nghìn. Chủ quán thu về mười nghìn đồng tiền lãi ròng.",
+      "highlight_words": [
+        "hóa",
+        "đơn",
+        "bảy",
+        "mươi",
+        "lăm",
+        "mười",
+        "nghìn"
+      ],
+      "visualProps": {
+        "title": "CHIA BÁNH LY MATCHA 75.000Đ",
+        "subtitle": "SIZE L · PHA CHUẨN QUÁN",
+        "currency": "VND",
+        "retailPrice": 75000,
+        "slices": [
+          {
+            "label": "Bột Nhật, Sữa & Ly nhựa (21%)",
+            "amount": 16000,
+            "color": "#059669"
+          },
+          {
+            "label": "Mặt bằng ngã tư trung tâm (24%)",
+            "amount": 18000,
+            "color": "#D97706"
+          },
+          {
+            "label": "Lương nhân sự ca kíp (19%)",
+            "amount": 14000,
+            "color": "#0284C7"
+          },
+          {
+            "label": "Điện, Khấu hao & Phí App (23%)",
+            "amount": 17000,
+            "color": "#E11D48"
+          },
+          {
+            "label": "Lãi ròng chủ quán (13%)",
+            "amount": 10000,
+            "color": "#10B981",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1710,
+      "durationFrames": 240,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "75K Cho Ly Matcha — Hợp Lý Hay Quá Đắt?",
+      "statCallout": "16K CỐT · 49K HẠ TẦNG · 10K LÃI",
+      "narration": "Với bảng chi phí này, bạn thấy giá bảy mươi lăm nghìn có hợp lý không? Hãy thả tim, bấm đăng ký kênh và bình luận ý kiến của bạn bên dưới nhé!",
+      "highlight_words": [
+        "thả",
+        "tim",
+        "đăng",
+        "ký",
+        "bình",
+        "luận"
+      ],
+      "cow_mood": "explaining",
+      "asset_path": "art/vt-s05-ly-matcha-latte-75k-gia-von/iced_matcha_latte.jpg",
+      "source_credit": "Bò Bóc Giá · F&B Teardown",
+      "visualProps": {
+        "caption": "Định phí mặt bằng & vận hành quyết định phần lớn giá ly trà"
+      }
+    }
+  ]
+}
