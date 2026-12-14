@@ -6,7 +6,7 @@ import { ALL_CHANNEL_IDS, type ChannelId, type Episode, type EpisodeStatus, type
 
 export const REPO_ROOT = path.resolve(process.cwd(), "..", "..");
 export const CONTENT_EPISODES_DIR = path.join(REPO_ROOT, "content", "episodes");
-export const EPISODES_OUT_DIR = path.join(REPO_ROOT, "episodes");
+export const EPISODES_OUT_DIR = path.join(REPO_ROOT, "ep");
 export const BACKLOG_ROOT_PATH = path.join(REPO_ROOT, "content", "backlog.json");
 export const BACKLOG_DASH_PATH = path.join(process.cwd(), "src", "data", "backlog.json");
 export const DRIVE_LINKS_PATH = path.join(REPO_ROOT, "content", "drive_links.json");
@@ -168,10 +168,23 @@ export function scanLocalScripts(): Record<string, { scriptPath: string; slug: s
   return map;
 }
 
+function findEpisodeDir(slug: string): string | null {
+  if (!fs.existsSync(EPISODES_OUT_DIR)) return null;
+  for (const chEntry of fs.readdirSync(EPISODES_OUT_DIR, { withFileTypes: true })) {
+    if (!chEntry.isDirectory()) continue;
+    for (const fmt of ["short", "long"]) {
+      const cand = path.join(EPISODES_OUT_DIR, chEntry.name, fmt, slug);
+      if (fs.existsSync(cand)) return cand;
+    }
+  }
+  return null;
+}
+
 function inspectExports(slug: string | null) {
   if (!slug) return { hasRenderedMp4: false, renderedFiles: [] as string[], qaPassed: null as boolean | null, exportsDir: null as string | null };
-  const expDir = path.join(EPISODES_OUT_DIR, slug, "exports");
-  if (!fs.existsSync(expDir)) {
+  const epDir = findEpisodeDir(slug);
+  const expDir = epDir ? (fs.existsSync(path.join(epDir, "exports")) ? path.join(epDir, "exports") : path.join(epDir, "outputs")) : "";
+  if (!expDir || !fs.existsSync(expDir)) {
     return { hasRenderedMp4: false, renderedFiles: [], qaPassed: null, exportsDir: null };
   }
   const files: string[] = [];

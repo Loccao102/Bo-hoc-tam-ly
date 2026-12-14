@@ -2,8 +2,7 @@ import React from "react";
 import {
   AbsoluteFill,
   Audio,
-  Img,
-  Sequence,
+  Series,
   interpolate,
   spring,
   staticFile,
@@ -12,13 +11,16 @@ import {
 } from "remotion";
 import { BullHost } from "../../components/BullHost";
 import { FontStyles } from "../../components/PaperElements";
-import { FONT_FAMILY } from "../../theme";
+import { V5_FONTS } from "../../v5/fontsV5";
+import { KineticCaptionV5 } from "../../v5/KineticCaptionV5";
+import { ParallaxArchive25D } from "../../v5/engines/history/ParallaxArchive25D";
 import {
   COW_MOOD_MAP,
   CowMood,
   ShowrunnerBeat,
   ShowrunnerBundle,
 } from "../channelThemes";
+import { computeV4MouthOpen } from "../v4MotionHelpers";
 
 export type BoBocGiaVideoProps = {
   bundle: ShowrunnerBundle;
@@ -31,40 +33,38 @@ type ExtendedBeat = ShowrunnerBeat & {
 };
 
 /* -------------------------------------------------------------------------- */
-/* Lab Blueprint Palette (Ice-White · Slate · Electric Cyan · Price Coral)    */
+/* Editorial Dark Espresso-Slate Studio Palette (v8)                          */
 /* -------------------------------------------------------------------------- */
 
 const LAB = {
-  bg: "#F4F7FA",
-  bgGridMinor: "rgba(15, 23, 42, 0.045)",
-  bgGridMajor: "rgba(6, 182, 212, 0.13)",
-  card: "#FFFFFF",
-  cardTint: "#EDF4F8",
-  ink: "#0F172A",
-  inkMuted: "#475569",
-  inkSoft: "#64748B",
-  cyan: "#06B6D4",
-  cyanDark: "#0891B2",
-  cyanSoft: "rgba(6, 182, 212, 0.12)",
-  coral: "#F43F5E",
-  coralDark: "#E11D48",
-  coralSoft: "rgba(244, 63, 94, 0.11)",
+  bg: "#101216",
+  surface: "#171B22",
+  surfaceElevated: "#1E242E",
+  paper: "#F6F1E5",
+  paperInk: "#171412",
+  ink: "#FAF6EE",
+  inkMuted: "#A8B3C4",
+  amber: "#F59E0B",
+  amberBright: "#FCD34D",
+  crimson: "#EF4444",
+  crimsonSoft: "rgba(239, 68, 68, 0.16)",
   emerald: "#10B981",
-  emeraldSoft: "rgba(16, 185, 129, 0.12)",
-  border: "rgba(15, 23, 42, 0.12)",
-  borderCyan: "rgba(6, 182, 212, 0.4)",
-  shadow: "0 14px 36px rgba(15, 23, 42, 0.08)",
+  emeraldSoft: "rgba(16, 185, 129, 0.16)",
+  cyan: "#38BDF8",
+  border: "rgba(250, 246, 238, 0.14)",
+  borderAmber: "rgba(245, 158, 11, 0.42)",
 };
 
-const MONO_FONT = "'JetBrains Mono', 'Consolas', 'Courier New', monospace";
+const MONO_FONT = V5_FONTS.mono;
+const FONT_FAMILY = V5_FONTS.sans;
 
 function formatVnd(amount: number, currency: "USD" | "VND" = "VND"): string {
   if (currency === "USD") {
     return `$${Math.round(amount).toLocaleString("en-US")}`;
   }
   const rounded = Math.round(amount);
-  if (rounded >= 1_000_000) {
-    return `${(rounded / 1_000_000).toFixed(1).replace(/\.0$/, "")}tr đ`;
+  if (Math.abs(rounded) >= 1_000_000) {
+    return `${(rounded / 1_000_000).toFixed(1).replace(/\.0$/, "")}tr`;
   }
   return `${rounded.toLocaleString("de-DE")}đ`;
 }
@@ -77,118 +77,7 @@ function formatTimecode(frame: number, fps: number): string {
 }
 
 /* -------------------------------------------------------------------------- */
-/* Precision Millimeter Ruler & Blueprint Background                          */
-/* -------------------------------------------------------------------------- */
-
-const LabBlueprintBackdrop: React.FC<{ isLong: boolean }> = ({ isLong }) => {
-  const tickCount = isLong ? 22 : 38;
-  return (
-    <AbsoluteFill style={{ backgroundColor: LAB.bg, pointerEvents: "none" }}>
-      {/* Minor engineering grid */}
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          backgroundImage: `linear-gradient(${LAB.bgGridMinor} 1px, transparent 1px), linear-gradient(90deg, ${LAB.bgGridMinor} 1px, transparent 1px)`,
-          backgroundSize: "24px 24px",
-        }}
-      />
-      {/* Major blueprint grid */}
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          backgroundImage: `linear-gradient(${LAB.bgGridMajor} 1px, transparent 1px), linear-gradient(90deg, ${LAB.bgGridMajor} 1px, transparent 1px)`,
-          backgroundSize: "120px 120px",
-        }}
-      />
-      {/* Soft top-left Keynote spotlight radial */}
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          background:
-            "radial-gradient(circle at 22% 16%, rgba(6, 182, 212, 0.08) 0%, rgba(244, 247, 250, 0) 52%), radial-gradient(circle at 82% 78%, rgba(244, 63, 94, 0.06) 0%, rgba(244, 247, 250, 0) 48%)",
-        }}
-      />
-
-      {/* Left Millimeter Ruler Edge Ticks */}
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          top: 90,
-          bottom: 70,
-          width: 24,
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          opacity: 0.65,
-        }}
-      >
-        {Array.from({ length: tickCount }).map((_, i) => {
-          const isMajor = i % 5 === 0;
-          return (
-            <div key={`lt-${i}`} style={{ display: "flex", alignItems: "center", gap: 4 }}>
-              <div
-                style={{
-                  width: isMajor ? 14 : 7,
-                  height: isMajor ? 2 : 1,
-                  backgroundColor: isMajor ? LAB.cyanDark : LAB.inkSoft,
-                }}
-              />
-              {isMajor && (
-                <span
-                  style={{
-                    fontSize: 9,
-                    fontFamily: MONO_FONT,
-                    fontWeight: 700,
-                    color: LAB.inkSoft,
-                  }}
-                >
-                  {String(i * 10).padStart(3, "0")}
-                </span>
-              )}
-            </div>
-          );
-        })}
-      </div>
-
-      {/* Right Millimeter Ruler Edge Ticks */}
-      <div
-        style={{
-          position: "absolute",
-          right: 0,
-          top: 90,
-          bottom: 70,
-          width: 18,
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          alignItems: "flex-end",
-          opacity: 0.55,
-        }}
-      >
-        {Array.from({ length: tickCount }).map((_, i) => {
-          const isMajor = i % 5 === 0;
-          return (
-            <div
-              key={`rt-${i}`}
-              style={{
-                width: isMajor ? 14 : 6,
-                height: isMajor ? 2 : 1,
-                backgroundColor: isMajor ? LAB.coral : LAB.inkSoft,
-              }}
-            />
-          );
-        })}
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-/* -------------------------------------------------------------------------- */
-/* Bespoke Visual 1: Animated Exploded Product / Boba Cup Teardown SVG        */
+/* Module 1: Illuminated 3D Boba Cup Cross-Section (BobaBomCupV8)             */
 /* -------------------------------------------------------------------------- */
 
 interface TeardownLayer {
@@ -200,81 +89,65 @@ interface TeardownLayer {
 }
 
 const DEFAULT_BOBA_LAYERS: TeardownLayer[] = [
-  { name: "Ly PP + Màng ép + Ống hút", material: "Bao bì in logo", spec: "700ml", costLabel: "2.300đ", color: "#64748B" },
-  { name: "Đá viên tinh khiết + RO", material: "Nước lọc RO", spec: "180g đá", costLabel: "700đ", color: "#38BDF8" },
-  { name: "Sữa tươi & Bột kem béo", material: "Sữa thanh trùng", spec: "120ml · Đắt nhất", costLabel: "3.900đ", color: "#06B6D4" },
-  { name: "Cốt trà Oolong ủ sẵn", material: "Trà lá sỉ 280k/kg", spec: "200ml cốt", costLabel: "1.800đ", color: "#0EA5E9" },
-  { name: "Syrup & Đường mía", material: "Đường pha chế", spec: "30ml · 70%", costLabel: "900đ", color: "#6366F1" },
-  { name: "Trân châu đường đen", material: "Hạt bột năng", spec: "60g topping", costLabel: "2.200đ", color: "#F43F5E" },
+  { name: "Ly PP + Màng ép + Ống hút", material: "Bao bì in logo", spec: "Đắt hơn cốt trà", costLabel: "2.300đ", color: "#94A3B8" },
+  { name: "Đá viên tinh khiết RO", material: "180g đá sạch", spec: "Vận hành máy đá", costLabel: "700đ", color: "#38BDF8" },
+  { name: "Sữa tươi & Bột kem béo", material: "120ml pha chuẩn", spec: "Lớp đắt nhất", costLabel: "3.900đ", color: "#F59E0B" },
+  { name: "Cốt trà Oolong ủ sẵn", material: "6g trà sỉ 280k/kg", spec: "200ml cốt trà", costLabel: "1.800đ", color: "#10B981" },
+  { name: "Syrup & Đường mía", material: "30ml mức 70%", spec: "Tạo vị ngọt", costLabel: "900đ", color: "#A78BFA" },
+  { name: "Trân châu đường đen", material: "60g topping nấu", spec: "Bột năng + đường", costLabel: "2.200đ", color: "#EF4444" },
 ];
 
-const LabExplodedTeardown: React.FC<{
+const BobaBomCupV8: React.FC<{
   productName?: string;
   productSubtitle?: string;
   layers?: TeardownLayer[];
   compact: boolean;
 }> = ({
   productName = "LY TRÀ SỮA SIZE L (700ML)",
-  productSubtitle = "BẢN VẼ BÓC TÁCH GIÁ VỐN (BOM)",
+  productSubtitle = "BÓC TÁCH ĐỊNH LƯỢNG BOM",
   layers = DEFAULT_BOBA_LAYERS,
   compact,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-
   const items = layers.length > 0 ? layers.slice(0, 6) : DEFAULT_BOBA_LAYERS;
-  const count = items.length;
-  const explode = spring({ frame, fps, config: { damping: 16, stiffness: 72, mass: 1.05 } });
-  const floatY = Math.sin(frame * 0.065) * 3.5;
+  const reveal = spring({ frame, fps, config: { damping: 16, stiffness: 88 } });
 
-  const vbW = 920;
-  const vbH = compact ? 760 : 690;
-  const cx = 250;
-  const topY = compact ? 118 : 104;
-  const collapsedStep = 24;
-  const expandedStep = Math.min(106, Math.floor((vbH - 210) / Math.max(1, count - 1)));
+  const cupLayers = [
+    { topY: 70, h: 48, wTop: 214, wBot: 204, fill: "rgba(148, 163, 184, 0.34)", stroke: "#CBD5E1", tag: "2.300đ" },
+    { topY: 122, h: 66, wTop: 202, wBot: 190, fill: "rgba(56, 189, 248, 0.32)", stroke: "#38BDF8", tag: "700đ" },
+    { topY: 192, h: 98, wTop: 188, wBot: 170, fill: "rgba(245, 158, 11, 0.45)", stroke: "#FBBF24", tag: "3.900đ" },
+    { topY: 294, h: 86, wTop: 168, wBot: 152, fill: "rgba(16, 185, 129, 0.38)", stroke: "#34D399", tag: "1.800đ" },
+    { topY: 384, h: 52, wTop: 150, wBot: 140, fill: "rgba(167, 139, 250, 0.36)", stroke: "#C4B5FD", tag: "900đ" },
+    { topY: 440, h: 78, wTop: 138, wBot: 122, fill: "rgba(239, 68, 68, 0.44)", stroke: "#FCA5A5", tag: "2.200đ" },
+  ];
 
-  // Determine highest-cost layer to highlight with coral price badge
-  const parsedCosts = items.map((l) => {
-    const raw = (l.costLabel || "").replace(/[^\d]/g, "");
-    return raw ? parseInt(raw, 10) : 0;
-  });
-  const maxCost = Math.max(...parsedCosts, 1);
+  const cx = 152;
+  const floatY = Math.sin(frame * 0.06) * 4;
 
   return (
     <div
       style={{
         width: "100%",
         height: "100%",
-        backgroundColor: LAB.card,
-        borderRadius: 24,
-        border: `1.5px solid ${LAB.border}`,
-        boxShadow: LAB.shadow,
+        backgroundColor: LAB.surface,
+        borderRadius: 18,
+        border: `1.5px solid ${LAB.borderAmber}`,
         padding: compact ? "22px 22px 18px 22px" : "24px 28px",
         display: "flex",
         flexDirection: "column",
+        justifyContent: "space-between",
         position: "relative",
         overflow: "hidden",
       }}
     >
-      {/* Subtle CAD dot pattern inside card */}
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          backgroundImage: "radial-gradient(rgba(15, 23, 42, 0.07) 1px, transparent 1px)",
-          backgroundSize: "20px 20px",
-          pointerEvents: "none",
-        }}
-      />
-
-      {/* Card Header */}
-      <div style={{ position: "relative", zIndex: 2, display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
+      {/* Header */}
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
         <div>
-          <div style={{ fontSize: 12, fontFamily: MONO_FONT, fontWeight: 700, letterSpacing: 1.6, color: LAB.cyanDark }}>
+          <div style={{ fontFamily: MONO_FONT, fontSize: 12.5, fontWeight: 800, color: LAB.amber, letterSpacing: 1.8 }}>
             {productSubtitle}
           </div>
-          <div style={{ fontSize: compact ? 25 : 28, fontWeight: 800, color: LAB.ink, marginTop: 3 }}>
+          <div style={{ fontSize: compact ? 26 : 28, fontWeight: 900, color: LAB.ink, marginTop: 3 }}>
             {productName}
           </div>
         </div>
@@ -282,429 +155,102 @@ const LabExplodedTeardown: React.FC<{
           style={{
             padding: "6px 12px",
             borderRadius: 8,
-            backgroundColor: LAB.cyanSoft,
-            border: `1px solid ${LAB.borderCyan}`,
+            backgroundColor: "rgba(245, 158, 11, 0.16)",
+            border: `1.5px solid ${LAB.amber}`,
             fontFamily: MONO_FONT,
-            fontSize: 12,
-            fontWeight: 800,
-            color: LAB.cyanDark,
+            fontSize: 13,
+            fontWeight: 900,
+            color: LAB.amberBright,
           }}
         >
-          BOM · {count} LỚP
+          6 LỚP BOM
         </div>
       </div>
 
-      {/* Isometric Multi-Layer Boba / Product Stack SVG */}
-      <svg
-        viewBox={`0 0 ${vbW} ${vbH}`}
-        style={{ width: "100%", height: "100%", position: "relative", zIndex: 2, overflow: "visible" }}
-      >
-        <defs>
-          <linearGradient id="lab-cup-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.65" />
-            <stop offset="50%" stopColor="#FFFFFF" stopOpacity="0.08" />
-            <stop offset="100%" stopColor="#0F172A" stopOpacity="0.08" />
-          </linearGradient>
-        </defs>
+      {/* Left 3D Cross-Section Cup + Right Clean Layer Cards */}
+      <div style={{ flex: 1, display: "flex", alignItems: "center", gap: 14, minHeight: 0, marginTop: 10 }}>
+        <svg viewBox="0 0 304 560" style={{ width: compact ? "35%" : "32%", height: "100%", overflow: "visible" }}>
+          <defs>
+            <linearGradient id="cup-glass-shine" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.32" />
+              <stop offset="50%" stopColor="#FFFFFF" stopOpacity="0.03" />
+              <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0.18" />
+            </linearGradient>
+          </defs>
 
-        {/* Central vertical blueprint axis */}
-        <line
-          x1={cx}
-          y1={topY - 52}
-          x2={cx}
-          y2={topY + (count - 1) * expandedStep + 76}
-          stroke={LAB.cyan}
-          strokeWidth={1.6}
-          strokeDasharray="6 5"
-          opacity={0.55 * explode}
-        />
+          <g transform={`translate(0, ${floatY})`}>
+            {/* Straw */}
+            <rect x={cx + 12} y={10} width={16} height={115} rx={4} fill="#F59E0B" transform={`rotate(9, ${cx + 20}, 80)`} />
+            {/* Lid Dome */}
+            <ellipse cx={cx} cy={70} rx={112} ry={16} fill="#334155" stroke="#CBD5E1" strokeWidth={2.5} />
 
-        {/* Animated Straw emerging at top */}
-        <g transform={`translate(${cx + 28}, ${topY - 58 - explode * 10})`} opacity={explode}>
-          <rect
-            x={-8}
-            y={-28}
-            width={16}
-            height={78}
-            rx={6}
-            fill={LAB.ink}
-            transform="rotate(11)"
-          />
-          <rect
-            x={-5}
-            y={-26}
-            width={4}
-            height={70}
-            rx={2}
-            fill="rgba(255,255,255,0.35)"
-            transform="rotate(11)"
-          />
-        </g>
-
-        {/* Render bottom-to-top so upper layers naturally overlap */}
-        {[...items].reverse().map((layer, revIdx) => {
-          const idx = count - 1 - revIdx;
-          const itemSpring = spring({
-            frame: Math.max(0, frame - idx * 4),
-            fps,
-            config: { damping: 15, stiffness: 88 },
-          });
-
-          const y =
-            topY +
-            idx * interpolate(explode, [0, 1], [collapsedStep, expandedStep]) +
-            floatY * (1 - idx * 0.12);
-
-          // Taper radius like a real cup (wider at top lid, narrower at base)
-          const rx = 128 - idx * 9;
-          const ry = 32 - idx * 1.4;
-          const depth = idx === 0 ? 16 : 26;
-          const baseColor = layer.color || LAB.cyan;
-          const isMostExpensive = parsedCosts[idx] === maxCost && maxCost > 0;
-          const tagBg = isMostExpensive ? LAB.coral : LAB.ink;
-
-          const callStartX = cx + rx * 0.92;
-          const callMidX = cx + 172;
-          const callEndX = cx + 206;
-          const labelAlpha = interpolate(itemSpring, [0.3, 1], [0, 1], {
-            extrapolateLeft: "clamp",
-            extrapolateRight: "clamp",
-          });
-
-          return (
-            <g
-              key={`${layer.name}-${idx}`}
-              opacity={interpolate(itemSpring, [0, 0.2], [0, 1], { extrapolateRight: "clamp" })}
-            >
-              {/* Cup Layer Cylinder */}
-              <g transform={`translate(${cx}, ${y})`}>
-                {/* Ground shadow */}
-                <ellipse cx={0} cy={depth + 9} rx={rx * 0.92} ry={ry * 0.72} fill="rgba(15, 23, 42, 0.08)" />
-
-                {/* Cylinder side wall */}
-                <path
-                  d={`M ${-rx} 0 A ${rx} ${ry} 0 0 0 ${rx} 0 L ${rx - 5} ${depth} A ${rx - 5} ${ry * 0.92} 0 0 1 ${-(rx - 5)} ${depth} Z`}
-                  fill={baseColor}
-                  fillOpacity={idx === 0 ? 0.25 : 0.78}
-                  stroke={LAB.ink}
-                  strokeOpacity={0.22}
-                  strokeWidth={1.6}
-                />
-                {/* Cylinder sheen */}
-                <path
-                  d={`M ${-rx} 0 A ${rx} ${ry} 0 0 0 ${rx} 0 L ${rx - 5} ${depth} A ${rx - 5} ${ry * 0.92} 0 0 1 ${-(rx - 5)} ${depth} Z`}
-                  fill="url(#lab-cup-sheen)"
-                />
-
-                {/* Top elliptical surface */}
-                <ellipse
-                  cx={0}
-                  cy={0}
-                  rx={rx}
-                  ry={ry}
-                  fill={idx === 0 ? "#FFFFFF" : baseColor}
-                  fillOpacity={idx === 0 ? 0.95 : 0.32}
-                  stroke={baseColor}
-                  strokeWidth={2.4}
-                />
-
-                {/* Layer-specific tactile detail (ice cubes on idx 1, boba pearls on bottom layer) */}
-                {idx === 1 && (
-                  <g opacity={0.85}>
-                    <rect x={-38} y={-10} width={22} height={16} rx={4} fill="#E0F2FE" stroke="#0284C7" strokeWidth={1.5} transform="rotate(-8)" />
-                    <rect x={4} y={-14} width={24} height={17} rx={4} fill="#F0F9FF" stroke="#0284C7" strokeWidth={1.5} transform="rotate(10)" />
-                    <rect x={-12} y={0} width={20} height={14} rx={4} fill="#BAE6FD" stroke="#0284C7" strokeWidth={1.5} transform="rotate(4)" />
-                  </g>
-                )}
-                {idx === count - 1 && (
-                  <g>
-                    {[-44, -24, -6, 14, 34, -32, -12, 8, 26].map((px, pi) => (
-                      <circle
-                        key={`pearl-${pi}`}
-                        cx={px}
-                        cy={pi < 5 ? 6 : 16}
-                        r={7.5}
-                        fill="#1E1B18"
-                        stroke="#F43F5E"
-                        strokeWidth={1.2}
-                      />
-                    ))}
-                  </g>
-                )}
-
-                {/* Index chip on left */}
-                <g transform={`translate(${-rx - 22}, 4)`}>
-                  <circle cx={0} cy={0} r={14} fill={LAB.card} stroke={baseColor} strokeWidth={2} />
-                  <text x={0} y={4.5} textAnchor="middle" fill={LAB.ink} fontSize={12} fontFamily={MONO_FONT} fontWeight={800}>
-                    0{idx + 1}
-                  </text>
-                </g>
-              </g>
-
-              {/* Precision CAD Leader Callout + VND Price Tag */}
-              <g opacity={labelAlpha}>
-                <circle cx={callStartX} cy={y + 4} r={4.5} fill={baseColor} stroke="#FFFFFF" strokeWidth={1.8} />
-                <polyline
-                  points={`${callStartX},${y + 4} ${callMidX},${y - 4} ${callEndX},${y - 4}`}
-                  fill="none"
-                  stroke={isMostExpensive ? LAB.coral : LAB.cyanDark}
-                  strokeWidth={2}
-                />
-
-                <g transform={`translate(${callEndX + 8}, ${y - 34})`}>
-                  <rect
-                    x={0}
-                    y={0}
-                    width={438}
-                    height={60}
-                    rx={12}
-                    fill={isMostExpensive ? "#FFF1F2" : "#F8FAFC"}
-                    stroke={isMostExpensive ? LAB.coral : "rgba(15, 23, 42, 0.14)"}
-                    strokeWidth={isMostExpensive ? 2 : 1.4}
-                  />
-                  {/* Left color accent strip */}
-                  <rect x={0} y={0} width={6} height={60} rx={3} fill={baseColor} />
-                  <text x={18} y={24} fill={LAB.ink} fontSize={17} fontWeight={800}>
-                    {layer.name}
-                  </text>
-                  <text x={18} y={46} fill={LAB.inkMuted} fontSize={13.5} fontWeight={600}>
-                    {[layer.material, layer.spec].filter(Boolean).join(" · ")}
-                  </text>
-
-                  {/* Crisp Price Tag Pill */}
-                  {layer.costLabel && (
-                    <g transform="translate(332, 13)">
-                      <rect x={0} y={0} width={94} height={34} rx={8} fill={tagBg} />
-                      <text
-                        x={47}
-                        y={22}
-                        textAnchor="middle"
-                        fill="#FFFFFF"
-                        fontSize={16}
-                        fontFamily={MONO_FONT}
-                        fontWeight={800}
-                      >
-                        {layer.costLabel}
-                      </text>
-                    </g>
-                  )}
-                </g>
-              </g>
-            </g>
-          );
-        })}
-      </svg>
-    </div>
-  );
-};
-
-/* -------------------------------------------------------------------------- */
-/* Bespoke Visual 2: Animated Thermal Receipt & Donut Markup Meter            */
-/* -------------------------------------------------------------------------- */
-
-interface CostSlice {
-  label: string;
-  amount: number;
-  color?: string;
-  isMarkup?: boolean;
-}
-
-const LabThermalReceipt: React.FC<{
-  title?: string;
-  subtitle?: string;
-  currency?: "USD" | "VND";
-  retailPrice?: number;
-  slices?: CostSlice[];
-  compact: boolean;
-}> = ({
-  title = "PHÂN TÍCH GIÁ VỐN VS GIÁ BÁN",
-  subtitle = "HÓA ĐƠN PHÒNG LAB · COGS AUDIT",
-  currency = "VND",
-  retailPrice = 65000,
-  slices = [],
-  compact,
-}) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-
-  const items: CostSlice[] =
-    slices.length > 0
-      ? slices
-      : [
-          { label: "Nguyên liệu & Bao bì", amount: 11800, color: LAB.cyan },
-          { label: "Vận hành & Lãi gộp", amount: 53200, color: LAB.coral, isMarkup: true },
-        ];
-
-  const computedTotal = items.reduce((a, s) => a + Math.max(0, s.amount), 0);
-  const total = retailPrice > 0 ? retailPrice : Math.max(1, computedTotal);
-  const cogsTotal = items.filter((s) => !s.isMarkup).reduce((a, s) => a + Math.max(0, s.amount), 0);
-  const markupTotal = Math.max(0, total - cogsTotal);
-  const markupRatio = cogsTotal > 0 ? total / cogsTotal : 1;
-  const markupPct = Math.round((markupTotal / total) * 100);
-  const cogsPct = 100 - markupPct;
-
-  const anim = spring({ frame, fps, config: { damping: 16, stiffness: 72 } });
-  const radius = 104;
-  const strokeWidth = 30;
-  const circumference = 2 * Math.PI * radius;
-  let cumFrac = 0;
-
-  const palette = [LAB.cyan, "#38BDF8", "#6366F1", LAB.coral, LAB.emerald];
-
-  return (
-    <div
-      style={{
-        width: "100%",
-        height: "100%",
-        backgroundColor: LAB.card,
-        borderRadius: 24,
-        border: `1.5px solid ${LAB.border}`,
-        boxShadow: LAB.shadow,
-        padding: compact ? "22px 22px 20px 22px" : "26px 30px",
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "space-between",
-        gap: 16,
-        position: "relative",
-        overflow: "hidden",
-      }}
-    >
-      {/* Header */}
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 12 }}>
-        <div>
-          <div style={{ fontSize: 12, fontFamily: MONO_FONT, fontWeight: 700, letterSpacing: 1.5, color: LAB.cyanDark }}>
-            {subtitle}
-          </div>
-          <div style={{ fontSize: compact ? 24 : 28, fontWeight: 800, color: LAB.ink, marginTop: 3 }}>
-            {title}
-          </div>
-        </div>
-        <div
-          style={{
-            padding: "8px 14px",
-            borderRadius: 12,
-            backgroundColor: LAB.coralSoft,
-            border: `1.5px solid ${LAB.coral}`,
-            textAlign: "right",
-            flexShrink: 0,
-          }}
-        >
-          <div style={{ fontSize: 10, fontFamily: MONO_FONT, fontWeight: 800, color: LAB.coralDark, letterSpacing: 1.2 }}>
-            MARKUP RATIO
-          </div>
-          <div style={{ fontSize: 22, fontFamily: MONO_FONT, fontWeight: 900, color: LAB.coralDark }}>
-            {markupRatio.toFixed(1)}x
-          </div>
-        </div>
-      </div>
-
-      {/* Main Split: Animated Donut + Thermal Receipt Paper */}
-      <div
-        style={{
-          display: "flex",
-          flexDirection: compact ? "column" : "row",
-          alignItems: "center",
-          gap: compact ? 16 : 26,
-          flex: 1,
-        }}
-      >
-        {/* Donut Meter */}
-        <div style={{ width: compact ? 250 : 280, height: compact ? 250 : 280, flexShrink: 0, position: "relative" }}>
-          <svg viewBox="0 0 280 280" style={{ width: "100%", height: "100%" }}>
-            <circle cx={140} cy={140} r={radius} fill="none" stroke="#E2E8F0" strokeWidth={strokeWidth} />
-            {items.map((slice, idx) => {
-              const frac = Math.max(0, slice.amount) / total;
-              const startOffset = cumFrac * circumference;
-              cumFrac += frac;
-              const dashLen = Math.max(0, frac * circumference * anim - 3);
-              const color = slice.isMarkup ? slice.color || LAB.coral : slice.color || palette[idx % palette.length];
+            {/* Exploding Cost Layers inside Cup */}
+            {cupLayers.map((cl, idx) => {
+              const rowAnim = spring({ frame: Math.max(0, frame - idx * 4), fps, config: { damping: 16, stiffness: 95 } });
+              const dy = interpolate(rowAnim, [0, 1], [-18, 0]);
+              const pathD = `M ${cx - cl.wTop / 2} ${cl.topY + dy} L ${cx + cl.wTop / 2} ${cl.topY + dy} L ${cx + cl.wBot / 2} ${cl.topY + cl.h + dy} L ${cx - cl.wBot / 2} ${cl.topY + cl.h + dy} Z`;
               return (
-                <circle
-                  key={`${slice.label}-${idx}`}
-                  cx={140}
-                  cy={140}
-                  r={radius}
-                  fill="none"
-                  stroke={color}
-                  strokeWidth={strokeWidth}
-                  strokeDasharray={`${dashLen} ${circumference}`}
-                  strokeDashoffset={-startOffset * anim}
-                  strokeLinecap="butt"
-                  transform="rotate(-90 140 140)"
-                />
+                <g key={idx} opacity={rowAnim}>
+                  <path d={pathD} fill={cl.fill} stroke={cl.stroke} strokeWidth={2.2} strokeLinejoin="round" />
+                  <path d={pathD} fill="url(#cup-glass-shine)" />
+                  <text
+                    x={cx}
+                    y={cl.topY + cl.h / 2 + dy + 6}
+                    textAnchor="middle"
+                    fill="#FFFFFF"
+                    fontSize={18}
+                    fontWeight={900}
+                    fontFamily={MONO_FONT}
+                    style={{ textShadow: "0 2px 6px rgba(0,0,0,0.9)" }}
+                  >
+                    {cl.tag}
+                  </text>
+                </g>
               );
             })}
-            <text x={140} y={118} textAnchor="middle" fill={LAB.inkSoft} fontSize={12} fontFamily={MONO_FONT} fontWeight={800}>
-              GIÁ BÁN LẺ
-            </text>
-            <text x={140} y={154} textAnchor="middle" fill={LAB.ink} fontSize={30} fontFamily={MONO_FONT} fontWeight={900}>
-              {formatVnd(total * anim, currency)}
-            </text>
-            <text x={140} y={178} textAnchor="middle" fill={LAB.cyanDark} fontSize={13} fontFamily={MONO_FONT} fontWeight={800}>
-              COGS {cogsPct}%
-            </text>
-          </svg>
-        </div>
+          </g>
+        </svg>
 
-        {/* Thermal Receipt Card */}
-        <div
-          style={{
-            flex: 1,
-            width: "100%",
-            backgroundColor: "#FAFBFD",
-            borderRadius: 16,
-            border: "1.5px dashed rgba(15, 23, 42, 0.22)",
-            padding: compact ? "16px 18px" : "20px 22px",
-            display: "flex",
-            flexDirection: "column",
-            gap: 11,
-          }}
-        >
-          <div
-            style={{
-              display: "flex",
-              justifyContent: "space-between",
-              borderBottom: "1px dashed rgba(15, 23, 42, 0.18)",
-              paddingBottom: 8,
-              fontFamily: MONO_FONT,
-              fontSize: 12,
-              fontWeight: 800,
-              color: LAB.inkSoft,
-            }}
-          >
-            <span>HẠNG MỤC CHI PHÍ</span>
-            <span>SỐ TIỀN (%)</span>
-          </div>
-
-          {items.map((slice, idx) => {
-            const pct = Math.round((slice.amount / total) * 100);
-            const color = slice.isMarkup ? slice.color || LAB.coral : slice.color || palette[idx % palette.length];
-            const rowAnim = spring({ frame: Math.max(0, frame - idx * 5), fps, config: { damping: 16, stiffness: 90 } });
+        {/* Right Breakdown List */}
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "space-between", height: "94%", gap: 8 }}>
+          {items.map((layer, idx) => {
+            const rowAnim = spring({ frame: Math.max(0, frame - idx * 4), fps, config: { damping: 16, stiffness: 100 } });
+            const col = layer.color || LAB.amber;
+            const isMax = (layer.costLabel || "").includes("3.900") || (layer.costLabel || "").includes("2.300");
             return (
-              <div key={`${slice.label}-${idx}`} style={{ opacity: rowAnim }}>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
-                  <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <span style={{ width: 10, height: 10, borderRadius: 3, backgroundColor: color, flexShrink: 0 }} />
-                    <span style={{ fontSize: 15.5, fontWeight: 700, color: LAB.ink }}>{slice.label}</span>
+              <div
+                key={idx}
+                style={{
+                  flex: 1,
+                  backgroundColor: isMax ? "rgba(245, 158, 11, 0.14)" : LAB.surfaceElevated,
+                  borderLeft: `4px solid ${col}`,
+                  borderRadius: 10,
+                  padding: "8px 14px",
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  opacity: rowAnim,
+                  transform: `translateX(${interpolate(rowAnim, [0, 1], [22, 0])}px)`,
+                }}
+              >
+                <div style={{ paddingRight: 8 }}>
+                  <div style={{ fontSize: compact ? 18 : 16, fontWeight: 800, color: LAB.ink, lineHeight: 1.2 }}>
+                    {layer.name}
                   </div>
-                  <div style={{ display: "flex", alignItems: "baseline", gap: 6, flexShrink: 0 }}>
-                    <span style={{ fontSize: 17, fontFamily: MONO_FONT, fontWeight: 800, color: slice.isMarkup ? LAB.coralDark : LAB.ink }}>
-                      {formatVnd(slice.amount * rowAnim, currency)}
-                    </span>
-                    <span style={{ fontSize: 12, fontFamily: MONO_FONT, fontWeight: 700, color: LAB.inkSoft }}>
-                      {pct}%
-                    </span>
+                  <div style={{ fontSize: compact ? 13 : 12, fontWeight: 600, color: LAB.inkMuted, marginTop: 2 }}>
+                    {layer.spec || layer.material}
                   </div>
                 </div>
-                <div style={{ height: 6, borderRadius: 999, backgroundColor: "#E2E8F0", marginTop: 6, overflow: "hidden" }}>
-                  <div
-                    style={{
-                      height: "100%",
-                      width: `${interpolate(rowAnim, [0, 1], [0, Math.max(4, pct)])}%`,
-                      backgroundColor: color,
-                      borderRadius: 999,
-                    }}
-                  />
+                <div
+                  style={{
+                    fontFamily: MONO_FONT,
+                    fontSize: compact ? 22 : 20,
+                    fontWeight: 900,
+                    color: isMax ? LAB.amberBright : col,
+                    flexShrink: 0,
+                  }}
+                >
+                  {layer.costLabel}
                 </div>
               </div>
             );
@@ -712,208 +258,337 @@ const LabThermalReceipt: React.FC<{
         </div>
       </div>
 
-      {/* Bottom Stacked COGS vs Markup Meter */}
-      <div>
-        <div style={{ display: "flex", justifyContent: "space-between", fontSize: 13, fontFamily: MONO_FONT, fontWeight: 800, marginBottom: 6 }}>
-          <span style={{ color: LAB.cyanDark }}>
-            GIÁ VỐN / CHI PHÍ: {formatVnd(cogsTotal, currency)} ({cogsPct}%)
-          </span>
-          <span style={{ color: LAB.coralDark }}>
-            PHẦN CHÊNH / LÃI: {formatVnd(markupTotal, currency)} ({markupPct}%)
-          </span>
-        </div>
-        <div style={{ height: 14, borderRadius: 999, backgroundColor: "#E2E8F0", display: "flex", overflow: "hidden" }}>
-          <div style={{ width: `${cogsPct * anim}%`, backgroundColor: LAB.cyan, height: "100%" }} />
-          <div style={{ width: `${markupPct * anim}%`, backgroundColor: LAB.coral, height: "100%" }} />
-        </div>
+      {/* Bottom Total Bar */}
+      <div
+        style={{
+          marginTop: 12,
+          padding: "12px 18px",
+          borderRadius: 12,
+          backgroundColor: "#0B0D11",
+          border: `1.5px solid ${LAB.borderAmber}`,
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          opacity: reveal,
+        }}
+      >
+        <span style={{ fontFamily: MONO_FONT, fontSize: 15, fontWeight: 800, color: LAB.inkMuted }}>
+          TỔNG NGUYÊN LIỆU + VỎ LY (18,2%)
+        </span>
+        <span style={{ fontFamily: MONO_FONT, fontSize: 28, fontWeight: 900, color: LAB.amberBright }}>
+          11.800đ
+        </span>
       </div>
     </div>
   );
 };
 
 /* -------------------------------------------------------------------------- */
-/* Bespoke Visual 3: Lab Bar Chart, Line Chart, SplitCompare, Blueprint Card  */
+/* Module 2: Thermal Cafe Receipt Slicer (ReceiptSliceV8)                     */
 /* -------------------------------------------------------------------------- */
 
-const LabBarChart: React.FC<{
-  title?: string;
-  subtitle?: string;
-  unit?: string;
-  bars?: Array<{ label: string; value: number; displayValue?: string; highlight?: boolean; isDanger?: boolean }>;
-  compact: boolean;
-}> = ({ title = "SO SÁNH CHI PHÍ", subtitle = "LAB TELEMETRY", unit = "đ", bars = [], compact }) => {
+const ReceiptSliceV8: React.FC<{ vp: Record<string, any>; compact: boolean }> = ({ vp, compact }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const maxVal = Math.max(...bars.map((b) => Math.abs(b.value)), 1);
+  const enter = spring({ frame, fps, config: { damping: 16, stiffness: 86 } });
+
+  const slices: Array<{ label: string; amount: number; color?: string; isMarkup?: boolean }> =
+    Array.isArray(vp.slices) && vp.slices.length > 0
+      ? vp.slices
+      : [
+          { label: "Nguyên liệu & Bao bì (18,2%)", amount: 11800, color: "#38BDF8" },
+          { label: "Mặt bằng & Nhân sự (35%)", amount: 22800, color: "#F59E0B" },
+          { label: "App giao hàng & Voucher (22%)", amount: 14300, color: "#EF4444" },
+          { label: "Điện, POS, Hao hụt & Thuế (9,7%)", amount: 6300, color: "#94A3B8" },
+          { label: "Lãi ròng chủ quán (15,1%)", amount: 9800, color: "#10B981", isMarkup: true },
+        ];
+  const total = Number(vp.retailPrice) || 65000;
+  const currency = vp.currency === "USD" ? "USD" : "VND";
 
   return (
     <div
       style={{
         width: "100%",
         height: "100%",
-        backgroundColor: LAB.card,
-        borderRadius: 24,
-        border: `1.5px solid ${LAB.border}`,
-        boxShadow: LAB.shadow,
-        padding: compact ? "22px 22px" : "26px 30px",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "space-between",
+        gap: 14,
       }}
     >
-      <div>
-        <div style={{ fontSize: 12, fontFamily: MONO_FONT, fontWeight: 700, letterSpacing: 1.5, color: LAB.cyanDark }}>
-          {subtitle}
+      {/* Top Dark Proportional Bar Card */}
+      <div
+        style={{
+          backgroundColor: LAB.surface,
+          borderRadius: 16,
+          border: `1.5px solid ${LAB.border}`,
+          padding: "16px 20px",
+          opacity: enter,
+        }}
+      >
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 10 }}>
+          <span style={{ fontFamily: MONO_FONT, fontSize: 13, fontWeight: 800, color: LAB.amber, letterSpacing: 1.5 }}>
+            {vp.title || "PHÂN RÃ HÓA ĐƠN 65.000Đ"}
+          </span>
+          <span style={{ fontFamily: MONO_FONT, fontSize: 24, fontWeight: 900, color: LAB.ink }}>
+            {formatVnd(total, currency)}
+          </span>
         </div>
-        <div style={{ fontSize: compact ? 24 : 28, fontWeight: 800, color: LAB.ink, marginTop: 4 }}>
-          {title}
+        <div style={{ height: 22, borderRadius: 6, overflow: "hidden", display: "flex", backgroundColor: "#0B0D11" }}>
+          {slices.map((s, idx) => (
+            <div
+              key={idx}
+              style={{
+                width: `${(s.amount / total) * 100 * enter}%`,
+                height: "100%",
+                backgroundColor: s.color || LAB.amber,
+                borderRight: "2px solid #101216",
+              }}
+            />
+          ))}
         </div>
       </div>
 
-      <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: compact ? 16 : 18, marginTop: 12 }}>
-        {bars.map((bar, idx) => {
-          const anim = spring({ frame: Math.max(0, frame - idx * 4), fps, config: { damping: 16, stiffness: 88 } });
-          const pct = Math.max(8, (Math.abs(bar.value) / maxVal) * 100);
-          const color = bar.isDanger ? LAB.coral : bar.highlight ? LAB.cyan : "#334155";
-          return (
-            <div key={`${bar.label}-${idx}`} style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
-                <span style={{ fontSize: compact ? 18 : 20, fontWeight: 800, color: LAB.ink }}>{bar.label}</span>
+      {/* Physical Serrated Thermal Paper Cafe Receipt */}
+      <div
+        style={{
+          flex: 1,
+          backgroundColor: LAB.paper,
+          color: LAB.paperInk,
+          padding: compact ? "22px 24px" : "24px 28px",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          clipPath:
+            "polygon(0% 0%, 4% 1.5%, 8% 0%, 12% 1.5%, 16% 0%, 20% 1.5%, 24% 0%, 28% 1.5%, 32% 0%, 36% 1.5%, 40% 0%, 44% 1.5%, 48% 0%, 52% 1.5%, 56% 0%, 60% 1.5%, 64% 0%, 68% 1.5%, 72% 0%, 76% 1.5%, 80% 0%, 84% 1.5%, 88% 0%, 92% 1.5%, 96% 0%, 100% 1.5%, 100% 98.5%, 96% 100%, 92% 98.5%, 88% 100%, 84% 98.5%, 80% 100%, 76% 98.5%, 72% 100%, 68% 98.5%, 64% 100%, 60% 98.5%, 56% 100%, 52% 98.5%, 48% 100%, 44% 98.5%, 40% 100%, 36% 98.5%, 32% 100%, 28% 98.5%, 24% 100%, 20% 98.5%, 16% 100%, 12% 98.5%, 8% 100%, 4% 98.5%, 0% 100%)",
+          boxShadow: "0 24px 55px rgba(0,0,0,0.65)",
+          transform: `translateY(${interpolate(enter, [0, 1], [18, 0])}px)`,
+        }}
+      >
+        <div style={{ textAlign: "center", borderBottom: "2px dashed rgba(23,20,18,0.28)", paddingBottom: 12 }}>
+          <div style={{ fontFamily: MONO_FONT, fontSize: 18, fontWeight: 900, letterSpacing: 2 }}>
+            PHIẾU BÓC TÁCH GIÁ VỐN · POS
+          </div>
+          <div style={{ fontFamily: MONO_FONT, fontSize: 12.5, fontWeight: 700, color: "#57534E", marginTop: 2 }}>
+            {vp.subtitle || "1x OOLONG TRÂN CHÂU SIZE L (700ML)"}
+          </div>
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column", gap: 12, margin: "12px 0" }}>
+          {slices.map((s, idx) => {
+            const rowAnim = spring({ frame: Math.max(0, frame - idx * 5), fps, config: { damping: 16, stiffness: 95 } });
+            const isProfit = Boolean(s.isMarkup);
+            return (
+              <div
+                key={idx}
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  padding: isProfit ? "12px 14px" : "8px 10px",
+                  borderRadius: 8,
+                  backgroundColor: isProfit ? "rgba(16, 185, 129, 0.16)" : "rgba(23,20,18,0.04)",
+                  borderLeft: `5px solid ${s.color || LAB.amber}`,
+                  opacity: rowAnim,
+                }}
+              >
+                <span style={{ fontSize: compact ? 19 : 18, fontWeight: isProfit ? 900 : 700, color: LAB.paperInk }}>
+                  {s.label}
+                </span>
                 <span
                   style={{
-                    fontSize: compact ? 19 : 21,
                     fontFamily: MONO_FONT,
+                    fontSize: compact ? 23 : 21,
                     fontWeight: 900,
-                    color: bar.isDanger ? LAB.coralDark : bar.highlight ? LAB.cyanDark : LAB.ink,
+                    color: isProfit ? "#047857" : "#991B1B",
                   }}
                 >
-                  {bar.displayValue || `${bar.value}${unit}`}
+                  {isProfit ? "" : "-"}
+                  {formatVnd(s.amount * rowAnim, currency)}
                 </span>
               </div>
-              <div style={{ height: compact ? 26 : 30, borderRadius: 10, backgroundColor: "#EBF1F6", overflow: "hidden", position: "relative" }}>
-                <div
-                  style={{
-                    height: "100%",
-                    width: `${pct * anim}%`,
-                    background: bar.isDanger
-                      ? "linear-gradient(90deg, #FB7185 0%, #F43F5E 100%)"
-                      : bar.highlight
-                      ? "linear-gradient(90deg, #22D3EE 0%, #06B6D4 100%)"
-                      : "linear-gradient(90deg, #64748B 0%, #334155 100%)",
-                    borderRadius: 10,
-                  }}
-                />
-              </div>
-            </div>
-          );
-        })}
+            );
+          })}
+        </div>
+
+        <div style={{ borderTop: "2px dashed rgba(23,20,18,0.28)", paddingTop: 12, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+          <span style={{ fontFamily: MONO_FONT, fontSize: 15, fontWeight: 900, color: "#44403C" }}>
+            LÃI RÒNG CÒN LẠI / LY
+          </span>
+          <span style={{ fontFamily: MONO_FONT, fontSize: 34, fontWeight: 900, color: "#047857" }}>
+            {formatVnd((slices.find((x) => x.isMarkup)?.amount ?? 9800) * enter, currency)}
+          </span>
+        </div>
       </div>
     </div>
   );
 };
 
-const LabLineChart: React.FC<{
-  title?: string;
-  subtitle?: string;
-  unit?: string;
-  points?: Array<{ label: string; value: number; callout?: string; isDanger?: boolean }>;
-  compact: boolean;
-}> = ({ title = "ĐIỂM HÒA VỐN", subtitle = "UNIT ECONOMICS CURVE", unit = "tr", points = [], compact }) => {
+/* -------------------------------------------------------------------------- */
+/* Module 3: Dark Head-to-Head Card (SplitCompareV8)                          */
+/* -------------------------------------------------------------------------- */
+
+const DarkSplitCompareV8: React.FC<{ vp: Record<string, any>; compact: boolean }> = ({ vp, compact }) => {
   const frame = useCurrentFrame();
-  const progress = interpolate(frame, [6, 52], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const { fps } = useVideoConfig();
+  const anim = spring({ frame, fps, config: { damping: 16, stiffness: 100 } });
+  const left = vp.left || { title: "BẠN TRẢ TẠI QUẦY", badge: "GIÁ MENU", value: "65.000đ", bullets: [] };
+  const right = vp.right || { title: "GIÁ VỐN TRỰC TIẾP", badge: "COGS 18,2%", value: "11.800đ", bullets: [], isWinner: true };
 
-  const pts = points.length > 1 ? points : [{ label: "A", value: 0 }, { label: "B", value: 10 }];
-  const values = pts.map((p) => p.value);
-  const minV = Math.min(...values, 0);
-  const maxV = Math.max(...values, 10);
-  const range = Math.max(1, maxV - minV);
+  const renderCard = (side: any, isWin: boolean) => {
+    const col = isWin ? LAB.emerald : LAB.crimson;
+    return (
+      <div
+        style={{
+          flex: 1,
+          backgroundColor: LAB.surface,
+          borderRadius: 16,
+          border: `1.5px solid ${isWin ? "rgba(16,185,129,0.5)" : "rgba(239,68,68,0.45)"}`,
+          borderTop: `5px solid ${col}`,
+          padding: compact ? "22px 22px" : "24px 26px",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          gap: 12,
+          opacity: anim,
+          transform: `translateY(${interpolate(anim, [0, 1], [18, 0])}px)`,
+        }}
+      >
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
+          <div>
+            <span style={{ fontFamily: MONO_FONT, fontSize: 12.5, fontWeight: 900, color: col, letterSpacing: 1.5 }}>
+              {side.badge}
+            </span>
+            <div style={{ fontSize: compact ? 28 : 26, fontWeight: 900, color: LAB.ink, marginTop: 4 }}>{side.title}</div>
+          </div>
+          <div style={{ fontFamily: MONO_FONT, fontSize: compact ? 52 : 48, fontWeight: 900, color: col, lineHeight: 1 }}>
+            {side.value}
+          </div>
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+          {(side.bullets || []).map((b: string, i: number) => (
+            <div
+              key={i}
+              style={{
+                padding: "9px 14px",
+                borderRadius: 8,
+                backgroundColor: "rgba(255,255,255,0.04)",
+                fontSize: compact ? 19 : 16,
+                fontWeight: 600,
+                color: LAB.ink,
+              }}
+            >
+              <span style={{ color: col, fontWeight: 900, marginRight: 8 }}>▸</span>
+              {b}
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  };
 
-  const W = 820;
-  const H = 430;
-  const padX = 76;
-  const padY = 58;
-  const plotW = W - padX * 2;
-  const plotH = H - padY * 2;
+  return (
+    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: compact ? "column" : "row", gap: 16, position: "relative" }}>
+      {renderCard(left, Boolean(left.isWinner))}
+      {renderCard(right, Boolean(right.isWinner))}
+    </div>
+  );
+};
 
-  const coords = pts.map((p, i) => ({
-    x: padX + (i / (pts.length - 1)) * plotW,
-    y: padY + plotH - ((p.value - minV) / range) * plotH,
+/* -------------------------------------------------------------------------- */
+/* Module 4: Break-Even Gauge & P&L Curve (BreakEvenGaugeV8)                  */
+/* -------------------------------------------------------------------------- */
+
+const BreakEvenGaugeV8: React.FC<{ vp: Record<string, any>; compact: boolean }> = ({ vp, compact }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const draw = interpolate(frame, [4, 46], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const points: Array<{ label: string; value: number; callout?: string; isDanger?: boolean }> =
+    Array.isArray(vp.points) && vp.points.length >= 2
+      ? vp.points
+      : [
+          { label: "100 ly", value: -28, callout: "LỖ -28TR", isDanger: true },
+          { label: "150 ly", value: -8 },
+          { label: "180 ly", value: 4, callout: "HÒA VỐN" },
+          { label: "250 ly", value: 42 },
+          { label: "350 ly", value: 98, callout: "+98TR" },
+        ];
+  const minV = Math.min(...points.map((p) => p.value), -30);
+  const maxV = Math.max(...points.map((p) => p.value), 100) * 1.15;
+  const span = Math.max(1, maxV - minV);
+
+  const vbW = 860;
+  const vbH = 440;
+  const padL = 78;
+  const padR = 52;
+  const padT = 56;
+  const padB = 64;
+  const plotW = vbW - padL - padR;
+  const plotH = vbH - padT - padB;
+  const zeroY = padT + plotH - ((0 - minV) / span) * plotH;
+
+  const coords = points.map((p, i) => ({
     ...p,
+    x: padL + (i / (points.length - 1)) * plotW,
+    y: padT + plotH - ((p.value - minV) / span) * plotH,
   }));
-
-  const zeroY = padY + plotH - ((0 - minV) / range) * plotH;
-  const lineD = coords.map((c, i) => `${i === 0 ? "M" : "L"} ${c.x} ${c.y}`).join(" ");
-  const areaD = `${lineD} L ${coords[coords.length - 1].x} ${zeroY} L ${coords[0].x} ${zeroY} Z`;
+  const dLine = coords.map((c, i) => `${i === 0 ? "M" : "L"} ${c.x} ${c.y}`).join(" ");
 
   return (
     <div
       style={{
         width: "100%",
         height: "100%",
-        backgroundColor: LAB.card,
-        borderRadius: 24,
+        backgroundColor: LAB.surface,
+        borderRadius: 18,
         border: `1.5px solid ${LAB.border}`,
-        boxShadow: LAB.shadow,
-        padding: compact ? "22px 22px" : "26px 30px",
+        padding: compact ? "22px 20px" : "26px 28px",
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",
       }}
     >
-      <div>
-        <div style={{ fontSize: 12, fontFamily: MONO_FONT, fontWeight: 700, letterSpacing: 1.5, color: LAB.cyanDark }}>
-          {subtitle}
+      {/* Hero Break-Even KPI Banner */}
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: `1px solid ${LAB.border}`, paddingBottom: 14 }}>
+        <div>
+          <div style={{ fontFamily: MONO_FONT, fontSize: 13, fontWeight: 800, color: LAB.amber, letterSpacing: 1.6 }}>
+            NGƯỠNG SINH TỬ MẶT BẰNG
+          </div>
+          <div style={{ fontSize: compact ? 24 : 26, fontWeight: 900, color: LAB.ink, marginTop: 4 }}>
+            {vp.title || "LỢI NHUẬN THÁNG THEO SẢN LƯỢNG"}
+          </div>
         </div>
-        <div style={{ fontSize: compact ? 24 : 28, fontWeight: 800, color: LAB.ink, marginTop: 4 }}>
-          {title}
+        <div style={{ textAlign: "right" }}>
+          <div style={{ fontFamily: MONO_FONT, fontSize: 40, fontWeight: 900, color: LAB.emerald, lineHeight: 1 }}>
+            180 LY
+          </div>
+          <div style={{ fontFamily: MONO_FONT, fontSize: 12, fontWeight: 800, color: LAB.inkMuted }}>/ NGÀY HÒA VỐN</div>
         </div>
       </div>
 
-      <svg viewBox={`0 0 ${W} ${H}`} style={{ width: "100%", flex: 1, overflow: "visible" }}>
-        <defs>
-          <linearGradient id="lab-area-fill" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stopColor={LAB.cyan} stopOpacity="0.28" />
-            <stop offset="100%" stopColor={LAB.cyan} stopOpacity="0.02" />
-          </linearGradient>
-        </defs>
-
-        {/* Horizontal reference lines */}
-        {[0, 0.25, 0.5, 0.75, 1].map((t, idx) => {
-          const gy = padY + plotH * t;
-          return <line key={idx} x1={padX} y1={gy} x2={W - padX} y2={gy} stroke="rgba(15, 23, 42, 0.08)" strokeWidth={1.2} />;
-        })}
-
-        {/* Zero break-even axis */}
-        <line x1={padX} y1={zeroY} x2={W - padX} y2={zeroY} stroke={LAB.coral} strokeWidth={2} strokeDasharray="7 5" />
-        <text x={padX - 10} y={zeroY + 4} textAnchor="end" fill={LAB.coralDark} fontSize={12} fontFamily={MONO_FONT} fontWeight={800}>
-          0{unit}
+      {/* Curve SVG */}
+      <svg viewBox={`0 0 ${vbW} ${vbH}`} style={{ width: "100%", flex: 1, overflow: "visible", marginTop: 10 }}>
+        {/* Danger Zone below 0 */}
+        <rect x={padL} y={zeroY} width={plotW} height={padT + plotH - zeroY} fill="rgba(239, 68, 68, 0.10)" />
+        <line x1={padL} y1={zeroY} x2={vbW - padR} y2={zeroY} stroke={LAB.crimson} strokeWidth={2.5} strokeDasharray="8 6" />
+        <text x={padL + 10} y={zeroY - 10} fill="#FCA5A5" fontSize={14} fontWeight={900} fontFamily={MONO_FONT}>
+          ĐIỂM HÒA VỐN (0 ĐỒNG)
         </text>
 
-        <path d={areaD} fill="url(#lab-area-fill)" opacity={progress} />
-        <path
-          d={lineD}
-          fill="none"
-          stroke={LAB.cyanDark}
-          strokeWidth={5}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeDasharray={1800}
-          strokeDashoffset={1800 * (1 - progress)}
-        />
+        <path d={dLine} fill="none" stroke={LAB.emerald} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={1800} strokeDashoffset={1800 * (1 - draw)} />
 
         {coords.map((c, idx) => {
-          const dotVisible = progress >= idx / Math.max(1, coords.length - 1) * 0.85;
-          const color = c.isDanger || c.value < 0 ? LAB.coral : LAB.cyanDark;
+          const pop = spring({ frame: Math.max(0, frame - idx * 5), fps, config: { damping: 14, stiffness: 120 } });
+          const col = c.value < 0 ? LAB.crimson : LAB.emerald;
           return (
-            <g key={idx} opacity={dotVisible ? 1 : 0}>
-              <circle cx={c.x} cy={c.y} r={9} fill="#FFFFFF" stroke={color} strokeWidth={4} />
-              <text x={c.x} y={H - 14} textAnchor="middle" fill={LAB.inkMuted} fontSize={15} fontWeight={700}>
+            <g key={idx} opacity={pop}>
+              <circle cx={c.x} cy={c.y} r={9} fill={LAB.bg} stroke={col} strokeWidth={4} />
+              <text x={c.x} y={vbH - 14} textAnchor="middle" fill={LAB.ink} fontSize={17} fontWeight={800}>
                 {c.label}
               </text>
               {c.callout && (
-                <g transform={`translate(${c.x}, ${c.y - 24})`}>
-                  <rect x={-64} y={-22} width={128} height={26} rx={7} fill={color} />
-                  <text x={0} y={-5} textAnchor="middle" fill="#FFFFFF" fontSize={12} fontFamily={MONO_FONT} fontWeight={800}>
+                <g transform={`translate(${c.x}, ${c.y - 34})`}>
+                  <rect x={-52} y={-15} width={104} height={26} rx={5} fill={col} />
+                  <text x={0} y={3} textAnchor="middle" fill="#0B0D11" fontSize={13.5} fontWeight={900} fontFamily={MONO_FONT}>
                     {c.callout}
                   </text>
                 </g>
@@ -926,543 +601,105 @@ const LabLineChart: React.FC<{
   );
 };
 
-interface SplitSide {
-  title: string;
-  badge?: string;
-  value?: string;
-  bullets?: string[];
-  isWinner?: boolean;
-}
-
-const LabSplitCompare: React.FC<{
-  title?: string;
-  left?: SplitSide;
-  right?: SplitSide;
-  compact: boolean;
-}> = ({ title = "SO SÁNH GIÁ TRỊ", left, right, compact }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const leftAnim = spring({ frame, fps, config: { damping: 16, stiffness: 90 } });
-  const rightAnim = spring({ frame: Math.max(0, frame - 7), fps, config: { damping: 16, stiffness: 90 } });
-
-  const renderSide = (side: SplitSide | undefined, anim: number, isRight: boolean) => {
-    if (!side) return null;
-    const accent = side.isWinner ? LAB.cyanDark : LAB.coral;
-    const tint = side.isWinner ? LAB.cyanSoft : LAB.coralSoft;
-    return (
-      <div
-        style={{
-          flex: 1,
-          backgroundColor: LAB.card,
-          borderRadius: 20,
-          border: `2px solid ${side.isWinner ? LAB.cyan : "rgba(244, 63, 94, 0.35)"}`,
-          boxShadow: LAB.shadow,
-          padding: compact ? "22px 18px" : "26px 24px",
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          gap: 14,
-          transform: `translateY(${interpolate(anim, [0, 1], [24, 0])}px)`,
-          opacity: anim,
-          position: "relative",
-          overflow: "hidden",
-        }}
-      >
-        <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 7, backgroundColor: accent }} />
-        <div>
-          <span
-            style={{
-              display: "inline-block",
-              padding: "4px 10px",
-              borderRadius: 6,
-              backgroundColor: tint,
-              color: accent,
-              fontSize: 12,
-              fontFamily: MONO_FONT,
-              fontWeight: 800,
-              letterSpacing: 1.2,
-            }}
-          >
-            {side.badge || (isRight ? "COGS" : "RETAIL")}
-          </span>
-          <div style={{ fontSize: compact ? 21 : 24, fontWeight: 800, color: LAB.ink, marginTop: 10 }}>
-            {side.title}
-          </div>
-          {side.value && (
-            <div style={{ fontSize: compact ? 40 : 48, fontFamily: MONO_FONT, fontWeight: 900, color: accent, marginTop: 8 }}>
-              {side.value}
-            </div>
-          )}
-        </div>
-        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-          {(side.bullets || []).map((b, i) => (
-            <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: 8, fontSize: compact ? 15.5 : 17, color: LAB.inkMuted, fontWeight: 600 }}>
-              <span style={{ color: accent, fontWeight: 900 }}>{side.isWinner ? "✓" : "✕"}</span>
-              <span>{b}</span>
-            </div>
-          ))}
-        </div>
-      </div>
-    );
-  };
-
-  return (
-    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", gap: 14 }}>
-      <div style={{ fontSize: 13, fontFamily: MONO_FONT, fontWeight: 800, letterSpacing: 1.8, color: LAB.cyanDark }}>
-        {title}
-      </div>
-      <div style={{ flex: 1, display: "flex", gap: compact ? 14 : 22, position: "relative" }}>
-        {renderSide(left, leftAnim, false)}
-        <div
-          style={{
-            position: "absolute",
-            left: "50%",
-            top: "50%",
-            transform: "translate(-50%, -50%)",
-            width: 52,
-            height: 52,
-            borderRadius: "50%",
-            backgroundColor: LAB.ink,
-            color: "#FFFFFF",
-            border: "3px solid #FFFFFF",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontFamily: MONO_FONT,
-            fontWeight: 900,
-            fontSize: 17,
-            boxShadow: "0 8px 22px rgba(15, 23, 42, 0.28)",
-            zIndex: 4,
-          }}
-        >
-          VS
-        </div>
-        {renderSide(right, rightAnim, true)}
-      </div>
-    </div>
-  );
-};
-
-const LabBenchmarkDoc: React.FC<{
-  masthead?: string;
-  date?: string;
-  docType?: string;
-  headline?: string;
-  excerptBefore?: string;
-  highlightedText?: string;
-  excerptAfter?: string;
-  compact: boolean;
-}> = ({ masthead, date, docType, headline, excerptBefore, highlightedText, excerptAfter, compact }) => {
-  const frame = useCurrentFrame();
-  const sweep = interpolate(frame, [10, 48], [0, 100], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-
-  return (
-    <div
-      style={{
-        width: "100%",
-        height: "100%",
-        backgroundColor: LAB.card,
-        borderRadius: 24,
-        border: `1.5px solid ${LAB.border}`,
-        boxShadow: LAB.shadow,
-        padding: compact ? "26px 26px" : "32px 38px",
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "space-between",
-        position: "relative",
-        overflow: "hidden",
-      }}
-    >
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: `2px solid ${LAB.ink}`, paddingBottom: 12 }}>
-        <span style={{ fontSize: 13, fontFamily: MONO_FONT, fontWeight: 800, color: LAB.ink, letterSpacing: 1.2 }}>
-          {masthead || "LAB BENCHMARK REPORT"}
-        </span>
-        <span style={{ fontSize: 12, fontFamily: MONO_FONT, fontWeight: 800, color: LAB.cyanDark }}>
-          {docType || "AUDIT"} · {date || "2025"}
-        </span>
-      </div>
-
-      <div style={{ fontSize: compact ? 28 : 34, fontWeight: 800, color: LAB.ink, lineHeight: 1.22, marginTop: 18 }}>
-        {headline}
-      </div>
-
-      <div style={{ fontSize: compact ? 21 : 24, lineHeight: 1.58, color: LAB.inkMuted, fontWeight: 600, flex: 1, marginTop: 18 }}>
-        {excerptBefore}
-        {highlightedText && (
-          <span
-            style={{
-              backgroundImage: `linear-gradient(90deg, rgba(6, 182, 212, 0.28) ${sweep}%, transparent ${sweep}%)`,
-              color: LAB.ink,
-              fontWeight: 800,
-              padding: "2px 6px",
-              borderRadius: 6,
-            }}
-          >
-            {highlightedText}
-          </span>
-        )}
-        {excerptAfter}
-      </div>
-
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: 12, borderTop: `1px solid ${LAB.border}` }}>
-        <span style={{ fontSize: 12, fontFamily: MONO_FONT, fontWeight: 700, color: LAB.inkSoft }}>
-          VERIFIED UNIT ECONOMICS · BÒ BÓC GIÁ LAB
-        </span>
-        <span
-          style={{
-            padding: "4px 10px",
-            borderRadius: 6,
-            backgroundColor: LAB.coralSoft,
-            color: LAB.coralDark,
-            fontSize: 12,
-            fontFamily: MONO_FONT,
-            fontWeight: 800,
-          }}
-        >
-          KEY FINDING
-        </span>
-      </div>
-    </div>
-  );
-};
-
-const LabSchematicCard: React.FC<{
-  src?: string;
-  headline: string;
-  caption?: string;
-  credit?: string;
-  compact: boolean;
-}> = ({ src, headline, caption, credit, compact }) => {
-  const frame = useCurrentFrame();
-  const spin = interpolate(frame, [0, 180], [0, 360]);
-  const scale = interpolate(frame, [0, 120], [1.0, 1.07], { extrapolateRight: "clamp" });
-  const resolvedSrc = src
-    ? src.startsWith("http://") || src.startsWith("https://") || src.startsWith("data:")
-      ? src
-      : staticFile(src.replace(/^\/+/, ""))
-    : null;
-
-  return (
-    <div
-      style={{
-        width: "100%",
-        height: "100%",
-        backgroundColor: LAB.card,
-        borderRadius: 24,
-        border: `1.5px solid ${LAB.border}`,
-        boxShadow: LAB.shadow,
-        overflow: "hidden",
-        position: "relative",
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "space-between",
-        padding: resolvedSrc ? 0 : compact ? 28 : 34,
-      }}
-    >
-      {resolvedSrc ? (
-        <Img src={resolvedSrc} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${scale})` }} />
-      ) : (
-        <>
-          {/* Technical CAD X-Ray Boba Cup Schematic */}
-          <div style={{ display: "flex", justifyContent: "space-between", fontFamily: MONO_FONT, fontSize: 12, fontWeight: 800, color: LAB.cyanDark }}>
-            <span>CAD-SPEC · 700ML VESSEL</span>
-            <span>SCALE 1:1 · ±0.5%</span>
-          </div>
-
-          <svg viewBox="0 0 600 420" style={{ width: "100%", flex: 1 }}>
-            {/* Rotating calibration reticle */}
-            <g transform={`translate(300, 210) rotate(${spin * 0.25})`}>
-              <circle cx={0} cy={0} r={148} fill="none" stroke={LAB.cyan} strokeOpacity={0.25} strokeWidth={1.6} strokeDasharray="10 8" />
-              <circle cx={0} cy={0} r={116} fill="none" stroke={LAB.ink} strokeOpacity={0.1} strokeWidth={1.2} />
-            </g>
-
-            {/* Cup wireframe silhouette */}
-            <g transform="translate(300, 215)">
-              <rect x={14} y={-158} width={14} height={95} rx={5} fill={LAB.ink} transform="rotate(10)" />
-              <path d="M -78 -86 L 78 -86 L 56 108 L -56 108 Z" fill="#E0F2FE" fillOpacity={0.5} stroke={LAB.ink} strokeWidth={3} />
-              <ellipse cx={0} cy={-86} rx={78} ry={16} fill="#FFFFFF" stroke={LAB.cyanDark} strokeWidth={3} />
-              <path d="M -68 -24 L 68 -24 L 60 56 L -60 56 Z" fill={LAB.cyan} fillOpacity={0.22} />
-              {/* Pearls */}
-              {[-34, -16, 2, 20, 36, -24, -6, 12, 28].map((px, i) => (
-                <circle key={i} cx={px} cy={i < 5 ? 82 : 95} r={7} fill={LAB.ink} />
-              ))}
-              {/* Dimension lines */}
-              <line x1={-118} y1={-86} x2={-118} y2={108} stroke={LAB.coral} strokeWidth={1.8} />
-              <line x1={-126} y1={-86} x2={-110} y2={-86} stroke={LAB.coral} strokeWidth={1.8} />
-              <line x1={-126} y1={108} x2={-110} y2={108} stroke={LAB.coral} strokeWidth={1.8} />
-              <text x={-130} y={14} textAnchor="end" fill={LAB.coralDark} fontSize={14} fontFamily={MONO_FONT} fontWeight={800}>
-                165mm
-              </text>
-
-              <line x1={-78} y1={-122} x2={78} y2={-122} stroke={LAB.cyanDark} strokeWidth={1.8} />
-              <text x={0} y={-130} textAnchor="middle" fill={LAB.cyanDark} fontSize={14} fontFamily={MONO_FONT} fontWeight={800}>
-                Ø 95mm · 700ml
-              </text>
-            </g>
-          </svg>
-
-          <div style={{ borderTop: `1px solid ${LAB.border}`, paddingTop: 14, display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 12 }}>
-            <div style={{ fontSize: compact ? 20 : 22, fontWeight: 800, color: LAB.ink, lineHeight: 1.3 }}>
-              {caption || headline}
-            </div>
-            {credit && (
-              <div style={{ fontSize: 12, fontFamily: MONO_FONT, fontWeight: 800, color: LAB.cyanDark, flexShrink: 0 }}>
-                {credit}
-              </div>
-            )}
-          </div>
-        </>
-      )}
-    </div>
-  );
-};
-
 /* -------------------------------------------------------------------------- */
-/* BullHost Lab Frame Badge                                                   */
-/* -------------------------------------------------------------------------- */
-
-const LabBullBadge: React.FC<{ cowMood: CowMood; compact: boolean }> = ({ cowMood, compact }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const mapping = COW_MOOD_MAP[cowMood] || COW_MOOD_MAP.explaining;
-  const pop = spring({ frame, fps, config: { damping: 14, stiffness: 115 } });
-  const mouthOpen = 0.25 + Math.abs(Math.sin(frame * 0.28)) * 0.55;
-  const size = compact ? 168 : 186;
-
-  return (
-    <div
-      style={{
-        position: "absolute",
-        right: compact ? 34 : 44,
-        bottom: compact ? 255 : 38,
-        zIndex: 25,
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        transform: `scale(${pop})`,
-        transformOrigin: "bottom right",
-      }}
-    >
-      <div
-        style={{
-          width: size,
-          height: size,
-          borderRadius: "50%",
-          backgroundColor: "#FFFFFF",
-          border: `3.5px solid ${LAB.cyan}`,
-          boxShadow: "0 14px 32px rgba(15, 23, 42, 0.16), 0 0 0 6px rgba(6, 182, 212, 0.12)",
-          overflow: "hidden",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-        }}
-      >
-        <BullHost
-          mood={mapping.mood}
-          pose={mapping.pose}
-          prop={mapping.prop}
-          outfit="tech"
-          lookAt={mapping.lookAt}
-          mouthOpen={mouthOpen}
-          chalkMode={false}
-          scale={compact ? 0.54 : 0.58}
-          closeup
-          pip
-        />
-      </div>
-      <div
-        style={{
-          marginTop: -14,
-          padding: "4px 12px",
-          borderRadius: 999,
-          backgroundColor: LAB.ink,
-          color: "#FFFFFF",
-          border: `2px solid ${LAB.cyan}`,
-          fontSize: 11,
-          fontFamily: MONO_FONT,
-          fontWeight: 900,
-          letterSpacing: 1.2,
-          boxShadow: "0 4px 12px rgba(15, 23, 42, 0.2)",
-        }}
-      >
-        {mapping.label}
-      </div>
-    </div>
-  );
-};
-
-/* -------------------------------------------------------------------------- */
-/* Kinetic Lab Subtitles (Chunked, Zero Clipping, Cyan/Coral Highlight Pills) */
-/* -------------------------------------------------------------------------- */
-
-const AUTO_LAB_HIGHLIGHT =
-  /^(\d+[\d.,]*\s*(?:đ|k|tr|%|ml|g|lần|nghìn|triệu|trăm)?|cogs|margin|app|syrup|topping|oolong)$/i;
-
-const LabKineticCaption: React.FC<{
-  text?: string;
-  highlightWords?: string[];
-  durationFrames: number;
-  compact: boolean;
-}> = ({ text, highlightWords = [], durationFrames, compact }) => {
-  const frame = useCurrentFrame();
-  if (!text || !text.trim()) return null;
-
-  const words = text.trim().split(/\s+/);
-  const chunkSize = compact ? 9 : 14;
-  const chunks: string[][] = [];
-  for (let i = 0; i < words.length; i += chunkSize) {
-    chunks.push(words.slice(i, i + chunkSize));
-  }
-
-  const progress = Math.min(0.999, Math.max(0, frame / Math.max(1, durationFrames)));
-  const chunkIdx = Math.min(chunks.length - 1, Math.floor(progress * chunks.length));
-  const activeWords = chunks[chunkIdx];
-  const normalizedHL = new Set(highlightWords.map((w) => w.toLowerCase()));
-
-  return (
-    <div
-      style={{
-        backgroundColor: "rgba(255, 255, 255, 0.96)",
-        border: `2px solid ${LAB.ink}`,
-        borderRadius: 18,
-        padding: compact ? "16px 22px" : "14px 22px",
-        boxShadow: "0 10px 28px rgba(15, 23, 42, 0.12)",
-        display: "flex",
-        flexWrap: "wrap",
-        alignItems: "center",
-        justifyContent: compact ? "center" : "flex-start",
-        gap: "6px 7px",
-        lineHeight: 1.35,
-      }}
-    >
-      {activeWords.map((word, idx) => {
-        const clean = word.replace(/[.,!?;:()""']/g, "").toLowerCase();
-        const isExplicit = normalizedHL.has(clean);
-        const isNumeric = AUTO_LAB_HIGHLIGHT.test(clean);
-        const isPriceWord = /(đ|nghìn|triệu|lần|%|lỗ|ròng|vốn)/i.test(clean);
-
-        if (isExplicit || isNumeric) {
-          const isCoral = isPriceWord && !isExplicit;
-          return (
-            <span
-              key={`${idx}-${word}`}
-              style={{
-                backgroundColor: isCoral ? LAB.coral : LAB.cyan,
-                color: "#FFFFFF",
-                padding: "2px 9px",
-                borderRadius: 8,
-                fontSize: compact ? 27 : 22,
-                fontWeight: 900,
-              }}
-            >
-              {word}
-            </span>
-          );
-        }
-
-        return (
-          <span
-            key={`${idx}-${word}`}
-            style={{
-              color: LAB.ink,
-              fontSize: compact ? 27 : 22,
-              fontWeight: 800,
-            }}
-          >
-            {word}
-          </span>
-        );
-      })}
-    </div>
-  );
-};
-
-/* -------------------------------------------------------------------------- */
-/* Visual Dispatcher & Beat Stage                                             */
+/* Dispatcher & Compact BullHost Badge                                        */
 /* -------------------------------------------------------------------------- */
 
 const renderLabModule = (beat: ExtendedBeat, compact: boolean) => {
   const vp = (beat.visualProps || {}) as Record<string, any>;
   switch (beat.visual_module) {
     case "ExplodedLayer":
-      return (
-        <LabExplodedTeardown
-          productName={vp.productName}
-          productSubtitle={vp.productSubtitle}
-          layers={vp.layers}
-          compact={compact}
-        />
-      );
+      return <BobaBomCupV8 productName={vp.productName} productSubtitle={vp.productSubtitle} layers={vp.layers} compact={compact} />;
     case "CostBreakdown":
-      return (
-        <LabThermalReceipt
-          title={vp.title}
-          subtitle={vp.subtitle}
-          currency={vp.currency}
-          retailPrice={vp.retailPrice}
-          slices={vp.slices}
-          compact={compact}
-        />
-      );
-    case "BarChart":
-      return (
-        <LabBarChart
-          title={vp.title}
-          subtitle={vp.subtitle}
-          unit={vp.unit}
-          bars={vp.bars}
-          compact={compact}
-        />
-      );
-    case "LineChart":
-      return (
-        <LabLineChart
-          title={vp.title}
-          subtitle={vp.subtitle}
-          unit={vp.unit}
-          points={vp.points}
-          compact={compact}
-        />
-      );
+      return <ReceiptSliceV8 vp={vp} compact={compact} />;
     case "SplitCompare":
-      return (
-        <LabSplitCompare
-          title={vp.title}
-          left={vp.left}
-          right={vp.right}
-          compact={compact}
-        />
-      );
-    case "NewspaperZoom":
-      return (
-        <LabBenchmarkDoc
-          masthead={vp.masthead}
-          date={vp.date}
-          docType={vp.docType}
-          headline={vp.headline}
-          excerptBefore={vp.excerptBefore}
-          highlightedText={vp.highlightedText}
-          excerptAfter={vp.excerptAfter}
-          compact={compact}
-        />
-      );
+      return <DarkSplitCompareV8 vp={vp} compact={compact} />;
+    case "LineChart":
+      return <BreakEvenGaugeV8 vp={vp} compact={compact} />;
     default:
       return (
-        <LabSchematicCard
-          src={vp.src}
-          headline={beat.headline}
-          caption={vp.caption}
-          credit={vp.credit}
-          compact={compact}
-        />
+        <div style={{ width: "100%", height: "100%", borderRadius: 18, overflow: "hidden", border: `1.5px solid ${LAB.border}` }}>
+          <ParallaxArchive25D
+            src={beat.asset_path || (typeof vp.src === "string" ? vp.src : undefined)}
+            cutoutSrc={beat.cutout_path || (typeof vp.cutoutSrc === "string" ? vp.cutoutSrc : undefined)}
+            depthText={vp.depthText}
+            annotations={vp.annotations}
+            headline={beat.headline}
+            caption={vp.caption}
+            credit={beat.source_credit || vp.credit}
+            stylePreset="noir_biz"
+            compact={compact}
+          />
+        </div>
       );
   }
 };
 
-const BoBocGiaBeatStage: React.FC<{
-  beat: ExtendedBeat;
-  isLong: boolean;
-}> = ({ beat, isLong }) => {
+const LabBullBadge: React.FC<{
+  bundle: ShowrunnerBundle;
+  beat: ShowrunnerBeat;
+  cowMood: CowMood;
+  compact: boolean;
+}> = ({ bundle, beat, cowMood, compact }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const mapping = COW_MOOD_MAP[cowMood] || COW_MOOD_MAP.explaining;
+  const pop = spring({ frame, fps, config: { damping: 18, stiffness: 100 } });
+  const mouthOpen = computeV4MouthOpen(bundle, beat, frame);
+
+  return (
+    <div
+      style={{
+        position: "absolute",
+        right: compact ? 22 : 30,
+        bottom: compact ? 245 : 24,
+        zIndex: 25,
+        transform: `scale(${pop})`,
+        transformOrigin: "bottom right",
+        opacity: 0.94,
+        filter: "drop-shadow(0 12px 22px rgba(0, 0, 0, 0.75))",
+      }}
+    >
+      <BullHost
+        mood={mapping.mood}
+        pose={mapping.pose}
+        prop={mapping.prop}
+        outfit="tech"
+        lookAt={mapping.lookAt}
+        mouthOpen={mouthOpen}
+        chalkMode={false}
+        scale={compact ? 0.36 : 0.44}
+      />
+    </div>
+  );
+};
+
+const LabKineticCaption: React.FC<{ beat: ExtendedBeat; compact: boolean }> = ({ beat, compact }) => (
+  <div
+    style={{
+      backgroundColor: "rgba(10, 12, 16, 0.86)",
+      borderLeft: `4px solid ${LAB.amber}`,
+      padding: compact ? "8px 14px" : "6px 12px",
+      borderRadius: 6,
+    }}
+  >
+    <KineticCaptionV5
+      text={beat.narration || beat.headline}
+      wordTimings={beat.wordTimings}
+      highlightWords={beat.highlight_words || []}
+      durationFrames={beat.durationFrames}
+      accentColor={LAB.amberBright}
+      textColor={LAB.ink}
+      compact={compact}
+    />
+  </div>
+);
+
+const BoBocGiaBeatStage: React.FC<{ bundle: ShowrunnerBundle; beat: ExtendedBeat; isLong: boolean }> = ({
+  bundle,
+  beat,
+  isLong,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const enter = spring({ frame, fps, config: { damping: 18, stiffness: 95 } });
@@ -1470,80 +707,71 @@ const BoBocGiaBeatStage: React.FC<{
 
   if (isLong) {
     return (
-      <AbsoluteFill style={{ padding: "94px 54px 44px 54px", display: "flex", flexDirection: "row", gap: 34 }}>
-        <div style={{ flex: "0 0 58%", height: "100%", opacity: enter, transform: `translateY(${interpolate(enter, [0, 1], [16, 0])}px)` }}>
-          {renderLabModule(beat, false)}
-        </div>
+      <AbsoluteFill style={{ backgroundColor: LAB.bg, padding: "94px 54px 44px 54px", display: "flex", flexDirection: "row", gap: 34 }}>
+        <div style={{ flex: "0 0 58%", height: "100%", opacity: enter }}>{renderLabModule(beat, false)}</div>
         <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 18 }}>
-          <div style={{ display: "inline-flex", alignSelf: "flex-start", padding: "5px 12px", borderRadius: 8, backgroundColor: LAB.cyanSoft, border: `1px solid ${LAB.borderCyan}`, color: LAB.cyanDark, fontSize: 13, fontFamily: MONO_FONT, fontWeight: 800 }}>
+          <div style={{ display: "inline-flex", alignSelf: "flex-start", padding: "5px 12px", borderRadius: 6, backgroundColor: "rgba(245,158,11,0.16)", border: `1px solid ${LAB.borderAmber}`, color: LAB.amberBright, fontSize: 13, fontFamily: MONO_FONT, fontWeight: 800 }}>
             {beat.kicker || "COGS LAB"}
           </div>
-          <div style={{ fontSize: 44, fontWeight: 900, color: LAB.ink, lineHeight: 1.14 }}>
+          <div style={{ fontFamily: V5_FONTS.serifEditorial, fontSize: 44, fontWeight: 800, color: LAB.ink, lineHeight: 1.14 }}>
             {beat.headline}
           </div>
           {beat.statCallout && (
-            <div style={{ padding: "12px 18px", borderRadius: 12, backgroundColor: LAB.coralSoft, borderLeft: `5px solid ${LAB.coral}`, color: LAB.coralDark, fontSize: 24, fontFamily: MONO_FONT, fontWeight: 900 }}>
+            <div style={{ padding: "12px 18px", borderRadius: 8, backgroundColor: LAB.crimsonSoft, borderLeft: `5px solid ${LAB.crimson}`, color: "#FCA5A5", fontSize: 24, fontFamily: MONO_FONT, fontWeight: 900 }}>
               {beat.statCallout}
             </div>
           )}
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
             {keypoints.map((kp, i) => (
-              <div key={i} style={{ padding: "12px 16px", borderRadius: 12, backgroundColor: LAB.card, border: `1px solid ${LAB.border}`, fontSize: 19, fontWeight: 700, color: LAB.ink }}>
-                <span style={{ color: LAB.cyanDark, fontFamily: MONO_FONT, marginRight: 10 }}>0{i + 1}</span>
+              <div key={i} style={{ padding: "12px 16px", borderRadius: 8, backgroundColor: LAB.surface, border: `1px solid ${LAB.border}`, fontSize: 19, fontWeight: 700, color: LAB.ink }}>
+                <span style={{ color: LAB.amber, fontFamily: MONO_FONT, marginRight: 10 }}>0{i + 1}</span>
                 {kp}
               </div>
             ))}
           </div>
           <div style={{ marginTop: "auto" }}>
-            <LabKineticCaption
-              text={beat.narration}
-              highlightWords={beat.highlight_words}
-              durationFrames={beat.durationFrames}
-              compact={false}
-            />
+            <LabKineticCaption beat={beat} compact={false} />
           </div>
         </div>
-        {beat.cow_mood && <LabBullBadge cowMood={beat.cow_mood} compact={false} />}
+        {beat.cow_mood && <LabBullBadge bundle={bundle} beat={beat} cowMood={beat.cow_mood} compact={false} />}
       </AbsoluteFill>
     );
   }
 
-  /* 9:16 Vertical Short Layout (1080x1920) */
   return (
     <AbsoluteFill
       style={{
-        padding: "118px 44px 104px 44px",
+        backgroundColor: LAB.bg,
+        padding: "102px 32px 144px 32px",
         display: "flex",
         flexDirection: "column",
-        gap: 20,
+        gap: 16,
       }}
     >
-      {/* Top Headline & Stat Strip */}
-      <div style={{ opacity: enter, transform: `translateY(${interpolate(enter, [0, 1], [-14, 0])}px)` }}>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, marginBottom: 10 }}>
+      <div style={{ opacity: enter, padding: "0 4px" }}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, marginBottom: 8 }}>
           <span
             style={{
-              padding: "5px 12px",
-              borderRadius: 8,
-              backgroundColor: LAB.cyanSoft,
-              border: `1px solid ${LAB.borderCyan}`,
-              color: LAB.cyanDark,
-              fontSize: 14,
+              padding: "4px 11px",
+              borderRadius: 4,
+              backgroundColor: LAB.amber,
+              color: "#0B0D11",
+              fontSize: 12.5,
               fontFamily: MONO_FONT,
-              fontWeight: 800,
+              fontWeight: 900,
               letterSpacing: 1.2,
             }}
           >
-            {beat.kicker || "PHÒNG THÍ NGHIỆM GIÁ VỐN"}
+            {beat.kicker || "BÓC GIÁ F&B"}
           </span>
           {beat.statCallout && (
             <span
               style={{
-                padding: "5px 12px",
-                borderRadius: 8,
-                backgroundColor: LAB.coral,
+                padding: "4px 11px",
+                borderRadius: 4,
+                backgroundColor: LAB.crimson,
                 color: "#FFFFFF",
-                fontSize: 13.5,
+                fontSize: 12.5,
                 fontFamily: MONO_FONT,
                 fontWeight: 900,
               }}
@@ -1552,151 +780,73 @@ const BoBocGiaBeatStage: React.FC<{
             </span>
           )}
         </div>
-        <div style={{ fontSize: 46, fontWeight: 900, color: LAB.ink, lineHeight: 1.13, letterSpacing: -0.6 }}>
+        <div style={{ fontFamily: V5_FONTS.serifEditorial, fontSize: 44, fontWeight: 800, color: LAB.ink, lineHeight: 1.12, letterSpacing: -0.4 }}>
           {beat.headline}
         </div>
       </div>
 
-      {/* Main Bespoke Visual Module Stage */}
-      <div
-        style={{
-          flex: 1,
-          minHeight: 820,
-          opacity: enter,
-          transform: `scale(${interpolate(enter, [0, 1], [0.97, 1])})`,
-        }}
-      >
-        {renderLabModule(beat, true)}
-      </div>
+      <div style={{ flex: 1, minHeight: 860, opacity: enter }}>{renderLabModule(beat, true)}</div>
 
-      {/* Kinetic Subtitles in Lower Safe Zone */}
       <div style={{ zIndex: 20 }}>
-        <LabKineticCaption
-          text={beat.narration}
-          highlightWords={beat.highlight_words}
-          durationFrames={beat.durationFrames}
-          compact={true}
-        />
+        <LabKineticCaption beat={beat} compact={true} />
       </div>
 
-      {beat.cow_mood && <LabBullBadge cowMood={beat.cow_mood} compact={true} />}
+      {beat.cow_mood && <LabBullBadge bundle={bundle} beat={beat} cowMood={beat.cow_mood} compact={true} />}
     </AbsoluteFill>
   );
 };
 
-/* -------------------------------------------------------------------------- */
-/* BoBocGiaVideo Root Export                                                  */
-/* -------------------------------------------------------------------------- */
-
-export const BoBocGiaVideo: React.FC<BoBocGiaVideoProps> = ({
-  bundle,
-  mode,
-  noMusic = false,
-}) => {
+export const BoBocGiaVideo: React.FC<BoBocGiaVideoProps> = ({ bundle, mode, noMusic = false }) => {
   const frame = useCurrentFrame();
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const isLong = mode ? mode === "long16x9" : width > height;
   const progressPct = Math.min(100, Math.max(0, (frame / Math.max(1, durationInFrames)) * 100));
-
   const currentBeatIdx = Math.max(
     0,
     bundle.beats.findIndex((b) => frame >= b.startFrame && frame < b.startFrame + b.durationFrames)
   );
-  const beatNumber = String(currentBeatIdx + 1).padStart(2, "0");
-  const totalBeatsStr = String(Math.max(1, bundle.beats.length)).padStart(2, "0");
-  const pulse = 0.55 + Math.abs(Math.sin(frame * 0.16)) * 0.45;
   const audioSrc = noMusic ? bundle.audioNoMusicFile : bundle.audioFile;
 
   return (
-    <AbsoluteFill style={{ fontFamily: FONT_FAMILY, color: LAB.ink, overflow: "hidden" }}>
+    <AbsoluteFill style={{ backgroundColor: LAB.bg, fontFamily: FONT_FAMILY, color: LAB.ink, overflow: "hidden" }}>
       <FontStyles />
-      <LabBlueprintBackdrop isLong={isLong} />
 
-      {/* Top Lab Telemetry Bar */}
+      {/* Minimal Top Espresso Studio Bar */}
       <div
         style={{
           position: "absolute",
           top: isLong ? 22 : 34,
-          left: isLong ? 54 : 44,
-          right: isLong ? 54 : 44,
+          left: isLong ? 54 : 32,
+          right: isLong ? 54 : 32,
           zIndex: 35,
-          height: 54,
-          borderRadius: 14,
-          backgroundColor: "rgba(255, 255, 255, 0.92)",
-          border: `1.5px solid ${LAB.border}`,
-          boxShadow: "0 6px 20px rgba(15, 23, 42, 0.06)",
-          padding: "0 18px",
+          height: 48,
+          borderBottom: `1px solid ${LAB.borderAmber}`,
           display: "flex",
           alignItems: "center",
           justifyContent: "space-between",
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          <span
-            style={{
-              width: 11,
-              height: 11,
-              borderRadius: "50%",
-              backgroundColor: LAB.cyan,
-              opacity: pulse,
-              boxShadow: `0 0 10px ${LAB.cyan}`,
-            }}
-          />
-          <span style={{ fontSize: 15, fontWeight: 900, letterSpacing: 1.4, color: LAB.ink }}>
-            BÒ BÓC GIÁ
-          </span>
-          <span style={{ fontSize: 13, fontFamily: MONO_FONT, fontWeight: 700, color: LAB.inkSoft }}>
-            · PHÒNG THÍ NGHIỆM GIÁ VỐN
-          </span>
+          <span style={{ width: 9, height: 9, borderRadius: "50%", backgroundColor: LAB.amber }} />
+          <span style={{ fontSize: 15, fontWeight: 900, letterSpacing: 1.6, color: LAB.ink }}>BÒ BÓC GIÁ</span>
+          <span style={{ fontSize: 12.5, fontFamily: MONO_FONT, fontWeight: 700, color: LAB.inkMuted }}>· UNIT ECONOMICS</span>
         </div>
-
-        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          <span
-            style={{
-              padding: "4px 9px",
-              borderRadius: 6,
-              backgroundColor: LAB.ink,
-              color: "#FFFFFF",
-              fontSize: 11.5,
-              fontFamily: MONO_FONT,
-              fontWeight: 800,
-              letterSpacing: 1,
-            }}
-          >
-            COGS ANALYSIS
-          </span>
-          <span style={{ fontSize: 13, fontFamily: MONO_FONT, fontWeight: 800, color: LAB.cyanDark }}>
-            {beatNumber}/{totalBeatsStr} · {formatTimecode(frame, fps)}
-          </span>
+        <div style={{ fontSize: 13, fontFamily: MONO_FONT, fontWeight: 800, color: LAB.amberBright }}>
+          {String(currentBeatIdx + 1).padStart(2, "0")}/{String(Math.max(1, bundle.beats.length)).padStart(2, "0")} · {formatTimecode(frame, fps)}
         </div>
       </div>
 
-      {/* Beat Sequences */}
-      {bundle.beats.map((beat) => (
-        <Sequence key={beat.id} from={beat.startFrame} durationInFrames={beat.durationFrames}>
-          <BoBocGiaBeatStage beat={beat as ExtendedBeat} isLong={isLong} />
-        </Sequence>
-      ))}
+      {/* Zero-Overlap Hard Cuts (No White Ghosting!) */}
+      <Series>
+        {bundle.beats.map((beat) => (
+          <Series.Sequence key={beat.id} durationInFrames={beat.durationFrames}>
+            <BoBocGiaBeatStage bundle={bundle} beat={beat as ExtendedBeat} isLong={isLong} />
+          </Series.Sequence>
+        ))}
+      </Series>
 
-      {/* Precision Cyan/Coral Progress Hairline */}
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          right: 0,
-          bottom: 0,
-          height: 8,
-          backgroundColor: "rgba(15, 23, 42, 0.08)",
-          zIndex: 40,
-        }}
-      >
-        <div
-          style={{
-            width: `${progressPct}%`,
-            height: "100%",
-            background: `linear-gradient(90deg, ${LAB.cyan} 0%, ${LAB.coral} 100%)`,
-          }}
-        />
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 6, backgroundColor: "rgba(255,255,255,0.08)", zIndex: 40 }}>
+        <div style={{ width: `${progressPct}%`, height: "100%", background: `linear-gradient(90deg, ${LAB.amber} 0%, ${LAB.emerald} 100%)` }} />
       </div>
 
       {audioSrc ? <Audio src={staticFile(audioSrc)} /> : null}

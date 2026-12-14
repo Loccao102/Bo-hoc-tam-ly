@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from ep_paths import resolve_episode_dir
 import math
 import re
 import shutil
@@ -39,7 +40,7 @@ def captions(text: str, start: float, end: float) -> list[dict]:
 
 
 def main(slug: str = "bhtl-l01", playback_rate: float = 0.67) -> None:
-    ep_dir = ROOT / "episodes" / slug
+    ep_dir = resolve_episode_dir(slug)
     episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
     segs = json.loads((ep_dir / "generated" / "tts_segments.json").read_text(encoding="utf-8"))
     source_wav = ep_dir / "audio" / f"voice_{slug}.wav"

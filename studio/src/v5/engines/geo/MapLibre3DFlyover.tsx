@@ -41,7 +41,23 @@ export const MapLibre3DFlyover: React.FC<MapLibre3DFlyoverProps> = (props) => {
     regionTitle = "3D SATELLITE & TERRAIN FLYOVER",
     subtitle = "MAPLIBRE GL 3D CAMERA",
     forceOfflineFallback = false,
+    reliefMap,
   } = props;
+
+  // Prefer pre-stitched offline Esri 3D Shaded Relief + Satellite map when cached:
+  // 100% immune to headless WebGL / tile-server timeouts and matches v6 tactile visual identity.
+  if (forceOfflineFallback || reliefMap?.src) {
+    const inferredScale = props.scale || Math.round(Math.pow(2, zoom) * 42);
+    const inferredFromScale = props.fromScale || Math.round(Math.pow(2, fromZoom) * 42);
+    return (
+      <GeoMapV5
+        {...props}
+        scale={inferredScale}
+        fromScale={inferredFromScale}
+        enable3DTilt={true}
+      />
+    );
+  }
 
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -88,14 +104,21 @@ export const MapLibre3DFlyover: React.FC<MapLibre3DFlyoverProps> = (props) => {
         });
         mapRef.current = map;
 
-        map.on("load", () => {
-          if (!cancelled) setReady(true);
+        let initResolved = false;
+        const finishInit = (isErr: boolean) => {
+          if (initResolved) return;
+          initResolved = true;
+          window.clearTimeout(initGuard);
+          if (!cancelled) {
+            if (isErr) setFailed(true);
+            else setReady(true);
+          }
           continueRender(handle);
-        });
-        map.on("error", () => {
-          if (!cancelled) setFailed(true);
-          continueRender(handle);
-        });
+        };
+        const initGuard = window.setTimeout(() => finishInit(true), 7000);
+
+        map.on("load", () => finishInit(false));
+        map.on("error", () => finishInit(true));
       } catch {
         if (!cancelled) setFailed(true);
         continueRender(handle);
@@ -114,13 +137,38 @@ export const MapLibre3DFlyover: React.FC<MapLibre3DFlyoverProps> = (props) => {
   useEffect(() => {
     if (!ready || !mapRef.current || failed) return;
     const map = mapRef.current;
+    let settled = false;
+    const frameHandle = delayRender(`MapLibre3DFlyover:frame-${frame}`, { timeoutInMilliseconds: 3500 });
+
+    const finish = () => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(fallbackTimer);
+      continueRender(frameHandle);
+    };
+
+    const fallbackTimer = window.setTimeout(finish, 2200);
+    map.once("idle", finish);
     map.jumpTo({
       center: [curLon, curLat],
       zoom: curZoom,
       pitch: curPitch,
       bearing: curBearing,
     });
-  }, [ready, failed, curLon, curLat, curZoom, curPitch, curBearing]);
+
+    // If map is already idle with cached tiles, trigger one repaint and resolve cleanly
+    if (map.loaded() && !map.isMoving()) {
+      map.triggerRepaint();
+      window.setTimeout(() => {
+        if (map.loaded()) finish();
+      }, 60);
+    }
+
+    return () => {
+      map.off?.("idle", finish);
+      finish();
+    };
+  }, [ready, failed, frame, curLon, curLat, curZoom, curPitch, curBearing]);
 
   if (failed) {
     return <GeoMapV5 {...props} />;

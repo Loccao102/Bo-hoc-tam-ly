@@ -1,0 +1,132 @@
+{
+  "vs-s01/john_stones": {
+    "asset_path": "art/vs-s01/john_stones.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (John Stones)",
+    "pageimage": "John_Stones_England_v_Ghana_23_June_2026-038.jpg",
+    "size": [
+      1280,
+      1920
+    ],
+    "bytes": 395622
+  },
+  "vs-s01/joao_cancelo": {
+    "asset_path": "art/vs-s01/joao_cancelo.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (João Cancelo)",
+    "pageimage": "Joao_Cancelo_Croatia_v_Portugal_2_July_2026-220.jpg",
+    "size": [
+      1280,
+      1920
+    ],
+    "bytes": 730103
+  },
+  "vs-s01/rodri": {
+    "asset_path": "art/vs-s01/rodri.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Rodri)",
+    "pageimage": "Rodri_Argentina_v_Spain_19_July_2026-187_(cropped).jpg",
+    "size": [
+      1280,
+      1763
+    ],
+    "bytes": 566434
+  },
+  "vs-s01/kevin_de_bruyne": {
+    "asset_path": "art/vs-s01/kevin_de_bruyne.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Kevin De Bruyne)",
+    "pageimage": "Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+    "size": [
+      1280,
+      1706
+    ],
+    "bytes": 553453
+  },
+  "vs-s01/philipp_lahm": {
+    "asset_path": "art/vs-s01/philipp_lahm.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Philipp Lahm)",
+    "pageimage": "Philipp_Lahm_auf_der_Berlinale_2024,_Ausschnitt.jpg",
+    "size": [
+      1208,
+      1676
+    ],
+    "bytes": 1115257
+  },
+  "vt-s01/boba_cup": {
+    "asset_path": "art/vt-s01/boba_cup.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Bubble tea)",
+    "pageimage": "Bubble_Tea.png",
+    "size": [
+      434,
+      812
+    ],
+    "bytes": 302009
+  },
+  "vt-s01/oolong_tea": {
+    "asset_path": "art/vt-s01/oolong_tea.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Oolong)",
+    "pageimage": "Oolong_tea_leaf.jpg",
+    "size": [
+      832,
+      624
+    ],
+    "bytes": 90662
+  },
+  "vt-s01/vietnam_cafe": {
+    "asset_path": "art/vt-s01/vietnam_cafe.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Vietnamese iced coffee)",
+    "pageimage": "Viet-coffee.jpg",
+    "size": [
+      616,
+      599
+    ],
+    "bytes": 172757
+  },
+  "vt-s01/delivery_bike": {
+    "asset_path": "art/vt-s01/delivery_bike.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Food delivery)",
+    "pageimage": "Deliveroo_driver_on_a_motorbike_in_Manchester.jpg",
+    "size": [
+      1280,
+      853
+    ],
+    "bytes": 200874
+  },
+  "vg-s01/malacca_ships": {
+    "asset_path": "art/vg-s01/malacca_ships.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Strait of Malacca)",
+    "pageimage": "Strait_of_Malacca_highlighted.png",
+    "size": [
+      850,
+      850
+    ],
+    "bytes": 22850
+  },
+  "vg-s01/singapore_port": {
+    "asset_path": "art/vg-s01/singapore_port.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Port of Singapore)",
+    "pageimage": "Port_of_Singapore.jpg",
+    "size": [
+      1280,
+      853
+    ],
+    "bytes": 467094
+  },
+  "vg-s01/truong_sa_sea": {
+    "asset_path": "art/vg-s01/truong_sa_sea.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Spratly Islands)",
+    "pageimage": "Spratly_Is_since_NalGeoMaps.png",
+    "size": [
+      330,
+      354
+    ],
+    "bytes": 31576
+  },
+  "vh-s05/chi_lang_pass": {
+    "asset_path": "art/vh-s05/chi_lang_pass.jpg",
+    "source_credit": "Wikimedia Commons / Wikipedia (Chi Lăng)",
+    "pageimage": "Quymon.JPG",
+    "size": [
+      1280,
+      620
+    ],
+    "bytes": 254018
+  }
+}

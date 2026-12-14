@@ -1,16 +1,28 @@
 import React from "react";
-import { Img, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { GeoMapV5 } from "../geo/GeoMapV5";
 import { V5_FONTS } from "../../fontsV5";
+
+export interface MarkerAnnotation {
+  type: "circle" | "underline" | "arrow";
+  x: number; // % 0..100
+  y: number; // % 0..100
+  r?: number; // px radius or width
+  toX?: number;
+  toY?: number;
+  label?: string;
+  color?: string;
+}
 
 export interface ParallaxArchive25DProps {
   src?: string;
   cutoutSrc?: string;
+  depthText?: string;
+  annotations?: MarkerAnnotation[];
   headline: string;
   caption?: string;
   credit?: string;
-  stylePreset?: "parchment" | "lacquer_history" | "dark_intel";
-  /** Optional fallback geo coordinates if image asset is missing — prevents empty brown box */
+  stylePreset?: "parchment" | "lacquer_history" | "dark_intel" | "ocean_vn" | "lab_light" | "noir_biz";
   fallbackCenter?: [number, number];
   fallbackIsoCodes?: string[];
   compact?: boolean;
@@ -23,13 +35,17 @@ const resolveAsset = (raw?: string): string | null => {
 };
 
 /**
- * 2.5D Parallax Archival Frame.
- * Supports background archival photo + optional rembg foreground cutout moving at 1.28x parallax speed.
- * Automatically falls back to GeoMapV5 when src is empty so no blank dark rectangle ever renders.
+ * 100% Full-Bleed Cinema Archival & 2.5D Magazine Depth Scene (v7).
+ * Layers: [1] Full-bleed background photo (Ken Burns pan/zoom) ->
+ *         [2] Giant Editorial Depth Display Typography passing BEHIND foreground cutout ->
+ *         [3] Crisp transparent PNG subject cutout (`cutoutSrc`) with stronger 2.5D parallax ->
+ *         [4] Hand-drawn SVG marker annotations + subtle 35mm organic film grain.
  */
 export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
   src,
   cutoutSrc,
+  depthText,
+  annotations = [],
   headline,
   caption,
   credit,
@@ -39,102 +55,289 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
   compact = false,
 }) => {
   const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
   const bgUrl = resolveAsset(src);
   const fgUrl = resolveAsset(cutoutSrc);
 
-  if (!bgUrl) {
+  if (!bgUrl && !fgUrl) {
+    const defaultCenter: [number, number] =
+      stylePreset === "lacquer_history" || stylePreset === "ocean_vn"
+        ? [106.7, 20.9]
+        : stylePreset === "dark_intel"
+        ? [15.0, 38.0]
+        : [33.7, 21.8];
+    const safePreset =
+      stylePreset === "lab_light" || stylePreset === "noir_biz" ? "dark_intel" : stylePreset;
     return (
       <GeoMapV5
-        stylePreset={stylePreset}
+        stylePreset={safePreset}
         regionTitle={headline}
-        subtitle={credit || "CARTOGRAPHIC FALLBACK"}
-        center={fallbackCenter || [105.85, 21.02]}
+        subtitle={credit || ""}
+        center={fallbackCenter || defaultCenter}
         highlightIsoCodes={fallbackIsoCodes || []}
         compact={compact}
       />
     );
   }
 
-  const bgScale = interpolate(frame, [0, 150], [1.02, 1.11], { extrapolateRight: "clamp" });
-  const bgPanX = interpolate(frame, [0, 150], [-14, 14], { extrapolateRight: "clamp" });
-  const fgScale = interpolate(frame, [0, 150], [1.0, 1.16], { extrapolateRight: "clamp" });
-  const fgPanX = interpolate(frame, [0, 150], [18, -18], { extrapolateRight: "clamp" });
+  const bgScale = interpolate(frame, [0, 220], [1.02, 1.12], { extrapolateRight: "clamp" });
+  const bgPanX = interpolate(frame, [0, 220], [-14, 14], { extrapolateRight: "clamp" });
+  const fgScale = interpolate(frame, [0, 220], [1.0, 1.14], { extrapolateRight: "clamp" });
+  const fgPanX = interpolate(frame, [0, 220], [18, -18], { extrapolateRight: "clamp" });
+  const textRise = spring({ frame: Math.max(0, frame - 4), fps, config: { damping: 20, stiffness: 68 } });
+  const drawMarker = interpolate(frame, [10, 42], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
-  const isParchment = stylePreset === "parchment";
+  const isLightLab = stylePreset === "lab_light";
+  const isHistory = stylePreset === "lacquer_history" || stylePreset === "dark_intel";
+  const primaryPhoto = bgUrl || fgUrl!;
 
   return (
     <div
       style={{
         width: "100%",
         height: "100%",
-        backgroundColor: isParchment ? "#E8E1D5" : "#1C1713",
-        padding: compact ? 14 : 18,
-        borderRadius: 12,
-        border: `2px solid ${isParchment ? "#C5B9A0" : "rgba(217, 119, 6, 0.42)"}`,
-        boxShadow: "0 24px 60px rgba(0,0,0,0.58)",
-        display: "flex",
-        flexDirection: "column",
         position: "relative",
+        overflow: "hidden",
+        backgroundColor: isLightLab ? "#EDF2F7" : "#0F0D0B",
         fontFamily: V5_FONTS.sans,
       }}
     >
-      {/* Masking tape corners for parchment dossier */}
-      {isParchment && (
-        <>
-          <div style={{ position: "absolute", top: -10, left: 28, width: 70, height: 20, backgroundColor: "rgba(214, 192, 146, 0.85)", transform: "rotate(-5deg)", zIndex: 8 }} />
-          <div style={{ position: "absolute", top: -10, right: 28, width: 70, height: 20, backgroundColor: "rgba(214, 192, 146, 0.85)", transform: "rotate(4deg)", zIndex: 8 }} />
-        </>
-      )}
+      {/* Layer 1: Full-Bleed Real Photo / Archival Painting */}
+      <Img
+        src={primaryPhoto}
+        style={{
+          position: "absolute",
+          inset: 0,
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          transform: `scale(${bgScale}) translateX(${bgPanX}px)`,
+          filter: fgUrl
+            ? isLightLab
+              ? "brightness(0.68) contrast(1.06) blur(3.5px)"
+              : isHistory
+              ? "sepia(0.22) brightness(0.40) contrast(1.1) saturate(0.6) blur(3.2px)"
+              : "brightness(0.36) contrast(1.1) saturate(0.55) blur(3.5px)"
+            : isHistory
+            ? "sepia(0.14) saturate(0.95) contrast(1.08) brightness(0.92)"
+            : "contrast(1.06) saturate(1.02) brightness(0.94)",
+        }}
+      />
 
-      {/* 2.5D Layered Viewport */}
-      <div style={{ flex: 1, position: "relative", overflow: "hidden", borderRadius: 8, backgroundColor: "#151210" }}>
-        <Img
-          src={bgUrl}
-          style={{
-            position: "absolute",
-            inset: 0,
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            transform: `scale(${bgScale}) translateX(${bgPanX}px)`,
-            filter: fgUrl
-              ? "sepia(0.28) brightness(0.72) contrast(1.08) blur(1.5px)"
-              : "sepia(0.25) saturate(0.9) contrast(1.08)",
-          }}
-        />
-        {fgUrl && (
-          <Img
-            src={fgUrl}
-            style={{
-              position: "absolute",
-              inset: 0,
-              width: "100%",
-              height: "100%",
-              objectFit: "contain",
-              transform: `scale(${fgScale}) translateX(${fgPanX}px)`,
-              filter: "drop-shadow(0 18px 30px rgba(0,0,0,0.75))",
-            }}
-          />
-        )}
+      {/* Soft Studio Rim Backlight Behind Subject Cutout */}
+      {fgUrl && (
         <div
           style={{
             position: "absolute",
             inset: 0,
-            background: "radial-gradient(circle at 50% 45%, transparent 52%, rgba(0,0,0,0.52) 100%)",
+            background: isLightLab
+              ? "radial-gradient(circle at 50% 55%, rgba(255,255,255,0.45) 0%, transparent 62%)"
+              : "radial-gradient(circle at 50% 56%, rgba(250,235,190,0.16) 0%, rgba(10,12,16,0.45) 68%)",
             pointerEvents: "none",
+            zIndex: 1,
           }}
         />
-      </div>
+      )}
 
-      {/* Caption & Attribution */}
-      <div style={{ paddingTop: 10, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
-        <span style={{ fontSize: 15.5, fontWeight: 700, color: isParchment ? "#1C1917" : "#FEF3C7" }}>
-          {caption || headline}
-        </span>
-        <span style={{ fontSize: 11, fontWeight: 900, letterSpacing: 0.8, color: isParchment ? "#DC2626" : "#F59E0B", flexShrink: 0 }}>
-          {credit || "ARCHIVAL RECORD"}
-        </span>
-      </div>
+      {/* Layer 2: Giant 2.5D Magazine Typography Behind Subject Cutout */}
+      {depthText && (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            top: compact ? "15.5%" : "11%",
+            textAlign: "center",
+            padding: "0 24px",
+            zIndex: 2,
+            opacity: textRise * 0.96,
+            transform: `translateY(${interpolate(textRise, [0, 1], [28, 0])}px)`,
+            pointerEvents: "none",
+          }}
+        >
+          <div
+            style={{
+              fontFamily: V5_FONTS.serifEditorial,
+              fontSize: compact ? (depthText.length > 10 ? 94 : 134) : 128,
+              fontWeight: 800,
+              fontStyle: "italic",
+              lineHeight: 0.92,
+              letterSpacing: -3,
+              color: isLightLab ? "rgba(255, 255, 255, 0.95)" : "rgba(253, 224, 71, 0.96)",
+              textShadow: isLightLab
+                ? "0 8px 30px rgba(15,23,42,0.88), 0 2px 6px rgba(15,23,42,0.8)"
+                : "0 10px 36px rgba(0,0,0,0.96), 0 2px 8px rgba(0,0,0,0.9)",
+              textTransform: "uppercase",
+            }}
+          >
+            {depthText}
+          </div>
+        </div>
+      )}
+
+      {/* Layer 3: Crisp Foreground Subject Cutout (passes IN FRONT of Layer 2 typography!) */}
+      {fgUrl && (
+        <Img
+          src={fgUrl}
+          style={{
+            position: "absolute",
+            left: "50%",
+            bottom: compact ? 135 : 54,
+            width: compact ? "92%" : "72%",
+            height: compact ? "68%" : "82%",
+            objectFit: "contain",
+            transform: `translateX(calc(-50% + ${fgPanX}px)) scale(${fgScale})`,
+            filter:
+              "contrast(1.06) brightness(1.06) drop-shadow(0 0 3px rgba(255,255,255,0.44)) drop-shadow(0 28px 48px rgba(0,0,0,0.9))",
+            zIndex: 4,
+          }}
+        />
+      )}
+
+      {/* Subtle Cinema Top & Bottom Scrim */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          background: isLightLab
+            ? "linear-gradient(180deg, rgba(244,247,250,0.85) 0%, rgba(244,247,250,0.08) 26%, rgba(15,23,42,0.18) 65%, rgba(15,23,42,0.88) 100%)"
+            : "linear-gradient(180deg, rgba(10,8,6,0.82) 0%, rgba(10,8,6,0.12) 28%, rgba(10,8,6,0.08) 64%, rgba(10,8,6,0.92) 100%)",
+          pointerEvents: "none",
+          zIndex: 5,
+        }}
+      />
+
+      {/* Layer 4: Animated Hand-Drawn Marker Annotations (Red / Amber Pen Highlights) */}
+      {annotations.length > 0 && (
+        <svg
+          viewBox="0 0 1000 1000"
+          preserveAspectRatio="none"
+          style={{ position: "absolute", inset: 0, width: "100%", height: "100%", zIndex: 7, pointerEvents: "none" }}
+        >
+          {annotations.map((ann, idx) => {
+            const cx = ann.x * 10;
+            const cy = ann.y * 10;
+            const rad = (ann.r || 85) * 1.1;
+            const col = ann.color || "#F59E0B";
+            if (ann.type === "circle") {
+              const path = `M ${cx - rad} ${cy} C ${cx - rad} ${cy - rad * 0.72}, ${cx + rad * 0.95} ${cy - rad * 0.68}, ${cx + rad} ${cy + 4} C ${cx + rad * 0.96} ${cy + rad * 0.75}, ${cx - rad * 0.9} ${cy + rad * 0.65}, ${cx - rad + 8} ${cy - 8}`;
+              return (
+                <g key={idx}>
+                  <path
+                    d={path}
+                    fill="none"
+                    stroke={col}
+                    strokeWidth={7}
+                    strokeLinecap="round"
+                    strokeDasharray={900}
+                    strokeDashoffset={900 * (1 - drawMarker)}
+                  />
+                  {ann.label && drawMarker > 0.7 && (
+                    <g transform={`translate(${cx}, ${cy - rad * 0.78 - 18})`} opacity={interpolate(drawMarker, [0.7, 1], [0, 1])}>
+                      <rect x={-110} y={-22} width={220} height={32} fill="rgba(12,10,8,0.86)" stroke={col} strokeWidth={2} />
+                      <text x={0} y={0} textAnchor="middle" fill={col} fontSize={18} fontWeight={800} fontFamily={V5_FONTS.mono}>
+                        {ann.label}
+                      </text>
+                    </g>
+                  )}
+                </g>
+              );
+            }
+            if (ann.type === "arrow" && ann.toX !== undefined && ann.toY !== undefined) {
+              const tx = ann.toX * 10;
+              const ty = ann.toY * 10;
+              const path = `M ${cx} ${cy} Q ${(cx + tx) / 2} ${Math.min(cy, ty) - 45} ${tx} ${ty}`;
+              return (
+                <path
+                  key={idx}
+                  d={path}
+                  fill="none"
+                  stroke={col}
+                  strokeWidth={6}
+                  strokeLinecap="round"
+                  strokeDasharray={700}
+                  strokeDashoffset={700 * (1 - drawMarker)}
+                />
+              );
+            }
+            // underline
+            const w = ann.r || 180;
+            return (
+              <path
+                key={idx}
+                d={`M ${cx - w} ${cy} Q ${cx} ${cy - 8} ${cx + w} ${cy + 4}`}
+                fill="none"
+                stroke={col}
+                strokeWidth={7}
+                strokeLinecap="round"
+                strokeDasharray={600}
+                strokeDashoffset={600 * (1 - drawMarker)}
+              />
+            );
+          })}
+        </svg>
+      )}
+
+      {/* Subtle 35mm Organic Film Grain */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          opacity: 0.045,
+          backgroundImage:
+            "repeating-radial-gradient(circle at 20% 30%, rgba(255,255,255,0.6) 0, transparent 2px), repeating-radial-gradient(circle at 80% 70%, rgba(0,0,0,0.6) 0, transparent 2px)",
+          backgroundSize: "14px 14px",
+          pointerEvents: "none",
+          zIndex: 6,
+        }}
+      />
+
+      {/* Restrained Documentary Note & Source Credit */}
+      {(caption || credit) && (
+        <div
+          style={{
+            position: "absolute",
+            left: compact ? 40 : 64,
+            right: compact ? 150 : 220,
+            bottom: compact ? 235 : 135,
+            display: "flex",
+            flexDirection: "column",
+            gap: 5,
+            borderLeft: `3px solid ${stylePreset === "ocean_vn" ? "#38BDF8" : "#E5B852"}`,
+            paddingLeft: 14,
+            zIndex: 9,
+          }}
+        >
+          {caption && (
+            <div
+              style={{
+                fontSize: compact ? 21 : 19,
+                fontFamily: V5_FONTS.serifEditorial,
+                fontWeight: 700,
+                color: "#FAF6EE",
+                lineHeight: 1.32,
+                textShadow: "0 2px 14px rgba(0,0,0,0.96)",
+              }}
+            >
+              {caption}
+            </div>
+          )}
+          {credit && (
+            <div
+              style={{
+                fontFamily: V5_FONTS.mono,
+                fontSize: 12,
+                fontWeight: 600,
+                color: "rgba(250, 246, 238, 0.78)",
+                letterSpacing: 0.5,
+                textShadow: "0 1px 8px rgba(0,0,0,0.95)",
+              }}
+            >
+              {credit}
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 };

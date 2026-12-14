@@ -3,7 +3,7 @@ import {
   AbsoluteFill,
   Audio,
   Img,
-  Sequence,
+  Series,
   interpolate,
   spring,
   staticFile,
@@ -11,8 +11,12 @@ import {
   useVideoConfig,
 } from "remotion";
 import { FontStyles } from "../../components/PaperElements";
-import { FONT_FAMILY } from "../../theme";
+import { V5_FONTS } from "../../v5/fontsV5";
+import { KineticCaptionV5 } from "../../v5/KineticCaptionV5";
+import { ParallaxArchive25D } from "../../v5/engines/history/ParallaxArchive25D";
 import { ShowrunnerBeat, ShowrunnerBundle } from "../channelThemes";
+
+const FONT_FAMILY = V5_FONTS.sans;
 
 export type LedgerAndLoreVideoProps = {
   bundle: ShowrunnerBundle;
@@ -522,33 +526,59 @@ const NoirSplitCompare: React.FC<{ vp: Record<string, any>; compact: boolean }> 
       style={{
         flex: 1,
         backgroundColor: SURFACE_ELEVATED,
-        border: `1px solid ${isWin ? GOLD : HAIRLINE_SUBTLE}`,
-        borderTop: `4px solid ${isWin ? GOLD : CRIMSON}`,
-        borderRadius: 10,
-        padding: compact ? "22px 18px" : "26px 24px",
+        border: `1.5px solid ${isWin ? GOLD : HAIRLINE_SUBTLE}`,
+        borderTop: `5px solid ${isWin ? GOLD : CRIMSON}`,
+        borderRadius: 12,
+        padding: compact ? "24px 24px" : "26px 24px",
         opacity: anim,
         transform: `translateY(${interpolate(anim, [0, 1], [24, 0])}px)`,
         display: "flex",
         flexDirection: "column",
-        justifyContent: "space-between",
+        justifyContent: "center",
+        gap: compact ? 16 : 14,
       }}
     >
-      <div>
-        <div style={{ fontSize: 11, fontWeight: 900, letterSpacing: 1.8, color: isWin ? GOLD : CRIMSON }}>
-          {side.badge || "AUDIT"}
-        </div>
-        <div style={{ fontSize: compact ? 20 : 24, fontWeight: 800, color: TEXT_MAIN, marginTop: 6 }}>
-          {side.title}
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 12 }}>
+        <div>
+          <div style={{ fontSize: compact ? 13 : 11, fontWeight: 900, letterSpacing: 1.8, color: isWin ? GOLD : CRIMSON }}>
+            {side.badge || "AUDIT"}
+          </div>
+          <div style={{ fontSize: compact ? 28 : 24, fontWeight: 900, color: TEXT_MAIN, marginTop: 4 }}>
+            {side.title}
+          </div>
         </div>
         {side.value && (
-          <div style={{ fontSize: compact ? 44 : 52, fontWeight: 900, color: isWin ? GOLD_BRIGHT : CRIMSON, marginTop: 10, fontVariantNumeric: "tabular-nums" }}>
+          <div
+            style={{
+              fontSize: compact ? 54 : 52,
+              fontWeight: 900,
+              color: isWin ? GOLD_BRIGHT : CRIMSON,
+              fontVariantNumeric: "tabular-nums",
+              lineHeight: 1,
+              flexShrink: 0,
+            }}
+          >
             {side.value}
           </div>
         )}
       </div>
-      <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 16 }}>
+      <div style={{ display: "flex", flexDirection: "column", gap: compact ? 10 : 10 }}>
         {(side.bullets || []).map((b: string, i: number) => (
-          <div key={i} style={{ display: "flex", gap: 8, fontSize: 15, fontWeight: 600, color: TEXT_MUTED, lineHeight: 1.35 }}>
+          <div
+            key={i}
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 10,
+              padding: compact ? "10px 14px" : "6px 10px",
+              borderRadius: 8,
+              backgroundColor: "rgba(255,255,255,0.04)",
+              fontSize: compact ? 20 : 15,
+              fontWeight: 700,
+              color: TEXT_MAIN,
+              lineHeight: 1.32,
+            }}
+          >
             <span style={{ color: isWin ? GOLD : CRIMSON, fontWeight: 900 }}>▸</span>
             <span>{b}</span>
           </div>
@@ -565,17 +595,48 @@ const NoirSplitCompare: React.FC<{ vp: Record<string, any>; compact: boolean }> 
         backgroundColor: SURFACE_DARK,
         border: `1px solid ${HAIRLINE_GOLD}`,
         borderRadius: 12,
-        padding: compact ? "20px 18px" : "26px 28px",
+        padding: compact ? "22px 20px" : "26px 28px",
         display: "flex",
         flexDirection: "column",
         gap: 16,
       }}
     >
-      <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2.2, color: GOLD }}>
+      <div style={{ fontSize: compact ? 15 : 13, fontWeight: 900, letterSpacing: 2.2, color: GOLD }}>
         {vp.title || "HEAD-TO-HEAD AUDIT"}
       </div>
-      <div style={{ flex: 1, display: "flex", gap: 16, position: "relative" }}>
+      <div
+        style={{
+          flex: 1,
+          display: "flex",
+          flexDirection: compact ? "column" : "row",
+          gap: 16,
+          position: "relative",
+        }}
+      >
         {renderCol(left, lAnim, Boolean(left.isWinner))}
+        <div
+          style={{
+            position: "absolute",
+            left: "50%",
+            top: "50%",
+            transform: "translate(-50%, -50%)",
+            width: 52,
+            height: 52,
+            borderRadius: "50%",
+            backgroundColor: GOLD,
+            color: BG_OBSIDIAN,
+            border: `4px solid ${SURFACE_DARK}`,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            fontSize: 17,
+            fontWeight: 900,
+            zIndex: 8,
+            boxShadow: "0 8px 24px rgba(0,0,0,0.55)",
+          }}
+        >
+          VS
+        </div>
         {renderCol(right, rAnim, Boolean(right.isWinner))}
       </div>
     </div>
@@ -685,6 +746,26 @@ const renderNoirVisual = (beat: ShowrunnerBeat, compact: boolean) => {
       return <NoirCostLedger vp={vp} compact={compact} />;
     case "SplitCompare":
       return <NoirSplitCompare vp={vp} compact={compact} />;
+    case "ParallaxArchive25D":
+    case "KenBurnsPhoto":
+      if (beat.asset_path || beat.cutout_path || typeof vp.src === "string") {
+        return (
+          <div style={{ width: "100%", height: "100%", border: `1px solid ${HAIRLINE_GOLD}`, overflow: "hidden" }}>
+            <ParallaxArchive25D
+              src={beat.asset_path || (typeof vp.src === "string" ? vp.src : undefined)}
+              cutoutSrc={beat.cutout_path || (typeof vp.cutoutSrc === "string" ? vp.cutoutSrc : undefined)}
+              depthText={vp.depthText}
+              annotations={vp.annotations}
+              headline={beat.headline}
+              caption={vp.caption}
+              credit={beat.source_credit || vp.credit}
+              stylePreset="dark_intel"
+              compact={compact}
+            />
+          </div>
+        );
+      }
+      return <NoirDossierFrame beat={beat} compact={compact} />;
     default:
       return <NoirDossierFrame beat={beat} compact={compact} />;
   }
@@ -694,49 +775,20 @@ const renderNoirVisual = (beat: ShowrunnerBeat, compact: boolean) => {
 /* Lower-Third Kinetic Captions (Word-by-Word Gold Highlight)                 */
 /* -------------------------------------------------------------------------- */
 
-const NoirKineticCaptions: React.FC<{ text: string; durationFrames: number; compact: boolean }> = ({
-  text,
-  durationFrames,
+const NoirKineticCaptions: React.FC<{ beat: ShowrunnerBeat; compact: boolean }> = ({
+  beat,
   compact,
 }) => {
-  const frame = useCurrentFrame();
-  const words = text.trim().split(/\s+/).filter(Boolean);
-  if (words.length === 0) return null;
-
-  const activeIdx = Math.min(
-    words.length - 1,
-    Math.floor((frame / Math.max(1, durationFrames)) * words.length)
-  );
-
   return (
-    <div
-      style={{
-        padding: compact ? "20px 24px" : "18px 22px",
-        backgroundColor: "rgba(5, 8, 13, 0.9)",
-        borderLeft: `5px solid ${GOLD}`,
-        borderTop: `1px solid ${HAIRLINE_SUBTLE}`,
-        borderRight: `1px solid ${HAIRLINE_SUBTLE}`,
-        borderBottom: `1px solid ${HAIRLINE_SUBTLE}`,
-        borderRadius: "0 10px 10px 0",
-        fontSize: compact ? 27 : 21,
-        fontWeight: 700,
-        lineHeight: 1.42,
-        color: TEXT_MAIN,
-      }}
-    >
-      {words.map((w, i) => (
-        <span
-          key={i}
-          style={{
-            color: i === activeIdx ? GOLD_BRIGHT : i < activeIdx ? "#FFFFFF" : TEXT_MUTED,
-            marginRight: 7,
-            display: "inline-block",
-          }}
-        >
-          {w}
-        </span>
-      ))}
-    </div>
+    <KineticCaptionV5
+      text={beat.narration || beat.headline}
+      wordTimings={beat.wordTimings}
+      highlightWords={(beat as any).highlight_words || []}
+      durationFrames={beat.durationFrames}
+      accentColor={GOLD_BRIGHT}
+      textColor={TEXT_MAIN}
+      compact={compact}
+    />
   );
 };
 
@@ -815,78 +867,81 @@ export const LedgerAndLoreVideo: React.FC<LedgerAndLoreVideoProps> = ({
         </div>
       </div>
 
-      {/* Beat Sequences */}
-      {bundle.beats.map((beat, idx) => (
-        <Sequence key={beat.id} from={beat.startFrame} durationInFrames={beat.durationFrames}>
-          <AbsoluteFill
-            style={{
-              padding: isLong ? "128px 52px 48px 52px" : "126px 44px 104px 44px",
-              display: "flex",
-              flexDirection: isLong ? "row" : "column",
-              gap: isLong ? 34 : 22,
-            }}
-          >
-            {isLong ? (
-              <>
-                <div style={{ flex: "0 0 56%", height: "100%" }}>{renderNoirVisual(beat, false)}</div>
-                <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 18 }}>
-                  <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2.2, color: GOLD }}>
-                    {beat.kicker || `EXHIBIT 0${idx + 1}`}
-                  </div>
-                  <div style={{ fontSize: 44, fontWeight: 900, lineHeight: 1.12, color: TEXT_MAIN }}>
-                    {beat.headline}
-                  </div>
-                  {beat.statCallout && (
-                    <div style={{ fontSize: 28, fontWeight: 900, color: GOLD_BRIGHT, borderLeft: `4px solid ${CRIMSON}`, paddingLeft: 16 }}>
-                      {beat.statCallout}
+      {/* Zero-Overlap Hard Cuts (No Fade Double-Exposure!) */}
+      <Series>
+        {bundle.beats.map((beat, idx) => (
+          <Series.Sequence key={beat.id} durationInFrames={beat.durationFrames}>
+            <AbsoluteFill
+              style={{
+                backgroundColor: BG_OBSIDIAN,
+                padding: isLong ? "128px 52px 48px 52px" : "116px 36px 146px 36px",
+                display: "flex",
+                flexDirection: isLong ? "row" : "column",
+                gap: isLong ? 34 : 18,
+              }}
+            >
+                {isLong ? (
+                  <>
+                    <div style={{ flex: "0 0 56%", height: "100%" }}>{renderNoirVisual(beat, false)}</div>
+                    <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 18 }}>
+                      <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2.2, color: GOLD }}>
+                        {beat.kicker || `EXHIBIT 0${idx + 1}`}
+                      </div>
+                      <div style={{ fontSize: 44, fontWeight: 900, lineHeight: 1.12, color: TEXT_MAIN }}>
+                        {beat.headline}
+                      </div>
+                      {beat.statCallout && (
+                        <div style={{ fontSize: 28, fontWeight: 900, color: GOLD_BRIGHT, borderLeft: `4px solid ${CRIMSON}`, paddingLeft: 16 }}>
+                          {beat.statCallout}
+                        </div>
+                      )}
+                      <div style={{ marginTop: "auto" }}>
+                        <NoirKineticCaptions beat={beat} compact={false} />
+                      </div>
                     </div>
-                  )}
-                  <div style={{ marginTop: "auto" }}>
-                    <NoirKineticCaptions text={beat.narration || beat.headline} durationFrames={beat.durationFrames} compact={false} />
-                  </div>
-                </div>
-              </>
-            ) : (
-              <>
-                <div>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 }}>
-                    <span style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2.2, color: GOLD, textTransform: "uppercase" }}>
-                      {beat.kicker || `EXHIBIT 0${idx + 1}`}
-                    </span>
-                    <span style={{ fontSize: 12, fontWeight: 800, color: TEXT_MUTED }}>
-                      0{idx + 1} / {String(bundle.beats.length).padStart(2, "0")}
-                    </span>
-                  </div>
-                  <div style={{ fontSize: 46, fontWeight: 900, lineHeight: 1.1, color: TEXT_MAIN, letterSpacing: -0.5 }}>
-                    {beat.headline}
-                  </div>
-                  {beat.statCallout && (
-                    <div
-                      style={{
-                        marginTop: 14,
-                        display: "inline-block",
-                        padding: "8px 16px",
-                        backgroundColor: "rgba(245, 158, 11, 0.14)",
-                        borderLeft: `4px solid ${GOLD}`,
-                        fontSize: 23,
-                        fontWeight: 900,
-                        color: GOLD_BRIGHT,
-                        fontVariantNumeric: "tabular-nums",
-                      }}
-                    >
-                      {beat.statCallout}
+                  </>
+                ) : (
+                  <>
+                    <div>
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 }}>
+                        <span style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2.2, color: GOLD, textTransform: "uppercase" }}>
+                          {beat.kicker || `EXHIBIT 0${idx + 1}`}
+                        </span>
+                        <span style={{ fontSize: 12, fontWeight: 800, color: TEXT_MUTED }}>
+                          0{idx + 1} / {String(bundle.beats.length).padStart(2, "0")}
+                        </span>
+                      </div>
+                      <div style={{ fontSize: 46, fontWeight: 900, lineHeight: 1.1, color: TEXT_MAIN, letterSpacing: -0.5 }}>
+                        {beat.headline}
+                      </div>
+                      {beat.statCallout && (
+                        <div
+                          style={{
+                            marginTop: 14,
+                            display: "inline-block",
+                            padding: "8px 16px",
+                            backgroundColor: "rgba(245, 158, 11, 0.14)",
+                            borderLeft: `4px solid ${GOLD}`,
+                            fontSize: 23,
+                            fontWeight: 900,
+                            color: GOLD_BRIGHT,
+                            fontVariantNumeric: "tabular-nums",
+                          }}
+                        >
+                          {beat.statCallout}
+                        </div>
+                      )}
                     </div>
-                  )}
-                </div>
 
-                <div style={{ flex: 1, minHeight: 740 }}>{renderNoirVisual(beat, true)}</div>
+                    <div style={{ flex: 1, minHeight: 740 }}>{renderNoirVisual(beat, true)}</div>
 
-                <NoirKineticCaptions text={beat.narration || beat.headline} durationFrames={beat.durationFrames} compact={true} />
-              </>
-            )}
-          </AbsoluteFill>
-        </Sequence>
-      ))}
+                    <NoirKineticCaptions beat={beat} compact={true} />
+                  </>
+                )}
+              </AbsoluteFill>
+          </Series.Sequence>
+        ))}
+      </Series>
 
       {/* Bottom thin gold progress hairline */}
       <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 6, backgroundColor: "rgba(255,255,255,0.08)", zIndex: 50 }}>

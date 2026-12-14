@@ -18,6 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ep_paths import iter_episode_dirs, resolve_episode_dir  # noqa: E402
 from render_v5 import ROOT, STUDIO_DIR, normalize_bundle_v6  # noqa: E402
 
 COMPOSITIONS = {"short9x16": "ShowrunnerShort9x16", "long16x9": "ShowrunnerLong16x9"}
@@ -31,10 +32,10 @@ def main() -> int:
     ap.add_argument("--props-only", action="store_true", help="Chỉ ghi file props rồi thoát")
     args = ap.parse_args()
 
-    ep_dir = ROOT / "episodes" / args.slug
+    ep_dir = resolve_episode_dir(args.slug)
     ep_json = ep_dir / "episode.json"
     if not ep_json.is_file():
-        avail = sorted(p.parent.name for p in (ROOT / "episodes").glob("*/episode.json"))
+        avail = sorted(p.relative_to(ROOT).as_posix() for p in iter_episode_dirs())
         ap.error(f"Không có {ep_json}. Các tập có sẵn:\n  " + "\n  ".join(avail))
 
     bundle = normalize_bundle_v6(json.loads(ep_json.read_text(encoding="utf-8")), args.slug)

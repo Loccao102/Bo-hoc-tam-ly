@@ -1,0 +1,22 @@
+{
+  "b02": {
+    "src": "maps/vg-s01-eo-bien-malacca-viet-nam/b02_relief.jpg",
+    "bounds": [
+      45.0,
+      -40.9799,
+      157.5,
+      55.77657
+    ],
+    "zoom": 4
+  },
+  "b05": {
+    "src": "maps/vg-s01-eo-bien-malacca-viet-nam/b05_relief.jpg",
+    "bounds": [
+      45.0,
+      -40.9799,
+      157.5,
+      55.77657
+    ],
+    "zoom": 4
+  }
+}

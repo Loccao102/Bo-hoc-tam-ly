@@ -35,15 +35,27 @@ CHANNEL_RULES: dict[str, dict[str, Any]] = {
     },
     "global-biz": {
         "uses_mascot": False,
-        "allowed": {"LineChart", "BarChart", "CostBreakdown", "NewspaperZoom", "KenBurnsPhoto", "SplitCompare"},
+        "allowed": {"LineChart", "BarChart", "CostBreakdown", "NewspaperZoom", "KenBurnsPhoto", "ParallaxArchive25D", "SplitCompare"},
     },
     "vn-sport": {
         "uses_mascot": False,
-        "allowed": {"TacticalPitch", "BarChart", "LineChart", "SplitCompare", "KenBurnsPhoto"},
+        "allowed": {
+            "TacticalPitch",
+            "BreakingNews",
+            "DramaQuote",
+            "PlayerStatCard",
+            "SocialBuzz",
+            "BarChart",
+            "LineChart",
+            "SplitCompare",
+            "NewspaperZoom",
+            "ParallaxArchive25D",
+            "KenBurnsPhoto",
+        },
     },
     "vn-teardown": {
         "uses_mascot": True,
-        "allowed": {"ExplodedLayer", "CostBreakdown", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+        "allowed": {"ExplodedLayer", "CostBreakdown", "BarChart", "LineChart", "SplitCompare", "NewspaperZoom", "ParallaxArchive25D", "KenBurnsPhoto"},
     },
 }
 
@@ -78,7 +90,7 @@ def validate_episode(ep_path: Path) -> list[str]:
                     "v5 cần center[lon,lat], scale, pins{lon,lat,tag}, routes[lon,lat] -> bản đồ sẽ trống."
                 )
 
-        if mod in {"KenBurnsPhoto", "ParallaxArchive25D"}:
+        if mod in {"KenBurnsPhoto", "ParallaxArchive25D"} and channel in {"global-geo", "vn-geo", "vn-history", "global-history"}:
             has_img = bool(beat.get("asset_path") or vp.get("src"))
             has_geo_fallback = isinstance(vp.get("center"), list) and len(vp["center"]) == 2
             if not has_img and not has_geo_fallback:

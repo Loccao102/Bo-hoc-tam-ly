@@ -1,0 +1,70 @@
+{
+  "vh-s05": {
+    "le_loi_statue": {
+      "path": "art/vh-s05/le_loi_statue.jpg",
+      "title": "File:Tran Nguyen Han statue (9982034454).jpg",
+      "credit": "Wikimedia Commons / Gary Todd from Xinzheng, China (CC0)",
+      "bytes": 153393
+    },
+    "nguyen_trai": {
+      "path": "art/vh-s05/nguyen_trai.jpg",
+      "title": "File:Tu viện Vĩnh Nghiêm, trong Phật điện (tượng thờ Nguyễn Trãi) (2).jpg",
+      "credit": "Wikimedia Commons / Phương Huy (CC BY-SA 4.0)",
+      "bytes": 863545
+    },
+    "lam_kinh": {
+      "path": "art/vh-s05/lam_kinh.jpg",
+      "title": "File:Ancient Tomb Complex in Phước Vĩnh Đông Commune, Cần Giuộc, Việt Nam (3).jpg",
+      "credit": "Wikimedia Commons / SouthernSensibility (CC BY 4.0)",
+      "bytes": 561117
+    }
+  },
+  "gh-s01": {
+    "hannibal_bust": {
+      "path": "art/gh-s01/hannibal_bust.jpg",
+      "title": "File:Hannibal Barca bust from Capua photo.jpg",
+      "credit": "Wikimedia Commons / Fratelli Alinari (Public domain)",
+      "bytes": 124098
+    },
+    "cannae_site": {
+      "path": "art/gh-s01/cannae_site.jpg",
+      "title": "File:Canne della Battaglia.jpg",
+      "credit": "Wikimedia Commons / Roberto Ragno (CC BY-SA 3.0)",
+      "bytes": 608938
+    },
+    "roman_legion": {
+      "path": "art/gh-s01/roman_legion.jpg",
+      "title": "File:Trajan's Column - NMR - panel 057 A.jpg",
+      "credit": "Wikimedia Commons / Joe Mabel (Public domain)",
+      "bytes": 419189
+    },
+    "roman_forum": {
+      "path": "art/gh-s01/roman_forum.jpg",
+      "title": "File:The Death of Paulus Aemilius at the Battle of Cannae (Yale University Art Gallery scan).jpg",
+      "credit": "Wikimedia Commons / John Trumbull (Public domain)",
+      "bytes": 413080
+    }
+  },
+  "vs-s01": {
+    "pep_guardiola": {
+      "path": "art/vs-s01/pep_guardiola.jpg",
+      "title": "File:Otamendi's turn to hear it from Pep (36593750266) (cropped).jpg",
+      "credit": "Wikimedia Commons / Original:  Brad Tutterow\nDerivative work:  Danyele (CC BY 2.0)",
+      "bytes": 309744
+    },
+    "etihad_stadium": {
+      "path": "art/vs-s01/etihad_stadium.jpg",
+      "title": "File:Etihad Stadium, Manchester City Football Club (Ank Kumar, Infosys) 13.jpg",
+      "credit": "Wikimedia Commons / Ank kumar (CC BY-SA 4.0)",
+      "bytes": 239318
+    },
+    "john_stones": {
+      "path": "art/vs-s01/john_stones.jpg",
+      "title": "File:Words by John Critchley Prince - geograph.org.uk - 2666558.jpg",
+      "credit": "Wikimedia Commons / Gerald England (CC BY-SA 2.0)",
+      "bytes": 188724
+    }
+  },
+  "vt-s01": {},
+  "vg-s01": {}
+}

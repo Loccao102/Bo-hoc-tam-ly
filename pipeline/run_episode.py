@@ -16,6 +16,7 @@ User-locked export bundle rules (named by descriptive episode title so you know 
 from __future__ import annotations
 
 import argparse
+from ep_paths import resolve_episode_dir
 import json
 import re
 import shutil
@@ -112,7 +113,7 @@ def main() -> None:
     raw = script.read_text(encoding="utf-8")
     fm = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.DOTALL).group(1))
     slug = str(fm.get("slug") or script.stem)
-    ep_dir = ROOT / "episodes" / slug
+    ep_dir = resolve_episode_dir(slug)
     episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
 
     if not args.skip_tts and args.mode != "re_slice_shorts":

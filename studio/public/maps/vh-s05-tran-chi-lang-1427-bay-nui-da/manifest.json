@@ -1,0 +1,42 @@
+{
+  "b02": {
+    "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b02_relief.jpg",
+    "bounds": [
+      78.75,
+      0.0,
+      135.0,
+      40.9799
+    ],
+    "zoom": 5
+  },
+  "b04": {
+    "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b04_relief.jpg",
+    "bounds": [
+      90.0,
+      5.61599,
+      123.75,
+      36.59789
+    ],
+    "zoom": 6
+  },
+  "b05": {
+    "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b05_relief.jpg",
+    "bounds": [
+      95.625,
+      11.1784,
+      118.125,
+      31.95216
+    ],
+    "zoom": 6
+  },
+  "b07": {
+    "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b07_relief.jpg",
+    "bounds": [
+      78.75,
+      0.0,
+      123.75,
+      40.9799
+    ],
+    "zoom": 5
+  }
+}

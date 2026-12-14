@@ -8,6 +8,7 @@ and Zero-re-TTS SHORT_START / SHORT_END window extraction.
 from __future__ import annotations
 
 import argparse
+from ep_paths import resolve_episode_dir
 import json
 import re
 import shutil
@@ -392,7 +393,7 @@ def main() -> None:
     args = ap.parse_args()
 
     ep = parse_dsl(args.script.resolve())
-    out_dir = args.out_dir or (ROOT / "episodes" / ep["slug"])
+    out_dir = args.out_dir or (resolve_episode_dir(ep)["slug"])
     out_dir.mkdir(parents=True, exist_ok=True)
     if args.script.resolve() != (out_dir / "script.md").resolve():
         shutil.copy2(args.script, out_dir / "script.md")

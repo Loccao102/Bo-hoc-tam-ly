@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+from ep_paths import resolve_episode_dir
 import glob
 import json
 import math
@@ -515,7 +516,7 @@ def write_srt(chunks: list[dict[str, Any]], out_path: Path, offset: float = 0.0)
 
 
 def process_episode_audio(slug: str, pace: float = 1.0, skip_asr: bool = False) -> dict[str, Any]:
-    ep_dir = ROOT / "episodes" / slug
+    ep_dir = resolve_episode_dir(slug)
     episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
     segs = json.loads((ep_dir / "generated" / "tts_segments.json").read_text(encoding="utf-8"))
     raw_wav = ep_dir / "audio" / f"voice_{slug}.wav"

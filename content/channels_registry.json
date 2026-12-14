@@ -32,7 +32,7 @@
       "lang": "vi",
       "default_mode": "SHORT",
       "tts_engine": "VieNeu-TTS",
-      "mascot": null,
+      "mascot": "BaoMascot",
       "dot_color": "bg-sky-500",
       "palette": { "bg": "#0B1120", "ink": "#F8FAFC", "accent": "#38BDF8", "secondary": "#818CF8" },
       "yt_category_id": "28",

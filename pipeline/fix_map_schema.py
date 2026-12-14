@@ -6,6 +6,7 @@ Toạ độ là GẦN ĐÚNG, dùng để minh hoạ. Hãy đối chiếu với 
 """
 from __future__ import annotations
 import json
+from ep_paths import resolve_episode_dir
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -78,7 +79,7 @@ VH_S01 = {
 }
 
 def patch(slug: str, fixes: dict) -> None:
-    p = ROOT / "episodes" / slug / "episode.json"
+    p = resolve_episode_dir(slug) / "episode.json"
     d = json.loads(p.read_text(encoding="utf-8"))
     n = 0
     for b in d["beats"]:

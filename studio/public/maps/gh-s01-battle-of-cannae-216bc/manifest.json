@@ -1,0 +1,32 @@
+{
+  "b02": {
+    "src": "maps/gh-s01-battle-of-cannae-216bc/b02_relief.jpg",
+    "bounds": [
+      -45.0,
+      0.0,
+      67.5,
+      74.01954
+    ],
+    "zoom": 4
+  },
+  "b04": {
+    "src": "maps/gh-s01-battle-of-cannae-216bc/b04_relief.jpg",
+    "bounds": [
+      0.0,
+      21.94305,
+      33.75,
+      55.77657
+    ],
+    "zoom": 5
+  },
+  "b07": {
+    "src": "maps/gh-s01-battle-of-cannae-216bc/b07_relief.jpg",
+    "bounds": [
+      -11.25,
+      21.94305,
+      45.0,
+      61.6064
+    ],
+    "zoom": 5
+  }
+}

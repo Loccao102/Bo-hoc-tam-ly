@@ -25,6 +25,8 @@ import wave
 from pathlib import Path
 from typing import Any
 
+from ep_paths import resolve_episode_dir
+
 ROOT = Path(__file__).resolve().parents[1]
 STUDIO_DIR = ROOT / "studio"
 PIPELINE_DIR = ROOT / "pipeline"
@@ -110,11 +112,61 @@ def generate_voice(slug: str, ep_dir: Path, channel: str) -> Path:
 
     try:
         if channel in EN_VOICE_MAP:
-            voice = EN_VOICE_MAP[channel]
-            cmd = [sys.executable, str(PIPELINE_DIR / "tts_kokoro.py"), slug, "--voice", voice]
-            subprocess.run(cmd, cwd=str(ROOT), check=True)
+            # Creator-approved Edge Neural voices (EN-01 Andrew, EN-02 Brian, EN-03 Ryan) with Kokoro offline fallback
+            try:
+                cmd = [sys.executable, str(PIPELINE_DIR / "tts_edge_v6.py"), slug]
+                subprocess.run(cmd, cwd=str(ROOT), check=True)
+            except Exception as exc:
+                print(f"[WARN] Edge Neural TTS failed ({exc}), falling back to local Kokoro-82M...")
+                voice = EN_VOICE_MAP[channel]
+                cmd = [sys.executable, str(PIPELINE_DIR / "tts_kokoro.py"), slug, "--voice", voice]
+                subprocess.run(cmd, cwd=str(ROOT), check=True)
             out_wav = audio_dir / f"voice_{slug}.wav"
             shutil.copy2(out_wav, target_wav)
+        elif channel == "vn-history":
+            # Dignified documentary baritone with natural sentence pauses
+            cmd = [
+                sys.executable,
+                str(PIPELINE_DIR / "tts_vieneu.py"),
+                slug,
+                "--out",
+                "narration.wav",
+                "--voice",
+                "Minh Đức",
+                "--speed",
+                "1.04",
+                "--cinema-eq",
+            ]
+            subprocess.run(cmd, cwd=str(ROOT), check=True)
+        elif channel == "vn-geo":
+            # Creator-requested Bò Học Tâm Lý voice at brisk engaging Shorts cadence
+            cmd = [
+                sys.executable,
+                str(PIPELINE_DIR / "tts_vieneu.py"),
+                slug,
+                "--out",
+                "narration.wav",
+                "--ref",
+                str(VOICE_REF_BHTL),
+                "--speed",
+                "1.12",
+            ]
+            subprocess.run(cmd, cwd=str(ROOT), check=True)
+        elif channel in {"vn-sport", "vn-teardown"}:
+            # Energetic natural creator voice ('Hải Đăng') with native <en> English terms + brisk Shorts pace
+            spd = "1.13" if channel == "vn-sport" else "1.11"
+            cmd = [
+                sys.executable,
+                str(PIPELINE_DIR / "tts_vieneu.py"),
+                slug,
+                "--out",
+                "narration.wav",
+                "--voice",
+                "Hải Đăng",
+                "--speed",
+                spd,
+            ]
+            subprocess.run(cmd, cwd=str(ROOT), check=True)
         else:
             ref = VOICE_REF_LOCCAO if channel == "vn-sport" else VOICE_REF_BHTL
             cmd = [sys.executable, str(PIPELINE_DIR / "tts_vieneu.py"), slug, "--out", "narration.wav"]
@@ -133,18 +185,49 @@ def align_and_mix_sfx(ep_dir: Path, bundle: dict[str, Any], voice_wav: Path, no_
     total_frames = max(60, math.ceil(dur_sec * fps))
     beats = bundle["beats"]
 
-    # Proportional word-weighted alignment fallback if tts_segments.json not present
-    weights = [max(4, len(str(b.get("narration") or b.get("headline") or "").split())) for b in beats]
-    w_sum = sum(weights) or 1
-    cursor = 0
-    for i, b in enumerate(beats):
-        bf = max(45, round((weights[i] / w_sum) * total_frames))
-        if i == len(beats) - 1:
-            bf = max(45, total_frames - cursor)
-        b["startFrame"] = cursor
-        b["durationFrames"] = bf
-        cursor += bf
-    bundle["totalFrames"] = cursor
+    # Prefer exact TTS segment timings (aggregating multi-sentence chunks per beat_idx!)
+    seg_path = ep_dir / "generated" / "tts_segments.json"
+    beat_spans: dict[int, dict[str, Any]] = {}
+    if seg_path.is_file():
+        try:
+            for seg in json.loads(seg_path.read_text(encoding="utf-8")):
+                bi = int(seg.get("beat_idx", -1))
+                if bi < 0:
+                    continue
+                st = float(seg.get("start", 0.0))
+                en = float(seg.get("end", st + float(seg.get("duration", 0.5)))) + float(seg.get("pause_after", 0.0))
+                if bi not in beat_spans:
+                    beat_spans[bi] = {"start": st, "end": en, "wordTimings": seg.get("wordTimings")}
+                else:
+                    beat_spans[bi]["start"] = min(beat_spans[bi]["start"], st)
+                    beat_spans[bi]["end"] = max(beat_spans[bi]["end"], en)
+        except Exception:
+            beat_spans = {}
+
+    if len(beat_spans) == len(beats):
+        cursor = 0
+        for i, b in enumerate(beats):
+            sp = beat_spans[i]
+            end_f = total_frames if i == len(beats) - 1 else max(cursor + 30, min(total_frames - 30 * (len(beats) - 1 - i), round(sp["end"] * fps)))
+            bf = max(30, end_f - cursor)
+            b["startFrame"] = cursor
+            b["durationFrames"] = bf
+            if sp.get("wordTimings"):
+                b["wordTimings"] = sp["wordTimings"]
+            cursor += bf
+        bundle["totalFrames"] = cursor
+    else:
+        weights = [max(4, len(str(b.get("narration") or b.get("headline") or "").split())) for b in beats]
+        w_sum = sum(weights) or 1
+        cursor = 0
+        for i, b in enumerate(beats):
+            bf = max(45, round((weights[i] / w_sum) * total_frames))
+            if i == len(beats) - 1:
+                bf = max(45, total_frames - cursor)
+            b["startFrame"] = cursor
+            b["durationFrames"] = bf
+            cursor += bf
+        bundle["totalFrames"] = cursor
 
     aligned_json = ep_dir / "generated" / "aligned_bundle_v6.json"
     aligned_json.parent.mkdir(parents=True, exist_ok=True)
@@ -155,38 +238,75 @@ def align_and_mix_sfx(ep_dir: Path, bundle: dict[str, Any], voice_wav: Path, no_
         shutil.copy2(voice_wav, final_wav)
         return final_wav
 
-    # Generate aligned contextual SFX AFTER beat alignment
+    # Generate aligned contextual SFX + ultra-subtle channel-tailored BGM AFTER beat alignment
     subprocess.run(
         [sys.executable, str(PIPELINE_DIR / "sfx_geo_history_v5.py"), str(aligned_json)],
         cwd=str(ROOT),
         check=True,
     )
     sfx_wav = aligned_json.parent / "audio" / "sfx_v5.wav"
+    bgm_wav = aligned_json.parent / "audio" / "bgm_v7.wav"
     if not sfx_wav.is_file():
         shutil.copy2(voice_wav, final_wav)
         return final_wav
 
-    # Mix voice + aligned SFX with EBU R128 broadcast loudness (-14 LUFS)
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-i",
-            str(voice_wav),
-            "-i",
-            str(sfx_wav),
-            "-filter_complex",
-            "[0:a]volume=1.0[v];[1:a]volume=0.38[s];[v][s]amix=inputs=2:duration=first:dropout_transition=2,loudnorm=I=-14.0:TP=-1.0:LRA=7[out]",
-            "-map",
-            "[out]",
-            "-ar",
-            "48000",
-            "-ac",
-            "2",
-            str(final_wav),
-        ],
-        check=True,
-    )
+    if bgm_wav.is_file():
+        # Mix voice (1.0) + ultra-subtle ducked BGM (-27 dB feel) + crisp Shorts SFX (0.34) -> -14 LUFS
+        bgm_vol = 0.085 if "history" in str(bundle.get("channel") or "") else 0.11
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-v",
+                "error",
+                "-i",
+                str(voice_wav),
+                "-i",
+                str(sfx_wav),
+                "-i",
+                str(bgm_wav),
+                "-filter_complex",
+                (
+                    f"[0:a]asplit=2[v_mix][v_sc];"
+                    f"[2:a]volume={bgm_vol:.3f}[bgm_low];"
+                    f"[bgm_low][v_sc]sidechaincompress=threshold=0.04:ratio=3.5:attack=40:release=420[bgm_duck];"
+                    f"[1:a]volume=0.34[s];"
+                    f"[v_mix][s][bgm_duck]amix=inputs=3:duration=first:dropout_transition=2:normalize=0,"
+                    f"loudnorm=I=-14.0:TP=-1.0:LRA=7[out]"
+                ),
+                "-map",
+                "[out]",
+                "-ar",
+                "48000",
+                "-ac",
+                "2",
+                str(final_wav),
+            ],
+            check=True,
+        )
+    else:
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-v",
+                "error",
+                "-i",
+                str(voice_wav),
+                "-i",
+                str(sfx_wav),
+                "-filter_complex",
+                "[0:a]volume=1.0[v];[1:a]volume=0.34[s];[v][s]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,loudnorm=I=-14.0:TP=-1.0:LRA=7[out]",
+                "-map",
+                "[out]",
+                "-ar",
+                "48000",
+                "-ac",
+                "2",
+                str(final_wav),
+            ],
+            check=True,
+        )
     return final_wav
 
 
@@ -231,23 +351,25 @@ def render_target(
         check=True,
     )
 
-    # Auto-render High-CTR GeoHistoryCover for v5 Geo/History channels
+    # Auto-render High-CTR Cover for ALL 7 expansion channels (Geo/History v5 + Biz/Sport/Teardown v4)
     if bundle["channel"] in GEO_HIST_CHANNELS:
         cover_comp = "GeoHistoryCover-16x9" if mode == "long16x9" else "GeoHistoryCover-9x16"
-        cover_png = out_dir / f"{slug}-cover-{suffix}.png"
-        subprocess.run(
-            [
-                npx,
-                "remotion",
-                "still",
-                "src/index.ts",
-                cover_comp,
-                str(cover_png),
-                f"--props={props_path}",
-            ],
-            cwd=str(STUDIO_DIR),
-            check=True,
-        )
+    else:
+        cover_comp = "ShowrunnerCoverV4-16x9" if mode == "long16x9" else "ShowrunnerCoverV4-9x16"
+    cover_png = out_dir / f"{slug}-cover-{suffix}.png"
+    subprocess.run(
+        [
+            npx,
+            "remotion",
+            "still",
+            "src/index.ts",
+            cover_comp,
+            str(cover_png),
+            f"--props={props_path}",
+        ],
+        cwd=str(STUDIO_DIR),
+        check=True,
+    )
 
 
 def main() -> int:
@@ -259,7 +381,7 @@ def main() -> int:
     parser.add_argument("--no-sfx", action="store_true")
     args = parser.parse_args()
 
-    ep_dir = ROOT / "episodes" / args.slug
+    ep_dir = resolve_episode_dir(args.slug)
     ep_json = ep_dir / "episode.json"
     if not ep_json.is_file():
         print(f"Missing episode.json: {ep_json}")

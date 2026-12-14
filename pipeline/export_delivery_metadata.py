@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from ep_paths import resolve_episode_dir
 import csv
 import json
 from pathlib import Path
@@ -35,7 +36,7 @@ def beat_rows(beat: dict, offset: float = 0.0) -> list[tuple[float, float, str]]
 
 
 def main(slug: str) -> None:
-    ep = ROOT / "episodes" / slug
+    ep = resolve_episode_dir(slug)
     bundle = json.loads((ep / "generated" / "timeline.json").read_text(encoding="utf-8"))
     generated = ep / "generated"
     exports = ep / "exports"

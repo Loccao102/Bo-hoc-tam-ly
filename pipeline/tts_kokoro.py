@@ -7,6 +7,7 @@ expansion so ZERO words are ever skipped). Emits `audio/voice_<slug>.wav` + `gen
 from __future__ import annotations
 
 import argparse
+from ep_paths import resolve_episode_dir
 import json
 import os
 import re
@@ -394,7 +395,7 @@ def main() -> None:
     ap.add_argument("--speed", type=float, default=0.92, help="Calm essay speech speed (default 0.92)")
     args = ap.parse_args()
 
-    ep_dir = ROOT / "episodes" / args.slug
+    ep_dir = resolve_episode_dir(args.slug)
     episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
     segments = build_segments(episode)
 

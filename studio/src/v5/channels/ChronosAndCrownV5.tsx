@@ -2,13 +2,16 @@ import React from "react";
 import { AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
-import { slide } from "@remotion/transitions/slide";
 import { ShowrunnerBeat, ShowrunnerBundle } from "../../v4/channelThemes";
 import { V5_FONTS } from "../fontsV5";
+import { EditorialHeaderV6 } from "../EditorialHeaderV6";
 import { KineticCaptionV5 } from "../KineticCaptionV5";
 import { TacticalBattleV5 } from "../engines/history/TacticalBattleV5";
 import { MapLibre3DFlyover } from "../engines/geo/MapLibre3DFlyover";
 import { ParallaxArchive25D } from "../engines/history/ParallaxArchive25D";
+import { NewspaperZoomV5 } from "../engines/editorial/NewspaperZoomV5";
+import { SplitCompareV5 } from "../engines/editorial/SplitCompareV5";
+import { AnimatedBarChartV5 } from "../engines/editorial/AnimatedBarChartV5";
 
 export type ChronosAndCrownV5Props = {
   bundle: ShowrunnerBundle;
@@ -16,7 +19,7 @@ export type ChronosAndCrownV5Props = {
   noMusic?: boolean;
 };
 
-const BG = "#0F1014";
+const BG = "#0E0F12";
 const GOLD = "#D4AF37";
 const CRIMSON = "#B91C1C";
 const TEXT = "#F5F0E6";
@@ -28,7 +31,7 @@ const renderGlobalHistoryVisual = (beat: ShowrunnerBeat, compact: boolean) => {
       <MapLibre3DFlyover
         stylePreset="dark_intel"
         regionTitle={vp.regionTitle || beat.headline}
-        subtitle={vp.subtitle || "THEATER TERRAIN FLYOVER"}
+        subtitle={vp.subtitle || ""}
         center={vp.center || [12.5, 41.9]}
         fromCenter={vp.fromCenter}
         zoom={vp.zoom}
@@ -36,6 +39,56 @@ const renderGlobalHistoryVisual = (beat: ShowrunnerBeat, compact: boolean) => {
         bearing={vp.bearing}
         pins={vp.pins}
         routes={vp.routes}
+        reliefMap={vp.reliefMap}
+        compact={compact}
+      />
+    );
+  }
+  if (beat.visual_module === "NewspaperZoom") {
+    return (
+      <NewspaperZoomV5
+        stylePreset="dark_intel"
+        masthead={vp.masthead}
+        date={vp.date}
+        docType={vp.docType}
+        headline={vp.headline || beat.headline}
+        excerptBefore={vp.excerptBefore}
+        highlightedText={vp.highlightedText}
+        excerptAfter={vp.excerptAfter}
+        keypoints={beat.keypoints}
+        compact={compact}
+      />
+    );
+  }
+  if (beat.visual_module === "SplitCompare") {
+    return (
+      <SplitCompareV5
+        stylePreset="dark_intel"
+        title={vp.title || beat.headline}
+        subtitle={vp.subtitle || beat.kicker}
+        left={vp.left}
+        right={vp.right}
+        leftTitle={vp.leftTitle}
+        leftBadge={vp.leftBadge}
+        leftValue={vp.leftValue}
+        leftPoints={vp.leftPoints}
+        rightTitle={vp.rightTitle}
+        rightBadge={vp.rightBadge}
+        rightValue={vp.rightValue}
+        rightPoints={vp.rightPoints}
+        compact={compact}
+      />
+    );
+  }
+  if (beat.visual_module === "BarChart") {
+    return (
+      <AnimatedBarChartV5
+        stylePreset="dark_intel"
+        title={vp.title || beat.headline}
+        subtitle={vp.subtitle || beat.kicker}
+        unit={vp.unit}
+        bars={vp.bars}
+        keypoints={beat.keypoints}
         compact={compact}
       />
     );
@@ -44,10 +97,12 @@ const renderGlobalHistoryVisual = (beat: ShowrunnerBeat, compact: boolean) => {
     return (
       <ParallaxArchive25D
         src={beat.asset_path || (typeof vp.src === "string" ? vp.src : undefined)}
-        cutoutSrc={beat.cutout_path}
+        cutoutSrc={beat.cutout_path || (typeof vp.cutoutSrc === "string" ? vp.cutoutSrc : undefined)}
+        depthText={vp.depthText}
+        annotations={vp.annotations}
         headline={beat.headline}
-        caption={vp.caption || beat.headline}
-        credit={beat.source_credit || "HISTORICAL ARCHIVE"}
+        caption={vp.caption}
+        credit={beat.source_credit || vp.credit}
         stylePreset="dark_intel"
         fallbackCenter={vp.center || [12.5, 41.9]}
         fallbackIsoCodes={vp.highlightIsoCodes}
@@ -59,8 +114,6 @@ const renderGlobalHistoryVisual = (beat: ShowrunnerBeat, compact: boolean) => {
     <TacticalBattleV5
       styleMode="global_obsidian"
       projection={vp.projection || "mercator"}
-      regionTitle={vp.regionTitle || beat.headline}
-      subtitle={vp.subtitle || "CAMPAIGN DOSSIER"}
       center={vp.center || [12.5, 41.9]}
       fromCenter={vp.fromCenter}
       scale={vp.scale}
@@ -69,85 +122,101 @@ const renderGlobalHistoryVisual = (beat: ShowrunnerBeat, compact: boolean) => {
       dangerIsoCodes={vp.dangerIsoCodes}
       pins={vp.pins}
       routes={vp.routes}
+      zones={vp.zones}
+      formations={vp.formations}
+      clashes={vp.clashes}
       units={vp.units}
       phases={vp.phases}
-      legendLeft={vp.legendLeft}
-      legendRight={vp.legendRight}
+      battlefield={vp.battlefield}
+      reliefMap={vp.reliefMap}
       compact={compact}
     />
   );
 };
 
-const ChronosBeatScene: React.FC<{ beat: ShowrunnerBeat; idx: number; isLong: boolean }> = ({ beat, idx, isLong }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const enter = spring({ frame, fps, config: { damping: 20, stiffness: 90 } });
-
+const ChronosBeatScene: React.FC<{ beat: ShowrunnerBeat; isLong: boolean }> = ({ beat, isLong }) => {
   return (
-    <AbsoluteFill
-      style={{
-        padding: isLong ? "94px 52px 44px 52px" : "96px 36px 90px 36px",
-        display: "flex",
-        flexDirection: isLong ? "row" : "column",
-        gap: isLong ? 32 : 18,
-        opacity: enter,
-        transform: `translateY(${interpolate(enter, [0, 1], [10, 0])}px)`,
-      }}
-    >
-      {isLong ? (
-        <>
-          <div style={{ flex: "0 0 58%", height: "100%" }}>{renderGlobalHistoryVisual(beat, false)}</div>
-          <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 16 }}>
-            <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2.2, color: GOLD }}>
-              {beat.kicker || `CHRONICLE 0${idx + 1}`}
-            </div>
-            <div style={{ fontSize: 44, fontFamily: V5_FONTS.serifEditorial, fontWeight: 900, lineHeight: 1.12 }}>
-              {beat.headline}
-            </div>
-            {beat.statCallout && (
-              <div style={{ fontSize: 22, fontWeight: 800, color: "#FCA5A5", borderLeft: `4px solid ${CRIMSON}`, paddingLeft: 14 }}>
-                {beat.statCallout}
-              </div>
-            )}
-            <div style={{ marginTop: "auto" }}>
-              <KineticCaptionV5
-                text={beat.narration || beat.headline}
-                wordTimings={beat.wordTimings}
-                highlightWords={beat.highlight_words}
-                durationFrames={beat.durationFrames}
-                accentColor={GOLD}
-                bgColor="rgba(15, 16, 20, 0.94)"
-                borderColor="rgba(212,175,55,0.32)"
-                textColor={TEXT}
-                compact={false}
-              />
-            </div>
-          </div>
-        </>
-      ) : (
-        <>
-          <div>
-            <div style={{ fontSize: 12.5, fontWeight: 900, letterSpacing: 2.2, color: GOLD, marginBottom: 6 }}>
-              {beat.kicker || `CHRONICLE 0${idx + 1}`}
-            </div>
-            <div style={{ fontSize: 42, fontFamily: V5_FONTS.serifEditorial, fontWeight: 900, lineHeight: 1.12 }}>
-              {beat.headline}
-            </div>
-          </div>
-          <div style={{ flex: 1, minHeight: 920 }}>{renderGlobalHistoryVisual(beat, true)}</div>
-          <KineticCaptionV5
-            text={beat.narration || beat.headline}
-            wordTimings={beat.wordTimings}
-            highlightWords={beat.highlight_words}
-            durationFrames={beat.durationFrames}
-            accentColor={GOLD}
-            bgColor="rgba(15, 16, 20, 0.94)"
-            borderColor="rgba(212,175,55,0.32)"
-            textColor={TEXT}
-            compact={true}
-          />
-        </>
-      )}
+    <AbsoluteFill style={{ backgroundColor: BG, overflow: "hidden" }}>
+      <AbsoluteFill>{renderGlobalHistoryVisual(beat, !isLong)}</AbsoluteFill>
+
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          background: "radial-gradient(ellipse at 50% 48%, transparent 48%, rgba(6, 7, 10, 0.62) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: isLong ? 250 : 450,
+          background: "linear-gradient(180deg, rgba(8,9,12,0.94) 0%, rgba(8,9,12,0.54) 56%, transparent 100%)",
+          pointerEvents: "none",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          bottom: 0,
+          height: isLong ? 220 : 360,
+          background: "linear-gradient(180deg, transparent 0%, rgba(8,9,12,0.82) 55%, rgba(6,7,10,0.97) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+      {/* Engraved Imperial Gold Chronicle Hairline */}
+      <div
+        style={{
+          position: "absolute",
+          inset: isLong ? 20 : 22,
+          border: "1px solid rgba(212, 175, 55, 0.24)",
+          pointerEvents: "none",
+          zIndex: 15,
+        }}
+      >
+        {[
+          { top: -1, left: -1, borderTop: "2.5px solid #D4AF37", borderLeft: "2.5px solid #D4AF37" },
+          { top: -1, right: -1, borderTop: "2.5px solid #D4AF37", borderRight: "2.5px solid #D4AF37" },
+          { bottom: -1, left: -1, borderBottom: "2.5px solid #D4AF37", borderLeft: "2.5px solid #D4AF37" },
+          { bottom: -1, right: -1, borderBottom: "2.5px solid #D4AF37", borderRight: "2.5px solid #D4AF37" },
+        ].map((corner, ci) => (
+          <div key={ci} style={{ position: "absolute", width: 22, height: 22, ...corner }} />
+        ))}
+      </div>
+
+      <EditorialHeaderV6
+        brand="CHRONOS & CROWN"
+        kicker={beat.kicker}
+        headline={beat.headline}
+        accentColor="#D4AF37"
+        variant="imperial"
+        isLong={isLong}
+      />
+
+      <div
+        style={{
+          position: "absolute",
+          left: isLong ? 68 : 48,
+          right: isLong ? 68 : 48,
+          bottom: isLong ? 44 : 108,
+          zIndex: 20,
+        }}
+      >
+        <KineticCaptionV5
+          text={beat.narration || beat.headline}
+          wordTimings={beat.wordTimings}
+          highlightWords={beat.highlight_words}
+          durationFrames={beat.durationFrames}
+          accentColor="#F3C35A"
+          textColor={TEXT}
+          compact={!isLong}
+        />
+      </div>
     </AbsoluteFill>
   );
 };
@@ -157,44 +226,19 @@ export const ChronosAndCrownV5: React.FC<ChronosAndCrownV5Props> = ({ bundle, mo
   const { width, height, durationInFrames } = useVideoConfig();
   const isLong = mode ? mode === "long16x9" : width > height;
   const audioSrc = noMusic ? bundle.audioNoMusicFile : bundle.audioFile;
-  const TRANS_FRAMES = 8;
+  const TRANS_FRAMES = 3;
 
   return (
     <AbsoluteFill style={{ backgroundColor: BG, color: TEXT, fontFamily: V5_FONTS.sans, overflow: "hidden" }}>
-      <div
-        style={{
-          position: "absolute",
-          top: 30,
-          left: isLong ? 52 : 36,
-          right: isLong ? 52 : 36,
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          borderBottom: "1px solid rgba(212,175,55,0.28)",
-          paddingBottom: 10,
-          zIndex: 30,
-        }}
-      >
-        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          <span style={{ width: 10, height: 10, backgroundColor: GOLD, transform: "rotate(45deg)", display: "inline-block" }} />
-          <span style={{ fontSize: 17, fontFamily: V5_FONTS.serifEditorial, fontWeight: 900, letterSpacing: 2.4 }}>
-            CHRONOS & CROWN
-          </span>
-        </div>
-        <div style={{ fontFamily: V5_FONTS.mono, fontSize: 12.5, fontWeight: 700, color: GOLD }}>
-          {bundle.episodeId} · MILITARY ARCHIVE
-        </div>
-      </div>
-
       <TransitionSeries>
         {bundle.beats.map((beat, idx) => (
           <React.Fragment key={beat.id}>
             <TransitionSeries.Sequence durationInFrames={beat.durationFrames + (idx < bundle.beats.length - 1 ? TRANS_FRAMES : 0)}>
-              <ChronosBeatScene beat={beat} idx={idx} isLong={isLong} />
+              <ChronosBeatScene beat={beat} isLong={isLong} />
             </TransitionSeries.Sequence>
             {idx < bundle.beats.length - 1 && (
               <TransitionSeries.Transition
-                presentation={idx % 2 === 0 ? fade() : slide({ direction: "from-right" })}
+                presentation={fade()}
                 timing={linearTiming({ durationInFrames: TRANS_FRAMES })}
               />
             )}
@@ -202,7 +246,7 @@ export const ChronosAndCrownV5: React.FC<ChronosAndCrownV5Props> = ({ bundle, mo
         ))}
       </TransitionSeries>
 
-      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 6, backgroundColor: "rgba(212,175,55,0.16)", zIndex: 50 }}>
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 4, backgroundColor: "rgba(255,255,255,0.1)", zIndex: 40 }}>
         <div style={{ width: `${(frame / Math.max(1, durationInFrames)) * 100}%`, height: "100%", backgroundColor: GOLD }} />
       </div>
       {audioSrc ? <Audio src={staticFile(audioSrc)} /> : null}

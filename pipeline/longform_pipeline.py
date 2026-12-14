@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from ep_paths import resolve_episode_dir
 import json
 import os
 import shutil
@@ -44,7 +45,7 @@ def main() -> None:
         run([sys.executable, ROOT / "pipeline" / "tts_vieneu.py", args.slug, "--precision", args.precision])
     run([sys.executable, ROOT / "pipeline" / "align_longform.py", args.slug, "--playback-rate", args.playback_rate])
 
-    ep_dir = ROOT / "episodes" / args.slug
+    ep_dir = resolve_episode_dir(args.slug)
     bundle = json.loads((ep_dir / "generated" / "timeline.json").read_text(encoding="utf-8"))
     out = ep_dir / "exports"
     out.mkdir(parents=True, exist_ok=True)

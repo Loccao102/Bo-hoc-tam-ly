@@ -25,6 +25,7 @@ import {
 import rawBundle from "./episodes/activeBundle.json";
 import { ActiveEpisodeBundle } from "./types";
 import { GeoHistoryCoverV5 } from "./v5/GeoHistoryCoverV5";
+import { ShowrunnerCoverV4 } from "./v4/ShowrunnerCoverV4";
 
 const bundle = rawBundle as unknown as ActiveEpisodeBundle;
 const longformBundle = rawBundle as unknown as LongformBundle;
@@ -245,6 +246,24 @@ export const RemotionRoot: React.FC = () => {
         width={1920}
         height={1080}
         defaultProps={{ bundle: DEFAULT_LONG_BUNDLE }}
+      />
+      <Composition
+        id="ShowrunnerCoverV4-16x9"
+        component={ShowrunnerCoverV4}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={{ bundle: DEFAULT_LONG_BUNDLE }}
+      />
+      <Composition
+        id="ShowrunnerCoverV4-9x16"
+        component={ShowrunnerCoverV4}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle: DEFAULT_SHORT_BUNDLE }}
       />
       <Composition
         id="GeoHistoryCover-9x16"

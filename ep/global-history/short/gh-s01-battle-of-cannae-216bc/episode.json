@@ -1,0 +1,413 @@
+{
+  "id": "GH-S01",
+  "episodeId": "GH-S01",
+  "channel": "global-history",
+  "format": "short",
+  "title": "Battle of Cannae (216 BC): Hannibal's Perfect Double Envelopment",
+  "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
+  "fps": 30,
+  "totalFrames": 2250,
+  "audioFile": "audio/gh-s01-battle-of-cannae-216bc.wav",
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "AUGUST 2, 216 BC · SOUTHERN ITALY",
+      "headline": "How Do 50,000 Men Erase 86,000 Romans?",
+      "statCallout": "OUTNUMBERED 2 TO 1",
+      "narration": "How does an army outnumbered nearly two to one erase eighty-six thousand enemies before nightfall?",
+      "highlight_words": ["outnumbered", "erase", "eighty-six", "Romans"],
+      "asset_path": "art/gh-s01/gh_v8_roman_phalanx.png",
+      "cutout_path": "art/gh-s01/hannibal_bust_cutout.png",
+      "source_credit": "Naples Archaeological Museum · Hannibal Barca (PD)",
+      "visualProps": {
+        "depthText": "216 BC",
+        "caption": "Hannibal Barca vs. Rome's largest army in living memory."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 210,
+      "durationFrames": 210,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "SECOND PUNIC WAR · APULIA",
+      "headline": "Rome Raised Its Largest Battering Ram",
+      "statCallout": "86,000 ROMANS VS 50,000",
+      "narration": "In 216 BC, Rome packed sixteen deep legions onto the open plain of Cannae to punch straight through Hannibal.",
+      "highlight_words": ["Cannae", "sixteen", "Hannibal"],
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [12.8, 41.9],
+        "center": [15.9, 41.35],
+        "fromScale": 1500,
+        "scale": 3400,
+        "highlightIsoCodes": ["380"],
+        "formations": [
+          {
+            "name": "ROMAN CONSULAR ARMY",
+            "faction": "enemy",
+            "unitType": "infantry",
+            "strength": "86,000 MEN",
+            "from": [12.5, 41.9],
+            "to": [16.12, 41.33],
+            "angle": 18,
+            "endAngle": 25
+          },
+          {
+            "name": "HANNIBAL CARTHAGE",
+            "faction": "ally",
+            "unitType": "cavalry",
+            "strength": "50,000 MEN",
+            "from": [16.05, 41.25],
+            "to": [16.10, 41.30],
+            "angle": -20,
+            "endAngle": -20
+          }
+        ],
+        "clashes": [
+          { "lon": 16.14, "lat": 41.31, "label": "CANNAE PLAIN", "delayFrames": 52 }
+        ],
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "Roman March", "active": true },
+          { "timeTag": "PHASE 2", "label": "Elastic Bowl", "active": false },
+          { "timeTag": "PHASE 3", "label": "Ring Sealed", "active": false }
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s01-battle-of-cannae-216bc/b02_relief.jpg",
+          "bounds": [-45.0, 0.0, 67.5, 74.01954],
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 420,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "TERRAIN WEAPON · VOLTURNUS WIND",
+      "headline": "Hannibal Weaponized the Blinding Wind",
+      "statCallout": "AUFIDUS RIVER FLANK",
+      "narration": "Hannibal anchored his left flank on the Aufidus River and turned the scorching Volturnus wind straight into Roman eyes.",
+      "highlight_words": ["Aufidus", "Volturnus", "eyes"],
+      "asset_path": "art/gh-s01/gh_v8_cannae_dust.png",
+      "source_credit": "Chronos & Crown Tactical Archive",
+      "visualProps": {
+        "caption": "Dust storms blinded dense Roman ranks before the first sword clashed."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 630,
+      "durationFrames": 225,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "TACTICAL STEP 1 · THE BAIT",
+      "headline": "The Inverted Crescent Trapdoor",
+      "statCallout": "CENTER GIVES WAY BY DESIGN",
+      "narration": "Instead of holding rigid, Hannibal bowed his weakest troops outward like an elastic trapdoor, inviting Rome's heavy center to push forward.",
+      "highlight_words": ["bowed", "trapdoor", "center"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "cannae",
+          "sectorTitle": "CANNAE · OPENING DEPLOYMENT",
+          "forceTicker": {
+            "allyName": "CARTHAGE ARMY",
+            "allyStart": 50000,
+            "allyEnd": 49400,
+            "enemyName": "ROMAN LEGIONS",
+            "enemyStart": 86000,
+            "enemyEnd": 85200
+          },
+          "blocks": [
+            {
+              "label": "ROMAN CENTER",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "80,000",
+              "width": 290,
+              "height": 48,
+              "keyframes": [
+                { "t": 0.0, "x": 540, "y": 230, "rot": 0 },
+                { "t": 1.0, "x": 540, "y": 350, "rot": 0 }
+              ]
+            },
+            {
+              "label": "GAUL & SPANISH BAIT",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "20,000",
+              "width": 240,
+              "keyframes": [
+                { "t": 0.0, "x": 540, "y": 540, "rot": 0, "curve": -45 },
+                { "t": 1.0, "x": 540, "y": 585, "rot": 0, "curve": 28 }
+              ]
+            },
+            {
+              "label": "AFRICAN VETERANS (L)",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "10,000",
+              "width": 120,
+              "keyframes": [
+                { "t": 0.0, "x": 330, "y": 565, "rot": 0 },
+                { "t": 1.0, "x": 335, "y": 510, "rot": 0 }
+              ]
+            },
+            {
+              "label": "AFRICAN VETERANS (R)",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "10,000",
+              "width": 120,
+              "keyframes": [
+                { "t": 0.0, "x": 750, "y": 565, "rot": 0 },
+                { "t": 1.0, "x": 745, "y": 510, "rot": 0 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [540, 290], "to": [540, 505], "label": "ROMAN SURGE", "color": "#EF4444", "delayFrames": 12 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "Elastic Bait", "active": true },
+          { "timeTag": "PHASE 2", "label": "Flank Lock", "active": false },
+          { "timeTag": "PHASE 3", "label": "Ring Sealed", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 855,
+      "durationFrames": 225,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "TACTICAL STEP 2 · THE PINCER",
+      "headline": "African Veterans Wheel 90 Degrees Inward",
+      "statCallout": "ELITE FLANKS LOCK THE BOWL",
+      "narration": "As Rome surged deep into the pocket, Hannibal's armored African columns held the flanks and wheeled ninety degrees inward to crush both sides.",
+      "highlight_words": ["African", "ninety", "degrees", "crush"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "cannae",
+          "sectorTitle": "DOUBLE ENVELOPMENT PHASE 2",
+          "forceTicker": {
+            "allyName": "CARTHAGE ARMY",
+            "allyStart": 49400,
+            "allyEnd": 47200,
+            "enemyName": "ROMAN LEGIONS",
+            "enemyStart": 85200,
+            "enemyEnd": 64000
+          },
+          "blocks": [
+            {
+              "label": "ROMAN PHALANX",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "64,000",
+              "width": 230,
+              "height": 68,
+              "keyframes": [
+                { "t": 0.0, "x": 540, "y": 380, "rot": 0 },
+                { "t": 1.0, "x": 540, "y": 510, "rot": 0 }
+              ]
+            },
+            {
+              "label": "CARTHAGE BOWL",
+              "faction": "ally",
+              "unitType": "infantry",
+              "width": 230,
+              "keyframes": [
+                { "t": 0.0, "x": 540, "y": 595, "rot": 0, "curve": 32 },
+                { "t": 1.0, "x": 540, "y": 645, "rot": 0, "curve": 58 }
+              ]
+            },
+            {
+              "label": "AFRICANS (WHEEL IN)",
+              "faction": "ally",
+              "unitType": "infantry",
+              "width": 135,
+              "keyframes": [
+                { "t": 0.0, "x": 335, "y": 510, "rot": 0 },
+                { "t": 1.0, "x": 380, "y": 510, "rot": 88 }
+              ]
+            },
+            {
+              "label": "AFRICANS (WHEEL IN)",
+              "faction": "ally",
+              "unitType": "infantry",
+              "width": 135,
+              "keyframes": [
+                { "t": 0.0, "x": 745, "y": 510, "rot": 0 },
+                { "t": 1.0, "x": 700, "y": 510, "rot": -88 }
+              ]
+            },
+            {
+              "label": "HASDRUBAL CAVALRY",
+              "faction": "ally",
+              "unitType": "cavalry",
+              "strength": "10,000 HORSE",
+              "width": 120,
+              "keyframes": [
+                { "t": 0.0, "x": 225, "y": 460, "rot": 0 },
+                { "t": 1.0, "x": 540, "y": 345, "rot": 0 }
+              ]
+            }
+          ],
+          "arrows": [
+            { "from": [330, 510], "to": [415, 510], "color": "#F59E0B", "delayFrames": 14 },
+            { "from": [750, 510], "to": [665, 510], "color": "#F59E0B", "delayFrames": 14 },
+            { "from": [240, 440], "to": [500, 355], "label": "CAVALRY SWEEP", "color": "#F59E0B", "dashed": true, "delayFrames": 24 }
+          ],
+          "clashes": [
+            { "x": 420, "y": 510, "delayFrames": 32 },
+            { "x": 660, "y": 510, "delayFrames": 32 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "Elastic Bait", "active": false },
+          { "timeTag": "PHASE 2", "label": "Flank Lock", "active": true },
+          { "timeTag": "PHASE 3", "label": "Ring Sealed", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1080,
+      "durationFrames": 225,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "TACTICAL STEP 3 · ANNIHILATION RING",
+      "headline": "Hasdrubal Slammed the Back Door Shut",
+      "statCallout": "COMPLETE DOUBLE ENVELOPMENT",
+      "narration": "Then Hasdrubal's cavalry swept behind Rome's rear and slammed the back door shut — locking eighty-six thousand men inside a closed ring.",
+      "highlight_words": ["Hasdrubal's", "back", "door", "ring"],
+      "visualProps": {
+        "battlefield": {
+          "terrainVariant": "cannae",
+          "sectorTitle": "RING SEALED · NO ESCAPE",
+          "encirclement": { "cx": 540, "cy": 510, "rx": 185, "ry": 145, "label": "ROMAN KILLING POCKET" },
+          "forceTicker": {
+            "allyName": "CARTHAGE ARMY",
+            "allyStart": 47200,
+            "allyEnd": 44300,
+            "enemyName": "TRAPPED ROMANS",
+            "enemyStart": 64000,
+            "enemyEnd": 15000
+          },
+          "blocks": [
+            {
+              "label": "TRAPPED LEGIONS",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "NO ROOM TO FIGHT",
+              "width": 165,
+              "height": 76,
+              "keyframes": [
+                { "t": 0.0, "x": 540, "y": 510, "rot": 0 },
+                { "t": 1.0, "x": 540, "y": 510, "width": 125 }
+              ]
+            },
+            {
+              "label": "HASDRUBAL REAR LOCK",
+              "faction": "ally",
+              "unitType": "cavalry",
+              "width": 180,
+              "keyframes": [
+                { "t": 0.0, "x": 540, "y": 355, "rot": 0 },
+                { "t": 1.0, "x": 540, "y": 395, "rot": 0 }
+              ]
+            },
+            {
+              "label": "CARTHAGE BOWL",
+              "faction": "ally",
+              "unitType": "infantry",
+              "width": 200,
+              "keyframes": [
+                { "t": 0.0, "x": 540, "y": 635, "rot": 0, "curve": 52 },
+                { "t": 1.0, "x": 540, "y": 610, "rot": 0, "curve": 36 }
+              ]
+            },
+            {
+              "label": "AFRICANS (W)",
+              "faction": "ally",
+              "unitType": "infantry",
+              "width": 115,
+              "keyframes": [
+                { "t": 0.0, "x": 385, "y": 510, "rot": 90 },
+                { "t": 1.0, "x": 420, "y": 510, "rot": 90 }
+              ]
+            },
+            {
+              "label": "AFRICANS (E)",
+              "faction": "ally",
+              "unitType": "infantry",
+              "width": 115,
+              "keyframes": [
+                { "t": 0.0, "x": 695, "y": 510, "rot": -90 },
+                { "t": 1.0, "x": 660, "y": 510, "rot": -90 }
+              ]
+            }
+          ],
+          "clashes": [
+            { "x": 540, "y": 435, "label": "REAR SEALED", "delayFrames": 18 },
+            { "x": 455, "y": 510, "delayFrames": 30 },
+            { "x": 625, "y": 510, "delayFrames": 30 }
+          ]
+        },
+        "phases": [
+          { "timeTag": "PHASE 1", "label": "Elastic Bait", "active": false },
+          { "timeTag": "PHASE 2", "label": "Flank Lock", "active": false },
+          { "timeTag": "PHASE 3", "label": "Ring Sealed", "active": true }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1305,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "POLYBIUS EYEWITNESS ACCOUNT",
+      "headline": "Too Crushed to Even Raise Their Swords",
+      "statCallout": "ZERO ROOM TO SWING",
+      "narration": "Packed shoulder to shoulder, Roman soldiers could not even raise their swords to fight back.",
+      "highlight_words": ["shoulder", "swords"],
+      "asset_path": "art/gh-s01/roman_legion.jpg",
+      "source_credit": "Trajan's Column Relief · Wikimedia Commons (PD)",
+      "visualProps": {
+        "caption": "Dense shield walls became a death trap once encircled."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1515,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ONE AFTERNOON IN APULIA",
+      "headline": "55,000 Romans & 80 Senators Dead by Dusk",
+      "statCallout": "1 IN 5 FIGHTING MEN LOST",
+      "narration": "By sunset, fifty-five thousand Romans lay dead — including Consul Paullus and eighty sitting senators — against under six thousand Carthaginian losses.",
+      "highlight_words": ["fifty-five", "Paullus", "eighty", "six"],
+      "asset_path": "art/gh-s01/roman_forum.jpg",
+      "source_credit": "The Death of Paulus Aemilius · John Trumbull / Yale Art Gallery (PD)",
+      "visualProps": {
+        "caption": "Consul Lucius Aemilius Paullus refused to flee and died alongside his legions."
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 1725,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THE PARADOX OF VICTORY",
+      "headline": "A Battle Can Break an Army — Not an Empire",
+      "statCallout": "ROME REFUSED TO SURRENDER",
+      "narration": "Every military academy from Napoleon onward studied Cannae. Yet Rome refused peace — proving willpower survives when armies fall.",
+      "highlight_words": ["Napoleon", "Cannae", "willpower"],
+      "asset_path": "art/gh-s01/gh_v8_encirclement_aftermath.png",
+      "source_credit": "Chronos & Crown Historical Archive",
+      "visualProps": {
+        "caption": "Subscribe to @ChronosAndCrown for tactical military history."
+      }
+    }
+  ]
+}

@@ -1,35 +1,39 @@
 import { loadFont as loadBeVietnamPro } from "@remotion/google-fonts/BeVietnamPro";
-import { loadFont as loadJetBrainsMono } from "@remotion/google-fonts/JetBrainsMono";
-import { loadFont as loadNotoSerif } from "@remotion/google-fonts/NotoSerif";
-import { loadFont as loadPlayfairDisplay } from "@remotion/google-fonts/PlayfairDisplay";
+import { loadFont as loadIBMPlexMono } from "@remotion/google-fonts/IBMPlexMono";
+import { loadFont as loadNewsreader } from "@remotion/google-fonts/Newsreader";
 
 /**
- * Isolated typography loader for Media Factory v5.
- * Fixes uppercase Vietnamese diacritic glitches caused by Georgia/Times fallback.
+ * Creator-Approved v6 Luxury Font System — Bộ 2 (NYT / Vox Modern Documentary):
+ * - Display / Headlines: Newsreader (Normal + True Italic, Latin + Vietnamese)
+ * - Subtitles / Labels:  Be Vietnam Pro (Normal + Italic, Latin + Vietnamese)
+ * - Datelines / Coords:  IBM Plex Mono (Latin + Vietnamese — zero broken diacritics!)
  */
-const beVietnam = loadBeVietnamPro("normal", {
-  weights: ["500", "600", "700", "800", "900"],
+const beVietnamNormal = loadBeVietnamPro("normal", {
+  weights: ["400", "500", "600", "700", "800"],
+  subsets: ["latin", "vietnamese"],
+});
+loadBeVietnamPro("italic", {
+  weights: ["500", "600", "700"],
   subsets: ["latin", "vietnamese"],
 });
 
-const notoSerif = loadNotoSerif("normal", {
-  weights: ["600", "700", "800", "900"],
+const newsreaderNormal = loadNewsreader("normal", {
+  weights: ["500", "600", "700"],
+  subsets: ["latin", "vietnamese"],
+});
+loadNewsreader("italic", {
+  weights: ["500", "600", "700"],
   subsets: ["latin", "vietnamese"],
 });
 
-const playfair = loadPlayfairDisplay("normal", {
-  weights: ["700", "800", "900"],
+const ibmMono = loadIBMPlexMono("normal", {
+  weights: ["500", "600", "700"],
   subsets: ["latin", "vietnamese"],
-});
-
-const jetBrains = loadJetBrainsMono("normal", {
-  weights: ["500", "700", "800"],
-  subsets: ["latin"],
 });
 
 export const V5_FONTS = {
-  sans: beVietnam.fontFamily,
-  serifHistory: notoSerif.fontFamily,
-  serifEditorial: playfair.fontFamily,
-  mono: jetBrains.fontFamily,
+  sans: beVietnamNormal.fontFamily,
+  serifEditorial: newsreaderNormal.fontFamily,
+  serifHistory: newsreaderNormal.fontFamily,
+  mono: ibmMono.fontFamily,
 } as const;

@@ -7,6 +7,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from ep_paths import resolve_episode_dir
 import asyncio
 import json
 import math
@@ -284,7 +285,7 @@ def main() -> None:
     parser.add_argument("--thumb-frame", type=int, default=450, help="Frame index for thumbnail still")
     args = parser.parse_args()
 
-    ep_dir = ROOT / "episodes" / args.slug
+    ep_dir = resolve_episode_dir(args.slug)
     ep_json = ep_dir / "episode.json"
     if not ep_json.is_file():
         raise FileNotFoundError(f"Episode JSON not found: {ep_json}")

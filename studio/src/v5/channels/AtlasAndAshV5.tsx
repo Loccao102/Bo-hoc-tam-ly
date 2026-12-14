@@ -2,13 +2,16 @@ import React from "react";
 import { AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
-import { slide } from "@remotion/transitions/slide";
 import { ShowrunnerBeat, ShowrunnerBundle } from "../../v4/channelThemes";
 import { V5_FONTS } from "../fontsV5";
+import { EditorialHeaderV6 } from "../EditorialHeaderV6";
 import { KineticCaptionV5 } from "../KineticCaptionV5";
 import { GeoMapV5 } from "../engines/geo/GeoMapV5";
 import { MapLibre3DFlyover } from "../engines/geo/MapLibre3DFlyover";
 import { ParallaxArchive25D } from "../engines/history/ParallaxArchive25D";
+import { NewspaperZoomV5 } from "../engines/editorial/NewspaperZoomV5";
+import { SplitCompareV5 } from "../engines/editorial/SplitCompareV5";
+import { AnimatedBarChartV5 } from "../engines/editorial/AnimatedBarChartV5";
 
 export type AtlasAndAshV5Props = {
   bundle: ShowrunnerBundle;
@@ -16,12 +19,9 @@ export type AtlasAndAshV5Props = {
   noMusic?: boolean;
 };
 
-const BG = "#141210";
-const PARCHMENT = "#E8E1D5";
-const PARCHMENT_DARK = "#D6CCB8";
-const INK = "#1C1917";
-const BORDER_RED = "#DC2626";
-const CREAM = "#F5EFE6";
+const BG = "#12100E";
+const BORDER_RED = "#C83226";
+const CREAM = "#FAF6EE";
 
 const renderGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
   const vp = (beat.visualProps || {}) as Record<string, any>;
@@ -31,7 +31,7 @@ const renderGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
         <MapLibre3DFlyover
           stylePreset="parchment"
           regionTitle={vp.regionTitle || beat.headline}
-          subtitle={vp.subtitle || beat.kicker || "3D GEOPOLITICAL SURVEY"}
+          subtitle={vp.subtitle || beat.kicker || ""}
           center={vp.center || [33.71, 21.87]}
           fromCenter={vp.fromCenter}
           zoom={vp.zoom}
@@ -40,6 +40,10 @@ const renderGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
           bearing={vp.bearing}
           pins={vp.pins}
           routes={vp.routes}
+          zones={vp.zones}
+          formations={vp.formations}
+          clashes={vp.clashes}
+          reliefMap={vp.reliefMap}
           highlightIsoCodes={vp.highlightIsoCodes}
           dangerIsoCodes={vp.dangerIsoCodes}
           compact={compact}
@@ -52,8 +56,6 @@ const renderGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
         <GeoMapV5
           stylePreset="parchment"
           projection={vp.projection || "mercator"}
-          regionTitle={vp.regionTitle || beat.headline}
-          subtitle={vp.subtitle || beat.kicker || "CARTOGRAPHIC SURVEY"}
           center={vp.center}
           fromCenter={vp.fromCenter}
           scale={vp.scale}
@@ -62,66 +64,69 @@ const renderGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
           dangerIsoCodes={vp.dangerIsoCodes}
           pins={vp.pins}
           routes={vp.routes}
+          zones={vp.zones}
+          formations={vp.formations}
+          clashes={vp.clashes}
+          reliefMap={vp.reliefMap}
           compact={compact}
         />
       );
-    case "BarChart": {
-      const bars: any[] = Array.isArray(vp.bars) ? vp.bars : [];
-      const maxV = Math.max(...bars.map((b) => Number(b.value) || 0), 1) * 1.12;
+    case "NewspaperZoom":
       return (
-        <div
-          style={{
-            width: "100%",
-            height: "100%",
-            backgroundColor: PARCHMENT,
-            color: INK,
-            borderRadius: 12,
-            padding: compact ? "24px 20px" : "30px 34px",
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "space-between",
-          }}
-        >
-          <div>
-            <div style={{ fontSize: 12, fontWeight: 900, letterSpacing: 2, color: BORDER_RED }}>
-              {vp.subtitle || "GEOPOLITICAL METRIC"}
-            </div>
-            <div style={{ fontSize: compact ? 24 : 28, fontFamily: V5_FONTS.serifEditorial, fontWeight: 900, marginTop: 4 }}>
-              {vp.title || beat.headline}
-            </div>
-          </div>
-          <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 22 }}>
-            {bars.map((b, idx) => (
-              <div key={idx}>
-                <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 6 }}>
-                  <span style={{ fontSize: 19, fontWeight: 900 }}>{b.label}</span>
-                  <span style={{ fontSize: 21, fontWeight: 900, color: b.isDanger ? BORDER_RED : "#B45309" }}>
-                    {b.displayValue || b.value}
-                  </span>
-                </div>
-                <div style={{ height: 28, backgroundColor: PARCHMENT_DARK, borderRadius: 5, overflow: "hidden" }}>
-                  <div
-                    style={{
-                      width: `${Math.max(10, ((Number(b.value) || 0) / maxV) * 100)}%`,
-                      height: "100%",
-                      backgroundColor: b.isDanger ? BORDER_RED : "#B45309",
-                    }}
-                  />
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+        <NewspaperZoomV5
+          stylePreset="parchment"
+          masthead={vp.masthead}
+          date={vp.date}
+          docType={vp.docType}
+          headline={vp.headline || beat.headline}
+          excerptBefore={vp.excerptBefore}
+          highlightedText={vp.highlightedText}
+          excerptAfter={vp.excerptAfter}
+          keypoints={beat.keypoints}
+          compact={compact}
+        />
       );
-    }
+    case "SplitCompare":
+      return (
+        <SplitCompareV5
+          stylePreset="parchment"
+          title={vp.title || beat.headline}
+          subtitle={vp.subtitle || beat.kicker}
+          left={vp.left}
+          right={vp.right}
+          leftTitle={vp.leftTitle}
+          leftBadge={vp.leftBadge}
+          leftValue={vp.leftValue}
+          leftPoints={vp.leftPoints}
+          rightTitle={vp.rightTitle}
+          rightBadge={vp.rightBadge}
+          rightValue={vp.rightValue}
+          rightPoints={vp.rightPoints}
+          compact={compact}
+        />
+      );
+    case "BarChart":
+      return (
+        <AnimatedBarChartV5
+          stylePreset="parchment"
+          title={vp.title || beat.headline}
+          subtitle={vp.subtitle || beat.kicker}
+          unit={vp.unit}
+          bars={vp.bars}
+          keypoints={beat.keypoints}
+          compact={compact}
+        />
+      );
     default:
       return (
         <ParallaxArchive25D
           src={beat.asset_path || (typeof vp.src === "string" ? vp.src : undefined)}
           cutoutSrc={beat.cutout_path || (typeof vp.cutoutSrc === "string" ? vp.cutoutSrc : undefined)}
+          depthText={vp.depthText}
+          annotations={vp.annotations}
           headline={beat.headline}
-          caption={vp.caption || beat.headline}
-          credit={beat.source_credit || vp.credit || "ATLAS & ASH FIELD ARCHIVE"}
+          caption={vp.caption}
+          credit={beat.source_credit || vp.credit}
           stylePreset="parchment"
           fallbackCenter={vp.center}
           fallbackIsoCodes={vp.highlightIsoCodes}
@@ -131,81 +136,74 @@ const renderGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
   }
 };
 
-const AtlasBeatScene: React.FC<{ beat: ShowrunnerBeat; idx: number; isLong: boolean }> = ({ beat, idx, isLong }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const enter = spring({ frame, fps, config: { damping: 20, stiffness: 95 } });
+const AtlasBeatScene: React.FC<{ beat: ShowrunnerBeat; isLong: boolean }> = ({ beat, isLong }) => {
+  const isLightPaper = beat.visual_module === "BarChart";
 
   return (
-    <AbsoluteFill
-      style={{
-        padding: isLong ? "96px 52px 44px 52px" : "96px 36px 92px 36px",
-        display: "flex",
-        flexDirection: isLong ? "row" : "column",
-        gap: isLong ? 32 : 18,
-        opacity: enter,
-        transform: `translateY(${interpolate(enter, [0, 1], [10, 0])}px)`,
-      }}
-    >
-      {isLong ? (
-        <>
-          <div style={{ flex: "0 0 58%", height: "100%" }}>{renderGeoVisual(beat, false)}</div>
-          <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 16 }}>
-            <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2.2, color: BORDER_RED }}>
-              {beat.kicker || `SECTOR 0${idx + 1}`}
-            </div>
-            <div style={{ fontSize: 44, fontFamily: V5_FONTS.serifEditorial, fontWeight: 900, lineHeight: 1.12 }}>
-              {beat.headline}
-            </div>
-            {beat.statCallout && (
-              <div style={{ fontSize: 23, fontWeight: 800, color: PARCHMENT, borderLeft: `4px solid ${BORDER_RED}`, paddingLeft: 14 }}>
-                {beat.statCallout}
-              </div>
-            )}
-            <div style={{ marginTop: "auto" }}>
-              <KineticCaptionV5
-                text={beat.narration || beat.headline}
-                wordTimings={beat.wordTimings}
-                highlightWords={beat.highlight_words}
-                durationFrames={beat.durationFrames}
-                accentColor={BORDER_RED}
-                bgColor="rgba(20, 18, 16, 0.94)"
-                borderColor="rgba(232,225,213,0.24)"
-                textColor={CREAM}
-                compact={false}
-              />
-            </div>
-          </div>
-        </>
-      ) : (
-        <>
-          <div>
-            <div style={{ fontSize: 12.5, fontWeight: 900, letterSpacing: 2.2, color: BORDER_RED, marginBottom: 6 }}>
-              {beat.kicker || `SECTOR 0${idx + 1}`}
-            </div>
-            <div style={{ fontSize: 42, fontFamily: V5_FONTS.serifEditorial, fontWeight: 900, lineHeight: 1.12 }}>
-              {beat.headline}
-            </div>
-            {beat.statCallout && (
-              <div style={{ marginTop: 8, fontSize: 19, fontWeight: 800, color: PARCHMENT_DARK }}>
-                — {beat.statCallout}
-              </div>
-            )}
-          </div>
-          <div style={{ flex: 1, minHeight: 920 }}>{renderGeoVisual(beat, true)}</div>
-          <KineticCaptionV5
-            text={beat.narration || beat.headline}
-            wordTimings={beat.wordTimings}
-            highlightWords={beat.highlight_words}
-            durationFrames={beat.durationFrames}
-            accentColor={BORDER_RED}
-            bgColor="rgba(20, 18, 16, 0.94)"
-            borderColor="rgba(232,225,213,0.24)"
-            textColor={CREAM}
-            compact={true}
-          />
-        </>
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      {/* 100% Full-Bleed Visual Canvas */}
+      <AbsoluteFill>{renderGeoVisual(beat, !isLong)}</AbsoluteFill>
+
+      {/* Soft Cinema Top Gradient Scrim */}
+      {!isLightPaper && (
+        <div
+          style={{
+            position: "absolute",
+            top: 0,
+            left: 0,
+            right: 0,
+            height: isLong ? 240 : 420,
+            background: "linear-gradient(180deg, rgba(12,10,8,0.88) 0%, rgba(12,10,8,0.45) 56%, transparent 100%)",
+            pointerEvents: "none",
+          }}
+        />
       )}
+
+      {/* Soft Cinema Bottom Gradient Scrim */}
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          bottom: 0,
+          height: isLong ? 210 : 320,
+          background: isLightPaper
+            ? "linear-gradient(180deg, transparent 0%, rgba(20,16,12,0.88) 72%, rgba(16,13,10,0.96) 100%)"
+            : "linear-gradient(180deg, transparent 0%, rgba(10,8,6,0.74) 55%, rgba(10,8,6,0.94) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+
+      {/* Option A Luxury Centered Editorial Header (Bộ 2 Newsreader + IBM Plex Mono) */}
+      <EditorialHeaderV6
+        brand="ATLAS & ASH"
+        kicker={beat.kicker}
+        headline={beat.headline}
+        accentColor="#F3C35A"
+        lightSurface={isLightPaper}
+        isLong={isLong}
+      />
+
+      {/* Open Luxury Cinema Subtitles */}
+      <div
+        style={{
+          position: "absolute",
+          left: isLong ? 68 : 48,
+          right: isLong ? 68 : 48,
+          bottom: isLong ? 44 : 108,
+          zIndex: 20,
+        }}
+      >
+        <KineticCaptionV5
+          text={beat.narration || beat.headline}
+          wordTimings={beat.wordTimings}
+          highlightWords={beat.highlight_words}
+          durationFrames={beat.durationFrames}
+          accentColor="#F3C35A"
+          textColor={CREAM}
+          compact={!isLong}
+        />
+      </div>
     </AbsoluteFill>
   );
 };
@@ -215,59 +213,19 @@ export const AtlasAndAshV5: React.FC<AtlasAndAshV5Props> = ({ bundle, mode, noMu
   const { width, height, durationInFrames } = useVideoConfig();
   const isLong = mode ? mode === "long16x9" : width > height;
   const audioSrc = noMusic ? bundle.audioNoMusicFile : bundle.audioFile;
-
-  const activeBeat =
-    bundle.beats.find((b) => frame >= b.startFrame && frame < b.startFrame + b.durationFrames) || bundle.beats[0];
-  const activeCenter = ((activeBeat?.visualProps as any)?.center as [number, number] | undefined) || [0, 20];
-  const latStr = `${Math.abs(activeCenter[1]).toFixed(2)}°${activeCenter[1] >= 0 ? "N" : "S"}`;
-  const lonStr = `${Math.abs(activeCenter[0]).toFixed(2)}°${activeCenter[0] >= 0 ? "E" : "W"}`;
-
-  const TRANS_FRAMES = 8;
+  const TRANS_FRAMES = 3;
 
   return (
     <AbsoluteFill style={{ backgroundColor: BG, color: CREAM, fontFamily: V5_FONTS.sans, overflow: "hidden" }}>
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          backgroundImage:
-            "linear-gradient(rgba(232,225,213,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(232,225,213,0.045) 1px, transparent 1px)",
-          backgroundSize: "44px 44px",
-        }}
-      />
-
-      <div
-        style={{
-          position: "absolute",
-          top: 30,
-          left: isLong ? 52 : 40,
-          right: isLong ? 52 : 40,
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          borderBottom: "1px solid rgba(232,225,213,0.2)",
-          paddingBottom: 10,
-          zIndex: 30,
-        }}
-      >
-        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-          <span style={{ width: 12, height: 18, border: `3px solid ${BORDER_RED}`, display: "inline-block" }} />
-          <span style={{ fontSize: 17, fontWeight: 900, letterSpacing: 2.6 }}>ATLAS & ASH</span>
-        </div>
-        <div style={{ fontFamily: V5_FONTS.mono, fontSize: 13, fontWeight: 700, color: PARCHMENT_DARK }}>
-          {latStr} · {lonStr}
-        </div>
-      </div>
-
       <TransitionSeries>
         {bundle.beats.map((beat, idx) => (
           <React.Fragment key={beat.id}>
             <TransitionSeries.Sequence durationInFrames={beat.durationFrames + (idx < bundle.beats.length - 1 ? TRANS_FRAMES : 0)}>
-              <AtlasBeatScene beat={beat} idx={idx} isLong={isLong} />
+              <AtlasBeatScene beat={beat} isLong={isLong} />
             </TransitionSeries.Sequence>
             {idx < bundle.beats.length - 1 && (
               <TransitionSeries.Transition
-                presentation={idx % 2 === 0 ? slide({ direction: "from-right" }) : fade()}
+                presentation={fade()}
                 timing={linearTiming({ durationInFrames: TRANS_FRAMES })}
               />
             )}
@@ -275,7 +233,8 @@ export const AtlasAndAshV5: React.FC<AtlasAndAshV5Props> = ({ bundle, mode, noMu
         ))}
       </TransitionSeries>
 
-      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 6, backgroundColor: "rgba(232,225,213,0.14)", zIndex: 50 }}>
+      {/* Hairline Cinema Progress Thread */}
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 4, backgroundColor: "rgba(255,255,255,0.1)", zIndex: 40 }}>
         <div style={{ width: `${(frame / Math.max(1, durationInFrames)) * 100}%`, height: "100%", backgroundColor: BORDER_RED }} />
       </div>
       {audioSrc ? <Audio src={staticFile(audioSrc)} /> : null}

@@ -2,14 +2,18 @@ import React from "react";
 import { AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { fade } from "@remotion/transitions/fade";
-import { slide } from "@remotion/transitions/slide";
 import { BullHost } from "../../components/BullHost";
 import { COW_MOOD_MAP, ShowrunnerBeat, ShowrunnerBundle } from "../../v4/channelThemes";
 import { V5_FONTS } from "../fontsV5";
+import { EditorialHeaderV6 } from "../EditorialHeaderV6";
 import { KineticCaptionV5 } from "../KineticCaptionV5";
 import { GeoMapV5 } from "../engines/geo/GeoMapV5";
 import { MapLibre3DFlyover } from "../engines/geo/MapLibre3DFlyover";
 import { ParallaxArchive25D } from "../engines/history/ParallaxArchive25D";
+import { NewspaperZoomV5 } from "../engines/editorial/NewspaperZoomV5";
+import { SplitCompareV5 } from "../engines/editorial/SplitCompareV5";
+import { AnimatedBarChartV5 } from "../engines/editorial/AnimatedBarChartV5";
+import { computeV5MouthOpen } from "../engines/editorial/lipSyncV5";
 
 export type BoHocDiaLyV5Props = {
   bundle: ShowrunnerBundle;
@@ -17,10 +21,10 @@ export type BoHocDiaLyV5Props = {
   noMusic?: boolean;
 };
 
-const BG = "#0B1622";
-const ACCENT = "#0EA5E9";
-const GOLD = "#F59E0B";
-const TEXT = "#F8FAFC";
+const BG = "#0A1520";
+const ACCENT = "#0284C7";
+const SKY_LIGHT = "#7DD3FC";
+const TEXT = "#FAF6EE";
 
 const renderVnGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
   const vp = (beat.visualProps || {}) as Record<string, any>;
@@ -29,7 +33,7 @@ const renderVnGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
       <MapLibre3DFlyover
         stylePreset="ocean_vn"
         regionTitle={vp.regionTitle || beat.headline}
-        subtitle={vp.subtitle || "BẢN ĐỒ 3D ĐỊA CHÍNH TRỊ"}
+        subtitle={vp.subtitle || ""}
         center={vp.center || [107.8, 16.2]}
         fromCenter={vp.fromCenter}
         zoom={vp.zoom}
@@ -37,7 +41,57 @@ const renderVnGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
         bearing={vp.bearing}
         pins={vp.pins}
         routes={vp.routes}
+        reliefMap={vp.reliefMap}
         showVietnamIslands={true}
+        compact={compact}
+      />
+    );
+  }
+  if (beat.visual_module === "NewspaperZoom") {
+    return (
+      <NewspaperZoomV5
+        stylePreset="ocean_vn"
+        masthead={vp.masthead}
+        date={vp.date}
+        docType={vp.docType}
+        headline={vp.headline || beat.headline}
+        excerptBefore={vp.excerptBefore}
+        highlightedText={vp.highlightedText}
+        excerptAfter={vp.excerptAfter}
+        keypoints={beat.keypoints}
+        compact={compact}
+      />
+    );
+  }
+  if (beat.visual_module === "SplitCompare") {
+    return (
+      <SplitCompareV5
+        stylePreset="ocean_vn"
+        title={vp.title || beat.headline}
+        subtitle={vp.subtitle || beat.kicker}
+        left={vp.left}
+        right={vp.right}
+        leftTitle={vp.leftTitle}
+        leftBadge={vp.leftBadge}
+        leftValue={vp.leftValue}
+        leftPoints={vp.leftPoints}
+        rightTitle={vp.rightTitle}
+        rightBadge={vp.rightBadge}
+        rightValue={vp.rightValue}
+        rightPoints={vp.rightPoints}
+        compact={compact}
+      />
+    );
+  }
+  if (beat.visual_module === "BarChart") {
+    return (
+      <AnimatedBarChartV5
+        stylePreset="ocean_vn"
+        title={vp.title || beat.headline}
+        subtitle={vp.subtitle || beat.kicker}
+        unit={vp.unit}
+        bars={vp.bars}
+        keypoints={beat.keypoints}
         compact={compact}
       />
     );
@@ -46,11 +100,13 @@ const renderVnGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
     return (
       <ParallaxArchive25D
         src={beat.asset_path || (typeof vp.src === "string" ? vp.src : undefined)}
-        cutoutSrc={beat.cutout_path}
+        cutoutSrc={beat.cutout_path || (typeof vp.cutoutSrc === "string" ? vp.cutoutSrc : undefined)}
+        depthText={vp.depthText}
+        annotations={vp.annotations}
         headline={beat.headline}
-        caption={vp.caption || beat.headline}
-        credit={beat.source_credit || "TƯ LIỆU ĐỊA LÝ"}
-        stylePreset="dark_intel"
+        caption={vp.caption}
+        credit={beat.source_credit || vp.credit}
+        stylePreset="ocean_vn"
         fallbackCenter={vp.center || [107.8, 16.2]}
         fallbackIsoCodes={vp.highlightIsoCodes || ["704"]}
         compact={compact}
@@ -61,8 +117,6 @@ const renderVnGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
     <GeoMapV5
       stylePreset="ocean_vn"
       projection={vp.projection || "mercator"}
-      regionTitle={vp.regionTitle || beat.headline}
-      subtitle={vp.subtitle || "BẢN ĐỒ ĐỊA CHÍNH TRỊ"}
       center={vp.center || [107.8, 16.2]}
       fromCenter={vp.fromCenter}
       scale={vp.scale}
@@ -71,97 +125,100 @@ const renderVnGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
       dangerIsoCodes={vp.dangerIsoCodes}
       pins={vp.pins}
       routes={vp.routes}
+      reliefMap={vp.reliefMap}
       showVietnamIslands={true}
       compact={compact}
     />
   );
 };
 
-const VnGeoBeatScene: React.FC<{ beat: ShowrunnerBeat; idx: number; isLong: boolean }> = ({ beat, idx, isLong }) => {
+const VnGeoBeatScene: React.FC<{ bundle: ShowrunnerBundle; beat: ShowrunnerBeat; isLong: boolean }> = ({
+  bundle,
+  beat,
+  isLong,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const enter = spring({ frame, fps, config: { damping: 18, stiffness: 90 } });
   const mapping = beat.cow_mood ? COW_MOOD_MAP[beat.cow_mood] : null;
-  const mouthOpen = 0.22 + Math.abs(Math.sin(frame * 0.28)) * 0.55;
+  const mouthOpen = computeV5MouthOpen(bundle, beat, frame, fps);
 
   return (
-    <AbsoluteFill
-      style={{
-        padding: isLong ? "96px 52px 44px 52px" : "96px 36px 92px 36px",
-        display: "flex",
-        flexDirection: isLong ? "row" : "column",
-        gap: isLong ? 30 : 18,
-        opacity: enter,
-        transform: `translateY(${interpolate(enter, [0, 1], [10, 0])}px)`,
-      }}
-    >
-      {isLong ? (
-        <>
-          <div style={{ flex: "0 0 58%", height: "100%" }}>{renderVnGeoVisual(beat, false)}</div>
-          <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 16 }}>
-            <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: 1.8, color: ACCENT }}>
-              {beat.kicker || `HỒ SƠ 0${idx + 1}`}
-            </div>
-            <div style={{ fontSize: 42, fontWeight: 900, lineHeight: 1.15 }}>{beat.headline}</div>
-            {beat.statCallout && (
-              <div style={{ fontSize: 22, fontWeight: 800, color: GOLD, borderLeft: `4px solid ${GOLD}`, paddingLeft: 14 }}>
-                {beat.statCallout}
-              </div>
-            )}
-            <div style={{ marginTop: "auto" }}>
-              <KineticCaptionV5
-                text={beat.narration || beat.headline}
-                wordTimings={beat.wordTimings}
-                highlightWords={beat.highlight_words}
-                durationFrames={beat.durationFrames}
-                accentColor={ACCENT}
-                bgColor="rgba(11, 22, 34, 0.94)"
-                borderColor="rgba(56,189,248,0.34)"
-                textColor={TEXT}
-                compact={false}
-              />
-            </div>
-          </div>
-        </>
-      ) : (
-        <>
-          <div>
-            <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: 1.8, color: ACCENT, marginBottom: 6 }}>
-              {beat.kicker || `HỒ SƠ 0${idx + 1}`}
-            </div>
-            <div style={{ fontSize: 40, fontWeight: 900, lineHeight: 1.15 }}>{beat.headline}</div>
-          </div>
-          <div style={{ flex: 1, minHeight: 920 }}>{renderVnGeoVisual(beat, true)}</div>
-          <KineticCaptionV5
-            text={beat.narration || beat.headline}
-            wordTimings={beat.wordTimings}
-            highlightWords={beat.highlight_words}
-            durationFrames={beat.durationFrames}
-            accentColor={ACCENT}
-            bgColor="rgba(11, 22, 34, 0.94)"
-            borderColor="rgba(56,189,248,0.34)"
-            textColor={TEXT}
-            compact={true}
-          />
-        </>
-      )}
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <AbsoluteFill>{renderVnGeoVisual(beat, !isLong)}</AbsoluteFill>
 
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: isLong ? 240 : 420,
+          background: "linear-gradient(180deg, rgba(6,16,26,0.88) 0%, rgba(6,16,26,0.46) 56%, transparent 100%)",
+          pointerEvents: "none",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          bottom: 0,
+          height: isLong ? 210 : 330,
+          background: "linear-gradient(180deg, transparent 0%, rgba(6,16,26,0.74) 55%, rgba(6,16,26,0.94) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+
+      <EditorialHeaderV6
+        brand="BÒ HỌC ĐỊA LÝ"
+        kicker={beat.kicker}
+        headline={beat.headline}
+        accentColor={SKY_LIGHT}
+        isLong={isLong}
+      />
+
+      <div
+        style={{
+          position: "absolute",
+          left: isLong ? 68 : 48,
+          right: isLong ? 240 : 48,
+          bottom: isLong ? 44 : 108,
+          zIndex: 20,
+        }}
+      >
+        <KineticCaptionV5
+          text={beat.narration || beat.headline}
+          wordTimings={beat.wordTimings}
+          highlightWords={beat.highlight_words}
+          durationFrames={beat.durationFrames}
+          accentColor={SKY_LIGHT}
+          textColor={TEXT}
+          compact={!isLong}
+        />
+      </div>
+
+      {/* Compact Paper-Cut BullHost Sticker (Reduced Scale so Map & Typography Lead) */}
       {mapping && (
-        <div style={{ position: "absolute", right: 32, bottom: isLong ? 32 : 210, zIndex: 25 }}>
-          <div style={{ width: 152, height: 152, borderRadius: "50%", backgroundColor: "#122336", border: `3.5px solid ${ACCENT}`, overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center" }}>
-            <BullHost
-              mood={mapping.mood}
-              pose={mapping.pose}
-              prop={mapping.prop}
-              outfit="explorer"
-              lookAt={mapping.lookAt}
-              mouthOpen={mouthOpen}
-              chalkMode={false}
-              scale={0.5}
-              closeup
-              pip
-            />
-          </div>
+        <div
+          style={{
+            position: "absolute",
+            right: isLong ? 26 : 16,
+            bottom: isLong ? 16 : 228,
+            zIndex: 22,
+            opacity: 0.94,
+            filter: "drop-shadow(0 10px 18px rgba(0,0,0,0.68))",
+          }}
+        >
+          <BullHost
+            mood={mapping.mood}
+            pose={mapping.pose}
+            prop={mapping.prop}
+            outfit="explorer"
+            lookAt={mapping.lookAt}
+            mouthOpen={mouthOpen}
+            chalkMode={false}
+            scale={isLong ? 0.48 : 0.40}
+          />
         </div>
       )}
     </AbsoluteFill>
@@ -177,48 +234,15 @@ export const BoHocDiaLyV5: React.FC<BoHocDiaLyV5Props> = ({ bundle, mode, noMusi
 
   return (
     <AbsoluteFill style={{ backgroundColor: BG, color: TEXT, fontFamily: V5_FONTS.sans, overflow: "hidden" }}>
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          backgroundImage:
-            "linear-gradient(rgba(56,189,248,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(56,189,248,0.06) 1px, transparent 1px)",
-          backgroundSize: "48px 48px",
-        }}
-      />
-
-      <div
-        style={{
-          position: "absolute",
-          top: 30,
-          left: isLong ? 52 : 36,
-          right: isLong ? 52 : 36,
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          borderBottom: "1px solid rgba(56,189,248,0.28)",
-          paddingBottom: 10,
-          zIndex: 30,
-        }}
-      >
-        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          <span style={{ width: 10, height: 10, borderRadius: "50%", backgroundColor: ACCENT, display: "inline-block" }} />
-          <span style={{ fontSize: 17, fontWeight: 900, letterSpacing: 2 }}>BÒ HỌC ĐỊA LÝ</span>
-        </div>
-        <div style={{ fontFamily: V5_FONTS.mono, fontSize: 12.5, fontWeight: 700, color: "#7DD3FC" }}>
-          {bundle.episodeId} · ĐỊA CHÍNH TRỊ
-        </div>
-      </div>
-
       <TransitionSeries>
         {bundle.beats.map((beat, idx) => (
           <React.Fragment key={beat.id}>
             <TransitionSeries.Sequence durationInFrames={beat.durationFrames + (idx < bundle.beats.length - 1 ? TRANS_FRAMES : 0)}>
-              <VnGeoBeatScene beat={beat} idx={idx} isLong={isLong} />
+              <VnGeoBeatScene bundle={bundle} beat={beat} isLong={isLong} />
             </TransitionSeries.Sequence>
             {idx < bundle.beats.length - 1 && (
               <TransitionSeries.Transition
-                presentation={idx % 2 === 0 ? slide({ direction: "from-right" }) : fade()}
+                presentation={fade()}
                 timing={linearTiming({ durationInFrames: TRANS_FRAMES })}
               />
             )}
@@ -226,8 +250,8 @@ export const BoHocDiaLyV5: React.FC<BoHocDiaLyV5Props> = ({ bundle, mode, noMusi
         ))}
       </TransitionSeries>
 
-      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 6, backgroundColor: "rgba(56,189,248,0.16)", zIndex: 50 }}>
-        <div style={{ width: `${(frame / Math.max(1, durationInFrames)) * 100}%`, height: "100%", backgroundColor: ACCENT }} />
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 4, backgroundColor: "rgba(255,255,255,0.1)", zIndex: 40 }}>
+        <div style={{ width: `${(frame / Math.max(1, durationInFrames)) * 100}%`, height: "100%", backgroundColor: SKY_LIGHT }} />
       </div>
       {audioSrc ? <Audio src={staticFile(audioSrc)} /> : null}
     </AbsoluteFill>

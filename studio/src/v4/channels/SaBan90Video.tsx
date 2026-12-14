@@ -3,16 +3,28 @@ import {
   AbsoluteFill,
   Audio,
   Img,
-  Sequence,
   interpolate,
   spring,
   staticFile,
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { FontStyles } from "../../components/PaperElements";
-import { FONT_FAMILY } from "../../theme";
+import { TransitionSeries, linearTiming } from "@remotion/transitions";
+import { fade } from "@remotion/transitions/fade";
+import { slide } from "@remotion/transitions/slide";
+import { V5_FONTS } from "../../v5/fontsV5";
+import { KineticCaptionV5 } from "../../v5/KineticCaptionV5";
+import { EditorialHeaderV6 } from "../../v5/EditorialHeaderV6";
+import { ParallaxArchive25D } from "../../v5/engines/history/ParallaxArchive25D";
 import { ShowrunnerBeat, ShowrunnerBundle } from "../channelThemes";
+import {
+  BroadcastBreakingNews,
+  BroadcastDramaQuote,
+  BroadcastPlayerStatCard,
+  BroadcastSocialBuzz,
+} from "../SaBanMultiFrames";
+
+const FONT_FAMILY = V5_FONTS.sans;
 
 export interface SaBan90VideoProps {
   bundle: ShowrunnerBundle;
@@ -182,7 +194,7 @@ const StadiumBackdrop: React.FC<{ isLong: boolean }> = ({ isLong }) => {
 };
 
 /* -------------------------------------------------------------------------- */
-/* Top Live Broadcast Scoreboard HUD Bar                                      */
+/* Minimal Cinema Broadcast Stamp (Zero Boxy AI-Slop Top Pill HUD)            */
 /* -------------------------------------------------------------------------- */
 
 const BroadcastScoreboardHUD: React.FC<{
@@ -201,139 +213,33 @@ const BroadcastScoreboardHUD: React.FC<{
     <div
       style={{
         position: "absolute",
-        top: isLong ? 22 : 34,
-        left: isLong ? 44 : 32,
-        right: isLong ? 44 : 32,
+        top: isLong ? 20 : 32,
+        left: isLong ? 42 : 34,
+        right: isLong ? 42 : 34,
         zIndex: 40,
         display: "flex",
         alignItems: "center",
         justifyContent: "space-between",
-        gap: 12,
-        fontFamily: FONT_FAMILY,
+        fontFamily: V5_FONTS.mono,
+        pointerEvents: "none",
       }}
     >
-      {/* Left: Skewed Sky Sports-style Scoreboard Pill */}
-      <div
-        style={{
-          display: "flex",
-          alignItems: "stretch",
-          borderRadius: 10,
-          overflow: "hidden",
-          border: `1.5px solid ${BROADCAST.hudBorder}`,
-          boxShadow: "0 10px 28px rgba(0, 0, 0, 0.45)",
-          backgroundColor: BROADCAST.hudBg,
-        }}
-      >
-        {/* Neon Lime Brand Block */}
-        <div
+      <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+        <span
           style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 9,
-            padding: isLong ? "8px 18px 8px 14px" : "9px 16px 9px 14px",
-            background: `linear-gradient(135deg, ${BROADCAST.neonBright} 0%, ${BROADCAST.neon} 100%)`,
-            color: BROADCAST.turfDark,
-            clipPath: "polygon(0 0, 100% 0, 92% 100%, 0 100%)",
-            paddingRight: 24,
+            width: 8,
+            height: 8,
+            borderRadius: "50%",
+            backgroundColor: BROADCAST.neonBright,
+            opacity: livePulse,
           }}
-        >
-          <span
-            style={{
-              width: 10,
-              height: 10,
-              borderRadius: "50%",
-              backgroundColor: BROADCAST.crimson,
-              boxShadow: `0 0 10px ${BROADCAST.crimson}`,
-              opacity: livePulse,
-              flexShrink: 0,
-            }}
-          />
-          <span
-            style={{
-              fontSize: isLong ? 16 : 17,
-              fontWeight: 900,
-              fontStyle: "italic",
-              letterSpacing: 1.1,
-              textTransform: "uppercase",
-              whiteSpace: "nowrap",
-            }}
-          >
-            SA BÀN 90&apos;
-          </span>
-        </div>
-
-        {/* Tactical Lab Segment */}
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 10,
-            padding: isLong ? "8px 16px 8px 8px" : "9px 14px 9px 6px",
-          }}
-        >
-          <span
-            style={{
-              fontSize: isLong ? 13 : 13,
-              fontWeight: 800,
-              letterSpacing: 1.8,
-              color: BROADCAST.neonSoft,
-              textTransform: "uppercase",
-              whiteSpace: "nowrap",
-            }}
-          >
-            TACTICAL LAB
-          </span>
-          <span style={{ width: 1, height: 14, backgroundColor: "rgba(255,255,255,0.2)" }} />
-          <span
-            style={{
-              fontSize: 13,
-              fontWeight: 700,
-              color: BROADCAST.white,
-              letterSpacing: 0.8,
-              whiteSpace: "nowrap",
-            }}
-          >
-            {bundle.episodeId}
-          </span>
-        </div>
+        />
+        <span style={{ fontSize: 13.5, fontWeight: 700, letterSpacing: 2.2, color: BROADCAST.white, textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>
+          SA BÀN 90&apos; · {bundle.episodeId}
+        </span>
       </div>
-
-      {/* Right: Live Beat Timer & Segment Counter */}
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          gap: 10,
-          padding: isLong ? "8px 16px" : "9px 14px",
-          borderRadius: 10,
-          backgroundColor: BROADCAST.hudBg,
-          border: `1.5px solid rgba(248, 250, 252, 0.2)`,
-          boxShadow: "0 10px 24px rgba(0, 0, 0, 0.4)",
-        }}
-      >
-        <span
-          style={{
-            fontSize: 11,
-            fontWeight: 800,
-            color: BROADCAST.muted,
-            letterSpacing: 1.4,
-            textTransform: "uppercase",
-          }}
-        >
-          {String(activeBeatIndex + 1).padStart(2, "0")}/{String(beatCount).padStart(2, "0")}
-        </span>
-        <span style={{ width: 1, height: 16, backgroundColor: "rgba(255,255,255,0.22)" }} />
-        <span
-          style={{
-            fontSize: isLong ? 18 : 19,
-            fontWeight: 900,
-            color: BROADCAST.neonBright,
-            fontVariantNumeric: "tabular-nums",
-            letterSpacing: 1.2,
-          }}
-        >
-          {formatClock(elapsedSec)}
-        </span>
+      <div style={{ fontSize: 13, fontWeight: 700, color: BROADCAST.neonBright, letterSpacing: 1.2, textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>
+        {String(activeBeatIndex + 1).padStart(2, "0")}/{String(beatCount).padStart(2, "0")} · {formatClock(elapsedSec)}
       </div>
     </div>
   );
@@ -343,6 +249,12 @@ const BroadcastScoreboardHUD: React.FC<{
 /* Bespoke 11v11 Animated Tactical Pitch SVG + FIFA/Opta xG Card              */
 /* -------------------------------------------------------------------------- */
 
+interface PitchKeyframe {
+  t: number; // 0..1 of beat duration
+  x: number;
+  y: number;
+}
+
 interface PitchPlayerData {
   number: number;
   label?: string;
@@ -351,7 +263,15 @@ interface PitchPlayerData {
   y: number;
   endX?: number;
   endY?: number;
+  keyframes?: PitchKeyframe[];
   isGhost?: boolean;
+}
+
+interface BallKeyframe {
+  t: number; // 0..1 of beat duration
+  x: number;
+  y: number;
+  loft?: number;
 }
 
 interface PitchArrowData {
@@ -359,6 +279,59 @@ interface PitchArrowData {
   to: [number, number];
   dashed?: boolean;
   label?: string;
+}
+
+function evalChoreography(
+  p: PitchPlayerData,
+  tNorm: number,
+  fallbackProgress: number
+): [number, number] {
+  if (p.keyframes && p.keyframes.length >= 2) {
+    const kfs = [...p.keyframes].sort((a, b) => a.t - b.t);
+    if (tNorm <= kfs[0].t) return [kfs[0].x, kfs[0].y];
+    if (tNorm >= kfs[kfs.length - 1].t) return [kfs[kfs.length - 1].x, kfs[kfs.length - 1].y];
+    for (let i = 0; i < kfs.length - 1; i++) {
+      const a = kfs[i];
+      const b = kfs[i + 1];
+      if (tNorm >= a.t && tNorm <= b.t) {
+        const local = Math.max(0, Math.min(1, (tNorm - a.t) / Math.max(0.001, b.t - a.t)));
+        // Smoothstep easing for natural athletic sprint/deceleration
+        const eased = local * local * (3 - 2 * local);
+        return [a.x + (b.x - a.x) * eased, a.y + (b.y - a.y) * eased];
+      }
+    }
+  }
+  const ex = p.endX ?? p.x;
+  const ey = p.endY ?? p.y;
+  return [interpolate(fallbackProgress, [0, 1], [p.x, ex]), interpolate(fallbackProgress, [0, 1], [p.y, ey])];
+}
+
+function evalBallPosition(
+  ballPath: BallKeyframe[] | undefined,
+  tNorm: number
+): { x: number; y: number; loft: number } | null {
+  if (!ballPath || ballPath.length < 2) return null;
+  const kfs = [...ballPath].sort((a, b) => a.t - b.t);
+  if (tNorm <= kfs[0].t) return { x: kfs[0].x, y: kfs[0].y, loft: 0 };
+  if (tNorm >= kfs[kfs.length - 1].t) {
+    const last = kfs[kfs.length - 1];
+    return { x: last.x, y: last.y, loft: 0 };
+  }
+  for (let i = 0; i < kfs.length - 1; i++) {
+    const a = kfs[i];
+    const b = kfs[i + 1];
+    if (tNorm >= a.t && tNorm <= b.t) {
+      const u = Math.max(0, Math.min(1, (tNorm - a.t) / Math.max(0.001, b.t - a.t)));
+      const eased = u * u * (3 - 2 * u);
+      const arc = Math.sin(u * Math.PI) * (b.loft ?? 0.6) * 14;
+      return {
+        x: a.x + (b.x - a.x) * eased,
+        y: a.y + (b.y - a.y) * eased,
+        loft: arc,
+      };
+    }
+  }
+  return null;
 }
 
 // Default full 11v11 formation morph: 4-3-3 -> 3-2-5 Box Midfield with Inverted Fullback
@@ -469,16 +442,22 @@ const BroadcastTacticalPitch: React.FC<{
   const arrows: PitchArrowData[] =
     Array.isArray(vp.arrows) && vp.arrows.length > 0 ? vp.arrows : DEFAULT_11V11_ARROWS;
 
-  const moveProgress = spring({
-    frame: Math.max(0, frame - 8),
-    fps,
-    config: { damping: 18, stiffness: 52 },
-  });
-
-  const arrowDraw = interpolate(frame, [12, 48], [0, 1], {
+  const beatFrames = Math.max(60, beat.durationFrames || 120);
+  const tNorm = Math.max(0, Math.min(1, frame / beatFrames));
+  const moveProgress = interpolate(frame, [4, Math.max(24, Math.round(beatFrames * 0.78))], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
+
+  const arrowDraw = interpolate(frame, [10, Math.max(36, Math.round(beatFrames * 0.65))], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
+  const ballPath: BallKeyframe[] | undefined = Array.isArray(vp.ballPath) ? vp.ballPath : undefined;
+  const ballPos = evalBallPosition(ballPath, tNorm);
+  const boxLinkNumbers: number[] = Array.isArray(vp.boxLinkNumbers) ? vp.boxLinkNumbers : [];
+  const telestratorRingPct: number[] = Array.isArray(vp.telestratorNumbers) ? vp.telestratorNumbers : [];
 
   const dashScroll = -(frame * 1.6);
   const zonePulse = 0.55 + Math.sin(frame * 0.14) * 0.45;
@@ -592,12 +571,28 @@ const BroadcastTacticalPitch: React.FC<{
           </div>
         </div>
 
-        {/* Full-Bleed Animated 2D Pitch SVG */}
-        <div style={{ flex: 1, minHeight: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        {/* Full-Bleed Animated 2.5D MNF Pitch SVG */}
+        <div
+          style={{
+            flex: 1,
+            minHeight: 0,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            perspective: "1100px",
+          }}
+        >
           <svg
             viewBox={`0 0 ${pitchW} ${pitchH}`}
             preserveAspectRatio="xMidYMid meet"
-            style={{ width: "100%", height: "100%", borderRadius: 12 }}
+            style={{
+              width: "100%",
+              height: "100%",
+              borderRadius: 12,
+              transform: "rotateX(12deg) scale(1.03)",
+              transformOrigin: "50% 60%",
+              boxShadow: "0 28px 60px rgba(0,0,0,0.62)",
+            }}
           >
             <defs>
               <linearGradient id="saban-turf-grad" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -820,7 +815,7 @@ const BroadcastTacticalPitch: React.FC<{
               const curX2 = interpolate(arrowDraw, [0, 1], [x1, x2]);
               const curY2 = interpolate(arrowDraw, [0, 1], [y1, y2]);
               const mx = (x1 + x2) / 2;
-              const my = (y1 + y2) / 2 - 14;
+              const my = (y1 + y2) / 2 - 24;
 
               return (
                 <g key={`lane-${idx}`}>
@@ -881,13 +876,32 @@ const BroadcastTacticalPitch: React.FC<{
               );
             })}
 
-            {/* 11v11 Animated Player Tokens */}
+            {/* Animated Box Midfield Telestrator Polygon Linking 4 Midfielders */}
+            {boxLinkNumbers.length >= 3 && (() => {
+              const boxPts = boxLinkNumbers
+                .map((num) => {
+                  const pl = players.find((q) => q.team === "home" && q.number === num);
+                  if (!pl) return null;
+                  const [cx, cy] = evalChoreography(pl, tNorm, moveProgress);
+                  return toPx(cx, cy);
+                })
+                .filter((v): v is [number, number] => Boolean(v));
+              if (boxPts.length < 3) return null;
+              const polyStr = boxPts.map((pt) => `${pt[0].toFixed(1)},${pt[1].toFixed(1)}`).join(" ");
+              return (
+                <g opacity={interpolate(arrowDraw, [0, 0.35], [0, 1], { extrapolateRight: "clamp" })}>
+                  <polygon points={polyStr} fill="rgba(250, 204, 21, 0.14)" stroke="#FACC15" strokeWidth={3} strokeDasharray="10 6" strokeDashoffset={dashScroll} />
+                </g>
+              );
+            })()}
+
+            {/* 11v11 Animated Multi-Phase Player Tokens */}
             {players.map((p, idx) => {
-              const curX = interpolate(moveProgress, [0, 1], [p.x, p.endX ?? p.x]);
-              const curY = interpolate(moveProgress, [0, 1], [p.y, p.endY ?? p.y]);
+              const [curX, curY] = evalChoreography(p, tNorm, moveProgress);
               const [px, py] = toPx(curX, curY);
               const isHome = p.team === "home";
-              const isMover = !p.isGhost && (p.endX !== undefined || p.endY !== undefined);
+              const isMover = !p.isGhost && (Boolean(p.keyframes) || p.endX !== undefined || p.endY !== undefined);
+              const hasTelestrator = isHome && telestratorRingPct.includes(p.number);
               const r = p.isGhost ? 13 : 19;
 
               return (
@@ -896,18 +910,19 @@ const BroadcastTacticalPitch: React.FC<{
                   transform={`translate(${px}, ${py})`}
                   opacity={p.isGhost ? 0.42 : 1}
                 >
-                  {/* Pulsing Spotlight Ring on Active Tactical Movers */}
-                  {isMover && isHome && (
+                  {/* Animated Sky Sports Telestrator Hand-Drawn Halo */}
+                  {(isMover && isHome) || hasTelestrator ? (
                     <circle
                       cx={0}
                       cy={0}
-                      r={24 + zonePulse * 5}
-                      fill="none"
-                      stroke={BROADCAST.neonBright}
-                      strokeOpacity={0.35 + zonePulse * 0.35}
-                      strokeWidth={2}
+                      r={(hasTelestrator ? 28 : 23) + zonePulse * 4}
+                      fill={hasTelestrator ? "rgba(250, 204, 21, 0.14)" : "none"}
+                      stroke={hasTelestrator ? "#FACC15" : BROADCAST.neonBright}
+                      strokeOpacity={0.55 + zonePulse * 0.4}
+                      strokeWidth={hasTelestrator ? 3 : 2}
+                      strokeDasharray={hasTelestrator ? "none" : "6 4"}
                     />
-                  )}
+                  ) : null}
 
                   {/* Drop Shadow */}
                   <circle cx={0} cy={4} r={r} fill="rgba(0,0,0,0.45)" />
@@ -963,6 +978,38 @@ const BroadcastTacticalPitch: React.FC<{
                 </g>
               );
             })}
+
+            {/* Live Animated Soccer Ball & Trail Across the Pitch */}
+            {ballPos && (() => {
+              const [bx, by] = toPx(ballPos.x, ballPos.y);
+              const spinDeg = frame * 11;
+              return (
+                <g>
+                  {/* Ball trail along path up to current tNorm */}
+                  {ballPath && ballPath.length >= 2 && (
+                    <polyline
+                      points={ballPath
+                        .filter((k) => k.t <= tNorm + 0.01)
+                        .map((k) => toPx(k.x, k.y).map((v) => v.toFixed(1)).join(","))
+                        .concat(`${bx.toFixed(1)},${by.toFixed(1)}`)
+                        .join(" ")}
+                      fill="none"
+                      stroke="rgba(255, 255, 255, 0.55)"
+                      strokeWidth={3}
+                      strokeDasharray="6 6"
+                    />
+                  )}
+                  {/* Ground shadow */}
+                  <ellipse cx={bx} cy={by + 7} rx={11} ry={5} fill="rgba(0,0,0,0.52)" />
+                  {/* Classic patterned soccer ball elevated by loft arc */}
+                  <g transform={`translate(${bx}, ${by - ballPos.loft}) rotate(${spinDeg})`}>
+                    <circle cx={0} cy={0} r={10.5} fill="#FFFFFF" stroke="#0F172A" strokeWidth={2.2} />
+                    <polygon points="0,-5 4.8,-1.5 3,4.2 -3,4.2 -4.8,-1.5" fill="#0F172A" />
+                    <circle cx={0} cy={0} r={14} fill="none" stroke="rgba(255,255,255,0.4)" strokeWidth={1.5} />
+                  </g>
+                </g>
+              );
+            })()}
           </svg>
         </div>
       </div>
@@ -1924,88 +1971,23 @@ const KineticSportsCaptions: React.FC<{
   beat: ShowrunnerBeat;
   bundle: ShowrunnerBundle;
   isLong: boolean;
-}> = ({ beat, bundle, isLong }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-
-  const text = (beat.narration || beat.headline || "").trim();
-  if (!text) return null;
-
-  const enter = spring({ frame, fps, config: { damping: 16, stiffness: 120 } });
-
-  // Split long narration into crisp 2-line broadcast subtitle chunks synced across beat.durationFrames
-  const words = text.split(/\s+/);
-  const wordsPerChunk = isLong ? 16 : 12;
-  const chunks: string[] = [];
-  for (let i = 0; i < words.length; i += wordsPerChunk) {
-    chunks.push(words.slice(i, i + wordsPerChunk).join(" "));
-  }
-  const chunkIdx = Math.min(
-    chunks.length - 1,
-    Math.floor((frame / Math.max(1, beat.durationFrames)) * chunks.length)
-  );
-  const activeChunk = chunks[chunkIdx] || text;
-
-  const highlightTerms = extractHighlightTerms(beat, bundle);
-  const numberPattern = "\\b\\d+(?:[.,-]\\d+)*%?\\b|\\b\\d+v\\d+\\b";
-  const termsPattern = highlightTerms.map(escapeRegExp).join("|");
-  const combinedRegex = new RegExp(`(${termsPattern ? `${termsPattern}|` : ""}${numberPattern})`, "gi");
-
-  const parts = activeChunk.split(combinedRegex).filter((p) => p !== "");
-
+}> = ({ beat, isLong }) => {
   return (
-    <div
-      style={{
-        width: "100%",
-        padding: isLong ? "16px 24px" : "20px 22px",
-        borderRadius: 16,
-        backgroundColor: "rgba(2, 22, 17, 0.92)",
-        border: `1.5px solid ${BROADCAST.hudBorder}`,
-        borderLeft: `6px solid ${BROADCAST.neonBright}`,
-        boxShadow: "0 14px 36px rgba(0, 0, 0, 0.55)",
-        transform: `translateY(${interpolate(enter, [0, 1], [16, 0])}px)`,
-        opacity: enter,
-        fontFamily: FONT_FAMILY,
-      }}
-    >
-      <div
-        style={{
-          fontSize: isLong ? 24 : 28,
-          fontWeight: 800,
-          lineHeight: 1.42,
-          color: BROADCAST.white,
-          letterSpacing: -0.2,
-          textAlign: isLong ? "left" : "center",
-        }}
-      >
-        {parts.map((part, idx) => {
-          const isMatch = combinedRegex.test(part);
-          combinedRegex.lastIndex = 0;
-          if (isMatch) {
-            return (
-              <span
-                key={idx}
-                style={{
-                  display: "inline-block",
-                  backgroundColor: BROADCAST.neonBright,
-                  color: BROADCAST.turfDark,
-                  fontWeight: 900,
-                  fontStyle: "italic",
-                  padding: "1px 9px",
-                  margin: "0 2px",
-                  borderRadius: 5,
-                  transform: "skewX(-6deg)",
-                  boxShadow: "0 0 14px rgba(132, 204, 22, 0.45)",
-                }}
-              >
-                <span style={{ display: "inline-block", transform: "skewX(6deg)" }}>{part}</span>
-              </span>
-            );
-          }
-          return <React.Fragment key={idx}>{part}</React.Fragment>;
-        })}
-      </div>
-    </div>
+    <KineticCaptionV5
+      text={beat.narration || beat.headline}
+      wordTimings={beat.wordTimings}
+      highlightWords={(beat as any).highlight_words || []}
+      durationFrames={beat.durationFrames}
+      accentColor={
+        beat.visual_module === "BreakingNews"
+          ? "#F87171"
+          : beat.visual_module === "DramaQuote"
+          ? "#FBBF24"
+          : "#A3E635"
+      }
+      textColor="#FAF6EE"
+      compact={!isLong}
+    />
   );
 };
 
@@ -2016,6 +1998,14 @@ const KineticSportsCaptions: React.FC<{
 const renderSportVisual = (beat: ShowrunnerBeat, isLong: boolean) => {
   const vp = (beat.visualProps || {}) as Record<string, any>;
   switch (beat.visual_module) {
+    case "BreakingNews":
+      return <BroadcastBreakingNews vp={vp} beat={beat} isLong={isLong} />;
+    case "DramaQuote":
+      return <BroadcastDramaQuote vp={vp} beat={beat} isLong={isLong} />;
+    case "PlayerStatCard":
+      return <BroadcastPlayerStatCard vp={vp} beat={beat} isLong={isLong} />;
+    case "SocialBuzz":
+      return <BroadcastSocialBuzz vp={vp} beat={beat} isLong={isLong} />;
     case "TacticalPitch":
       return <BroadcastTacticalPitch vp={vp} beat={beat} isLong={isLong} />;
     case "BarChart":
@@ -2026,7 +2016,21 @@ const renderSportVisual = (beat: ShowrunnerBeat, isLong: boolean) => {
       return <BroadcastSplitMatchup vp={vp} beat={beat} isLong={isLong} />;
     case "NewspaperZoom":
       return <BroadcastTacticalBriefing vp={vp} beat={beat} isLong={isLong} />;
+    case "ParallaxArchive25D":
     case "KenBurnsPhoto":
+      return (
+        <ParallaxArchive25D
+          src={beat.asset_path || (typeof vp.src === "string" ? vp.src : undefined)}
+          cutoutSrc={beat.cutout_path || (typeof vp.cutoutSrc === "string" ? vp.cutoutSrc : undefined)}
+          depthText={vp.depthText}
+          annotations={vp.annotations}
+          headline={beat.headline}
+          caption={vp.caption}
+          credit={beat.source_credit || vp.credit}
+          stylePreset="dark_intel"
+          compact={!isLong}
+        />
+      );
     default:
       return <BroadcastMatchdayCard vp={vp} beat={beat} isLong={isLong} />;
   }
@@ -2167,73 +2171,81 @@ const SaBanBeatStage: React.FC<{
     );
   }
 
-  /* 9:16 Vertical Short Layout (1080x1920) */
+  const formatChip =
+    beat.visual_module === "BreakingNews"
+      ? { bg: BROADCAST.crimson, fg: "#FFFFFF" }
+      : beat.visual_module === "DramaQuote"
+      ? { bg: BROADCAST.amber, fg: "#0A0A0A" }
+      : beat.visual_module === "PlayerStatCard"
+      ? { bg: "#38BDF8", fg: "#041216" }
+      : { bg: BROADCAST.neonBright, fg: "#022C22" };
+
+  /* 9:16 Vertical Short Layout (1080x1920) — Clean Full-Stage Broadcast */
   return (
     <AbsoluteFill
       style={{
-        padding: "112px 32px 140px 32px",
+        backgroundColor: BROADCAST.turfDeep,
+        padding: "84px 28px 96px 28px",
         display: "flex",
         flexDirection: "column",
-        gap: 20,
+        gap: 14,
         fontFamily: FONT_FAMILY,
       }}
     >
-      {/* Broadcast Sports Headline Block */}
+      {/* Editorial Sports Headline Block */}
       <div
         style={{
-          transform: `translateY(${interpolate(enter, [0, 1], [-16, 0])}px)`,
+          transform: `translateY(${interpolate(enter, [0, 1], [-12, 0])}px)`,
           opacity: enter,
           display: "flex",
           flexDirection: "column",
-          gap: 10,
+          gap: 6,
+          padding: "0 8px",
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
-          <div
+          <span
             style={{
-              padding: "5px 14px",
-              backgroundColor: BROADCAST.neonBright,
-              color: BROADCAST.turfDark,
-              fontSize: 14,
-              fontWeight: 900,
-              fontStyle: "italic",
+              fontFamily: V5_FONTS.mono,
+              fontSize: 12.5,
+              fontWeight: 800,
               letterSpacing: 1.5,
-              transform: "skewX(-10deg)",
+              backgroundColor: formatChip.bg,
+              color: formatChip.fg,
+              padding: "4px 10px",
               borderRadius: 4,
+              textTransform: "uppercase",
             }}
           >
-            <span style={{ display: "inline-block", transform: "skewX(10deg)" }}>
-              {beat.kicker || "SA BÀN 90' · CHIẾN THUẬT"}
-            </span>
-          </div>
+            {beat.kicker || "SA BÀN 90'"}
+          </span>
           {beat.statCallout && (
-            <div
-              style={{
-                padding: "5px 12px",
-                borderRadius: 6,
-                backgroundColor: "rgba(2, 26, 20, 0.85)",
-                border: `1px solid ${BROADCAST.hudBorder}`,
-                color: BROADCAST.neonSoft,
-                fontSize: 14,
-                fontWeight: 800,
-                letterSpacing: 0.6,
-              }}
-            >
-              {beat.statCallout}
-            </div>
+            <>
+              <span style={{ color: "rgba(255,255,255,0.35)" }}>·</span>
+              <span
+                style={{
+                  color: BROADCAST.white,
+                  fontFamily: V5_FONTS.mono,
+                  fontSize: 12.5,
+                  fontWeight: 700,
+                  letterSpacing: 0.8,
+                }}
+              >
+                {beat.statCallout}
+              </span>
+            </>
           )}
         </div>
 
         <div
           style={{
-            fontSize: 48,
-            fontWeight: 900,
-            fontStyle: "italic",
+            fontFamily: V5_FONTS.serifEditorial,
+            fontSize: 44,
+            fontWeight: 700,
             lineHeight: 1.12,
             color: BROADCAST.white,
-            textTransform: "uppercase",
-            letterSpacing: -0.6,
-            textShadow: "0 4px 18px rgba(0,0,0,0.45)",
+            letterSpacing: -0.4,
+            textShadow: "0 4px 18px rgba(0,0,0,0.55)",
           }}
         >
           {beat.headline}
@@ -2244,15 +2256,15 @@ const SaBanBeatStage: React.FC<{
       <div
         style={{
           flex: 1,
-          minHeight: 740,
-          transform: `scale(${interpolate(enter, [0, 1], [0.97, 1])})`,
+          minHeight: 820,
+          transform: `scale(${interpolate(enter, [0, 1], [0.98, 1])})`,
           opacity: enter,
         }}
       >
         {renderSportVisual(beat, false)}
       </div>
 
-      {/* Lower Safe Zone: High-Impact Kinetic Sports Captions */}
+      {/* Calm Gradual-Reveal Subtitles */}
       <KineticSportsCaptions beat={beat} bundle={bundle} isLong={false} />
     </AbsoluteFill>
   );
@@ -2291,7 +2303,6 @@ export const SaBan90Video: React.FC<SaBan90VideoProps> = ({
         overflow: "hidden",
       }}
     >
-      <FontStyles />
       <StadiumBackdrop isLong={isLong} />
 
       <BroadcastScoreboardHUD
@@ -2300,11 +2311,21 @@ export const SaBan90Video: React.FC<SaBan90VideoProps> = ({
         isLong={isLong}
       />
 
-      {bundle.beats.map((beat) => (
-        <Sequence key={beat.id} from={beat.startFrame} durationInFrames={beat.durationFrames}>
-          <SaBanBeatStage beat={beat} bundle={bundle} isLong={isLong} />
-        </Sequence>
-      ))}
+      <TransitionSeries>
+        {bundle.beats.map((beat, idx) => (
+          <React.Fragment key={beat.id}>
+            <TransitionSeries.Sequence durationInFrames={beat.durationFrames + (idx < bundle.beats.length - 1 ? 4 : 0)}>
+              <SaBanBeatStage beat={beat} bundle={bundle} isLong={isLong} />
+            </TransitionSeries.Sequence>
+            {idx < bundle.beats.length - 1 && (
+              <TransitionSeries.Transition
+                presentation={fade()}
+                timing={linearTiming({ durationInFrames: 4 })}
+              />
+            )}
+          </React.Fragment>
+        ))}
+      </TransitionSeries>
 
       {/* Bottom Broadcast Neon Progress Bar */}
       <div

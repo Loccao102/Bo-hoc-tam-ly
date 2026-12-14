@@ -9,6 +9,7 @@ Features:
 - Safe `--dry-run` mode for verification before touching live channels
 """
 import argparse
+from ep_paths import resolve_episode_dir
 import glob
 import json
 import os
@@ -175,7 +176,7 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
     """Locate episode directory, MP4 (falling back to Google Drive if missing locally), thumbnail, and metadata."""
     ep_dir = None
     target = episode_id_or_slug.strip()
-    direct = ROOT / "episodes" / target
+    direct = resolve_episode_dir(target)
     if direct.is_dir():
         ep_dir = direct
     else:
