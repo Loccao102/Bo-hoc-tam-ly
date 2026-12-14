@@ -874,7 +874,7 @@ export const LedgerAndLoreVideo: React.FC<LedgerAndLoreVideoProps> = ({
             <AbsoluteFill
               style={{
                 backgroundColor: BG_OBSIDIAN,
-                padding: isLong ? "128px 52px 48px 52px" : "116px 36px 146px 36px",
+                padding: isLong ? "128px 52px 48px 52px" : "116px 32px 172px 32px",
                 display: "flex",
                 flexDirection: isLong ? "row" : "column",
                 gap: isLong ? 34 : 18,
@@ -904,25 +904,25 @@ export const LedgerAndLoreVideo: React.FC<LedgerAndLoreVideoProps> = ({
                   <>
                     <div>
                       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 }}>
-                        <span style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2.2, color: GOLD, textTransform: "uppercase" }}>
-                          {beat.kicker || `EXHIBIT 0${idx + 1}`}
+                        <span style={{ fontSize: 21, fontWeight: 900, letterSpacing: 1.6, color: GOLD, textTransform: "uppercase" }}>
+                          {(beat.kicker || `EXHIBIT 0${idx + 1}`).split("·")[0].trim()}
                         </span>
-                        <span style={{ fontSize: 12, fontWeight: 800, color: TEXT_MUTED }}>
-                          0{idx + 1} / {String(bundle.beats.length).padStart(2, "0")}
+                        <span style={{ fontSize: 19, fontWeight: 800, color: TEXT_MUTED }}>
+                          0{idx + 1}/{String(bundle.beats.length).padStart(2, "0")}
                         </span>
                       </div>
-                      <div style={{ fontSize: 46, fontWeight: 900, lineHeight: 1.1, color: TEXT_MAIN, letterSpacing: -0.5 }}>
+                      <div style={{ fontSize: 56, fontWeight: 900, lineHeight: 1.08, color: TEXT_MAIN, letterSpacing: -0.5 }}>
                         {beat.headline}
                       </div>
                       {beat.statCallout && (
                         <div
                           style={{
-                            marginTop: 14,
+                            marginTop: 12,
                             display: "inline-block",
-                            padding: "8px 16px",
-                            backgroundColor: "rgba(245, 158, 11, 0.14)",
-                            borderLeft: `4px solid ${GOLD}`,
-                            fontSize: 23,
+                            padding: "8px 18px",
+                            backgroundColor: "rgba(245, 158, 11, 0.16)",
+                            borderLeft: `5px solid ${GOLD}`,
+                            fontSize: 26,
                             fontWeight: 900,
                             color: GOLD_BRIGHT,
                             fontVariantNumeric: "tabular-nums",

@@ -1,0 +1,481 @@
+{
+  "id": "VG-S06",
+  "episodeId": "VG-S06",
+  "channel": "vn-geo",
+  "format": "short",
+  "title": "Vì sao ẩm thực Bắc – Trung – Nam khác nhau 180 độ? Bản đồ khí hậu giải mã!",
+  "subtitle": "BẢN ĐỒ KHÍ HẬU & VĂN HÓA · BÒ HỌC ĐỊA LÝ",
+  "fps": 30,
+  "totalFrames": 1740,
+  "audioFile": "audio/vg-s06-ban-do-khi-hau-am-thuc-3-mien.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "BẢN ĐỒ KHẨU VỊ 3 MIỀN",
+      "headline": "Cùng Một Dải Đất Chữ S Nhưng Khẩu Vị Khác Nhau Một Trăm Tám Mươi Độ",
+      "statCallout": "THANH · CAY MẶN · NGỌT BÉO",
+      "narration": "Cùng trên một dải đất hình chữ S, nhưng vì sao miền Bắc ăn thanh, miền Trung ăn cay mặn, còn miền Nam lại thích ngọt béo?",
+      "highlight_words": [
+        "miền Bắc ăn thanh",
+        "cay mặn",
+        "ngọt béo"
+      ],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.5,
+          14.8
+        ],
+        "center": [
+          107.8,
+          15.8
+        ],
+        "fromScale": 1650,
+        "scale": 2150,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Miền Bắc",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "VỊ THANH CÂN BẰNG"
+          },
+          {
+            "label": "Miền Trung",
+            "lon": 107.59,
+            "lat": 16.46,
+            "tag": "MẶN ĐẬM · CAY NỒNG"
+          },
+          {
+            "label": "Miền Nam",
+            "lon": 106.7,
+            "lat": 10.78,
+            "tag": "NGỌT BÉO · MÁT LÀNH"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "TRẢI DÀI 15 ĐỘ VĨ TUYẾN",
+      "headline": "Dãy Bạch Mã Vĩ Tuyến 16 Chia Đôi Hai Thế Giới Khí Hậu",
+      "statCallout": "23°23'B → 8°34'B",
+      "narration": "Đáp án nằm ngay trên bản đồ khí hậu trải dài gần mười lăm độ vĩ tuyến, với ranh giới tự nhiên sắc nét chạy ngang dãy Bạch Mã ở vĩ tuyến mười sáu.",
+      "highlight_words": [
+        "mười lăm độ vĩ tuyến",
+        "dãy Bạch Mã",
+        "khí hậu"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.8,
+          16.2
+        ],
+        "center": [
+          107.6,
+          16.0
+        ],
+        "fromScale": 1950,
+        "scale": 2250,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Cực Bắc (23°23'B)",
+            "lon": 105.31,
+            "lat": 23.36,
+            "tag": "LŨNG CÚ"
+          },
+          {
+            "label": "Dãy Bạch Mã (16°B)",
+            "lon": 107.85,
+            "lat": 16.2,
+            "tag": "RANH GIỚI KHÍ HẬU",
+            "isDanger": true
+          },
+          {
+            "label": "Cực Nam (8°34'B)",
+            "lon": 104.84,
+            "lat": 8.6,
+            "tag": "ĐẤT MŨI CÀ MAU"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.31,
+              23.36
+            ],
+            "via": [
+              107.85,
+              16.2
+            ],
+            "to": [
+              104.84,
+              8.6
+            ],
+            "label": "Trải dài ~15° vĩ tuyến",
+            "color": "#7DD3FC",
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 435,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "MIỀN BẮC · GIÓ MÙA ĐÔNG BẮC",
+      "headline": "Bốn Mùa Rõ Rệt Tạo Nên Khẩu Vị Thanh Tao Và Tôn Nguyên Liệu",
+      "statCallout": "MÙA ĐÔNG LẠNH <15°C",
+      "narration": "Miền Bắc có bốn mùa rõ rệt với mùa đông lạnh từ gió mùa Đông Bắc. Rau củ và nông sản thay đổi theo từng mùa nên người Bắc chuộng vị thanh, giữ trọn vị ngọt tự nhiên của món ăn.",
+      "highlight_words": [
+        "bốn mùa",
+        "gió mùa Đông Bắc",
+        "vị thanh"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.5,
+          22.8
+        ],
+        "center": [
+          106.2,
+          21.2
+        ],
+        "fromScale": 3600,
+        "scale": 5600,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Đồng bằng sông Hồng",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "4 MÙA · PHỞ & BÚN CHẢ"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              108.6,
+              24.2
+            ],
+            "via": [
+              107.0,
+              22.2
+            ],
+            "to": [
+              105.85,
+              21.03
+            ],
+            "label": "Gió mùa Đông Bắc tràn xuống",
+            "color": "#38BDF8",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 660,
+      "durationFrames": 235,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "MIỀN TRUNG · GIÓ LÀO & MÙA BÃO",
+      "headline": "Kẹp Giữa Trường Sơn Và Biển Lớn Nên Ăn Mặn Để Trữ, Cay Để Ấm",
+      "statCallout": "MẮM ĐẬM · ỚT CAY",
+      "narration": "Vào miền Trung, dải đất hẹp kẹp giữa dãy Trường Sơn và biển lớn thường xuyên đón nắng gió Lào cùng bão lũ. Để giữ thức ăn qua mùa mưa bão, ẩm thực nơi đây chuộng vị mặn đậm của các loại mắm và vị cay nồng giữ ấm.",
+      "highlight_words": [
+        "dãy Trường Sơn",
+        "gió Lào",
+        "mặn đậm",
+        "cay nồng"
+      ],
+      "cow_mood": "shocked",
+      "visualProps": {
+        "regionTitle": "MIỀN TRUNG · TRƯỜNG SƠN & BIỂN ĐÔNG",
+        "subtitle": "GIÓ PHƠN TÂY NAM KHÔ NÓNG + BÃO MÙA THU ĐÔNG",
+        "fromCenter": [
+          106.2,
+          17.6
+        ],
+        "center": [
+          107.6,
+          16.4
+        ],
+        "fromZoom": 6.4,
+        "zoom": 7.5,
+        "fromScale": 4200,
+        "scale": 6400,
+        "pitch": 56,
+        "bearing": 10,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Cố đô Huế",
+            "lon": 107.59,
+            "lat": 16.46,
+            "tag": "MẮM RUỐC · BÚN BÒ CAY",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.4,
+              16.8
+            ],
+            "via": [
+              106.5,
+              16.6
+            ],
+            "to": [
+              107.59,
+              16.46
+            ],
+            "label": "Gió Lào khô nóng",
+            "color": "#F97316",
+            "movingIcon": "arrow"
+          },
+          {
+            "from": [
+              110.2,
+              16.2
+            ],
+            "via": [
+              108.9,
+              16.3
+            ],
+            "to": [
+              107.8,
+              16.4
+            ],
+            "label": "Bão Biển Đông",
+            "color": "#EF4444",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 895,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "MIỀN NAM · KHÍ HẬU CẬN XÍCH ĐẠO",
+      "headline": "Vượt Đèo Hải Vân Vào Vùng Nắng Ấm Quanh Năm, Trù Phú Dừa Mía",
+      "statCallout": "27–34°C QUANH NĂM",
+      "narration": "Vượt đèo Hải Vân vào miền Nam nắng ấm quanh năm, sông rạch trù phú dừa nước và mía đường, khẩu vị lập tức chuyển sang ngọt béo nước cốt dừa và canh chua rau mát giải nhiệt.",
+      "highlight_words": [
+        "đèo Hải Vân",
+        "nắng ấm quanh năm",
+        "ngọt béo",
+        "giải nhiệt"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.8,
+          15.2
+        ],
+        "center": [
+          106.8,
+          12.4
+        ],
+        "fromScale": 3200,
+        "scale": 4400,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Đèo Hải Vân",
+            "lon": 108.13,
+            "lat": 16.19,
+            "tag": "CỬA NGÕ PHƯƠNG NAM"
+          },
+          {
+            "label": "Đồng bằng Nam Bộ",
+            "lon": 106.2,
+            "lat": 10.35,
+            "tag": "DỪA · MÍA · CANH CHUA"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              108.13,
+              16.19
+            ],
+            "via": [
+              108.6,
+              13.2
+            ],
+            "to": [
+              106.2,
+              10.35
+            ],
+            "label": "Xuôi vào vùng cận xích đạo",
+            "color": "#F59E0B",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1120,
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "NHIỆT ĐỘ TRUNG BÌNH THÁNG 1 · 3 MIỀN",
+      "headline": "Chênh Nhau Tới Mười Độ Giữa Mùa Đông Hà Nội Và Sài Gòn",
+      "statCallout": "16,5°C vs 26,5°C",
+      "narration": "Chỉ cần nhìn nhiệt độ trung bình tháng một là thấy ngay: Hà Nội mát lạnh mười sáu phẩy năm độ, Huế hai mươi độ, còn Sài Gòn vẫn ấm áp tới hai mươi sáu phẩy năm độ.",
+      "highlight_words": [
+        "tháng một",
+        "mười sáu phẩy năm",
+        "hai mươi sáu phẩy năm"
+      ],
+      "cow_mood": "calculating",
+      "keypoints": [
+        "Nguồn: Khí hậu và Tài nguyên Khí hậu Việt Nam (Nguyễn Đức Ngữ, Nguyễn Trọng Hiệu)",
+        "Sự phân hóa nhiệt độ Bắc – Nam định hình nguyên liệu và cách nêm nếm suốt hàng thế kỷ"
+      ],
+      "visualProps": {
+        "title": "Nhiệt Độ Trung Bình Tháng 1 Tại Ba Miền (°C)",
+        "subtitle": "SỐ LIỆU KHÍ HẬU HỌC VIỆT NAM",
+        "unit": "°C",
+        "bars": [
+          {
+            "label": "Hà Nội (Miền Bắc)",
+            "value": 16.5,
+            "displayValue": "16,5°C",
+            "note": "Mùa đông lạnh · Ưa vị thanh ấm"
+          },
+          {
+            "label": "Huế (Miền Trung)",
+            "value": 20.0,
+            "displayValue": "20,0°C",
+            "highlight": true,
+            "note": "Mưa bão kéo dài · Ưa mặn cay"
+          },
+          {
+            "label": "TP.HCM (Miền Nam)",
+            "value": 26.5,
+            "displayValue": "26,5°C",
+            "isDanger": true,
+            "note": "Nóng ấm quanh năm · Ưa ngọt mát"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1330,
+      "durationFrames": 200,
+      "visual_module": "NewspaperZoom",
+      "kicker": "ĐỊA LÝ LẬP TRÌNH KHẨU VỊ",
+      "headline": "Mỗi Bát Phở, Tô Bún Bò Hay Chén Canh Chua Đều Là Một Tấm Bản Đồ",
+      "statCallout": "VĂN HÓA ẨM THỰC VIỆT",
+      "narration": "Hóa ra khẩu vị ba miền không hề ngẫu nhiên, mà là cách ông cha ta thích nghi thông minh với gió mùa, núi non và nắng mưa của chính mảnh đất mình sống.",
+      "highlight_words": [
+        "không hề ngẫu nhiên",
+        "thích nghi",
+        "gió mùa"
+      ],
+      "cow_mood": "explaining",
+      "keypoints": [
+        "Miền Bắc: thanh tao theo 4 mùa · Miền Trung: mặn cay vượt bão",
+        "Miền Nam: ngọt béo, rau sống dồi dào hợp khí hậu cận xích đạo"
+      ],
+      "visualProps": {
+        "masthead": "HỒ SƠ ĐỊA LÝ KHÍ HẬU & VĂN HÓA VIỆT NAM",
+        "date": "BÒ HỌC ĐỊA LÝ",
+        "docType": "GIẢI MÃ BẢN ĐỒ",
+        "headline": "Thiên nhiên viết công thức ẩm thực cho cả ba miền",
+        "excerptBefore": "Trải dài gần 15 độ vĩ tuyến từ Lũng Cú tới Đất Mũi, ",
+        "highlightedText": "gió mùa Đông Bắc, dãy Trường Sơn và khí hậu cận xích đạo",
+        "excerptAfter": " đã nhào nặn nên ba trường phái vị giác độc đáo hiếm nơi nào có được."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1530,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "BÒ HỌC ĐỊA LÝ · ĐIỂM DANH 3 MIỀN",
+      "headline": "Bạn Thuộc Đội Ẩm Thực Miền Nào Nhất?",
+      "statCallout": "BẮC · TRUNG · NAM",
+      "narration": "Còn bạn, bạn thuộc đội vị thanh miền Bắc, cay mặn miền Trung hay ngọt béo miền Nam nhất? Bình luận món ruột của bạn bên dưới nhé.",
+      "highlight_words": [
+        "miền Bắc",
+        "miền Trung",
+        "miền Nam",
+        "Bình luận"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.6,
+          15.5
+        ],
+        "center": [
+          108.0,
+          15.8
+        ],
+        "fromScale": 1850,
+        "scale": 2150,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Hà Nội · Vị Thanh",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "MIỀN BẮC"
+          },
+          {
+            "label": "Huế · Cay Mặn",
+            "lon": 107.59,
+            "lat": 16.46,
+            "tag": "MIỀN TRUNG"
+          },
+          {
+            "label": "Sài Gòn · Ngọt Béo",
+            "lon": 106.7,
+            "lat": 10.78,
+            "tag": "MIỀN NAM"
+          }
+        ]
+      }
+    }
+  ]
+}

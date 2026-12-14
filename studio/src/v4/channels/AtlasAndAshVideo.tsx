@@ -350,9 +350,9 @@ const AtlasDossierBarOrCompare: React.FC<{ beat: ShowrunnerBeat; compact: boolea
     return (
       <div style={{ width: "100%", height: "100%", backgroundColor: PARCHMENT, color: INK, borderRadius: 10, padding: compact ? "22px 18px" : "28px 30px", display: "flex", flexDirection: "column", gap: 16 }}>
         <div style={{ fontSize: 13, fontWeight: 900, letterSpacing: 2, color: BORDER_RED }}>{vp.title || beat.headline}</div>
-        <div style={{ flex: 1, display: "flex", gap: 16 }}>
+        <div style={{ flex: 1, display: "flex", flexDirection: compact ? "column" : "row", gap: 16 }}>
           {[vp.left, vp.right].map((side: any, i: number) => (
-            <div key={i} style={{ flex: 1, backgroundColor: "#F5EFE6", border: `2px solid ${side.isWinner ? BORDER_RED : PARCHMENT_DARK}`, borderRadius: 8, padding: 20, opacity: anim, display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
+            <div key={i} style={{ flex: 1, backgroundColor: "#F5EFE6", border: `2px solid ${side.isWinner ? BORDER_RED : PARCHMENT_DARK}`, borderRadius: 8, padding: 22, opacity: anim, display: "flex", flexDirection: "column", justifyContent: "center", gap: 14 }}>
               <div>
                 <div style={{ fontSize: 11, fontWeight: 900, letterSpacing: 1.8, color: BORDER_RED }}>{side.badge || "CLAIM"}</div>
                 <div style={{ fontSize: 22, fontWeight: 900, color: INK, marginTop: 6 }}>{side.title}</div>

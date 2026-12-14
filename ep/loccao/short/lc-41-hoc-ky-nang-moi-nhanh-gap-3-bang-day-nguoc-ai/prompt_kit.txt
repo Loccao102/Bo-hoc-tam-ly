@@ -1,0 +1,17 @@
+LOC CAO — PROMPT KIT (LC-41)
+TIÊU ĐỀ: Prompt dạy ngược AI theo kỹ thuật Feynman để phát hiện lỗ hổng kiến thức trong 15 phút
+CÔNG CỤ: Kỹ thuật Feynman + AI đóng vai Học trò khó tính hay bắt bẻ
+TỪ KHÓA COMMENT: FEYNMAN
+
+=== PROMPT COPY-PASTE ===
+Tôi đang tự học chủ đề: [Tên công nghệ / kỹ năng bạn đang học, vd: Docker / SQL Join / Phân tích báo cáo tài chính].
+Hãy đóng vai 1 học trò thông minh nhưng hay bắt bẻ (áp dụng Kỹ thuật Feynman). Tôi sẽ là người giảng lại kiến thức này cho bạn bằng lời của chính tôi.
+QUY TẮC BẮT BUỘC:
+1. KHÔNG giảng bài hộ tôi trước. Hãy mời tôi giải thích khái niệm này bằng ngôn ngữ đời thường.
+2. Sau khi tôi giải thích, hãy chỉ ra đúng 2 chỗ tôi nói còn mơ hồ, nhảy cóc logic hoặc dùng thuật ngữ để che giấu việc chưa hiểu gốc.
+3. Hỏi ngược tôi 1 câu tình huống thực tế bắt tôi phải tự ví dụ để chứng minh mình hiểu thật.
+4. Chỉ chốt lại bản tóm tắt chuẩn sau khi tôi tự sửa xong các lỗ hổng đó.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Đọc tài liệu gốc 15 phút rồi ĐÓNG HẾT TÀI LIỆU lại trước khi mở AI ra giảng — đừng vừa nhìn sách vừa chép.
+- Nếu bạn dùng giọng nói (Voice Mode) để giảng lại cho AI nghe trong 5 phút, tốc độ lộ lỗ hổng còn nhanh hơn gấp đôi gõ phím.

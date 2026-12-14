@@ -1,0 +1,453 @@
+{
+  "id": "VG-S05",
+  "episodeId": "VG-S05",
+  "channel": "vn-geo",
+  "format": "short",
+  "title": "ĐBSCL — Vựa lúa nuôi 100 triệu người và gọng kìm địa lý trong 20 năm tới",
+  "subtitle": "BẢN ĐỒ CHÂU THỔ & KHÍ HẬU · BÒ HỌC ĐỊA LÝ",
+  "fps": 30,
+  "totalFrames": 1740,
+  "audioFile": "audio/vg-s05-dbscl-vua-lua-20-nam-toi.wav",
+  "english_terms": [
+    "Nature Communications",
+    "World Bank"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "GỌNG KÌM ĐỊA LÝ · CHÂU THỔ CỬU LONG",
+      "headline": "Vựa Lúa Nuôi Một Trăm Triệu Người Đang Bị Kẹp Từ Hai Phía",
+      "statCallout": "18 TRIỆU DÂN MIỀN TÂY",
+      "narration": "Vựa lúa nuôi sống một trăm triệu người Việt đang bị kẹp trong một gọng kìm địa lý lớn từ cả thượng nguồn lẫn ngoài biển.",
+      "highlight_words": [
+        "một trăm triệu người",
+        "gọng kìm địa lý",
+        "thượng nguồn"
+      ],
+      "cow_mood": "solemn",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.4,
+          11.2
+        ],
+        "center": [
+          105.75,
+          10.15
+        ],
+        "fromScale": 4200,
+        "scale": 8200,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Thượng nguồn sông Tiền – Hậu",
+            "lon": 105.12,
+            "lat": 10.95,
+            "tag": "THIẾU PHÙ SA",
+            "isDanger": true
+          },
+          {
+            "label": "Bờ biển Cửu Long",
+            "lon": 106.35,
+            "lat": 9.35,
+            "tag": "MẶN LẤN SÂU",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              104.9,
+              11.55
+            ],
+            "via": [
+              105.35,
+              10.65
+            ],
+            "to": [
+              105.78,
+              10.04
+            ],
+            "label": "Thiếu phù sa thượng nguồn",
+            "color": "#F59E0B",
+            "movingIcon": "arrow"
+          },
+          {
+            "from": [
+              107.0,
+              9.1
+            ],
+            "via": [
+              106.35,
+              9.55
+            ],
+            "to": [
+              105.82,
+              9.98
+            ],
+            "label": "Biển Đông xâm nhập mặn",
+            "color": "#EF4444",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 215,
+      "visual_module": "BarChart",
+      "kicker": "TRỤ CỘT LƯƠNG THỰC QUỐC GIA",
+      "headline": "Hơn 50% Lúa Cả Nước Và Trên 90% Gạo Xuất Khẩu Đến Từ Đây",
+      "statCallout": ">90% GẠO XUẤT KHẨU",
+      "narration": "Đồng bằng sông Cửu Long đóng góp hơn năm mươi phần trăm sản lượng lúa, trên chín mươi phần trăm gạo xuất khẩu và khoảng sáu mươi lăm phần trăm thủy sản trái cây cả nước.",
+      "highlight_words": [
+        "năm mươi phần trăm",
+        "chín mươi phần trăm",
+        "gạo xuất khẩu"
+      ],
+      "cow_mood": "amazed",
+      "keypoints": [
+        "Nguồn: Tổng cục Thống kê & Báo cáo Phát triển ĐBSCL (World Bank)",
+        "Bảo đảm an ninh lương thực cho 100 triệu dân và thị trường gạo thế giới"
+      ],
+      "visualProps": {
+        "title": "Đóng Góp Của Đồng Bằng Sông Cửu Long (% Cả Nước)",
+        "subtitle": "TỔNG CỤC THỐNG KÊ & WORLD BANK",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Lượng gạo xuất khẩu",
+            "value": 90,
+            "displayValue": ">90%",
+            "highlight": true,
+            "note": "Trụ cột xuất khẩu gạo Việt Nam"
+          },
+          {
+            "label": "Thủy sản & trái cây",
+            "value": 65,
+            "displayValue": "~65%",
+            "note": "Vùng nông nghiệp trù phú nhất"
+          },
+          {
+            "label": "Tổng sản lượng lúa",
+            "value": 50,
+            "displayValue": ">50%",
+            "note": "Hơn một nửa bát cơm cả nước"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 440,
+      "durationFrames": 210,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "ĐỊA HÌNH CHÂU THỔ SIÊU THẤP",
+      "headline": "Vùng Đất Phẳng Lì Chỉ Cao Trung Bình Không Phẩy Tám Mét",
+      "statCallout": "CAO ĐỘ TB ~0,8 MÉT",
+      "narration": "Nhưng vùng châu thổ này cao trung bình chỉ khoảng không phẩy tám mét so với mặt biển, lại đang phải gánh cùng lúc ba cú đánh địa lý khắc nghiệt.",
+      "highlight_words": [
+        "không phẩy tám mét",
+        "mặt biển",
+        "ba cú đánh"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "regionTitle": "CHÂU THỔ SÔNG CỬU LONG · CẦN THƠ → BIỂN ĐÔNG",
+        "subtitle": "CAO ĐỘ TRUNG BÌNH CHỈ ~0,8 MÉT SO VỚI MỰC NƯỚC BIỂN",
+        "fromCenter": [
+          105.55,
+          10.25
+        ],
+        "center": [
+          105.95,
+          9.8
+        ],
+        "fromZoom": 7.6,
+        "zoom": 8.6,
+        "fromScale": 6800,
+        "scale": 10500,
+        "pitch": 60,
+        "bearing": 16,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Cần Thơ",
+            "lon": 105.78,
+            "lat": 10.04,
+            "tag": "CAO ĐỘ ~0,8M"
+          },
+          {
+            "label": "Cửa Trần Đề",
+            "lon": 106.22,
+            "lat": 9.48,
+            "tag": "CỬA SÔNG HẬU",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.42,
+              10.38
+            ],
+            "via": [
+              105.78,
+              10.04
+            ],
+            "to": [
+              106.22,
+              9.48
+            ],
+            "label": "Hạ lưu sông Hậu ra Biển Đông",
+            "color": "#38BDF8",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 650,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "CÚ ĐÁNH THỨ NHẤT · LƯU VỰC MÊ KÔNG",
+      "headline": "Đập Thủy Điện Thượng Nguồn Và Hút Cát Chặn Đứng Dòng Phù Sa",
+      "statCallout": "SÔNG MÊ KÔNG 4.350 KM",
+      "narration": "Thứ nhất, chuỗi đập thủy điện trên thượng nguồn sông Mê Kông kết hợp nạn hút cát lòng sông đã chặn phần lớn lượng phù sa bồi đắp, khiến bờ sông bờ biển sạt lở nhanh hơn.",
+      "highlight_words": [
+        "đập thủy điện",
+        "hút cát",
+        "phù sa"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "mercator",
+        "fromCenter": [
+          104.5,
+          12.5
+        ],
+        "center": [
+          103.8,
+          15.4
+        ],
+        "fromScale": 2400,
+        "scale": 1900,
+        "highlightIsoCodes": [
+          "704",
+          "116",
+          "418"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Thượng nguồn Mê Kông",
+            "lon": 101.6,
+            "lat": 20.1,
+            "tag": "ĐẬP THỦY ĐIỆN",
+            "isDanger": true
+          },
+          {
+            "label": "ĐBSCL (Việt Nam)",
+            "lon": 105.78,
+            "lat": 10.04,
+            "tag": "THIẾU HỤT PHÙ SA"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              100.8,
+              21.6
+            ],
+            "via": [
+              104.2,
+              16.5
+            ],
+            "to": [
+              105.78,
+              10.04
+            ],
+            "label": "Dòng Mê Kông 4.350 km",
+            "color": "#38BDF8",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 875,
+      "durationFrames": 215,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CÚ ĐÁNH THỨ HAI · NGHIÊN CỨU ĐẠI HỌC UTRECHT",
+      "headline": "Khai Thác Nước Ngầm Khiến Nền Đất Lún Trung Bình 1 Cm Mỗi Năm",
+      "statCallout": "LÚN ~1 CM / NĂM",
+      "narration": "Thứ hai, khai thác nước ngầm quá mức khiến nền đất phù sa yếu tại đây đang lún trung bình khoảng một xăng ti mét mỗi năm, nhiều vùng ven biển còn lún nhanh hơn nữa.",
+      "highlight_words": [
+        "nước ngầm",
+        "một xăng ti mét",
+        "ven biển"
+      ],
+      "cow_mood": "detective",
+      "keypoints": [
+        "Nghiên cứu Minderhoud et al. đăng trên Nature Communications",
+        "Lún đất kết hợp thiếu phù sa làm đồng bằng thấp xuống nhanh hơn nước biển dâng"
+      ],
+      "visualProps": {
+        "masthead": "NGHIÊN CỨU ĐỊA CHẤT CHÂU THỔ · NATURE COMMUNICATIONS",
+        "date": "ĐẠI HỌC UTRECHT & MRC",
+        "docType": "CÔNG BỐ KHOA HỌC",
+        "headline": "Đồng bằng sông Cửu Long thấp hơn nhiều so với ước tính trước đây",
+        "excerptBefore": "Dữ liệu đo độ cao thực địa chỉ ra toàn vùng châu thổ có ",
+        "highlightedText": "cao độ trung bình chỉ ~0,8 mét và tốc độ sụt lún nền đất khoảng 1 cm/năm",
+        "excerptAfter": " chủ yếu do bơm hút nước ngầm quá mức và tải trọng công trình."
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1090,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "CÚ ĐÁNH THỨ BA · XÂM NHẬP MẶN MÙA KHÔ",
+      "headline": "Nước Biển Mặn Lấn Sâu Vào Đất Liền Tới Gần Một Trăm Cây Số",
+      "statCallout": "MẶN LẤN 50–100 KM",
+      "narration": "Thứ ba, khi dòng nước ngọt đầu nguồn yếu đi, nước biển mặn mùa khô có thể lấn sâu tới gần một trăm cây số vào các tỉnh ven biển, đe dọa trực tiếp ruộng lúa và vườn cây ăn trái.",
+      "highlight_words": [
+        "nước biển mặn",
+        "một trăm cây số",
+        "ruộng lúa"
+      ],
+      "cow_mood": "shocked",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.1,
+          9.9
+        ],
+        "center": [
+          105.75,
+          9.65
+        ],
+        "fromScale": 7500,
+        "scale": 10800,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Bến Tre",
+            "lon": 106.38,
+            "lat": 10.24,
+            "tag": "MẶN SÂU >60 KM",
+            "isDanger": true
+          },
+          {
+            "label": "Cà Mau",
+            "lon": 105.15,
+            "lat": 9.18,
+            "tag": "LÚN & XÂM NHẬP MẶN",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              106.85,
+              10.05
+            ],
+            "via": [
+              106.38,
+              10.24
+            ],
+            "to": [
+              105.95,
+              10.35
+            ],
+            "label": "Mặn tiến sâu cửa sông Tiền",
+            "color": "#EF4444",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1315,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHUYỂN ĐỔI THUẬN THIÊN",
+      "headline": "Sống Chung Với Mặn Bằng Rừng Ngập Mặn Và Mô Hình Tôm – Lúa",
+      "statCallout": "THÍCH ỨNG 20 NĂM TỚI",
+      "narration": "Trước bài toán địa lý lớn nhất thế kỷ, nhiều vùng miền Tây đang xoay trục sang trữ nước ngọt, phục hồi rừng ngập mặn và nhân rộng mô hình tôm lúa thuận thiên.",
+      "highlight_words": [
+        "rừng ngập mặn",
+        "tôm lúa",
+        "thuận thiên"
+      ],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "center": [
+          105.15,
+          8.95
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Chuyển đổi mô hình nông nghiệp thuận thiên và bảo vệ rừng ngập mặn ven biển Cửu Long."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1525,
+      "durationFrames": 215,
+      "visual_module": "GeoMapV5",
+      "kicker": "BÒ HỌC ĐỊA LÝ · TƯƠNG LAI MIỀN TÂY",
+      "headline": "Giữ Chuyên Canh Lúa Hay Chuyển Mạnh Sang Tôm Lúa Thuận Thiên?",
+      "statCallout": "TẦM NHÌN 20 NĂM",
+      "narration": "Trong hai mươi năm tới, theo bạn miền Tây nên giữ vững chuyên canh lúa hay chuyển mạnh sang mô hình tôm lúa thuận thiên? Bình luận chia sẻ góc nhìn nhé.",
+      "highlight_words": [
+        "hai mươi năm tới",
+        "chuyên canh lúa",
+        "tôm lúa thuận thiên"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          105.78,
+          9.8
+        ],
+        "center": [
+          106.8,
+          10.8
+        ],
+        "fromScale": 7200,
+        "scale": 3600,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "ĐBSCL · 18 Triệu Dân",
+            "lon": 105.78,
+            "lat": 10.04,
+            "tag": "VỰA LÚA QUỐC GIA"
+          }
+        ]
+      }
+    }
+  ]
+}

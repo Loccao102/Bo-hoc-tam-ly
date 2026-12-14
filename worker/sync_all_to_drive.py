@@ -228,30 +228,40 @@ def main() -> None:
     sb_url, sb_key = load_supabase_env()
 
     targets: list[tuple[Path, dict, list[Path]]] = []
+    seen_slugs: set[str] = set()
+    candidate_dirs: list[Path] = []
+    ep_root = ROOT / "ep"
+    if ep_root.is_dir():
+        candidate_dirs.extend(sorted(p.parent for p in ep_root.glob("*/*/*/episode.json")))
     episodes_root = ROOT / "episodes"
     if episodes_root.is_dir():
-        for d in sorted(episodes_root.iterdir()):
-            if not d.is_dir():
-                continue
-            ej = d / "episode.json"
-            ex = d / "exports"
-            if not ej.is_file() or not ex.is_dir():
-                continue
+        candidate_dirs.extend(sorted(d for d in episodes_root.iterdir() if d.is_dir()))
+    for d in candidate_dirs:
+        if d.name.lower() in seen_slugs:
+            continue
+        ej = d / "episode.json"
+        if not ej.is_file():
+            continue
+        ex = d / "exports"
+        mp4s = sorted([p for p in ex.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")]) if ex.is_dir() else []
+        if not mp4s and (d / "outputs").is_dir():
+            ex = d / "outputs"
             mp4s = sorted([p for p in ex.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
-            if not mp4s:
-                continue
-            ep = json.loads(ej.read_text(encoding="utf-8"))
-            ch = str(ep.get("channel") or "bhtl").strip().lower()
-            if args.channel != "all" and ch != args.channel:
-                continue
-            files: list[Path] = []
-            for ext in ("*.mp4", "*thumb.png", "*.srt", "*.txt"):
-                for f in sorted(ex.glob(ext)):
-                    if not f.name.startswith("tmp-"):
-                        files.append(f)
-            if (d / "script.md").is_file():
-                files.append(d / "script.md")
-            targets.append((d, ep, files))
+        if not mp4s:
+            continue
+        seen_slugs.add(d.name.lower())
+        ep = json.loads(ej.read_text(encoding="utf-8"))
+        ch = str(ep.get("channel") or "bhtl").strip().lower()
+        if args.channel != "all" and ch != args.channel:
+            continue
+        files: list[Path] = []
+        for ext in ("*.mp4", "*thumb.png", "*cover-*.png", "*.srt", "*.txt"):
+            for f in sorted(ex.glob(ext)):
+                if not f.name.startswith("tmp-"):
+                    files.append(f)
+        if (d / "script.md").is_file():
+            files.append(d / "script.md")
+        targets.append((d, ep, files))
 
     print(f"Total rendered episodes to bind/upload: {len(targets)}", flush=True)
 

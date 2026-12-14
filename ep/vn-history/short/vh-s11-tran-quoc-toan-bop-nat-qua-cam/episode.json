@@ -1,0 +1,214 @@
+{
+  "id": "VH-S11",
+  "episodeId": "VH-S11",
+  "channel": "vn-history",
+  "format": "short",
+  "title": "Trần Quốc Toản (16 tuổi): Quả cam nát bến Bình Than & lá cờ Phá cường địch, báo hoàng ân",
+  "subtitle": "NHÂN VẬT SỬ VIỆT · ĐẠI VIỆT SỬ KÝ TOÀN THƯ (1282)",
+  "fps": 30,
+  "totalFrames": 1860,
+  "audioFile": "audio/vh-s11-tran-quoc-toan-bop-nat-qua-cam.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · SỬ VIỆT",
+      "headline": "Phá cường địch, báo hoàng ân",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "narration": "Phá cường địch, báo hoàng ân! Trong ba giây, bạn có biết sáu chữ trên lá cờ này là của vị thiếu niên nào không? [pause 0.8s]",
+      "highlight_words": ["Phá", "cường", "địch", "báo", "hoàng", "ân", "ba", "giây"],
+      "source_credit": "Đại Việt Sử Ký Toàn Thư (1282)",
+      "visualProps": {
+        "quote": "Phá cường địch, báo hoàng ân.",
+        "quoteLines": [
+          "Phá cường địch,",
+          "báo hoàng ân."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
+        "center": [106.32, 21.13]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 180,
+      "durationFrames": 240,
+      "visual_module": "GeoMapV5",
+      "kicker": "THÁNG 10/1282 · BẾN BÌNH THAN",
+      "headline": "Hoài Văn Hầu Trần Quốc Toản — 16 Tuổi",
+      "statCallout": "HỘI NGHỊ BÌNH THAN",
+      "sfx_cue": "boom_subtle",
+      "narration": "Đó chính là Hoài Văn hầu Trần Quốc Toản! Tháng mười năm một nghìn hai trăm tám mươi hai, nhà Trần họp hội nghị Bình Than bàn kế chống quân Nguyên Mông.",
+      "highlight_words": ["Trần", "Quốc", "Toản", "Bình", "Than", "Nguyên", "Mông"],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [105.84, 21.03],
+        "center": [106.32, 21.13],
+        "fromScale": 3600,
+        "scale": 5400,
+        "highlightIsoCodes": ["704"],
+        "showVietnamIslands": true,
+        "pins": [
+          { "label": "Thăng Long", "lon": 105.84, "lat": 21.03, "tag": "KINH ĐÔ ĐẠI VIỆT" },
+          { "label": "Bến Bình Than", "lon": 106.32, "lat": 21.13, "tag": "HỘI NGHỊ 1282", "isDanger": true }
+        ],
+        "routes": [
+          {
+            "from": [105.84, 21.03],
+            "via": [106.08, 21.10],
+            "to": [106.32, 21.13],
+            "label": "Vương hầu họp bàn chống giặc",
+            "color": "#E59824"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 420,
+      "durationFrames": 210,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "NỖI UẤT ỨC TUỔI MƯỜI SÁU",
+      "headline": "Bị Giữ Ngoài Thuyền Rồng Vì Tuổi Còn Nhỏ",
+      "statCallout": "16 TUỔI · CHÍ LỚN",
+      "narration": "Vì tuổi còn nhỏ nên Quốc Toản không được vào dự. Thấy chàng đứng ngoài đầy hổ thẹn, vua Trần Nhân Tông ban cho một quả cam để vỗ về.",
+      "highlight_words": ["tuổi", "nhỏ", "hổ", "thẹn", "quả", "cam"],
+      "cow_mood": "solemn",
+      "source_credit": "Tư liệu chính sử · Bến Bình Than (Hải Dương)",
+      "visualProps": {
+        "center": [106.32, 21.13],
+        "depthText": "16 TUỔI",
+        "storyTakeaway": "Không được dự bàn việc nước → Vua Trần Nhân Tông ban cho quả cam"
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 630,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHÍNH SỬ XÁC NHẬN · 1282",
+      "headline": "Tay Bóp Nát Quả Cam Lúc Nào Không Biết",
+      "statCallout": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ",
+      "narration": "Đại Việt Sử Ký Toàn Thư chép rõ: Quốc Toản quá uất ức trước giặc dữ ngang ngược, tay bóp nát quả cam lúc nào không hay.",
+      "highlight_words": ["Toàn", "Thư", "uất", "ức", "bóp", "nát", "quả", "cam"],
+      "cow_mood": "detective",
+      "visualProps": {
+        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN V",
+        "date": "THÁNG 10 NĂM NHÂM NGỌ (1282)",
+        "docType": "CHÍNH SỬ TRIỀU TRẦN",
+        "headline": "Hoài Văn hầu Trần Quốc Toản bóp nát quả cam tại Bình Than",
+        "excerptBefore": "Vua thấy Quốc Toản còn nhỏ tuổi, không cho dự bàn, ban cho một quả cam. Quốc Toản lui ra, trong lòng hổ thẹn phẫn khích,",
+        "highlightedText": "tay bóp nát quả cam lúc nào không biết.",
+        "excerptAfter": "Về nhà bèn huy động hơn nghìn gia nô thân thuộc, sắm vũ khí, đóng chiến thuyền, thêu cờ sáu chữ vàng."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 870,
+      "durationFrames": 240,
+      "visual_module": "BarChart",
+      "kicker": "LỰC LƯỢNG TỰ DỰNG · 1285",
+      "headline": "Một Thiếu Niên Dựng Đội Quân Hơn 1.000 Người",
+      "statCallout": "1.000+ GIA NÔ",
+      "narration": "Chàng lập tức về chiêu mộ hơn nghìn gia nô thân thuộc, tự sắm vũ khí, thêu cờ sáu chữ vàng dẫn thẳng ra mặt trận chống năm mươi vạn quân Nguyên.",
+      "highlight_words": ["hơn", "nghìn", "gia", "nô", "sáu", "chữ", "năm", "mươi", "vạn"],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "Quy Mô Đối Đầu Cuộc Kháng Chiến 1285",
+        "subtitle": "SỬ LIỆU CHÍNH SỬ · ĐƠN VỊ: NGƯỜI",
+        "unit": "",
+        "bars": [
+          { "label": "Đội quân Trần Quốc Toản", "value": 1000, "displayValue": "1.000+ gia nô", "highlight": true },
+          { "label": "Chủ lực Đại Việt (ước tính)", "value": 200000, "displayValue": "~200.000" },
+          { "label": "Đại quân Nguyên Mông (sử cũ)", "value": 500000, "displayValue": "500.000", "isDanger": true }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1110,
+      "durationFrames": 270,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "TỔNG PHẢN CÔNG · NĂM 1285",
+      "headline": "Xông Pha Hàm Tử, Chương Dương, Tây Kết",
+      "statCallout": "LÁ CỜ 6 CHỮ VÀNG",
+      "narration": "Năm một nghìn hai trăm tám mươi lăm, lá cờ sáu chữ vàng tung bay rực rỡ qua Hàm Tử, Chương Dương, Tây Kết, góp công lớn quét sạch giặc rồi chàng anh dũng hy sinh.",
+      "highlight_words": ["Hàm", "Tử", "Chương", "Dương", "Tây", "Kết", "hy", "sinh"],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [106.25, 21.05],
+        "center": [105.92, 20.90],
+        "fromScale": 6000,
+        "scale": 8800,
+        "highlightIsoCodes": ["704"],
+        "showVietnamIslands": true,
+        "pins": [
+          { "label": "Thăng Long", "lon": 105.84, "lat": 21.03, "tag": "GIẢI PHÓNG" },
+          { "label": "Hàm Tử", "lon": 105.95, "lat": 20.80, "tag": "ĐẠI THẮNG 1285", "isDanger": true }
+        ],
+        "clashes": [
+          { "lon": 105.91, "lat": 20.86, "label": "CHƯƠNG DƯƠNG", "delayFrames": 36 }
+        ],
+        "routes": [
+          {
+            "from": [106.17, 20.43],
+            "via": [105.95, 20.80],
+            "to": [105.84, 21.03],
+            "label": "Đội quân Hoài Văn hầu tiến công",
+            "color": "#FCD34D"
+          }
+        ],
+        "phases": [
+          { "timeTag": "1282", "label": "Bình Than bóp cam", "active": false },
+          { "timeTag": "1285", "label": "Hàm Tử – Chương Dương", "active": true },
+          { "timeTag": "1285", "label": "Truy tặng Hoài Văn vương", "active": false }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1380,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "VINH DANH BẤT TỬ · 1285",
+      "headline": "Vua Tự Làm Văn Tế, Truy Tặng Hoài Văn Vương",
+      "statCallout": "HOÀI VĂN VƯƠNG",
+      "narration": "Khi Quốc Toản mất, vua Trần Nhân Tông vô cùng thương tiếc, đích thân làm văn tế và truy tặng tước Hoài Văn vương.",
+      "highlight_words": ["Trần", "Nhân", "Tông", "văn", "tế", "Hoài", "Văn", "vương"],
+      "cow_mood": "solemn",
+      "visualProps": {
+        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · NĂM ẤT DẬU (1285)",
+        "date": "1285 · CHÍNH SỬ NHÀ TRẦN",
+        "docType": "TRUY TẶNG CÔNG THẦN",
+        "headline": "Vua Trần Nhân Tông tự làm văn tế Hoài Văn hầu",
+        "excerptBefore": "Đến khi đối trận với giặc, tự mình xông lên trước quân sĩ, giặc thấy phải lui tránh. Đến khi mất,",
+        "highlightedText": "vua rất thương tiếc, tự làm văn tế, gia phong tước vương.",
+        "excerptAfter": "Lưu ý sử liệu: chi tiết tuổi 16 và trận đánh cuối bên sông Như Nguyệt được bổ sung từ ngọc phả và truyền thuyết dân gian."
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1620,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC LỊCH SỬ · THẢO LUẬN",
+      "headline": "Bạn Đoán Ra Ở Giây Thứ Mấy?",
+      "statCallout": "BÌNH LUẬN NGAY",
+      "narration": "Bạn có đoán đúng Trần Quốc Toản ngay ba giây đầu không? Và theo bạn, điều gì hun đúc nên bản lĩnh tuổi mười sáu của thế hệ nhà Trần? Bình luận nhé.",
+      "highlight_words": ["Trần", "Quốc", "Toản", "ba", "giây", "bản", "lĩnh", "mười", "sáu"],
+      "cow_mood": "explaining",
+      "source_credit": "Bò Học Lịch Sử · Trụ cột 1: Nhân vật",
+      "visualProps": {
+        "center": [106.32, 21.13],
+        "storyTakeaway": "Bạn đoán ra ở giây thứ mấy? Điều gì tạo nên khí phách tuổi 16 nhà Trần?"
+      }
+    }
+  ]
+}

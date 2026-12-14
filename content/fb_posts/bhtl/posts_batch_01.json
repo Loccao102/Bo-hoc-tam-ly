@@ -1,0 +1,56 @@
+{
+  "batch_id": "bhtl-fb-batch-01",
+  "channel": "bhtl",
+  "channel_name": "Bò Học Tâm Lý",
+  "updated_at": "2026-12-14T14:40:00+07:00",
+  "posts": [
+    {
+      "id": "BHTL-FB-01",
+      "type": "photo",
+      "title": "5 cái bẫy tâm lý cuối năm: Hiệu ứng Khởi đầu mới & Ảo tưởng kiểm soát",
+      "topic": "Tâm lý hành vi & Năng suất cuối năm",
+      "suggested_slot": "2026-12-15T21:00:00+07:00",
+      "images": [
+        "content/fb_posts/bhtl/assets/post01_muc_tieu_cuoi_nam.png"
+      ],
+      "message": "Cứ tầm giữa tháng 12, Notion lại mọc thêm vài trang \"Kế hoạch năm mới\", còn thẻ tập gym thì bán chạy như tôm tươi. Xong qua mùng 10 tháng Giêng, hơn nửa số đó nằm im đóng bụi.\n\nKhông phải vì bạn lười. Mà vì não người mắc sẵn ít nhất hai cái bẫy cực ngọt vào dịp chuyển giao.\n\nCái thứ nhất là Hiệu ứng Khởi đầu mới (Fresh Start Effect — Dai, Milkman & Riis, 2014). Những cột mốc như đầu tuần, sinh nhật hay 1/1 tạo cảm giác \"mình của năm cũ đã qua, từ mai là phiên bản mới\". Cú hưng phấn đó rất thật — nhưng chỉ trụ được vài ngày đầu.\n\nCái thứ hai mới chí mạng: Ảo tưởng kiểm soát (Illusion of Control) cộng hưởng với Lỗi Lập Kế Hoạch của Daniel Kahneman. Lúc ngồi viết mục tiêu trong quán cà phê mát rượi, ta luôn vẽ ra kịch bản đẹp nhất — quên sạch mấy buổi tăng ca, hôm trời mưa hay những tối kiệt sức chỉ muốn nằm lướt điện thoại.\n\nLập kế hoạch hay không nằm ở chỗ viết thật hoành tráng, mà ở chỗ tính trước lúc mình tụt mood sẽ làm gì.\n\nThành thật đi: trong danh sách mục tiêu đầu năm 2026 của bạn, mục nào đến giờ vẫn còn nguyên xi chưa tick?\n\n#BoHocTamLy #TamLyHocHanhVi #FreshStartEffect #MucTieuCuoiNam",
+      "first_comment": "Nếu bạn muốn nghe phân tích trọn vẹn 5 cái bẫy tâm lý phá hỏng mục tiêu cuối năm (từ Daniel Kahneman đến phương pháp Nếu–Thì của Gollwitzer), xem bản video đầy đủ của Bò Học Tâm Lý tại đây nhé: https://youtu.be/yC7yEndBwGQ",
+      "linked_episode": "BHTL-L01",
+      "status": "draft",
+      "publish_result": null
+    },
+    {
+      "id": "BHTL-FB-02",
+      "type": "carousel",
+      "title": "Tâm lý \"Mập mờ\" (Situationship): Vì sao phần thưởng ngắt quãng khiến bạn lụy người lúc nóng lúc lạnh?",
+      "topic": "Tâm lý tình yêu & Phần thưởng ngắt quãng",
+      "suggested_slot": "2026-12-16T08:30:00+07:00",
+      "images": [
+        "content/fb_posts/bhtl/assets/post02_slide1_hook.png",
+        "content/fb_posts/bhtl/assets/post02_slide2_co_che.png",
+        "content/fb_posts/bhtl/assets/post02_slide3_so_lieu.png",
+        "content/fb_posts/bhtl/assets/post02_slide4_chot.png"
+      ],
+      "message": "Có một nghịch lý hơi cay trong tình cảm: người tử tế, nhắn tin đều đặn đôi khi lại khiến mình thấy bình thường. Còn người hôm nay ngọt lịm, mai bặt vô âm tín lại khiến mình canh điện thoại suốt cả ngày.\n\nKhông phải vì bạn yêu người thứ hai sâu đậm hơn đâu. Não bạn đang phản ứng y hệt trước một chiếc máy đánh bạc.\n\nB.F. Skinner gọi cơ chế này là Phần thưởng ngắt quãng (Variable Ratio). Khi bạn không đoán được bao giờ mới nhận lại một tin nhắn ấm áp, dopamine tăng vọt ở lúc thấp thỏm chờ đợi — chứ không phải lúc nhận được sự quan tâm.\n\nLướt đủ 4 ảnh bên dưới để nhìn rõ bẫy tâm lý \"mập mờ\" và 3 câu hỏi tự soi trước khi lụy quá sâu.\n\nThành thật nhé: bạn từng mất bao lâu mới bước ra khỏi một mối quan hệ lúc nóng lúc lạnh?\n\n#BoHocTamLy #TamLyTinhYeu #Situationship #MapMo",
+      "first_comment": null,
+      "linked_episode": null,
+      "status": "draft",
+      "publish_result": null
+    },
+    {
+      "id": "BHTL-FB-03",
+      "type": "photo",
+      "title": "Hiệu ứng Phubbing: Đặt chiếc điện thoại úp xuống bàn ăn tưởng nhỏ mà quyết định chất lượng một mối quan hệ",
+      "topic": "Tâm lý giao tiếp & Hiệu ứng Phubbing",
+      "suggested_slot": "2026-12-17T21:00:00+07:00",
+      "images": [
+        "content/fb_posts/bhtl/assets/post03_phubbing_ban_an.png"
+      ],
+      "message": "Đi ăn cùng nhau, bạn không cầm điện thoại lên lướt. Bạn chỉ đặt nó cạnh ly nước, thậm chí đã lịch sự úp màn hình xuống. Tưởng vậy là đủ tôn trọng rồi?\n\nThí nghiệm năm 2013 của Andrew Przybylski và Netta Weinstein (Journal of Social and Personal Relationships) lại cho thấy điều ngược lại.\n\nHọ mời từng cặp người tham gia trò chuyện 10 phút: một nửa có chiếc điện thoại đặt im lặng trên bàn, nửa còn lại chỉ có một cuốn sổ tay. Không ai chạm vào máy, cũng chẳng có tin nhắn nào hiện lên.\n\nThế nhưng chỉ riêng sự xuất hiện của chiếc điện thoại trên mặt bàn đã kéo tụt cảm giác gần gũi, tin cậy và mức độ thấu cảm giữa hai người — nhất là khi họ bắt đầu kể chuyện sâu và riêng tư.\n\nBởi chiếc điện thoại phát ra một tín hiệu ngầm: ngoài kia vẫn có cả một thế giới sẵn sàng chen ngang. Người ngồi đối diện tự nhiên thấy mình chỉ là phương án tạm thời.\n\nTối nay hẹn ăn cùng ai đó quan trọng, thử cất hẳn máy vào túi thay vì úp lên bàn xem cuộc trò chuyện khác đi ra sao.\n\nBàn ăn nhà bạn hay nhóm bạn thân có thói quen \"cất điện thoại\" không, hay vẫn mỗi người một màn hình?\n\n#BoHocTamLy #Phubbing #TamLyGiaoTiep #MoiQuanHe",
+      "first_comment": null,
+      "linked_episode": null,
+      "status": "draft",
+      "publish_result": null
+    }
+  ]
+}

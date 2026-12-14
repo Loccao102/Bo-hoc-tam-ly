@@ -15,18 +15,18 @@
       "startFrame": 0,
       "durationFrames": 240,
       "visual_module": "ParallaxArchive25D",
-      "kicker": "NGHỊCH LÝ SÀI GÒN · VT-S01",
-      "headline": "Quán Đông Nghẹt Khách Vẫn Âm Thầm Sang Nhượng?",
-      "statCallout": "65.000Đ / LY SIZE L",
+      "kicker": "NGHỊCH LÝ SÀI GÒN",
+      "headline": "Quán Đông Nghẹt Vẫn Trả Mặt Bằng?",
+      "statCallout": "65.000Đ / LY",
       "narration": "Bạn có bao giờ tự hỏi: một ly trà sữa bán sáu mươi lăm nghìn, quán lúc nào cũng đông nghẹt shipper xếp hàng, nhưng cuối năm vẫn cả loạt tiệm âm thầm trả mặt bằng không?",
       "highlight_words": ["65.000", "shipper", "trả", "mặt", "bằng"],
       "cow_mood": "detective",
       "asset_path": "art/vt-s01/vt_v8_boba_shop.png",
-      "cutout_path": "art/vt-s01/boba_cup_cutout.png",
-      "source_credit": "Tư liệu phố F&B Sài Gòn · Bò Bóc Giá",
+      "source_credit": "Bò Bóc Giá Studio",
       "visualProps": {
-        "depthText": "65.000Đ",
-        "caption": "Đằng sau một ly trà sữa 65.000đ đắt đỏ là cấu trúc chi phí khiến không ít chủ quán trắng tay."
+        "sceneType": "shop_hook",
+        "priceTag": "65.000Đ",
+        "stampText": "SANG NHƯỢNG!"
       }
     },
     {
@@ -34,15 +34,17 @@
       "startFrame": 240,
       "durationFrames": 240,
       "visual_module": "ParallaxArchive25D",
-      "kicker": "VÒNG BÓC TÁCH 1 · NGUYÊN LIỆU",
-      "headline": "Thứ Đắt Nhất Trong Ly Không Phải Trà — Mà Là Hai Món Này",
-      "statCallout": "SỮA & VỎ LY DẪN ĐẦU",
+      "kicker": "BÓC TÁCH · VÒNG 1",
+      "headline": "Vỏ Nhựa Lại Đắt Hơn Cả Cốt Trà!",
+      "statCallout": "2.300Đ > 1.800Đ",
       "narration": "Hôm nay Bò Bóc Giá đặt lên cân đúng ly bảy trăm mi li lít đó. Khoan đoán vội: bên trong ly có một thứ vỏ nhựa tưởng rẻ bèo lại đắt hơn cả cốt trà ô long.",
       "highlight_words": ["Bò", "Bóc", "Giá", "vỏ", "nhựa"],
+      "cow_mood": "skeptical",
       "asset_path": "art/vt-s01/vt_v8_boba_ingredients.png",
-      "source_credit": "Phòng dựng định lượng · Bò Bóc Giá Studio",
+      "source_credit": "Bò Bóc Giá Studio",
       "visualProps": {
-        "caption": "Trà lá Oolong, sữa tươi, trân châu đường đen, syrup và đá sạch."
+        "sceneType": "cup_vs_tea_scale",
+        "banner": "SỐC: VỎ NHỰA ĐẮT HƠN CẢ TRÀ!"
       }
     },
     {
@@ -50,21 +52,20 @@
       "startFrame": 480,
       "durationFrames": 270,
       "visual_module": "ExplodedLayer",
-      "kicker": "ĐỊNH LƯỢNG BOM · 6 LỚP",
-      "headline": "Sáu Lớp Nguyên Liệu Tổng Giá Chưa Tới Mười Hai Nghìn",
-      "statCallout": "TỔNG COGS: 11.800Đ",
+      "kicker": "GIÁ VỐN · 6 LỚP",
+      "headline": "Cả 6 Lớp Cộng Lại Chưa Tới 12K",
+      "statCallout": "COGS: 11.800Đ",
       "narration": "Cốt trà ô long ủ sẵn chỉ một nghìn tám, thêm syrup chín trăm và đá bảy trăm đồng. Đắt nhất là sữa kem béo ba nghìn chín, trân châu hai nghìn hai, còn cái vỏ ly in logo đã ngốn hai nghìn ba trăm đồng.",
       "highlight_words": ["11.800", "3.900", "2.300", "trà"],
       "visualProps": {
-        "productName": "LY TRÀ SỮA SIZE L (700ML)",
-        "productSubtitle": "BÓC TÁCH GIÁ VỐN NGUYÊN LIỆU",
+        "productName": "BÓC 6 LỚP LY 700ML",
         "layers": [
-          { "name": "Ly PP + Màng ép + Ống hút", "material": "Bao bì in logo", "spec": "Đắt hơn cốt trà", "costLabel": "2.300đ", "color": "#94A3B8" },
-          { "name": "Đá viên tinh khiết RO", "material": "180g đá sạch", "spec": "Máy làm đá", "costLabel": "700đ", "color": "#38BDF8" },
-          { "name": "Sữa tươi & Bột kem béo", "material": "120ml pha chuẩn", "spec": "Chi phí lớn nhất", "costLabel": "3.900đ", "color": "#F59E0B" },
-          { "name": "Cốt trà Oolong ủ sẵn", "material": "6g trà sỉ 280k/kg", "spec": "200ml cốt trà", "costLabel": "1.800đ", "color": "#10B981" },
-          { "name": "Syrup & Đường mía", "material": "30ml mức 70%", "spec": "Tạo ngọt", "costLabel": "900đ", "color": "#A78BFA" },
-          { "name": "Trân châu đường đen", "material": "60g topping nấu", "spec": "Hạt bột năng", "costLabel": "2.200đ", "color": "#EF4444" }
+          { "name": "Vỏ ly + Ống hút", "spec": "Đắt hơn cốt trà!", "costLabel": "2.300đ", "color": "#64748B" },
+          { "name": "Đá viên sạch", "spec": "180g đá RO", "costLabel": "700đ", "color": "#0284C7" },
+          { "name": "Sữa & Kem béo", "spec": "Lớp đắt nhất!", "costLabel": "3.900đ", "color": "#D97706" },
+          { "name": "Cốt trà Oolong", "spec": "200ml trà ủ", "costLabel": "1.800đ", "color": "#059669" },
+          { "name": "Syrup đường", "spec": "30ml tạo ngọt", "costLabel": "900đ", "color": "#7C3AED" },
+          { "name": "Trân châu đen", "spec": "60g topping", "costLabel": "2.200đ", "color": "#E11D48" }
         ]
       }
     },
@@ -72,35 +73,17 @@
       "id": "b04",
       "startFrame": 750,
       "durationFrames": 240,
-      "visual_module": "SplitCompare",
-      "kicker": "CÚ LẬT ĐẦU TIÊN · GẤP 5,5 LẦN",
-      "headline": "Nguyên Liệu Chỉ Chiếm 18,2% Giá Menu",
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CÚ LẬT · GẤP 5,5 LẦN",
+      "headline": "Nguyên Liệu Chỉ Bằng 18,2% Giá Bán",
       "statCallout": "11.800Đ VS 65.000Đ",
       "narration": "Cộng cả sáu lớp mới đúng mười một nghìn tám trăm đồng, chưa bằng một phần năm tiền bạn quẹt thẻ. Khoan kết luận chủ quán lời ngập mặt — cái bẫy thật sự nằm ở ba khoản sau.",
       "highlight_words": ["11.800", "một", "phần", "năm", "bẫy"],
       "cow_mood": "shocked",
+      "asset_path": "art/vt-s01/vietnam_cafe.jpg",
+      "source_credit": "Bò Bóc Giá Studio",
       "visualProps": {
-        "left": {
-          "title": "BẠN TRẢ TẠI QUẦY",
-          "badge": "GIÁ MENU",
-          "value": "65.000đ",
-          "bullets": [
-            "Ly Oolong trân châu size L (700ml)",
-            "Phân khúc chuỗi tầm trung – cao",
-            "Trải nghiệm máy lạnh + phục vụ nhanh"
-          ]
-        },
-        "right": {
-          "title": "GIÁ VỐN TRỰC TIẾP",
-          "badge": "COGS 18,2%",
-          "value": "11.800đ",
-          "bullets": [
-            "Trà, sữa, syrup, đá và topping trân châu",
-            "Vỏ ly + màng ép (2.300đ) đắt hơn trà (1.800đ)",
-            "Chưa tính mặt bằng, lương và app giao hàng"
-          ],
-          "isWinner": true
-        }
+        "sceneType": "price_stack"
       }
     },
     {
@@ -108,18 +91,16 @@
       "startFrame": 990,
       "durationFrames": 240,
       "visual_module": "ParallaxArchive25D",
-      "kicker": "CHI PHÍ ẨN KHỔNG LỒ · APP & MẶT BẰNG",
-      "headline": "App Giao Hàng Và Mặt Bằng Đẹp Cắt Mất Nửa Ly",
-      "statCallout": "-37.100Đ BAY KHỎI QUẦY",
+      "kicker": "3 CHI PHÍ ẨN KHỔNG LỒ",
+      "headline": "App & Mặt Bằng Cắt Mất Quá Nửa Ly",
+      "statCallout": "-37.100Đ / LY",
       "narration": "Đơn nổ qua app là sàn giao hàng trừ ngay mười bốn nghìn ba trăm đồng hoa hồng. Tiền thuê góc đường trung tâm ăn thêm mười ba nghìn, cộng lương barista gần mười nghìn mỗi ly.",
       "highlight_words": ["14.300", "mặt", "bằng", "barista"],
+      "cow_mood": "calculating",
       "asset_path": "art/vt-s01/vt_v8_vn_shipper.png",
-      "source_credit": "Ghi nhận phố giao nhận Sài Gòn · Bò Bóc Giá",
+      "source_credit": "Bò Bóc Giá Studio",
       "visualProps": {
-        "caption": "Hoa hồng app giao hàng (~22%), mặt bằng (~20%) và nhân sự (~15%) ngốn quá nửa doanh thu.",
-        "annotations": [
-          { "type": "circle", "x": 45, "y": 58, "r": 110, "label": "PHÍ SÀN 22%", "color": "#EF4444" }
-        ]
+        "sceneType": "cost_drains"
       }
     },
     {
@@ -127,22 +108,22 @@
       "startFrame": 1230,
       "durationFrames": 240,
       "visual_module": "CostBreakdown",
-      "kicker": "HÓA ĐƠN CUỐI CÙNG · MARGIN THỰC",
-      "headline": "Trừ Điện Thuế — Chủ Quán Thực Bỏ Túi Gần Mười Nghìn",
-      "statCallout": "LÃI RÒNG: ~9.800Đ (15,1%)",
+      "kicker": "HÓA ĐƠN CUỐI CÙNG",
+      "headline": "Chủ Quán Thực Bỏ Túi Gần 10K",
+      "statCallout": "LÃI RÒNG: 9.800Đ",
       "narration": "Trừ tiếp tiền điện điều hòa, hao hụt nguyên liệu và thuế, trên tờ hóa đơn sáu mươi lăm nghìn, chủ quán chỉ thực thu khoảng chín nghìn tám trăm đồng lãi ròng.",
       "highlight_words": ["9.800", "15%", "thuế", "điều", "hòa"],
       "visualProps": {
-        "title": "HÓA ĐƠN BÓC TÁCH 65.000Đ / LY",
-        "subtitle": "1x OOLONG TRÂN CHÂU SIZE L (700ML)",
+        "title": "CHIA BÁNH HÓA ĐƠN 65.000Đ",
+        "subtitle": "1x OOLONG TRÂN CHÂU SIZE L",
         "currency": "VND",
         "retailPrice": 65000,
         "slices": [
-          { "label": "Nguyên liệu & Bao bì (18,2%)", "amount": 11800, "color": "#38BDF8" },
-          { "label": "Mặt bằng & Nhân sự (35,0%)", "amount": 22800, "color": "#F59E0B" },
-          { "label": "App giao hàng & Voucher (22,0%)", "amount": 14300, "color": "#EF4444" },
-          { "label": "Điện, POS, Hao hụt & Thuế (9,7%)", "amount": 6300, "color": "#94A3B8" },
-          { "label": "Lãi ròng chủ quán (15,1%)", "amount": 9800, "color": "#10B981", "isMarkup": true }
+          { "label": "Nguyên liệu & Vỏ ly (18%)", "amount": 11800, "color": "#0284C7" },
+          { "label": "Mặt bằng & Nhân sự (35%)", "amount": 22800, "color": "#D97706" },
+          { "label": "App giao & Voucher (22%)", "amount": 14300, "color": "#E11D48" },
+          { "label": "Điện, Hao hụt, Thuế (10%)", "amount": 6300, "color": "#64748B" },
+          { "label": "Lãi ròng chủ quán (15%)", "amount": 9800, "color": "#059669", "isMarkup": true }
         ]
       }
     },
@@ -152,13 +133,13 @@
       "durationFrames": 240,
       "visual_module": "LineChart",
       "kicker": "NGƯỠNG SINH TỬ F&B",
-      "headline": "Phải Bán Đều 180 Ly Mỗi Ngày Mới Hòa Vốn",
-      "statCallout": "ÁP LỰC ĐỊNH PHÍ TỪNG GIÂY",
+      "headline": "Phải Bán 180 Ly / Ngày Mới Hòa Vốn",
+      "statCallout": "180 LY / NGÀY",
       "narration": "Vì định phí mặt bằng và lương nhân viên chạy từng giây, quán bán dưới một trăm tám mươi ly mỗi ngày vẫn lỗ nặng — dù lúc cao điểm trông vẫn nườm nượp khách.",
       "highlight_words": ["180", "ly", "lỗ", "đông"],
       "visualProps": {
-        "title": "LỢI NHUẬN THÁNG THEO SẢN LƯỢNG LY",
-        "subtitle": "MÔ PHỎNG QUÁN TRUNG TÂM",
+        "title": "LỢI NHUẬN THÁNG THEO SỐ LY",
+        "subtitle": "QUÁN TRUNG TÂM",
         "unit": "tr",
         "points": [
           { "label": "100 ly", "value": -28, "callout": "LỖ -28TR", "isDanger": true },
@@ -175,17 +156,15 @@
       "durationFrames": 240,
       "visual_module": "ParallaxArchive25D",
       "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
-      "headline": "Bạn Không Chỉ Mua Trà — Mà Mua Chỗ Ngồi & Sự Tiện Lợi",
-      "statCallout": "18,2% ĐỒ UỐNG · 81,8% HỆ THỐNG",
+      "headline": "Bạn Mua Chỗ Ngồi & Sự Tiện Lợi",
+      "statCallout": "18% TRÀ · 82% HỆ THỐNG",
       "narration": "Nên khi cầm ly sáu mươi lăm nghìn trên tay, bạn chỉ trả chưa tới mười hai nghìn cho đồ uống, phần lớn còn lại mua máy lạnh, mặt bằng đẹp và nút bấm giao tận cửa. Bạn muốn Bò Bóc Giá mổ xẻ món nào tiếp theo? Bình luận nhé.",
       "highlight_words": ["65.000", "12.000", "Bò", "Bóc", "Giá"],
       "cow_mood": "explaining",
       "asset_path": "art/vt-s01/vt_v8_empty_storefront.png",
-      "cutout_path": "art/vt-s01/boba_cup_cutout.png",
       "source_credit": "Bò Bóc Giá · Unit Economics Series",
       "visualProps": {
-        "depthText": "11.800Đ",
-        "caption": "Bạn muốn Bò Bóc Giá bóc tách sản phẩm hay mô hình kinh doanh nào tiếp theo?"
+        "sceneType": "cup_split_outro"
       }
     }
   ]

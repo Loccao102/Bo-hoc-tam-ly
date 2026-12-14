@@ -14,8 +14,8 @@ Canonical production playbook for **Loc Cao (Mùa 3)** in `e:\Video` (`https://g
 - **Channel**: `Loc Cao` (`channel: loccao`, `lang: vi`, `30fps`).
   - **9:16 Shorts (`format: short`, `1080×1920`)**: `LocCao-9x16`, `LocCao-Cover-9x16`, `LocCaoOutro-9x16` (3.5s).
   - **16:9 Long-form gom theo Chủ đề / Nhóm ngành (`format: longform`, `1920×1080`)**: `LocCao-16x9`, `LocCao-Cover-16x9`, `LocCaoOutro-16x9` (10.0s YouTube End Screen) + tự động cắt **1–3 Short 9:16 Zero-re-TTS** từ các chương bên trong!
-- **Dedicated Real Voice (`assets/voice_ref/loc_cao_ref.wav`)**:
-  - `pipeline/tts_vieneu.py` tự động nhận diện `channel == "loccao"` và clone **giọng thật của Loc Cao** (`LocCao` từ `assets/voice_ref/loc_cao_ref.wav`, tách hoàn toàn khỏi `bo_hoc_tam_ly_ref.wav` của Bò Học Tâm Lý), phối cùng nhạc nền Rhodes `loccao_editorial` (92 BPM) ở **`-14.0 LUFS`**.
+- **Dedicated Voice Profile (`Hải Đăng` / `loc_cao_ref.wav` — 1.10x speed, +3.5% pitch)**:
+  - `pipeline/tts_vieneu.py` tự động nhận diện `channel == "loccao"` và áp tốc độ mặc định **`1.10x`** + nâng cao độ nhẹ **`+3.5%` (`--pitch 1.035`)** giúp giọng đọc nhanh gọn, sáng và giàu năng lượng hơn (tách hoàn toàn khỏi `bo_hoc_tam_ly_ref.wav`), phối cùng nhạc nền Rhodes `loccao_editorial` (92 BPM) ở **`-14.0 LUFS`**.
 - **Two-Register Builder Structure & 4 Rotating Story Arcs (`story_arc:`)**:
   - Giữ bản sắc **Bao ("Tôi là Bao")** và tỷ lệ vàng **≤ 25–30% Vấn đề thật / ≥ 60–65% Giải pháp cầm tay chỉ việc nghiêm túc / ≤ 10% CTA**, nhưng **CẤM lặp cùng một kiểu mở bài ở 2 tập liên tiếp** — luân phiên 4 khung:
     1. `result_first_demo` (Nhánh 1 — mở bằng cú nén Before→After ngay giây đầu).

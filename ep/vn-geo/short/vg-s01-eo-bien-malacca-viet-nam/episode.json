@@ -31,17 +31,7 @@
       "asset_path": "art/vg-s01/malacca_ships.jpg",
       "source_credit": "Wikimedia Commons · Ship on the Strait of Malacca",
       "visualProps": {
-        "caption": "Tàu viễn dương nối đuôi nhau đi qua dải nước hẹp của eo biển Malacca.",
-        "annotations": [
-          {
-            "type": "circle",
-            "x": 38,
-            "y": 54,
-            "r": 75,
-            "label": "2.8 KM TỬ HUYỆT",
-            "color": "#38BDF8"
-          }
-        ]
+        "caption": "Tàu viễn dương nối đuôi nhau đi qua dải nước hẹp của eo biển Malacca."
       }
     },
     {

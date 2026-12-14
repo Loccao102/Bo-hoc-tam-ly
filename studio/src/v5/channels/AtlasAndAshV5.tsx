@@ -188,9 +188,9 @@ const AtlasBeatScene: React.FC<{ beat: ShowrunnerBeat; isLong: boolean }> = ({ b
       <div
         style={{
           position: "absolute",
-          left: isLong ? 68 : 48,
-          right: isLong ? 68 : 48,
-          bottom: isLong ? 44 : 108,
+          left: isLong ? 68 : 34,
+          right: isLong ? 68 : 34,
+          bottom: isLong ? 44 : 168,
           zIndex: 20,
         }}
       >

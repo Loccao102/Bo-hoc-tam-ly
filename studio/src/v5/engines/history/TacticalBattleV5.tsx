@@ -144,7 +144,7 @@ const TacticalBattlefieldDiagramV8: React.FC<{
   return (
     <div style={{ width: "100%", height: "100%", position: "relative", backgroundColor: bgBase, overflow: "hidden" }}>
       <svg
-        viewBox={compact ? "70 -200 860 1528" : "0 0 1000 1000"}
+        viewBox={compact ? "40 -220 920 1580" : "0 0 1000 1000"}
         preserveAspectRatio="xMidYMid slice"
         style={{ width: "100%", height: "100%" }}
       >
@@ -215,23 +215,33 @@ const TacticalBattlefieldDiagramV8: React.FC<{
         {terrain === "chilang" && (
           <g>
             {/* Towering West & East Karst Cliffs Narrowing the 20km Funnel */}
-            <path d="M 0 180 L 295 250 L 365 440 L 330 670 L 265 860 L 0 920 Z" fill="#2A1D12" stroke="#D97706" strokeOpacity={0.45} strokeWidth={3} />
-            <path d="M 0 240 L 240 310 L 295 450 L 260 660 L 200 810 L 0 850 Z" fill="#3B2918" stroke="rgba(245,195,90,0.22)" strokeWidth={2} />
-            <path d="M 1000 180 L 705 260 L 645 455 L 675 665 L 745 860 L 1000 920 Z" fill="#2A1D12" stroke="#D97706" strokeOpacity={0.45} strokeWidth={3} />
-            <path d="M 1000 245 L 755 315 L 710 460 L 735 660 L 800 810 L 1000 850 Z" fill="#3B2918" stroke="rgba(245,195,90,0.22)" strokeWidth={2} />
+            <path d="M 0 150 L 285 230 L 345 445 L 315 685 L 250 870 L 0 940 Z" fill="#2A1D12" stroke="#D97706" strokeOpacity={0.55} strokeWidth={3.5} />
+            <path d="M 0 215 L 230 295 L 280 450 L 245 675 L 185 820 L 0 870 Z" fill="#3B2918" stroke="rgba(245,195,90,0.28)" strokeWidth={2.2} />
+            <path d="M 1000 150 L 715 235 L 655 450 L 685 685 L 750 870 L 1000 940 Z" fill="#2A1D12" stroke="#D97706" strokeOpacity={0.55} strokeWidth={3.5} />
+            <path d="M 1000 220 L 770 300 L 720 455 L 755 675 L 815 820 L 1000 870 Z" fill="#3B2918" stroke="rgba(245,195,90,0.28)" strokeWidth={2.2} />
             {/* Narrow Valley Road */}
-            <path d="M 495 190 Q 525 480, 485 830" fill="none" stroke="rgba(245, 222, 179, 0.36)" strokeWidth={12} strokeDasharray="14 10" />
+            <path d="M 500 165 Q 520 480, 495 850" fill="none" stroke="rgba(245, 222, 179, 0.42)" strokeWidth={14} strokeDasharray="16 11" />
             {/* Muddy Mã Yên Marsh in Funnel Choke */}
-            <ellipse cx={500} cy={585} rx={125} ry={85} fill="rgba(44, 107, 138, 0.42)" stroke="#5EA4C4" strokeWidth={2.5} strokeDasharray="6 6" />
-            <text x={150} y={530} textAnchor="middle" fill="#FDE68A" fontSize={20} fontWeight={900} fontFamily={V5_FONTS.serifHistory}>
-              {spec.leftCliffLabel || "NÚI CAI KINH"}
-            </text>
-            <text x={850} y={530} textAnchor="middle" fill="#FDE68A" fontSize={20} fontWeight={900} fontFamily={V5_FONTS.serifHistory}>
-              {spec.rightCliffLabel || "NÚI BẢO ĐÀI"}
-            </text>
-            <text x={500} y={592} textAnchor="middle" fill="#BAE6FD" fontSize={17} fontWeight={900} fontFamily={V5_FONTS.mono}>
-              {spec.swampLabel || "ĐẦM LẦY MÃ YÊN"}
-            </text>
+            <ellipse cx={500} cy={615} rx={138} ry={88} fill="rgba(44, 107, 138, 0.48)" stroke="#7DD3FC" strokeWidth={3} strokeDasharray="8 6" />
+            {/* Safe Clamped Cliff Labels with High-Contrast Dark Backdrops (Zero Right/Left Edge Clipping!) */}
+            <g transform="translate(200, 340)">
+              <rect x={-114} y={-22} width={228} height={38} rx={7} fill="rgba(12, 9, 6, 0.88)" stroke="rgba(245, 195, 90, 0.65)" strokeWidth={1.8} />
+              <text x={0} y={5} textAnchor="middle" fill="#FDE68A" fontSize={21} fontWeight={900} fontFamily={V5_FONTS.sans}>
+                {spec.leftCliffLabel || "NÚI CAI KINH"}
+              </text>
+            </g>
+            <g transform="translate(800, 340)">
+              <rect x={-114} y={-22} width={228} height={38} rx={7} fill="rgba(12, 9, 6, 0.88)" stroke="rgba(245, 195, 90, 0.65)" strokeWidth={1.8} />
+              <text x={0} y={5} textAnchor="middle" fill="#FDE68A" fontSize={21} fontWeight={900} fontFamily={V5_FONTS.sans}>
+                {spec.rightCliffLabel || "NÚI BẢO ĐÀI"}
+              </text>
+            </g>
+            <g transform="translate(500, 668)">
+              <rect x={-118} y={-18} width={236} height={34} rx={7} fill="rgba(8, 22, 34, 0.90)" stroke="#7DD3FC" strokeWidth={1.8} />
+              <text x={0} y={5} textAnchor="middle" fill="#E0F2FE" fontSize={19} fontWeight={900} fontFamily={V5_FONTS.mono}>
+                {spec.swampLabel || "ĐẦM LẦY MÃ YÊN"}
+              </text>
+            </g>
           </g>
         )}
 
@@ -243,23 +253,27 @@ const TacticalBattlefieldDiagramV8: React.FC<{
               cy={spec.encirclement.cy}
               rx={spec.encirclement.rx * (0.94 + ringAnim * 0.06)}
               ry={spec.encirclement.ry * (0.94 + ringAnim * 0.06)}
-              fill="rgba(220, 38, 38, 0.14)"
+              fill="rgba(220, 38, 38, 0.16)"
               stroke="#EF4444"
-              strokeWidth={4}
+              strokeWidth={4.5}
               strokeDasharray="16 10"
             />
             {spec.encirclement.label && (
-              <text
-                x={spec.encirclement.cx}
-                y={spec.encirclement.cy - spec.encirclement.ry - 16}
-                textAnchor="middle"
-                fill="#FCA5A5"
-                fontSize={18}
-                fontWeight={900}
-                fontFamily={V5_FONTS.mono}
-              >
-                {spec.encirclement.label}
-              </text>
+              <g transform={`translate(${spec.encirclement.cx}, ${spec.encirclement.cy - spec.encirclement.ry - 24})`}>
+                <rect
+                  x={-Math.max(110, spec.encirclement.label.length * 7.2)}
+                  y={-20}
+                  width={Math.max(220, spec.encirclement.label.length * 14.4)}
+                  height={36}
+                  rx={7}
+                  fill="rgba(127, 29, 29, 0.92)"
+                  stroke="#FCA5A5"
+                  strokeWidth={2}
+                />
+                <text x={0} y={6} textAnchor="middle" fill="#FEF2F2" fontSize={20} fontWeight={900} fontFamily={V5_FONTS.mono}>
+                  {spec.encirclement.label}
+                </text>
+              </g>
             )}
           </g>
         )}
@@ -272,6 +286,7 @@ const TacticalBattlefieldDiagramV8: React.FC<{
           const curY2 = arr.from[1] + (arr.to[1] - arr.from[1]) * draw;
           const col = arr.color || "#F59E0B";
           const isRed = col.toLowerCase().includes("ef") || col.toLowerCase().includes("dc");
+          const lblW = arr.label ? Math.max(150, arr.label.length * 12.6 + 26) : 150;
           return (
             <g key={`bfa-${aIdx}`} opacity={draw > 0.02 ? 1 : 0}>
               <line
@@ -280,15 +295,15 @@ const TacticalBattlefieldDiagramV8: React.FC<{
                 x2={curX2}
                 y2={curY2}
                 stroke={col}
-                strokeWidth={5.5}
-                strokeDasharray={arr.dashed ? "12 9" : undefined}
+                strokeWidth={7}
+                strokeDasharray={arr.dashed ? "14 10" : undefined}
                 strokeLinecap="round"
                 markerEnd={draw > 0.78 ? (isRed ? "url(#bf-arrow-head-red)" : "url(#bf-arrow-head-gold)") : undefined}
               />
               {arr.label && draw > 0.55 && (
-                <g transform={`translate(${(arr.from[0] + arr.to[0]) / 2}, ${(arr.from[1] + arr.to[1]) / 2 - 22})`}>
-                  <rect x={-Math.max(58, arr.label.length * 4.8)} y={-13} width={Math.max(116, arr.label.length * 9.6)} height={23} rx={3} fill="rgba(12,10,8,0.88)" stroke={col} strokeWidth={1.4} />
-                  <text x={0} y={3} textAnchor="middle" fill="#FAF6EE" fontSize={12.5} fontWeight={900} fontFamily={V5_FONTS.mono}>
+                <g transform={`translate(${(arr.from[0] + arr.to[0]) / 2}, ${(arr.from[1] + arr.to[1]) / 2 - 28})`}>
+                  <rect x={-lblW / 2} y={-19} width={lblW} height={34} rx={6} fill="rgba(10, 8, 6, 0.94)" stroke={col} strokeWidth={2.2} />
+                  <text x={0} y={6} textAnchor="middle" fill="#FAF6EE" fontSize={18} fontWeight={900} fontFamily={V5_FONTS.mono}>
                     {arr.label}
                   </text>
                 </g>
@@ -297,60 +312,65 @@ const TacticalBattlefieldDiagramV8: React.FC<{
           );
         })}
 
-        {/* Animated Multi-Phase Military Unit Blocks (Kings & Generals Style) */}
+        {/* Animated Multi-Phase Military Unit Blocks (Kings & Generals Style — Mobile-Readable Pills!) */}
         {spec.blocks.map((blk, bIdx) => {
           const st = interpBlock(blk.keyframes, tNorm);
           const isAlly = blk.faction === "ally";
           const fill = isAlly ? "#D97706" : "#B91C1C";
           const stroke = isAlly ? "#FEF3C7" : "#FECACA";
-          const bw = st.width ?? blk.width ?? 120;
-          const bh = blk.height ?? 36;
+          const bw = st.width ?? blk.width ?? 132;
+          const bh = blk.height ?? 42;
           const crv = st.curve ?? 0;
           const pathD =
             Math.abs(crv) > 2
               ? `M ${-bw / 2} ${-bh / 2} Q 0 ${-bh / 2 + crv} ${bw / 2} ${-bh / 2} L ${bw / 2} ${bh / 2} Q 0 ${bh / 2 + crv} ${-bw / 2} ${bh / 2} Z`
               : `M ${-bw / 2} ${-bh / 2} L ${bw / 2} ${-bh / 2} L ${bw / 2} ${bh / 2} L ${-bw / 2} ${bh / 2} Z`;
+          const pillW = Math.max(152, Math.max(blk.label.length * 12.2, (blk.strength || "").length * 10.5) + 28);
+          const pillH = blk.strength ? 56 : 34;
 
           return (
             <g key={`blk-${bIdx}`} transform={`translate(${st.x}, ${st.y})`}>
               <g transform={`rotate(${st.rot})`} filter="url(#bf-shadow)">
-                <path d={pathD} fill={fill} stroke={stroke} strokeWidth={2.8} strokeLinejoin="round" />
+                <path d={pathD} fill={fill} stroke={stroke} strokeWidth={3.4} strokeLinejoin="round" />
                 {blk.unitType === "cavalry" ? (
-                  <line x1={-bw / 2 + 8} y1={bh / 2 - 5} x2={bw / 2 - 8} y2={-bh / 2 + 5} stroke={stroke} strokeWidth={2.6} />
+                  <line x1={-bw / 2 + 10} y1={bh / 2 - 6} x2={bw / 2 - 10} y2={-bh / 2 + 6} stroke={stroke} strokeWidth={3.2} />
                 ) : blk.unitType === "ambush" || blk.unitType === "archers" ? (
-                  <path d={`M ${-bw * 0.25} 8 L 0 -8 L ${bw * 0.25} 8`} fill="none" stroke={stroke} strokeWidth={2.8} strokeLinecap="round" />
+                  <path d={`M ${-bw * 0.25} 9 L 0 -9 L ${bw * 0.25} 9`} fill="none" stroke={stroke} strokeWidth={3.4} strokeLinecap="round" />
                 ) : (
                   <>
-                    <line x1={-bw * 0.35} y1={-bh * 0.32} x2={bw * 0.35} y2={bh * 0.32} stroke={stroke} strokeWidth={2} strokeOpacity={0.85} />
-                    <line x1={-bw * 0.35} y1={bh * 0.32} x2={bw * 0.35} y2={-bh * 0.32} stroke={stroke} strokeWidth={2} strokeOpacity={0.85} />
+                    <line x1={-bw * 0.35} y1={-bh * 0.32} x2={bw * 0.35} y2={bh * 0.32} stroke={stroke} strokeWidth={2.4} strokeOpacity={0.9} />
+                    <line x1={-bw * 0.35} y1={bh * 0.32} x2={bw * 0.35} y2={-bh * 0.32} stroke={stroke} strokeWidth={2.4} strokeOpacity={0.9} />
                   </>
                 )}
               </g>
-              <text
-                x={0}
-                y={bh / 2 + 19}
-                textAnchor="middle"
-                fill="#FAF6EE"
-                fontSize={15}
-                fontWeight={900}
-                fontFamily={V5_FONTS.sans}
-                style={{ textShadow: "0 2px 6px rgba(0,0,0,0.95)" }}
-              >
-                {blk.label}
-              </text>
-              {blk.strength && (
+              {/* Crisp Dark Pill Backdrop for Instant Mobile Legibility */}
+              <g transform={`translate(0, ${bh / 2 + 12})`}>
+                <rect x={-pillW / 2} y={0} width={pillW} height={pillH} rx={8} fill="rgba(10, 8, 6, 0.90)" stroke={fill} strokeWidth={2.2} />
                 <text
                   x={0}
-                  y={bh / 2 + 35}
+                  y={24}
                   textAnchor="middle"
-                  fill={isAlly ? "#FCD34D" : "#FCA5A5"}
-                  fontSize={12}
-                  fontWeight={800}
-                  fontFamily={V5_FONTS.mono}
+                  fill="#FAF6EE"
+                  fontSize={20}
+                  fontWeight={900}
+                  fontFamily={V5_FONTS.sans}
                 >
-                  {blk.strength}
+                  {blk.label}
                 </text>
-              )}
+                {blk.strength && (
+                  <text
+                    x={0}
+                    y={47}
+                    textAnchor="middle"
+                    fill={isAlly ? "#FCD34D" : "#FCA5A5"}
+                    fontSize={16.5}
+                    fontWeight={800}
+                    fontFamily={V5_FONTS.mono}
+                  >
+                    {blk.strength}
+                  </text>
+                )}
+              </g>
             </g>
           );
         })}
@@ -359,16 +379,17 @@ const TacticalBattlefieldDiagramV8: React.FC<{
         {(spec.clashes || []).map((cl, idx) => {
           const dly = cl.delayFrames ?? 20 + idx * 10;
           const clIn = spring({ frame: Math.max(0, frame - dly), fps, config: { damping: 10, stiffness: 130 } });
-          const pulse = 20 + ((Math.max(0, frame - dly) % 34) / 34) * 26;
+          const pulse = 24 + ((Math.max(0, frame - dly) % 34) / 34) * 32;
+          const clW = cl.label ? Math.max(166, cl.label.length * 13 + 28) : 166;
           return (
             <g key={`bfc-${idx}`} transform={`translate(${cl.x}, ${cl.y})`} opacity={clIn}>
-              <circle cx={0} cy={0} r={pulse} fill="none" stroke="#F59E0B" strokeWidth={2.6} strokeOpacity={0.6} />
-              <circle cx={0} cy={0} r={18} fill="#DC2626" stroke="#FDE68A" strokeWidth={2.6} />
-              <path d="M -8 -8 L 8 8 M -8 8 L 8 -8" stroke="#FFFFFF" strokeWidth={3} strokeLinecap="round" />
+              <circle cx={0} cy={0} r={pulse} fill="none" stroke="#F59E0B" strokeWidth={3.2} strokeOpacity={0.7} />
+              <circle cx={0} cy={0} r={22} fill="#DC2626" stroke="#FDE68A" strokeWidth={3.2} />
+              <path d="M -9 -9 L 9 9 M -9 9 L 9 -9" stroke="#FFFFFF" strokeWidth={3.6} strokeLinecap="round" />
               {cl.label && (
-                <g transform="translate(0, -32)">
-                  <rect x={-Math.max(54, cl.label.length * 4.8)} y={-13} width={Math.max(108, cl.label.length * 9.6)} height={23} rx={3} fill="#991B1B" stroke="#FDE68A" strokeWidth={1.5} />
-                  <text x={0} y={3} textAnchor="middle" fill="#FEF3C7" fontSize={12.5} fontWeight={900} fontFamily={V5_FONTS.mono}>
+                <g transform="translate(0, -48)">
+                  <rect x={-clW / 2} y={-20} width={clW} height={36} rx={8} fill="#991B1B" stroke="#FDE68A" strokeWidth={2.4} />
+                  <text x={0} y={6} textAnchor="middle" fill="#FEF3C7" fontSize={20} fontWeight={900} fontFamily={V5_FONTS.mono}>
                     {cl.label}
                   </text>
                 </g>
@@ -378,36 +399,44 @@ const TacticalBattlefieldDiagramV8: React.FC<{
         })}
       </svg>
 
-      {/* Top Sector Stamp + Animated Live Casualty / Force Ticker */}
+      {/* Top Sector Stamp + Animated Live Casualty / Force Ticker (Big Mobile Legibility!) */}
       {spec.forceTicker && (
         <div
           style={{
             position: "absolute",
             left: compact ? 32 : 56,
             right: compact ? 32 : 56,
-            top: compact ? 250 : 120,
+            top: compact ? 304 : 124,
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            padding: "12px 18px",
-            backgroundColor: "rgba(10, 12, 16, 0.86)",
-            border: `1.5px solid ${isVn ? "rgba(229,152,36,0.45)" : "rgba(212,175,55,0.45)"}`,
+            padding: compact ? "14px 22px" : "12px 22px",
+            borderRadius: 12,
+            backgroundColor: "rgba(10, 12, 16, 0.90)",
+            border: `2px solid ${isVn ? "rgba(229,152,36,0.62)" : "rgba(212,175,55,0.62)"}`,
+            boxShadow: "0 10px 26px rgba(0,0,0,0.6)",
             zIndex: 14,
           }}
         >
           <div>
-            <div style={{ fontFamily: V5_FONTS.mono, fontSize: 11.5, fontWeight: 800, color: "#FCD34D" }}>{spec.forceTicker.allyName}</div>
-            <div style={{ fontFamily: V5_FONTS.mono, fontSize: 24, fontWeight: 900, color: "#FEF3C7", fontVariantNumeric: "tabular-nums" }}>
+            <div style={{ fontFamily: V5_FONTS.mono, fontSize: compact ? 18 : 15, fontWeight: 900, color: "#FCD34D" }}>
+              {spec.forceTicker.allyName}
+            </div>
+            <div style={{ fontFamily: V5_FONTS.mono, fontSize: compact ? 38 : 30, fontWeight: 900, color: "#FEF3C7", lineHeight: 1.05, fontVariantNumeric: "tabular-nums" }}>
               {Math.round(interpolate(tNorm, [0, 1], [spec.forceTicker.allyStart, spec.forceTicker.allyEnd])).toLocaleString("en-US")}
               {spec.forceTicker.unit || ""}
             </div>
           </div>
-          <div style={{ fontFamily: V5_FONTS.mono, fontSize: 12, fontWeight: 900, color: "#94A3B8", letterSpacing: 1.5 }}>
-            {spec.sectorTitle || "TACTICAL LEDGER"}
-          </div>
+          {!compact && (
+            <div style={{ fontFamily: V5_FONTS.mono, fontSize: 16, fontWeight: 900, color: "#E2E8F0", letterSpacing: 1.4 }}>
+              {spec.sectorTitle || "TACTICAL LEDGER"}
+            </div>
+          )}
           <div style={{ textAlign: "right" }}>
-            <div style={{ fontFamily: V5_FONTS.mono, fontSize: 11.5, fontWeight: 800, color: "#FCA5A5" }}>{spec.forceTicker.enemyName}</div>
-            <div style={{ fontFamily: V5_FONTS.mono, fontSize: 24, fontWeight: 900, color: "#EF4444", fontVariantNumeric: "tabular-nums" }}>
+            <div style={{ fontFamily: V5_FONTS.mono, fontSize: compact ? 18 : 15, fontWeight: 900, color: "#FCA5A5" }}>
+              {spec.forceTicker.enemyName}
+            </div>
+            <div style={{ fontFamily: V5_FONTS.mono, fontSize: compact ? 38 : 30, fontWeight: 900, color: "#F87171", lineHeight: 1.05, fontVariantNumeric: "tabular-nums" }}>
               {Math.round(interpolate(tNorm, [0.15, 0.95], [spec.forceTicker.enemyStart, spec.forceTicker.enemyEnd], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })).toLocaleString("en-US")}
               {spec.forceTicker.unit || ""}
             </div>
@@ -483,16 +512,20 @@ export const TacticalBattleV5: React.FC<TacticalBattleV5Props> = ({
         />
       )}
 
-      {/* Minimal Floating Editorial Campaign Phase Timeline (No Rounded Box!) */}
+      {/* Crisp High-Contrast Campaign Phase Timeline (Mobile-Readable, Zero Overlap with Subtitles!) */}
       {phases.length > 0 && (
         <div
           style={{
             position: "absolute",
-            left: compact ? 44 : 68,
-            right: compact ? 180 : 320,
-            bottom: compact ? 250 : 128,
+            left: compact ? 34 : 68,
+            right: compact ? (isVn ? 236 : 34) : 320,
+            bottom: compact ? 318 : 124,
             display: "flex",
-            gap: 24,
+            gap: 14,
+            padding: "12px 16px",
+            borderRadius: 12,
+            backgroundColor: "rgba(10, 8, 6, 0.84)",
+            border: "1.5px solid rgba(229, 152, 36, 0.36)",
             opacity: barEnter,
             transform: `translateY(${interpolate(barEnter, [0, 1], [12, 0])}px)`,
             zIndex: 12,
@@ -503,31 +536,30 @@ export const TacticalBattleV5: React.FC<TacticalBattleV5Props> = ({
               key={idx}
               style={{
                 flex: 1,
-                borderTop: `3px solid ${ph.active ? "#F59E0B" : "rgba(255,248,232,0.28)"}`,
+                borderTop: `4px solid ${ph.active ? "#F59E0B" : "rgba(255,248,232,0.28)"}`,
                 paddingTop: 8,
-                opacity: ph.active ? 1 : 0.62,
+                opacity: ph.active ? 1 : 0.65,
               }}
             >
               <div
                 style={{
                   fontFamily: V5_FONTS.mono,
-                  fontSize: 12.5,
+                  fontSize: compact ? 17 : 15,
                   fontWeight: 900,
-                  letterSpacing: 1.4,
+                  letterSpacing: 1.0,
                   color: ph.active ? "#FCD34D" : "#E5DCCB",
-                  textShadow: "0 2px 8px rgba(0,0,0,0.95)",
                 }}
               >
                 {ph.timeTag}
               </div>
               <div
                 style={{
-                  fontFamily: V5_FONTS.serifHistory,
-                  fontSize: compact ? 17 : 16,
+                  fontFamily: V5_FONTS.sans,
+                  fontSize: compact ? 20 : 18,
                   fontWeight: 800,
                   color: "#FAF6EE",
-                  marginTop: 2,
-                  textShadow: "0 2px 10px rgba(0,0,0,0.95)",
+                  marginTop: 3,
+                  lineHeight: 1.2,
                 }}
               >
                 {ph.label}

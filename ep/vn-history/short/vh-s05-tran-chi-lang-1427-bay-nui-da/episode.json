@@ -15,25 +15,23 @@
       "startFrame": 0,
       "durationFrames": 240,
       "visual_module": "ParallaxArchive25D",
-      "kicker": "MÙA THU 1427 · LẠNG SƠN",
-      "headline": "Mang Mười Vạn Quân Vào Khe Núi Này Là Tự Sát",
-      "statCallout": "10 VẠN QUÂN VS 1 VẠN PHỤC BINH",
+      "kicker": "MÙA THU 1427 · ẢI CHI LĂNG",
+      "headline": "Chi Lăng 1427: Trận Phục Kích Chém Tướng Liễu Thăng",
+      "statCallout": "BÌNH NGÔ ĐẠI CÁO (1428)",
       "narration": "Bạn thử tưởng tượng cảnh này đi: nắm trong tay mười vạn đại quân tinh nhuệ nhất đế chế, danh tướng Liễu Thăng vừa đặt chân qua biên giới lại mất đầu ngay trong ngày giao chiến đầu tiên.",
-      "cow_mood": "explaining",
-      "asset_path": "art/vh-s05/chi_lang_pass.jpg",
-      "source_credit": "Ảnh địa hình núi đá vôi miền Bắc (Wikimedia Commons) · Minh họa vùng ải Bắc",
+      "highlight_words": ["mười", "vạn", "Liễu", "Thăng", "mất", "đầu"],
+      "asset_path": "art/vh-s05/chi_lang_ambush.png",
+      "source_credit": "Nguyễn Trãi · Bình Ngô Đại Cáo (1428)",
       "visualProps": {
-        "caption": "Thung lũng hẹp kẹp giữa hai dãy núi đá vôi dựng đứng tại vùng biên ải Lạng Sơn.",
-        "annotations": [
-          {
-            "type": "circle",
-            "x": 52,
-            "y": 54,
-            "r": 120,
-            "label": "ĐƯỜNG ĐỘC ĐẠO",
-            "color": "#E5B852"
-          }
-        ]
+        "quote": "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế — Ngày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu.",
+        "quoteLines": [
+          "Ngày mười tám, trận Chi Lăng, Liễu Thăng thất thế",
+          "Ngày hai mươi, trận Mã Yên, Liễu Thăng cụt đầu."
+        ],
+        "quoteAuthor": "Nguyễn Trãi · Bình Ngô Đại Cáo (1428)",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "CHIẾN DỊCH CHI LĂNG – XƯƠNG GIANG · 1427",
+        "center": [106.56, 21.65]
       }
     },
     {
@@ -41,39 +39,32 @@
       "startFrame": 240,
       "durationFrames": 270,
       "visual_module": "TacticalBattleV5",
-      "kicker": "TOÀN CẢNH CHIẾN DỊCH · THÁNG 10/1427",
-      "headline": "Bỏ Mặc Thành Đông Quan Để Chặt Đầu Đạo Viện Binh",
+      "kicker": "THÁNG 10/1427 · TOÀN CẢNH",
+      "headline": "Vây Thành Đông Quan, Chặn Đầu Viện Binh",
       "statCallout": "VÂY THÀNH DIỆT VIỆN",
       "narration": "Tháng mười năm một nghìn bốn trăm hai mươi bảy, nhà Minh chia mười lăm vạn viện binh làm hai đường sang cứu thành Đông Quan. Trước thế giặc đông gấp bội, Lê Lợi và Nguyễn Trãi chọn nước cờ vây thành diệt viện, dồn toàn lực đón lõng cánh quân mạnh nhất của Liễu Thăng.",
+      "highlight_words": ["mười", "lăm", "vạn", "Đông", "Quan", "vây", "thành", "diệt", "viện"],
       "visualProps": {
         "projection": "vietnam",
-        "fromCenter": [
-          106.2,
-          21.1
-        ],
-        "center": [
-          106.58,
-          21.68
-        ],
+        "fromCenter": [106.2, 21.1],
+        "center": [106.58, 21.68],
         "fromScale": 2800,
         "scale": 4800,
-        "highlightIsoCodes": [
-          "704"
-        ],
+        "highlightIsoCodes": ["704"],
         "units": [
           {
-            "name": "Quân Lam Sơn (Lê Sát)",
+            "name": "Thành Đông Quan",
             "faction": "ally",
-            "strength": "1 vạn phục binh",
-            "lon": 106.46,
-            "lat": 21.58
+            "strength": "Bị Lam Sơn vây chặt",
+            "lon": 105.85,
+            "lat": 21.03
           },
           {
-            "name": "Viện binh Liễu Thăng",
+            "name": "Biên giới Quảng Tây",
             "faction": "enemy",
-            "strength": "10 vạn quân",
-            "lon": 106.76,
-            "lat": 21.92
+            "strength": "10 vạn quân Minh tiến xuống",
+            "lon": 107.15,
+            "lat": 22.35
           }
         ],
         "formations": [
@@ -82,8 +73,8 @@
             "faction": "enemy",
             "unitType": "cavalry",
             "strength": "10 vạn",
-            "from": [106.76, 21.92],
-            "to": [106.58, 21.66],
+            "from": [107.0, 22.18],
+            "to": [106.72, 21.84],
             "angle": 125,
             "endAngle": 135
           },
@@ -92,58 +83,32 @@
             "faction": "ally",
             "unitType": "ambush",
             "strength": "1 vạn",
-            "from": [106.42, 21.56],
-            "to": [106.50, 21.60],
+            "from": [106.35, 21.48],
+            "to": [106.46, 21.56],
             "angle": -25,
             "endAngle": -10
           }
         ],
         "clashes": [
-          { "lon": 106.56, "lat": 21.64, "label": "CỬA ẢI CHI LĂNG", "delayFrames": 48 }
+          { "lon": 106.56, "lat": 21.64, "label": "ẢI CHI LĂNG", "delayFrames": 48 }
         ],
         "routes": [
           {
-            "from": [
-              106.76,
-              21.92
-            ],
-            "via": [
-              106.66,
-              21.76
-            ],
-            "to": [
-              106.56,
-              21.65
-            ],
-            "label": "Đạo Quảng Tây (Liễu Thăng)",
+            "from": [106.76, 21.92],
+            "via": [106.66, 21.76],
+            "to": [106.56, 21.65],
+            "label": "Đạo Quảng Tây",
             "color": "#DC2626"
           }
         ],
         "phases": [
-          {
-            "timeTag": "PHA 1",
-            "label": "Vây thành diệt viện",
-            "active": true
-          },
-          {
-            "timeTag": "PHA 2",
-            "label": "Nhử địch núi Mã Yên",
-            "active": false
-          },
-          {
-            "timeTag": "PHA 3",
-            "label": "Toàn thắng Xương Giang",
-            "active": false
-          }
+          { "timeTag": "BƯỚC 1", "label": "Chặn viện binh", "active": true },
+          { "timeTag": "BƯỚC 2", "label": "Nhử vào hẻm núi", "active": false },
+          { "timeTag": "BƯỚC 3", "label": "Diệt sạch giặc", "active": false }
         ],
         "reliefMap": {
           "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b02_relief.jpg",
-          "bounds": [
-            78.75,
-            0.0,
-            135.0,
-            40.9799
-          ],
+          "bounds": [78.75, 0.0, 135.0, 40.9799],
           "zoom": 5
         }
       }
@@ -153,14 +118,16 @@
       "startFrame": 510,
       "durationFrames": 270,
       "visual_module": "ParallaxArchive25D",
-      "kicker": "MƯU LƯỢC LAM SƠN · BÌNH ĐỊNH VƯƠNG",
-      "headline": "Đọc Vị Tâm Lý Kiêu Ngạo Của Tướng Giặc",
+      "kicker": "MƯU LƯỢC LAM SƠN",
+      "headline": "Đọc Vị Sự Kiêu Ngạo Của Tướng Giặc",
       "statCallout": "LÊ LỢI & NGUYỄN TRÃI",
       "narration": "Trong trướng chỉ huy, Lê Lợi nhìn thấu tính cách kiêu ngạo khinh địch của Liễu Thăng. Chỉ cần đánh tan đạo quân này trước, năm vạn quân Mộc Thạnh ở Vân Nam lẫn Vương Thông trong thành sẽ tự khắc rệu rã.",
+      "highlight_words": ["Lê", "Lợi", "kiêu", "ngạo", "Liễu", "Thăng", "rệu", "rã"],
+      "cow_mood": "strategist",
       "asset_path": "art/vh-s05/le_loi_nguyen_trai.png",
-      "source_credit": "Minh họa sử liệu · Bộ sưu tập Bò Học Lịch Sử",
+      "source_credit": "Minh họa sử liệu · Bò Học Lịch Sử",
       "visualProps": {
-        "caption": "Bình Định Vương Lê Lợi và quân sư Nguyễn Trãi hoạch định trận quyết chiến Chi Lăng (1427)."
+        "storyTakeaway": "Hạ gục Liễu Thăng → 2 cánh quân Minh còn lại tự tan vỡ!"
       }
     },
     {
@@ -168,91 +135,80 @@
       "startFrame": 780,
       "durationFrames": 270,
       "visual_module": "TacticalBattleV5",
-      "kicker": "ĐỊA HÌNH TỬ ĐỊA · ẢI CHI LĂNG",
-      "headline": "Phễu Núi Đá Vôi Dài Hai Mươi Cây Số Khóa Kỵ Binh",
-      "statCallout": "NÚI CAI KINH · NÚI MÃ YÊN",
+      "kicker": "TỬ ĐỊA CHI LĂNG · 20 KM",
+      "headline": "Phễu Núi Đá Vôi Khóa Chết Kỵ Binh",
+      "statCallout": "RỘNG CHỈ 1–3 KM",
       "narration": "Và cái phễu địa hình tại ải Chi Lăng chính là lưỡi hái tử thần. Thung lũng dài gần hai mươi cây số nhưng chỉ rộng từ một đến ba cây số, hai bên vách đá dựng đứng, ở giữa là đường lầy quanh chân núi Mã Yên.",
+      "highlight_words": ["hai", "mươi", "cây", "số", "vách", "đá", "đường", "lầy"],
       "visualProps": {
         "battlefield": {
           "terrainVariant": "chilang",
-          "sectorTitle": "SA BÀN ĐỊA HÌNH ẢI CHI LĂNG (20 KM)",
-          "leftCliffLabel": "NÚI CAI KINH (TÂY)",
-          "rightCliffLabel": "NÚI BẢO ĐÀI (ĐÔNG)",
+          "sectorTitle": "SA BÀN ẢI CHI LĂNG (20 KM)",
+          "leftCliffLabel": "NÚI CAI KINH",
+          "rightCliffLabel": "NÚI BẢO ĐÀI",
           "swampLabel": "ĐẦM LẦY MÃ YÊN",
           "forceTicker": {
-            "allyName": "LAM SƠN PHỤC BINH",
+            "allyName": "PHỤC BINH LAM SƠN",
             "allyStart": 10000,
             "allyEnd": 10000,
-            "enemyName": "VIỆN BINH LIỄU THĂNG",
+            "enemyName": "QUÂN MINH",
             "enemyStart": 100000,
             "enemyEnd": 100000
           },
           "blocks": [
             {
+              "label": "QUÂN LIỄU THĂNG",
+              "faction": "enemy",
+              "unitType": "infantry",
+              "strength": "10 vạn quân",
+              "width": 170,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 195, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 240, "rot": 0 }
+              ]
+            },
+            {
               "label": "TRẦN LỰU (NHỬ ĐỊCH)",
               "faction": "ally",
               "unitType": "cavalry",
-              "strength": "Tiên phong",
-              "width": 110,
+              "strength": "Giả thua rút lui",
+              "width": 120,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 310, "rot": 0 },
-                { "t": 1.0, "x": 495, "y": 485, "rot": 0 }
+                { "t": 0.0, "x": 500, "y": 405, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 515, "rot": 0 }
               ]
             },
             {
-              "label": "PHỤC BINH NÚI ĐÁ TÂY",
+              "label": "PHỤC BINH TÂY",
               "faction": "ally",
               "unitType": "ambush",
               "strength": "5.000 quân",
-              "width": 135,
+              "width": 130,
               "keyframes": [
-                { "t": 0.0, "x": 235, "y": 540, "rot": 78 },
-                { "t": 1.0, "x": 265, "y": 555, "rot": 82 }
+                { "t": 0.0, "x": 215, "y": 530, "rot": 78 },
+                { "t": 1.0, "x": 235, "y": 545, "rot": 82 }
               ]
             },
             {
-              "label": "PHỤC BINH NÚI ĐÁ ĐÔNG",
+              "label": "PHỤC BINH ĐÔNG",
               "faction": "ally",
               "unitType": "ambush",
               "strength": "5.000 quân",
-              "width": 135,
+              "width": 130,
               "keyframes": [
-                { "t": 0.0, "x": 765, "y": 540, "rot": -78 },
-                { "t": 1.0, "x": 735, "y": 555, "rot": -82 }
-              ]
-            },
-            {
-              "label": "ĐẠO QUÂN LIỄU THĂNG",
-              "faction": "enemy",
-              "unitType": "infantry",
-              "strength": "10 vạn",
-              "width": 170,
-              "keyframes": [
-                { "t": 0.0, "x": 500, "y": 170, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 240, "rot": 0 }
+                { "t": 0.0, "x": 785, "y": 530, "rot": -78 },
+                { "t": 1.0, "x": 765, "y": 545, "rot": -82 }
               ]
             }
           ],
           "arrows": [
-            { "from": [500, 345], "to": [495, 515], "label": "GIẢ THUA RÚT CHẠY", "color": "#F59E0B", "dashed": true, "delayFrames": 18 }
+            { "from": [500, 355], "to": [500, 495], "color": "#F59E0B", "dashed": true, "delayFrames": 18 }
           ]
         },
         "phases": [
-          {
-            "timeTag": "PHA 1",
-            "label": "Vây thành diệt viện",
-            "active": false
-          },
-          {
-            "timeTag": "PHA 2",
-            "label": "Nhử địch núi Mã Yên",
-            "active": true
-          },
-          {
-            "timeTag": "PHA 3",
-            "label": "Toàn thắng Xương Giang",
-            "active": false
-          }
+          { "timeTag": "BƯỚC 1", "label": "Chặn viện binh", "active": false },
+          { "timeTag": "BƯỚC 2", "label": "Nhử vào hẻm núi", "active": true },
+          { "timeTag": "BƯỚC 3", "label": "Diệt sạch giặc", "active": false }
         ]
       }
     },
@@ -261,62 +217,61 @@
       "startFrame": 1050,
       "durationFrames": 270,
       "visual_module": "TacticalBattleV5",
-      "kicker": "ĐÒN TÂM LÝ · NGÀY 8–10/10/1427",
-      "headline": "Trần Lựu Giả Thua Nhử Địch Lao Thẳng Vào Vực Sâu",
-      "statCallout": "BỎ LẠI BỘ BINH PHÍA SAU",
+      "kicker": "NGÀY 8–10/10/1427 · KHÍCH TƯỚNG",
+      "headline": "Giả Thua Nhử Địch Lao Thẳng Vào Bẫy",
+      "statCallout": "KHÓA KÍN TÚI PHỤC KÍCH",
       "narration": "Từ cửa Pha Lũy, tướng Trần Lựu liên tiếp đánh nhỏ rồi giả thua tháo chạy suốt nhiều ngày. Trúng kế khích tướng, Liễu Thăng bỏ mặc lời can ngăn của bộ hạ, tách khỏi đại quân để tự mình dẫn hơn một trăm kỵ binh đuổi miết vào khe núi.",
+      "highlight_words": ["Trần", "Lựu", "giả", "thua", "Liễu", "Thăng", "kỵ", "binh"],
       "cow_mood": "strategist",
       "visualProps": {
         "battlefield": {
           "terrainVariant": "chilang",
-          "sectorTitle": "CHIẾN THUẬT KHÓA ĐUÔI MÃ YÊN",
+          "sectorTitle": "KHÓA ĐUÔI NÚI MÃ YÊN",
           "leftCliffLabel": "LÊ SÁT (TÂY)",
-          "rightCliffLabel": "LƯU NHÂN CHÚ (ĐÔNG)",
+          "rightCliffLabel": "LƯU NHÂN CHÚ",
           "swampLabel": "BÃI LẦY SA LẦY",
-          "encirclement": { "cx": 500, "cy": 565, "rx": 185, "ry": 135, "label": "TÚI PHỤC KÍCH ĐÓNG KÍN" },
+          "encirclement": { "cx": 500, "cy": 545, "rx": 205, "ry": 145, "label": "TÚI PHỤC KÍCH KHÉP KÍN" },
           "forceTicker": {
             "allyName": "PHỤC BINH LAM SƠN",
             "allyStart": 10000,
             "allyEnd": 9600,
-            "enemyName": "TIÊN PHONG LIỄU THĂNG",
+            "enemyName": "KỴ BINH LIỄU THĂNG",
             "enemyStart": 1000,
             "enemyEnd": 0
           },
           "blocks": [
             {
-              "label": "TRẦN LỰU KHÓA ĐẦU",
-              "faction": "ally",
-              "unitType": "infantry",
-              "strength": "Chặn cửa nam",
-              "width": 165,
-              "keyframes": [
-                { "t": 0.0, "x": 495, "y": 545, "rot": 0 },
-                { "t": 0.5, "x": 495, "y": 725, "rot": 0, "curve": 18 },
-                { "t": 1.0, "x": 495, "y": 710, "rot": 0, "curve": 22 }
-              ]
-            },
-            {
-              "label": "KỴ BINH LIỄU THĂNG",
+              "label": "LIỄU THĂNG",
               "faction": "enemy",
               "unitType": "cavalry",
               "strength": "100+ kỵ binh",
-              "width": 145,
+              "width": 136,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 240, "rot": 0 },
-                { "t": 0.45, "x": 500, "y": 530, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 575, "rot": 12 }
+                { "t": 0.0, "x": 500, "y": 235, "rot": 0 },
+                { "t": 0.55, "x": 500, "y": 495, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 530, "rot": 10 }
               ]
             },
             {
-              "label": "PHỤC BINH LÊ SÁT",
+              "label": "TRẦN LỰU CHẶN ĐẦU",
+              "faction": "ally",
+              "unitType": "infantry",
+              "strength": "Khóa cửa nam",
+              "width": 166,
+              "keyframes": [
+                { "t": 0.0, "x": 500, "y": 735, "rot": 0 },
+                { "t": 1.0, "x": 500, "y": 765, "rot": 0, "curve": 20 }
+              ]
+            },
+            {
+              "label": "LÊ SÁT",
               "faction": "ally",
               "unitType": "ambush",
               "strength": "Đánh sườn tây",
-              "width": 140,
+              "width": 124,
               "keyframes": [
-                { "t": 0.0, "x": 245, "y": 535, "rot": 78 },
-                { "t": 0.6, "x": 365, "y": 565, "rot": 88 },
-                { "t": 1.0, "x": 395, "y": 570, "rot": 90 }
+                { "t": 0.0, "x": 225, "y": 535, "rot": 78 },
+                { "t": 1.0, "x": 315, "y": 545, "rot": 90 }
               ]
             },
             {
@@ -324,39 +279,26 @@
               "faction": "ally",
               "unitType": "ambush",
               "strength": "Khóa hậu đông",
-              "width": 140,
+              "width": 124,
               "keyframes": [
-                { "t": 0.0, "x": 755, "y": 535, "rot": -78 },
-                { "t": 0.6, "x": 635, "y": 565, "rot": -88 },
-                { "t": 1.0, "x": 605, "y": 570, "rot": -90 }
+                { "t": 0.0, "x": 775, "y": 535, "rot": -78 },
+                { "t": 1.0, "x": 685, "y": 545, "rot": -90 }
               ]
             }
           ],
           "arrows": [
-            { "from": [500, 260], "to": [500, 520], "label": "TRUY KÍCH MÙ QUÁNG", "color": "#EF4444", "delayFrames": 8 },
-            { "from": [265, 530], "to": [410, 560], "color": "#F59E0B", "delayFrames": 36 },
-            { "from": [735, 530], "to": [590, 560], "color": "#F59E0B", "delayFrames": 36 }
+            { "from": [500, 275], "to": [500, 455], "color": "#EF4444", "delayFrames": 8 },
+            { "from": [245, 535], "to": [390, 545], "color": "#F59E0B", "delayFrames": 34 },
+            { "from": [755, 535], "to": [610, 545], "color": "#F59E0B", "delayFrames": 34 }
           ],
           "clashes": [
-            { "x": 500, "y": 575, "label": "LIỄU THĂNG TỬ TRẬN", "delayFrames": 58 }
+            { "x": 500, "y": 535, "label": "CHÉM LIỄU THĂNG", "delayFrames": 58 }
           ]
         },
         "phases": [
-          {
-            "timeTag": "PHA 1",
-            "label": "Vây thành diệt viện",
-            "active": false
-          },
-          {
-            "timeTag": "PHA 2",
-            "label": "Nhử địch núi Mã Yên",
-            "active": true
-          },
-          {
-            "timeTag": "PHA 3",
-            "label": "Toàn thắng Xương Giang",
-            "active": false
-          }
+          { "timeTag": "BƯỚC 1", "label": "Chặn viện binh", "active": false },
+          { "timeTag": "BƯỚC 2", "label": "Nhử vào hẻm núi", "active": true },
+          { "timeTag": "BƯỚC 3", "label": "Diệt sạch giặc", "active": false }
         ]
       }
     },
@@ -365,24 +307,16 @@
       "startFrame": 1320,
       "durationFrames": 270,
       "visual_module": "ParallaxArchive25D",
-      "kicker": "NGÀY 10 THÁNG 10 NĂM 1427 · NÚI MÃ YÊN",
-      "headline": "Pháo Lệnh Nổ Vang — Liễu Thăng Tử Trận Tại Chỗ",
+      "kicker": "NGÀY 10/10/1427 · NÚI MÃ YÊN",
+      "headline": "Pháo Lệnh Nổ Vang — Liễu Thăng Tử Trận",
       "statCallout": "CHẶT ĐẦU TỔNG CHỈ HUY",
       "narration": "Ngay khi ngựa chiến sa lầy dưới chân núi Mã Yên, pháo lệnh xé tan sương sớm. Phục binh của Lê Sát và Lưu Nhân Chú từ hai vách đá đổ ập xuống như thác lũ, mưa tên lao giáo trút kín thung lũng, chém chết Liễu Thăng ngay tại trận.",
+      "highlight_words": ["pháo", "lệnh", "Lê", "Sát", "mưa", "tên", "Liễu", "Thăng"],
+      "cow_mood": "amazed",
       "asset_path": "art/vh-s05/chi_lang_ambush.png",
       "source_credit": "Minh họa sử liệu · Trận phục kích Ải Chi Lăng (1427)",
       "visualProps": {
-        "caption": "Nghĩa quân Lam Sơn mai phục trên vách đá Chi Lăng, dồn kỵ binh nhà Minh vào đầm lầy.",
-        "annotations": [
-          {
-            "type": "circle",
-            "x": 52,
-            "y": 78,
-            "r": 110,
-            "label": "SA LẦY MÃ YÊN",
-            "color": "#EF4444"
-          }
-        ]
+        "storyTakeaway": "Kỵ binh sa lầy Mã Yên → Phục binh 2 vách đá chém chết Liễu Thăng!"
       }
     },
     {
@@ -390,50 +324,26 @@
       "startFrame": 1590,
       "durationFrames": 260,
       "visual_module": "TacticalBattleV5",
-      "kicker": "25 NGÀY TRUY KÍCH · CẦN TRẠM – XƯƠNG GIANG",
-      "headline": "Vỡ Trận Dây Chuyền Chấm Dứt Hai Mươi Năm Đô Hộ",
+      "kicker": "25 NGÀY TRUY KÍCH · XƯƠNG GIANG",
+      "headline": "Vỡ Trận Dây Chuyền — Chấm Dứt Đô Hộ",
       "statCallout": "TOÀN THẮNG XƯƠNG GIANG",
       "narration": "Mất tổng chỉ huy, cả đạo quân mười vạn sụp đổ dây chuyền qua Cần Trạm, Phố Cát rồi bị xóa sổ ở Xương Giang chỉ sau hai mươi lăm ngày. Năm vạn quân Mộc Thạnh hoảng loạn rút chạy, buộc Vương Thông ở Đông Quan phải xin giảng hòa.",
+      "highlight_words": ["mười", "vạn", "Xương", "Giang", "hai", "mươi", "lăm", "giảng", "hòa"],
       "visualProps": {
         "projection": "vietnam",
-        "fromCenter": [
-          106.56,
-          21.65
-        ],
-        "center": [
-          106.1,
-          21.25
-        ],
+        "fromCenter": [106.56, 21.65],
+        "center": [106.1, 21.25],
         "fromScale": 4200,
         "scale": 3200,
-        "highlightIsoCodes": [
-          "704"
-        ],
+        "highlightIsoCodes": ["704"],
         "pins": [
-          {
-            "label": "Ải Chi Lăng",
-            "lon": 106.56,
-            "lat": 21.65,
-            "tag": "CHÉM LIỄU THĂNG",
-            "isDanger": true
-          },
-          {
-            "label": "Thành Xương Giang",
-            "lon": 106.2,
-            "lat": 21.27,
-            "tag": "DIỆT SẠCH VIỆN BINH",
-            "isDanger": true
-          },
-          {
-            "label": "Đông Quan (Thăng Long)",
-            "lon": 105.85,
-            "lat": 21.03,
-            "tag": "XIN GIẢNG HÒA"
-          }
+          { "label": "Ải Chi Lăng", "lon": 106.56, "lat": 21.65, "tag": "CHÉM LIỄU THĂNG", "isDanger": true },
+          { "label": "Xương Giang", "lon": 106.2, "lat": 21.27, "tag": "DIỆT SẠCH VIỆN BINH", "isDanger": true },
+          { "label": "Đông Quan", "lon": 105.85, "lat": 21.03, "tag": "XIN GIẢNG HÒA" }
         ],
         "formations": [
           {
-            "name": "ĐẠI QUÂN LAM SƠN",
+            "name": "QUÂN LAM SƠN",
             "faction": "ally",
             "unitType": "infantry",
             "strength": "Truy kích",
@@ -448,64 +358,29 @@
         ],
         "routes": [
           {
-            "from": [
-              106.56,
-              21.65
-            ],
-            "via": [
-              106.38,
-              21.45
-            ],
-            "to": [
-              106.2,
-              21.27
-            ],
-            "label": "Truy kích Xương Giang",
+            "from": [106.56, 21.65],
+            "via": [106.38, 21.45],
+            "to": [106.2, 21.27],
+            "label": "Truy kích 25 ngày",
             "color": "#D8A642"
           },
           {
-            "from": [
-              106.2,
-              21.27
-            ],
-            "via": [
-              106.02,
-              21.15
-            ],
-            "to": [
-              105.85,
-              21.03
-            ],
+            "from": [106.2, 21.27],
+            "via": [106.02, 21.15],
+            "to": [105.85, 21.03],
             "label": "Áp sát Đông Quan",
             "color": "#D8A642",
             "dashed": true
           }
         ],
         "phases": [
-          {
-            "timeTag": "PHA 1",
-            "label": "Vây thành diệt viện",
-            "active": false
-          },
-          {
-            "timeTag": "PHA 2",
-            "label": "Nhử địch núi Mã Yên",
-            "active": false
-          },
-          {
-            "timeTag": "PHA 3",
-            "label": "Toàn thắng Xương Giang",
-            "active": true
-          }
+          { "timeTag": "BƯỚC 1", "label": "Chặn viện binh", "active": false },
+          { "timeTag": "BƯỚC 2", "label": "Nhử vào hẻm núi", "active": false },
+          { "timeTag": "BƯỚC 3", "label": "Diệt sạch giặc", "active": true }
         ],
         "reliefMap": {
           "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b07_relief.jpg",
-          "bounds": [
-            78.75,
-            0.0,
-            123.75,
-            40.9799
-          ],
+          "bounds": [78.75, 0.0, 123.75, 40.9799],
           "zoom": 5
         }
       }
@@ -515,15 +390,16 @@
       "startFrame": 1850,
       "durationFrames": 260,
       "visual_module": "ParallaxArchive25D",
-      "kicker": "HỘI THỀ ĐÔNG QUAN · MÙA ĐÔNG 1427",
-      "headline": "Chiến Thắng Của Trí Tuệ Và Địa Thế Nước Việt",
+      "kicker": "HỘI THỀ ĐÔNG QUAN · 1427",
+      "headline": "Chiến Thắng Của Trí Tuệ & Địa Thế Việt",
       "statCallout": "BÒ HỌC LỊCH SỬ",
       "narration": "Suy cho cùng, chiến thắng Chi Lăng không phải phép màu mà là sự kết hợp lạnh lùng giữa địa hình và tâm lý chiến. Theo bạn, giữa Chi Lăng năm một nghìn bốn trăm hai mươi bảy với Bạch Đằng năm chín trăm ba mươi tám, trận nào đỉnh cao hơn? Bình luận góc nhìn của bạn nhé.",
-      "cow_mood": "solemn",
+      "highlight_words": ["Chi", "Lăng", "Bạch", "Đằng", "địa", "hình", "tâm", "lý"],
+      "cow_mood": "explaining",
       "asset_path": "art/vh-s05/dong_quan_oath.png",
       "source_credit": "Minh họa sử liệu · Hội thề Đông Quan (12/1427)",
       "visualProps": {
-        "caption": "Hội thề Đông Quan (1427) chính thức khép lại hai mươi năm đô hộ và mở ra triều đại Lê Sơ."
+        "storyTakeaway": "Chi Lăng 1427 vs Bạch Đằng 938 — Theo bạn trận nào đỉnh hơn?"
       }
     }
   ]

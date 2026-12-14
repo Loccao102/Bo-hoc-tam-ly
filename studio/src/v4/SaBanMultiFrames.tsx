@@ -177,30 +177,30 @@ export const BroadcastBreakingNews: React.FC<{
               display: "flex",
               alignItems: "center",
               gap: 8,
-              padding: "5px 12px",
+              padding: "6px 16px",
               backgroundColor: SPORT.crimson,
               color: "#FFFFFF",
               fontFamily: V5_FONTS.mono,
-              fontSize: 12.5,
-              fontWeight: 800,
-              letterSpacing: 1.6,
+              fontSize: isLong ? 16 : 20,
+              fontWeight: 900,
+              letterSpacing: 1.4,
             }}
           >
-            <span style={{ width: 8, height: 8, borderRadius: "50%", backgroundColor: "#FFFFFF", opacity: pulse }} />
+            <span style={{ width: 9, height: 9, borderRadius: "50%", backgroundColor: "#FFFFFF", opacity: pulse }} />
             {badge}
           </div>
-          <span style={{ fontFamily: V5_FONTS.mono, fontSize: 12, fontWeight: 700, color: "#FCA5A5", letterSpacing: 1.2 }}>
+          <span style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 15 : 18, fontWeight: 800, color: "#FCA5A5", letterSpacing: 1.0 }}>
             {desk}
           </span>
         </div>
 
-        <div style={{ borderLeft: `5px solid ${SPORT.crimsonBright}`, paddingLeft: 16 }}>
+        <div style={{ borderLeft: `6px solid ${SPORT.crimsonBright}`, paddingLeft: 18 }}>
           <div
             style={{
               fontFamily: V5_FONTS.serifEditorial,
-              fontSize: isLong ? 34 : 36,
-              fontWeight: 700,
-              lineHeight: 1.15,
+              fontSize: isLong ? 38 : 44,
+              fontWeight: 800,
+              lineHeight: 1.12,
               color: SPORT.white,
               textShadow: "0 4px 20px rgba(0,0,0,0.95)",
             }}
@@ -208,20 +208,20 @@ export const BroadcastBreakingNews: React.FC<{
             {newsHeadline}
           </div>
           {sublead && (
-            <div style={{ marginTop: 8, fontSize: 18, fontWeight: 500, color: "#E2E8F0", lineHeight: 1.4 }}>
+            <div style={{ marginTop: 8, fontSize: isLong ? 20 : 24, fontWeight: 600, color: "#E2E8F0", lineHeight: 1.35 }}>
               {sublead}
             </div>
           )}
         </div>
 
         {metaFacts.length > 0 && (
-          <div style={{ display: "flex", gap: 20, borderTop: "1px solid rgba(255,255,255,0.2)", paddingTop: 10 }}>
+          <div style={{ display: "flex", gap: 20, borderTop: "1px solid rgba(255,255,255,0.22)", paddingTop: 12 }}>
             {metaFacts.slice(0, 3).map((f, i) => (
               <div key={i} style={{ flex: 1 }}>
-                <div style={{ fontFamily: V5_FONTS.mono, fontSize: 10.5, fontWeight: 700, color: "#FCA5A5", letterSpacing: 1.3 }}>
+                <div style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 14 : 16, fontWeight: 800, color: "#FCA5A5", letterSpacing: 0.8 }}>
                   {f.label}
                 </div>
-                <div style={{ fontSize: 16, fontWeight: 800, color: SPORT.white, marginTop: 2 }}>{f.value}</div>
+                <div style={{ fontSize: isLong ? 20 : 23, fontWeight: 900, color: SPORT.white, marginTop: 3 }}>{f.value}</div>
               </div>
             ))}
           </div>
@@ -235,16 +235,16 @@ export const BroadcastBreakingNews: React.FC<{
           left: 0,
           right: 0,
           bottom: 0,
-          height: 36,
+          height: isLong ? 38 : 44,
           backgroundColor: SPORT.crimson,
           color: "#FFFFFF",
           display: "flex",
           alignItems: "center",
           overflow: "hidden",
           fontFamily: V5_FONTS.mono,
-          fontSize: 12.5,
-          fontWeight: 800,
-          letterSpacing: 1.3,
+          fontSize: isLong ? 15 : 18,
+          fontWeight: 900,
+          letterSpacing: 1.1,
           zIndex: 8,
         }}
       >
@@ -376,13 +376,13 @@ export const BroadcastDramaQuote: React.FC<{
             display: "flex",
             justifyContent: "space-between",
             fontFamily: V5_FONTS.mono,
-            fontSize: 11.5,
-            fontWeight: 700,
+            fontSize: isLong ? 14 : 17,
+            fontWeight: 800,
             color: "#991B1B",
-            letterSpacing: 1.5,
-            borderBottom: "1.5px solid rgba(27,23,18,0.22)",
+            letterSpacing: 1.2,
+            borderBottom: "2px solid rgba(27,23,18,0.25)",
             paddingBottom: 8,
-            marginBottom: 12,
+            marginBottom: 14,
           }}
         >
           <span>{speaker}</span>
@@ -392,10 +392,10 @@ export const BroadcastDramaQuote: React.FC<{
         <div
           style={{
             fontFamily: V5_FONTS.serifEditorial,
-            fontSize: isLong ? 26 : 29,
-            fontWeight: 600,
+            fontSize: isLong ? 30 : 35,
+            fontWeight: 700,
             fontStyle: "italic",
-            lineHeight: 1.38,
+            lineHeight: 1.32,
             color: "#1B1712",
           }}
         >
@@ -403,7 +403,7 @@ export const BroadcastDramaQuote: React.FC<{
           <span
             style={{
               backgroundImage: `linear-gradient(90deg, rgba(245, 158, 11, 0.85) ${Math.round(highlightSweep * 100)}%, rgba(245, 158, 11, 0.14) ${Math.round(highlightSweep * 100)}%)`,
-              fontWeight: 800,
+              fontWeight: 900,
               padding: "1px 6px",
               boxDecorationBreak: "clone",
             }}
@@ -414,7 +414,7 @@ export const BroadcastDramaQuote: React.FC<{
         </div>
 
         {consequence && (
-          <div style={{ marginTop: 12, fontSize: 16, fontWeight: 700, color: "#44403C", lineHeight: 1.4 }}>
+          <div style={{ marginTop: 14, fontSize: isLong ? 19 : 22, fontWeight: 800, color: "#44403C", lineHeight: 1.36 }}>
             {consequence}
           </div>
         )}
@@ -575,17 +575,17 @@ export const BroadcastPlayerStatCard: React.FC<{
       />
 
       {/* Top Left Player Identity Over Backdrop */}
-      <div style={{ position: "absolute", top: 24, left: 34, zIndex: 6, maxWidth: "62%" }}>
-        <div style={{ fontFamily: V5_FONTS.mono, fontSize: 11.5, fontWeight: 700, letterSpacing: 1.6, color: SPORT.cyan }}>
+      <div style={{ position: "absolute", top: 24, left: 34, zIndex: 6, maxWidth: "66%" }}>
+        <div style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 15 : 18, fontWeight: 800, letterSpacing: 1.2, color: SPORT.cyan }}>
           {clubSeason}
         </div>
         <div
           style={{
             fontFamily: V5_FONTS.serifEditorial,
-            fontSize: isLong ? 42 : 44,
+            fontSize: isLong ? 46 : 52,
             fontWeight: 800,
             color: SPORT.white,
-            lineHeight: 1.08,
+            lineHeight: 1.06,
             textShadow: "0 4px 18px rgba(0,0,0,0.95)",
             marginTop: 4,
           }}
@@ -594,16 +594,16 @@ export const BroadcastPlayerStatCard: React.FC<{
         </div>
         <div
           style={{
-            marginTop: 8,
+            marginTop: 10,
             display: "inline-flex",
             alignItems: "baseline",
             gap: 10,
-            borderLeft: `3.5px solid ${SPORT.neon}`,
+            borderLeft: `4px solid ${SPORT.neon}`,
             paddingLeft: 12,
           }}
         >
-          <span style={{ fontFamily: V5_FONTS.mono, fontSize: 28, fontWeight: 800, color: SPORT.neon }}>{rating}</span>
-          <span style={{ fontFamily: V5_FONTS.mono, fontSize: 11, fontWeight: 700, color: SPORT.muted }}>OPTA INDEX</span>
+          <span style={{ fontFamily: V5_FONTS.mono, fontSize: 36, fontWeight: 900, color: SPORT.neon }}>{rating}</span>
+          <span style={{ fontFamily: V5_FONTS.mono, fontSize: 16, fontWeight: 800, color: SPORT.muted }}>OPTA INDEX</span>
         </div>
       </div>
 
@@ -639,11 +639,11 @@ export const BroadcastPlayerStatCard: React.FC<{
               return (
                 <g key={i}>
                   <line x1={cx} y1={cy} x2={ex} y2={ey} stroke="rgba(226, 232, 240, 0.2)" strokeWidth={1} />
-                  <circle cx={dx} cy={dy} r={5} fill={SPORT.neon} stroke="#030A0E" strokeWidth={2} />
-                  <text x={lx} y={ly - 4} textAnchor="middle" fill={SPORT.white} fontSize={13} fontWeight={700} fontFamily={V5_FONTS.sans}>
+                  <circle cx={dx} cy={dy} r={6} fill={SPORT.neon} stroke="#030A0E" strokeWidth={2.2} />
+                  <text x={lx} y={ly - 4} textAnchor="middle" fill={SPORT.white} fontSize={16} fontWeight={800} fontFamily={V5_FONTS.sans}>
                     {a.label}
                   </text>
-                  <text x={lx} y={ly + 13} textAnchor="middle" fill={SPORT.cyan} fontSize={12.5} fontWeight={800} fontFamily={V5_FONTS.mono}>
+                  <text x={lx} y={ly + 16} textAnchor="middle" fill={SPORT.cyan} fontSize={16} fontWeight={900} fontFamily={V5_FONTS.mono}>
                     {Math.round(a.value * grow)}
                   </text>
                 </g>
@@ -663,11 +663,11 @@ export const BroadcastPlayerStatCard: React.FC<{
           }}
         >
           {kpis.slice(0, 3).map((k, idx) => (
-            <div key={idx} style={{ borderLeft: `3px solid ${k.accent ? SPORT.neon : SPORT.cyan}`, paddingLeft: 10 }}>
-              <div style={{ fontFamily: V5_FONTS.mono, fontSize: 10.5, fontWeight: 700, color: SPORT.muted, letterSpacing: 1.1 }}>
+            <div key={idx} style={{ borderLeft: `4px solid ${k.accent ? SPORT.neon : SPORT.cyan}`, paddingLeft: 12 }}>
+              <div style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 13 : 15, fontWeight: 800, color: SPORT.muted, letterSpacing: 0.8 }}>
                 {k.label}
               </div>
-              <div style={{ fontFamily: V5_FONTS.mono, fontSize: 22, fontWeight: 800, color: k.accent ? SPORT.neon : SPORT.white }}>
+              <div style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 26 : 30, fontWeight: 900, color: k.accent ? SPORT.neon : SPORT.white }}>
                 {k.value}
               </div>
             </div>
@@ -771,10 +771,10 @@ export const BroadcastSocialBuzz: React.FC<{
         }}
       >
         <div>
-          <div style={{ fontFamily: V5_FONTS.mono, fontSize: 12, fontWeight: 700, letterSpacing: 1.8, color: SPORT.neon }}>
+          <div style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 15 : 18, fontWeight: 800, letterSpacing: 1.4, color: SPORT.neon }}>
             ◆ TRANH LUẬN CỘNG ĐỒNG · POLL TRỰC TIẾP
           </div>
-          <div style={{ marginTop: 6, fontFamily: V5_FONTS.serifEditorial, fontSize: isLong ? 28 : 32, fontWeight: 700, color: SPORT.white, lineHeight: 1.2 }}>
+          <div style={{ marginTop: 8, fontFamily: V5_FONTS.serifEditorial, fontSize: isLong ? 34 : 40, fontWeight: 800, color: SPORT.white, lineHeight: 1.18 }}>
             {question}
           </div>
         </div>
@@ -787,37 +787,37 @@ export const BroadcastSocialBuzz: React.FC<{
               <div
                 key={idx}
                 style={{
-                  backgroundColor: "rgba(10, 15, 24, 0.82)",
+                  backgroundColor: "rgba(10, 15, 24, 0.86)",
                   backdropFilter: "blur(8px)",
-                  borderLeft: `5px solid ${accent}`,
-                  padding: "18px 22px",
+                  borderLeft: `6px solid ${accent}`,
+                  padding: "20px 24px",
                   opacity: cardAnim,
                   transform: `translateX(${interpolate(cardAnim, [0, 1], [idx === 0 ? -20 : 20, 0])}px)`,
                 }}
               >
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
-                  <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
-                    <span style={{ fontSize: 17, fontWeight: 800, color: SPORT.white }}>{p.author}</span>
-                    <span style={{ fontFamily: V5_FONTS.mono, fontSize: 12, color: SPORT.muted }}>{p.handle}</span>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
+                  <div style={{ display: "flex", alignItems: "baseline", gap: 10 }}>
+                    <span style={{ fontSize: isLong ? 20 : 23, fontWeight: 900, color: SPORT.white }}>{p.author}</span>
+                    <span style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 14 : 16, color: SPORT.muted }}>{p.handle}</span>
                   </div>
-                  <span style={{ fontFamily: V5_FONTS.mono, fontSize: 11, fontWeight: 800, color: accent }}>{p.stance}</span>
+                  <span style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 13 : 16, fontWeight: 900, color: accent }}>{p.stance}</span>
                 </div>
-                <div style={{ fontSize: 19.5, fontWeight: 500, color: "#E2E8F0", lineHeight: 1.44 }}>“{p.text}”</div>
+                <div style={{ fontSize: isLong ? 22 : 25, fontWeight: 600, color: "#F1F5F9", lineHeight: 1.38 }}>“{p.text}”</div>
               </div>
             );
           })}
         </div>
 
         <div style={{ opacity: enter }}>
-          <div style={{ display: "flex", justifyContent: "space-between", fontFamily: V5_FONTS.mono, fontSize: 14, fontWeight: 800, marginBottom: 8 }}>
+          <div style={{ display: "flex", justifyContent: "space-between", fontFamily: V5_FONTS.mono, fontSize: isLong ? 18 : 21, fontWeight: 900, marginBottom: 10 }}>
             <span style={{ color: SPORT.neon }}>{proLabel} · {Math.round(proPct * barAnim)}%</span>
             <span style={{ color: "#FCA5A5" }}>{Math.round(conPct * barAnim)}% · {conLabel}</span>
           </div>
-          <div style={{ height: 14, backgroundColor: "rgba(255,255,255,0.14)", display: "flex", overflow: "hidden" }}>
+          <div style={{ height: 18, backgroundColor: "rgba(255,255,255,0.16)", display: "flex", overflow: "hidden", borderRadius: 4 }}>
             <div style={{ width: `${proPct * barAnim}%`, backgroundColor: SPORT.neon, height: "100%" }} />
             <div style={{ width: `${conPct * barAnim}%`, backgroundColor: SPORT.crimsonBright, height: "100%" }} />
           </div>
-          <div style={{ marginTop: 8, fontFamily: V5_FONTS.mono, fontSize: 11, fontWeight: 600, color: SPORT.muted, textAlign: "right" }}>
+          <div style={{ marginTop: 10, fontFamily: V5_FONTS.mono, fontSize: isLong ? 14 : 16, fontWeight: 700, color: SPORT.muted, textAlign: "right" }}>
             {votesLabel}
           </div>
         </div>

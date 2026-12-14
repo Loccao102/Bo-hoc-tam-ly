@@ -201,9 +201,9 @@ const ChronosBeatScene: React.FC<{ beat: ShowrunnerBeat; isLong: boolean }> = ({
       <div
         style={{
           position: "absolute",
-          left: isLong ? 68 : 48,
-          right: isLong ? 68 : 48,
-          bottom: isLong ? 44 : 108,
+          left: isLong ? 68 : 34,
+          right: isLong ? 68 : 34,
+          bottom: isLong ? 44 : 168,
           zIndex: 20,
         }}
       >

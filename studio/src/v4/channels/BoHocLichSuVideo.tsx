@@ -851,8 +851,8 @@ const HistoricalSplitTablets: React.FC<{
           padding: compact ? "22px 18px" : "26px 24px",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "space-between",
-          gap: 14,
+          justifyContent: "center",
+          gap: 16,
           transform: `translateY(${interpolate(anim, [0, 1], [24, 0])}px)`,
           opacity: anim,
         }}
@@ -896,7 +896,7 @@ const HistoricalSplitTablets: React.FC<{
   return (
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", gap: 14 }}>
       <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: 1.8, color: HIST.gold }}>{title}</div>
-      <div style={{ flex: 1, display: "flex", gap: compact ? 14 : 22, position: "relative" }}>
+      <div style={{ flex: 1, display: "flex", flexDirection: compact ? "column" : "row", gap: compact ? 16 : 22, position: "relative" }}>
         {renderTablet(left, lAnim)}
         <div
           style={{

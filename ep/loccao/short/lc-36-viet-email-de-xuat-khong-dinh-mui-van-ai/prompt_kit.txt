@@ -1,0 +1,19 @@
+LOC CAO — PROMPT KIT (LC-36)
+TIÊU ĐỀ: Prompt viết email & đề xuất công việc sắc gọn, tự nhiên như người thật viết
+CÔNG CỤ: Bộ luật Chống Văn AI + Cấu trúc BLUF (Kết luận lên dòng đầu)
+TỪ KHÓA COMMENT: EMAIL
+
+=== PROMPT COPY-PASTE ===
+Hãy biên tập các ý thô dưới đây thành 1 email/đề xuất công việc gửi [Sếp / Khách hàng / Đối tác]:
+- Bối cảnh & ý chính của tôi: [Dán 3–4 gạch đầu dòng ý thật của bạn]
+- Hành động tôi muốn người nhận chốt: [Ghi rõ cần duyệt gì & hạn chót]
+BẮT BUỘC TUÂN THỦ 5 LUẬT CHỐNG VĂN AI:
+1. Cấu trúc BLUF: Đưa kết luận hoặc đề xuất chính lên ngay 2 dòng đầu tiên.
+2. Độ dài tối đa 130 chữ, câu ngắn dưới 20 chữ, chia tối đa 3 gạch đầu dòng rõ số liệu.
+3. Cấm tuyệt đối các câu mở bài rập khuôn ("Hy vọng email này đến với anh/chị...", "Trong bối cảnh hiện nay...", "Tối ưu hóa toàn diện...").
+4. Xưng hô tự nhiên [Anh/Chị - Em], không dùng từ hoa mỹ hay dấu chấm than thừa.
+5. Kết thúc bằng 1 câu chốt hành động cụ thể kèm mốc thời gian.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Luôn nhập 3 gạch đầu dòng ý thật của bạn trước — đừng bao giờ gõ 1 câu lệnh trống rồi để AI tự bịa lý do.
+- Trước khi bấm Gửi, đọc to email trong 15 giây: câu nào bạn không bao giờ nói ngoài đời thật thì xóa ngay.

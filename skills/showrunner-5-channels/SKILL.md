@@ -13,11 +13,11 @@ This skill governs end-to-end content production for the **5 expansion channels*
 
 | Channel ID | Brand & Handle | Lang | Mode | TTS Engine | Palette | Mascot | Signature Visual Modules |
 |---|---|---|---|---|---|---|---|
-| `global-biz` | **Ledger & Lore** (`@LedgerAndLore`) | EN (US/UK) | `DUAL` (16:9 + 9:16) | `Kokoro-82M` | `#0D1117` dark grid · `#F59E0B` gold · `#EF4444` loss red | None | `LineChart`, `BarChart`, `CostBreakdown`, `NewspaperZoom`, `KenBurnsPhoto`, `SplitCompare` |
-| `global-geo` | **Atlas & Ash** (`@AtlasAndAsh`) | EN (US/UK) | `DUAL` (16:9 + 9:16) | `Kokoro-82M` | `#1C1917` dark slate · `#E7E5E4` parchment/topo · `#DC2626` border red | None | `TacticalMap`, `KenBurnsPhoto`, `NewspaperZoom`, `BarChart`, `SplitCompare` |
-| `vn-sport` | **Sa Bàn 90'** (`@SaBan90`) | VI | `SHORT` (9:16) | `VieNeu-TTS 1.05x` | `#064E3B` deep pitch green · `#84CC16` neon lime | None | `TacticalPitch`, `BarChart`, `LineChart`, `SplitCompare`, `KenBurnsPhoto` |
-| `vn-history` | **Bò Học Lịch Sử** (`@BoHocLichSu`) | VI | `DUAL` (16:9 + 9:16) | `VieNeu-TTS` | `#18181B` dark dó-paper · `#FEF3C7` cream · `#991B1B` vermilion · `#D97706` bronze gold | `BullHost` | `VietnamMap`, `TacticalMap`, `KenBurnsPhoto`, `NewspaperZoom`, `SplitCompare` |
-| `vn-teardown` | **Bò Bóc Giá** (`@BoBocGia`) | VI | `SHORT` (9:16) | `VieNeu-TTS` | `#F8FAFC` clean studio · `#0F172A` tech slate · `#06B6D4` cyan | `BullHost` | `ExplodedLayer`, `CostBreakdown`, `BarChart`, `SplitCompare`, `KenBurnsPhoto` |
+| `global-biz` | **Ledger & Lore** (`@LedgerAndLore`) | EN (US/UK) | `DUAL` (16:9 + 9:16) | `Kokoro-82M` | `#0D1117` dark grid · `#F59E0B` gold · `#EF4444` loss red | None | `LineChart`, `BarChart`, `CostBreakdown`, `NewspaperZoom`, `ParallaxArchive25D`, `KenBurnsPhoto` |
+| `global-geo` | **Atlas & Ash** (`@AtlasAndAsh`) | EN (US/UK) | `DUAL` (16:9 + 9:16) | `Kokoro-82M` | `#1C1917` dark slate · `#E7E5E4` parchment/topo · `#DC2626` border red | None | `GeoMapV5`, `TacticalMap`, `ParallaxArchive25D`, `KenBurnsPhoto`, `NewspaperZoom`, `BarChart` |
+| `vn-sport` | **Sa Bàn 90'** (`@SaBan90`) | VI | `SHORT` (9:16) | `VieNeu-TTS 1.15x (+3.5% pitch)` | `#064E3B` deep pitch green · `#84CC16` neon lime | None | `TacticalPitch`, `BreakingNews`, `DramaQuote`, `PlayerStatCard`, `SocialBuzz`, `BarChart`, `LineChart`, `ParallaxArchive25D` |
+| `vn-history` | **Bò Học Lịch Sử** (`@BoHocLichSu`) | VI | `DUAL` (16:9 + 9:16) | `VieNeu-TTS` | `#18181B` dark dó-paper · `#FEF3C7` cream · `#991B1B` vermilion · `#D97706` bronze gold | `BullHost` | `TacticalBattleV5`, `GeoMapV5`, `ParallaxArchive25D`, `NewspaperZoom`, `BarChart` |
+| `vn-teardown` | **Bò Bóc Giá** (`@BoBocGia`) | VI | `SHORT` (9:16) | `VieNeu-TTS 1.13x (+3% pitch)` | `#0B0D11` dark studio · `#F59E0B` amber · `#10B981` emerald | `BullHost` | `ExplodedLayer`, `CostBreakdown`, `LineChart`, `ParallaxArchive25D`, `BarChart` |
 
 ### Channel Editorial DNA
 
@@ -139,7 +139,7 @@ Never repeat the same `visual_module` on 2 consecutive beats unless performing a
 7. `ExplodedLayer` — Animated SVG exploded product layers with callout lines, material labels, and component specs (`vn-teardown`).
 8. `CostBreakdown` — Animated SVG donut/stacked COGS vs retail markup breakdown in VND/USD (`vn-teardown`, `global-biz`).
 9. `NewspaperZoom` — SEC filing, historical chronicle, or newspaper clipping card with animated highlight zoom (`global-biz`, `global-geo`, `vn-history`).
-10. `SplitCompare` — Side-by-side myth vs reality, before vs after, or team A vs team B comparison.
+10. **BANNED — `SplitCompare` / 2-Column Empty `HEAD-TO-HEAD` Boxes:** Permanently forbidden across ALL channels (enforced by `pipeline/qa_gate_v5.py`). Never generate sparse two-column VS boxes with empty vertical dead space. Express contrasts via `ParallaxArchive25D` (real photo + bold stat/annotations), `BarChart`, `LineChart`, `CostBreakdown`, `NewspaperZoom`, `TacticalPitch`, `PlayerStatCard`, or `SocialBuzz`.
 
 #### Allowed `cow_mood` Values (8 Moods — Mascot Channels Only)
 Set `cow_mood` ONLY on mascot channels (`vn-history`, `vn-teardown`). Omit or set `null` on non-mascot channels (`global-biz`, `global-geo`, `vn-sport`).

@@ -992,11 +992,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "dea3a091721e",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau.md"
     },
     {
       "id": "BHTL-L09",
@@ -1015,11 +1015,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "b5fdb040b599",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": "Đã sản xuất",
       "publish_status": "Đã đăng",
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut.md"
     },
     {
       "id": "BHTL-L10",
@@ -1344,11 +1344,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "b3efb4eb0392",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s13-thien-kien-nhom-noi-minimal-group.md"
     },
     {
       "id": "BHTL-S14",
@@ -1367,11 +1367,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "3247e479e106",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s14-hieu-ung-pygmalion-ky-vong-nhao-nan-nang-luc.md"
     },
     {
       "id": "BHTL-S15",
@@ -1486,11 +1486,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "3c0a02cc585d",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s24-hieu-ung-hao-quang-halo-effect.md"
     },
     {
       "id": "BHTL-S25",
@@ -1583,11 +1583,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "5c4f1f052198",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s28-loi-quy-ket-co-ban-fundamental-attribution-error.md"
     },
     {
       "id": "BHTL-S29",
@@ -1654,11 +1654,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "fcd2272315bb",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s31-hieu-ung-google-tri-nho-so.md"
     },
     {
       "id": "BHTL-S32",
@@ -1774,11 +1774,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "d13a8903ee26",
       "language": "vi",
-      "status": "idea",
+      "status": "scripted",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/bhtl/bhtl-s36-hieu-ung-ikea-tu-lap-rap-lai-yeu-hon.md"
     },
     {
       "id": "BHTL-S37",
@@ -3678,11 +3678,11 @@
       "cta_asset": "Lưu khung mẫu để dựng ngay tối nay",
       "narrative_fingerprint": "2d64750c1892",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": "Có khả năng trùng với “7 ngày dựng hồ sơ bằng chứng”; cần đối chiếu kịch bản trước khi sản xuất.",
       "production_note": "Đã có nội dung tương tự",
       "publish_status": "Đã đăng nội dung liên quan",
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-34-dong-goi-1-trang-portfolio-trong-1-buoi-toi.md"
     },
     {
       "id": "LC-35",
@@ -3701,11 +3701,11 @@
       "cta_asset": "Comment 1 việc bạn đang muốn tự động hóa",
       "narrative_fingerprint": "d1baf02163bb",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-35-90-phan-tram-hoc-ai-xem-clip-khong-dung-duoc.md"
     },
     {
       "id": "LC-36",
@@ -3724,11 +3724,11 @@
       "cta_asset": "Comment \"EMAIL\" lấy bộ luật chống văn AI",
       "narrative_fingerprint": "59298a070b96",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-36-viet-email-de-xuat-khong-dinh-mui-van-ai.md"
     },
     {
       "id": "LC-37",
@@ -3747,11 +3747,11 @@
       "cta_asset": "Lưu lại tự kiểm tra năng lực thực tế",
       "narrative_fingerprint": "68b6b06ab5b5",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-37-bay-on-dinh-gia-3-nam-lap-lai-1-nam-kinh-nghiem.md"
     },
     {
       "id": "LC-38",
@@ -3770,11 +3770,11 @@
       "cta_asset": "Comment \"QA\" nhận bảng kiểm mẫu",
       "narrative_fingerprint": "81053b73c9f5",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-38-tu-tao-bo-qa-checklist-truoc-khi-ban-giao-viec.md"
     },
     {
       "id": "LC-39",
@@ -3793,11 +3793,11 @@
       "cta_asset": "Lưu lại nếu muốn xây nguồn thu thứ hai",
       "narrative_fingerprint": "5caf9d47421d",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-39-kinh-te-1-nguoi-solopreneur-2027-ngang-team-10-nguoi.md"
     },
     {
       "id": "LC-40",
@@ -3816,11 +3816,11 @@
       "cta_asset": "Comment \"API\" lấy mẹo tối ưu chi phí",
       "narrative_fingerprint": "5f68881c6d88",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-40-sai-lam-dot-tien-api-kiem-soat-chi-phi-ai-duoi-10-do.md"
     },
     {
       "id": "LC-41",
@@ -3839,11 +3839,11 @@
       "cta_asset": "Lưu lại áp dụng cho môn/kỹ năng đang học",
       "narrative_fingerprint": "f6dcffd17fa8",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/loccao/lc-41-hoc-ky-nang-moi-nhanh-gap-3-bang-day-nguoc-ai.md"
     },
     {
       "id": "LC-42",
@@ -4897,11 +4897,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "e758323425cf",
       "language": "en",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/mindbull/mb-l03-how-algorithms-hijack-your-social-brain.md"
     },
     {
       "id": "MB-L04",
@@ -4920,11 +4920,11 @@
       "cta_asset": null,
       "narrative_fingerprint": "8043b67bc5a3",
       "language": "en",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,
-      "script_git_path": null
+      "script_git_path": "content/episodes/mindbull/mb-l04-why-you-overthink-at-2am-nighttime-anxiety.md"
     },
     {
       "id": "MB-L05",
@@ -8308,7 +8308,7 @@
       "cta_asset": null,
       "narrative_fingerprint": "9788c458225d",
       "language": "vi",
-      "status": "idea",
+      "status": "qa_review",
       "overlap_note": null,
       "production_note": null,
       "publish_status": null,

@@ -2,7 +2,7 @@
   "channel": "loccao",
   "timezone": "+07:00",
   "created_at": "2026-12-10T15:50:00+07:00",
-  "note": "Lich dang 21 tap Shorts kenh Loc Cao (@loccao102), moi ngay 2 tap (11:30 & 18:30) tu 11/12 den 21/12/2026.",
+  "note": "Lich dang 31 tap Shorts kenh Loc Cao (@loccao102), moi ngay 2 tap (11:30 & 18:30) tu 11/12 den 26/12/2026.",
   "items": [
     {
       "slot": "2026-12-11T11:30:00+07:00",
@@ -204,9 +204,11 @@
           "uploaded_at": "2026-12-10T08:52:53.038898+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "quota_wait": true,
-          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-14T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:44:04.353577+00:00"
         }
       }
     },
@@ -226,6 +228,13 @@
           "video_id": "LM2weSlJy48",
           "scheduled_at": "2026-12-15T11:30:00+07:00",
           "uploaded_at": "2026-12-10T08:53:17.759831+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-15T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:44:14.106160+00:00"
         }
       }
     },
@@ -245,6 +254,13 @@
           "video_id": "sjBwUeHI5kw",
           "scheduled_at": "2026-12-15T18:30:00+07:00",
           "uploaded_at": "2026-12-10T08:53:47.365769+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-15T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:44:24.155758+00:00"
         }
       }
     },
@@ -264,6 +280,13 @@
           "video_id": "zcnUw3_A7kQ",
           "scheduled_at": "2026-12-16T11:30:00+07:00",
           "uploaded_at": "2026-12-10T08:54:13.047000+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-16T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:44:34.561275+00:00"
         }
       }
     },
@@ -283,6 +306,13 @@
           "video_id": "EPC4KHXvXrQ",
           "scheduled_at": "2026-12-16T18:30:00+07:00",
           "uploaded_at": "2026-12-10T08:54:37.138826+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-16T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:44:44.516065+00:00"
         }
       }
     },
@@ -302,6 +332,13 @@
           "video_id": "eGcZFoJ35U8",
           "scheduled_at": "2026-12-17T11:30:00+07:00",
           "uploaded_at": "2026-12-10T08:55:10.696457+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-17T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:44:56.071525+00:00"
         }
       }
     },
@@ -321,6 +358,13 @@
           "video_id": "ugNCA06LQXE",
           "scheduled_at": "2026-12-17T18:30:00+07:00",
           "uploaded_at": "2026-12-10T08:55:36.800154+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-17T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:45:06.495475+00:00"
         }
       }
     },
@@ -340,6 +384,13 @@
           "video_id": "LSMRAR9v55g",
           "scheduled_at": "2026-12-18T11:30:00+07:00",
           "uploaded_at": "2026-12-10T08:56:09.702757+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-18T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:45:17.279231+00:00"
         }
       }
     },
@@ -359,6 +410,11 @@
           "video_id": "SaC0P7TlBeU",
           "scheduled_at": "2026-12-18T18:30:00+07:00",
           "uploaded_at": "2026-12-10T08:56:50.712708+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "quota_wait": true,
+          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
         }
       }
     },
@@ -454,6 +510,196 @@
           "video_id": "PH9EiK_F9og",
           "scheduled_at": "2026-12-21T11:30:00+07:00",
           "uploaded_at": "2026-12-10T08:59:01.402484+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-21T18:30:00+07:00",
+      "episode": "LC-23",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Freelance 2027: Tại sao việc giá rẻ biến mất nhưng kèo gói giải pháp tăng mạnh?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/v850sSWofVY",
+          "video_id": "v850sSWofVY",
+          "scheduled_at": "2026-12-21T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:32:19.573495+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-22T11:30:00+07:00",
+      "episode": "LC-24",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Đừng tin câu 'AI tự làm hết, chỉ cần nằm hưởng': Thực tế phũ vận hành hệ thống",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/s_KOhuf6J84",
+          "video_id": "s_KOhuf6J84",
+          "scheduled_at": "2026-12-22T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:32:41.607285+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-22T18:30:00+07:00",
+      "episode": "LC-25",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Biến bảng Excel/Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/pMufD4vIyMc",
+          "video_id": "pMufD4vIyMc",
+          "scheduled_at": "2026-12-22T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:33:04.199746+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-23T11:30:00+07:00",
+      "episode": "LC-26",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Đàm phán lương 2027: Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/o7BEfdyvoMM",
+          "video_id": "o7BEfdyvoMM",
+          "scheduled_at": "2026-12-23T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:33:26.304508+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-23T18:30:00+07:00",
+      "episode": "LC-27",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách luyện tiếng Anh phỏng vấn với AI 15 phút mỗi ngày miễn phí theo đúng JD",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/Jrjc1BeOf2U",
+          "video_id": "Jrjc1BeOf2U",
+          "scheduled_at": "2026-12-23T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:33:48.993770+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-24T11:30:00+07:00",
+      "episode": "LC-28",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Vì sao 90% dự án cá nhân làm xong rồi vứt xó — và cách biến nó thành tài sản",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/yebDnyEO0V4",
+          "video_id": "yebDnyEO0V4",
+          "scheduled_at": "2026-12-24T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:34:16.438748+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-24T18:30:00+07:00",
+      "episode": "LC-29",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cơn sốt AI Agent 2027: Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/dWmz1D8Ox-M",
+          "video_id": "dWmz1D8Ox-M",
+          "scheduled_at": "2026-12-24T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:34:38.618853+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-25T11:30:00+07:00",
+      "episode": "LC-30",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/L6xfj5VAAd8",
+          "video_id": "L6xfj5VAAd8",
+          "scheduled_at": "2026-12-25T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:35:01.695995+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-25T18:30:00+07:00",
+      "episode": "LC-31",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "4 kỹ năng con người mà AI càng mạnh lại càng đắt giá (WEF Future of Jobs)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/OVOlP7_bEik",
+          "video_id": "OVOlP7_bEik",
+          "scheduled_at": "2026-12-25T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:35:25.174216+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-26T11:30:00+07:00",
+      "episode": "LC-33",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống? Ma trận 3 tiêu chí",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/5WMcRCKC0_w",
+          "video_id": "5WMcRCKC0_w",
+          "scheduled_at": "2026-12-26T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:35:47.786463+00:00"
         }
       }
     }

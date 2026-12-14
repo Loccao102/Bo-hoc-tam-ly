@@ -393,7 +393,7 @@ def main() -> None:
     args = ap.parse_args()
 
     ep = parse_dsl(args.script.resolve())
-    out_dir = args.out_dir or (resolve_episode_dir(ep)["slug"])
+    out_dir = args.out_dir or resolve_episode_dir(ep["slug"], channel=ep.get("channel"), fmt=ep.get("format"))
     out_dir.mkdir(parents=True, exist_ok=True)
     if args.script.resolve() != (out_dir / "script.md").resolve():
         shutil.copy2(args.script, out_dir / "script.md")

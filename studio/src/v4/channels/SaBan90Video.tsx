@@ -227,18 +227,18 @@ const BroadcastScoreboardHUD: React.FC<{
       <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
         <span
           style={{
-            width: 8,
-            height: 8,
+            width: 10,
+            height: 10,
             borderRadius: "50%",
             backgroundColor: BROADCAST.neonBright,
             opacity: livePulse,
           }}
         />
-        <span style={{ fontSize: 13.5, fontWeight: 700, letterSpacing: 2.2, color: BROADCAST.white, textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>
+        <span style={{ fontSize: isLong ? 16 : 20, fontWeight: 900, letterSpacing: 1.6, color: BROADCAST.white, textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>
           SA BÀN 90&apos; · {bundle.episodeId}
         </span>
       </div>
-      <div style={{ fontSize: 13, fontWeight: 700, color: BROADCAST.neonBright, letterSpacing: 1.2, textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>
+      <div style={{ fontSize: isLong ? 16 : 19, fontWeight: 900, color: BROADCAST.neonBright, letterSpacing: 1.0, textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>
         {String(activeBeatIndex + 1).padStart(2, "0")}/{String(beatCount).padStart(2, "0")} · {formatClock(elapsedSec)}
       </div>
     </div>
@@ -1564,56 +1564,60 @@ const BroadcastSplitMatchup: React.FC<{
         style={{
           flex: 1,
           borderRadius: 18,
-          padding: isLong ? "24px 24px" : "22px 18px",
+          padding: isLong ? "24px 24px" : "24px 24px",
           background: winner
-            ? "linear-gradient(160deg, rgba(132, 204, 22, 0.16) 0%, rgba(2, 34, 26, 0.94) 65%)"
-            : "linear-gradient(160deg, rgba(239, 68, 68, 0.12) 0%, rgba(15, 23, 42, 0.86) 65%)",
-          border: `2px solid ${winner ? BROADCAST.neonBright : "rgba(239, 68, 68, 0.4)"}`,
-          boxShadow: winner ? "0 0 32px rgba(132, 204, 22, 0.2)" : "none",
+            ? "linear-gradient(135deg, rgba(132, 204, 22, 0.20) 0%, rgba(2, 34, 26, 0.96) 65%)"
+            : "linear-gradient(135deg, rgba(239, 68, 68, 0.16) 0%, rgba(15, 23, 42, 0.92) 65%)",
+          border: `2px solid ${winner ? BROADCAST.neonBright : "rgba(239, 68, 68, 0.45)"}`,
+          borderLeft: `6px solid ${accent}`,
+          boxShadow: winner ? "0 0 32px rgba(132, 204, 22, 0.18)" : "none",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "space-between",
-          gap: 14,
-          transform: `translateY(${interpolate(anim, [0, 1], [28, 0])}px)`,
+          justifyContent: "center",
+          gap: 16,
+          transform: `translateY(${interpolate(anim, [0, 1], [22, 0])}px)`,
           opacity: anim,
         }}
       >
-        <div>
-          <div
-            style={{
-              display: "inline-block",
-              padding: "4px 12px",
-              borderRadius: 4,
-              backgroundColor: winner ? BROADCAST.neon : "rgba(239, 68, 68, 0.2)",
-              color: winner ? BROADCAST.turfDark : "#FCA5A5",
-              fontSize: 12,
-              fontWeight: 900,
-              fontStyle: "italic",
-              letterSpacing: 1.4,
-            }}
-          >
-            {side.badge || (isRight ? "OPTION B" : "OPTION A")}
-          </div>
-          <div
-            style={{
-              fontSize: isLong ? 24 : 23,
-              fontWeight: 900,
-              fontStyle: "italic",
-              color: BROADCAST.white,
-              marginTop: 10,
-              lineHeight: 1.15,
-            }}
-          >
-            {side.title}
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16 }}>
+          <div>
+            <div
+              style={{
+                display: "inline-block",
+                padding: "4px 12px",
+                borderRadius: 4,
+                backgroundColor: winner ? BROADCAST.neon : "rgba(239, 68, 68, 0.22)",
+                color: winner ? BROADCAST.turfDark : "#FCA5A5",
+                fontSize: 13,
+                fontWeight: 900,
+                fontStyle: "italic",
+                letterSpacing: 1.4,
+              }}
+            >
+              {side.badge || (isRight ? "ƯU THẾ" : "RỦI RO")}
+            </div>
+            <div
+              style={{
+                fontSize: isLong ? 26 : 30,
+                fontWeight: 900,
+                fontStyle: "italic",
+                color: BROADCAST.white,
+                marginTop: 8,
+                lineHeight: 1.12,
+              }}
+            >
+              {side.title}
+            </div>
           </div>
           {side.value && (
             <div
               style={{
-                fontSize: isLong ? 34 : 30,
+                fontSize: isLong ? 34 : 38,
                 fontWeight: 900,
                 color: accent,
-                marginTop: 8,
-                lineHeight: 1.1,
+                lineHeight: 1.05,
+                textAlign: "right",
+                flexShrink: 0,
               }}
             >
               {side.value}
@@ -1621,18 +1625,21 @@ const BroadcastSplitMatchup: React.FC<{
           )}
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 11 }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
           {(side.bullets || []).map((b: string, i: number) => (
             <div
               key={i}
               style={{
                 display: "flex",
-                alignItems: "flex-start",
-                gap: 9,
-                fontSize: isLong ? 17 : 17,
+                alignItems: "center",
+                gap: 10,
+                padding: "10px 14px",
+                borderRadius: 10,
+                backgroundColor: "rgba(255,255,255,0.05)",
+                fontSize: isLong ? 17 : 21,
                 fontWeight: 700,
                 color: BROADCAST.white,
-                lineHeight: 1.35,
+                lineHeight: 1.32,
               }}
             >
               <span style={{ color: accent, fontWeight: 900, flexShrink: 0 }}>{winner ? "▶" : "✕"}</span>
@@ -1652,10 +1659,11 @@ const BroadcastSplitMatchup: React.FC<{
         borderRadius: 22,
         backgroundColor: BROADCAST.hudBg,
         border: `2px solid ${BROADCAST.hudBorder}`,
-        padding: isLong ? "24px 26px" : "22px 18px",
+        padding: isLong ? "24px 26px" : "24px 20px",
         display: "flex",
         flexDirection: "column",
-        gap: 16,
+        justifyContent: "center",
+        gap: 18,
         fontFamily: FONT_FAMILY,
         position: "relative",
       }}
@@ -1663,7 +1671,7 @@ const BroadcastSplitMatchup: React.FC<{
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <div
           style={{
-            fontSize: 13,
+            fontSize: 15,
             fontWeight: 900,
             fontStyle: "italic",
             letterSpacing: 2,
@@ -1672,40 +1680,14 @@ const BroadcastSplitMatchup: React.FC<{
         >
           {vp.title || beat.headline}
         </div>
-        <div style={{ fontSize: 11, fontWeight: 800, color: BROADCAST.muted, letterSpacing: 1.4 }}>
-          HEAD-TO-HEAD
+        <div style={{ fontSize: 12, fontWeight: 800, color: BROADCAST.muted, letterSpacing: 1.4 }}>
+          TACTICAL CONTRAST
         </div>
       </div>
 
-      <div style={{ flex: 1, display: "flex", gap: isLong ? 22 : 14, position: "relative" }}>
+      {/* Stacked vertically on 9:16 Shorts so ZERO empty tall columns can ever appear */}
+      <div style={{ flex: 1, display: "flex", flexDirection: isLong ? "row" : "column", gap: isLong ? 22 : 18, position: "relative" }}>
         {renderPanel(left, leftIn, false)}
-
-        {/* Skewed Broadcast VS Badge */}
-        <div
-          style={{
-            position: "absolute",
-            left: "50%",
-            top: "50%",
-            transform: "translate(-50%, -50%) skewX(-10deg)",
-            width: 56,
-            height: 46,
-            borderRadius: 8,
-            backgroundColor: BROADCAST.neonBright,
-            color: BROADCAST.turfDark,
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontSize: 20,
-            fontWeight: 900,
-            fontStyle: "italic",
-            boxShadow: "0 10px 28px rgba(0,0,0,0.6)",
-            border: `2px solid ${BROADCAST.turfDark}`,
-            zIndex: 6,
-          }}
-        >
-          <span style={{ transform: "skewX(10deg)" }}>VS</span>
-        </div>
-
         {renderPanel(right, rightIn, true)}
       </div>
     </div>
@@ -2180,72 +2162,69 @@ const SaBanBeatStage: React.FC<{
       ? { bg: "#38BDF8", fg: "#041216" }
       : { bg: BROADCAST.neonBright, fg: "#022C22" };
 
-  /* 9:16 Vertical Short Layout (1080x1920) — Clean Full-Stage Broadcast */
+  /* 9:16 Vertical Short Layout (1080x1920) — Bold Mobile-First Broadcast */
   return (
     <AbsoluteFill
       style={{
         backgroundColor: BROADCAST.turfDeep,
-        padding: "84px 28px 96px 28px",
+        padding: "88px 28px 168px 28px",
         display: "flex",
         flexDirection: "column",
-        gap: 14,
+        gap: 16,
         fontFamily: FONT_FAMILY,
       }}
     >
-      {/* Editorial Sports Headline Block */}
+      {/* Bold Mobile-Readable Sports Headline Block */}
       <div
         style={{
           transform: `translateY(${interpolate(enter, [0, 1], [-12, 0])}px)`,
           opacity: enter,
           display: "flex",
           flexDirection: "column",
-          gap: 6,
-          padding: "0 8px",
+          gap: 10,
+          padding: "0 6px",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
           <span
             style={{
               fontFamily: V5_FONTS.mono,
-              fontSize: 12.5,
-              fontWeight: 800,
-              letterSpacing: 1.5,
+              fontSize: 21,
+              fontWeight: 900,
+              letterSpacing: 1.2,
               backgroundColor: formatChip.bg,
               color: formatChip.fg,
-              padding: "4px 10px",
-              borderRadius: 4,
+              padding: "6px 16px",
+              borderRadius: 6,
               textTransform: "uppercase",
             }}
           >
-            {beat.kicker || "SA BÀN 90'"}
+            {(beat.kicker || "SA BÀN 90'").split("·")[0].trim()}
           </span>
           {beat.statCallout && (
-            <>
-              <span style={{ color: "rgba(255,255,255,0.35)" }}>·</span>
-              <span
-                style={{
-                  color: BROADCAST.white,
-                  fontFamily: V5_FONTS.mono,
-                  fontSize: 12.5,
-                  fontWeight: 700,
-                  letterSpacing: 0.8,
-                }}
-              >
-                {beat.statCallout}
-              </span>
-            </>
+            <span
+              style={{
+                color: BROADCAST.neonBright,
+                fontFamily: V5_FONTS.mono,
+                fontSize: 22,
+                fontWeight: 900,
+                letterSpacing: 0.6,
+              }}
+            >
+              {beat.statCallout}
+            </span>
           )}
         </div>
 
         <div
           style={{
             fontFamily: V5_FONTS.serifEditorial,
-            fontSize: 44,
-            fontWeight: 700,
-            lineHeight: 1.12,
+            fontSize: 56,
+            fontWeight: 800,
+            lineHeight: 1.08,
             color: BROADCAST.white,
-            letterSpacing: -0.4,
-            textShadow: "0 4px 18px rgba(0,0,0,0.55)",
+            letterSpacing: -0.5,
+            textShadow: "0 4px 18px rgba(0,0,0,0.65)",
           }}
         >
           {beat.headline}
@@ -2256,7 +2235,7 @@ const SaBanBeatStage: React.FC<{
       <div
         style={{
           flex: 1,
-          minHeight: 820,
+          minHeight: 760,
           transform: `scale(${interpolate(enter, [0, 1], [0.98, 1])})`,
           opacity: enter,
         }}
@@ -2264,7 +2243,7 @@ const SaBanBeatStage: React.FC<{
         {renderSportVisual(beat, false)}
       </div>
 
-      {/* Calm Gradual-Reveal Subtitles */}
+      {/* Big High-Contrast Mobile Subtitles */}
       <KineticSportsCaptions beat={beat} bundle={bundle} isLong={false} />
     </AbsoluteFill>
   );

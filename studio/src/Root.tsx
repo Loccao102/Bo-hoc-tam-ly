@@ -26,6 +26,10 @@ import rawBundle from "./episodes/activeBundle.json";
 import { ActiveEpisodeBundle } from "./types";
 import { GeoHistoryCoverV5 } from "./v5/GeoHistoryCoverV5";
 import { ShowrunnerCoverV4 } from "./v4/ShowrunnerCoverV4";
+import { ConceptBoardsV9 } from "./v5/ConceptBoardsV9";
+import { MixedMediaConceptsV10 } from "./v5/MixedMediaConceptsV10";
+import { MixedMediaStage } from "./experimental/MixedMediaStage";
+import { FacebookCarouselCard } from "./experimental/FacebookCarouselCard";
 
 const bundle = rawBundle as unknown as ActiveEpisodeBundle;
 const longformBundle = rawBundle as unknown as LongformBundle;
@@ -273,6 +277,45 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
         defaultProps={{ bundle: DEFAULT_SHORT_BUNDLE }}
+      />
+      <Composition
+        id="ConceptBoardsV9"
+        component={ConceptBoardsV9}
+        durationInFrames={6}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MixedMediaConceptsV10"
+        component={MixedMediaConceptsV10}
+        durationInFrames={3}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ExperimentalMixedMedia"
+        component={MixedMediaStage}
+        durationInFrames={240}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          channelPreset: "vn-history" as const,
+          shotMode: "pure-photo" as const,
+        }}
+      />
+      <Composition
+        id="FacebookCard4x5"
+        component={FacebookCarouselCard}
+        durationInFrames={1}
+        fps={30}
+        width={1080}
+        height={1350}
+        defaultProps={{
+          preset: "post01-cover" as const,
+        }}
       />
     </>
   );

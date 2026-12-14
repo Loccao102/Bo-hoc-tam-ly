@@ -1,0 +1,18 @@
+LOC CAO — PROMPT KIT (LC-40)
+TIÊU ĐỀ: Prompt kiểm toán & ước tính chi phí API AI để giữ hóa đơn dưới 10 đô mỗi tháng
+CÔNG CỤ: Checklist cấu hình Spend Cap + Model Routing + Prompt Caching (OpenAI / Anthropic / Gemini)
+TỪ KHÓA COMMENT: API
+
+=== PROMPT COPY-PASTE ===
+Tôi đang xây 1 quy trình/ứng dụng dùng AI API với thông số sau:
+- Tác vụ chính: [Mô tả ngắn, vd: tóm tắt văn bản / lọc email / tạo báo cáo]
+- Tần suất chạy: [Số lượt/ngày]
+- Độ dài đầu vào & đầu ra trung bình: [Số chữ hoặc trang tài liệu]
+Hãy đóng vai Kỹ sư Tối ưu Chi phí AI (FinOps) phân tích giúp tôi:
+1. Tách tác vụ thành 2 nhóm: việc nhẹ nào nên chạy model giá rẻ / Free tier, và việc khó nào mới cần gọi model mạnh.
+2. Ước tính chi phí API thực tế mỗi tháng và chỉ ra 3 lỗi kỹ thuật dễ gây đốt tiền oan nhất (như gửi lại lịch sử dài, retry vô hạn, không đặt max_tokens).
+3. Viết checklist 4 bước cấu hình bảo vệ ví tiền (Hard Spend Cap, tách Key Dev/Prod, cắt Context, bật Prompt Caching) để tổng chi phí luôn nằm gọn dưới 10 đô/tháng.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Luôn TẮT tự động nạp tiền (Auto-recharge) và đặt Hard Spend Cap ngay ngày đầu tiên tạo API key.
+- 80% tác vụ lọc, phân loại, trích xuất dữ liệu chỉ cần model nhỏ giá rẻ hơn 10 đến 20 lần — đừng dùng model đầu bảng cho mọi lệnh gọi.

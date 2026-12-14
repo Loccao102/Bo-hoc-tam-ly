@@ -153,8 +153,9 @@ def generate_voice(slug: str, ep_dir: Path, channel: str) -> Path:
             ]
             subprocess.run(cmd, cwd=str(ROOT), check=True)
         elif channel in {"vn-sport", "vn-teardown"}:
-            # Energetic natural creator voice ('Hải Đăng') with native <en> English terms + brisk Shorts pace
-            spd = "1.13" if channel == "vn-sport" else "1.11"
+            # Energetic natural creator voice ('Hải Đăng' / Loc Cao style) — brisker tempo & subtle +3.5% brighter pitch
+            spd = "1.15" if channel == "vn-sport" else "1.13"
+            pitch = "1.035" if channel == "vn-sport" else "1.03"
             cmd = [
                 sys.executable,
                 str(PIPELINE_DIR / "tts_vieneu.py"),
@@ -165,6 +166,8 @@ def generate_voice(slug: str, ep_dir: Path, channel: str) -> Path:
                 "Hải Đăng",
                 "--speed",
                 spd,
+                "--pitch",
+                pitch,
             ]
             subprocess.run(cmd, cwd=str(ROOT), check=True)
         else:

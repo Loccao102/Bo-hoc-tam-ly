@@ -6,10 +6,15 @@ import {
   CheckCircle2,
   Clock,
   ExternalLink,
+  FlaskConical,
   FolderOpen,
   History,
+  Image as ImageIcon,
+  Images,
   Loader2,
+  MessageSquare,
   PackageCheck,
+  Pencil,
   Play,
   RefreshCw,
   Search,
@@ -49,6 +54,61 @@ interface PublishHistoryEntry {
   results?: Record<string, { ok?: boolean; url?: string; error?: string }>;
 }
 
+interface FbPostImageStatus {
+  path: string;
+  exists: boolean;
+}
+
+interface FbPostPublishResult {
+  fb_post_id?: string;
+  url?: string;
+  publish_state?: string;
+  published_at?: string;
+  scheduled_at?: string | null;
+  media_fbids?: string[];
+  first_comment?: {
+    ok?: boolean;
+    status?: string;
+    note?: string;
+    comment_id?: string;
+    error?: string;
+  } | null;
+}
+
+interface FbPostItem {
+  id: string;
+  type: "photo" | "carousel" | string;
+  title: string;
+  topic?: string;
+  suggested_slot?: string;
+  images: string[];
+  imageStatuses?: FbPostImageStatus[];
+  allImagesExist?: boolean;
+  message: string;
+  first_comment?: string | null;
+  linked_episode?: string | null;
+  status?: string;
+  publish_result?: FbPostPublishResult | null;
+}
+
+interface FbPostActionFeedback {
+  ok: boolean;
+  dry_run?: boolean;
+  ready_to_publish?: boolean;
+  post_mode?: string;
+  publish_state?: string;
+  publish_at?: string | null;
+  url?: string;
+  fb_post_id?: string;
+  warnings?: string[];
+  error?: string;
+  first_comment?: {
+    status?: string;
+    note?: string;
+    error?: string;
+  } | null;
+}
+
 interface PublishingHubProps {
   channel: ChannelId;
   channelName: string;
@@ -59,7 +119,22 @@ interface PublishingHubProps {
   onNotify: (msg: string) => void;
 }
 
-type HubTab = "schedule" | "ready" | "history";
+type HubTab = "schedule" | "ready" | "fb_posts" | "history";
+
+function toDatetimeLocalValue(iso?: string | null): string {
+  if (!iso) return "";
+  const m = iso.match(/^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2})/);
+  return m ? m[1] : "";
+}
+
+function toVietnamIso(localVal: string): string | undefined {
+  const trimmed = localVal.trim();
+  if (!trimmed) return undefined;
+  if (/[+-]\d{2}:\d{2}$/.test(trimmed) || trimmed.endsWith("Z")) {
+    return trimmed;
+  }
+  return trimmed.length === 16 ? `${trimmed}:00+07:00` : `${trimmed}+07:00`;
+}
 
 function formatSlot(iso: string): { date: string; time: string } {
   const m = iso.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/);
@@ -92,7 +167,26 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
     tiktokName: "",
   });
   const [scheduleItems, setScheduleItems] = useState<ScheduleItem[]>([]);
+  const [fbPosts, setFbPosts] = useState<FbPostItem[]>([]);
+  const [fbSlots, setFbSlots] = useState<Record<string, string>>({});
+  const [fbDraftMessages, setFbDraftMessages] = useState<Record<string, string>>({});
+  const [editingFbId, setEditingFbId] = useState<string | null>(null);
+  const [fbBusyKey, setFbBusyKey] = useState<string | null>(null);
+  const [fbFeedback, setFbFeedback] = useState<Record<string, FbPostActionFeedback>>({});
   const [history, setHistory] = useState<PublishHistoryEntry[]>([]);
+
+  const applyFbPosts = useCallback((posts: FbPostItem[]) => {
+    setFbPosts(posts);
+    setFbSlots((prev) => {
+      const next = { ...prev };
+      for (const p of posts) {
+        if (next[p.id] === undefined) {
+          next[p.id] = toDatetimeLocalValue(p.publish_result?.scheduled_at || p.suggested_slot);
+        }
+      }
+      return next;
+    });
+  }, []);
 
   const loadPublishData = useCallback(async () => {
     try {
@@ -112,6 +206,8 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
       }
       const chSched = data.schedules?.[channel] || (data.schedule?.channel === channel ? data.schedule : null);
       setScheduleItems(chSched?.items || []);
+      const chFbBatch = data.fbPosts?.[channel];
+      applyFbPosts(Array.isArray(chFbBatch?.posts) ? chFbBatch.posts : []);
       setHistory(
         (data.history || []).filter(
           (h: PublishHistoryEntry) => !h.channel || h.channel === channel
@@ -120,7 +216,7 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
     } finally {
       setLoading(false);
     }
-  }, [channel]);
+  }, [channel, applyFbPosts]);
 
   useEffect(() => {
     setLoading(true);
@@ -174,6 +270,56 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
       setTimeout(() => void loadPublishData(), 4000);
     } finally {
       setRunningBatch(false);
+    }
+  };
+
+  const handlePublishFbPost = async (post: FbPostItem, dryRun: boolean) => {
+    const busyKey = `${post.id}:${dryRun ? "dry" : "live"}`;
+    setFbBusyKey(busyKey);
+    try {
+      const slotVal = fbSlots[post.id] ?? toDatetimeLocalValue(post.suggested_slot);
+      const publishAt = toVietnamIso(slotVal);
+      const editedMessage = fbDraftMessages[post.id];
+
+      const res = await fetch("/api/local/publish", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "publish_fb_post",
+          channel,
+          postId: post.id,
+          message: editedMessage !== undefined ? editedMessage : undefined,
+          publishAt,
+          dryRun,
+        }),
+      });
+      const data = await res.json();
+      setFbFeedback((prev) => ({ ...prev, [post.id]: data }));
+      if (data.fbPosts?.[channel]?.posts) {
+        applyFbPosts(data.fbPosts[channel].posts);
+      }
+
+      if (data.ok) {
+        if (dryRun) {
+          onNotify(
+            `Dry-Run ${post.id} hoàn tất (${data.ready_to_publish ? "Sẵn sàng đăng" : "Cần kiểm tra cảnh báo"}).`
+          );
+        } else {
+          onNotify(
+            `${post.id}: ${data.publish_state === "SCHEDULED" ? "Đã hẹn lịch đăng" : "Đã đăng ngay"} lên Facebook Page!`
+          );
+          setEditingFbId(null);
+          void loadPublishData();
+        }
+      } else {
+        onNotify(`Lỗi ${post.id}: ${data.error || "Không thể xử lý yêu cầu"}`);
+      }
+    } catch (err: unknown) {
+      const msg = err instanceof Error ? err.message : String(err);
+      setFbFeedback((prev) => ({ ...prev, [post.id]: { ok: false, dry_run: dryRun, error: msg } }));
+      onNotify(`Lỗi ${post.id}: ${msg}`);
+    } finally {
+      setFbBusyKey(null);
     }
   };
 
@@ -281,6 +427,29 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
             <span className="rounded-md bg-zinc-200/70 px-1.5 py-0.5 text-xs tabular-nums text-zinc-800">
               {renderedEpisodes.length}
             </span>
+          </button>
+
+          <button
+            onClick={() => setTab("fb_posts")}
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ${
+              tab === "fb_posts"
+                ? "bg-zinc-900 text-white"
+                : "bg-white text-zinc-700 ring-1 ring-[#E2DFD7] hover:bg-zinc-50"
+            }`}
+          >
+            <Images className="h-4 w-4" />
+            Bài viết FB (Ảnh / Album)
+            {fbPosts.length > 0 && (
+              <span
+                className={`rounded-md px-1.5 py-0.5 text-xs tabular-nums ${
+                  tab === "fb_posts"
+                    ? "bg-white/15 text-white"
+                    : "bg-zinc-200/70 text-zinc-800"
+                }`}
+              >
+                {fbPosts.length}
+              </span>
+            )}
           </button>
 
           <button
@@ -576,7 +745,339 @@ export const PublishingHub: React.FC<PublishingHubProps> = ({
         </section>
       )}
 
-      {/* TAB 3: PUBLISH HISTORY */}
+      {/* TAB 3: FACEBOOK PHOTO / CAROUSEL EDITORIAL POSTS */}
+      {tab === "fb_posts" && (
+        <section className="space-y-4">
+          {!conn.facebookConnected && (
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-amber-200 bg-amber-50/80 px-4 py-3 text-xs text-amber-900">
+              <div className="flex items-center gap-2">
+                <AlertTriangle className="h-4 w-4 shrink-0 text-amber-600" />
+                <span>
+                  Kênh <strong>{channelName}</strong> chưa cấu hình Facebook Page ID & Token. Bạn vẫn có thể chạy{" "}
+                  <strong>Dry-Run</strong> để kiểm tra ảnh và payload trước khi đăng thật.
+                </span>
+              </div>
+              <button
+                onClick={onOpenConfig}
+                className="rounded-lg border border-amber-300 bg-white px-3 py-1.5 font-semibold text-amber-900 hover:bg-amber-100"
+              >
+                Cấu hình Page
+              </button>
+            </div>
+          )}
+
+          {loading ? (
+            <div className="flex items-center justify-center gap-2 rounded-2xl border border-[#E6E3DC] bg-white p-12 text-zinc-500">
+              <Loader2 className="h-5 w-5 animate-spin" />
+              Đang tải danh sách bài viết Facebook...
+            </div>
+          ) : fbPosts.length === 0 ? (
+            <div className="rounded-2xl border border-[#E6E3DC] bg-white p-12 text-center">
+              <div className="text-base font-semibold text-zinc-800">
+                Chưa có batch bài viết Facebook cho kênh {channelName}
+              </div>
+              <p className="mt-1 text-sm text-zinc-500">
+                Thêm file <code className="rounded bg-zinc-100 px-1.5 py-0.5 text-xs">content/fb_posts/{channel}/posts_batch_01.json</code>{" "}
+                để quản lý bài đăng ảnh đơn và album carousel tại đây.
+              </p>
+            </div>
+          ) : (
+            <div className="space-y-4">
+              {fbPosts.map((post) => {
+                const imgCount = post.images.length;
+                const isCarousel = post.type === "carousel" || imgCount > 1;
+                const readyCount = post.imageStatuses
+                  ? post.imageStatuses.filter((s) => s.exists).length
+                  : 0;
+                const allReady = post.allImagesExist ?? (imgCount > 0 && readyCount === imgCount);
+                const slotVal = fbSlots[post.id] ?? toDatetimeLocalValue(post.suggested_slot);
+                const isScheduledAction = Boolean(slotVal.trim());
+                const isEditing = editingFbId === post.id;
+                const displayMessage = fbDraftMessages[post.id] ?? post.message;
+                const isDryBusy = fbBusyKey === `${post.id}:dry`;
+                const isLiveBusy = fbBusyKey === `${post.id}:live`;
+                const fbRes = fbFeedback[post.id];
+                const postStatus = post.status || "draft";
+
+                return (
+                  <article
+                    key={post.id}
+                    className="rounded-2xl border border-[#E6E3DC] bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.03)]"
+                  >
+                    {/* Card Header */}
+                    <div className="flex flex-wrap items-start justify-between gap-3">
+                      <div className="min-w-0 flex-1">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span className="font-mono text-xs font-bold text-zinc-900">
+                            {post.id}
+                          </span>
+
+                          <span
+                            className={`inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[11px] font-semibold ${
+                              isCarousel
+                                ? "bg-indigo-50 text-indigo-800"
+                                : "bg-teal-50 text-teal-800"
+                            }`}
+                          >
+                            {isCarousel ? (
+                              <Images className="h-3 w-3" />
+                            ) : (
+                              <ImageIcon className="h-3 w-3" />
+                            )}
+                            {isCarousel ? `Album ${imgCount} ảnh` : "1 ảnh"}
+                          </span>
+
+                          <span
+                            className={`inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[11px] font-semibold ${
+                              allReady
+                                ? "bg-emerald-50 text-emerald-800"
+                                : "bg-amber-50 text-amber-800"
+                            }`}
+                          >
+                            {allReady
+                              ? `${imgCount}/${imgCount} ảnh sẵn sàng`
+                              : `${readyCount}/${imgCount} ảnh có sẵn`}
+                          </span>
+
+                          {postStatus === "scheduled" && (
+                            <span className="inline-flex items-center gap-1 rounded-md border border-blue-200 bg-blue-50 px-2 py-0.5 text-[11px] font-semibold text-blue-800">
+                              <Clock className="h-3 w-3" />
+                              Đã hẹn lịch
+                            </span>
+                          )}
+                          {postStatus === "published" && (
+                            <span className="inline-flex items-center gap-1 rounded-md border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-800">
+                              <CheckCircle2 className="h-3 w-3" />
+                              Đã đăng
+                            </span>
+                          )}
+                          {postStatus === "draft" && (
+                            <span className="rounded-md bg-zinc-100 px-2 py-0.5 text-[11px] font-semibold text-zinc-600">
+                              Bản nháp
+                            </span>
+                          )}
+
+                          {post.publish_result?.url && (
+                            <a
+                              href={post.publish_result.url}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1 rounded-md bg-blue-600 px-2 py-0.5 text-[11px] font-semibold text-white hover:bg-blue-700"
+                            >
+                              Xem trên FB
+                              <ExternalLink className="h-3 w-3" />
+                            </a>
+                          )}
+                        </div>
+
+                        <h3 className="mt-1.5 text-base font-bold text-zinc-900">
+                          {post.title}
+                        </h3>
+                      </div>
+
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (!isEditing && fbDraftMessages[post.id] === undefined) {
+                            setFbDraftMessages((prev) => ({ ...prev, [post.id]: post.message }));
+                          }
+                          setEditingFbId(isEditing ? null : post.id);
+                        }}
+                        className="inline-flex items-center gap-1 rounded-lg border border-zinc-200 bg-white px-2.5 py-1 text-xs font-semibold text-zinc-700 hover:bg-zinc-50"
+                      >
+                        <Pencil className="h-3 w-3" />
+                        {isEditing ? "Xong" : "Sửa text"}
+                      </button>
+                    </div>
+
+                    {/* Full Post Text Preview or Editor */}
+                    <div className="mt-3">
+                      {isEditing ? (
+                        <textarea
+                          rows={9}
+                          value={displayMessage}
+                          onChange={(e) =>
+                            setFbDraftMessages((prev) => ({ ...prev, [post.id]: e.target.value }))
+                          }
+                          className="w-full rounded-xl border border-[#1F6F78]/50 bg-[#FAF9F5] p-3 text-sm leading-relaxed text-zinc-800 outline-none focus:border-[#1F6F78]"
+                        />
+                      ) : (
+                        <div className="whitespace-pre-line rounded-xl border border-[#ECE9E1] bg-[#FAF9F5] p-3.5 text-sm leading-relaxed text-zinc-800">
+                          {displayMessage}
+                        </div>
+                      )}
+                    </div>
+
+                    {/* First Comment Preview */}
+                    {post.first_comment && (
+                      <div className="mt-2.5 flex items-start gap-2 rounded-xl border border-sky-200/80 bg-sky-50/70 px-3 py-2 text-xs text-sky-900">
+                        <MessageSquare className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sky-600" />
+                        <div>
+                          <span className="font-semibold">Bình luận đầu tiên (khi đăng ngay): </span>
+                          <span>{post.first_comment}</span>
+                        </div>
+                      </div>
+                    )}
+
+                    {/* Image Files List */}
+                    <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                      <span className="text-xs font-semibold text-zinc-500">
+                        Ảnh đính kèm ({imgCount}):
+                      </span>
+                      {(post.imageStatuses || post.images.map((p) => ({ path: p, exists: false }))).map(
+                        (img, idx) => {
+                          const fileName = img.path.split(/[\\/]/).pop() || img.path;
+                          return (
+                            <span
+                              key={`${post.id}-img-${idx}`}
+                              title={img.path}
+                              className={`inline-flex items-center gap-1.5 rounded-lg border px-2 py-0.5 font-mono text-[11px] ${
+                                img.exists
+                                  ? "border-emerald-200 bg-emerald-50/70 text-emerald-800"
+                                  : "border-amber-200 bg-amber-50/70 text-amber-800"
+                              }`}
+                            >
+                              <span
+                                className={`h-1.5 w-1.5 rounded-full ${
+                                  img.exists ? "bg-emerald-500" : "bg-amber-500"
+                                }`}
+                              />
+                              {fileName}
+                            </span>
+                          );
+                        }
+                      )}
+                    </div>
+
+                    {/* Schedule Picker & Action Buttons */}
+                    <div className="mt-4 flex flex-col gap-3 border-t border-[#ECE9E1] pt-3.5 sm:flex-row sm:items-center sm:justify-between">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <label className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-600">
+                          <Clock className="h-3.5 w-3.5 text-[#1F6F78]" />
+                          Giờ đăng (GMT+7):
+                        </label>
+                        <input
+                          type="datetime-local"
+                          value={slotVal}
+                          onChange={(e) =>
+                            setFbSlots((prev) => ({ ...prev, [post.id]: e.target.value }))
+                          }
+                          className="h-9 rounded-xl border border-[#E2DFD7] bg-white px-3 text-xs font-medium text-zinc-800 outline-none focus:border-[#1F6F78]"
+                        />
+                        {slotVal ? (
+                          <button
+                            type="button"
+                            onClick={() => setFbSlots((prev) => ({ ...prev, [post.id]: "" }))}
+                            className="rounded-lg px-2 py-1 text-[11px] font-semibold text-zinc-500 hover:bg-zinc-100 hover:text-zinc-800"
+                          >
+                            Xóa giờ (đăng ngay)
+                          </button>
+                        ) : post.suggested_slot ? (
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setFbSlots((prev) => ({
+                                ...prev,
+                                [post.id]: toDatetimeLocalValue(post.suggested_slot),
+                              }))
+                            }
+                            className="rounded-lg px-2 py-1 text-[11px] font-semibold text-[#1F6F78] hover:bg-teal-50"
+                          >
+                            Dùng khung gợi ý ({formatSlot(post.suggested_slot).date}{" "}
+                            {formatSlot(post.suggested_slot).time})
+                          </button>
+                        ) : null}
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => void handlePublishFbPost(post, true)}
+                          disabled={isDryBusy || isLiveBusy}
+                          className="inline-flex h-9 items-center gap-1.5 rounded-xl border border-[#E2DFD7] bg-white px-3.5 text-xs font-semibold text-zinc-800 hover:bg-zinc-50 disabled:opacity-50"
+                        >
+                          {isDryBusy ? (
+                            <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                          ) : (
+                            <FlaskConical className="h-3.5 w-3.5 text-indigo-600" />
+                          )}
+                          Dry-Run
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={() => void handlePublishFbPost(post, false)}
+                          disabled={isDryBusy || isLiveBusy || !conn.facebookConnected}
+                          title={
+                            !conn.facebookConnected
+                              ? "Cần cấu hình Facebook Page ID & Token trước khi đăng thật"
+                              : undefined
+                          }
+                          className="inline-flex h-9 items-center gap-1.5 rounded-xl bg-[#1F6F78] px-4 text-xs font-semibold text-white hover:bg-[#195a62] disabled:opacity-50"
+                        >
+                          {isLiveBusy ? (
+                            <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                          ) : (
+                            <Send className="h-3.5 w-3.5" />
+                          )}
+                          {isScheduledAction ? "Hẹn lịch đăng FB" : "Đăng ngay lên FB"}
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Inline Dry-Run / Publish Feedback */}
+                    {fbRes && (
+                      <div
+                        className={`mt-3 rounded-xl border p-3 text-xs ${
+                          !fbRes.ok
+                            ? "border-rose-200 bg-rose-50 text-rose-900"
+                            : fbRes.dry_run
+                              ? "border-indigo-200 bg-indigo-50/70 text-indigo-950"
+                              : "border-emerald-200 bg-emerald-50 text-emerald-900"
+                        }`}
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2 font-semibold">
+                          <span>
+                            {!fbRes.ok
+                              ? `Lỗi: ${fbRes.error || "Không xác định"}`
+                              : fbRes.dry_run
+                                ? `Dry-Run OK · ${fbRes.post_mode === "carousel_album" ? "Album Carousel" : "Ảnh đơn"} · ${fbRes.publish_state}${
+                                    fbRes.publish_at ? ` (${fbRes.publish_at})` : ""
+                                  }`
+                                : `Thành công (${fbRes.publish_state}) · Post ID: ${fbRes.fb_post_id || ""}`}
+                          </span>
+                          {fbRes.url && (
+                            <a
+                              href={fbRes.url}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="inline-flex items-center gap-1 underline"
+                            >
+                              Mở bài viết <ExternalLink className="h-3 w-3" />
+                            </a>
+                          )}
+                        </div>
+                        {Array.isArray(fbRes.warnings) && fbRes.warnings.length > 0 && (
+                          <ul className="mt-1.5 list-disc space-y-0.5 pl-4 text-[11px] opacity-90">
+                            {fbRes.warnings.map((w, idx) => (
+                              <li key={idx}>{w}</li>
+                            ))}
+                          </ul>
+                        )}
+                        {fbRes.first_comment?.note && (
+                          <p className="mt-1 text-[11px] opacity-85">{fbRes.first_comment.note}</p>
+                        )}
+                      </div>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* TAB 4: PUBLISH HISTORY */}
       {tab === "history" && (
         <section className="space-y-2.5">
           {history.length === 0 ? (

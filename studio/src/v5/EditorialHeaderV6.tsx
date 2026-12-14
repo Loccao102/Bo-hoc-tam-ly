@@ -80,9 +80,9 @@ export const EditorialHeaderV6: React.FC<EditorialHeaderV6Props> = ({
     <div
       style={{
         position: "absolute",
-        top: isLong ? 42 : isImperial ? 82 : 76,
-        left: isLong ? 120 : 56,
-        right: isLong ? 120 : 56,
+        top: isLong ? 38 : isImperial ? 74 : 68,
+        left: isLong ? 110 : 44,
+        right: isLong ? 110 : 44,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
@@ -100,12 +100,12 @@ export const EditorialHeaderV6: React.FC<EditorialHeaderV6Props> = ({
           alignItems: "center",
           gap: isImperial ? 12 : 14,
           fontFamily: V5_FONTS.mono,
-          fontSize: isLong ? 13 : 13.5,
-          fontWeight: 600,
-          letterSpacing: isImperial ? 3.8 : 3.2,
+          fontSize: isLong ? 20 : 23,
+          fontWeight: 800,
+          letterSpacing: isImperial ? 2.4 : 2.0,
           color: muted,
           textTransform: "uppercase",
-          textShadow: lightSurface ? "none" : "0 2px 12px rgba(0,0,0,0.92)",
+          textShadow: lightSurface ? "none" : "0 2px 14px rgba(0,0,0,0.96)",
         }}
       >
         {isImperial && <span style={{ color: accentCol, fontSize: 10 }}>◆</span>}
@@ -130,15 +130,15 @@ export const EditorialHeaderV6: React.FC<EditorialHeaderV6Props> = ({
       {/* Mixed-Case Newsreader Serif + True Italic Emphasis */}
       <div
         style={{
-          marginTop: isLong ? 14 : 20,
+          marginTop: isLong ? 12 : 16,
           fontFamily: V5_FONTS.serifEditorial,
-          fontSize: isLong ? 50 : isImperial ? 55 : 54,
-          fontWeight: isImperial ? 700 : 600,
-          lineHeight: 1.12,
+          fontSize: isLong ? 56 : isImperial ? 62 : 60,
+          fontWeight: 800,
+          lineHeight: 1.08,
           color: ink,
-          letterSpacing: isImperial ? -0.3 : -0.5,
-          textShadow: lightSurface ? "none" : isImperial ? "0 8px 36px rgba(0,0,0,0.98)" : "0 6px 32px rgba(0,0,0,0.95)",
-          maxWidth: isLong ? 1280 : 940,
+          letterSpacing: -0.5,
+          textShadow: lightSurface ? "none" : "0 6px 34px rgba(0,0,0,0.98)",
+          maxWidth: isLong ? 1320 : 980,
         }}
       >
         {lead && <span>{lead} </span>}

@@ -9,7 +9,7 @@ Features:
 - Safe `--dry-run` mode for verification before touching live channels
 """
 import argparse
-from ep_paths import resolve_episode_dir
+from ep_paths import iter_episode_dirs, resolve_episode_dir
 import glob
 import json
 import os
@@ -180,31 +180,42 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
     if direct.is_dir():
         ep_dir = direct
     else:
-        for d in sorted(glob.glob(str(ROOT / "episodes" / "*"))):
-            ej = Path(d) / "episode.json"
+        candidates = list(iter_episode_dirs())
+        legacy_root = ROOT / "episodes"
+        if legacy_root.is_dir():
+            candidates.extend(Path(d) for d in sorted(glob.glob(str(legacy_root / "*"))))
+        for d in candidates:
+            ej = d / "episode.json"
             if ej.is_file():
                 try:
                     data = json.loads(ej.read_text(encoding="utf-8"))
                     if str(data.get("id", "")).upper() == target.upper() or str(data.get("slug", "")).lower() == target.lower():
-                        ep_dir = Path(d)
+                        ep_dir = d
                         break
                 except Exception:
                     continue
     if not ep_dir:
-        raise FileNotFoundError(f"Episode not found under episodes/: {episode_id_or_slug}")
+        raise FileNotFoundError(f"Episode not found under ep/ or episodes/: {episode_id_or_slug}")
 
     ep_json_path = ep_dir / "episode.json"
     ep_data = json.loads(ep_json_path.read_text(encoding="utf-8")) if ep_json_path.is_file() else {}
     ep_id_str = str(ep_data.get("id") or ep_dir.name)
     exports = ep_dir / "exports"
+    outputs = ep_dir / "outputs"
+    media_dir = exports
     mp4s = (
         sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
         if exports.is_dir()
         else []
     )
+    if not mp4s and outputs.is_dir():
+        out_mp4s = sorted([p for p in outputs.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
+        if out_mp4s:
+            mp4s = out_mp4s
+            media_dir = outputs
     thumbs = (
-        sorted([p for p in exports.iterdir() if p.is_file() and p.name.lower().endswith("thumb.png")])
-        if exports.is_dir()
+        sorted([p for p in media_dir.iterdir() if p.is_file() and (p.name.lower().endswith("thumb.png") or p.name.lower().endswith("cover-9x16.png") or p.name.lower().endswith("cover-16x9.png"))])
+        if media_dir.is_dir()
         else []
     )
 
@@ -250,8 +261,8 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
 
     # Load YouTube chapters for long-form videos if present
     chapters_text = ""
-    if fmt != "short":
-        chap_files = sorted([p for p in exports.iterdir() if p.is_file() and p.name.lower().endswith("chapters.txt")])
+    if fmt != "short" and media_dir.is_dir():
+        chap_files = sorted([p for p in media_dir.iterdir() if p.is_file() and p.name.lower().endswith("chapters.txt")])
         if chap_files:
             raw_ch = chap_files[0].read_text(encoding="utf-8").strip()
             if raw_ch:

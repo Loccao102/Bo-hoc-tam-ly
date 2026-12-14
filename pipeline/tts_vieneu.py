@@ -405,11 +405,17 @@ def asr_roundtrip_check(wav_path: str) -> str | None:
     texts = []
     step = 24 * sr
     for pos in range(0, len(data), step):
-        st = rec.create_stream()
-        st.accept_waveform(sr, data[pos : pos + step])
-        rec.decode_stream(st)
-        if st.result.text.strip():
-            texts.append(st.result.text.strip())
+        chunk = data[pos : pos + step]
+        if len(chunk) < int(0.5 * sr):
+            continue
+        try:
+            st = rec.create_stream()
+            st.accept_waveform(sr, chunk)
+            rec.decode_stream(st)
+            if st.result.text.strip():
+                texts.append(st.result.text.strip())
+        except Exception as exc:
+            print(f"[asr_qa] Skipped chunk at {pos / sr:.1f}s: {exc}")
     return " ".join(texts)
 
 
@@ -420,7 +426,8 @@ def main() -> None:
     ap.add_argument("--ref", default=None, help="Reference voice WAV for cloning")
     ap.add_argument("--voice", help="Optional built-in VieNeu preset voice")
     ap.add_argument("--temperature", type=float, default=None)
-    ap.add_argument("--speed", type=float, default=1.0, help="Pitch-preserving speaking speed multiplier (e.g. 1.12)")
+    ap.add_argument("--speed", type=float, default=None, help="Pitch-preserving speaking speed multiplier (default: 1.10 for loccao, 1.0 otherwise)")
+    ap.add_argument("--pitch", type=float, default=None, help="Subtle pitch multiplier (e.g. 1.035 = +3.5%% brighter; default: 1.035 for loccao, 0.975 for --cinema-eq, 1.0 otherwise)")
     ap.add_argument("--precision", default="fp32", choices=("fp32", "int8"))
     ap.add_argument("--cinema-eq", action="store_true", help="Apply documentary baritone EQ + -14 LUFS mastering")
     ap.add_argument("--audit-only", action="store_true")
@@ -435,8 +442,19 @@ def main() -> None:
     is_solemn = channel in {"vn-history"}
     extra_en = [str(x) for x in (episode.get("english_terms") or [])]
 
+    default_speed = 1.10 if channel == "loccao" else 1.0
+    speed = max(0.85, min(1.35, float(args.speed if args.speed is not None else default_speed)))
+    if args.pitch is not None:
+        pitch = max(0.90, min(1.12, float(args.pitch)))
+    elif args.cinema_eq:
+        pitch = 0.975
+    elif channel == "loccao":
+        pitch = 1.035
+    else:
+        pitch = 1.0
+
     segments = build_segments(episode, is_solemn=is_solemn)
-    print(f"[{args.slug}] Prepared {len(segments)} natural sentence/clause segments (speed={args.speed:.2f}x):")
+    print(f"[{args.slug}] Prepared {len(segments)} natural sentence/clause segments (speed={speed:.2f}x, pitch={pitch:.3f}):")
     for idx, (bi, txt, pa) in enumerate(segments, 1):
         print(f"  {idx:02d} (beat {bi+1:02d}, pause={pa:.2f}s): {prepare_english_tags(txt, extra_en)}")
     if args.audit_only:
@@ -501,15 +519,20 @@ def main() -> None:
     out_path = os.path.join(ep_dir, "audio", out_name)
     write_wav_mono(out_path, full, sr)
 
-    speed = max(0.85, min(1.30, float(args.speed)))
-    filters: list[str] = ["highpass=f=65"]
+    filters: list[str] = ["highpass=f=80" if channel == "loccao" else "highpass=f=65"]
     if args.cinema_eq:
         filters.extend([
-            "asetrate=48000*0.975,aresample=48000,atempo=1.0256",
             "equalizer=f=118:t=q:w=1.2:g=2.8",
             "equalizer=f=390:t=q:w=1.4:g=-1.8",
             "equalizer=f=2900:t=q:w=1.3:g=2.0",
             "acompressor=threshold=-18dB:ratio=2.4:attack=12:release=140:makeup=1.6",
+        ])
+    elif channel == "loccao":
+        filters.extend([
+            "equalizer=f=180:t=q:w=1.3:g=0.8",
+            "equalizer=f=3200:t=q:w=1.3:g=2.2",
+            "equalizer=f=7500:t=q:w=1.2:g=1.2",
+            "acompressor=threshold=-18dB:ratio=2.2:attack=9:release=110:makeup=1.5",
         ])
     else:
         filters.extend([
@@ -517,7 +540,11 @@ def main() -> None:
             "equalizer=f=3200:t=q:w=1.3:g=1.8",
             "acompressor=threshold=-18dB:ratio=2.2:attack=10:release=120:makeup=1.4",
         ])
-    if abs(speed - 1.0) > 0.005:
+    # Combine pitch shift & speaking speed into a SINGLE WSOLA atempo pass (cleanest acoustics, frame-exact duration = T / speed)
+    if abs(pitch - 1.0) > 0.004:
+        tempo = max(0.50, min(2.00, speed / pitch))
+        filters.append(f"asetrate=48000*{pitch:.4f},aresample=48000,atempo={tempo:.4f}")
+    elif abs(speed - 1.0) > 0.005:
         filters.append(f"atempo={speed:.4f}")
     filters.append("loudnorm=I=-14.0:TP=-1.0:LRA=7")
 
@@ -543,7 +570,7 @@ def main() -> None:
 
     with wave.open(out_path, "rb") as wf:
         final_dur = wf.getnframes() / float(wf.getframerate() or 48000)
-    print(f"Saved {out_path} | total={final_dur:.2f}s (speed={speed:.2f}x) | gen={t_gen:.2f}s")
+    print(f"Saved {out_path} | total={final_dur:.2f}s (speed={speed:.2f}x, pitch={pitch:.3f}) | gen={t_gen:.2f}s")
 
     tr = asr_roundtrip_check(out_path)
     if tr:

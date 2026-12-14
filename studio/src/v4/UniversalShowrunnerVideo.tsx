@@ -224,8 +224,8 @@ const SplitCompareModule: React.FC<{
           opacity: anim,
           display: "flex",
           flexDirection: "column",
-          justifyContent: "space-between",
-          gap: 14,
+          justifyContent: "center",
+          gap: 16,
         }}
       >
         <div>
@@ -284,7 +284,7 @@ const SplitCompareModule: React.FC<{
       <div style={{ fontSize: 13, fontWeight: 800, letterSpacing: 2.2, color: theme.accent, marginBottom: 16 }}>
         {title}
       </div>
-      <div style={{ flex: 1, display: "flex", gap: compact ? 14 : 22, position: "relative" }}>
+      <div style={{ flex: 1, display: "flex", flexDirection: compact ? "column" : "row", gap: compact ? 16 : 22, position: "relative" }}>
         {renderCard(left, leftIn, false)}
         {/* Center VS pill */}
         <div

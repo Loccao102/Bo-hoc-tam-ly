@@ -18,7 +18,12 @@
       "headline": "Forty Years. Zero Price Hikes.",
       "statCallout": "$1.50 IN 1985 → $1.50 TODAY",
       "narration": "How can Costco still sell a quarter-pound beef hot dog and soda for one dollar fifty when inflation says it should cost over four fifty?",
-      "highlight_words": ["Costco", "one", "fifty", "inflation"],
+      "highlight_words": [
+        "Costco",
+        "one",
+        "fifty",
+        "inflation"
+      ],
       "asset_path": "art/gb-s01/costco_warehouse_exterior.jpg",
       "cutout_path": "art/gb-s01/costco_hotdog_combo_cutout.png",
       "source_credit": "Wikimedia Commons · Costco Wholesale",
@@ -31,35 +36,22 @@
       "id": "b02",
       "startFrame": 210,
       "durationFrames": 210,
-      "visual_module": "SplitCompare",
+      "visual_module": "ParallaxArchive25D",
       "kicker": "40-YEAR PRICE FREEZE",
       "headline": "Inflation Tripled. Costco Froze.",
       "statCallout": "+203% CPI VS 0% HIKE",
       "narration": "Over forty years, American consumer prices surged over two hundred percent — yet Costco's menu board never moved a single cent.",
-      "highlight_words": ["tripled", "two", "hundred", "percent"],
+      "highlight_words": [
+        "tripled",
+        "two",
+        "hundred",
+        "percent"
+      ],
+      "asset_path": "art/gb-s01/costco_hotdog_combo.jpg",
+      "source_credit": "Wikimedia Commons · Costco Food Court",
       "visualProps": {
-        "title": "THE 40-YEAR PRICE FREEZE",
-        "left": {
-          "title": "INFLATION REALITY",
-          "badge": "US BLS CPI",
-          "value": "$4.55",
-          "bullets": [
-            "+203% US inflation since 1985",
-            "Beef & labor costs tripled",
-            "Rivals raised food court prices"
-          ]
-        },
-        "right": {
-          "title": "COSTCO PRICE TAG",
-          "badge": "LOCKED 1985",
-          "value": "$1.50",
-          "bullets": [
-            "Same quarter-pound beef dog",
-            "Same 20 oz refillable soda",
-            "Zero hikes in 4 decades"
-          ],
-          "isWinner": true
-        }
+        "depthText": "$4.55",
+        "caption": "US inflation surged +203% since 1985 — what should cost $4.55 today stays frozen at $1.50."
       }
     },
     {
@@ -71,19 +63,44 @@
       "headline": "The $3.05 Gap That Should Break Math",
       "statCallout": "$1.50 BASE → $4.55 CPI",
       "narration": "That flat line created a three-dollar-per-combo inflation gap that would bankrupt an ordinary restaurant chain.",
-      "highlight_words": ["three-dollar", "gap", "bankrupt"],
+      "highlight_words": [
+        "three-dollar",
+        "gap",
+        "bankrupt"
+      ],
       "visualProps": {
         "title": "WHAT $1.50 IN 1985 SHOULD COST TODAY",
         "subtitle": "US BUREAU OF LABOR STATISTICS CPI",
         "unit": "",
         "trendNegative": true,
         "points": [
-          { "label": "1985", "value": 150, "callout": "$1.50 BASE" },
-          { "label": "1995", "value": 212 },
-          { "label": "2005", "value": 272 },
-          { "label": "2015", "value": 330 },
-          { "label": "2020", "value": 361 },
-          { "label": "2024", "value": 455, "callout": "$4.55 CPI", "isDanger": true }
+          {
+            "label": "1985",
+            "value": 150,
+            "callout": "$1.50 BASE"
+          },
+          {
+            "label": "1995",
+            "value": 212
+          },
+          {
+            "label": "2005",
+            "value": 272
+          },
+          {
+            "label": "2015",
+            "value": 330
+          },
+          {
+            "label": "2020",
+            "value": 361
+          },
+          {
+            "label": "2024",
+            "value": 455,
+            "callout": "$4.55 CPI",
+            "isDanger": true
+          }
         ]
       }
     },
@@ -96,7 +113,12 @@
       "headline": "The Co-Founder's Famous Ultimatum",
       "statCallout": "“FIGURE IT OUT.” — JIM SINEGAL",
       "narration": "When the incoming CEO warned they were losing money, co-founder Jim Sinegal snapped: raise the hot dog and I will kill you.",
-      "highlight_words": ["Jim", "Sinegal", "kill", "you"],
+      "highlight_words": [
+        "Jim",
+        "Sinegal",
+        "kill",
+        "you"
+      ],
       "visualProps": {
         "masthead": "425 BUSINESS · EXECUTIVE RECORD",
         "date": "SEPTEMBER 2018",
@@ -116,14 +138,28 @@
       "headline": "10X Every MLB Ballpark Combined",
       "statCallout": "200M+ COMBOS PER YEAR",
       "narration": "So Costco scaled volume past two hundred million combos a year — ten times more than every Major League Baseball stadium combined.",
-      "highlight_words": ["two", "hundred", "million", "MLB"],
+      "highlight_words": [
+        "two",
+        "hundred",
+        "million",
+        "MLB"
+      ],
       "visualProps": {
         "title": "ANNUAL HOT DOGS SOLD (MILLIONS)",
         "subtitle": "COSTCO EARNINGS VS NHDSC BENCHMARK",
         "unit": "M",
         "bars": [
-          { "label": "All 30 MLB", "value": 20, "displayValue": "20M" },
-          { "label": "Costco", "value": 200, "displayValue": "200M+", "highlight": true }
+          {
+            "label": "All 30 MLB",
+            "value": 20,
+            "displayValue": "20M"
+          },
+          {
+            "label": "Costco",
+            "value": 200,
+            "displayValue": "200M+",
+            "highlight": true
+          }
         ]
       }
     },
@@ -136,7 +172,11 @@
       "headline": "Owning the Meat Factories Outright",
       "statCallout": "TRACY, CA · MORRIS, IL",
       "narration": "And they built their own American meat-processing plants in California and Illinois, erasing third-party supplier markups.",
-      "highlight_words": ["California", "Illinois", "markups"],
+      "highlight_words": [
+        "California",
+        "Illinois",
+        "markups"
+      ],
       "asset_path": "art/gb-s01/gb_v8_meat_factory.png",
       "source_credit": "Ledger & Lore Industrial Operations Archive",
       "visualProps": {
@@ -152,16 +192,33 @@
       "headline": "Razor-Thin 4% Cart Profit",
       "statCallout": "~11% GROSS MARGIN CAP",
       "narration": "Yet even inside the warehouse, Costco keeps barely four percent operating profit on a typical one-hundred-fifty-six-dollar cart.",
-      "highlight_words": ["four", "percent", "cart"],
+      "highlight_words": [
+        "four",
+        "percent",
+        "cart"
+      ],
       "visualProps": {
         "title": "TYPICAL $156 COSTCO CART",
         "subtitle": "FY2024 UNIT ECONOMICS (USD)",
         "currency": "USD",
         "retailPrice": 156,
         "slices": [
-          { "label": "Merchandise COGS (89%)", "amount": 139, "color": "#F59E0B" },
-          { "label": "Warehouse & Labor Overhead", "amount": 11, "color": "#38BDF8" },
-          { "label": "Net Operating Profit (~4%)", "amount": 6, "color": "#10B981", "isMarkup": true }
+          {
+            "label": "Merchandise COGS (89%)",
+            "amount": 139,
+            "color": "#F59E0B"
+          },
+          {
+            "label": "Warehouse & Labor Overhead",
+            "amount": 11,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Net Operating Profit (~4%)",
+            "amount": 6,
+            "color": "#10B981",
+            "isMarkup": true
+          }
         ]
       }
     },
@@ -174,15 +231,34 @@
       "headline": "Fees Equal 52% of Operating Profit",
       "statCallout": "$4.83B PURE FEE ENGINE",
       "narration": "Here is the secret in their SEC filing: four point eight billion dollars in membership fees delivers over half of total operating profit.",
-      "highlight_words": ["SEC", "four", "point", "eight", "half"],
+      "highlight_words": [
+        "SEC",
+        "four",
+        "point",
+        "eight",
+        "half"
+      ],
       "visualProps": {
         "title": "FY2024 PROFIT ENGINE ($ BILLIONS)",
         "subtitle": "COSTCO FORM 10-K (FY2024)",
         "unit": "B",
         "bars": [
-          { "label": "Member Fees", "value": 4.83, "displayValue": "$4.8B", "highlight": true },
-          { "label": "Net Income", "value": 7.37, "displayValue": "$7.4B" },
-          { "label": "Op. Income", "value": 9.29, "displayValue": "$9.3B" }
+          {
+            "label": "Member Fees",
+            "value": 4.83,
+            "displayValue": "$4.8B",
+            "highlight": true
+          },
+          {
+            "label": "Net Income",
+            "value": 7.37,
+            "displayValue": "$7.4B"
+          },
+          {
+            "label": "Op. Income",
+            "value": 9.29,
+            "displayValue": "$9.3B"
+          }
         ]
       }
     },
@@ -190,35 +266,21 @@
       "id": "b09",
       "startFrame": 1680,
       "durationFrames": 210,
-      "visual_module": "SplitCompare",
+      "visual_module": "ParallaxArchive25D",
       "kicker": "THE REAL BUSINESS MODEL",
       "headline": "A Subscription Disguised as a Grocer",
       "statCallout": "92.9% US/CAN RENEWAL",
       "narration": "One hundred thirty-six million cardholders renew at ninety percent because that hot dog guarantees Costco is always on their side.",
-      "highlight_words": ["thirty-six", "ninety", "subscription"],
+      "highlight_words": [
+        "thirty-six",
+        "ninety",
+        "subscription"
+      ],
+      "asset_path": "art/gb-s01/costco_interior.jpg",
+      "source_credit": "Wikimedia Commons · Costco Wholesale Warehouse",
       "visualProps": {
-        "title": "ILLUSION VS LEDGER REALITY",
-        "left": {
-          "title": "WHAT YOU SEE",
-          "badge": "FRONT DOOR",
-          "value": "$1.50",
-          "bullets": [
-            "Iconic loss-leader hot dog",
-            "Thin 11% merchandise markup",
-            "Feels like a discount warehouse"
-          ]
-        },
-        "right": {
-          "title": "WALL ST. LEDGER",
-          "badge": "FEE ENGINE",
-          "value": "$4.8B/yr",
-          "bullets": [
-            "136.8M recurring cardholders",
-            "92.9% North America renewal rate",
-            "52% of operating profit from fees"
-          ],
-          "isWinner": true
-        }
+        "depthText": "92.9%",
+        "caption": "136.8M paid cardholders renew at 92.9% — generating $4.8B/yr (52% of Costco's operating profit)."
       }
     },
     {
@@ -230,7 +292,11 @@
       "headline": "The Cheapest Retention Ad on Earth.",
       "statCallout": "NEXT: RAZOR & BLADE TRAP",
       "narration": "Costco never sold cheap hot dogs — it sold trust, then billed the world every year for it. Follow Ledger and Lore.",
-      "highlight_words": ["trust", "Ledger", "Lore"],
+      "highlight_words": [
+        "trust",
+        "Ledger",
+        "Lore"
+      ],
       "asset_path": "art/gb-s01/gb_v8_hotdog_counter.png",
       "cutout_path": "art/gb-s01/costco_hotdog_combo_cutout.png",
       "source_credit": "Ledger & Lore Corporate Forensics",

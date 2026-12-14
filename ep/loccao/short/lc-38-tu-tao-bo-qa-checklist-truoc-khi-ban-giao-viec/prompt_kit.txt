@@ -1,0 +1,18 @@
+LOC CAO — PROMPT KIT (LC-38)
+TIÊU ĐỀ: Prompt đóng vai QA khó tính rà sạch lỗi trước khi bàn giao file cho sếp & khách
+CÔNG CỤ: Bộ QA Checklist 3 cổng tự động trên ChatGPT / Claude / Gemini
+TỪ KHÓA COMMENT: QA
+
+=== PROMPT COPY-PASTE ===
+Hãy đóng vai Chuyên viên Kiểm duyệt Chất lượng (QA) cực kỳ khó tính.
+Tôi sắp bàn giao đầu việc này: [Tên đầu việc, vd: Báo cáo tuần / Bản đề xuất / Slide / File code].
+- Yêu cầu gốc (Brief): [Dán đề bài / yêu cầu của sếp hoặc khách hàng]
+- Sản phẩm tôi vừa làm xong: [Dán nội dung hoặc tóm tắt cấu trúc file]
+Hãy quét sản phẩm của tôi qua đúng 3 cổng kiểm tra và chỉ báo lỗi cụ thể:
+1. Cổng ĐÚNG ĐỀ: Có yêu cầu nào trong Brief bị bỏ sót hoặc trả lời lệch trọng tâm không?
+2. Cổng CHÍNH XÁC: Số liệu, tỷ lệ, ngày hạn, tên riêng và cấu trúc có chỗ nào mâu thuẫn hoặc cẩu thả không?
+3. Cổng GÓC NHÌN NGƯỜI NHẬN: Nếu bạn là sếp/khách hàng khó tính, chỉ ra 3 điểm trí mạng có thể khiến bạn trả file về làm lại và cách sửa gọn trong 2 phút.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Đừng dùng chính cửa sổ chat bạn vừa nhờ AI viết để tự rà lỗi — hãy mở 1 cửa sổ chat mới tinh để QA soi khách quan.
+- Mỗi lần bị sếp nhắc 1 lỗi mới, ghi thẳng lỗi đó thành 1 dòng cố định trong bảng QA Checklist cá nhân để không bao giờ lặp lại.

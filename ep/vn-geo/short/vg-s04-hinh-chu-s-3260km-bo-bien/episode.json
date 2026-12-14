@@ -1,0 +1,483 @@
+{
+  "id": "VG-S04",
+  "episodeId": "VG-S04",
+  "channel": "vn-geo",
+  "format": "short",
+  "title": "3.260 km bờ biển hình chữ S: Mỏ vàng logistics hay bài toán khó nhất Đông Nam Á?",
+  "subtitle": "BẢN ĐỒ ĐỊA KINH TẾ · BÒ HỌC ĐỊA LÝ",
+  "fps": 30,
+  "totalFrames": 1740,
+  "audioFile": "audio/vg-s04-hinh-chu-s-3260km-bo-bien.wav",
+  "english_terms": [
+    "logistics",
+    "container",
+    "Singapore",
+    "GDP",
+    "DWT"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 235,
+      "visual_module": "GeoMapV5",
+      "kicker": "NGHỊCH LÝ HÌNH CHỮ S · VIỆT NAM",
+      "headline": "Hơn Ba Nghìn Hai Trăm Cây Số Bờ Biển Nhưng Phí Vận Chuyển Vẫn Cao",
+      "statCallout": "3.260 KM BỜ BIỂN",
+      "narration": "Sở hữu hơn ba nghìn hai trăm cây số bờ biển sát tuyến tàu nhộn nhịp nhất thế giới, nhưng chi phí vận chuyển ở Việt Nam vẫn cao hơn trung bình toàn cầu. Đó là nghịch lý của dáng hình chữ S.",
+      "highlight_words": [
+        "ba nghìn hai trăm",
+        "chi phí vận chuyển",
+        "hình chữ S"
+      ],
+      "cow_mood": "skeptical",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.5,
+          14.0
+        ],
+        "center": [
+          108.4,
+          15.8
+        ],
+        "fromScale": 1500,
+        "scale": 2150,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Móng Cái (Quảng Ninh)",
+            "lon": 107.97,
+            "lat": 21.52,
+            "tag": "ĐẦU BẮC BỜ BIỂN"
+          },
+          {
+            "label": "Hà Tiên (Kiên Giang)",
+            "lon": 104.49,
+            "lat": 10.38,
+            "tag": "CUỐI NAM BỜ BIỂN"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              103.8,
+              1.3
+            ],
+            "via": [
+              110.8,
+              12.2
+            ],
+            "to": [
+              114.2,
+              22.3
+            ],
+            "label": "Huyết mạch Biển Đông",
+            "color": "#38BDF8",
+            "movingIcon": "ship"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 235,
+      "durationFrames": 225,
+      "visual_module": "GeoMapV5",
+      "kicker": "MỎ VÀNG MẶT TIỀN BIỂN ĐÔNG",
+      "headline": "Lạch Huyện Và Cái Mép Đón Thẳng Tàu Mẹ Đi Mỹ Và Châu Âu",
+      "statCallout": "CẢNG NƯỚC SÂU 200.000 DWT",
+      "narration": "Nhìn từ biển, Việt Nam là mỏ vàng logistics. Mặt tiền hướng thẳng ra Biển Đông, với các cảng nước sâu như Lạch Huyện hay Cái Mép Thị Vải đón tàu container đi thẳng sang Mỹ và châu Âu.",
+      "highlight_words": [
+        "mỏ vàng logistics",
+        "Lạch Huyện",
+        "Cái Mép Thị Vải"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          108.0,
+          15.5
+        ],
+        "center": [
+          108.6,
+          15.6
+        ],
+        "fromScale": 1850,
+        "scale": 2350,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Cảng Lạch Huyện",
+            "lon": 106.89,
+            "lat": 20.8,
+            "tag": "CỬA NGÕ BẮC"
+          },
+          {
+            "label": "Cái Mép – Thị Vải",
+            "lon": 107.01,
+            "lat": 10.52,
+            "tag": "TOP CẢNG SÂU ĐNA"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              107.01,
+              10.52
+            ],
+            "via": [
+              112.5,
+              12.8
+            ],
+            "to": [
+              118.0,
+              15.5
+            ],
+            "label": "Đi thẳng Mỹ & EU",
+            "color": "#22C55E",
+            "movingIcon": "ship"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 460,
+      "durationFrames": 200,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "SIÊU CẢNG CONTAINER · PHÍA NAM",
+      "headline": "Tàu Mẹ Không Cần Quá Cảnh Singapore Vẫn Xuất Khẳng Ra Đại Dương",
+      "statCallout": "CÁI MÉP – THỊ VẢI",
+      "narration": "Nhờ luồng nước sâu tự nhiên hiếm có, siêu tàu trọng tải hai trăm nghìn tấn có thể cập thẳng cảng Việt Nam mà không cần trung chuyển qua Singapore.",
+      "highlight_words": [
+        "hai trăm nghìn tấn",
+        "cập thẳng",
+        "Singapore"
+      ],
+      "cow_mood": "explaining",
+      "asset_path": "art/vg-s01/cai_mep_port.jpg",
+      "source_credit": "Wikimedia Commons · Container ships in Southern Vietnam",
+      "visualProps": {
+        "center": [
+          107.01,
+          10.52
+        ],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "caption": "Cụm cảng nước sâu Cái Mép – Thị Vải kết nối trực tiếp tuyến hàng hải xuyên Thái Bình Dương."
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 660,
+      "durationFrames": 235,
+      "visual_module": "MapLibre3DFlyover",
+      "kicker": "NÚT THẮT ĐỊA HÌNH · MIỀN TRUNG",
+      "headline": "Dải Đất Dài 1.650 Km Nhưng Nơi Hẹp Nhất Chưa Tới 50 Km",
+      "statCallout": "QUẢNG BÌNH <50 KM",
+      "narration": "Nhưng nhìn vào đất liền, dải đất kéo dài hơn một nghìn sáu trăm cây số, chỗ hẹp nhất ở Quảng Bình chưa tới năm mươi cây số, cộng dãy Trường Sơn chạy sát biển lại là thử thách lớn.",
+      "highlight_words": [
+        "một nghìn sáu trăm",
+        "Quảng Bình",
+        "năm mươi cây số"
+      ],
+      "cow_mood": "shocked",
+      "visualProps": {
+        "regionTitle": "EO ĐẤT MIỀN TRUNG · DÃY TRƯỜNG SƠN",
+        "subtitle": "NƠI HẸP NHẤT CHƯA ĐẦY 50 KM TẠI QUẢNG BÌNH",
+        "fromCenter": [
+          106.8,
+          18.2
+        ],
+        "center": [
+          106.9,
+          17.2
+        ],
+        "fromZoom": 6.2,
+        "zoom": 7.6,
+        "fromScale": 4200,
+        "scale": 6800,
+        "pitch": 58,
+        "bearing": 12,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Quảng Bình",
+            "lon": 106.62,
+            "lat": 17.47,
+            "tag": "HẸP <50 KM",
+            "isDanger": true
+          },
+          {
+            "label": "Đèo Hải Vân",
+            "lon": 108.13,
+            "lat": 16.19,
+            "tag": "TRƯỜNG SƠN SÁT BIỂN"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.85,
+              21.03
+            ],
+            "via": [
+              106.62,
+              17.47
+            ],
+            "to": [
+              108.22,
+              16.05
+            ],
+            "label": "Hành lang hẹp miền Trung",
+            "color": "#EF4444",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 895,
+      "durationFrames": 215,
+      "visual_module": "GeoMapV5",
+      "kicker": "ÁP LỰC TRỤC DỌC BẮC – NAM",
+      "headline": "Hơn 70% Hàng Hóa Dồn Lên Xe Tải Chạy Dọc Một Hành Lang Hẹp",
+      "statCallout": "1.650 KM TRỤC DỌC",
+      "narration": "Mọi luồng hàng giữa hai cực kinh tế Hà Nội và Thành phố Hồ Chí Minh chủ yếu chạy xe tải theo trục dọc hẹp, vượt liên tiếp đèo dốc miền Trung khiến chi phí vận tải đội lên rất cao.",
+      "highlight_words": [
+        "xe tải",
+        "trục dọc",
+        "đèo dốc"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.2,
+          16.5
+        ],
+        "center": [
+          107.6,
+          15.8
+        ],
+        "fromScale": 1900,
+        "scale": 2300,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Hà Nội",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "CỰC KINH TẾ BẮC"
+          },
+          {
+            "label": "TP. Hồ Chí Minh",
+            "lon": 106.7,
+            "lat": 10.78,
+            "tag": "CỰC KINH TẾ NAM"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.85,
+              21.03
+            ],
+            "via": [
+              107.59,
+              16.46
+            ],
+            "to": [
+              106.7,
+              10.78
+            ],
+            "label": "Trục bộ 1.650 km (>70% tải)",
+            "color": "#EF4444",
+            "movingIcon": "arrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1110,
+      "durationFrames": 210,
+      "visual_module": "BarChart",
+      "kicker": "SO SÁNH CHI PHÍ LOGISTICS (% GDP)",
+      "headline": "Chi Phí Logistics Việt Nam Gần 17% GDP — Cao Hơn Mức Thế Giới",
+      "statCallout": "16,8% vs 11% GDP",
+      "narration": "Kết quả là chi phí logistics của Việt Nam lên tới gần mười bảy phần trăm GDP, cao hơn đáng kể so với mức trung bình thế giới chỉ khoảng mười một phần trăm.",
+      "highlight_words": [
+        "mười bảy phần trăm",
+        "GDP",
+        "mười một phần trăm"
+      ],
+      "cow_mood": "calculating",
+      "keypoints": [
+        "Nguồn: World Bank & Báo cáo Logistics Việt Nam (Bộ Công Thương)",
+        "Giảm chi phí logistics xuống 12% sẽ tiết kiệm hàng chục tỷ đô la mỗi năm"
+      ],
+      "visualProps": {
+        "title": "Chi Phí Logistics Theo Tỷ Trọng GDP",
+        "subtitle": "NGUỒN: WORLD BANK & BỘ CÔNG THƯƠNG",
+        "unit": "% GDP",
+        "bars": [
+          {
+            "label": "Singapore",
+            "value": 8.5,
+            "displayValue": "8,5%",
+            "note": "Trung tâm trung chuyển số 1 ĐNA"
+          },
+          {
+            "label": "Trung bình thế giới",
+            "value": 11.0,
+            "displayValue": "11,0%",
+            "highlight": true,
+            "note": "Ngưỡng cạnh tranh toàn cầu"
+          },
+          {
+            "label": "Việt Nam",
+            "value": 16.8,
+            "displayValue": "16,8%",
+            "isDanger": true,
+            "note": "Phụ thuộc nặng vận tải đường bộ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1320,
+      "durationFrames": 210,
+      "visual_module": "GeoMapV5",
+      "kicker": "CHÌA KHÓA GIẢI BÀI TOÁN CHỮ S",
+      "headline": "Đường Sắt Bắc – Nam Kết Hợp Vận Tải Biển Ven Bờ",
+      "statCallout": "ĐA PHƯƠNG THỨC",
+      "narration": "Để biến dáng chữ S thành mỏ vàng thực thụ, vận tải biển ven bờ kết nối cảng Bắc Trung Nam cùng hệ thống đường sắt tốc độ cao đang là hai lời giải chiến lược nhất.",
+      "highlight_words": [
+        "vận tải biển ven bờ",
+        "đường sắt tốc độ cao",
+        "mỏ vàng"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          107.6,
+          15.6
+        ],
+        "center": [
+          108.4,
+          15.8
+        ],
+        "fromScale": 2100,
+        "scale": 2350,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Hải Phòng",
+            "lon": 106.89,
+            "lat": 20.8,
+            "tag": "ĐẦU MỐI BẮC"
+          },
+          {
+            "label": "Đà Nẵng",
+            "lon": 108.22,
+            "lat": 16.05,
+            "tag": "TRUNG CHUYỂN MIỀN TRUNG"
+          },
+          {
+            "label": "Cái Mép – TP.HCM",
+            "lon": 107.01,
+            "lat": 10.52,
+            "tag": "ĐẦU MỐI NAM"
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              106.89,
+              20.8
+            ],
+            "via": [
+              109.2,
+              15.8
+            ],
+            "to": [
+              107.01,
+              10.52
+            ],
+            "label": "Vận tải ven biển",
+            "color": "#38BDF8",
+            "movingIcon": "ship"
+          },
+          {
+            "from": [
+              105.85,
+              21.03
+            ],
+            "via": [
+              107.59,
+              16.46
+            ],
+            "to": [
+              106.7,
+              10.78
+            ],
+            "label": "Đường sắt tốc độ cao",
+            "color": "#F59E0B",
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1530,
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BÒ HỌC ĐỊA LÝ · GÓC NHÌN CỦA BẠN",
+      "headline": "Đường Sắt Tốc Độ Cao Hay Vận Tải Ven Biển Sẽ Giải Bài Toán Này?",
+      "statCallout": "HÌNH CHỮ S · BIỂN ĐÔNG",
+      "narration": "Theo bạn, đường sắt tốc độ cao hay vận tải biển ven bờ sẽ giải bài toán chi phí logistics của Việt Nam nhanh hơn? Bình luận bên dưới nhé.",
+      "highlight_words": [
+        "đường sắt tốc độ cao",
+        "vận tải biển",
+        "Bình luận"
+      ],
+      "cow_mood": "explaining",
+      "keypoints": [
+        "3.260 km bờ biển & hai quần đảo Hoàng Sa, Trường Sa trên Biển Đông",
+        "Kết hợp đường sắt + cảng biển giúp tối ưu chi phí trục Bắc – Nam"
+      ],
+      "visualProps": {
+        "masthead": "BÁO CÁO ĐỊA KINH TẾ BIỂN ĐÔNG",
+        "date": "BÒ HỌC ĐỊA LÝ",
+        "docType": "TRANH LUẬN CHIẾN LƯỢC",
+        "headline": "Mỏ vàng logistics hay nút thắt hạ tầng Đông Nam Á?",
+        "excerptBefore": "Việt Nam sở hữu lợi thế mặt tiền biển hiếm có, nhưng để hạ phí logistics từ ",
+        "highlightedText": "16,8% GDP xuống ngang mức 10–12% của thế giới",
+        "excerptAfter": " cần chuyển dịch mạnh hàng hóa từ xe tải sang đường sắt và vận tải ven biển."
+      }
+    }
+  ]
+}

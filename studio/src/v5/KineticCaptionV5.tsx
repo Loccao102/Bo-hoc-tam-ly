@@ -86,7 +86,8 @@ export const KineticCaptionV5: React.FC<KineticCaptionV5Props> = ({
   const words = cleanText.split(/\s+/).filter(Boolean);
   if (words.length === 0) return null;
 
-  const phrases = buildReadablePhrases(words, compact ? 10 : 14);
+  // Mobile-first Shorts pacing: 3–5 big punchy words per phrase for effortless 1-glance reading
+  const phrases = buildReadablePhrases(words, compact ? 5 : 9);
   if (phrases.length === 0) return null;
 
   // Map each phrase to a calm, stable [startFrame, endFrame] span
@@ -147,23 +148,27 @@ export const KineticCaptionV5: React.FC<KineticCaptionV5Props> = ({
     <div
       style={{
         width: "100%",
-        padding: compact ? "8px 20px" : "6px 12px",
+        padding: compact ? "14px 24px" : "10px 18px",
+        borderRadius: compact ? 18 : 12,
+        backgroundColor: lightSurface ? "rgba(255, 252, 245, 0.90)" : "rgba(8, 10, 14, 0.78)",
+        border: lightSurface ? "2.5px solid rgba(30, 29, 27, 0.16)" : "1.5px solid rgba(255, 255, 255, 0.12)",
         fontFamily: V5_FONTS.sans,
         display: "flex",
         flexWrap: "wrap",
         justifyContent: "center",
         alignItems: "center",
-        gap: compact ? "6px 9px" : "6px 9px",
-        minHeight: compact ? 84 : 62,
+        gap: compact ? "6px 12px" : "6px 10px",
+        minHeight: compact ? 116 : 70,
         opacity: phraseOpacity,
         transform: `translateY(${phraseY}px)`,
+        boxShadow: lightSurface ? "0 8px 24px rgba(30,29,27,0.12)" : "0 10px 28px rgba(0,0,0,0.65)",
       }}
     >
       {phrase.words.map((w, localIdx) => {
         const cleanWord = w.replace(/[.,!?;:"'()—–]/g, "").toLowerCase();
         const isHL = hlSet.has(cleanWord) || /^\d+[\d.,/%]*$/.test(cleanWord);
-        // Smooth gradual word reveal (0.48 -> 1.0 over 1.2 word steps, no flashing!)
-        const wordReveal = interpolate(revealCursor, [localIdx - 0.3, localIdx + 0.8], [0.46, 1], {
+        // Smooth crisp word reveal (0.58 -> 1.0 so upcoming words stay clearly legible)
+        const wordReveal = interpolate(revealCursor, [localIdx - 0.3, localIdx + 0.7], [0.58, 1], {
           extrapolateLeft: "clamp",
           extrapolateRight: "clamp",
         });
@@ -172,14 +177,16 @@ export const KineticCaptionV5: React.FC<KineticCaptionV5Props> = ({
           <span
             key={`${activePhraseIdx}-${localIdx}-${w}`}
             style={{
-              fontSize: compact ? 31 : 27,
-              fontWeight: isHL ? 700 : 600,
-              lineHeight: 1.34,
-              color: isHL && wordReveal > 0.85 ? accentColor : textColor,
+              fontSize: compact ? 48 : 34,
+              fontWeight: isHL ? 900 : 800,
+              lineHeight: 1.22,
+              color: isHL && wordReveal > 0.82 ? accentColor : textColor,
               opacity: wordReveal,
-              textShadow: lightSurface ? "none" : "0 3px 18px rgba(0,0,0,0.96), 0 1px 4px rgba(0,0,0,0.95)",
+              textShadow: lightSurface
+                ? "none"
+                : "0 4px 16px rgba(0,0,0,0.98), 0 1px 4px rgba(0,0,0,0.98)",
               display: "inline-block",
-              letterSpacing: -0.1,
+              letterSpacing: -0.3,
             }}
           >
             {w}

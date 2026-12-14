@@ -28,6 +28,60 @@ const SCHEDULE_FILES: Record<ChannelKey, string> = Object.fromEntries(
   ])
 ) as Record<ChannelKey, string>;
 
+const FB_POSTS_FILES: Record<ChannelKey, string> = Object.fromEntries(
+  CHANNEL_KEYS.map((ch) => [
+    ch,
+    path.join(REPO_ROOT, "content", "fb_posts", ch, "posts_batch_01.json"),
+  ])
+) as Record<ChannelKey, string>;
+
+interface RawFbPost {
+  id: string;
+  type?: "photo" | "carousel" | string;
+  title?: string;
+  topic?: string;
+  suggested_slot?: string;
+  images?: string[];
+  message?: string;
+  first_comment?: string | null;
+  linked_episode?: string | null;
+  status?: string;
+  publish_result?: Record<string, unknown> | null;
+}
+
+interface RawFbPostsBatch {
+  batch_id?: string;
+  channel?: string;
+  channel_name?: string;
+  updated_at?: string;
+  posts?: RawFbPost[];
+}
+
+function loadFbPostsByChannel() {
+  return Object.fromEntries(
+    CHANNEL_KEYS.map((ch) => {
+      const batch = readJsonSafe<RawFbPostsBatch | null>(FB_POSTS_FILES[ch], null);
+      if (!batch || !Array.isArray(batch.posts)) {
+        return [ch, null];
+      }
+      const enrichedPosts = batch.posts.map((post) => {
+        const imgs = Array.isArray(post.images) ? post.images : [];
+        const imageStatuses = imgs.map((imgRel) => {
+          const abs = path.isAbsolute(imgRel) ? imgRel : path.join(REPO_ROOT, imgRel);
+          return { path: imgRel, exists: fs.existsSync(abs) };
+        });
+        return {
+          ...post,
+          images: imgs,
+          imageStatuses,
+          allImagesExist: imageStatuses.length > 0 && imageStatuses.every((s) => s.exists),
+        };
+      });
+      return [ch, { ...batch, posts: enrichedPosts }];
+    })
+  );
+}
+
 function readJsonSafe<T>(filePath: string, fallback: T): T {
   try {
     if (fs.existsSync(filePath)) {
@@ -112,6 +166,7 @@ export async function GET(req: NextRequest) {
     CHANNEL_KEYS.map((ch) => [ch, readJsonSafe<unknown | null>(SCHEDULE_FILES[ch], null)])
   ) as Record<ChannelKey, unknown | null>;
   const schedule = schedules.bhtl;
+  const fbPosts = loadFbPostsByChannel();
 
   if (episodeId) {
     try {
@@ -129,14 +184,15 @@ export async function GET(req: NextRequest) {
         history,
         schedule,
         schedules,
+        fbPosts,
       });
     } catch (e: unknown) {
       const msg = e instanceof Error ? e.message : String(e);
-      return NextResponse.json({ ...status, previewError: msg, history, schedule, schedules });
+      return NextResponse.json({ ...status, previewError: msg, history, schedule, schedules, fbPosts });
     }
   }
 
-  return NextResponse.json({ ...status, history, schedule, schedules });
+  return NextResponse.json({ ...status, history, schedule, schedules, fbPosts });
 }
 
 export async function POST(req: NextRequest) {
@@ -214,6 +270,58 @@ export async function POST(req: NextRequest) {
       const jsonStart = out.indexOf("{");
       const parsed = jsonStart >= 0 ? JSON.parse(out.slice(jsonStart)) : { ok: true };
       return NextResponse.json({ ok: true, auth: parsed, ...getChannelStatuses() });
+    }
+
+    if (action === "publish_fb_post") {
+      const ch = String(body.channel || "bhtl").trim().toLowerCase();
+      const postId = String(body.postId || "").trim();
+      const images: string[] = Array.isArray(body.images)
+        ? body.images.map((x: unknown) => String(x).trim()).filter(Boolean)
+        : [];
+
+      if (!postId && images.length === 0) {
+        return NextResponse.json(
+          { ok: false, error: "Cần truyền postId hoặc danh sách images để đăng bài Facebook." },
+          { status: 400 }
+        );
+      }
+
+      const args = ["--channel", ch];
+      if (postId) args.push("--post-id", postId);
+      if (images.length > 0) args.push("--images", images.join(","));
+      if (typeof body.message === "string" && body.message.trim()) {
+        args.push("--message", body.message);
+      }
+      if (typeof body.publishAt === "string" && body.publishAt.trim()) {
+        args.push("--publish-at", body.publishAt.trim());
+      }
+      if (typeof body.firstComment === "string" && body.firstComment.trim()) {
+        args.push("--first-comment", body.firstComment.trim());
+      }
+      if (body.dryRun) {
+        args.push("--dry-run");
+      }
+
+      try {
+        const out = await runPython("pipeline/publish_facebook_post.py", args, 180000);
+        const jsonStart = out.indexOf("{");
+        const parsed = jsonStart >= 0 ? JSON.parse(out.slice(jsonStart)) : { ok: false, raw: out };
+        return NextResponse.json({ ...parsed, fbPosts: loadFbPostsByChannel() });
+      } catch (err: unknown) {
+        const execErr = err as { stdout?: string; stderr?: string; message?: string };
+        const stdoutText = typeof execErr?.stdout === "string" ? execErr.stdout.trim() : "";
+        const jsonStart = stdoutText.indexOf("{");
+        if (jsonStart >= 0) {
+          try {
+            const parsedErr = JSON.parse(stdoutText.slice(jsonStart));
+            return NextResponse.json(parsedErr, { status: 400 });
+          } catch {
+            // fall through
+          }
+        }
+        const msg = execErr?.stderr?.trim() || execErr?.message || String(err);
+        return NextResponse.json({ ok: false, error: msg }, { status: 500 });
+      }
     }
 
     if (action === "run_schedule") {

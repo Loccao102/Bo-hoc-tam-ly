@@ -180,9 +180,9 @@ const VnGeoBeatScene: React.FC<{ bundle: ShowrunnerBundle; beat: ShowrunnerBeat;
       <div
         style={{
           position: "absolute",
-          left: isLong ? 68 : 48,
-          right: isLong ? 240 : 48,
-          bottom: isLong ? 44 : 108,
+          left: isLong ? 68 : 34,
+          right: isLong ? 240 : 34,
+          bottom: isLong ? 44 : 168,
           zIndex: 20,
         }}
       >
@@ -197,28 +197,63 @@ const VnGeoBeatScene: React.FC<{ bundle: ShowrunnerBundle; beat: ShowrunnerBeat;
         />
       </div>
 
-      {/* Compact Paper-Cut BullHost Sticker (Reduced Scale so Map & Typography Lead) */}
+      {/* Signature Bò Địa Lý Medallion Badge (Cohesive Bò Brand Identity!) */}
       {mapping && (
         <div
           style={{
             position: "absolute",
-            right: isLong ? 26 : 16,
-            bottom: isLong ? 16 : 228,
+            right: isLong ? 30 : 24,
+            bottom: isLong ? 24 : 322,
             zIndex: 22,
-            opacity: 0.94,
-            filter: "drop-shadow(0 10px 18px rgba(0,0,0,0.68))",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
           }}
         >
-          <BullHost
-            mood={mapping.mood}
-            pose={mapping.pose}
-            prop={mapping.prop}
-            outfit="explorer"
-            lookAt={mapping.lookAt}
-            mouthOpen={mouthOpen}
-            chalkMode={false}
-            scale={isLong ? 0.48 : 0.40}
-          />
+          <div
+            style={{
+              width: isLong ? 160 : 178,
+              height: isLong ? 160 : 178,
+              borderRadius: "50%",
+              background: "radial-gradient(circle at 50% 42%, #F8FAFC 0%, #E0F2FE 100%)",
+              border: `5px solid ${SKY_LIGHT}`,
+              boxShadow: "0 0 0 3px #0B1622, 0 12px 26px rgba(0,0,0,0.72)",
+              overflow: "hidden",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+            }}
+          >
+            <div style={{ transform: "translateY(24px)" }}>
+              <BullHost
+                mood={mapping.mood}
+                pose={mapping.pose}
+                prop={mapping.prop}
+                outfit="explorer"
+                lookAt={mapping.lookAt}
+                mouthOpen={mouthOpen}
+                chalkMode={false}
+                scale={isLong ? 0.54 : 0.58}
+              />
+            </div>
+          </div>
+          <div
+            style={{
+              marginTop: -16,
+              zIndex: 2,
+              padding: "4px 14px",
+              borderRadius: 999,
+              backgroundColor: "#0B1622",
+              border: `2.5px solid ${SKY_LIGHT}`,
+              fontFamily: V5_FONTS.mono,
+              fontSize: isLong ? 13.5 : 15,
+              fontWeight: 900,
+              letterSpacing: 1.0,
+              color: SKY_LIGHT,
+            }}
+          >
+            BÒ ĐỊA LÝ
+          </div>
         </div>
       )}
     </AbsoluteFill>

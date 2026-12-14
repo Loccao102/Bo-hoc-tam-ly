@@ -19,23 +19,23 @@ from typing import Any
 CHANNEL_RULES: dict[str, dict[str, Any]] = {
     "global-geo": {
         "uses_mascot": False,
-        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "KenBurnsPhoto"},
     },
     "vn-geo": {
         "uses_mascot": True,
-        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "KenBurnsPhoto"},
     },
     "vn-history": {
         "uses_mascot": True,
-        "allowed": {"TacticalBattleV5", "GeoMapV5", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+        "allowed": {"TacticalBattleV5", "GeoMapV5", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "KenBurnsPhoto"},
     },
     "global-history": {
         "uses_mascot": False,
-        "allowed": {"TacticalBattleV5", "GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "SplitCompare", "KenBurnsPhoto"},
+        "allowed": {"TacticalBattleV5", "GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "KenBurnsPhoto"},
     },
     "global-biz": {
         "uses_mascot": False,
-        "allowed": {"LineChart", "BarChart", "CostBreakdown", "NewspaperZoom", "KenBurnsPhoto", "ParallaxArchive25D", "SplitCompare"},
+        "allowed": {"LineChart", "BarChart", "CostBreakdown", "NewspaperZoom", "KenBurnsPhoto", "ParallaxArchive25D"},
     },
     "vn-sport": {
         "uses_mascot": False,
@@ -47,7 +47,6 @@ CHANNEL_RULES: dict[str, dict[str, Any]] = {
             "SocialBuzz",
             "BarChart",
             "LineChart",
-            "SplitCompare",
             "NewspaperZoom",
             "ParallaxArchive25D",
             "KenBurnsPhoto",
@@ -55,7 +54,7 @@ CHANNEL_RULES: dict[str, dict[str, Any]] = {
     },
     "vn-teardown": {
         "uses_mascot": True,
-        "allowed": {"ExplodedLayer", "CostBreakdown", "BarChart", "LineChart", "SplitCompare", "NewspaperZoom", "ParallaxArchive25D", "KenBurnsPhoto"},
+        "allowed": {"ExplodedLayer", "CostBreakdown", "BarChart", "LineChart", "NewspaperZoom", "ParallaxArchive25D", "KenBurnsPhoto"},
     },
 }
 
@@ -75,6 +74,20 @@ def validate_episode(ep_path: Path) -> list[str]:
         bid = beat.get("id") or f"beat_{idx + 1}"
         mod = str(beat.get("visual_module") or "KenBurnsPhoto")
         vp = beat.get("visualProps") or {}
+
+        if mod == "SplitCompare":
+            errors.append(
+                f"[{bid}] 'SplitCompare' (2-column empty VS box) is permanently BANNED across all channels. "
+                "Use ParallaxArchive25D, BarChart, LineChart, CostBreakdown, NewspaperZoom, TacticalPitch, GeoMapV5, or TacticalBattleV5."
+            )
+            continue
+
+        ann_list = vp.get("annotations") or []
+        if any(isinstance(a, dict) and str(a.get("type") or "").lower() == "circle" for a in ann_list):
+            errors.append(
+                f"[{bid}] Floating 'circle' annotations over images are permanently BANNED across all channels. "
+                "Remove annotations with type='circle' and use clean framing, tactical diagrams, or illustrated scenes instead."
+            )
 
         if mod not in rule["allowed"]:
             errors.append(f"[{bid}] Module '{mod}' is NOT allowed in isolated channel '{channel}'.")

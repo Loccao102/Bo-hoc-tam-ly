@@ -2,7 +2,7 @@
   "channel": "bhtl",
   "timezone": "+07:00",
   "created_at": "2026-12-10T15:15:00+07:00",
-  "note": "Lich dang 14 ngay (12/12 - 25/12/2026), moi ngay 2 tap (11:30 & 18:30/20:00) gom ca Shorts va Long-form + dong bo S11 & S05 len FB.",
+  "note": "Lich dang BHTL (11/12 - 31/12/2026), moi ngay 2 tap (11:30 & 18:30/20:00) gom ca Shorts va Long-form + dong bo S11 & S05 len FB.",
   "items": [
     {
       "slot": "2026-12-11T18:45:00+07:00",
@@ -236,8 +236,11 @@
           "uploaded_at": "2026-12-10T08:22:49.702808+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-14T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:42:04.926669+00:00"
         }
       }
     },
@@ -267,8 +270,11 @@
           "uploaded_at": "2026-12-10T08:23:45.070205+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-15T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:42:16.871774+00:00"
         }
       }
     },
@@ -298,8 +304,11 @@
           "uploaded_at": "2026-12-10T08:25:25.590550+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-15T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:42:34.280777+00:00"
         }
       }
     },
@@ -329,8 +338,11 @@
           "uploaded_at": "2026-12-10T08:26:59.842250+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-16T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:42:46.127361+00:00"
         }
       }
     },
@@ -360,8 +372,11 @@
           "uploaded_at": "2026-12-10T08:28:13.120479+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-16T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:43:02.882777+00:00"
         }
       }
     },
@@ -391,8 +406,11 @@
           "uploaded_at": "2026-12-10T08:29:21.541928+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-17T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:43:14.446095+00:00"
         }
       }
     },
@@ -440,8 +458,11 @@
           "uploaded_at": "2026-12-10T08:33:39.724764+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-18T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:43:28.784034+00:00"
         }
       }
     },
@@ -471,8 +492,11 @@
           "uploaded_at": "2026-12-10T08:34:41.871430+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-18T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:43:41.565306+00:00"
         }
       }
     },
@@ -502,8 +526,11 @@
           "uploaded_at": "2026-12-10T08:35:41.672606+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-19T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:43:53.245418+00:00"
         }
       }
     },
@@ -534,7 +561,8 @@
         },
         "tiktok": {
           "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "quota_wait": true,
+          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
         }
       }
     },
@@ -730,8 +758,11 @@
           "uploaded_at": "2026-12-10T08:42:28.637471+00:00"
         },
         "facebook": {
-          "ok": false,
-          "error": "Meta Graph API HTTP 400: {\"error\":{\"message\":\"\\u0110\\u1ec3 b\\u1ea3o v\\u1ec7 c\\u1ed9ng \\u0111\\u1ed3ng kh\\u1ecfi spam, ch\\u00fang t\\u00f4i gi\\u1edbi h\\u1ea1n t\\u1ea7n su\\u1ea5t b\\u1ea1n \\u0111\\u0103ng b\\u00e0i, b\\u00ecnh lu\\u1eadn ho\\u1eb7c l\\u00e0m c\\u00e1c vi\\u1ec7c kh\\u00e1c trong kho\\u1ea3ng th\\u1"
+          "ok": true,
+          "url": "https://www.facebook.com/reel/3306307836426423",
+          "video_id": "3306307836426423",
+          "scheduled_at": "2026-12-23T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:36:24.312803+00:00"
         },
         "tiktok": {
           "ok": false,
@@ -758,8 +789,11 @@
           "uploaded_at": "2026-12-10T08:42:58.085748+00:00"
         },
         "facebook": {
-          "ok": false,
-          "error": "Meta Graph API HTTP 400: {\"error\":{\"message\":\"\\u0110\\u1ec3 b\\u1ea3o v\\u1ec7 c\\u1ed9ng \\u0111\\u1ed3ng kh\\u1ecfi spam, ch\\u00fang t\\u00f4i gi\\u1edbi h\\u1ea1n t\\u1ea7n su\\u1ea5t b\\u1ea1n \\u0111\\u0103ng b\\u00e0i, b\\u00ecnh lu\\u1eadn ho\\u1eb7c l\\u00e0m c\\u00e1c vi\\u1ec7c kh\\u00e1c trong kho\\u1ea3ng th\\u1"
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1859022128620836",
+          "video_id": "1859022128620836",
+          "scheduled_at": "2026-12-23T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:36:53.537737+00:00"
         },
         "tiktok": {
           "ok": false,
@@ -786,8 +820,11 @@
           "uploaded_at": "2026-12-10T08:43:22.398494+00:00"
         },
         "facebook": {
-          "ok": false,
-          "error": "Meta Graph API HTTP 400: {\"error\":{\"message\":\"\\u0110\\u1ec3 b\\u1ea3o v\\u1ec7 c\\u1ed9ng \\u0111\\u1ed3ng kh\\u1ecfi spam, ch\\u00fang t\\u00f4i gi\\u1edbi h\\u1ea1n t\\u1ea7n su\\u1ea5t b\\u1ea1n \\u0111\\u0103ng b\\u00e0i, b\\u00ecnh lu\\u1eadn ho\\u1eb7c l\\u00e0m c\\u00e1c vi\\u1ec7c kh\\u00e1c trong kho\\u1ea3ng th\\u1"
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1786672892394651",
+          "video_id": "1786672892394651",
+          "scheduled_at": "2026-12-24T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:37:26.358443+00:00"
         },
         "tiktok": {
           "ok": false,
@@ -832,8 +869,11 @@
           "uploaded_at": "2026-12-10T08:44:31.101101+00:00"
         },
         "facebook": {
-          "ok": false,
-          "error": "Meta Graph API HTTP 400: {\"error\":{\"message\":\"\\u0110\\u1ec3 b\\u1ea3o v\\u1ec7 c\\u1ed9ng \\u0111\\u1ed3ng kh\\u1ecfi spam, ch\\u00fang t\\u00f4i gi\\u1edbi h\\u1ea1n t\\u1ea7n su\\u1ea5t b\\u1ea1n \\u0111\\u0103ng b\\u00e0i, b\\u00ecnh lu\\u1eadn ho\\u1eb7c l\\u00e0m c\\u00e1c vi\\u1ec7c kh\\u00e1c trong kho\\u1ea3ng th\\u1"
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1529386192628886",
+          "video_id": "1529386192628886",
+          "scheduled_at": "2026-12-25T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:37:47.385426+00:00"
         },
         "tiktok": {
           "ok": false,
@@ -860,13 +900,295 @@
           "uploaded_at": "2026-12-10T08:45:22.911140+00:00"
         },
         "facebook": {
-          "ok": false,
-          "error": "Meta Graph API HTTP 400: {\"error\":{\"message\":\"\\u0110\\u1ec3 b\\u1ea3o v\\u1ec7 c\\u1ed9ng \\u0111\\u1ed3ng kh\\u1ecfi spam, ch\\u00fang t\\u00f4i gi\\u1edbi h\\u1ea1n t\\u1ea7n su\\u1ea5t b\\u1ea1n \\u0111\\u0103ng b\\u00e0i, b\\u00ecnh lu\\u1eadn ho\\u1eb7c l\\u00e0m c\\u00e1c vi\\u1ec7c kh\\u00e1c trong kho\\u1ea3ng th\\u1"
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1140412962127175",
+          "video_id": "1140412962127175",
+          "scheduled_at": "2026-12-25T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:38:09.937940+00:00"
         },
         "tiktok": {
           "ok": false,
           "quota_wait": true,
           "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-26T11:30:00+07:00",
+      "episode": "BHTL-S33",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng giải ức chế: Ngoài đời hiền khô, lên mạng hóa 'chiến thần bàn phím'?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/bjqujn1wpLo",
+          "video_id": "bjqujn1wpLo",
+          "scheduled_at": "2026-12-26T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:23:12.285084+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1719062033158579",
+          "video_id": "1719062033158579",
+          "scheduled_at": "2026-12-26T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:38:29.529875+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-26T18:30:00+07:00",
+      "episode": "BHTL-S91",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "3 phút đầu khi cãi nhau quyết định cả cuộc tranh luận: Cách cãi để hiểu nhau hơn",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/SNjuI07gDrA",
+          "video_id": "SNjuI07gDrA",
+          "scheduled_at": "2026-12-26T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:23:48.061554+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1392816726123559",
+          "video_id": "1392816726123559",
+          "scheduled_at": "2026-12-26T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:38:51.377935+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-27T11:30:00+07:00",
+      "episode": "BHTL-S34",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Vì sao người Việt ngại khen sợ 'thảo mai', được khen lại vội xua 'có gì đâu'?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/c_pSDVvtDM0",
+          "video_id": "c_pSDVvtDM0",
+          "scheduled_at": "2026-12-27T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:24:36.851822+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1219996194302532",
+          "video_id": "1219996194302532",
+          "scheduled_at": "2026-12-27T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:39:10.477666+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-27T20:00:00+07:00",
+      "episode": "BHTL-L06",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Khoa học về sự trì hoãn: Tại sao bạn biết việc rất quan trọng nhưng vẫn lướt điện thoại?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/x6bIv2XS46M",
+          "video_id": "x6bIv2XS46M",
+          "scheduled_at": "2026-12-27T20:00:00+07:00",
+          "uploaded_at": "2026-12-14T02:25:46.856433+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-28T11:30:00+07:00",
+      "episode": "BHTL-S52",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng Zoom Fatigue: Vì sao họp online 1 tiếng sập nguồn hơn họp công ty 3 tiếng?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/jFRUVsdYK9M",
+          "video_id": "jFRUVsdYK9M",
+          "scheduled_at": "2026-12-28T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:26:17.189161+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1659729198967030",
+          "video_id": "1659729198967030",
+          "scheduled_at": "2026-12-28T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:39:37.124676+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-28T18:30:00+07:00",
+      "episode": "BHTL-S92",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tâm lý thử lòng người yêu (Secret Tests): Càng giận dỗi nói ngược càng dễ toang?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/5MWcXFhOnoM",
+          "video_id": "5MWcXFhOnoM",
+          "scheduled_at": "2026-12-28T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:26:55.193849+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/2439604906444379",
+          "video_id": "2439604906444379",
+          "scheduled_at": "2026-12-28T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:39:56.664032+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-29T11:30:00+07:00",
+      "episode": "BHTL-S93",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "\"Trái dấu hút nhau\" hay \"Nồi nào úp vung nấy\"? Nghiên cứu 133 đặc điểm chốt đáp án",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/5D919_zwHog",
+          "video_id": "5D919_zwHog",
+          "scheduled_at": "2026-12-29T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:27:36.016002+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1550942370416280",
+          "video_id": "1550942370416280",
+          "scheduled_at": "2026-12-29T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:40:17.748131+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-29T18:30:00+07:00",
+      "episode": "BHTL-S94",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "So người yêu mình với người yêu nhà người ta trên TikTok: Bẫy phá nát tình yêu",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/-JYZB60YiPw",
+          "video_id": "-JYZB60YiPw",
+          "scheduled_at": "2026-12-29T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:28:31.363555+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1155336997207206",
+          "video_id": "1155336997207206",
+          "scheduled_at": "2026-12-29T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:40:39.464596+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-30T11:30:00+07:00",
+      "episode": "BHTL-S95",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng Sức hút chí mạng: Vì sao nét mê nhất lúc mới yêu lại thành thứ bực nhất?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/dqC5tKuPacs",
+          "video_id": "dqC5tKuPacs",
+          "scheduled_at": "2026-12-30T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:29:18.826322+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/2390706895073259",
+          "video_id": "2390706895073259",
+          "scheduled_at": "2026-12-30T11:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:40:58.445897+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-30T18:30:00+07:00",
+      "episode": "BHTL-S96",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Con số 86% vs 33% trong tình yêu: Hạnh phúc nằm ở cách đáp \"Ê nhìn con mèo kìa!\"",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/y6JRXvvBVRc",
+          "video_id": "y6JRXvvBVRc",
+          "scheduled_at": "2026-12-30T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:29:58.800156+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1900037411153345",
+          "video_id": "1900037411153345",
+          "scheduled_at": "2026-12-30T18:30:00+07:00",
+          "uploaded_at": "2026-12-14T02:41:18.754794+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-31T20:00:00+07:00",
+      "episode": "BHTL-L07",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Nghệ thuật thuyết phục và thao túng: 6 vũ khí tâm lý Cialdini trong đời sống",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/4VitfSNU73Q",
+          "video_id": "4VitfSNU73Q",
+          "scheduled_at": "2026-12-31T20:00:00+07:00",
+          "uploaded_at": "2026-12-14T02:31:44.251622+00:00"
         }
       }
     }

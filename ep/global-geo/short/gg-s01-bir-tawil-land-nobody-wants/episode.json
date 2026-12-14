@@ -18,40 +18,127 @@
       "headline": "2,060 KM² Nobody Will Claim",
       "statCallout": "0 SOVEREIGN CLAIMS ON EARTH",
       "narration": "Every border war starts because two countries want the same land — so why is there a desert between Egypt and Sudan neither country dares claim?",
-      "highlight_words": ["Egypt", "Sudan", "neither", "claim"],
+      "highlight_words": [
+        "Egypt",
+        "Sudan",
+        "neither",
+        "claim"
+      ],
       "visualProps": {
         "projection": "mercator",
-        "fromCenter": [30.0, 27.0],
-        "center": [34.4, 22.4],
+        "fromCenter": [
+          30.0,
+          27.0
+        ],
+        "center": [
+          34.4,
+          22.4
+        ],
         "fromScale": 900,
         "scale": 1950,
-        "highlightIsoCodes": ["818", "729"],
+        "highlightIsoCodes": [
+          "818",
+          "729"
+        ],
         "zones": [
           {
-            "points": [[33.25, 22.0], [34.18, 22.0], [34.05, 21.4], [33.35, 21.4]],
+            "points": [
+              [
+                33.25,
+                22.0
+              ],
+              [
+                34.18,
+                22.0
+              ],
+              [
+                34.05,
+                21.4
+              ],
+              [
+                33.35,
+                21.4
+              ]
+            ],
             "fill": "rgba(220, 38, 38, 0.36)",
             "stroke": "#EF4444",
             "label": "BIR TAWIL"
           },
           {
-            "points": [[34.2, 22.0], [36.9, 22.0], [35.65, 23.15]],
+            "points": [
+              [
+                34.2,
+                22.0
+              ],
+              [
+                36.9,
+                22.0
+              ],
+              [
+                35.65,
+                23.15
+              ]
+            ],
             "fill": "rgba(245, 158, 11, 0.30)",
             "stroke": "#F59E0B",
             "label": "HALA'IB (10X)"
           }
         ],
         "pins": [
-          { "label": "Cairo (Egypt)", "lon": 31.24, "lat": 30.04, "tag": "NORTH" },
-          { "label": "Bir Tawil", "lon": 33.74, "lat": 21.72, "tag": "UNCLAIMED", "isDanger": true },
-          { "label": "Hala'ib Triangle", "lon": 35.8, "lat": 22.5, "tag": "DISPUTED", "isDanger": true },
-          { "label": "Khartoum (Sudan)", "lon": 32.56, "lat": 15.5, "tag": "SOUTH" }
+          {
+            "label": "Cairo (Egypt)",
+            "lon": 31.24,
+            "lat": 30.04,
+            "tag": "NORTH"
+          },
+          {
+            "label": "Bir Tawil",
+            "lon": 33.74,
+            "lat": 21.72,
+            "tag": "UNCLAIMED",
+            "isDanger": true
+          },
+          {
+            "label": "Hala'ib Triangle",
+            "lon": 35.8,
+            "lat": 22.5,
+            "tag": "DISPUTED",
+            "isDanger": true
+          },
+          {
+            "label": "Khartoum (Sudan)",
+            "lon": 32.56,
+            "lat": 15.5,
+            "tag": "SOUTH"
+          }
         ],
         "routes": [
-          { "from": [29.5, 22.0], "via": [34.0, 22.0], "to": [38.2, 22.0], "label": "22nd Parallel", "color": "#44403C", "dashed": true }
+          {
+            "from": [
+              29.5,
+              22.0
+            ],
+            "via": [
+              34.0,
+              22.0
+            ],
+            "to": [
+              38.2,
+              22.0
+            ],
+            "label": "22nd Parallel",
+            "color": "#44403C",
+            "dashed": true
+          }
         ],
         "reliefMap": {
           "src": "maps/gg-s01-bir-tawil-land-nobody-wants/b01_relief.jpg",
-          "bounds": [-22.5, -21.94305, 90.0, 74.01954],
+          "bounds": [
+            -22.5,
+            -21.94305,
+            90.0,
+            74.01954
+          ],
           "zoom": 4
         }
       }
@@ -65,12 +152,24 @@
       "headline": "Bigger Than Tokyo. Zero Citizens.",
       "statCallout": "2,060 KM² · 0 RESIDENTS",
       "narration": "It is called Bir Tawil: bigger than Tokyo, with zero roads, zero police, and zero national flags flying over its sand.",
-      "highlight_words": ["Bir", "Tawil", "Tokyo", "zero"],
+      "highlight_words": [
+        "Bir",
+        "Tawil",
+        "Tokyo",
+        "zero"
+      ],
       "asset_path": "art/gg-s01/nubian_desert.jpg",
       "source_credit": "Wikimedia Commons / Vyacheslav Argenberg (CC BY 4.0)",
       "visualProps": {
         "annotations": [
-          { "type": "underline", "x": 50, "y": 74, "w": 38, "color": "#D97706", "label": "0 CITIZENS" }
+          {
+            "type": "underline",
+            "x": 50,
+            "y": 74,
+            "w": 38,
+            "color": "#D97706",
+            "label": "0 CITIZENS"
+          }
         ],
         "caption": "2,060 square kilometers of empty Nubian Desert between Egypt and Sudan."
       }
@@ -84,13 +183,14 @@
       "headline": "Two Clashing Imperial Maps",
       "statCallout": "CAIRO TREATY LINE",
       "narration": "This geographic paradox began with two clashing British colonial maps drawn just three years apart in Cairo.",
-      "highlight_words": ["clashing", "colonial", "three"],
+      "highlight_words": [
+        "clashing",
+        "colonial",
+        "three"
+      ],
       "asset_path": "art/gg-s01/bir_tawil_border_map.png",
       "source_credit": "U.S. Army Map Service Historical Border Chart (Public Domain)",
       "visualProps": {
-        "annotations": [
-          { "type": "circle", "x": 46, "y": 58, "r": 115, "color": "#DC2626", "label": "BORDER TRAP" }
-        ],
         "caption": "Imperial administrators drew two contradictory lines across the same desert."
       }
     },
@@ -103,32 +203,94 @@
       "headline": "Britain Sliced the Desert With a Ruler",
       "statCallout": "1899: BIR TAWIL → SUDAN",
       "narration": "In 1899, Britain ruled the border straight along the 22nd parallel — placing Hala'ib in Egypt and barren Bir Tawil in Sudan.",
-      "highlight_words": ["1899", "22nd", "Egypt", "Sudan"],
+      "highlight_words": [
+        "1899",
+        "22nd",
+        "Egypt",
+        "Sudan"
+      ],
       "visualProps": {
         "projection": "mercator",
-        "fromCenter": [34.0, 22.8],
-        "center": [34.8, 22.0],
+        "fromCenter": [
+          34.0,
+          22.8
+        ],
+        "center": [
+          34.8,
+          22.0
+        ],
         "fromScale": 2100,
         "scale": 6500,
-        "highlightIsoCodes": ["818"],
+        "highlightIsoCodes": [
+          "818"
+        ],
         "zones": [
           {
-            "points": [[33.25, 22.0], [34.18, 22.0], [34.05, 21.4], [33.35, 21.4]],
+            "points": [
+              [
+                33.25,
+                22.0
+              ],
+              [
+                34.18,
+                22.0
+              ],
+              [
+                34.05,
+                21.4
+              ],
+              [
+                33.35,
+                21.4
+              ]
+            ],
             "fill": "rgba(220, 38, 38, 0.34)",
             "stroke": "#EF4444",
             "label": "BIR TAWIL → SUDAN"
           }
         ],
         "pins": [
-          { "label": "Hala'ib → Egypt", "lon": 36.2, "lat": 22.45, "tag": "1899 MAP" },
-          { "label": "Bir Tawil → Sudan", "lon": 33.74, "lat": 21.55, "tag": "1899 MAP", "isDanger": true }
+          {
+            "label": "Hala'ib → Egypt",
+            "lon": 36.2,
+            "lat": 22.45,
+            "tag": "1899 MAP"
+          },
+          {
+            "label": "Bir Tawil → Sudan",
+            "lon": 33.74,
+            "lat": 21.55,
+            "tag": "1899 MAP",
+            "isDanger": true
+          }
         ],
         "routes": [
-          { "from": [30.9, 22.0], "via": [34.8, 22.0], "to": [38.6, 22.0], "label": "1899 Border (22°N)", "color": "#D97706", "dashed": false }
+          {
+            "from": [
+              30.9,
+              22.0
+            ],
+            "via": [
+              34.8,
+              22.0
+            ],
+            "to": [
+              38.6,
+              22.0
+            ],
+            "label": "1899 Border (22°N)",
+            "color": "#D97706",
+            "dashed": false
+          }
         ],
         "reliefMap": {
           "src": "maps/gg-s01-bir-tawil-land-nobody-wants/b04_relief.jpg",
-          "bounds": [0.0, -11.1784, 67.5, 48.9225],
+          "bounds": [
+            0.0,
+            -11.1784,
+            67.5,
+            48.9225
+          ],
           "zoom": 5
         }
       }
@@ -142,39 +304,131 @@
       "headline": "Then 1902 Swapped Both Territories",
       "statCallout": "1902: BIR TAWIL → EGYPT",
       "narration": "Three years later in 1902, officials redrew tribal borders: swapping Bir Tawil to Egypt and coastal Hala'ib to Sudan — without repealing 1899.",
-      "highlight_words": ["1902", "swapped", "Egypt", "Sudan"],
+      "highlight_words": [
+        "1902",
+        "swapped",
+        "Egypt",
+        "Sudan"
+      ],
       "visualProps": {
         "projection": "mercator",
-        "fromCenter": [34.8, 22.0],
-        "center": [34.8, 22.3],
+        "fromCenter": [
+          34.8,
+          22.0
+        ],
+        "center": [
+          34.8,
+          22.3
+        ],
         "fromScale": 6500,
         "scale": 6500,
-        "highlightIsoCodes": ["818", "729"],
+        "highlightIsoCodes": [
+          "818",
+          "729"
+        ],
         "zones": [
           {
-            "points": [[33.25, 22.0], [34.18, 22.0], [34.05, 21.4], [33.35, 21.4]],
+            "points": [
+              [
+                33.25,
+                22.0
+              ],
+              [
+                34.18,
+                22.0
+              ],
+              [
+                34.05,
+                21.4
+              ],
+              [
+                33.35,
+                21.4
+              ]
+            ],
             "fill": "rgba(217, 119, 6, 0.34)",
             "stroke": "#D97706",
             "label": "TO EGYPT (1902)"
           },
           {
-            "points": [[34.2, 22.0], [36.9, 22.0], [35.65, 23.15]],
+            "points": [
+              [
+                34.2,
+                22.0
+              ],
+              [
+                36.9,
+                22.0
+              ],
+              [
+                35.65,
+                23.15
+              ]
+            ],
             "fill": "rgba(220, 38, 38, 0.32)",
             "stroke": "#EF4444",
             "label": "TO SUDAN (1902)"
           }
         ],
         "pins": [
-          { "label": "Bir Tawil → Egypt", "lon": 33.74, "lat": 21.35, "tag": "1902 REDRAW", "isDanger": true },
-          { "label": "Hala'ib → Sudan", "lon": 36.1, "lat": 22.75, "tag": "1902 REDRAW", "isDanger": true }
+          {
+            "label": "Bir Tawil → Egypt",
+            "lon": 33.74,
+            "lat": 21.35,
+            "tag": "1902 REDRAW",
+            "isDanger": true
+          },
+          {
+            "label": "Hala'ib → Sudan",
+            "lon": 36.1,
+            "lat": 22.75,
+            "tag": "1902 REDRAW",
+            "isDanger": true
+          }
         ],
         "routes": [
-          { "from": [33.2, 22.0], "via": [33.65, 20.4], "to": [34.1, 22.0], "label": "1902 Dip", "color": "#DC2626" },
-          { "from": [34.1, 22.0], "via": [35.65, 24.3], "to": [37.2, 22.0], "label": "1902 Peak", "color": "#DC2626", "dashed": true }
+          {
+            "from": [
+              33.2,
+              22.0
+            ],
+            "via": [
+              33.65,
+              20.4
+            ],
+            "to": [
+              34.1,
+              22.0
+            ],
+            "label": "1902 Dip",
+            "color": "#DC2626"
+          },
+          {
+            "from": [
+              34.1,
+              22.0
+            ],
+            "via": [
+              35.65,
+              24.3
+            ],
+            "to": [
+              37.2,
+              22.0
+            ],
+            "label": "1902 Peak",
+            "color": "#DC2626",
+            "dashed": true
+          }
         ],
         "reliefMap": {
           "src": "maps/gg-s01-bir-tawil-land-nobody-wants/b06_relief.jpg",
-          "bounds": [22.5, 11.1784, 45.0, 31.95216],
+          "bounds": [
+            22.5,
+            11.1784,
+            45.0,
+            31.95216
+          ],
           "zoom": 6
         }
       }
@@ -188,7 +442,12 @@
       "headline": "Why Hala'ib Is Worth Every Sacrifice",
       "statCallout": "DEEP PORTS + RED SEA + MINERALS",
       "narration": "Look right next door at the Hala'ib Triangle: coastal waters, shipping access on the Red Sea, and valuable mineral reserves.",
-      "highlight_words": ["Hala'ib", "Red", "Sea", "mineral"],
+      "highlight_words": [
+        "Hala'ib",
+        "Red",
+        "Sea",
+        "mineral"
+      ],
       "asset_path": "art/gg-s01/gg_v8_red_sea_halaib.png",
       "source_credit": "Atlas & Ash Red Sea Geopolitics Archive",
       "visualProps": {
@@ -204,14 +463,28 @@
       "headline": "Hala'ib Is Ten Times Bigger",
       "statCallout": "20,580 KM² VS 2,060 KM²",
       "narration": "Hala'ib is literally ten times larger than Bir Tawil — making the empty trapezoid a poisonous bargain.",
-      "highlight_words": ["ten", "times", "larger"],
+      "highlight_words": [
+        "ten",
+        "times",
+        "larger"
+      ],
       "visualProps": {
         "title": "TERRITORY SIZE COMPARISON (KM²)",
         "subtitle": "WHY NEITHER NATION WANTS BIR TAWIL",
         "unit": " km²",
         "bars": [
-          { "label": "Bir Tawil", "value": 2060, "displayValue": "2,060 km²", "isDanger": true },
-          { "label": "Hala'ib Triangle", "value": 20580, "displayValue": "20,580 km²", "highlight": true }
+          {
+            "label": "Bir Tawil",
+            "value": 2060,
+            "displayValue": "2,060 km²",
+            "isDanger": true
+          },
+          {
+            "label": "Hala'ib Triangle",
+            "value": 20580,
+            "displayValue": "20,580 km²",
+            "highlight": true
+          }
         ]
       }
     },
@@ -219,35 +492,28 @@
       "id": "b08",
       "startFrame": 1470,
       "durationFrames": 210,
-      "visual_module": "SplitCompare",
+      "visual_module": "NewspaperZoom",
       "kicker": "THE DIPLOMATIC CATCH-22",
       "headline": "Claim One, Lose the Other",
       "statCallout": "EGYPT: 1899 · SUDAN: 1902",
       "narration": "Egypt enforces the 1899 map to keep Hala'ib. Sudan enforces 1902 to take it. Claiming Bir Tawil would legally forfeit Hala'ib.",
-      "highlight_words": ["1899", "1902", "forfeit"],
+      "highlight_words": [
+        "1899",
+        "1902",
+        "forfeit"
+      ],
       "visualProps": {
-        "title": "THE LEGAL BORDER PARADOX",
-        "left": {
-          "title": "EGYPT'S CLAIM",
-          "badge": "1899 BORDER",
-          "value": "HALA'IB",
-          "bullets": [
-            "Enforces straight 22nd parallel",
-            "Administers Hala'ib today",
-            "Places Bir Tawil in Sudan"
-          ],
-          "isWinner": true
-        },
-        "right": {
-          "title": "SUDAN'S CLAIM",
-          "badge": "1902 BORDER",
-          "value": "HALA'IB",
-          "bullets": [
-            "Enforces tribal redraw line",
-            "Claims Hala'ib at the UN",
-            "Places Bir Tawil in Egypt"
-          ]
-        }
+        "masthead": "UNITED NATIONS BOUNDARY ARCHIVE",
+        "date": "1899 vs 1902 TREATIES",
+        "docType": "DIPLOMATIC PARADOX",
+        "headline": "Why Claiming Bir Tawil Forfeits Hala'ib",
+        "excerptBefore": "Egypt enforces the straight 1899 22nd parallel to administer Hala'ib, while Sudan insists on Britain's 1902 tribal border. ",
+        "highlightedText": "Claiming Bir Tawil legally validates the rival map and surrenders the rich Hala'ib Triangle.",
+        "excerptAfter": " As a result, neither nation will ever claim this 2,060 km² desert.",
+        "keypoints": [
+          "Egypt (1899 line): Keeps Hala'ib → places Bir Tawil in Sudan",
+          "Sudan (1902 line): Claims Hala'ib → places Bir Tawil in Egypt"
+        ]
       }
     },
     {
@@ -259,7 +525,11 @@
       "headline": "Flags Planted, Zero Recognition",
       "statCallout": "0 UN VOTES RECOGNIZED",
       "narration": "Travelers still hike out to plant DIY flags and crown themselves monarchs — yet under international law, private citizens cannot claim land.",
-      "highlight_words": ["flags", "international", "law"],
+      "highlight_words": [
+        "flags",
+        "international",
+        "law"
+      ],
       "asset_path": "art/gg-s01/gg_v8_flag_in_desert.png",
       "source_credit": "Atlas & Ash Field Documentation",
       "visualProps": {
@@ -275,23 +545,65 @@
       "headline": "Borders That Break the Map.",
       "statCallout": "NEXT: STRAIT OF HORMUZ",
       "narration": "A century later, one sloppy colonial pencil still locks an entire desert in limbo. Follow Atlas and Ash.",
-      "highlight_words": ["colonial", "Atlas", "Ash"],
+      "highlight_words": [
+        "colonial",
+        "Atlas",
+        "Ash"
+      ],
       "visualProps": {
         "projection": "mercator",
-        "fromCenter": [34.0, 22.0],
-        "center": [45.5, 24.0],
+        "fromCenter": [
+          34.0,
+          22.0
+        ],
+        "center": [
+          45.5,
+          24.0
+        ],
         "fromScale": 4000,
         "scale": 1700,
         "pins": [
-          { "label": "Bir Tawil", "lon": 33.74, "lat": 21.87, "tag": "UNCLAIMED", "isDanger": true },
-          { "label": "Strait of Hormuz", "lon": 56.25, "lat": 26.57, "tag": "NEXT EPISODE" }
+          {
+            "label": "Bir Tawil",
+            "lon": 33.74,
+            "lat": 21.87,
+            "tag": "UNCLAIMED",
+            "isDanger": true
+          },
+          {
+            "label": "Strait of Hormuz",
+            "lon": 56.25,
+            "lat": 26.57,
+            "tag": "NEXT EPISODE"
+          }
         ],
         "routes": [
-          { "from": [33.74, 21.87], "via": [45.0, 27.5], "to": [56.25, 26.57], "label": "Next: GG-S02", "color": "#D97706", "dashed": true }
+          {
+            "from": [
+              33.74,
+              21.87
+            ],
+            "via": [
+              45.0,
+              27.5
+            ],
+            "to": [
+              56.25,
+              26.57
+            ],
+            "label": "Next: GG-S02",
+            "color": "#D97706",
+            "dashed": true
+          }
         ],
         "reliefMap": {
           "src": "maps/gg-s01-bir-tawil-land-nobody-wants/b11_relief.jpg",
-          "bounds": [0.0, -21.94305, 90.0, 55.77657],
+          "bounds": [
+            0.0,
+            -21.94305,
+            90.0,
+            55.77657
+          ],
           "zoom": 4
         }
       }

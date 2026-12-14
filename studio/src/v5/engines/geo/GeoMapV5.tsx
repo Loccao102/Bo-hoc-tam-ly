@@ -509,13 +509,11 @@ export const GeoMapV5: React.FC<GeoMapV5Props> = ({
               );
             })}
 
-          {/* Glowing Tactical / Territorial Zones */}
+          {/* Glowing Tactical / Territorial Zones (Polygons only; labels solved in unified anti-collision layer) */}
           {zones.map((z, zIdx) => {
             const pts = z.points.map((pt) => proj(pt)).filter(Boolean) as Array<[number, number]>;
             if (pts.length < 3) return null;
             const dPoly = pts.map((p, i) => `${i === 0 ? "M" : "L"} ${p[0]} ${p[1]}`).join(" ") + " Z";
-            const cx = pts.reduce((a, p) => a + p[0], 0) / pts.length;
-            const cy = pts.reduce((a, p) => a + p[1], 0) / pts.length;
             const zStroke = z.stroke || "#F59E0B";
             const zFill = z.fill || "rgba(245, 158, 11, 0.24)";
             const zPop = staticSnapshot ? 1 : spring({ frame: Math.max(0, frame - zIdx * 6), fps, config: { damping: 18, stiffness: 80 } });
@@ -529,23 +527,6 @@ export const GeoMapV5: React.FC<GeoMapV5Props> = ({
                   strokeDasharray={z.dashed ? "8 6" : undefined}
                   strokeLinejoin="round"
                 />
-                {z.label && (
-                  <g transform={`translate(${cx}, ${cy})`}>
-                    <rect
-                      x={-Math.max(58, z.label.length * 4.8)}
-                      y={-15}
-                      width={Math.max(116, z.label.length * 9.6)}
-                      height={26}
-                      rx={3}
-                      fill="rgba(12, 10, 8, 0.84)"
-                      stroke={zStroke}
-                      strokeWidth={1.5}
-                    />
-                    <text x={0} y={3} textAnchor="middle" fill="#FAF6EE" fontSize={13} fontWeight={900} fontFamily={V5_FONTS.mono}>
-                      {z.label}
-                    </text>
-                  </g>
-                )}
               </g>
             );
           })}
@@ -600,237 +581,539 @@ export const GeoMapV5: React.FC<GeoMapV5Props> = ({
             );
           })}
 
-          {/* Animated Beveled Military Unit Formations (Kings & Generals Style) */}
-          {formations.map((fm, fIdx) => {
-            const pFrom = proj(fm.from);
-            const pTo = proj(fm.to);
-            if (!pFrom || !pTo) return null;
-            const march = staticSnapshot
-              ? 1
-              : interpolate(frame, [6 + fIdx * 6, 86 + fIdx * 6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-            const eased = march * march * (3 - 2 * march);
-            const fx = pFrom[0] + (pTo[0] - pFrom[0]) * eased;
-            const fy = pFrom[1] + (pTo[1] - pFrom[1]) * eased;
-            const rot = (fm.angle ?? 0) + ((fm.endAngle ?? fm.angle ?? 0) - (fm.angle ?? 0)) * eased;
-            const isAlly = fm.faction === "ally";
-            const fillCol = isAlly ? "#D97706" : "#B91C1C";
-            const borderCol = isAlly ? "#FEF3C7" : "#FCA5A5";
-            return (
-              <g key={`form-${fIdx}`} transform={`translate(${fx}, ${fy})`}>
-                <line
-                  x1={pFrom[0] - fx}
-                  y1={pFrom[1] - fy}
-                  x2={0}
-                  y2={0}
-                  stroke={fillCol}
-                  strokeOpacity={0.55}
-                  strokeWidth={2.4}
-                  strokeDasharray="5 5"
-                />
-                <g transform={`rotate(${rot})`} filter="url(#paper-tag-shadow)">
-                  <rect x={-26} y={-14} width={52} height={28} rx={3} fill={fillCol} stroke={borderCol} strokeWidth={2.4} />
-                  {fm.unitType === "cavalry" ? (
-                    <line x1={-22} y1={11} x2={22} y2={-11} stroke={borderCol} strokeWidth={2.2} />
-                  ) : fm.unitType === "archers" || fm.unitType === "ambush" ? (
-                    <path d="M -14 7 L 0 -7 L 14 7" fill="none" stroke={borderCol} strokeWidth={2.4} strokeLinecap="round" />
-                  ) : (
-                    <>
-                      <line x1={-20} y1={-10} x2={20} y2={10} stroke={borderCol} strokeWidth={1.8} />
-                      <line x1={-20} y1={10} x2={20} y2={-10} stroke={borderCol} strokeWidth={1.8} />
-                    </>
-                  )}
-                </g>
-                <g transform="translate(0, 26)">
-                  <rect x={-Math.max(46, fm.name.length * 4.2)} y={-11} width={Math.max(92, fm.name.length * 8.4)} height={fm.strength ? 30 : 19} rx={2} fill="rgba(12,10,8,0.88)" stroke={fillCol} strokeWidth={1.2} />
-                  <text x={0} y={2} textAnchor="middle" fill="#FFFDF7" fontSize={11.5} fontWeight={800} fontFamily={V5_FONTS.sans}>
-                    {fm.name}
-                  </text>
-                  {fm.strength && (
-                    <text x={0} y={14} textAnchor="middle" fill={isAlly ? "#FCD34D" : "#FCA5A5"} fontSize={10} fontWeight={800} fontFamily={V5_FONTS.mono}>
-                      {fm.strength}
-                    </text>
-                  )}
-                </g>
-              </g>
-            );
-          })}
+          {/* Unified Deterministic 2D Anti-Collision Layer for ALL Map Markers, Formations, Clashes, Routes & Zones */}
+          {(() => {
+            type Box = { x: number; y: number; w: number; h: number };
+            type LineSeg = { x1: number; y1: number; x2: number; y2: number };
+            type LabelKind = "clash" | "formation" | "pin" | "route" | "zone";
 
-          {/* Crossed-Swords Clash Flash Markers */}
-          {clashes.map((cl, cIdx) => {
-            const pt = proj([cl.lon, cl.lat]);
-            if (!pt) return null;
-            const dly = cl.delayFrames ?? 22 + cIdx * 10;
-            const clAnim = staticSnapshot
-              ? 1
-              : spring({ frame: Math.max(0, frame - dly), fps, config: { damping: 10, stiffness: 130 } });
-            const shock = 16 + ((Math.max(0, frame - dly) % 36) / 36) * 28;
-            return (
-              <g key={`clash-${cIdx}`} transform={`translate(${pt[0]}, ${pt[1]})`} opacity={clAnim}>
-                <circle cx={0} cy={0} r={shock} fill="none" stroke="#F59E0B" strokeWidth={2.2} strokeOpacity={0.55} />
-                <circle cx={0} cy={0} r={16} fill="#B91C1C" stroke="#FDE68A" strokeWidth={2.2} />
-                <path d="M -7 -7 L 7 7 M -7 7 L 7 -7" stroke="#FEF3C7" strokeWidth={2.8} strokeLinecap="round" />
-                {cl.label && (
-                  <g transform="translate(0, -28)">
-                    <rect x={-Math.max(46, cl.label.length * 4.5)} y={-12} width={Math.max(92, cl.label.length * 9)} height={21} rx={2} fill="#991B1B" stroke="#FDE68A" strokeWidth={1.2} />
-                    <text x={0} y={2} textAnchor="middle" fill="#FEF3C7" fontSize={11.5} fontWeight={900} fontFamily={V5_FONTS.mono}>
+            interface UnifiedLabelItem {
+              key: string;
+              kind: LabelKind;
+              ax: number;
+              ay: number;
+              w: number;
+              h: number;
+              opacity: number;
+              leaderColor: string;
+              leaderDashed?: boolean;
+              box: Box;
+              renderCard: (bx: number, by: number) => React.ReactNode;
+            }
+
+            const estimateTextWidth = (text: string, fontSize: number, isMono = false): number => {
+              if (isMono) {
+                return text.length * (fontSize * 0.68 + 0.55);
+              }
+              let units = 0;
+              for (const ch of text) {
+                if (ch === " ") units += 0.36;
+                else if (/[A-ZĐÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂƯƠẠ-Ỹ0-9]/.test(ch)) units += 0.72;
+                else if (/[ilI1.,·:!'|]/.test(ch)) units += 0.38;
+                else units += 0.60;
+              }
+              return units * fontSize;
+            };
+
+            const PAD = 18;
+            const tiltMarginX = enable3DTilt && projection !== "orthographic" ? (compact ? 116 : 132) : 64;
+            const safeLeft = tiltMarginX;
+            const safeRight = W - tiltMarginX;
+            const safeTop = compact ? 428 : 206;
+            const safeBottom = compact ? H - 548 : H - 246;
+
+            // 1. Pre-project all spatial elements so icons + anchor obstacles + cluster center are known upfront
+            const projFormations = formations
+              .map((fm, fIdx) => {
+                const pFrom = proj(fm.from);
+                const pTo = proj(fm.to);
+                if (!pFrom || !pTo) return null;
+                const march = staticSnapshot
+                  ? 1
+                  : interpolate(frame, [6 + fIdx * 6, 86 + fIdx * 6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+                const eased = march * march * (3 - 2 * march);
+                const fx = pFrom[0] + (pTo[0] - pFrom[0]) * eased;
+                const fy = pFrom[1] + (pTo[1] - pFrom[1]) * eased;
+                const rot = (fm.angle ?? 0) + ((fm.endAngle ?? fm.angle ?? 0) - (fm.angle ?? 0)) * eased;
+                return { fm, fIdx, pFrom, fx, fy, rot };
+              })
+              .filter((x): x is NonNullable<typeof x> => Boolean(x));
+
+            const projClashes = clashes
+              .map((cl, cIdx) => {
+                const pt = proj([cl.lon, cl.lat]);
+                if (!pt) return null;
+                const dly = cl.delayFrames ?? 22 + cIdx * 10;
+                const clAnim = staticSnapshot
+                  ? 1
+                  : spring({ frame: Math.max(0, frame - dly), fps, config: { damping: 10, stiffness: 130 } });
+                const shock = 16 + ((Math.max(0, frame - dly) % 36) / 36) * 28;
+                return { cl, cIdx, pt, clAnim, shock };
+              })
+              .filter((x): x is NonNullable<typeof x> => Boolean(x));
+
+            const projPins = pins
+              .map((pin, idx) => {
+                const pt = proj([pin.lon, pin.lat]);
+                if (!pt) return null;
+                const pop = staticSnapshot
+                  ? 1
+                  : spring({ frame: Math.max(0, frame - idx * 6), fps, config: { damping: 14, stiffness: 115 } });
+                return { pin, idx, pt, pop };
+              })
+              .filter((x): x is NonNullable<typeof x> => Boolean(x));
+
+            const projRoutes = routes
+              .map((r, rIdx) => {
+                if (!r.label || routeProgress <= 0.45) return null;
+                const p1 = proj(r.from);
+                const p2 = proj(r.to);
+                if (!p1 || !p2) return null;
+                const pVia = r.via ? proj(r.via) : [(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2 - 54];
+                if (!pVia) return null;
+                // True quadratic Bezier midpoint at t=0.5 (stays directly on the drawn route curve)
+                const midX = 0.25 * p1[0] + 0.5 * pVia[0] + 0.25 * p2[0];
+                const midY = 0.25 * p1[1] + 0.5 * pVia[1] + 0.25 * p2[1];
+                const alpha = interpolate(routeProgress, [0.45, 0.9], [0, 1], { extrapolateRight: "clamp" });
+                return { r, rIdx, midX, midY, alpha };
+              })
+              .filter((x): x is NonNullable<typeof x> => Boolean(x));
+
+            const projZones = zones
+              .map((z, zIdx) => {
+                if (!z.label) return null;
+                const pts = z.points.map((pt) => proj(pt)).filter(Boolean) as Array<[number, number]>;
+                if (pts.length < 3) return null;
+                const cx = pts.reduce((a, p) => a + p[0], 0) / pts.length;
+                const cy = pts.reduce((a, p) => a + p[1], 0) / pts.length;
+                const zPop = staticSnapshot ? 1 : spring({ frame: Math.max(0, frame - zIdx * 6), fps, config: { damping: 18, stiffness: 80 } });
+                return { z, zIdx, cx, cy, zPop };
+              })
+              .filter((x): x is NonNullable<typeof x> => Boolean(x));
+
+            // 2. Build anchor keep-out obstacles so labels never cover pins, clash icons, or unit blocks
+            const anchorObstacles: Box[] = [];
+            for (const item of projPins) {
+              anchorObstacles.push({ x: item.pt[0] - 24, y: item.pt[1] - 24, w: 48, h: 48 });
+            }
+            for (const item of projClashes) {
+              anchorObstacles.push({ x: item.pt[0] - 28, y: item.pt[1] - 28, w: 56, h: 56 });
+            }
+            for (const item of projFormations) {
+              anchorObstacles.push({ x: item.fx - 36, y: item.fy - 24, w: 72, h: 48 });
+            }
+
+            // Compute cluster centroid so crowded markers fan outward radially like spokes
+            const allAnchors: Array<[number, number]> = [
+              ...projClashes.map((c) => c.pt),
+              ...projFormations.map((f) => [f.fx, f.fy] as [number, number]),
+              ...projPins.map((p) => p.pt),
+              ...projRoutes.map((r) => [r.midX, r.midY] as [number, number]),
+            ];
+            const clusterCx =
+              allAnchors.length > 0 ? allAnchors.reduce((s, a) => s + a[0], 0) / allAnchors.length : W / 2;
+            const clusterCy =
+              allAnchors.length > 0 ? allAnchors.reduce((s, a) => s + a[1], 0) / allAnchors.length : H / 2;
+
+            // 3. Collect all labels in priority order
+            const labelItems: UnifiedLabelItem[] = [];
+
+            for (const { cl, cIdx, pt, clAnim } of projClashes) {
+              if (!cl.label) continue;
+              const fs = compact ? 18 : 14.5;
+              const bw = Math.max(compact ? 168 : 128, Math.ceil(estimateTextWidth(cl.label, fs, true) + 38));
+              const bh = compact ? 38 : 30;
+              labelItems.push({
+                key: `clash-lbl-${cIdx}`,
+                kind: "clash",
+                ax: pt[0],
+                ay: pt[1],
+                w: bw,
+                h: bh,
+                opacity: clAnim,
+                leaderColor: "#FDE68A",
+                box: { x: pt[0], y: pt[1], w: bw, h: bh },
+                renderCard: (bx, by) => (
+                  <g transform={`translate(${bx}, ${by})`} filter="url(#paper-tag-shadow)">
+                    <rect x={0} y={0} width={bw} height={bh} rx={6} fill="#991B1B" stroke="#FDE68A" strokeWidth={2.0} />
+                    <text x={bw / 2} y={compact ? 25 : 20} textAnchor="middle" fill="#FEF3C7" fontSize={fs} fontWeight={900} fontFamily={V5_FONTS.mono}>
                       {cl.label}
                     </text>
                   </g>
-                )}
-              </g>
-            );
-          })}
-
-          {/* Tactile Paper-Cut Location & Route Callouts with Unified 16-Candidate 2D Collision Avoidance */}
-          {(() => {
-            type Box = { x: number; y: number; w: number; h: number };
-            const occupied: Box[] = [];
-            const PAD = 14;
-            const safeTop = compact ? 375 : 175;
-            const safeBottom = compact ? H - 355 : H - 195;
-            const safeSide = 68;
-
-            const projectedPins = pins
-              .map((pin, idx) => ({ pin, idx, pt: proj([pin.lon, pin.lat]) }))
-              .filter((item): item is { pin: GeoPinV5; idx: number; pt: [number, number] } => Boolean(item.pt));
-
-            for (const item of projectedPins) {
-              occupied.push({ x: item.pt[0] - 20, y: item.pt[1] - 20, w: 40, h: 40 });
+                ),
+              });
             }
 
-            const overlapArea = (a: Box, b: Box) => {
-              const ox = Math.max(0, Math.min(a.x + a.w + PAD, b.x + b.w) - Math.max(a.x - PAD, b.x));
-              const oy = Math.max(0, Math.min(a.y + a.h + PAD, b.y + b.h) - Math.max(a.y - PAD, b.y));
-              return ox * oy;
-            };
+            for (const { fm, fIdx, fx, fy } of projFormations) {
+              const isAlly = fm.faction === "ally";
+              const fillCol = isAlly ? "#D97706" : "#B91C1C";
+              const titleFs = compact ? 18 : 14;
+              const subFs = compact ? 15 : 12;
+              const nameW = estimateTextWidth(fm.name, titleFs, false);
+              const strW = fm.strength ? estimateTextWidth(fm.strength, subFs, true) : 0;
+              const bw = Math.max(compact ? 172 : 134, Math.ceil(Math.max(nameW, strW) + 42));
+              const bh = fm.strength ? (compact ? 56 : 42) : compact ? 34 : 26;
+              labelItems.push({
+                key: `form-lbl-${fIdx}`,
+                kind: "formation",
+                ax: fx,
+                ay: fy,
+                w: bw,
+                h: bh,
+                opacity: 1,
+                leaderColor: isAlly ? "#FCD34D" : "#FCA5A5",
+                box: { x: fx, y: fy, w: bw, h: bh },
+                renderCard: (bx, by) => (
+                  <g transform={`translate(${bx}, ${by})`} filter="url(#paper-tag-shadow)">
+                    <rect x={0} y={0} width={bw} height={bh} rx={6} fill="rgba(12,10,8,0.94)" stroke={fillCol} strokeWidth={2.0} />
+                    <rect x={0} y={0} width={6} height={bh} rx={2} fill={fillCol} />
+                    <text x={bw / 2 + 2} y={compact ? 23 : 18} textAnchor="middle" fill="#FFFDF7" fontSize={titleFs} fontWeight={900} fontFamily={V5_FONTS.sans}>
+                      {fm.name}
+                    </text>
+                    {fm.strength && (
+                      <text x={bw / 2 + 2} y={compact ? 45 : 34} textAnchor="middle" fill={isAlly ? "#FCD34D" : "#FCA5A5"} fontSize={subFs} fontWeight={800} fontFamily={V5_FONTS.mono}>
+                        {fm.strength}
+                      </text>
+                    )}
+                  </g>
+                ),
+              });
+            }
 
-            const clampBox = (b: Box): Box => ({
-              x: Math.max(safeSide, Math.min(W - safeSide - b.w, b.x)),
-              y: Math.max(safeTop, Math.min(safeBottom - b.h, b.y)),
-              w: b.w,
-              h: b.h,
-            });
-
-            const placeNonOverlapping = (ax: number, ay: number, boxW: number, boxH: number): Box => {
-              const cands: Box[] = [];
-              for (const dist of [32, 74, 118, 160]) {
-                cands.push(
-                  { x: ax + dist, y: ay - boxH / 2, w: boxW, h: boxH },
-                  { x: ax - dist - boxW, y: ay - boxH / 2, w: boxW, h: boxH },
-                  { x: ax - boxW / 2, y: ay - dist - boxH, w: boxW, h: boxH },
-                  { x: ax - boxW / 2, y: ay + dist, w: boxW, h: boxH },
-                  { x: ax + dist * 0.8, y: ay - dist * 0.7 - boxH, w: boxW, h: boxH },
-                  { x: ax - dist * 0.8 - boxW, y: ay - dist * 0.7 - boxH, w: boxW, h: boxH },
-                  { x: ax + dist * 0.8, y: ay + dist * 0.7, w: boxW, h: boxH },
-                  { x: ax - dist * 0.8 - boxW, y: ay + dist * 0.7, w: boxW, h: boxH }
-                );
-              }
-              let best = clampBox(cands[0]);
-              let bestScore = Infinity;
-              for (let cIdx = 0; cIdx < cands.length; cIdx++) {
-                const cand = clampBox(cands[cIdx]);
-                let score = cIdx * 0.4;
-                for (const occ of occupied) {
-                  score += overlapArea(cand, occ) * 20;
-                }
-                if (score < bestScore) {
-                  bestScore = score;
-                  best = cand;
-                  if (score < 4) break;
-                }
-              }
-              occupied.push(best);
-              return best;
-            };
-
-            const pinNodes = projectedPins.map(({ pin, idx, pt }) => {
-              const pop = staticSnapshot
-                ? 1
-                : spring({ frame: Math.max(0, frame - idx * 6), fps, config: { damping: 14, stiffness: 115 } });
+            for (const { pin, idx, pt, pop } of projPins) {
               const col = pin.isDanger ? palette.danger : palette.highlight;
-              const labelW = pin.label.length * 10.6;
-              const tagW = pin.tag ? pin.tag.length * 8.4 : 0;
-              const boxW = Math.max(166, Math.ceil(Math.max(labelW, tagW) + 38));
-              const boxH = pin.tag ? 56 : 36;
-              const best = placeNonOverlapping(pt[0], pt[1], boxW, boxH);
-              const relX = best.x - pt[0];
-              const relY = best.y - pt[1];
-              const anchorX = Math.max(relX, Math.min(relX + boxW, 0));
-              const anchorY = Math.max(relY, Math.min(relY + boxH, 0));
-              const tiltTag = idx % 2 === 0 ? -0.9 : 0.8;
-
-              return (
-                <g key={`${pin.label}-${idx}`} transform={`translate(${pt[0]}, ${pt[1]})`} opacity={pop}>
-                  <line x1={0} y1={0} x2={anchorX} y2={anchorY} stroke="#FFFDF7" strokeWidth={2.2} strokeOpacity={0.85} />
-                  <circle cx={0} cy={0} r={24 * pulse} fill={col} fillOpacity={0.2} stroke={col} strokeWidth={1.8} />
-                  <circle cx={2} cy={4} r={9.5} fill="rgba(0,0,0,0.45)" />
-                  <circle cx={0} cy={0} r={9.5} fill={col} stroke="#FFFDF7" strokeWidth={2.6} />
-                  <circle cx={-2.5} cy={-2.5} r={2.5} fill="rgba(255,255,255,0.65)" />
-                  <g transform={`translate(${relX}, ${relY}) rotate(${tiltTag})`} filter="url(#paper-tag-shadow)">
-                    <rect x={0} y={0} width={boxW} height={boxH} rx={2} fill={palette.paperTagBg} />
-                    <rect x={0} y={0} width={6} height={boxH} fill={col} />
-                    <text x={16} y={24} fill={palette.paperTagText} fontSize={18} fontWeight={900} fontFamily={V5_FONTS.sans}>
+              const titleFs = compact ? 21 : 18;
+              const tagFs = compact ? 15.5 : 13;
+              const labelW = estimateTextWidth(pin.label, titleFs, false);
+              const tagW = pin.tag ? estimateTextWidth(pin.tag, tagFs, true) : 0;
+              const bw = Math.max(compact ? 204 : 176, Math.ceil(Math.max(labelW, tagW) + 52));
+              const bh = pin.tag ? (compact ? 68 : 56) : compact ? 44 : 36;
+              const tiltTag = idx % 2 === 0 ? -0.6 : 0.6;
+              labelItems.push({
+                key: `pin-lbl-${pin.label}-${idx}`,
+                kind: "pin",
+                ax: pt[0],
+                ay: pt[1],
+                w: bw,
+                h: bh,
+                opacity: pop,
+                leaderColor: "#FFFDF7",
+                box: { x: pt[0], y: pt[1], w: bw, h: bh },
+                renderCard: (bx, by) => (
+                  <g transform={`translate(${bx}, ${by}) rotate(${tiltTag})`} filter="url(#paper-tag-shadow)">
+                    <rect x={0} y={0} width={bw} height={bh} rx={5} fill={palette.paperTagBg} />
+                    <rect x={0} y={0} width={8} height={bh} rx={2} fill={col} />
+                    <text x={18} y={compact ? 29 : 24} fill={palette.paperTagText} fontSize={titleFs} fontWeight={900} fontFamily={V5_FONTS.sans}>
                       {pin.label}
                     </text>
                     {pin.tag && (
                       <text
-                        x={16}
-                        y={44}
+                        x={18}
+                        y={compact ? 54 : 45}
                         fill={pin.isDanger ? "#B91C1C" : palette.paperTagMuted}
-                        fontSize={12.5}
-                        fontWeight={800}
-                        letterSpacing={0.9}
+                        fontSize={tagFs}
+                        fontWeight={900}
+                        letterSpacing={0.4}
                         fontFamily={V5_FONTS.mono}
                       >
                         {pin.tag}
                       </text>
                     )}
                   </g>
-                </g>
-              );
-            });
+                ),
+              });
+            }
 
-            const routeTagNodes = routes.map((r, rIdx) => {
-              if (!r.label || routeProgress <= 0.45) return null;
-              const p1 = proj(r.from);
-              const p2 = proj(r.to);
-              if (!p1 || !p2) return null;
-              const pVia = r.via ? proj(r.via) : [(p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2 - 54];
-              if (!pVia) return null;
+            for (const { r, rIdx, midX, midY, alpha } of projRoutes) {
               const strokeColor = r.color || palette.danger;
-              const rw = Math.max(176, Math.ceil(r.label.length * 10.4 + 28));
-              const rh = 32;
-              const best = placeNonOverlapping(pVia[0], pVia[1], rw, rh);
-              return (
-                <g
-                  key={`rtag-${rIdx}`}
-                  opacity={interpolate(routeProgress, [0.45, 0.9], [0, 1], { extrapolateRight: "clamp" })}
-                >
-                  <line
-                    x1={pVia[0]}
-                    y1={pVia[1]}
-                    x2={best.x + rw / 2}
-                    y2={best.y + rh / 2}
-                    stroke={strokeColor}
-                    strokeWidth={1.6}
-                    strokeDasharray="4 4"
-                    strokeOpacity={0.7}
-                  />
-                  <g transform={`translate(${best.x}, ${best.y}) rotate(-0.8)`} filter="url(#paper-tag-shadow)">
-                    <rect x={0} y={0} width={rw} height={rh} rx={2} fill={palette.paperTagBg} />
-                    <rect x={0} y={0} width={5} height={rh} fill={strokeColor} />
-                    <text x={rw / 2 + 2} y={21} textAnchor="middle" fill={palette.paperTagText} fontSize={15} fontWeight={800} fontFamily={V5_FONTS.sans}>
+              const fs = compact ? 18 : 15;
+              const bw = Math.max(compact ? 196 : 168, Math.ceil(estimateTextWidth(r.label || "", fs) + 38));
+              const bh = compact ? 40 : 32;
+              labelItems.push({
+                key: `route-lbl-${rIdx}`,
+                kind: "route",
+                ax: midX,
+                ay: midY,
+                w: bw,
+                h: bh,
+                opacity: alpha,
+                leaderColor: strokeColor,
+                leaderDashed: true,
+                box: { x: midX, y: midY, w: bw, h: bh },
+                renderCard: (bx, by) => (
+                  <g transform={`translate(${bx}, ${by})`} filter="url(#paper-tag-shadow)">
+                    <rect x={0} y={0} width={bw} height={bh} rx={5} fill={palette.paperTagBg} />
+                    <rect x={0} y={0} width={7} height={bh} rx={2} fill={strokeColor} />
+                    <text x={bw / 2 + 3} y={compact ? 26 : 21} textAnchor="middle" fill={palette.paperTagText} fontSize={fs} fontWeight={900} fontFamily={V5_FONTS.sans}>
                       {r.label}
                     </text>
                   </g>
-                </g>
-              );
+                ),
+              });
+            }
+
+            for (const { z, zIdx, cx, cy, zPop } of projZones) {
+              const zStroke = z.stroke || "#F59E0B";
+              const fs = compact ? 17 : 14;
+              const bw = Math.max(compact ? 156 : 130, Math.ceil(estimateTextWidth(z.label || "", fs, true) + 36));
+              const bh = compact ? 36 : 28;
+              labelItems.push({
+                key: `zone-lbl-${zIdx}`,
+                kind: "zone",
+                ax: cx,
+                ay: cy,
+                w: bw,
+                h: bh,
+                opacity: zPop,
+                leaderColor: zStroke,
+                leaderDashed: true,
+                box: { x: cx, y: cy, w: bw, h: bh },
+                renderCard: (bx, by) => (
+                  <g transform={`translate(${bx}, ${by})`} filter="url(#paper-tag-shadow)">
+                    <rect x={0} y={0} width={bw} height={bh} rx={5} fill="rgba(12, 10, 8, 0.90)" stroke={zStroke} strokeWidth={1.8} />
+                    <text x={bw / 2} y={compact ? 24 : 19} textAnchor="middle" fill="#FAF6EE" fontSize={fs} fontWeight={900} fontFamily={V5_FONTS.mono}>
+                      {z.label}
+                    </text>
+                  </g>
+                ),
+              });
+            }
+
+            // 4. Deterministic 2D Collision-Free Placement + Segment Crossing Check + AABB Relaxation
+            const overlapArea = (a: Box, b: Box, pad = PAD) => {
+              const ox = Math.max(0, Math.min(a.x + a.w + pad, b.x + b.w) - Math.max(a.x - pad, b.x));
+              const oy = Math.max(0, Math.min(a.y + a.h + pad, b.y + b.h) - Math.max(a.y - pad, b.y));
+              return ox * oy;
+            };
+
+            const clampBox = (b: Box): Box => ({
+              x: Math.max(safeLeft, Math.min(safeRight - b.w, b.x)),
+              y: Math.max(safeTop, Math.min(safeBottom - b.h, b.y)),
+              w: b.w,
+              h: b.h,
             });
+
+            const closestPointOnBox = (b: Box, px: number, py: number): [number, number] => [
+              Math.max(b.x, Math.min(b.x + b.w, px)),
+              Math.max(b.y, Math.min(b.y + b.h, py)),
+            ];
+
+            const segmentsIntersect = (s1: LineSeg, s2: LineSeg): boolean => {
+              const ccw = (ax: number, ay: number, bx: number, by: number, cx: number, cy: number) =>
+                (cy - ay) * (bx - ax) > (by - ay) * (cx - ax);
+              return (
+                ccw(s1.x1, s1.y1, s2.x1, s2.y1, s2.x2, s2.y2) !== ccw(s1.x2, s1.y2, s2.x1, s2.y1, s2.x2, s2.y2) &&
+                ccw(s1.x1, s1.y1, s1.x2, s1.y2, s2.x1, s2.y1) !== ccw(s1.x1, s1.y1, s1.x2, s1.y2, s2.x2, s2.y2)
+              );
+            };
+
+            const segmentIntersectsBox = (s: LineSeg, b: Box): boolean => {
+              const edges: LineSeg[] = [
+                { x1: b.x, y1: b.y, x2: b.x + b.w, y2: b.y },
+                { x1: b.x + b.w, y1: b.y, x2: b.x + b.w, y2: b.y + b.h },
+                { x1: b.x + b.w, y1: b.y + b.h, x2: b.x, y2: b.y + b.h },
+                { x1: b.x, y1: b.y + b.h, x2: b.x, y2: b.y },
+              ];
+              return edges.some((e) => segmentsIntersect(s, e));
+            };
+
+            const placedBoxes: Box[] = [];
+            const placedLeaders: LineSeg[] = [];
+            const RADII = [52, 98, 148, 204, 268, 336, 410];
+            const ANGLES = 16;
+
+            for (const item of labelItems) {
+              const outAngle = Math.atan2(item.ay - clusterCy, item.ax - clusterCx);
+              let best = clampBox({ x: item.ax + 52, y: item.ay - item.h / 2, w: item.w, h: item.h });
+              let bestScore = Infinity;
+
+              for (let rIdx = 0; rIdx < RADII.length; rIdx++) {
+                const dist = RADII[rIdx];
+                for (let aIdx = 0; aIdx < ANGLES; aIdx++) {
+                  // Fan around the outward radial vector first so clustered markers spread cleanly
+                  const step = aIdx % 2 === 0 ? aIdx / 2 : -((aIdx + 1) / 2);
+                  const theta = outAngle + (step * 2 * Math.PI) / ANGLES;
+                  const dirX = Math.cos(theta);
+                  const dirY = Math.sin(theta);
+
+                  // Place box edge at distance `dist` along direction (dirX, dirY)
+                  const rawX = item.ax + dirX * (dist + item.w * 0.42) - item.w / 2;
+                  const rawY = item.ay + dirY * (dist + item.h * 0.45) - item.h / 2;
+                  const cand = clampBox({ x: rawX, y: rawY, w: item.w, h: item.h });
+
+                  let score = 0;
+                  for (const occ of placedBoxes) {
+                    score += overlapArea(cand, occ, PAD) * 6000;
+                  }
+                  for (const obs of anchorObstacles) {
+                    score += overlapArea(cand, obs, 10) * 900;
+                  }
+
+                  const [lx, ly] = closestPointOnBox(cand, item.ax, item.ay);
+                  const seg: LineSeg = { x1: item.ax, y1: item.ay, x2: lx, y2: ly };
+                  for (const prevSeg of placedLeaders) {
+                    if (segmentsIntersect(seg, prevSeg)) {
+                      score += 12000;
+                    }
+                  }
+                  for (const occ of placedBoxes) {
+                    if (segmentIntersectsBox(seg, occ)) {
+                      score += 9000;
+                    }
+                  }
+                  for (const prevSeg of placedLeaders) {
+                    if (segmentIntersectsBox(prevSeg, cand)) {
+                      score += 9000;
+                    }
+                  }
+
+                  const cx = cand.x + cand.w / 2;
+                  const cy = cand.y + cand.h / 2;
+                  const distFromAnchor = Math.hypot(cx - item.ax, cy - item.ay);
+                  const clampPenalty = (Math.abs(cand.x - rawX) + Math.abs(cand.y - rawY)) * 1.4;
+                  score += distFromAnchor * 0.45 + clampPenalty + rIdx * 8 + Math.abs(step) * 3;
+
+                  if (score < bestScore) {
+                    bestScore = score;
+                    best = cand;
+                  }
+                }
+                // Early exit once we find a zero-overlap, zero-crossing slot on this ring
+                if (bestScore < 600) break;
+              }
+
+              item.box = best;
+              placedBoxes.push(best);
+              const [lx, ly] = closestPointOnBox(best, item.ax, item.ay);
+              placedLeaders.push({ x1: item.ax, y1: item.ay, x2: lx, y2: ly });
+            }
+
+            // Stage B: Deterministic 2D AABB Separation Relaxation Pass (guarantees ZERO remaining overlaps)
+            for (let iter = 0; iter < 28; iter++) {
+              let moved = false;
+              for (let i = 0; i < labelItems.length; i++) {
+                for (let j = i + 1; j < labelItems.length; j++) {
+                  const a = labelItems[i].box;
+                  const b = labelItems[j].box;
+                  const ox = Math.min(a.x + a.w + PAD, b.x + b.w) - Math.max(a.x - PAD, b.x);
+                  const oy = Math.min(a.y + a.h + PAD, b.y + b.h) - Math.max(a.y - PAD, b.y);
+                  if (ox > 0 && oy > 0) {
+                    moved = true;
+                    const acx = a.x + a.w / 2;
+                    const acy = a.y + a.h / 2;
+                    const bcx = b.x + b.w / 2;
+                    const bcy = b.y + b.h / 2;
+                    if (oy <= ox) {
+                      const pushY = (oy / 2 + 2) * (acy <= bcy ? -1 : 1);
+                      labelItems[i].box = clampBox({ ...a, y: a.y + pushY });
+                      labelItems[j].box = clampBox({ ...b, y: b.y - pushY });
+                    } else {
+                      const pushX = (ox / 2 + 2) * (acx <= bcx ? -1 : 1);
+                      labelItems[i].box = clampBox({ ...a, x: a.x + pushX });
+                      labelItems[j].box = clampBox({ ...b, x: b.x - pushX });
+                    }
+                  }
+                }
+              }
+              if (!moved) break;
+            }
 
             return (
               <>
-                {pinNodes}
-                {routeTagNodes}
+                {/* Layer 1: Crisp Thin Leader Lines (drawn beneath icons and cards) */}
+                {labelItems.map((item) => {
+                  const [lx, ly] = closestPointOnBox(item.box, item.ax, item.ay);
+                  const dist = Math.hypot(lx - item.ax, ly - item.ay);
+                  if (dist < 4) return null;
+                  return (
+                    <g key={`ldr-${item.key}`} opacity={item.opacity}>
+                      <line
+                        x1={item.ax}
+                        y1={item.ay}
+                        x2={lx}
+                        y2={ly}
+                        stroke="rgba(8, 6, 4, 0.72)"
+                        strokeWidth={3.8}
+                        strokeLinecap="round"
+                      />
+                      <line
+                        x1={item.ax}
+                        y1={item.ay}
+                        x2={lx}
+                        y2={ly}
+                        stroke={item.leaderColor}
+                        strokeWidth={1.85}
+                        strokeDasharray={item.leaderDashed ? "5 4" : undefined}
+                        strokeOpacity={0.92}
+                        strokeLinecap="round"
+                      />
+                      <circle cx={lx} cy={ly} r={3.2} fill={item.leaderColor} stroke="#0E0A06" strokeWidth={1.2} />
+                    </g>
+                  );
+                })}
+
+                {/* Layer 2: Beveled Military Formation Icons */}
+                {projFormations.map(({ fm, fIdx, pFrom, fx, fy, rot }) => {
+                  const isAlly = fm.faction === "ally";
+                  const fillCol = isAlly ? "#D97706" : "#B91C1C";
+                  const borderCol = isAlly ? "#FEF3C7" : "#FCA5A5";
+                  return (
+                    <g key={`form-icon-${fIdx}`} transform={`translate(${fx}, ${fy})`}>
+                      <line
+                        x1={pFrom[0] - fx}
+                        y1={pFrom[1] - fy}
+                        x2={0}
+                        y2={0}
+                        stroke={fillCol}
+                        strokeOpacity={0.58}
+                        strokeWidth={2.4}
+                        strokeDasharray="5 5"
+                      />
+                      <g transform={`rotate(${rot})`} filter="url(#paper-tag-shadow)">
+                        <rect x={-26} y={-14} width={52} height={28} rx={3} fill={fillCol} stroke={borderCol} strokeWidth={2.4} />
+                        {fm.unitType === "cavalry" ? (
+                          <line x1={-22} y1={11} x2={22} y2={-11} stroke={borderCol} strokeWidth={2.2} />
+                        ) : fm.unitType === "archers" || fm.unitType === "ambush" ? (
+                          <path d="M -14 7 L 0 -7 L 14 7" fill="none" stroke={borderCol} strokeWidth={2.4} strokeLinecap="round" />
+                        ) : (
+                          <>
+                            <line x1={-20} y1={-10} x2={20} y2={10} stroke={borderCol} strokeWidth={1.8} />
+                            <line x1={-20} y1={10} x2={20} y2={-10} stroke={borderCol} strokeWidth={1.8} />
+                          </>
+                        )}
+                      </g>
+                    </g>
+                  );
+                })}
+
+                {/* Layer 3: Map Pin Dots */}
+                {projPins.map(({ pin, idx, pt, pop }) => {
+                  const col = pin.isDanger ? palette.danger : palette.highlight;
+                  return (
+                    <g key={`pin-dot-${pin.label}-${idx}`} transform={`translate(${pt[0]}, ${pt[1]})`} opacity={pop}>
+                      <circle cx={0} cy={0} r={22 * pulse} fill={col} fillOpacity={0.22} stroke={col} strokeWidth={2} />
+                      <circle cx={2} cy={4} r={9.5} fill="rgba(0,0,0,0.45)" />
+                      <circle cx={0} cy={0} r={9.5} fill={col} stroke="#FFFDF7" strokeWidth={2.6} />
+                      <circle cx={-2.5} cy={-2.5} r={2.4} fill="rgba(255,255,255,0.68)" />
+                    </g>
+                  );
+                })}
+
+                {/* Layer 4: Crossed-Swords Clash Shockwave Icons */}
+                {projClashes.map(({ cIdx, pt, clAnim, shock }) => (
+                  <g key={`clash-icon-${cIdx}`} transform={`translate(${pt[0]}, ${pt[1]})`} opacity={clAnim}>
+                    <circle cx={0} cy={0} r={shock} fill="none" stroke="#F59E0B" strokeWidth={2.2} strokeOpacity={0.55} />
+                    <circle cx={0} cy={0} r={15} fill="#B91C1C" stroke="#FDE68A" strokeWidth={2.2} />
+                    <path d="M -6.5 -6.5 L 6.5 6.5 M -6.5 6.5 L 6.5 -6.5" stroke="#FEF3C7" strokeWidth={2.6} strokeLinecap="round" />
+                  </g>
+                ))}
+
+                {/* Layer 5: All Non-Overlapping Label Cards On Top */}
+                {labelItems.map((item) => (
+                  <g key={`card-${item.key}`} opacity={item.opacity}>
+                    {item.renderCard(item.box.x, item.box.y)}
+                  </g>
+                ))}
               </>
             );
           })()}

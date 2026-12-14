@@ -207,45 +207,21 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
         }}
       />
 
-      {/* Layer 4: Animated Hand-Drawn Marker Annotations (Red / Amber Pen Highlights) */}
-      {annotations.length > 0 && (
+      {/* Random floating circles are permanently disabled; only allow explicit directional arrows */}
+      {annotations.some((a) => a.type === "arrow" && a.toX !== undefined && a.toY !== undefined) && (
         <svg
           viewBox="0 0 1000 1000"
           preserveAspectRatio="none"
           style={{ position: "absolute", inset: 0, width: "100%", height: "100%", zIndex: 7, pointerEvents: "none" }}
         >
-          {annotations.map((ann, idx) => {
-            const cx = ann.x * 10;
-            const cy = ann.y * 10;
-            const rad = (ann.r || 85) * 1.1;
-            const col = ann.color || "#F59E0B";
-            if (ann.type === "circle") {
-              const path = `M ${cx - rad} ${cy} C ${cx - rad} ${cy - rad * 0.72}, ${cx + rad * 0.95} ${cy - rad * 0.68}, ${cx + rad} ${cy + 4} C ${cx + rad * 0.96} ${cy + rad * 0.75}, ${cx - rad * 0.9} ${cy + rad * 0.65}, ${cx - rad + 8} ${cy - 8}`;
-              return (
-                <g key={idx}>
-                  <path
-                    d={path}
-                    fill="none"
-                    stroke={col}
-                    strokeWidth={7}
-                    strokeLinecap="round"
-                    strokeDasharray={900}
-                    strokeDashoffset={900 * (1 - drawMarker)}
-                  />
-                  {ann.label && drawMarker > 0.7 && (
-                    <g transform={`translate(${cx}, ${cy - rad * 0.78 - 18})`} opacity={interpolate(drawMarker, [0.7, 1], [0, 1])}>
-                      <rect x={-110} y={-22} width={220} height={32} fill="rgba(12,10,8,0.86)" stroke={col} strokeWidth={2} />
-                      <text x={0} y={0} textAnchor="middle" fill={col} fontSize={18} fontWeight={800} fontFamily={V5_FONTS.mono}>
-                        {ann.label}
-                      </text>
-                    </g>
-                  )}
-                </g>
-              );
-            }
-            if (ann.type === "arrow" && ann.toX !== undefined && ann.toY !== undefined) {
-              const tx = ann.toX * 10;
-              const ty = ann.toY * 10;
+          {annotations
+            .filter((ann) => ann.type === "arrow" && ann.toX !== undefined && ann.toY !== undefined)
+            .map((ann, idx) => {
+              const cx = ann.x * 10;
+              const cy = ann.y * 10;
+              const tx = (ann.toX as number) * 10;
+              const ty = (ann.toY as number) * 10;
+              const col = ann.color || "#F59E0B";
               const path = `M ${cx} ${cy} Q ${(cx + tx) / 2} ${Math.min(cy, ty) - 45} ${tx} ${ty}`;
               return (
                 <path
@@ -253,28 +229,13 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
                   d={path}
                   fill="none"
                   stroke={col}
-                  strokeWidth={6}
+                  strokeWidth={7}
                   strokeLinecap="round"
                   strokeDasharray={700}
                   strokeDashoffset={700 * (1 - drawMarker)}
                 />
               );
-            }
-            // underline
-            const w = ann.r || 180;
-            return (
-              <path
-                key={idx}
-                d={`M ${cx - w} ${cy} Q ${cx} ${cy - 8} ${cx + w} ${cy + 4}`}
-                fill="none"
-                stroke={col}
-                strokeWidth={7}
-                strokeLinecap="round"
-                strokeDasharray={600}
-                strokeDashoffset={600 * (1 - drawMarker)}
-              />
-            );
-          })}
+            })}
         </svg>
       )}
 
@@ -292,30 +253,30 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
         }}
       />
 
-      {/* Restrained Documentary Note & Source Credit */}
-      {(caption || credit) && (
+      {/* Clean Documentary Note (16:9 Long-form only — 9:16 Shorts stay uncluttered & mobile-readable!) */}
+      {!compact && (caption || credit) && (
         <div
           style={{
             position: "absolute",
-            left: compact ? 40 : 64,
-            right: compact ? 150 : 220,
-            bottom: compact ? 235 : 135,
+            left: 64,
+            right: 220,
+            bottom: 140,
             display: "flex",
             flexDirection: "column",
-            gap: 5,
-            borderLeft: `3px solid ${stylePreset === "ocean_vn" ? "#38BDF8" : "#E5B852"}`,
-            paddingLeft: 14,
+            gap: 6,
+            borderLeft: `4px solid ${stylePreset === "ocean_vn" ? "#38BDF8" : "#E5B852"}`,
+            paddingLeft: 16,
             zIndex: 9,
           }}
         >
           {caption && (
             <div
               style={{
-                fontSize: compact ? 21 : 19,
+                fontSize: 24,
                 fontFamily: V5_FONTS.serifEditorial,
                 fontWeight: 700,
                 color: "#FAF6EE",
-                lineHeight: 1.32,
+                lineHeight: 1.3,
                 textShadow: "0 2px 14px rgba(0,0,0,0.96)",
               }}
             >
@@ -326,9 +287,9 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
             <div
               style={{
                 fontFamily: V5_FONTS.mono,
-                fontSize: 12,
-                fontWeight: 600,
-                color: "rgba(250, 246, 238, 0.78)",
+                fontSize: 16,
+                fontWeight: 700,
+                color: "rgba(250, 246, 238, 0.84)",
                 letterSpacing: 0.5,
                 textShadow: "0 1px 8px rgba(0,0,0,0.95)",
               }}
