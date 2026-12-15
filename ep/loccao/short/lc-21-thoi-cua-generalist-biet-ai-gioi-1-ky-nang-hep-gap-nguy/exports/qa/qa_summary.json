@@ -1,0 +1,28 @@
+{
+  "slug": "lc-21-thoi-cua-generalist-biet-ai-gioi-1-ky-nang-hep-gap-nguy",
+  "episode_id": "LC-21",
+  "base_name": "LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-21-thoi-cua-generalist-biet-ai-gioi-1-ky-nang-hep-gap-nguy\\exports\\LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-21-thoi-cua-generalist-biet-ai-gioi-1-ky-nang-hep-gap-nguy\\exports\\LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy.mp4",
+      "passed": true,
+      "lufs": -14.1,
+      "true_peak_db": -1.4,
+      "duration_sec": 70.19,
+      "size_mb": 49.11,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.1,
+      "max_static_sec": 16.3,
+      "contact_sheet": "E:\\Video\\episodes\\lc-21-thoi-cua-generalist-biet-ai-gioi-1-ky-nang-hep-gap-nguy\\exports\\qa\\LC-21 - Thời của 'Generalist biết AI' - Vì sao giỏi duy nhất 1 kỹ năng hẹp đang gặp nguy-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 15.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 16.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 14.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b05 kéo dài 10.0s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

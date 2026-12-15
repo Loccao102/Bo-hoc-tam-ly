@@ -1,0 +1,30 @@
+{
+  "slug": "bhtl-s22-noi-so-binh-yen-foreboding-joy",
+  "episode_id": "BHTL-S22",
+  "base_name": "BHTL-S22 - Tại sao mỗi khi cuộc sống đang yên ổn, lòng bạn lại bỗng thấy bất an như sắp có",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s22-noi-so-binh-yen-foreboding-joy\\exports\\BHTL-S22 - Tại sao mỗi khi cuộc sống đang yên ổn, lòng bạn lại bỗng thấy bất an như sắp có - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s22-noi-so-binh-yen-foreboding-joy\\exports\\BHTL-S22 - Tại sao mỗi khi cuộc sống đang yên ổn, lòng bạn lại bỗng thấy bất an như sắp có.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.6,
+      "duration_sec": 126.62,
+      "size_mb": 57.81,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.2,
+      "max_static_sec": 26.86,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s22-noi-so-binh-yen-foreboding-joy\\exports\\qa\\BHTL-S22 - Tại sao mỗi khi cuộc sống đang yên ổn, lòng bạn lại bỗng thấy bất an như sắp có-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 22.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 26.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 25.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 14.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 14.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 17.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

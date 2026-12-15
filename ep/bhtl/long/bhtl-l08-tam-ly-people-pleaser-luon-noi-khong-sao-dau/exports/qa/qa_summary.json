@@ -1,0 +1,85 @@
+{
+  "slug": "bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau",
+  "episode_id": "BHTL-L08",
+  "base_name": "BHTL-L08 - Vì sao bạn luôn nói không sao đâu dù trong lòng đang tức điên Tâm lý của người",
+  "passed": true,
+  "cover_16x9": "E:\\Video\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\BHTL-L08 - Vì sao bạn luôn nói không sao đâu dù trong lòng đang tức điên Tâm lý của người - thumb.png",
+  "cover_9x16": "E:\\Video\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\shorts\\BHTL-L08-S01 - Tại sao đi làm chỉ ngồi cười nói lịch sự cả ngày mà tối về lại mệt rã rời - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\BHTL-L08 - Vì sao bạn luôn nói không sao đâu dù trong lòng đang tức điên Tâm lý của người.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -2.4,
+      "duration_sec": 310.35,
+      "size_mb": 148.94,
+      "resolution": "1920x1080",
+      "asr_match_pct": 97.3,
+      "max_static_sec": 37.32,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\qa\\BHTL-L08 - Vì sao bạn luôn nói không sao đâu dù trong lòng đang tức điên Tâm lý của người-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 26.0s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c0-02 kéo dài 30.0s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-01 kéo dài 23.1s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-02 kéo dài 36.6s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-03 kéo dài 17.4s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-01 kéo dài 20.7s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-02 kéo dài 37.3s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c3-02 kéo dài 34.7s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c4-01 kéo dài 30.5s (ngưỡng khuyên dùng <= 16s)."
+      ]
+    },
+    {
+      "file": "E:\\Video\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\shorts\\BHTL-L08-S01 - Tại sao đi làm chỉ ngồi cười nói lịch sự cả ngày mà tối về lại mệt rã rời.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -2.9,
+      "duration_sec": 81.19,
+      "size_mb": 40.33,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.3,
+      "max_static_sec": 37.32,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\qa\\BHTL-L08-S01 - Tại sao đi làm chỉ ngồi cười nói lịch sự cả ngày mà tối về lại mệt rã rời-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 26.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c0-02 kéo dài 30.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-01 kéo dài 23.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-02 kéo dài 36.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-03 kéo dài 17.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-01 kéo dài 20.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-02 kéo dài 37.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-03 kéo dài 13.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-02 kéo dài 34.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-03 kéo dài 12.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-01 kéo dài 30.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-02 kéo dài 15.9s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    },
+    {
+      "file": "E:\\Video\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\shorts\\BHTL-L08-S02 - Ngại từ chối vì sợ người ta giận Thực ra họ quên lời từ chối của bạn nhanh.mp4",
+      "passed": true,
+      "lufs": -14.4,
+      "true_peak_db": -3.0,
+      "duration_sec": 75.39,
+      "size_mb": 38.93,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.3,
+      "max_static_sec": 37.32,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\qa\\BHTL-L08-S02 - Ngại từ chối vì sợ người ta giận Thực ra họ quên lời từ chối của bạn nhanh-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 26.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c0-02 kéo dài 30.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-01 kéo dài 23.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-02 kéo dài 36.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-03 kéo dài 17.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-01 kéo dài 20.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-02 kéo dài 37.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-03 kéo dài 13.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-02 kéo dài 34.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-03 kéo dài 12.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-01 kéo dài 30.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-02 kéo dài 15.9s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

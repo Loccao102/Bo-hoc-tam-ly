@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-21)
+TIÊU ĐỀ: Prompt vẽ Bản Đồ Kỹ Năng Chữ T (T-Shaped Generalist + AI 2027)
+CÔNG CỤ: ChatGPT / Claude / Gemini (miễn phí)
+TỪ KHÓA COMMENT: MAP
+
+=== PROMPT COPY-PASTE ===
+Kỹ năng chuyên sâu nhất hiện tại của tôi là: [Kỹ năng cốt lõi của bạn].
+Hãy thiết kế cho tôi mô hình kỹ năng hình chữ T cho giai đoạn 2026–2027:
+1. Trục dọc (Giữ sâu): Phần nào trong nghề của tôi cần đào sâu hơn vì AI không thay được.
+2. Trục ngang (Mở rộng bằng AI): Chọn đúng 2 kỹ năng lân cận (ví dụ: đọc dữ liệu, tự động hóa, trình bày giải pháp, hoặc sản phẩm) giúp tôi tự ôm trọn 1 dự án mà không phải chờ người khác.
+3. Lộ trình thực hành 30 ngày với 1 dự án nhỏ kết hợp cả 3 kỹ năng này.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Generalist không phải 'biết mỗi thứ 1 tí cho vui' — mà là GIỎI SÂU 1 trụ cột + dùng AI nối mượt 2 trụ lân cận.
+- 1 người hiểu sâu sản phẩm + biết đọc dữ liệu + biết dùng AI dựng bản mẫu đang có giá trị bằng cả 1 nhóm nhỏ 3 người.

@@ -1,0 +1,86 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.0545,
+    "end": 2.9841,
+    "pause_after": 0.0727,
+    "text": "Thứ âm thầm bào mòn uy tín ở chỗ làm nhanh nhất không phải làm chậm,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 3.0568,
+    "end": 7.9795,
+    "pause_after": 0.2727,
+    "text": "mà là nộp bài xong bị sếp trả về sửa ba bốn vòng vì những lỗi ngớ ngẩn như sót đề bài hay lệch số liệu."
+  },
+  {
+    "beat_idx": 0,
+    "start": 8.2522,
+    "end": 13.5119,
+    "pause_after": 0.3091,
+    "text": "Tôi là Bao , đây là bộ <en>QA Checklist</en> ba cổng chạy trong chín mươi giây giúp bạn giảm tám mươi phần trăm cảnh sửa đi sửa lại."
+  },
+  {
+    "beat_idx": 1,
+    "start": 13.821,
+    "end": 17.6693,
+    "pause_after": 0.2727,
+    "text": "Trước khi bấm gửi bất kỳ báo cáo, đề xuất hay sản phẩm nào, cho nó đi qua đúng ba cổng:"
+  },
+  {
+    "beat_idx": 1,
+    "start": 17.942,
+    "end": 20.9573,
+    "pause_after": 0.2727,
+    "text": "cổng một là so khớp từng dòng với yêu cầu gốc xem có sót ý nào không;"
+  },
+  {
+    "beat_idx": 1,
+    "start": 21.23,
+    "end": 23.3894,
+    "pause_after": 0.2727,
+    "text": "cổng hai là quét sạch số liệu, ngày hạn và tên riêng;"
+  },
+  {
+    "beat_idx": 1,
+    "start": 23.6621,
+    "end": 27.2693,
+    "pause_after": 1.4545,
+    "text": "cổng ba là bắt AI đóng vai người nhận khó tính chỉ ra đúng ba điểm dễ bị trả về nhất."
+  },
+  {
+    "beat_idx": 3,
+    "start": 28.7238,
+    "end": 33.0523,
+    "pause_after": 0.0727,
+    "text": "Nhớ một mẹo cực kỳ quan trọng: đừng dùng lại cửa sổ chat bạn vừa nhờ AI viết để tự kiểm tra,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 33.125,
+    "end": 36.1228,
+    "pause_after": 0.2727,
+    "text": "mà hãy mở một cửa sổ mới tinh rồi dán câu <en>Prompt</en> QA ba cổng này vào."
+  },
+  {
+    "beat_idx": 3,
+    "start": 36.3955,
+    "end": 39.4932,
+    "pause_after": 0.3273,
+    "text": "Bắt nó cấm khen xã giao, chỉ báo lỗi và cách vá nhanh trong hai phút."
+  },
+  {
+    "beat_idx": 4,
+    "start": 39.8205,
+    "end": 40.3269,
+    "pause_after": 0.2727,
+    "text": "Tôi là Bao."
+  },
+  {
+    "beat_idx": 4,
+    "start": 40.5996,
+    "end": 44.9966,
+    "pause_after": 0.3818,
+    "text": "Bình luận chữ <en>QA</en> bên dưới để mình gửi bảng kiểm mẫu ba cổng và bộ <en>Prompt</en> tự rà lỗi trước khi bàn giao nhé."
+  }
+]

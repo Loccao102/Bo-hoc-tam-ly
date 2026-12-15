@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s14-hieu-ung-pygmalion-ky-vong-nhao-nan-nang-luc",
+  "episode_id": "BHTL-S14",
+  "base_name": "BHTL-S14 - Hiệu ứng Pygmalion - Kỳ vọng của người xung quanh đang âm thầm nhào nặn năng lực",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\bhtl\\short\\bhtl-s14-hieu-ung-pygmalion-ky-vong-nhao-nan-nang-luc\\exports\\BHTL-S14 - Hiệu ứng Pygmalion - Kỳ vọng của người xung quanh đang âm thầm nhào nặn năng lực - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\bhtl\\short\\bhtl-s14-hieu-ung-pygmalion-ky-vong-nhao-nan-nang-luc\\exports\\BHTL-S14 - Hiệu ứng Pygmalion - Kỳ vọng của người xung quanh đang âm thầm nhào nặn năng lực.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -2.6,
+      "duration_sec": 146.75,
+      "size_mb": 83.81,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.9,
+      "max_static_sec": 33.69,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\short\\bhtl-s14-hieu-ung-pygmalion-ky-vong-nhao-nan-nang-luc\\exports\\qa\\BHTL-S14 - Hiệu ứng Pygmalion - Kỳ vọng của người xung quanh đang âm thầm nhào nặn năng lực-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 83.81 MB (> 60 MB).",
+        "Beat b01 kéo dài 18.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 33.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 28.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 28.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 21.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 11.0s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

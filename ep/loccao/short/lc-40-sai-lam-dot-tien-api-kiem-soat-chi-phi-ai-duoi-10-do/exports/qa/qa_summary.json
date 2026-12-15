@@ -1,0 +1,27 @@
+{
+  "slug": "lc-40-sai-lam-dot-tien-api-kiem-soat-chi-phi-ai-duoi-10-do",
+  "episode_id": "LC-40",
+  "base_name": "LC-40 - Nhật ký xây thật - Sai lầm đốt tiền API oan và cách kiểm soát chi phí AI dưới",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\loccao\\short\\lc-40-sai-lam-dot-tien-api-kiem-soat-chi-phi-ai-duoi-10-do\\exports\\LC-40 - Nhật ký xây thật - Sai lầm đốt tiền API oan và cách kiểm soát chi phí AI dưới - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\loccao\\short\\lc-40-sai-lam-dot-tien-api-kiem-soat-chi-phi-ai-duoi-10-do\\exports\\LC-40 - Nhật ký xây thật - Sai lầm đốt tiền API oan và cách kiểm soát chi phí AI dưới.mp4",
+      "passed": true,
+      "lufs": -14.0,
+      "true_peak_db": -1.4,
+      "duration_sec": 57.39,
+      "size_mb": 42.95,
+      "resolution": "1080x1920",
+      "asr_match_pct": 94.7,
+      "max_static_sec": 18.86,
+      "contact_sheet": "E:\\Video\\ep\\loccao\\short\\lc-40-sai-lam-dot-tien-api-kiem-soat-chi-phi-ai-duoi-10-do\\exports\\qa\\LC-40 - Nhật ký xây thật - Sai lầm đốt tiền API oan và cách kiểm soát chi phí AI dưới-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 15.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 18.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 10.3s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

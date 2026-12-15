@@ -1,0 +1,29 @@
+{
+  "slug": "bhtl-s34-ngai-khen-va-nguong-khi-duoc-khen",
+  "episode_id": "BHTL-S34",
+  "base_name": "BHTL-S34 - Tại sao người Việt hay ngại khen người khác vì sợ 'thảo mai' - và được khen lại",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s34-ngai-khen-va-nguong-khi-duoc-khen\\exports\\BHTL-S34 - Tại sao người Việt hay ngại khen người khác vì sợ 'thảo mai' - và được khen lại - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s34-ngai-khen-va-nguong-khi-duoc-khen\\exports\\BHTL-S34 - Tại sao người Việt hay ngại khen người khác vì sợ 'thảo mai' - và được khen lại.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.6,
+      "duration_sec": 106.95,
+      "size_mb": 56.42,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.3,
+      "max_static_sec": 23.31,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s34-ngai-khen-va-nguong-khi-duoc-khen\\exports\\qa\\BHTL-S34 - Tại sao người Việt hay ngại khen người khác vì sợ 'thảo mai' - và được khen lại-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 23.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 16.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 18.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 15.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 19.8s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

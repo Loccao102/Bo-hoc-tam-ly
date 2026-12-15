@@ -1,0 +1,16 @@
+LOC CAO — PROMPT KIT (LC-18)
+TIÊU ĐỀ: Prompt giả lập buổi phỏng vấn tình huống thực chiến 2027 (Live Case + AI)
+CÔNG CỤ: ChatGPT / Claude / Gemini (chế độ đóng vai người phỏng vấn khó tính)
+TỪ KHÓA COMMENT: PV
+
+=== PROMPT COPY-PASTE ===
+Hãy đóng vai Trưởng bộ phận tuyển dụng vị trí [Tên vị trí của bạn] năm 2027.
+KHÔNG hỏi câu lý thuyết học thuộc. Hãy đưa ra 1 bài toán tình huống có thật kèm 1 lỗi ẩn (dữ liệu sai hoặc yêu cầu mâu thuẫn).
+Hỏi từng câu một, chờ tôi trả lời xong rồi mới chất vấn sâu hơn:
+1. Kiểm tra cách tôi đặt câu hỏi làm rõ vấn đề.
+2. Kiểm tra cách tôi phát hiện lỗi khi AI/công cụ đưa ra gợi ý sai.
+3. Cuối buổi chấm điểm 3 tiêu chí và chỉ rõ câu trả lời nào khiến tôi mất điểm.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Khi phỏng vấn cho dùng AI, họ KHÔNG chấm xem bạn gõ nhanh không — họ chấm xem bạn có phát hiện ra lúc AI làm sai hay không.
+- Luôn nói thành tiếng tư duy của bạn (Think Aloud) thay vì ngồi im lặng gõ máy.

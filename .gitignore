@@ -27,10 +27,10 @@ content/publish_log.json
 *.webm
 *.mp3
 *.flac
-ep/*/*/*/audio/
-ep/*/*/*/exports/
-ep/*/*/*/outputs/
-ep/*/*/*/generated/
+# ep/*/*/*/audio/
+# ep/*/*/*/exports/
+# ep/*/*/*/outputs/
+# ep/*/*/*/generated/
 studio/public/audio/
 studio/src/episodes/activeBundle.json
 !studio/src/episodes/activeBundle.example.json

@@ -1,0 +1,30 @@
+{
+  "slug": "bhtl-s78-hieu-ung-ban-be-ai-tam-su-chatbot",
+  "episode_id": "BHTL-S78",
+  "base_name": "BHTL-S78 - Hiệu ứng bạn bè AI - Điều gì xảy ra khi người trẻ mở ChatGPT tâm sự lúc 2 giờ",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s78-hieu-ung-ban-be-ai-tam-su-chatbot\\exports\\BHTL-S78 - Hiệu ứng bạn bè AI - Điều gì xảy ra khi người trẻ mở ChatGPT tâm sự lúc 2 giờ - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s78-hieu-ung-ban-be-ai-tam-su-chatbot\\exports\\BHTL-S78 - Hiệu ứng bạn bè AI - Điều gì xảy ra khi người trẻ mở ChatGPT tâm sự lúc 2 giờ.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 115.22,
+      "size_mb": 54.36,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.7,
+      "max_static_sec": 30.96,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s78-hieu-ung-ban-be-ai-tam-su-chatbot\\exports\\qa\\BHTL-S78 - Hiệu ứng bạn bè AI - Điều gì xảy ra khi người trẻ mở ChatGPT tâm sự lúc 2 giờ-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 20.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 31.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 21.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 11.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 15.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 9.1s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

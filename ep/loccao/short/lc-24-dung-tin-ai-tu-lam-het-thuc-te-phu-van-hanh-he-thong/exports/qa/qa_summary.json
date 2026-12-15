@@ -1,0 +1,27 @@
+{
+  "slug": "lc-24-dung-tin-ai-tu-lam-het-thuc-te-phu-van-hanh-he-thong",
+  "episode_id": "LC-24",
+  "base_name": "LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-24-dung-tin-ai-tu-lam-het-thuc-te-phu-van-hanh-he-thong\\exports\\LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-24-dung-tin-ai-tu-lam-het-thuc-te-phu-van-hanh-he-thong\\exports\\LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành.mp4",
+      "passed": true,
+      "lufs": -14.1,
+      "true_peak_db": -1.4,
+      "duration_sec": 54.15,
+      "size_mb": 41.56,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.1,
+      "max_static_sec": 16.77,
+      "contact_sheet": "E:\\Video\\episodes\\lc-24-dung-tin-ai-tu-lam-het-thuc-te-phu-van-hanh-he-thong\\exports\\qa\\LC-24 - Đừng tin câu 'AI sẽ tự làm hết, bạn chỉ cần nằm hưởng' - Thực tế phũ của vận hành-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 13.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 16.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 11.0s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

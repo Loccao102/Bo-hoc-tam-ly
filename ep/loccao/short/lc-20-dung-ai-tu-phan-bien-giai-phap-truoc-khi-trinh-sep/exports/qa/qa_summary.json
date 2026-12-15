@@ -1,0 +1,28 @@
+{
+  "slug": "lc-20-dung-ai-tu-phan-bien-giai-phap-truoc-khi-trinh-sep",
+  "episode_id": "LC-20",
+  "base_name": "LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-20-dung-ai-tu-phan-bien-giai-phap-truoc-khi-trinh-sep\\exports\\LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-20-dung-ai-tu-phan-bien-giai-phap-truoc-khi-trinh-sep\\exports\\LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp.mp4",
+      "passed": true,
+      "lufs": -14.0,
+      "true_peak_db": -1.0,
+      "duration_sec": 62.92,
+      "size_mb": 43.38,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.0,
+      "max_static_sec": 14.44,
+      "contact_sheet": "E:\\Video\\episodes\\lc-20-dung-ai-tu-phan-bien-giai-phap-truoc-khi-trinh-sep\\exports\\qa\\LC-20 - Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 12.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 13.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 14.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b05 kéo dài 11.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

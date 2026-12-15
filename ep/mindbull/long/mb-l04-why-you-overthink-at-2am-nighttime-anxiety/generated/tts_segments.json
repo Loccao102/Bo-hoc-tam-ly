@@ -1,0 +1,366 @@
+[
+  {
+    "beat_idx": 0,
+    "text": "You were yawning on the sofa at ten o'clock.",
+    "start": 0.1,
+    "end": 2.7323,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 0,
+    "text": "Yet the moment your head touches the pillow and the room goes dark, your mind suddenly opens a full courtroom at two in the morning ,",
+    "start": 3.0522,
+    "end": 11.1094,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 0,
+    "text": "replaying an awkward sentence from four years ago, auditing tomorrow's unfinished tasks, and turning tiny problems into quiet catastrophes.",
+    "start": 11.4294,
+    "end": 20.8909,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 0,
+    "text": "If you have ever stared at the ceiling wondering why your brain chooses the worst possible hour to think so loudly, settle in gently ,",
+    "start": 21.2109,
+    "end": 30.1289,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 0,
+    "text": "neuroscience has a remarkably comforting explanation.",
+    "start": 30.4489,
+    "end": 34.3445,
+    "pause_after": 0.44
+  },
+  {
+    "beat_idx": 1,
+    "text": "Nighttime anxiety is not a sign that your life is falling apart.",
+    "start": 34.7845,
+    "end": 39.2476,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 1,
+    "text": "It is a predictable biological shift where three normal brain mechanisms collide in a quiet, dark room ,",
+    "start": 39.5676,
+    "end": 46.6449,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 1,
+    "text": "and once you understand how they work, you can stop wrestling your thoughts and gently let sleep return.",
+    "start": 46.9649,
+    "end": 53.6799,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 2,
+    "text": "Try a gentle five-second experiment right now:",
+    "start": 54.1599,
+    "end": 57.5975,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 2,
+    "text": "whatever you do, do not picture a large white polar bear sitting in the corner of your room.",
+    "start": 57.9175,
+    "end": 63.2111,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 2,
+    "text": "Notice what happened almost instantly?",
+    "start": 63.5311,
+    "end": 66.5605,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 2,
+    "text": "A bright white bear probably walked right across your imagination.",
+    "start": 66.8805,
+    "end": 70.828,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 2,
+    "text": "And that tiny paradox is the exact trap we fall into at two in the morning when we clench our eyes shut and command ourselves: \"Stop thinking! Go to sleep!\"",
+    "start": 71.148,
+    "end": 81.417,
+    "pause_after": 0.4
+  },
+  {
+    "beat_idx": 3,
+    "text": "In nineteen eighty-seven, Harvard psychologist Daniel Wegner and his colleagues published their classic White Bear study in the Journal of Personality and Social Psychology.",
+    "start": 81.817,
+    "end": 92.21,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 3,
+    "text": "Participants instructed not to think of a white bear for five minutes still rang a bell whenever the image intruded ,",
+    "start": 92.53,
+    "end": 99.8778,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 3,
+    "text": "and afterward, they experienced a powerful rebound effect, thinking about the white bear far more frequently than people who had been allowed to think about it freely from the start.",
+    "start": 100.1978,
+    "end": 111.0526,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 3,
+    "text": "Wegner's Ironic Process Theory explains why:",
+    "start": 111.3726,
+    "end": 114.7022,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 3,
+    "text": "suppressing a thought splits your mind into two tasks , a conscious distractor that drains quickly when you are tired, and an automatic background monitor that keeps scanning for the forbidden worry.",
+    "start": 115.0222,
+    "end": 127.0438,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 3,
+    "text": "At two in the morning, the distractor runs out of fuel first, leaving the anxious monitor broadcasting on full volume.",
+    "start": 127.3638,
+    "end": 136.053,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 4,
+    "text": "Sleep is not an exam you can pass by trying harder.",
+    "start": 136.533,
+    "end": 140.3468,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 4,
+    "text": "The moment you turn rest into a fight against your own mind, the White Bear trap snaps shut.",
+    "start": 140.6668,
+    "end": 146.7603,
+    "pause_after": 0.44
+  },
+  {
+    "beat_idx": 5,
+    "text": "Have you noticed how a problem that feels totally manageable over morning coffee suddenly feels overwhelming at two in the morning?",
+    "start": 147.2003,
+    "end": 155.6117,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 5,
+    "text": "Nothing about your actual life changed between noon and midnight.",
+    "start": 155.9317,
+    "end": 160.0145,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 5,
+    "text": "What changed is the delicate conversation between two regions inside your skull.",
+    "start": 160.3345,
+    "end": 165.6678,
+    "pause_after": 0.4
+  },
+  {
+    "beat_idx": 6,
+    "text": "In two thousand seven, Seung-Schik Yoo, Matthew Walker, and colleagues published a landmark functional M R I study in Current Biology scanning twenty-six healthy adults.",
+    "start": 166.0678,
+    "end": 177.825,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 6,
+    "text": "When participants were sleep-deprived, their amygdala , the brain's emotional alarm center , reacted roughly sixty percent more intensely to negative images.",
+    "start": 178.145,
+    "end": 188.6066,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 6,
+    "text": "Even more revealing: the functional link between the amygdala and the medial prefrontal cortex , the rational braking system that normally says \"relax, that was minor\" , had noticeably loosened.",
+    "start": 188.9266,
+    "end": 200.9742,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 6,
+    "text": "Late at night, your emotional accelerator stays sensitive while your logical brake pedal goes off duty.",
+    "start": 201.2942,
+    "end": 207.8411,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 7,
+    "text": "This is where Yale psychologist Susan Nolen-Hoeksema's life work on Rumination completes the picture.",
+    "start": 208.3211,
+    "end": 215.0861,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 7,
+    "text": "Your tired nighttime brain mistakes passive replaying for problem-solving ,",
+    "start": 215.4061,
+    "end": 220.1126,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 7,
+    "text": "whispering that if you review that awkward moment one more time, you will finally feel safe.",
+    "start": 220.4326,
+    "end": 226.4969,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 7,
+    "text": "Yet as Nolen-Hoeksema's decades of research confirmed, rumination at two in the morning almost never produces solutions; it simply deepens emotional distress until sunrise.",
+    "start": 226.8169,
+    "end": 239.0317,
+    "pause_after": 1.85
+  },
+  {
+    "beat_idx": 9,
+    "text": "In twenty twenty-two, sleep researchers Andrew Tubbs, Michael Perlis, Elizabeth Klerman, and colleagues formalized this pattern as the \"Mind After Midnight\" hypothesis.",
+    "start": 240.8817,
+    "end": 251.4708,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 9,
+    "text": "Human biology evolved to be safely asleep during the dark hours;",
+    "start": 251.7908,
+    "end": 255.9527,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 9,
+    "text": "when we remain awake past our circadian dip, our brain naturally shifts toward heightened threat vigilance and negative emotional bias,",
+    "start": 256.2727,
+    "end": 265.0058,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 9,
+    "text": "while the silent, dark bedroom strips away every daytime conversation, task, and ray of sunlight that normally keeps perspective anchored.",
+    "start": 265.3258,
+    "end": 274.0673,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 10,
+    "text": "Simply whispering to yourself in the dark,",
+    "start": 274.5473,
+    "end": 277.1554,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 10,
+    "text": "\"This is just my night-shift brain talking , I do not have to solve my life before sunrise,\"",
+    "start": 277.4754,
+    "end": 283.4209,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 10,
+    "text": "immediately creates gentle breathing room between you and the worry.",
+    "start": 283.7409,
+    "end": 287.8674,
+    "pause_after": 0.46
+  },
+  {
+    "beat_idx": 11,
+    "text": "So how do we actually quiet those loops without falling into the White Bear trap?",
+    "start": 288.3274,
+    "end": 292.9776,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 11,
+    "text": "In twenty eighteen, sleep researcher Michael Scullin and his team at Baylor University invited fifty-seven young adults into an overnight polysomnography sleep lab.",
+    "start": 293.2976,
+    "end": 304.4798,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 11,
+    "text": "For just five minutes before lights out, half wrote about tasks they had already completed, while the other half wrote a specific to-do list of upcoming tasks.",
+    "start": 304.7998,
+    "end": 314.9788,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 11,
+    "text": "The result surprised even the researchers:",
+    "start": 315.2988,
+    "end": 318.0432,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 11,
+    "text": "the to-do list writers fell asleep an average of nine minutes faster , roughly sixteen minutes compared to twenty-five minutes , and the more specifically they offloaded their tasks onto paper, the faster they drifted off!",
+    "start": 318.3632,
+    "end": 332.7064,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 11,
+    "text": "Writing externalizes the open loop, telling your brain's monitor: \"It is safely stored on paper; you do not have to stay awake guarding it.\"",
+    "start": 333.0264,
+    "end": 341.9813,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 12,
+    "text": "Tonight, keep these three gentle steps on your nightstand:",
+    "start": 342.4613,
+    "end": 346.0812,
+    "pause_after": 0.55
+  },
+  {
+    "beat_idx": 12,
+    "text": "first, spend five quiet minutes writing tomorrow's open loops onto paper before bed so your mind stops rehearsing them in the dark;",
+    "start": 346.6312,
+    "end": 354.6427,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 12,
+    "text": "second, turn the clock away and allow yourself to simply rest without demanding instant sleep;",
+    "start": 354.9627,
+    "end": 361.0449,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 12,
+    "text": "and third, whenever an anxious thought knocks at two in the morning, greet it softly and schedule it for nine o'clock tomorrow morning.",
+    "start": 361.3649,
+    "end": 369.0685,
+    "pause_after": 0.54
+  },
+  {
+    "beat_idx": 13,
+    "text": "Your thoughts at two in the morning are simply a tired mind trying a little too hard to keep you safe.",
+    "start": 369.6085,
+    "end": 375.9049,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 13,
+    "text": "Put the notebook beside your bed, let your shoulders drop, and share in the comments what small habit helps your mind settle at night.",
+    "start": 376.2249,
+    "end": 383.9717,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 13,
+    "text": "Thank you for spending these quiet minutes with MindBull , and rest gently tonight.",
+    "start": 384.2917,
+    "end": 389.475,
+    "pause_after": 0.52
+  }
+]

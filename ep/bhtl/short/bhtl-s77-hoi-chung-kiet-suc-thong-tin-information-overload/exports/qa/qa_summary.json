@@ -1,0 +1,30 @@
+{
+  "slug": "bhtl-s77-hoi-chung-kiet-suc-thong-tin-information-overload",
+  "episode_id": "BHTL-S77",
+  "base_name": "BHTL-S77 - Hội chứng kiệt sức thông tin (Brain Fog) - Tại sao Chủ nhật nằm lướt mạng cả",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s77-hoi-chung-kiet-suc-thong-tin-information-overload\\exports\\BHTL-S77 - Hội chứng kiệt sức thông tin (Brain Fog) - Tại sao Chủ nhật nằm lướt mạng cả - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s77-hoi-chung-kiet-suc-thong-tin-information-overload\\exports\\BHTL-S77 - Hội chứng kiệt sức thông tin (Brain Fog) - Tại sao Chủ nhật nằm lướt mạng cả.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.7,
+      "duration_sec": 105.32,
+      "size_mb": 52.4,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.7,
+      "max_static_sec": 26.2,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s77-hoi-chung-kiet-suc-thong-tin-information-overload\\exports\\qa\\BHTL-S77 - Hội chứng kiệt sức thông tin (Brain Fog) - Tại sao Chủ nhật nằm lướt mạng cả-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 20.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 26.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 19.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 10.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 13.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 9.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

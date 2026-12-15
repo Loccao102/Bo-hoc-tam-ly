@@ -1,0 +1,91 @@
+{
+  "slug": "mb-l03-how-algorithms-hijack-your-social-brain",
+  "episode_id": "MB-L03",
+  "base_name": "MB-L03 - How Algorithms Hijack Your Social Brain - 4 Mechanisms Behind Digital Outrage",
+  "passed": true,
+  "cover_16x9": "E:\\Video\\ep\\mindbull\\long\\mb-l03-how-algorithms-hijack-your-social-brain\\exports\\MB-L03 - How Algorithms Hijack Your Social Brain - 4 Mechanisms Behind Digital Outrage - thumb.png",
+  "cover_9x16": "E:\\Video\\ep\\mindbull\\long\\mb-l03-how-algorithms-hijack-your-social-brain\\exports\\shorts\\MB-L03-S01 - Why Outrage Spreads Faster Than Truth Online - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\mindbull\\long\\mb-l03-how-algorithms-hijack-your-social-brain\\exports\\MB-L03 - How Algorithms Hijack Your Social Brain - 4 Mechanisms Behind Digital Outrage.mp4",
+      "passed": true,
+      "lufs": -15.5,
+      "true_peak_db": -2.4,
+      "duration_sec": 407.01,
+      "size_mb": 195.54,
+      "resolution": "1920x1080",
+      "asr_match_pct": null,
+      "max_static_sec": 40.55,
+      "contact_sheet": "E:\\Video\\ep\\mindbull\\long\\mb-l03-how-algorithms-hijack-your-social-brain\\exports\\qa\\MB-L03 - How Algorithms Hijack Your Social Brain - 4 Mechanisms Behind Digital Outrage-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 31.8s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c0-02 kéo dài 21.3s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-01 kéo dài 19.3s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-02 kéo dài 39.9s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-03 kéo dài 31.4s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-01 kéo dài 38.8s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-02 kéo dài 34.9s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c3-01 kéo dài 25.6s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c3-02 kéo dài 40.6s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c3-03 kéo dài 22.5s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c4-02 kéo dài 31.2s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c4-03 kéo dài 28.8s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c4-04 kéo dài 20.6s (ngưỡng khuyên dùng <= 16s)."
+      ]
+    },
+    {
+      "file": "E:\\Video\\ep\\mindbull\\long\\mb-l03-how-algorithms-hijack-your-social-brain\\exports\\shorts\\MB-L03-S01 - Why Outrage Spreads Faster Than Truth Online.mp4",
+      "passed": true,
+      "lufs": -15.5,
+      "true_peak_db": -2.5,
+      "duration_sec": 94.62,
+      "size_mb": 49.45,
+      "resolution": "1080x1920",
+      "asr_match_pct": null,
+      "max_static_sec": 40.55,
+      "contact_sheet": "E:\\Video\\ep\\mindbull\\long\\mb-l03-how-algorithms-hijack-your-social-brain\\exports\\qa\\MB-L03-S01 - Why Outrage Spreads Faster Than Truth Online-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 31.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c0-02 kéo dài 21.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-01 kéo dài 19.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-02 kéo dài 39.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-03 kéo dài 31.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-01 kéo dài 38.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-02 kéo dài 34.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-01 kéo dài 25.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-02 kéo dài 40.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-03 kéo dài 22.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-02 kéo dài 31.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-03 kéo dài 28.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-04 kéo dài 20.6s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    },
+    {
+      "file": "E:\\Video\\ep\\mindbull\\long\\mb-l03-how-algorithms-hijack-your-social-brain\\exports\\shorts\\MB-L03-S02 - Parasocial Illusion - Why Your Brain Thinks Creators Are Your Real Friends.mp4",
+      "passed": true,
+      "lufs": -15.5,
+      "true_peak_db": -3.1,
+      "duration_sec": 92.72,
+      "size_mb": 48.85,
+      "resolution": "1080x1920",
+      "asr_match_pct": null,
+      "max_static_sec": 40.55,
+      "contact_sheet": "E:\\Video\\ep\\mindbull\\long\\mb-l03-how-algorithms-hijack-your-social-brain\\exports\\qa\\MB-L03-S02 - Parasocial Illusion - Why Your Brain Thinks Creators Are Your Real Friends-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 31.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c0-02 kéo dài 21.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-01 kéo dài 19.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-02 kéo dài 39.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-03 kéo dài 31.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-01 kéo dài 38.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-02 kéo dài 34.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-01 kéo dài 25.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-02 kéo dài 40.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-03 kéo dài 22.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-02 kéo dài 31.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-03 kéo dài 28.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-04 kéo dài 20.6s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

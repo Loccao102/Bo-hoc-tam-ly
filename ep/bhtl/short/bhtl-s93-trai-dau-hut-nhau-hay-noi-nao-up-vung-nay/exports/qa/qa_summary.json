@@ -1,0 +1,30 @@
+{
+  "slug": "bhtl-s93-trai-dau-hut-nhau-hay-noi-nao-up-vung-nay",
+  "episode_id": "BHTL-S93",
+  "base_name": "BHTL-S93 - Trái dấu hút nhau hay Nồi nào úp vung nấy Siêu nghiên cứu trên 133 đặc điểm chốt",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s93-trai-dau-hut-nhau-hay-noi-nao-up-vung-nay\\exports\\BHTL-S93 - Trái dấu hút nhau hay Nồi nào úp vung nấy Siêu nghiên cứu trên 133 đặc điểm chốt - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s93-trai-dau-hut-nhau-hay-noi-nao-up-vung-nay\\exports\\BHTL-S93 - Trái dấu hút nhau hay Nồi nào úp vung nấy Siêu nghiên cứu trên 133 đặc điểm chốt.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 124.35,
+      "size_mb": 64.83,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.2,
+      "max_static_sec": 26.21,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s93-trai-dau-hut-nhau-hay-noi-nao-up-vung-nay\\exports\\qa\\BHTL-S93 - Trái dấu hút nhau hay Nồi nào úp vung nấy Siêu nghiên cứu trên 133 đặc điểm chốt-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 64.83 MB (> 60 MB).",
+        "Beat b01 kéo dài 24.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 26.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 21.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 19.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 19.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

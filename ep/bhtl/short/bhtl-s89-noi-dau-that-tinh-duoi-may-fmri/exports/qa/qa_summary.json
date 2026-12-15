@@ -1,0 +1,30 @@
+{
+  "slug": "bhtl-s89-noi-dau-that-tinh-duoi-may-fmri",
+  "episode_id": "BHTL-S89",
+  "base_name": "BHTL-S89 - Nỗi đau thất tình dưới máy quét fMRI - Tại sao chia tay rồi ngực bạn đau y hệt",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s89-noi-dau-that-tinh-duoi-may-fmri\\exports\\BHTL-S89 - Nỗi đau thất tình dưới máy quét fMRI - Tại sao chia tay rồi ngực bạn đau y hệt - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s89-noi-dau-that-tinh-duoi-may-fmri\\exports\\BHTL-S89 - Nỗi đau thất tình dưới máy quét fMRI - Tại sao chia tay rồi ngực bạn đau y hệt.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 118.82,
+      "size_mb": 62.27,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.6,
+      "max_static_sec": 27.27,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s89-noi-dau-that-tinh-duoi-may-fmri\\exports\\qa\\BHTL-S89 - Nỗi đau thất tình dưới máy quét fMRI - Tại sao chia tay rồi ngực bạn đau y hệt-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 62.27 MB (> 60 MB).",
+        "Beat b01 kéo dài 21.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 27.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 18.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 14.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 23.0s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

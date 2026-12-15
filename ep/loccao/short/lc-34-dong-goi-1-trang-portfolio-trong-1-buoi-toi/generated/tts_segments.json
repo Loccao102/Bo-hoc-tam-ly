@@ -1,0 +1,114 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.0545,
+    "end": 1.9048,
+    "pause_after": 0.0727,
+    "text": "Rất nhiều bạn làm việc chăm chỉ hai ba năm,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 1.9775,
+    "end": 7.5652,
+    "pause_after": 0.2727,
+    "text": "nhưng lúc khách hàng hay nhà tuyển dụng hỏi có gì cho xem không thì lại lục tung Google Drive mà chẳng có đường link nào ra hồn."
+  },
+  {
+    "beat_idx": 0,
+    "start": 7.8379,
+    "end": 12.0772,
+    "pause_after": 0.0727,
+    "text": "Tôi là Bao , đây là cách đóng gói đúng một trang <en>Portfolio</en> chứng minh năng lực chỉ trong một buổi tối,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 12.1499,
+    "end": 13.0435,
+    "pause_after": 0.3091,
+    "text": "không cần biết lập trình."
+  },
+  {
+    "beat_idx": 1,
+    "start": 13.3526,
+    "end": 15.4215,
+    "pause_after": 0.2727,
+    "text": "Trang <en>Portfolio</en> một mặt chỉ cần đúng bốn khối:"
+  },
+  {
+    "beat_idx": 1,
+    "start": 15.6943,
+    "end": 18.6326,
+    "pause_after": 0.2727,
+    "text": "một là dòng định vị một câu nói thẳng bạn giải quyết được bài toán gì;"
+  },
+  {
+    "beat_idx": 1,
+    "start": 18.9054,
+    "end": 21.0721,
+    "pause_after": 0.2727,
+    "text": "hai là video quay màn hình sáu mươi giây ghim ngay đầu trang;"
+  },
+  {
+    "beat_idx": 1,
+    "start": 21.3448,
+    "end": 24.8684,
+    "pause_after": 0.2727,
+    "text": "ba là đúng ba <en>Case Study</en> tốt nhất viết theo khung Vấn đề, Cách làm và Kết quả;"
+  },
+  {
+    "beat_idx": 1,
+    "start": 25.1411,
+    "end": 26.6776,
+    "pause_after": 1.4545,
+    "text": "bốn là nút liên hệ một chạm ở cuối."
+  },
+  {
+    "beat_idx": 3,
+    "start": 28.1322,
+    "end": 29.574,
+    "pause_after": 0.0727,
+    "text": "Để không bị kẹt ở khâu viết lách,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 29.6467,
+    "end": 35.019,
+    "pause_after": 0.0727,
+    "text": "cứ đổ ghi chú thô của ba việc cũ vào câu <en>Prompt</en> này để AI gọt thành ba <en>Case Study</en> gọn năm dòng và kịch bản nói sáu"
+  },
+  {
+    "beat_idx": 3,
+    "start": 35.0917,
+    "end": 35.5747,
+    "pause_after": 0.2727,
+    "text": "mươi giây."
+  },
+  {
+    "beat_idx": 3,
+    "start": 35.8475,
+    "end": 41.0043,
+    "pause_after": 0.3273,
+    "text": "Nhớ che thông tin bảo mật của công ty cũ, bấm xuất bản trang <en>Notion</en> là tối nay bạn đã có vũ khí đi đàm phán."
+  },
+  {
+    "beat_idx": 4,
+    "start": 41.3315,
+    "end": 41.8586,
+    "pause_after": 0.2727,
+    "text": "Tôi là Bao."
+  },
+  {
+    "beat_idx": 4,
+    "start": 42.1314,
+    "end": 44.0619,
+    "pause_after": 0.2727,
+    "text": "Lưu khung mẫu bốn khối này lại để dựng ngay tối nay,"
+  },
+  {
+    "beat_idx": 4,
+    "start": 44.3346,
+    "end": 47.9064,
+    "pause_after": 0.3818,
+    "text": "hoặc bình luận chữ <en>Portfolio</en> để mình gửi trọn bộ <en>Prompt</en> đóng gói ba <en>Case Study</en> nhé."
+  }
+]

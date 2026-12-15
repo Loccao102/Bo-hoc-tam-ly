@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s96-con-so-86-vs-33-bids-for-connection",
+  "episode_id": "BHTL-S96",
+  "base_name": "BHTL-S96 - Con số 86% vs 33% trong tình yêu - Hạnh phúc không nằm ở chuyến du lịch sang, mà",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s96-con-so-86-vs-33-bids-for-connection\\exports\\BHTL-S96 - Con số 86% vs 33% trong tình yêu - Hạnh phúc không nằm ở chuyến du lịch sang, mà - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s96-con-so-86-vs-33-bids-for-connection\\exports\\BHTL-S96 - Con số 86% vs 33% trong tình yêu - Hạnh phúc không nằm ở chuyến du lịch sang, mà.mp4",
+      "passed": true,
+      "lufs": -14.4,
+      "true_peak_db": -1.5,
+      "duration_sec": 134.79,
+      "size_mb": 65.53,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.5,
+      "max_static_sec": 29.65,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s96-con-so-86-vs-33-bids-for-connection\\exports\\qa\\BHTL-S96 - Con số 86% vs 33% trong tình yêu - Hạnh phúc không nằm ở chuyến du lịch sang, mà-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 65.53 MB (> 60 MB).",
+        "Beat b01 kéo dài 22.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 29.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 29.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 14.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 22.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 10.3s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

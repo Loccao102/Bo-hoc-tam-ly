@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s36-hieu-ung-ikea-tu-lap-rap-lai-yeu-hon",
+  "episode_id": "BHTL-S36",
+  "base_name": "BHTL-S36 - Hiệu ứng IKEA - Tại sao bạn yêu món đồ tự lắp ráp hơn đồ mua sẵn đẹp hơn",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\bhtl\\short\\bhtl-s36-hieu-ung-ikea-tu-lap-rap-lai-yeu-hon\\exports\\BHTL-S36 - Hiệu ứng IKEA - Tại sao bạn yêu món đồ tự lắp ráp hơn đồ mua sẵn đẹp hơn - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\bhtl\\short\\bhtl-s36-hieu-ung-ikea-tu-lap-rap-lai-yeu-hon\\exports\\BHTL-S36 - Hiệu ứng IKEA - Tại sao bạn yêu món đồ tự lắp ráp hơn đồ mua sẵn đẹp hơn.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -2.1,
+      "duration_sec": 147.82,
+      "size_mb": 86.13,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.4,
+      "max_static_sec": 29.56,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\short\\bhtl-s36-hieu-ung-ikea-tu-lap-rap-lai-yeu-hon\\exports\\qa\\BHTL-S36 - Hiệu ứng IKEA - Tại sao bạn yêu món đồ tự lắp ráp hơn đồ mua sẵn đẹp hơn-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 86.13 MB (> 60 MB).",
+        "Beat b01 kéo dài 27.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 29.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 21.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 25.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 22.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 14.9s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

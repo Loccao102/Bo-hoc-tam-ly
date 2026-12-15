@@ -1,0 +1,29 @@
+{
+  "slug": "lc-29-con-sot-ai-agent-2027-dau-la-that-dau-la-lua-ga",
+  "episode_id": "LC-29",
+  "base_name": "LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học",
+  "passed": false,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-29-con-sot-ai-agent-2027-dau-la-that-dau-la-lua-ga\\exports\\LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-29-con-sot-ai-agent-2027-dau-la-that-dau-la-lua-ga\\exports\\LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học.mp4",
+      "passed": false,
+      "lufs": -14.1,
+      "true_peak_db": -0.7,
+      "duration_sec": 55.75,
+      "size_mb": 41.99,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.1,
+      "max_static_sec": 14.37,
+      "contact_sheet": "E:\\Video\\episodes\\lc-29-con-sot-ai-agent-2027-dau-la-that-dau-la-lua-ga\\exports\\qa\\LC-29 - Cơn sốt AI Agent 2027 - Đâu là ứng dụng thật, đâu là chiêu lùa gà bán khóa học-qa-sheet.jpg",
+      "warnings": [
+        "True Peak -0.7 dBFS vượt ngưỡng an toàn -0.8 dBFS.",
+        "Beat b01 kéo dài 12.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 14.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 13.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b05 kéo dài 9.8s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

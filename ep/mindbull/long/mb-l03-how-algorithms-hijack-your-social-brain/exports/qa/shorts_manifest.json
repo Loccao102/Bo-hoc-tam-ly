@@ -1,0 +1,24 @@
+[
+  {
+    "id": "MB-S05",
+    "title": "Why Outrage Spreads Faster Than Truth Online",
+    "parent_episode_id": "MB-L03",
+    "source_type": "longform_derived",
+    "startSec": 53.133,
+    "durationSec": 94.6,
+    "fileVideo": "MB-L03-S01 - Why Outrage Spreads Faster Than Truth Online.mp4",
+    "fileWav": "MB-L03-S01 - Why Outrage Spreads Faster Than Truth Online.wav",
+    "fileThumb": "MB-L03-S01 - Why Outrage Spreads Faster Than Truth Online - thumb.png"
+  },
+  {
+    "id": "MB-S06",
+    "title": "Parasocial Illusion - Why Your Brain Thinks Creators Are Your Real Friends",
+    "parent_episode_id": "MB-L03",
+    "source_type": "longform_derived",
+    "startSec": 225.7,
+    "durationSec": 92.7,
+    "fileVideo": "MB-L03-S02 - Parasocial Illusion - Why Your Brain Thinks Creators Are Your Real Friends.mp4",
+    "fileWav": "MB-L03-S02 - Parasocial Illusion - Why Your Brain Thinks Creators Are Your Real Friends.wav",
+    "fileThumb": "MB-L03-S02 - Parasocial Illusion - Why Your Brain Thinks Creators Are Your Real Friends - thumb.png"
+  }
+]

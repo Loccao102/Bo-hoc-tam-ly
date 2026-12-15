@@ -1,0 +1,30 @@
+{
+  "slug": "bhtl-s28-loi-quy-ket-co-ban-fundamental-attribution-error",
+  "episode_id": "BHTL-S28",
+  "base_name": "BHTL-S28 - Lỗi quy kết cơ bản - Tại sao người khác đi trễ là do vô kỷ luật, còn mình là do",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\bhtl\\short\\bhtl-s28-loi-quy-ket-co-ban-fundamental-attribution-error\\exports\\BHTL-S28 - Lỗi quy kết cơ bản - Tại sao người khác đi trễ là do vô kỷ luật, còn mình là do - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\bhtl\\short\\bhtl-s28-loi-quy-ket-co-ban-fundamental-attribution-error\\exports\\BHTL-S28 - Lỗi quy kết cơ bản - Tại sao người khác đi trễ là do vô kỷ luật, còn mình là do.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -3.5,
+      "duration_sec": 138.99,
+      "size_mb": 65.83,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.0,
+      "max_static_sec": 32.22,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\short\\bhtl-s28-loi-quy-ket-co-ban-fundamental-attribution-error\\exports\\qa\\BHTL-S28 - Lỗi quy kết cơ bản - Tại sao người khác đi trễ là do vô kỷ luật, còn mình là do-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 65.83 MB (> 60 MB).",
+        "Beat b01 kéo dài 27.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 32.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 20.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 23.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 21.4s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

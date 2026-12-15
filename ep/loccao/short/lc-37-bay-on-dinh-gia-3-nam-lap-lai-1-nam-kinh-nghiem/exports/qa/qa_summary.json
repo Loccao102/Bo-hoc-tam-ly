@@ -1,0 +1,27 @@
+{
+  "slug": "lc-37-bay-on-dinh-gia-3-nam-lap-lai-1-nam-kinh-nghiem",
+  "episode_id": "LC-37",
+  "base_name": "LC-37 - Bẫy 'ổn định giả' - Ở 1 chỗ 3 năm nhưng thực chất chỉ có 1 năm kinh nghiệm lặp lại",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\loccao\\short\\lc-37-bay-on-dinh-gia-3-nam-lap-lai-1-nam-kinh-nghiem\\exports\\LC-37 - Bẫy 'ổn định giả' - Ở 1 chỗ 3 năm nhưng thực chất chỉ có 1 năm kinh nghiệm lặp lại - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\loccao\\short\\lc-37-bay-on-dinh-gia-3-nam-lap-lai-1-nam-kinh-nghiem\\exports\\LC-37 - Bẫy 'ổn định giả' - Ở 1 chỗ 3 năm nhưng thực chất chỉ có 1 năm kinh nghiệm lặp lại.mp4",
+      "passed": true,
+      "lufs": -14.0,
+      "true_peak_db": -1.5,
+      "duration_sec": 52.12,
+      "size_mb": 40.92,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.4,
+      "max_static_sec": 14.93,
+      "contact_sheet": "E:\\Video\\ep\\loccao\\short\\lc-37-bay-on-dinh-gia-3-nam-lap-lai-1-nam-kinh-nghiem\\exports\\qa\\LC-37 - Bẫy 'ổn định giả' - Ở 1 chỗ 3 năm nhưng thực chất chỉ có 1 năm kinh nghiệm lặp lại-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 14.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 13.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 10.7s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s31-hieu-ung-google-tri-nho-so",
+  "episode_id": "BHTL-S31",
+  "base_name": "BHTL-S31 - Hiệu ứng Google - Điện thoại đang biến trí nhớ của bạn thành thư mục chỉ nhớ nơi",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\bhtl\\short\\bhtl-s31-hieu-ung-google-tri-nho-so\\exports\\BHTL-S31 - Hiệu ứng Google - Điện thoại đang biến trí nhớ của bạn thành thư mục chỉ nhớ nơi - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\bhtl\\short\\bhtl-s31-hieu-ung-google-tri-nho-so\\exports\\BHTL-S31 - Hiệu ứng Google - Điện thoại đang biến trí nhớ của bạn thành thư mục chỉ nhớ nơi.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -2.1,
+      "duration_sec": 147.82,
+      "size_mb": 77.02,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.6,
+      "max_static_sec": 36.45,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\short\\bhtl-s31-hieu-ung-google-tri-nho-so\\exports\\qa\\BHTL-S31 - Hiệu ứng Google - Điện thoại đang biến trí nhớ của bạn thành thư mục chỉ nhớ nơi-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 77.02 MB (> 60 MB).",
+        "Beat b01 kéo dài 20.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 36.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 23.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 32.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 19.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 9.0s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

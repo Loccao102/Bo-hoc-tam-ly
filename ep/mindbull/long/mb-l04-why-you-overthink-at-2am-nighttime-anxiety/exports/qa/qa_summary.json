@@ -1,0 +1,89 @@
+{
+  "slug": "mb-l04-why-you-overthink-at-2am-nighttime-anxiety",
+  "episode_id": "MB-L04",
+  "base_name": "MB-L04 - Why You Overthink at 2 AM - The Neuroscience of Nighttime Anxiety",
+  "passed": true,
+  "cover_16x9": "E:\\Video\\ep\\mindbull\\long\\mb-l04-why-you-overthink-at-2am-nighttime-anxiety\\exports\\MB-L04 - Why You Overthink at 2 AM - The Neuroscience of Nighttime Anxiety - thumb.png",
+  "cover_9x16": "E:\\Video\\ep\\mindbull\\long\\mb-l04-why-you-overthink-at-2am-nighttime-anxiety\\exports\\shorts\\MB-L04-S01 - The White Bear Trap - Why Trying to Stop Overthinking Makes It Louder - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\mindbull\\long\\mb-l04-why-you-overthink-at-2am-nighttime-anxiety\\exports\\MB-L04 - Why You Overthink at 2 AM - The Neuroscience of Nighttime Anxiety.mp4",
+      "passed": true,
+      "lufs": -15.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 400.36,
+      "size_mb": 177.4,
+      "resolution": "1920x1080",
+      "asr_match_pct": null,
+      "max_static_sec": 54.72,
+      "contact_sheet": "E:\\Video\\ep\\mindbull\\long\\mb-l04-why-you-overthink-at-2am-nighttime-anxiety\\exports\\qa\\MB-L04 - Why You Overthink at 2 AM - The Neuroscience of Nighttime Anxiety-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 34.7s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c0-02 kéo dài 19.4s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-01 kéo dài 27.7s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-02 kéo dài 54.7s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-01 kéo dài 18.9s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-02 kéo dài 42.3s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-03 kéo dài 30.9s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c3-02 kéo dài 33.7s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c4-01 kéo dài 54.1s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c4-02 kéo dài 27.1s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c4-03 kéo dài 20.4s (ngưỡng khuyên dùng <= 16s)."
+      ]
+    },
+    {
+      "file": "E:\\Video\\ep\\mindbull\\long\\mb-l04-why-you-overthink-at-2am-nighttime-anxiety\\exports\\shorts\\MB-L04-S01 - The White Bear Trap - Why Trying to Stop Overthinking Makes It Louder.mp4",
+      "passed": true,
+      "lufs": -15.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 97.05,
+      "size_mb": 43.36,
+      "resolution": "1080x1920",
+      "asr_match_pct": null,
+      "max_static_sec": 54.72,
+      "contact_sheet": "E:\\Video\\ep\\mindbull\\long\\mb-l04-why-you-overthink-at-2am-nighttime-anxiety\\exports\\qa\\MB-L04-S01 - The White Bear Trap - Why Trying to Stop Overthinking Makes It Louder-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 34.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c0-02 kéo dài 19.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-01 kéo dài 27.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-02 kéo dài 54.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-03 kéo dài 10.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-01 kéo dài 18.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-02 kéo dài 42.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-03 kéo dài 30.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-02 kéo dài 33.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-03 kéo dài 13.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-01 kéo dài 54.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-02 kéo dài 27.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-03 kéo dài 20.4s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    },
+    {
+      "file": "E:\\Video\\ep\\mindbull\\long\\mb-l04-why-you-overthink-at-2am-nighttime-anxiety\\exports\\shorts\\MB-L04-S02 - Why Your Brain Replays Embarrassing Memories at 2 AM.mp4",
+      "passed": true,
+      "lufs": -15.5,
+      "true_peak_db": -2.9,
+      "duration_sec": 96.09,
+      "size_mb": 45.66,
+      "resolution": "1080x1920",
+      "asr_match_pct": null,
+      "max_static_sec": 54.72,
+      "contact_sheet": "E:\\Video\\ep\\mindbull\\long\\mb-l04-why-you-overthink-at-2am-nighttime-anxiety\\exports\\qa\\MB-L04-S02 - Why Your Brain Replays Embarrassing Memories at 2 AM-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 34.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c0-02 kéo dài 19.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-01 kéo dài 27.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-02 kéo dài 54.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-03 kéo dài 10.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-01 kéo dài 18.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-02 kéo dài 42.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-03 kéo dài 30.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-02 kéo dài 33.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-03 kéo dài 13.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-01 kéo dài 54.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-02 kéo dài 27.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-03 kéo dài 20.4s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

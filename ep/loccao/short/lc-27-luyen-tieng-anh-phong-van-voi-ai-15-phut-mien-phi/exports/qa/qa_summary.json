@@ -1,0 +1,27 @@
+{
+  "slug": "lc-27-luyen-tieng-anh-phong-van-voi-ai-15-phut-mien-phi",
+  "episode_id": "LC-27",
+  "base_name": "LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-27-luyen-tieng-anh-phong-van-voi-ai-15-phut-mien-phi\\exports\\LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-27-luyen-tieng-anh-phong-van-voi-ai-15-phut-mien-phi\\exports\\LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí.mp4",
+      "passed": true,
+      "lufs": -14.1,
+      "true_peak_db": -1.1,
+      "duration_sec": 52.09,
+      "size_mb": 38.44,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.5,
+      "max_static_sec": 16.16,
+      "contact_sheet": "E:\\Video\\episodes\\lc-27-luyen-tieng-anh-phong-van-voi-ai-15-phut-mien-phi\\exports\\qa\\LC-27 - Cách luyện tiếng Anh phỏng vấn với AI mỗi ngày 15 phút miễn phí-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 12.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 16.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 11.7s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

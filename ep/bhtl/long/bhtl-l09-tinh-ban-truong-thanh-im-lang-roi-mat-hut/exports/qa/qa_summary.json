@@ -1,0 +1,84 @@
+{
+  "slug": "bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut",
+  "episode_id": "BHTL-L09",
+  "base_name": "BHTL-L09 - Vì sao càng trưởng thành, tình bạn càng dễ im lặng rồi mất hút dù chẳng ai cãi",
+  "passed": true,
+  "cover_16x9": "E:\\Video\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\BHTL-L09 - Vì sao càng trưởng thành, tình bạn càng dễ im lặng rồi mất hút dù chẳng ai cãi - thumb.png",
+  "cover_9x16": "E:\\Video\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\shorts\\BHTL-L09-S01 - Hiệu ứng Khoảng trống thiện cảm - Sau mỗi cuộc trò chuyện, người ta quý bạn - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\BHTL-L09 - Vì sao càng trưởng thành, tình bạn càng dễ im lặng rồi mất hút dù chẳng ai cãi.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -2.8,
+      "duration_sec": 284.56,
+      "size_mb": 139.16,
+      "resolution": "1920x1080",
+      "asr_match_pct": 98.1,
+      "max_static_sec": 39.01,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\qa\\BHTL-L09 - Vì sao càng trưởng thành, tình bạn càng dễ im lặng rồi mất hút dù chẳng ai cãi-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 20.9s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c0-02 kéo dài 35.8s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-01 kéo dài 20.9s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c1-02 kéo dài 39.0s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-01 kéo dài 18.5s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c2-02 kéo dài 36.0s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c3-02 kéo dài 23.5s (ngưỡng khuyên dùng <= 16s).",
+        "Beat c4-01 kéo dài 22.9s (ngưỡng khuyên dùng <= 16s)."
+      ]
+    },
+    {
+      "file": "E:\\Video\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\shorts\\BHTL-L09-S01 - Hiệu ứng Khoảng trống thiện cảm - Sau mỗi cuộc trò chuyện, người ta quý bạn.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -3.1,
+      "duration_sec": 76.62,
+      "size_mb": 40.71,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.1,
+      "max_static_sec": 39.01,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\qa\\BHTL-L09-S01 - Hiệu ứng Khoảng trống thiện cảm - Sau mỗi cuộc trò chuyện, người ta quý bạn-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 20.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c0-02 kéo dài 35.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-01 kéo dài 20.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-02 kéo dài 39.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-03 kéo dài 12.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-01 kéo dài 18.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-02 kéo dài 36.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-03 kéo dài 15.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-02 kéo dài 23.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-03 kéo dài 13.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-01 kéo dài 22.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-02 kéo dài 13.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    },
+    {
+      "file": "E:\\Video\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\shorts\\BHTL-L09-S02 - Đừng ngại nhắn tin hỏi thăm bạn cũ - Một câu dạo này sao rồi khiến họ vui.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -3.5,
+      "duration_sec": 74.39,
+      "size_mb": 39.05,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.1,
+      "max_static_sec": 39.01,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\qa\\BHTL-L09-S02 - Đừng ngại nhắn tin hỏi thăm bạn cũ - Một câu dạo này sao rồi khiến họ vui-qa-sheet.jpg",
+      "warnings": [
+        "Beat c0-01 kéo dài 20.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c0-02 kéo dài 35.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-01 kéo dài 20.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-02 kéo dài 39.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c1-03 kéo dài 12.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-01 kéo dài 18.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-02 kéo dài 36.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c2-03 kéo dài 15.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-02 kéo dài 23.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c3-03 kéo dài 13.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-01 kéo dài 22.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat c4-02 kéo dài 13.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

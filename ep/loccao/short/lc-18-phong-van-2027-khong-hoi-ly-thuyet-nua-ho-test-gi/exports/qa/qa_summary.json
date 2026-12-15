@@ -1,0 +1,28 @@
+{
+  "slug": "lc-18-phong-van-2027-khong-hoi-ly-thuyet-nua-ho-test-gi",
+  "episode_id": "LC-18",
+  "base_name": "LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-18-phong-van-2027-khong-hoi-ly-thuyet-nua-ho-test-gi\\exports\\LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-18-phong-van-2027-khong-hoi-ly-thuyet-nua-ho-test-gi\\exports\\LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì.mp4",
+      "passed": true,
+      "lufs": -14.0,
+      "true_peak_db": -1.2,
+      "duration_sec": 73.79,
+      "size_mb": 50.59,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.1,
+      "max_static_sec": 16.58,
+      "contact_sheet": "E:\\Video\\episodes\\lc-18-phong-van-2027-khong-hoi-ly-thuyet-nua-ho-test-gi\\exports\\qa\\LC-18 - Phỏng vấn 2027 không còn hỏi lý thuyết nữa - họ test cái gì-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 15.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 16.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 13.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b05 kéo dài 14.4s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

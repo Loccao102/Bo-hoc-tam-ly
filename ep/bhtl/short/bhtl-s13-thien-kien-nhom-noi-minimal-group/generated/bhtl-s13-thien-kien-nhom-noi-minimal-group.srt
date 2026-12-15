@@ -1,0 +1,371 @@
+1
+00:00:00,090 --> 00:00:01,687
+Năm một nghìn chín trăm bảy mươi tại
+
+2
+00:00:01,687 --> 00:00:02,880
+thành phố Bristol nước Anh,
+
+3
+00:00:03,228 --> 00:00:04,956
+nhà tâm lý học Henri Tajfel gọi bốn
+
+4
+00:00:04,956 --> 00:00:06,545
+mươi tám cậu học sinh cấp ba vào
+
+5
+00:00:06,545 --> 00:00:08,319
+phòng thí nghiệm rồi cho xem vài bức
+
+6
+00:00:08,319 --> 00:00:09,128
+tranh trừu tượng
+
+7
+00:00:09,254 --> 00:00:11,234
+của Paul Klee và Wassily Kandinsky.
+
+8
+00:00:11,578 --> 00:00:13,227
+Sau đó ông chia các em thành hai
+
+9
+00:00:13,227 --> 00:00:14,907
+nhóm hoàn toàn vô thưởng vô phạt:
+
+10
+00:00:14,907 --> 00:00:16,398
+nhóm Klee và nhóm Kandinsky ,
+
+11
+00:00:16,746 --> 00:00:18,074
+không hề cho gặp mặt nhau,
+
+12
+00:00:18,074 --> 00:00:19,356
+không có lịch sử thù hằn,
+
+13
+00:00:19,356 --> 00:00:21,091
+thậm chí chẳng ai biết ai cùng đội
+
+14
+00:00:21,091 --> 00:00:21,616
+với mình!
+
+15
+00:00:21,960 --> 00:00:23,060
+Vậy mà chỉ năm phút sau,
+
+16
+00:00:23,060 --> 00:00:24,940
+khi được giao quyền chia tiền thưởng thật,
+
+17
+00:00:25,280 --> 00:00:26,592
+các cậu bé lập tức thiên vị "phe
+
+18
+00:00:26,592 --> 00:00:28,180
+mình" kịch liệt đến mức chính giới khoa
+
+19
+00:00:28,180 --> 00:00:29,019
+học phải rùng mình!
+
+20
+00:00:29,419 --> 00:00:31,232
+Trong cả hai chuỗi thí nghiệm trên sáu
+
+21
+00:00:31,232 --> 00:00:32,866
+mươi bốn nam sinh đếm chấm tròn và
+
+22
+00:00:32,866 --> 00:00:34,439
+bốn mươi tám nam sinh chọn tranh,
+
+23
+00:00:34,563 --> 00:00:37,035
+công bố trên Scientific American năm một nghìn
+
+24
+00:00:37,035 --> 00:00:38,895
+chín trăm bảy mươi và tạp chí EJSP
+
+25
+00:00:38,895 --> 00:00:40,643
+năm một nghìn chín trăm bảy mươi
+
+26
+00:00:40,776 --> 00:00:40,966
+mốt,
+
+27
+00:00:41,314 --> 00:00:43,246
+Henri Tajfel phát hiện một cú sốc còn
+
+28
+00:00:43,246 --> 00:00:45,023
+ghê hơn cả sự ích kỷ thông thường:
+
+29
+00:00:45,363 --> 00:00:46,933
+các cậu bé không chỉ ưu ái người
+
+30
+00:00:46,933 --> 00:00:47,823
+cùng nhóm vô danh,
+
+31
+00:00:48,164 --> 00:00:49,612
+mà nhiều em thà chọn phương án phe
+
+32
+00:00:49,612 --> 00:00:51,100
+mình nhận bảy điểm còn phe kia nhận
+
+33
+00:00:51,100 --> 00:00:51,504
+một điểm,
+
+34
+00:00:51,848 --> 00:00:53,298
+còn hơn là phương án phe mình nhận
+
+35
+00:00:53,298 --> 00:00:54,868
+hẳn mười chín điểm nhưng phe kia nhận
+
+36
+00:00:54,868 --> 00:00:55,678
+hai mươi lăm điểm!
+
+37
+00:00:56,018 --> 00:00:57,729
+Nói trắng ra: miễn là thắng phe bên
+
+38
+00:00:57,729 --> 00:00:59,653
+kia, thiệt thòi một chút cũng cam lòng!
+
+39
+00:01:00,173 --> 00:01:01,786
+Nghe thí nghiệm năm một nghìn chín trăm
+
+40
+00:01:01,786 --> 00:01:02,833
+bảy mươi cứ tưởng xa xôi,
+
+41
+00:01:03,184 --> 00:01:04,887
+chứ nhìn quanh đời sống Việt Nam xem
+
+42
+00:01:04,887 --> 00:01:06,124
+có quen muốn xỉu không nè:
+
+43
+00:01:06,474 --> 00:01:08,025
+từ chuyện chia phe bún đậu chấm mắm
+
+44
+00:01:08,025 --> 00:01:08,794
+tôm với nước mắm,
+
+45
+00:01:09,137 --> 00:01:10,755
+team trà sữa không đường với full đường,
+
+46
+00:01:11,095 --> 00:01:12,950
+cho tới mấy cuộc khẩu chiến trên Threads
+
+47
+00:01:12,950 --> 00:01:14,005
+hay fan club bóng đá ,
+
+48
+00:01:14,341 --> 00:01:16,280
+giáo sư Bò hồi xưa đi teambuilding mới
+
+49
+00:01:16,280 --> 00:01:17,932
+được phát cái áo xanh áo đỏ bằng
+
+50
+00:01:17,932 --> 00:01:19,536
+trò bốc thăm có ba phút thôi mà
+
+51
+00:01:19,536 --> 00:01:21,091
+đã nhìn đội áo đỏ bằng nửa con
+
+52
+00:01:21,217 --> 00:01:21,937
+mắt rồi đó!
+
+53
+00:01:22,432 --> 00:01:24,714
+Từ thí nghiệm này, Henri Tajfel và John
+
+54
+00:01:24,714 --> 00:01:26,895
+Turner xây dựng Thuyết Bản sắc Xã hội
+
+55
+00:01:26,895 --> 00:01:28,412
+, Social Identity Theory.
+
+56
+00:01:28,765 --> 00:01:30,457
+Suốt lịch sử tiến hóa, sống tách khỏi
+
+57
+00:01:30,457 --> 00:01:31,925
+bộ lạc đồng nghĩa với nguy hiểm,
+
+58
+00:01:32,262 --> 00:01:33,880
+nên bộ não lập trình sẵn cơ chế
+
+59
+00:01:33,880 --> 00:01:35,537
+tự động: chỉ cần có một cái nhãn
+
+60
+00:01:35,537 --> 00:01:36,782
+nhỏ nhất làm điểm chung,
+
+61
+00:01:37,122 --> 00:01:38,552
+nó lập tức gắn lòng tự tôn của
+
+62
+00:01:38,552 --> 00:01:39,892
+bạn vào nhóm nội , Ingroup ,
+
+63
+00:01:40,028 --> 00:01:41,509
+và âm thầm hạ thấp nhóm ngoại ,
+
+64
+00:01:41,509 --> 00:01:43,211
+Outgroup , để cảm thấy mình thuộc về
+
+65
+00:01:43,211 --> 00:01:44,068
+bên đúng đắn hơn!
+
+66
+00:01:44,408 --> 00:01:45,664
+Lưu ý công bằng một chút:
+
+67
+00:01:45,664 --> 00:01:47,457
+nghiên cứu lặp lại hiện đại cũng chỉ
+
+68
+00:01:47,457 --> 00:01:48,970
+ra bản năng này thiên về "ưu ái
+
+69
+00:01:48,970 --> 00:01:50,818
+phe mình" nhiều hơn là cố tình hãm hại
+
+70
+00:01:50,945 --> 00:01:51,325
+phe kia ,
+
+71
+00:01:51,665 --> 00:01:53,276
+nhưng khi có thêm xung đột lợi ích
+
+72
+00:01:53,276 --> 00:01:54,686
+hoặc thuật toán mạng châm dầu,
+
+73
+00:01:54,686 --> 00:01:55,815
+nó bùng cháy cực nhanh!
+
+74
+00:01:58,000 --> 00:01:59,479
+Mỗi khi thấy mình đang nóng mặt bênh
+
+75
+00:01:59,479 --> 00:02:00,997
+chằm chặp một phe trên mạng hay trong
+
+76
+00:02:00,997 --> 00:02:01,350
+công ty,
+
+77
+00:02:01,942 --> 00:02:03,302
+hãy tự hỏi đúng một câu thôi:
+
+78
+00:02:03,642 --> 00:02:05,414
+"Nếu câu nói này không phải do người
+
+79
+00:02:05,414 --> 00:02:07,130
+cùng phe mình phát ngôn, mà do phe
+
+80
+00:02:07,130 --> 00:02:08,751
+đối thủ nói ra, mình có còn thấy
+
+81
+00:02:08,751 --> 00:02:09,542
+nó hợp lý không?"
+
+82
+00:02:09,889 --> 00:02:11,463
+Chỉ cần tách lập luận ra khỏi cái
+
+83
+00:02:11,463 --> 00:02:13,072
+nhãn màu áo, bạn đã thông minh hơn
+
+84
+00:02:13,072 --> 00:02:14,690
+chín mươi phần trăm cơn bão cãi vã
+
+85
+00:02:14,690 --> 00:02:15,408
+trên mạng rồi!
+
+86
+00:02:16,008 --> 00:02:17,728
+Thử kiểm chứng vui ngay dưới bình luận nhé:
+
+87
+00:02:18,063 --> 00:02:19,734
+giữa hai "bộ lạc" không đội trời chung
+
+88
+00:02:19,734 --> 00:02:21,102
+ở Việt Nam , team bún đậu mắm
+
+89
+00:02:21,102 --> 00:02:22,133
+tôm hay team nước mắm,
+
+90
+00:02:22,467 --> 00:02:24,107
+hoặc team đọc tin nhắn rep liền hay
+
+91
+00:02:24,107 --> 00:02:25,706
+team ngâm nửa ngày , bạn thuộc phe
+
+92
+00:02:25,706 --> 00:02:27,214
+nào và từng tranh cãi nảy lửa vì
+
+93
+00:02:27,214 --> 00:02:28,377
+chuyện cỏn con nào chưa?

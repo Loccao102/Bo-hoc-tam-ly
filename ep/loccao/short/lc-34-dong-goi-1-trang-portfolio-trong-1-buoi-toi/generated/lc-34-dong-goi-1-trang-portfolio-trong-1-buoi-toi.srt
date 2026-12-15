@@ -1,0 +1,135 @@
+1
+00:00:00,094 --> 00:00:01,580
+Rất nhiều bạn làm việc chăm chỉ hai
+
+2
+00:00:01,580 --> 00:00:01,904
+ba năm,
+
+3
+00:00:02,007 --> 00:00:03,718
+nhưng lúc khách hàng hay nhà tuyển dụng
+
+4
+00:00:03,718 --> 00:00:05,097
+hỏi có gì cho xem không thì lại
+
+5
+00:00:05,097 --> 00:00:06,807
+lục tung Google Drive mà chẳng có đường
+
+6
+00:00:06,807 --> 00:00:07,565
+link nào ra hồn.
+
+7
+00:00:07,878 --> 00:00:09,116
+Tôi là Bao , đây là cách đóng
+
+8
+00:00:09,116 --> 00:00:10,941
+gói đúng một trang Portfolio chứng minh năng
+
+9
+00:00:10,941 --> 00:00:12,077
+lực chỉ trong một buổi tối,
+
+10
+00:00:12,180 --> 00:00:13,044
+không cần biết lập trình.
+
+11
+00:00:13,393 --> 00:00:15,422
+Trang Portfolio một mặt chỉ cần đúng bốn khối:
+
+12
+00:00:15,724 --> 00:00:17,044
+một là dòng định vị một câu nói
+
+13
+00:00:17,044 --> 00:00:18,633
+thẳng bạn giải quyết được bài toán gì;
+
+14
+00:00:18,935 --> 00:00:20,182
+hai là video quay màn hình sáu mươi
+
+15
+00:00:20,182 --> 00:00:21,072
+giây ghim ngay đầu trang;
+
+16
+00:00:21,385 --> 00:00:22,892
+ba là đúng ba Case Study tốt nhất
+
+17
+00:00:22,892 --> 00:00:24,478
+viết theo khung Vấn đề, Cách làm và
+
+18
+00:00:24,478 --> 00:00:24,868
+Kết quả;
+
+19
+00:00:25,171 --> 00:00:26,671
+bốn là nút liên hệ một chạm ở cuối.
+
+20
+00:00:28,628 --> 00:00:30,018
+Để không bị kẹt ở khâu viết lách,
+
+21
+00:00:30,122 --> 00:00:31,521
+cứ đổ ghi chú thô của ba việc
+
+22
+00:00:31,521 --> 00:00:33,008
+cũ vào câu Prompt này để AI gọt
+
+23
+00:00:33,008 --> 00:00:34,674
+thành ba Case Study gọn năm dòng và
+
+24
+00:00:34,674 --> 00:00:35,462
+kịch bản nói sáu
+
+25
+00:00:35,567 --> 00:00:36,020
+mươi giây.
+
+26
+00:00:36,323 --> 00:00:37,960
+Nhớ che thông tin bảo mật của công
+
+27
+00:00:37,960 --> 00:00:39,633
+ty cũ, bấm xuất bản trang Notion là
+
+28
+00:00:39,633 --> 00:00:40,955
+tối nay bạn đã có vũ khí đi
+
+29
+00:00:40,955 --> 00:00:41,450
+đàm phán.
+
+30
+00:00:41,817 --> 00:00:42,304
+Tôi là Bao.
+
+31
+00:00:42,617 --> 00:00:43,835
+Lưu khung mẫu bốn khối này lại để
+
+32
+00:00:43,835 --> 00:00:44,507
+dựng ngay tối nay,
+
+33
+00:00:44,810 --> 00:00:46,523
+hoặc bình luận chữ Portfolio để mình gửi
+
+34
+00:00:46,523 --> 00:00:48,350
+trọn bộ Prompt đóng gói ba Case Study nhé.

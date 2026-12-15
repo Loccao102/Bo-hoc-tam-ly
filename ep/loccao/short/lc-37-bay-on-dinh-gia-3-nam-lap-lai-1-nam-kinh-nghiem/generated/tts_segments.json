@@ -1,0 +1,93 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.0545,
+    "end": 4.7099,
+    "pause_after": 0.2727,
+    "text": "Rất nhiều người gắn bó với một công ty đúng ba năm, tháng nào cũng nhận lương đều, cảm giác cực kỳ ổn định ,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 4.9826,
+    "end": 9.1205,
+    "pause_after": 0.2727,
+    "text": "cho tới ngày bước ra phỏng vấn vị trí <en>Mid</en> hay <en>Senior</en> và bị hỏi sâu ba câu là đứng hình."
+  },
+  {
+    "beat_idx": 0,
+    "start": 9.3933,
+    "end": 14.6873,
+    "pause_after": 0.3273,
+    "text": "Tôi là Bao , đó là cái bẫy ổn định giả: bạn không có ba năm kinh nghiệm, bạn chỉ có một năm kinh nghiệm lặp lại ba lần."
+  },
+  {
+    "beat_idx": 1,
+    "start": 15.0145,
+    "end": 16.6396,
+    "pause_after": 0.2727,
+    "text": "Tự kiểm tra nhanh bằng đúng ba câu hỏi:"
+  },
+  {
+    "beat_idx": 1,
+    "start": 16.9124,
+    "end": 20.3255,
+    "pause_after": 0.2727,
+    "text": "một là bài toán khó nhất mười hai tháng qua của bạn có khó hơn năm ngoái không;"
+  },
+  {
+    "beat_idx": 1,
+    "start": 20.5983,
+    "end": 24.1934,
+    "pause_after": 0.2727,
+    "text": "hai là bạn có giải thích được vì sao chọn giải pháp này thay vì giải pháp khác không;"
+  },
+  {
+    "beat_idx": 1,
+    "start": 24.4661,
+    "end": 28.2777,
+    "pause_after": 1.4545,
+    "text": "và ba là bỏ tên công ty hiện tại ra, kỹ năng nào đi theo bạn ra thị trường được ngay."
+  },
+  {
+    "beat_idx": 3,
+    "start": 29.7323,
+    "end": 32.3541,
+    "pause_after": 0.2727,
+    "text": "Cái hay là bạn không nhất thiết phải nhảy việc ngay để thoát bẫy này."
+  },
+  {
+    "beat_idx": 3,
+    "start": 32.6268,
+    "end": 36.6897,
+    "pause_after": 0.2727,
+    "text": "Hãy chạy câu <en>Prompt</en> đóng vai quản lý tuyển dụng để soi đúng hai lỗ hổng chiều sâu lớn nhất của bạn,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 36.9625,
+    "end": 40.0524,
+    "pause_after": 0.3273,
+    "text": "rồi chủ động nhận giải quyết một bài toán khó hơn ngay trong sáu mươi ngày tới."
+  },
+  {
+    "beat_idx": 4,
+    "start": 40.3796,
+    "end": 40.91,
+    "pause_after": 0.2727,
+    "text": "Tôi là Bao."
+  },
+  {
+    "beat_idx": 4,
+    "start": 41.1827,
+    "end": 43.8832,
+    "pause_after": 0.2727,
+    "text": "Lưu tập này lại để tự kiểm tra năng lực thực tế mỗi sáu tháng,"
+  },
+  {
+    "beat_idx": 4,
+    "start": 44.1559,
+    "end": 47.8283,
+    "pause_after": 0.3818,
+    "text": "hoặc bình luận chữ <en>Depth</en> để mình gửi mẫu <en>Prompt</en> soi chiều sâu chuẩn phỏng vấn <en>Senior</en> nhé."
+  }
+]

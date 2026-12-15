@@ -1,0 +1,28 @@
+{
+  "slug": "lc-17-3-viec-vat-van-phong-dev-tuyet-doi-dung-lam-tay-2027",
+  "episode_id": "LC-17",
+  "base_name": "LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-17-3-viec-vat-van-phong-dev-tuyet-doi-dung-lam-tay-2027\\exports\\LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027 - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-17-3-viec-vat-van-phong-dev-tuyet-doi-dung-lam-tay-2027\\exports\\LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027.mp4",
+      "passed": true,
+      "lufs": -14.1,
+      "true_peak_db": -1.3,
+      "duration_sec": 68.89,
+      "size_mb": 47.7,
+      "resolution": "1080x1920",
+      "asr_match_pct": 96.7,
+      "max_static_sec": 19.9,
+      "contact_sheet": "E:\\Video\\episodes\\lc-17-3-viec-vat-van-phong-dev-tuyet-doi-dung-lam-tay-2027\\exports\\qa\\LC-17 - 3 việc vặt văn phòng-dev tuyệt đối đừng làm tay năm 2027-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 11.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 19.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 12.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b05 kéo dài 12.6s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

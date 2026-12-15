@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s91-3-phut-dau-cai-nhau-soft-startup",
+  "episode_id": "BHTL-S91",
+  "base_name": "BHTL-S91 - 3 phút đầu khi cãi nhau quyết định kết cục cả cuộc tranh luận - Cách cãi nhau để",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s91-3-phut-dau-cai-nhau-soft-startup\\exports\\BHTL-S91 - 3 phút đầu khi cãi nhau quyết định kết cục cả cuộc tranh luận - Cách cãi nhau để - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s91-3-phut-dau-cai-nhau-soft-startup\\exports\\BHTL-S91 - 3 phút đầu khi cãi nhau quyết định kết cục cả cuộc tranh luận - Cách cãi nhau để.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 124.59,
+      "size_mb": 64.73,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.7,
+      "max_static_sec": 26.37,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s91-3-phut-dau-cai-nhau-soft-startup\\exports\\qa\\BHTL-S91 - 3 phút đầu khi cãi nhau quyết định kết cục cả cuộc tranh luận - Cách cãi nhau để-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 64.73 MB (> 60 MB).",
+        "Beat b01 kéo dài 24.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 21.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 26.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 15.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 20.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 9.6s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

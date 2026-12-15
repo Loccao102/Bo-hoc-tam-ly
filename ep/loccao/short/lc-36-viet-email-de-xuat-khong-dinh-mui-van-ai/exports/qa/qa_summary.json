@@ -1,0 +1,27 @@
+{
+  "slug": "lc-36-viet-email-de-xuat-khong-dinh-mui-van-ai",
+  "episode_id": "LC-36",
+  "base_name": "LC-36 - Quy trình viết email-đề xuất công việc sắc gọn không dính mùi văn AI",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\loccao\\short\\lc-36-viet-email-de-xuat-khong-dinh-mui-van-ai\\exports\\LC-36 - Quy trình viết email-đề xuất công việc sắc gọn không dính mùi văn AI - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\loccao\\short\\lc-36-viet-email-de-xuat-khong-dinh-mui-van-ai\\exports\\LC-36 - Quy trình viết email-đề xuất công việc sắc gọn không dính mùi văn AI.mp4",
+      "passed": true,
+      "lufs": -14.0,
+      "true_peak_db": -1.4,
+      "duration_sec": 52.82,
+      "size_mb": 39.23,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.8,
+      "max_static_sec": 17.8,
+      "contact_sheet": "E:\\Video\\ep\\loccao\\short\\lc-36-viet-email-de-xuat-khong-dinh-mui-van-ai\\exports\\qa\\LC-36 - Quy trình viết email-đề xuất công việc sắc gọn không dính mùi văn AI-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 13.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 17.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 10.3s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

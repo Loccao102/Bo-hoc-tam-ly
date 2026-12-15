@@ -1,0 +1,24 @@
+[
+  {
+    "id": "MB-S22",
+    "title": "The White Bear Trap - Why Trying to Stop Overthinking Makes It Louder",
+    "parent_episode_id": "MB-L04",
+    "source_type": "longform_derived",
+    "startSec": 54.167,
+    "durationSec": 97.033,
+    "fileVideo": "MB-L04-S01 - The White Bear Trap - Why Trying to Stop Overthinking Makes It Louder.mp4",
+    "fileWav": "MB-L04-S01 - The White Bear Trap - Why Trying to Stop Overthinking Makes It Louder.wav",
+    "fileThumb": "MB-L04-S01 - The White Bear Trap - Why Trying to Stop Overthinking Makes It Louder - thumb.png"
+  },
+  {
+    "id": "MB-S07",
+    "title": "Why Your Brain Replays Embarrassing Memories at 2 AM",
+    "parent_episode_id": "MB-L04",
+    "source_type": "longform_derived",
+    "startSec": 147.2,
+    "durationSec": 96.067,
+    "fileVideo": "MB-L04-S02 - Why Your Brain Replays Embarrassing Memories at 2 AM.mp4",
+    "fileWav": "MB-L04-S02 - Why Your Brain Replays Embarrassing Memories at 2 AM.wav",
+    "fileThumb": "MB-L04-S02 - Why Your Brain Replays Embarrassing Memories at 2 AM - thumb.png"
+  }
+]

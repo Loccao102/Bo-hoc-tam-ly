@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s94-so-nguoi-yeu-voi-tong-tai-tiktok",
+  "episode_id": "BHTL-S94",
+  "base_name": "BHTL-S94 - Bệnh So người yêu mình với người yêu nhà người ta trên TikTok - Thứ âm thầm phá",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s94-so-nguoi-yeu-voi-tong-tai-tiktok\\exports\\BHTL-S94 - Bệnh So người yêu mình với người yêu nhà người ta trên TikTok - Thứ âm thầm phá - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s94-so-nguoi-yeu-voi-tong-tai-tiktok\\exports\\BHTL-S94 - Bệnh So người yêu mình với người yêu nhà người ta trên TikTok - Thứ âm thầm phá.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 128.95,
+      "size_mb": 69.2,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.6,
+      "max_static_sec": 25.54,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s94-so-nguoi-yeu-voi-tong-tai-tiktok\\exports\\qa\\BHTL-S94 - Bệnh So người yêu mình với người yêu nhà người ta trên TikTok - Thứ âm thầm phá-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 69.2 MB (> 60 MB).",
+        "Beat b01 kéo dài 23.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 25.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 25.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 18.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 19.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 10.7s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

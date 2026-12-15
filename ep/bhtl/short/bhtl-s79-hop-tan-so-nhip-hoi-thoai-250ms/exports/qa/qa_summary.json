@@ -1,0 +1,29 @@
+{
+  "slug": "bhtl-s79-hop-tan-so-nhip-hoi-thoai-250ms",
+  "episode_id": "BHTL-S79",
+  "base_name": "BHTL-S79 - Bí mật hợp vibe - hợp tần số - Tại sao có người mới gặp 10 phút đã thân, có",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s79-hop-tan-so-nhip-hoi-thoai-250ms\\exports\\BHTL-S79 - Bí mật hợp vibe - hợp tần số - Tại sao có người mới gặp 10 phút đã thân, có - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s79-hop-tan-so-nhip-hoi-thoai-250ms\\exports\\BHTL-S79 - Bí mật hợp vibe - hợp tần số - Tại sao có người mới gặp 10 phút đã thân, có.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.7,
+      "duration_sec": 105.99,
+      "size_mb": 55.89,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.1,
+      "max_static_sec": 23.33,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s79-hop-tan-so-nhip-hoi-thoai-250ms\\exports\\qa\\BHTL-S79 - Bí mật hợp vibe - hợp tần số - Tại sao có người mới gặp 10 phút đã thân, có-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 23.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 21.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 17.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 13.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 15.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

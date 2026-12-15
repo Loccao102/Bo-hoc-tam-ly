@@ -1,0 +1,27 @@
+{
+  "slug": "lc-30-xay-bo-skill-ca-nhan-cho-ai-khong-go-lai-100-lan",
+  "episode_id": "LC-30",
+  "base_name": "LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-30-xay-bo-skill-ca-nhan-cho-ai-khong-go-lai-100-lan\\exports\\LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-30-xay-bo-skill-ca-nhan-cho-ai-khong-go-lai-100-lan\\exports\\LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần.mp4",
+      "passed": true,
+      "lufs": -14.0,
+      "true_peak_db": -1.1,
+      "duration_sec": 51.75,
+      "size_mb": 38.76,
+      "resolution": "1080x1920",
+      "asr_match_pct": 94.3,
+      "max_static_sec": 15.08,
+      "contact_sheet": "E:\\Video\\episodes\\lc-30-xay-bo-skill-ca-nhan-cho-ai-khong-go-lai-100-lan\\exports\\qa\\LC-30 - Xây bộ Skill cá nhân cho AI để không phải gõ lại hướng dẫn 100 lần-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 14.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 15.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 10.0s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

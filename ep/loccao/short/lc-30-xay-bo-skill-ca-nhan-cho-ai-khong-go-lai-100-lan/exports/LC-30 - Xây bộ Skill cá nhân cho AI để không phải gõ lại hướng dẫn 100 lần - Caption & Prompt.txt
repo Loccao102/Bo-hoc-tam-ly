@@ -1,0 +1,38 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-30) ===
+Mỗi lần nhờ AI viết email lại phải gõ lại cả đống chỉ dẫn? Đóng gói thành 1 Skill dùng mãi mãi ⚡
+
+Tôi là Bao — dừng gõ lại cả đoạn chỉ dẫn văn phong mỗi ngày, đóng gói thành cuốn sổ tay Skill dùng trọn đời.
+
+Bình luận chữ SKILL để Bao gửi trọn bộ khung file SKILL.md chuẩn copy-paste cho Claude, ChatGPT và Gemini nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+Xây bộ Skill cá nhân cho AI (Claude / ChatGPT Projects): Viết hướng dẫn 1 lần — xài mãi mãi
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Bình luận chữ SKILL để Bao gửi trọn bộ khung file SKILL.md chuẩn copy-paste cho Claude, ChatGPT và Gemini nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: 4 kỹ năng con người mà AI càng mạnh lại càng đắt giá năm 2027!
+
+=== PROMPT COPY-PASTE ===
+Công cụ: Claude Projects / ChatGPT Custom GPTs / Gemini Gems (hoặc file SKILL.md)
+Mẫu: Khung mẫu SKILL.md 4 phần — Dạy AI 1 lần, gọi tên dùng mãi mãi
+
+# TÊN SKILL: [Ví dụ: Viet-Email-Chuyen-Nghiep]
+## 1. MỤC TIÊU
+Làm đúng 1 việc: [Viết email phản hồi khách hàng / Tóm tắt báo cáo tuần].
+## 2. VĂN PHONG & QUY TẮC
+- Ngắn gọn dưới 120 chữ, xưng hô [Anh/Chị - Em], đi thẳng vào kết luận ở dòng đầu tiên.
+- Cấm dùng từ sáo rỗng, cấm mở bài dài dòng.
+## 3. QUY TRÌNH 3 BƯỚC
+Bước 1: Đọc dữ liệu đầu vào người dùng dán.
+Bước 2: Trích xuất đúng 3 ý chính & ngày hạn.
+Bước 3: Xuất theo đúng mẫu ví dụ chuẩn bên dưới.
+## 4. 2 VÍ DỤ MẪU CHUẨN CỦA TÔI (FEW-SHOT)
+[Dán 2 email/bài viết thật bạn ưng ý nhất để AI học đúng giọng văn của bạn]
+
+=== LƯU Ý THỰC CHIẾN ===
+- Mỗi Skill chỉ nên làm ĐÚNG 1 việc cụ thể — đừng nhồi 5 việc vào chung 1 Skill.
+- Thêm 2 ví dụ mẫu thật của chính bạn là bí quyết giúp AI viết giống hệt văn phong của bạn tới 90%.

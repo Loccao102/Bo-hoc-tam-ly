@@ -1,0 +1,14 @@
+EPISODE: LC-41 (lc-41-hoc-ky-nang-moi-nhanh-gap-3-bang-day-nguoc-ai)
+STORY ARC: result_first_demo | TONE: mentor_practical | TAKEAWAY: - | CTA: save_prompt
+
+[YouTube Title]
+Cách học công nghệ hoặc kỹ năng mới nhanh gấp 3 bằng phương pháp dạy ngược AI (Feynman)
+
+[TikTok / Reels Title]
+Đừng bắt AI giảng bài rồi gật gù nữa — đảo ngược lại, DẠY cho AI nghe bạn sẽ hiểu sâu gấp 3 ⚡
+
+[Pin Comment]
+Lưu tập này lại để áp dụng ngay cho môn học hoặc kỹ năng bạn đang cày — bình luận chữ FEYNMAN để Bao gửi Prompt biến AI thành học trò hay bắt bẻ nhé 👇
+
+[Next Episode Hook]
+Tập sau: Vì sao người giỏi giao tiếp kỹ thuật nói cho sếp hiểu luôn lên Lead trước người code giỏi nhất!

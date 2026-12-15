@@ -1,0 +1,24 @@
+[
+  {
+    "id": "BHTL-S44",
+    "title": "Hiệu ứng Khoảng trống thiện cảm - Sau mỗi cuộc trò chuyện, người ta quý bạn hơn bạn tự nghĩ rất nhiều",
+    "parent_episode_id": "BHTL-L09",
+    "source_type": "longform_derived",
+    "startSec": 56.8,
+    "durationSec": 76.6,
+    "fileVideo": "BHTL-L09-S01 - Hiệu ứng Khoảng trống thiện cảm - Sau mỗi cuộc trò chuyện, người ta quý bạn.mp4",
+    "fileWav": "BHTL-L09-S01 - Hiệu ứng Khoảng trống thiện cảm - Sau mỗi cuộc trò chuyện, người ta quý bạn.wav",
+    "fileThumb": "BHTL-L09-S01 - Hiệu ứng Khoảng trống thiện cảm - Sau mỗi cuộc trò chuyện, người ta quý bạn - thumb.png"
+  },
+  {
+    "id": "BHTL-S45",
+    "title": "Đừng ngại nhắn tin hỏi thăm bạn cũ - Một câu dạo này sao rồi khiến họ vui hơn bạn tưởng gấp nhiều lần",
+    "parent_episode_id": "BHTL-L09",
+    "source_type": "longform_derived",
+    "startSec": 129.4,
+    "durationSec": 74.367,
+    "fileVideo": "BHTL-L09-S02 - Đừng ngại nhắn tin hỏi thăm bạn cũ - Một câu dạo này sao rồi khiến họ vui.mp4",
+    "fileWav": "BHTL-L09-S02 - Đừng ngại nhắn tin hỏi thăm bạn cũ - Một câu dạo này sao rồi khiến họ vui.wav",
+    "fileThumb": "BHTL-L09-S02 - Đừng ngại nhắn tin hỏi thăm bạn cũ - Một câu dạo này sao rồi khiến họ vui - thumb.png"
+  }
+]

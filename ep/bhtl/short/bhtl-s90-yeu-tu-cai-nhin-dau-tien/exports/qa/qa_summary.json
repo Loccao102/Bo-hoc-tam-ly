@@ -1,0 +1,30 @@
+{
+  "slug": "bhtl-s90-yeu-tu-cai-nhin-dau-tien",
+  "episode_id": "BHTL-S90",
+  "base_name": "BHTL-S90 - Yêu từ cái nhìn đầu tiên có thật không - hay chỉ là cú lừa của ký ức hồi tưởng",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s90-yeu-tu-cai-nhin-dau-tien\\exports\\BHTL-S90 - Yêu từ cái nhìn đầu tiên có thật không - hay chỉ là cú lừa của ký ức hồi tưởng - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s90-yeu-tu-cai-nhin-dau-tien\\exports\\BHTL-S90 - Yêu từ cái nhìn đầu tiên có thật không - hay chỉ là cú lừa của ký ức hồi tưởng.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.7,
+      "duration_sec": 123.75,
+      "size_mb": 61.72,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.8,
+      "max_static_sec": 25.94,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s90-yeu-tu-cai-nhin-dau-tien\\exports\\qa\\BHTL-S90 - Yêu từ cái nhìn đầu tiên có thật không - hay chỉ là cú lừa của ký ức hồi tưởng-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 61.72 MB (> 60 MB).",
+        "Beat b01 kéo dài 22.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 25.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 25.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 16.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 19.4s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

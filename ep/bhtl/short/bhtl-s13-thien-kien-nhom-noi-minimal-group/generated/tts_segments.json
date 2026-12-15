@@ -1,0 +1,261 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.06,
+    "end": 2.8882,
+    "pause_after": 0.3,
+    "text": "Năm một nghìn chín trăm bảy mươi tại thành phố <en>Bristol</en> nước Anh,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 3.1882,
+    "end": 9.1336,
+    "pause_after": 0.08,
+    "text": "nhà tâm lý học <en>Henri Tajfel</en> gọi bốn mươi tám cậu học sinh cấp ba vào phòng thí nghiệm rồi cho xem vài bức tranh trừu tượng"
+  },
+  {
+    "beat_idx": 0,
+    "start": 9.2136,
+    "end": 11.2378,
+    "pause_after": 0.3,
+    "text": "của <en>Paul Klee</en> và <en>Wassily Kandinsky</en>."
+  },
+  {
+    "beat_idx": 0,
+    "start": 11.5378,
+    "end": 16.4055,
+    "pause_after": 0.3,
+    "text": "Sau đó ông chia các em thành hai nhóm hoàn toàn vô thưởng vô phạt: nhóm <en>Klee</en> và nhóm <en>Kandinsky</en> ,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 16.7055,
+    "end": 21.6196,
+    "pause_after": 0.3,
+    "text": "không hề cho gặp mặt nhau, không có lịch sử thù hằn, thậm chí chẳng ai biết ai cùng đội với mình!"
+  },
+  {
+    "beat_idx": 0,
+    "start": 21.9196,
+    "end": 24.9398,
+    "pause_after": 0.3,
+    "text": "Vậy mà chỉ năm phút sau, khi được giao quyền chia tiền thưởng thật,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 25.2398,
+    "end": 29.0187,
+    "pause_after": 0.36,
+    "text": "các cậu bé lập tức thiên vị \"phe mình\" kịch liệt đến mức chính giới khoa học phải rùng mình!"
+  },
+  {
+    "beat_idx": 1,
+    "start": 29.3787,
+    "end": 34.4429,
+    "pause_after": 0.08,
+    "text": "Trong cả hai chuỗi thí nghiệm trên sáu mươi bốn nam sinh đếm chấm tròn và bốn mươi tám nam sinh chọn tranh,"
+  },
+  {
+    "beat_idx": 1,
+    "start": 34.5229,
+    "end": 40.6565,
+    "pause_after": 0.08,
+    "text": "công bố trên <en>Scientific American</en> năm một nghìn chín trăm bảy mươi và tạp chí <en>EJSP</en> năm một nghìn chín trăm bảy mươi"
+  },
+  {
+    "beat_idx": 1,
+    "start": 40.7365,
+    "end": 40.9736,
+    "pause_after": 0.3,
+    "text": "mốt,"
+  },
+  {
+    "beat_idx": 1,
+    "start": 41.2736,
+    "end": 45.0234,
+    "pause_after": 0.3,
+    "text": "<en>Henri Tajfel</en> phát hiện một cú sốc còn ghê hơn cả sự ích kỷ thông thường:"
+  },
+  {
+    "beat_idx": 1,
+    "start": 45.3234,
+    "end": 47.8245,
+    "pause_after": 0.3,
+    "text": "các cậu bé không chỉ ưu ái người cùng nhóm vô danh,"
+  },
+  {
+    "beat_idx": 1,
+    "start": 48.1245,
+    "end": 51.5082,
+    "pause_after": 0.3,
+    "text": "mà nhiều em thà chọn phương án phe mình nhận bảy điểm còn phe kia nhận một điểm,"
+  },
+  {
+    "beat_idx": 1,
+    "start": 51.8082,
+    "end": 55.6784,
+    "pause_after": 0.3,
+    "text": "còn hơn là phương án phe mình nhận hẳn mười chín điểm nhưng phe kia nhận hai mươi lăm điểm!"
+  },
+  {
+    "beat_idx": 1,
+    "start": 55.9784,
+    "end": 59.6529,
+    "pause_after": 0.48,
+    "text": "Nói trắng ra: miễn là thắng phe bên kia, thiệt thòi một chút cũng cam lòng!"
+  },
+  {
+    "beat_idx": 2,
+    "start": 60.1329,
+    "end": 62.8437,
+    "pause_after": 0.3,
+    "text": "Nghe thí nghiệm năm một nghìn chín trăm bảy mươi cứ tưởng xa xôi,"
+  },
+  {
+    "beat_idx": 2,
+    "start": 63.1437,
+    "end": 66.1335,
+    "pause_after": 0.3,
+    "text": "chứ nhìn quanh đời sống Việt Nam xem có quen muốn xỉu không nè:"
+  },
+  {
+    "beat_idx": 2,
+    "start": 66.4335,
+    "end": 68.7966,
+    "pause_after": 0.3,
+    "text": "từ chuyện chia phe bún đậu chấm mắm tôm với nước mắm,"
+  },
+  {
+    "beat_idx": 2,
+    "start": 69.0966,
+    "end": 70.7551,
+    "pause_after": 0.3,
+    "text": "team trà sữa không đường với full đường,"
+  },
+  {
+    "beat_idx": 2,
+    "start": 71.0551,
+    "end": 74.011,
+    "pause_after": 0.3,
+    "text": "cho tới mấy cuộc khẩu chiến trên <en>Threads</en> hay <en>fan club</en> bóng đá ,"
+  },
+  {
+    "beat_idx": 2,
+    "start": 74.311,
+    "end": 81.0973,
+    "pause_after": 0.08,
+    "text": "giáo sư Bò hồi xưa đi teambuilding mới được phát cái áo xanh áo đỏ bằng trò bốc thăm có ba phút thôi mà đã nhìn đội áo đỏ bằng nửa con"
+  },
+  {
+    "beat_idx": 2,
+    "start": 81.1773,
+    "end": 81.9416,
+    "pause_after": 0.46,
+    "text": "mắt rồi đó!"
+  },
+  {
+    "beat_idx": 3,
+    "start": 82.4016,
+    "end": 88.425,
+    "pause_after": 0.3,
+    "text": "Từ thí nghiệm này, <en>Henri Tajfel</en> và John Turner xây dựng Thuyết Bản sắc Xã hội , <en>Social Identity Theory</en>."
+  },
+  {
+    "beat_idx": 3,
+    "start": 88.725,
+    "end": 91.9319,
+    "pause_after": 0.3,
+    "text": "Suốt lịch sử tiến hóa, sống tách khỏi bộ lạc đồng nghĩa với nguy hiểm,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 92.2319,
+    "end": 96.792,
+    "pause_after": 0.3,
+    "text": "nên bộ não lập trình sẵn cơ chế tự động: chỉ cần có một cái nhãn nhỏ nhất làm điểm chung,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 97.092,
+    "end": 99.9076,
+    "pause_after": 0.08,
+    "text": "nó lập tức gắn lòng tự tôn của bạn vào nhóm nội , <en>Ingroup</en> ,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 99.9876,
+    "end": 104.0685,
+    "pause_after": 0.3,
+    "text": "và âm thầm hạ thấp nhóm ngoại , <en>Outgroup</en> , để cảm thấy mình thuộc về bên đúng đắn hơn!"
+  },
+  {
+    "beat_idx": 3,
+    "start": 104.3685,
+    "end": 110.825,
+    "pause_after": 0.08,
+    "text": "Lưu ý công bằng một chút: nghiên cứu lặp lại hiện đại cũng chỉ ra bản năng này thiên về \"ưu ái phe mình\" nhiều hơn là cố tình hãm hại"
+  },
+  {
+    "beat_idx": 3,
+    "start": 110.905,
+    "end": 111.3251,
+    "pause_after": 0.3,
+    "text": "phe kia ,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 111.6251,
+    "end": 115.8201,
+    "pause_after": 1.85,
+    "text": "nhưng khi có thêm xung đột lợi ích hoặc thuật toán mạng châm dầu, nó bùng cháy cực nhanh!"
+  },
+  {
+    "beat_idx": 5,
+    "start": 117.6701,
+    "end": 121.0618,
+    "pause_after": 0.55,
+    "text": "Mỗi khi thấy mình đang nóng mặt bênh chằm chặp một phe trên mạng hay trong công ty,"
+  },
+  {
+    "beat_idx": 5,
+    "start": 121.6118,
+    "end": 123.0121,
+    "pause_after": 0.3,
+    "text": "hãy tự hỏi đúng một câu thôi:"
+  },
+  {
+    "beat_idx": 5,
+    "start": 123.3121,
+    "end": 129.2494,
+    "pause_after": 0.3,
+    "text": "\"Nếu câu nói này không phải do người cùng phe mình phát ngôn, mà do phe đối thủ nói ra, mình có còn thấy nó hợp lý không?\""
+  },
+  {
+    "beat_idx": 5,
+    "start": 129.5494,
+    "end": 135.1085,
+    "pause_after": 0.56,
+    "text": "Chỉ cần tách lập luận ra khỏi cái nhãn màu áo, bạn đã thông minh hơn chín mươi phần trăm cơn bão cãi vã trên mạng rồi!"
+  },
+  {
+    "beat_idx": 6,
+    "start": 135.6685,
+    "end": 137.4331,
+    "pause_after": 0.3,
+    "text": "Thử kiểm chứng vui ngay dưới bình luận nhé:"
+  },
+  {
+    "beat_idx": 6,
+    "start": 137.7331,
+    "end": 141.8374,
+    "pause_after": 0.3,
+    "text": "giữa hai \"bộ lạc\" không đội trời chung ở Việt Nam , team bún đậu mắm tôm hay team nước mắm,"
+  },
+  {
+    "beat_idx": 6,
+    "start": 142.1374,
+    "end": 148.0785,
+    "pause_after": 0.45,
+    "text": "hoặc team đọc tin nhắn rep liền hay team ngâm nửa ngày , bạn thuộc phe nào và từng tranh cãi nảy lửa vì chuyện cỏn con nào chưa?"
+  }
+]

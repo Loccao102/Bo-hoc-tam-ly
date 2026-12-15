@@ -1,0 +1,975 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.0577,
+    "end": 3.6204,
+    "pause_after": 0.2692,
+    "text": "Đem đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo."
+  },
+  {
+    "beat_idx": 0,
+    "start": 3.8896,
+    "end": 8.8004,
+    "pause_after": 0.7692,
+    "text": "Trong ba giây, đố bạn biết tác giả hai câu bất hủ này lại chịu án oan nào không?"
+  },
+  {
+    "beat_idx": 1,
+    "start": 9.5696,
+    "end": 15.1115,
+    "pause_after": 0.2692,
+    "text": "Đó là cụ Nguyễn Trãi, hiệu Ức Trai , bậc khai quốc công thần, tức người góp công mở đầu triều Lê sơ."
+  },
+  {
+    "beat_idx": 1,
+    "start": 15.3808,
+    "end": 18.015,
+    "pause_after": 0.2692,
+    "text": "Lúc lật lại hồ sơ này, mình thật sự lặng người."
+  },
+  {
+    "beat_idx": 1,
+    "start": 18.2842,
+    "end": 23.3464,
+    "pause_after": 0.2692,
+    "text": "Người giúp quét sạch hai mươi năm đô hộ nhà Minh, chỉ mười bốn năm sau đã lên pháp trường."
+  },
+  {
+    "beat_idx": 1,
+    "start": 23.6157,
+    "end": 29.3378,
+    "pause_after": 0.3846,
+    "text": "Cụ phải chịu án tru di tam tộc , án xử tử cả ba dòng họ bên cha, bên mẹ và bên vợ."
+  },
+  {
+    "beat_idx": 2,
+    "start": 29.7224,
+    "end": 35.5134,
+    "pause_after": 0.2692,
+    "text": "Hồi nhỏ đi học, chắc tụi mình ai cũng từng nghe chuyện rắn báo oán quanh án Lệ Chi Viên đúng không?"
+  },
+  {
+    "beat_idx": 2,
+    "start": 35.7826,
+    "end": 43.0338,
+    "pause_after": 0.4808,
+    "text": "Hôm nay, tụi mình mở thẳng chính sử Đại Việt Sử Ký Toàn Thư, lần ngược năm mươi bảy năm từ Ải Nam Quan tới chiếu minh oan nhé."
+  },
+  {
+    "beat_idx": 3,
+    "start": 43.5146,
+    "end": 47.3437,
+    "pause_after": 0.2692,
+    "text": "Năm một nghìn ba trăm tám mươi, Nguyễn Trãi sinh trong gia đình danh giá."
+  },
+  {
+    "beat_idx": 3,
+    "start": 47.6129,
+    "end": 49.7442,
+    "pause_after": 0.2692,
+    "text": "Cha cụ là đại nho Nguyễn Phi Khanh."
+  },
+  {
+    "beat_idx": 3,
+    "start": 50.0135,
+    "end": 54.9724,
+    "pause_after": 0.2692,
+    "text": "Ông ngoại là Tư đồ Trần Nguyên Đán , đại thần trọng yếu ngang cỡ Phó Thủ tướng thời nay."
+  },
+  {
+    "beat_idx": 3,
+    "start": 55.2416,
+    "end": 61.3188,
+    "pause_after": 0.2692,
+    "text": "Năm một nghìn bốn trăm, tròn hai mươi tuổi, tầm tụi mình còn loay hoay giảng đường, cụ đã đỗ Thái học sinh."
+  },
+  {
+    "beat_idx": 3,
+    "start": 61.5881,
+    "end": 67.0223,
+    "pause_after": 0.2692,
+    "text": "Đó là học vị cao nhất kỳ thi quốc gia thời Trần Hồ, tương đương Tiến sĩ đứng đầu cả nước ngày nay."
+  },
+  {
+    "beat_idx": 3,
+    "start": 67.2915,
+    "end": 72.737,
+    "pause_after": 0.3846,
+    "text": "Sau đó cụ giữ chức Ngự sử đài Chánh chưởng, tức Trưởng ban Thanh tra tối cao giám sát quan lại."
+  },
+  {
+    "beat_idx": 4,
+    "start": 73.1216,
+    "end": 76.6681,
+    "pause_after": 0.2692,
+    "text": "Tưởng cuộc đời cụ trải thảm đỏ rồi, ai ngờ biến cố ập tới."
+  },
+  {
+    "beat_idx": 4,
+    "start": 76.9373,
+    "end": 81.6989,
+    "pause_after": 0.2692,
+    "text": "Mượn cớ phù Trần diệt Hồ, nhà Minh xua quân xâm lược nước Đại Ngu thời nhà Hồ."
+  },
+  {
+    "beat_idx": 4,
+    "start": 81.9682,
+    "end": 89.3725,
+    "pause_after": 0.3846,
+    "text": "Giữa năm một nghìn bốn trăm lẻ bảy, triều Hồ sụp đổ, cha con Hồ Quý Ly và cụ Nguyễn Phi Khanh đều bị bắt giải sang phương Bắc."
+  },
+  {
+    "beat_idx": 5,
+    "start": 89.7571,
+    "end": 92.6644,
+    "pause_after": 0.2692,
+    "text": "Đặt mình vào cảnh đó mới thấy xé lòng cỡ nào."
+  },
+  {
+    "beat_idx": 5,
+    "start": 92.9337,
+    "end": 97.1687,
+    "pause_after": 0.2692,
+    "text": "Nguyễn Trãi cùng em trai khóc theo xe tù của cha tới Ải Nam Quan."
+  },
+  {
+    "beat_idx": 5,
+    "start": 97.4379,
+    "end": 104.9432,
+    "pause_after": 0.2692,
+    "text": "Trước biên ải, Nguyễn Phi Khanh nén lệ dặn: Con có học vấn, hãy quay về rửa nhục nước, trả thù cha, đi theo khóc lóc ích gì!"
+  },
+  {
+    "beat_idx": 5,
+    "start": 105.2124,
+    "end": 107.7594,
+    "pause_after": 0.4808,
+    "text": "Lời cha biến chữ hiếu thành đại nghĩa non sông."
+  },
+  {
+    "beat_idx": 6,
+    "start": 108.2402,
+    "end": 113.2809,
+    "pause_after": 0.2692,
+    "text": "Về Đông Quan , tên giặc Minh đặt cho Thăng Long cũ , Nguyễn Trãi bị giam lỏng nhiều năm."
+  },
+  {
+    "beat_idx": 6,
+    "start": 113.5501,
+    "end": 116.4134,
+    "pause_after": 0.2692,
+    "text": "Mình đọc lại Toàn Thư đoạn này mà nghẹt thở giùm cụ."
+  },
+  {
+    "beat_idx": 6,
+    "start": 116.6826,
+    "end": 123.2008,
+    "pause_after": 0.2692,
+    "text": "Quân Minh đổi nước ta thành quận Giao Chỉ, đốt sạch cổ thư Đại Việt, ép dân lên rừng tìm ngà, xuống biển mò ngọc."
+  },
+  {
+    "beat_idx": 6,
+    "start": 123.47,
+    "end": 127.1516,
+    "pause_after": 0.3846,
+    "text": "Nỗi đau ấy sau này chảy thành máu trong Bình Ngô Đại Cáo."
+  },
+  {
+    "beat_idx": 7,
+    "start": 127.5362,
+    "end": 131.0541,
+    "pause_after": 0.2692,
+    "text": "Giam được thân xác chứ sao khóa nổi cái đầu kỳ tài."
+  },
+  {
+    "beat_idx": 7,
+    "start": 131.3234,
+    "end": 136.1935,
+    "pause_after": 0.2692,
+    "text": "Không chịu cúi đầu, Nguyễn Trãi bí mật thoát khỏi Đông Quan, vượt rừng vào Thanh Hóa."
+  },
+  {
+    "beat_idx": 7,
+    "start": 136.4627,
+    "end": 140.2614,
+    "pause_after": 0.2692,
+    "text": "Đó là nơi Lê Lợi dựng cờ Lam Sơn năm một nghìn bốn trăm mười tám."
+  },
+  {
+    "beat_idx": 7,
+    "start": 140.5307,
+    "end": 144.7423,
+    "pause_after": 0.3846,
+    "text": "Cụ chẳng mang gươm đao, chỉ mang thứ làm đổi chiều lịch sử: Bình Ngô Sách."
+  },
+  {
+    "beat_idx": 8,
+    "start": 145.1269,
+    "end": 148.6753,
+    "pause_after": 0.2692,
+    "text": "Sao một nhà Nho không cầm gươm lại được Lê Lợi tin trọng ngay?"
+  },
+  {
+    "beat_idx": 8,
+    "start": 148.9445,
+    "end": 151.3481,
+    "pause_after": 0.2692,
+    "text": "Vì đầu óc chiến lược của cụ sắc lạnh cực kỳ."
+  },
+  {
+    "beat_idx": 8,
+    "start": 151.6173,
+    "end": 156.3209,
+    "pause_after": 0.2692,
+    "text": "Buổi đầu nghĩa quân chỉ vài nghìn người, đánh trực diện nhà Minh khác gì trứng chọi đá."
+  },
+  {
+    "beat_idx": 8,
+    "start": 156.5901,
+    "end": 161.062,
+    "pause_after": 0.3846,
+    "text": "Cụ liền đề xuất kế Tâm công: thu phục lòng dân và đánh gãy ý chí giặc."
+  },
+  {
+    "beat_idx": 9,
+    "start": 161.4466,
+    "end": 164.9391,
+    "pause_after": 0.2692,
+    "text": "Khoan đã, tụi mình đừng tưởng lên kế hoạch xong là thắng liền nhé."
+  },
+  {
+    "beat_idx": 9,
+    "start": 165.2084,
+    "end": 168.1124,
+    "pause_after": 0.2692,
+    "text": "Nghĩa quân từng nhiều phen cạn lương trên núi Chí Linh."
+  },
+  {
+    "beat_idx": 9,
+    "start": 168.3816,
+    "end": 173.0605,
+    "pause_after": 0.2692,
+    "text": "Tới năm một nghìn bốn trăm hai mươi tư, Lam Sơn chuyển hướng đánh Nghệ An lập bàn đạp."
+  },
+  {
+    "beat_idx": 9,
+    "start": 173.3297,
+    "end": 177.964,
+    "pause_after": 0.3846,
+    "text": "Từ đó quân ta giải phóng Tân Bình, Thuận Hóa rồi tiến ra Bắc vây chặt Đông Quan."
+  },
+  {
+    "beat_idx": 10,
+    "start": 178.3487,
+    "end": 182.5878,
+    "pause_after": 0.2692,
+    "text": "Giữa tiếng trống trận, vũ khí đỉnh nhất của Nguyễn Trãi lại là ngòi bút!"
+  },
+  {
+    "beat_idx": 10,
+    "start": 182.857,
+    "end": 184.9458,
+    "pause_after": 0.2692,
+    "text": "Đúng nghĩa chiến tranh tâm lý cổ đại."
+  },
+  {
+    "beat_idx": 10,
+    "start": 185.215,
+    "end": 191.1792,
+    "pause_after": 0.2692,
+    "text": "Không tốn một mũi tên, mấy chục bức thư Quân trung từ mệnh tập gãi đúng nỗi nhớ nhà của lính giặc."
+  },
+  {
+    "beat_idx": 10,
+    "start": 191.4485,
+    "end": 193.1307,
+    "pause_after": 0.2692,
+    "text": "Bao thành lũy tự mở cổng hàng."
+  },
+  {
+    "beat_idx": 10,
+    "start": 193.3999,
+    "end": 196.5702,
+    "pause_after": 0.3846,
+    "text": "Tướng Minh đọc chắc tức nổ phổi mà chẳng cãi nổi."
+  },
+  {
+    "beat_idx": 11,
+    "start": 196.9548,
+    "end": 199.645,
+    "pause_after": 0.2692,
+    "text": "Đánh tâm lý đi đôi với đánh trận cực gắt."
+  },
+  {
+    "beat_idx": 11,
+    "start": 199.9142,
+    "end": 204.1904,
+    "pause_after": 0.2692,
+    "text": "Cuối năm một nghìn bốn trăm hai mươi sáu, trận Tốt Động bẻ gãy chủ lực Vương Thông."
+  },
+  {
+    "beat_idx": 11,
+    "start": 204.4596,
+    "end": 210.1609,
+    "pause_after": 0.2692,
+    "text": "Tháng mười năm sau, nhà Minh điều mười lăm vạn viện binh , tức một trăm năm mươi nghìn lính , sang cứu nguy."
+  },
+  {
+    "beat_idx": 11,
+    "start": 210.4301,
+    "end": 216.9824,
+    "pause_after": 0.3846,
+    "text": "Bằng thế vây thành diệt viện, quân Lam Sơn chém gục Liễu Thăng ở Chi Lăng rồi quét sạch giặc tại Xương Giang."
+  },
+  {
+    "beat_idx": 12,
+    "start": 217.367,
+    "end": 222.7484,
+    "pause_after": 0.2692,
+    "text": "Tụi mình nhìn bảng tương quan này mới thấy cú lội ngược dòng mười năm Lam Sơn phi thường cỡ nào."
+  },
+  {
+    "beat_idx": 12,
+    "start": 223.0176,
+    "end": 230.1981,
+    "pause_after": 0.2692,
+    "text": "Xuất phát chỉ vài nghìn nghĩa quân giữa rừng Thanh Hóa, Đại Việt vô hiệu hóa gọn tám vạn quân Đông Quan , tức tám mươi nghìn lính."
+  },
+  {
+    "beat_idx": 12,
+    "start": 230.4673,
+    "end": 234.3224,
+    "pause_after": 0.3846,
+    "text": "Rồi quân ta đập tan một trăm năm mươi nghìn viện binh tinh nhuệ nhà Minh."
+  },
+  {
+    "beat_idx": 13,
+    "start": 234.707,
+    "end": 238.3663,
+    "pause_after": 0.2692,
+    "text": "Điều khiến mình nể cụ nhất lại là cách đối xử với kẻ bại trận."
+  },
+  {
+    "beat_idx": 13,
+    "start": 238.6356,
+    "end": 245.7327,
+    "pause_after": 0.2692,
+    "text": "Tháng mười hai năm một nghìn bốn trăm hai mươi bảy, tại Hội thề Đông Quan, Lê Lợi và Nguyễn Trãi tha chết cho hàng vạn tù binh Minh."
+  },
+  {
+    "beat_idx": 13,
+    "start": 246.0019,
+    "end": 250.9457,
+    "pause_after": 0.3846,
+    "text": "Hàng vạn tức hàng chục nghìn người, còn được cấp thuyền ngựa lương thảo về nước giữ hòa bình."
+  },
+  {
+    "beat_idx": 14,
+    "start": 251.3303,
+    "end": 255.1469,
+    "pause_after": 0.2692,
+    "text": "Đầu năm một nghìn bốn trăm hai mươi tám, Nguyễn Trãi viết Bình Ngô Đại Cáo."
+  },
+  {
+    "beat_idx": 14,
+    "start": 255.4162,
+    "end": 260.4244,
+    "pause_after": 0.2692,
+    "text": "Đó là bản tuyên ngôn độc lập vang vọng ngàn năm, khẳng định nền nhân nghĩa Đại Việt."
+  },
+  {
+    "beat_idx": 14,
+    "start": 260.6937,
+    "end": 267.1236,
+    "pause_after": 0.2692,
+    "text": "Cụ được phong Quan phục hầu , tước phong bậc đại công thần , và ban quốc tính, tức đặc ân mang họ Lê của nhà vua."
+  },
+  {
+    "beat_idx": 14,
+    "start": 267.3928,
+    "end": 272.6393,
+    "pause_after": 0.4808,
+    "text": "Đỉnh vinh quang rực rỡ nhất đời cụ là đây, nhưng mây đen triều đường cũng bắt đầu kéo tới."
+  },
+  {
+    "beat_idx": 15,
+    "start": 273.1201,
+    "end": 276.5452,
+    "pause_after": 0.2692,
+    "text": "Các bạn đi làm hay khởi nghiệp nghe đoạn này chắc thấm lắm."
+  },
+  {
+    "beat_idx": 15,
+    "start": 276.8144,
+    "end": 283.2428,
+    "pause_after": 0.2692,
+    "text": "Lúc gian khó trong rừng núi thì đồng cam cộng khổ, tới ngày thành công chia ghế chia quyền mới lộ bản chất."
+  },
+  {
+    "beat_idx": 15,
+    "start": 283.512,
+    "end": 291.0462,
+    "pause_after": 0.3846,
+    "text": "Sau năm một nghìn bốn trăm hai mươi tám, nhìn đồ thị vị thế Nguyễn Trãi mà xót: mười bốn năm cụ trượt dài giữa sóng ngầm thanh trừng."
+  },
+  {
+    "beat_idx": 16,
+    "start": 291.4308,
+    "end": 292.8977,
+    "pause_after": 0.2692,
+    "text": "Gốc rễ mâu thuẫn rất rõ."
+  },
+  {
+    "beat_idx": 16,
+    "start": 293.1669,
+    "end": 297.1836,
+    "pause_after": 0.2692,
+    "text": "Một bên là võ tướng công thần nắm binh quyền, quen giữ đặc quyền riêng."
+  },
+  {
+    "beat_idx": 16,
+    "start": 297.4528,
+    "end": 303.2131,
+    "pause_after": 0.2692,
+    "text": "Bên kia là văn thần như Nguyễn Trãi, Trần Nguyên Hãn, Phạm Văn Xảo, muốn dựng pháp trị vì trăm họ."
+  },
+  {
+    "beat_idx": 16,
+    "start": 303.4823,
+    "end": 309.1509,
+    "pause_after": 0.3846,
+    "text": "Cụ Trãi lại thuộc kiểu làm chuyên môn cực đỉnh, quá thẳng tính, không chịu luồn cúi phe phái."
+  },
+  {
+    "beat_idx": 17,
+    "start": 309.5355,
+    "end": 312.9688,
+    "pause_after": 0.2692,
+    "text": "Chỉ một năm sau ngày toàn thắng, cơn địa chấn đầu tiên nổ ra."
+  },
+  {
+    "beat_idx": 17,
+    "start": 313.2381,
+    "end": 318.9232,
+    "pause_after": 0.2692,
+    "text": "Toàn Thư chép năm một nghìn bốn trăm hai mươi chín, Trần Nguyên Hãn và Phạm Văn Xảo thiệt mạng vì gièm pha."
+  },
+  {
+    "beat_idx": 17,
+    "start": 319.1924,
+    "end": 324.0806,
+    "pause_after": 0.3846,
+    "text": "Nguyễn Trãi cũng từng bị giam lỏng rồi thả, từ đó gần như bị gạt ra rìa quyền lực."
+  },
+  {
+    "beat_idx": 18,
+    "start": 324.4652,
+    "end": 329.2316,
+    "pause_after": 0.2692,
+    "text": "Mọi thứ càng ngột ngạt khi năm một nghìn bốn trăm ba mươi ba, Lê Thái Tổ băng hà."
+  },
+  {
+    "beat_idx": 18,
+    "start": 329.5009,
+    "end": 331.5279,
+    "pause_after": 0.2692,
+    "text": "Lê Thái Tông lên ngôi mới mười tuổi."
+  },
+  {
+    "beat_idx": 18,
+    "start": 331.7971,
+    "end": 337.9431,
+    "pause_after": 0.2692,
+    "text": "Quyền bính rơi vào tay Đại tư đồ Lê Sát , chức đại thần quyền lực tương đương Phó Thủ tướng điều hành việc nước."
+  },
+  {
+    "beat_idx": 18,
+    "start": 338.2123,
+    "end": 345.7613,
+    "pause_after": 0.3846,
+    "text": "Nguyễn Trãi vẫn thẳng tính, vừa can gián vừa tranh cãi lễ nhạc với hoạn quan thân cận Lương Đăng, khiến phe quyền thần càng ghim cụ."
+  },
+  {
+    "beat_idx": 19,
+    "start": 346.146,
+    "end": 349.6328,
+    "pause_after": 0.2692,
+    "text": "Đặt mình vào góc nhìn cụ lúc đó mới thấy nghẹt thở cỡ nào."
+  },
+  {
+    "beat_idx": 19,
+    "start": 349.902,
+    "end": 356.915,
+    "pause_after": 0.2692,
+    "text": "Chán ngấy cảnh đấu đá chốn công sở triều đường, năm một nghìn bốn trăm ba mươi chín, gần sáu mươi tuổi, cụ quyết định cáo quan."
+  },
+  {
+    "beat_idx": 19,
+    "start": 357.1842,
+    "end": 361.3908,
+    "pause_after": 0.2692,
+    "text": "Cáo quan tức chủ động từ chức xin nghỉ hưu sớm, đúng kiểu bỏ phố về rừng."
+  },
+  {
+    "beat_idx": 19,
+    "start": 361.66,
+    "end": 366.9636,
+    "pause_after": 0.3846,
+    "text": "Cụ rời Đông Kinh về Côn Sơn nghe suối, ngắm rừng thông, viết Côn Sơn ca cho nhẹ đầu."
+  },
+  {
+    "beat_idx": 20,
+    "start": 367.3482,
+    "end": 369.2773,
+    "pause_after": 0.2692,
+    "text": "Ngỡ tuổi già cụ sẽ bình yên."
+  },
+  {
+    "beat_idx": 20,
+    "start": 369.5465,
+    "end": 376.5174,
+    "pause_after": 0.2692,
+    "text": "Nhưng khi Lê Thái Tông trưởng thành, loại bỏ nhóm Lê Sát để tự cầm quyền, vua mời Nguyễn Trãi trở lại giúp nước."
+  },
+  {
+    "beat_idx": 20,
+    "start": 376.7866,
+    "end": 384.3832,
+    "pause_after": 0.2692,
+    "text": "Vua còn phong vợ thứ tài sắc Nguyễn Thị Lộ làm Lễ nghi Học sĩ , nữ quan chuyên dạy lễ nghi và văn thơ ngay trong hoàng cung."
+  },
+  {
+    "beat_idx": 20,
+    "start": 384.6524,
+    "end": 388.8455,
+    "pause_after": 0.4808,
+    "text": "Tưởng đổi vận, ai ngờ vinh dự ấy lại báo hiệu cơn bão dữ nhất đời cụ."
+  },
+  {
+    "beat_idx": 21,
+    "start": 389.3262,
+    "end": 393.4515,
+    "pause_after": 0.2692,
+    "text": "Giờ tụi mình bước vào tháng tám âm lịch năm một nghìn bốn trăm bốn mươi hai."
+  },
+  {
+    "beat_idx": 21,
+    "start": 393.7208,
+    "end": 399.2377,
+    "pause_after": 0.1154,
+    "text": "Cuối tháng bảy âm lịch, vua Lê Thái Tông mới hai mươi tuổi rời Đông Kinh đi tuần du miền Đông ,"
+  },
+  {
+    "beat_idx": 21,
+    "start": 399.3531,
+    "end": 402.0429,
+    "pause_after": 0.2692,
+    "text": "tức chuyến kinh lý, duyệt binh ở Chí Linh."
+  },
+  {
+    "beat_idx": 21,
+    "start": 402.3121,
+    "end": 407.0854,
+    "pause_after": 0.3846,
+    "text": "Trên đường đi, vua ghé thăm Nguyễn Trãi tại Côn Sơn rồi xuôi về kinh qua Bắc Ninh."
+  },
+  {
+    "beat_idx": 22,
+    "start": 407.47,
+    "end": 410.3519,
+    "pause_after": 0.2692,
+    "text": "Các bạn hình dung buổi chiều Côn Sơn năm ấy xem!"
+  },
+  {
+    "beat_idx": 22,
+    "start": 410.6212,
+    "end": 416.7844,
+    "pause_after": 0.2692,
+    "text": "Vị vua trẻ hai mươi tuổi lên tận rừng thông thăm lão thần sáu mươi hai tuổi từng cùng cha dựng nghiệp."
+  },
+  {
+    "beat_idx": 22,
+    "start": 417.0537,
+    "end": 420.2359,
+    "pause_after": 0.2692,
+    "text": "Khi xa giá rời đi, bà Nguyễn Thị Lộ theo hầu như thường lệ."
+  },
+  {
+    "beat_idx": 22,
+    "start": 420.5051,
+    "end": 424.5397,
+    "pause_after": 0.3846,
+    "text": "Chẳng ai ngờ chỉ vài canh giờ sau, cả vương triều rơi xuống vực thẳm."
+  },
+  {
+    "beat_idx": 23,
+    "start": 424.9243,
+    "end": 430.9068,
+    "pause_after": 0.2692,
+    "text": "Đêm mùng bốn tháng tám âm lịch, đoàn vua nghỉ tại Lệ Chi Viên, tức Trại Vải ở Gia Bình, Bắc Ninh."
+  },
+  {
+    "beat_idx": 23,
+    "start": 431.1761,
+    "end": 434.2639,
+    "pause_after": 0.2692,
+    "text": "Mình trích đúng chính sử Đại Việt Sử Ký Toàn Thư nhé."
+  },
+  {
+    "beat_idx": 23,
+    "start": 434.5332,
+    "end": 439.7671,
+    "pause_after": 0.2692,
+    "text": "Đêm ấy vua thức cùng Nguyễn Thị Lộ, bỗng phát bệnh nặng rồi đột ngột băng hà ở tuổi hai mươi."
+  },
+  {
+    "beat_idx": 23,
+    "start": 440.0363,
+    "end": 443.864,
+    "pause_after": 0.3846,
+    "text": "Nhà vua không kịp để lại di chiếu , tức lời trăn trối truyền ngôi."
+  },
+  {
+    "beat_idx": 24,
+    "start": 444.2487,
+    "end": 446.7505,
+    "pause_after": 0.2692,
+    "text": "Nghe tới khúc này các bạn thấy cấn cấn chưa?"
+  },
+  {
+    "beat_idx": 24,
+    "start": 447.0197,
+    "end": 453.581,
+    "pause_after": 0.2692,
+    "text": "Các đại thần hộ giá lập tức giấu kín tin vua mất, rước gấp linh cữu xuyên đêm từ Lệ Chi Viên về Đông Kinh."
+  },
+  {
+    "beat_idx": 24,
+    "start": 453.8502,
+    "end": 460.5953,
+    "pause_after": 0.3846,
+    "text": "Tới mùng sáu tháng tám âm lịch, khi lập hoàng tử Bang Cơ mới hai tuổi lên ngôi Lê Nhân Tông, triều đình mới phát tang."
+  },
+  {
+    "beat_idx": 25,
+    "start": 460.9799,
+    "end": 464.4605,
+    "pause_after": 0.2692,
+    "text": "Tới khúc này mình đọc chính sử mà lạnh sống lưng thật sự."
+  },
+  {
+    "beat_idx": 25,
+    "start": 464.7297,
+    "end": 468.5462,
+    "pause_after": 0.2692,
+    "text": "Bà Nguyễn Thị Lộ bị bắt tra khảo, rồi lệnh bắt ập xuống Nguyễn Trãi."
+  },
+  {
+    "beat_idx": 25,
+    "start": 468.8155,
+    "end": 474.8797,
+    "pause_after": 0.2692,
+    "text": "Từ hôm phát tang mùng sáu tới hành hình mười sáu tháng tám, phiên tòa khép kín chạy vỏn vẹn khoảng bảy ngày!"
+  },
+  {
+    "beat_idx": 25,
+    "start": 475.1489,
+    "end": 478.616,
+    "pause_after": 0.3846,
+    "text": "Không đối chất, không tự bào chữa , các bạn thấy có mùi không?"
+  },
+  {
+    "beat_idx": 26,
+    "start": 479.0006,
+    "end": 485.2197,
+    "pause_after": 0.2692,
+    "text": "Ngày mười sáu tháng tám âm lịch năm Nhâm Tuất, vị đại công thần từng cứu cả giang sơn bước lên pháp trường."
+  },
+  {
+    "beat_idx": 26,
+    "start": 485.4889,
+    "end": 490.1962,
+    "pause_after": 0.2692,
+    "text": "Cùng chịu án tru di tam tộc với cụ là bà Nguyễn Thị Lộ và cả ba dòng họ."
+  },
+  {
+    "beat_idx": 26,
+    "start": 490.4654,
+    "end": 497.609,
+    "pause_after": 0.4808,
+    "text": "Giữa cơn bão máu lửa, chỉ bà Phạm Thị Mẫn đang mang thai kịp trốn vào Nam, giữ lại giọt máu duy nhất Nguyễn Anh Vũ."
+  },
+  {
+    "beat_idx": 27,
+    "start": 498.0898,
+    "end": 499.9776,
+    "pause_after": 0.2692,
+    "text": "Giờ tụi mình mở hồ sơ phá án nhé!"
+  },
+  {
+    "beat_idx": 27,
+    "start": 500.2468,
+    "end": 505.4703,
+    "pause_after": 0.2692,
+    "text": "Hồi nhỏ đi học kiểu gì tụi mình cũng nghe truyền thuyết rắn báo oán ở Nhị Khê đúng không?"
+  },
+  {
+    "beat_idx": 27,
+    "start": 505.7395,
+    "end": 513.4844,
+    "pause_after": 0.2692,
+    "text": "Lúc bé nghe rợn người thật, nhưng lớn lên lật Đại Việt Sử Ký Toàn Thư ra tra từng trang thì, ủa, không có một chữ nào luôn!"
+  },
+  {
+    "beat_idx": 27,
+    "start": 513.7537,
+    "end": 515.931,
+    "pause_after": 0.3846,
+    "text": "Đó hoàn toàn là dã sử dân gian."
+  },
+  {
+    "beat_idx": 28,
+    "start": 516.3156,
+    "end": 520.6437,
+    "pause_after": 0.2692,
+    "text": "Khoan đã, tụi mình dừng lại nghĩ thử một giây nhé: sao người xưa kể chuyện rắn?"
+  },
+  {
+    "beat_idx": 28,
+    "start": 520.9129,
+    "end": 522.9091,
+    "pause_after": 0.2692,
+    "text": "Hóa ra ông bà mình thâm thúy lắm."
+  },
+  {
+    "beat_idx": 28,
+    "start": 523.1784,
+    "end": 527.9115,
+    "pause_after": 0.2692,
+    "text": "Thời vua chúa làm sao ai dám thẳng mặt tố cáo quyền thần giết oan công thần."
+  },
+  {
+    "beat_idx": 28,
+    "start": 528.1808,
+    "end": 533.6906,
+    "pause_after": 0.3846,
+    "text": "Lương tâm nhân dân tin Nguyễn Trãi vô tội, nên mượn chuyện rắn để thương xót cụ một cách an toàn."
+  },
+  {
+    "beat_idx": 29,
+    "start": 534.0752,
+    "end": 537.7786,
+    "pause_after": 0.2692,
+    "text": "Gạt sương mù truyền thuyết đi, phép thử đầu tiên: ai có động cơ?"
+  },
+  {
+    "beat_idx": 29,
+    "start": 538.0478,
+    "end": 543.4361,
+    "pause_after": 0.2692,
+    "text": "Nguyễn Trãi lúc ấy đã sáu mươi hai tuổi, còn Lê Thái Tông là chỗ dựa duy nhất bảo vệ cụ."
+  },
+  {
+    "beat_idx": 29,
+    "start": 543.7053,
+    "end": 545.8451,
+    "pause_after": 0.2692,
+    "text": "Vua mất, cụ rơi thẳng vào miệng cọp."
+  },
+  {
+    "beat_idx": 29,
+    "start": 546.1143,
+    "end": 551.2398,
+    "pause_after": 0.3846,
+    "text": "Có bậc mưu lược nào tự xóa sổ tấm khiên duy nhất để kéo ba họ vào chỗ chết không?"
+  },
+  {
+    "beat_idx": 30,
+    "start": 551.6244,
+    "end": 554.8166,
+    "pause_after": 0.2692,
+    "text": "Phép thử thứ hai còn gay cấn hơn: sóng ngầm hậu cung."
+  },
+  {
+    "beat_idx": 30,
+    "start": 555.0859,
+    "end": 560.0422,
+    "pause_after": 0.2692,
+    "text": "Nhiều nhà sử học hiện đại chỉ ra cuộc tranh ngôi Thái tử giữa hai vị phi tần trong cung."
+  },
+  {
+    "beat_idx": 30,
+    "start": 560.3114,
+    "end": 563.6871,
+    "pause_after": 0.2692,
+    "text": "Một bên là Thần phi Nguyễn Thị Anh, mẹ Lê Nhân Tông."
+  },
+  {
+    "beat_idx": 30,
+    "start": 563.9563,
+    "end": 570.6393,
+    "pause_after": 0.3846,
+    "text": "Bên kia là Tiệp dư Ngô Thị Ngọc Dao, mẹ Lê Thánh Tông , người từng được vợ chồng Nguyễn Trãi ra tay che chở."
+  },
+  {
+    "beat_idx": 31,
+    "start": 571.0239,
+    "end": 578.7801,
+    "pause_after": 0.2692,
+    "text": "Về y học, nói công tâm chính sử thế kỷ mười lăm không đủ chứng cứ khẳng định vua mất vì sốt rét ác tính, đột quỵ hay đầu độc."
+  },
+  {
+    "beat_idx": 31,
+    "start": 579.0493,
+    "end": 580.5052,
+    "pause_after": 0.2692,
+    "text": "Nhưng có một điều rõ mồn một."
+  },
+  {
+    "beat_idx": 31,
+    "start": 580.7744,
+    "end": 588.0069,
+    "pause_after": 0.3846,
+    "text": "Khi vua trẻ băng hà đột ngột, phe cầm quyền cần ngay một vật tế thần để dập nghi vấn và nhổ tận gốc phái văn thần."
+  },
+  {
+    "beat_idx": 32,
+    "start": 588.3915,
+    "end": 592.9773,
+    "pause_after": 0.2692,
+    "text": "Tới đây mình mới thấy sự thật còn đau lòng hơn chuyện rắn báo oán gấp trăm lần."
+  },
+  {
+    "beat_idx": 32,
+    "start": 593.2465,
+    "end": 595.5888,
+    "pause_after": 0.1154,
+    "text": "Lệ Chi Viên chẳng phải lời nguyền siêu nhiên,"
+  },
+  {
+    "beat_idx": 32,
+    "start": 595.7042,
+    "end": 601.219,
+    "pause_after": 0.2692,
+    "text": "mà là bi kịch rất con người của lòng đố kỵ, đấu đá phe phái và nền tố tụng thiếu kiểm soát."
+  },
+  {
+    "beat_idx": 32,
+    "start": 601.4883,
+    "end": 604.5584,
+    "pause_after": 0.4808,
+    "text": "Nhưng may là, bánh xe công lý cuối cùng vẫn quay lại."
+  },
+  {
+    "beat_idx": 33,
+    "start": 605.0391,
+    "end": 611.5954,
+    "pause_after": 0.2692,
+    "text": "Hai mươi hai năm , đúng bằng tuổi thơ tới lúc tốt nghiệp đại học thời nay , cái tên Nguyễn Trãi bị phủ kín trong im lặng."
+  },
+  {
+    "beat_idx": 33,
+    "start": 611.8646,
+    "end": 619.4757,
+    "pause_after": 0.3846,
+    "text": "Tới năm một nghìn bốn trăm sáu mươi, hoàng tử Tư Thành lên ngôi Lê Thánh Tông, mở kỷ nguyên thịnh trị và lật lại hồ sơ Lệ Chi Viên."
+  },
+  {
+    "beat_idx": 34,
+    "start": 619.8603,
+    "end": 626.5204,
+    "pause_after": 0.2692,
+    "text": "Tháng bảy năm Giáp Thân, tức năm một nghìn bốn trăm sáu mươi tư, vua Lê Thánh Tông xuống chiếu minh oan cho Nguyễn Trãi."
+  },
+  {
+    "beat_idx": 34,
+    "start": 626.7896,
+    "end": 633.7805,
+    "pause_after": 0.2692,
+    "text": "Nhà vua truy tặng tước Tán Trù bá , tước phong bậc đại công thần để khôi phục danh dự , và cấp một trăm mẫu ruộng tế."
+  },
+  {
+    "beat_idx": 34,
+    "start": 634.0497,
+    "end": 639.4557,
+    "pause_after": 0.3846,
+    "text": "Vua còn sai tìm hậu duệ Nguyễn Anh Vũ về bổ làm quan Tri huyện, tức người đứng đầu một huyện."
+  },
+  {
+    "beat_idx": 35,
+    "start": 639.8403,
+    "end": 644.6072,
+    "pause_after": 0.2692,
+    "text": "Chính Lê Thánh Tông tự tay đề tặng bảy chữ vàng khiến hậu thế đọc mà rưng rưng."
+  },
+  {
+    "beat_idx": 35,
+    "start": 644.8764,
+    "end": 649.4508,
+    "pause_after": 0.2692,
+    "text": "Đó là câu: Ức Trai tâm thượng quang khuê tảo , tấm lòng sáng tựa sao Khuê."
+  },
+  {
+    "beat_idx": 35,
+    "start": 649.72,
+    "end": 655.2774,
+    "pause_after": 0.2692,
+    "text": "Nhà vua còn lệnh sưu tầm di thảo , tức những bản viết tay còn sót lại , làm nên Ức Trai di tập."
+  },
+  {
+    "beat_idx": 35,
+    "start": 655.5466,
+    "end": 659.6323,
+    "pause_after": 0.3846,
+    "text": "Quyền lực giết được một con người, nhưng không bao giờ giết nổi tư tưởng nhân nghĩa."
+  },
+  {
+    "beat_idx": 36,
+    "start": 660.0169,
+    "end": 668.2894,
+    "pause_after": 0.2692,
+    "text": "Nhìn bản đồ đời cụ từ Nhị Khê, Ải Nam Quan, Lam Sơn, Thăng Long đến Côn Sơn và Lệ Chi Viên, thế hệ trẻ tụi mình mới thấm."
+  },
+  {
+    "beat_idx": 36,
+    "start": 668.5587,
+    "end": 672.5738,
+    "pause_after": 0.2692,
+    "text": "Sử không phải con số khô khan, mà là trái tim kiêu hãnh vì dân."
+  },
+  {
+    "beat_idx": 36,
+    "start": 672.843,
+    "end": 679.2743,
+    "pause_after": 0.3846,
+    "text": "Năm một nghìn chín trăm tám mươi, tổ chức văn hóa giáo dục Liên Hợp Quốc tôn vinh cụ là Danh nhân văn hóa thế giới."
+  },
+  {
+    "beat_idx": 37,
+    "start": 679.6589,
+    "end": 682.8615,
+    "pause_after": 0.2692,
+    "text": "Khép lại buổi kể chuyện hôm nay, mình muốn nghe cảm nhận của bạn!"
+  },
+  {
+    "beat_idx": 37,
+    "start": 683.1308,
+    "end": 686.5366,
+    "pause_after": 0.2692,
+    "text": "Khoảnh khắc nào trong đời cụ Nguyễn Trãi khiến bạn day dứt nhất?"
+  },
+  {
+    "beat_idx": 37,
+    "start": 686.8059,
+    "end": 692.0962,
+    "pause_after": 0.2692,
+    "text": "Là lời dặn Ải Nam Quan, ngòi bút Bình Ngô Đại Cáo, hay hai mươi hai năm chờ ánh sao Khuê?"
+  },
+  {
+    "beat_idx": 37,
+    "start": 692.3655,
+    "end": 697.5951,
+    "pause_after": 0.4038,
+    "text": "Hãy thả tim, đăng ký kênh Bò Học Lịch Sử và bình luận góc nhìn của bạn bên dưới nhé!"
+  }
+]

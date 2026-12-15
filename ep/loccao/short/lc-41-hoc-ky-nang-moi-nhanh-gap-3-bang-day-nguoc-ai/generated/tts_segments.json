@@ -1,0 +1,93 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.0545,
+    "end": 3.1335,
+    "pause_after": 0.2727,
+    "text": "Đa số mọi người dùng AI để học bằng cách kêu nó giảng giải cho mình nghe ,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 3.4062,
+    "end": 6.7347,
+    "pause_after": 0.2727,
+    "text": "đọc thấy mượt quá nên gật gù tưởng hiểu rồi, hôm sau gặp việc thật lại quên sạch."
+  },
+  {
+    "beat_idx": 0,
+    "start": 7.0075,
+    "end": 12.1448,
+    "pause_after": 0.3273,
+    "text": "Tôi là Bao , chỉ cần đảo ngược lại, để bạn làm thầy dạy ngược cho AI nghe, tốc độ hiểu sâu sẽ tăng gấp ba lần."
+  },
+  {
+    "beat_idx": 1,
+    "start": 12.4721,
+    "end": 13.6445,
+    "pause_after": 0.2727,
+    "text": "Quy trình gói gọn hai mươi phút:"
+  },
+  {
+    "beat_idx": 1,
+    "start": 13.9173,
+    "end": 16.3995,
+    "pause_after": 0.2727,
+    "text": "bước một, đọc tài liệu gốc mười lăm phút rồi đóng sạch lại."
+  },
+  {
+    "beat_idx": 1,
+    "start": 16.6723,
+    "end": 19.8459,
+    "pause_after": 0.2727,
+    "text": "Bước hai, giải thích lại khái niệm đó cho AI nghe bằng ngôn ngữ đời thường."
+  },
+  {
+    "beat_idx": 1,
+    "start": 20.1186,
+    "end": 25.0554,
+    "pause_after": 0.2727,
+    "text": "Bước ba, bắt AI đóng vai học trò khó tính chỉ ra đúng hai chỗ bạn nói còn mơ hồ hay nhảy cóc logic."
+  },
+  {
+    "beat_idx": 1,
+    "start": 25.3281,
+    "end": 28.3378,
+    "pause_after": 1.4545,
+    "text": "Bước bốn, tự vá lỗ hổng bằng một ví dụ thật trong nghề của bạn."
+  },
+  {
+    "beat_idx": 3,
+    "start": 29.7924,
+    "end": 34.5637,
+    "pause_after": 0.2727,
+    "text": "Cứ dán câu <en>Prompt</en> biến AI thành học trò hay bắt bẻ này vào mỗi khi bạn học một công nghệ hay kỹ năng mới."
+  },
+  {
+    "beat_idx": 3,
+    "start": 34.8365,
+    "end": 39.2861,
+    "pause_after": 0.3273,
+    "text": "Chỗ nào bạn giảng bị ấp úng là lộ ngay lỗ hổng cần vá , học kiểu này một buổi bằng đọc chay cả tuần."
+  },
+  {
+    "beat_idx": 4,
+    "start": 39.6134,
+    "end": 40.1331,
+    "pause_after": 0.2727,
+    "text": "Tôi là Bao."
+  },
+  {
+    "beat_idx": 4,
+    "start": 40.4058,
+    "end": 42.9705,
+    "pause_after": 0.2727,
+    "text": "Lưu tập này lại để áp dụng ngay cho kỹ năng bạn đang học tuần này,"
+  },
+  {
+    "beat_idx": 4,
+    "start": 43.2433,
+    "end": 47.0151,
+    "pause_after": 0.3818,
+    "text": "hoặc bình luận chữ <en>Feynman</en> để mình gửi mẫu <en>Prompt</en> biến AI thành học trò hay bắt bẻ nhé."
+  }
+]

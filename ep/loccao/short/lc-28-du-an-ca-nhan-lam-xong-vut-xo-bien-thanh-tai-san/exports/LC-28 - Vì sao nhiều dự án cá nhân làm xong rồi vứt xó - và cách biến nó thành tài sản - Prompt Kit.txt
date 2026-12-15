@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-28)
+TIÊU ĐỀ: Prompt đóng gói 1 dự án cá nhân thành Bộ Tài Sản 3 Món (Demo + Case Study + Post)
+CÔNG CỤ: ChatGPT / Claude + GitHub / Notion / LinkedIn
+TỪ KHÓA COMMENT: ASSET
+
+=== PROMPT COPY-PASTE ===
+Tôi vừa làm xong dự án cá nhân sau: [Mô tả ngắn dự án, công cụ dùng và kết quả].
+Hãy đóng gói giúp tôi thành trọn bộ 3 tài sản công khai để kéo cơ hội việc làm / khách hàng:
+1. 1 trang README / Notion Case Study gọn gồm: Vấn đề · Kiến trúc · 1 khó khăn lớn nhất & cách giải · Link chạy thử.
+2. Kịch bản quay màn hình 60 giây sắc gọn cho người không rành kỹ thuật vẫn hiểu giá trị.
+3. 1 bài đăng chia sẻ chân thật trên LinkedIn/Facebook (cấm khoe khoang, tập trung vào bài học rút ra).
+
+=== LƯU Ý THỰC CHIẾN ===
+- Dự án nằm im trong ổ cứng có giá trị bằng 0; dự án có Link Live + Video 60s + Bài viết chia sẻ làm việc cho bạn 24/7.
+- Đừng chờ hoàn hảo 100% mới đăng — phiên bản 1.0 chạy được 1 tính năng cốt lõi đã đủ chia sẻ.

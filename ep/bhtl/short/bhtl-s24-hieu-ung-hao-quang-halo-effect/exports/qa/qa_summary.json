@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s24-hieu-ung-hao-quang-halo-effect",
+  "episode_id": "BHTL-S24",
+  "base_name": "BHTL-S24 - Hiệu ứng hào quang (Halo Effect) - Tại sao người có ngoại hình sáng dễ được tin",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\bhtl\\short\\bhtl-s24-hieu-ung-hao-quang-halo-effect\\exports\\BHTL-S24 - Hiệu ứng hào quang (Halo Effect) - Tại sao người có ngoại hình sáng dễ được tin - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\bhtl\\short\\bhtl-s24-hieu-ung-hao-quang-halo-effect\\exports\\BHTL-S24 - Hiệu ứng hào quang (Halo Effect) - Tại sao người có ngoại hình sáng dễ được tin.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -2.8,
+      "duration_sec": 147.69,
+      "size_mb": 70.73,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.0,
+      "max_static_sec": 38.09,
+      "contact_sheet": "E:\\Video\\ep\\bhtl\\short\\bhtl-s24-hieu-ung-hao-quang-halo-effect\\exports\\qa\\BHTL-S24 - Hiệu ứng hào quang (Halo Effect) - Tại sao người có ngoại hình sáng dễ được tin-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 70.73 MB (> 60 MB).",
+        "Beat b01 kéo dài 19.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 38.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 31.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 19.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 24.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 9.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

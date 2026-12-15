@@ -1,0 +1,29 @@
+{
+  "slug": "bhtl-s55-anh-filter-lam-meo-mo-khuon-mat-trong-guong",
+  "episode_id": "BHTL-S55",
+  "base_name": "BHTL-S55 - Ám ảnh cam thường & ảnh Filter - Tại sao càng quen mặt trên app, nhìn gương bạn",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s55-anh-filter-lam-meo-mo-khuon-mat-trong-guong\\exports\\BHTL-S55 - Ám ảnh cam thường & ảnh Filter - Tại sao càng quen mặt trên app, nhìn gương bạn - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s55-anh-filter-lam-meo-mo-khuon-mat-trong-guong\\exports\\BHTL-S55 - Ám ảnh cam thường & ảnh Filter - Tại sao càng quen mặt trên app, nhìn gương bạn.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 115.09,
+      "size_mb": 59.61,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.5,
+      "max_static_sec": 34.78,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s55-anh-filter-lam-meo-mo-khuon-mat-trong-guong\\exports\\qa\\BHTL-S55 - Ám ảnh cam thường & ảnh Filter - Tại sao càng quen mặt trên app, nhìn gương bạn-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 21.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 34.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 17.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 14.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 13.5s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

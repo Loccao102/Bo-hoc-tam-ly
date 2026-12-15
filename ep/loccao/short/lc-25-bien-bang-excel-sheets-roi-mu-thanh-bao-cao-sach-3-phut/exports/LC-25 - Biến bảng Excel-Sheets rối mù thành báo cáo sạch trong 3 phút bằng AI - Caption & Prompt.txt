@@ -1,0 +1,30 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-25) ===
+File Excel 5.000 dòng rối mù sếp đòi báo cáo gấp? Chạy đúng 3 bước 3 phút này ⚡
+
+Tôi là Bao — quy trình 3 bước xử lý bảng số liệu lộn xộn mà không cần thuộc lòng hàm phức tạp.
+
+Bình luận chữ SHEET để Bao gửi trọn bộ 3 câu lệnh làm sạch dữ liệu + viết công thức + tóm tắt insight nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+Biến bảng Excel / Google Sheets rối mù 5.000 dòng thành báo cáo sạch trong 3 phút bằng AI
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Bình luận chữ SHEET để Bao gửi trọn bộ 3 câu lệnh làm sạch dữ liệu + viết công thức + tóm tắt insight nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: Đàm phán lương 2027 — Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này!
+
+=== PROMPT COPY-PASTE ===
+Công cụ: ChatGPT / Claude / Gemini (tải file .xlsx hoặc .csv lên)
+Mẫu: Bộ 3 câu lệnh dọn bảng Excel/Sheets & xuất báo cáo 1 trang trong 3 phút
+
+Hãy đọc file bảng dữ liệu đính kèm (đã ẩn thông tin mật) và chạy đúng 3 bước:
+1. [KIỂM TRA BẨN]: Liệt kê mọi dòng trống, dòng trùng lặp, ô sai định dạng ngày/số và xuất lại file CSV đã làm sạch.
+2. [CÔNG THỨC]: Viết sẵn cho tôi đúng 3 công thức Google Sheets/Excel (XLOOKUP / SUMIFS / QUERY) để tôi tự kéo vào bảng gốc không lo sai số.
+3. [BÁO CÁO 1 TRANG]: Tóm tắt 3 con số tăng giảm bất thường nhất + 2 biểu đồ nên vẽ để trình sếp ngay.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Bắt buộc xóa cột tên khách hàng, số điện thoại, thông tin mật trước khi tải file Excel lên AI.
+- Luôn đối chiếu dòng Tổng cộng (SUM) giữa file gốc và file AI xuất ra trong 15 giây để đảm bảo chính xác 100%.

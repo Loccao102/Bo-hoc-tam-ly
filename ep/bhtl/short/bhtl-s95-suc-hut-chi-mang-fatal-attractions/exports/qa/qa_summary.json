@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s95-suc-hut-chi-mang-fatal-attractions",
+  "episode_id": "BHTL-S95",
+  "base_name": "BHTL-S95 - Hiệu ứng Sức hút chí mạng (Fatal Attractions) - Tại sao nét bạn mê nhất lúc mới",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s95-suc-hut-chi-mang-fatal-attractions\\exports\\BHTL-S95 - Hiệu ứng Sức hút chí mạng (Fatal Attractions) - Tại sao nét bạn mê nhất lúc mới - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s95-suc-hut-chi-mang-fatal-attractions\\exports\\BHTL-S95 - Hiệu ứng Sức hút chí mạng (Fatal Attractions) - Tại sao nét bạn mê nhất lúc mới.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.6,
+      "duration_sec": 126.65,
+      "size_mb": 64.08,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.3,
+      "max_static_sec": 26.67,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s95-suc-hut-chi-mang-fatal-attractions\\exports\\qa\\BHTL-S95 - Hiệu ứng Sức hút chí mạng (Fatal Attractions) - Tại sao nét bạn mê nhất lúc mới-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 64.08 MB (> 60 MB).",
+        "Beat b01 kéo dài 26.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 21.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 20.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 21.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 20.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 10.4s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

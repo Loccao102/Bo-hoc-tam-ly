@@ -1,0 +1,27 @@
+{
+  "slug": "lc-33-sau-tet-nen-nhay-viec-hay-o-lai-ma-tran-3-tieu-chi",
+  "episode_id": "LC-33",
+  "base_name": "LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-33-sau-tet-nen-nhay-viec-hay-o-lai-ma-tran-3-tieu-chi\\exports\\LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-33-sau-tet-nen-nhay-viec-hay-o-lai-ma-tran-3-tieu-chi\\exports\\LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí.mp4",
+      "passed": true,
+      "lufs": -14.1,
+      "true_peak_db": -1.4,
+      "duration_sec": 59.15,
+      "size_mb": 45.74,
+      "resolution": "1080x1920",
+      "asr_match_pct": 96.6,
+      "max_static_sec": 19.74,
+      "contact_sheet": "E:\\Video\\episodes\\lc-33-sau-tet-nen-nhay-viec-hay-o-lai-ma-tran-3-tieu-chi\\exports\\qa\\LC-33 - Sau Tết nên nhảy việc hay ở lại tích lũy hệ thống Ma trận 3 tiêu chí-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 14.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 19.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 12.1s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

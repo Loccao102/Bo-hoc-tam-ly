@@ -1,0 +1,352 @@
+[
+  {
+    "beat_idx": 0,
+    "text": "Have you noticed how easily a quiet morning can change inside five minutes?",
+    "start": 0.1,
+    "end": 5.1844,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 0,
+    "text": "You pick up your phone to check the weather or a message from a friend ,",
+    "start": 5.5044,
+    "end": 9.4996,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 0,
+    "text": "and within ten swipes, your jaw is clenched over a furious argument between total strangers two thousand miles away.",
+    "start": 9.8196,
+    "end": 17.3316,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 0,
+    "text": "That quiet tension is not a flaw in your willpower.",
+    "start": 17.6516,
+    "end": 21.0411,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 0,
+    "text": "Tonight, we will gently unpack the four psychological mechanisms through which modern recommendation algorithms tap directly into your ancient social brain.",
+    "start": 21.3611,
+    "end": 31.4579,
+    "pause_after": 0.42
+  },
+  {
+    "beat_idx": 1,
+    "text": "Across six decades of social psychology and large-scale data science, researchers have mapped a striking mismatch:",
+    "start": 31.8779,
+    "end": 39.4831,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 1,
+    "text": "our nervous system evolved for small villages of roughly a hundred and fifty faces,",
+    "start": 39.8031,
+    "end": 45.236,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 1,
+    "text": "yet our feeds deliver the emotional storms of millions every hour , amplified by four predictable triggers.",
+    "start": 45.556,
+    "end": 52.668,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 2,
+    "text": "Think back to the last time a calm, well-sourced correction went viral on your feed.",
+    "start": 53.148,
+    "end": 58.5636,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 2,
+    "text": "It almost never happens , while a furious two-sentence screenshot can cross the globe before lunch.",
+    "start": 58.8836,
+    "end": 64.6272,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 2,
+    "text": "Researchers at New York University and M I T measured the exact mathematics behind that imbalance.",
+    "start": 64.9472,
+    "end": 72.0495,
+    "pause_after": 0.38
+  },
+  {
+    "beat_idx": 3,
+    "text": "In twenty seventeen, William Brady, Jay Van Bavel, and their colleagues at New York University analyzed five hundred sixty-three thousand three hundred twelve tweets in the Proceedings of the National Academy of Sciences.",
+    "start": 72.4295,
+    "end": 86.8796,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 3,
+    "text": "Their finding was remarkably clean:",
+    "start": 87.1996,
+    "end": 89.832,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 3,
+    "text": "every single moral-emotional word added to a post , words blending moral judgment with anger or disgust , increased its odds of being retweeted by roughly twenty percent.",
+    "start": 90.152,
+    "end": 101.891,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 3,
+    "text": "And crucially, that contagion radiated almost exclusively within existing ideological groups, turning outrage into a badge of tribal loyalty.",
+    "start": 102.211,
+    "end": 111.8001,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 4,
+    "text": "One year later, Soroush Vosoughi, Deb Roy, and Sinan Aral at M I T published an eleven-year study in Science tracking one hundred twenty-six thousand news stories shared by three million people.",
+    "start": 112.2801,
+    "end": 125.8817,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 4,
+    "text": "Falsehoods were seventy percent more likely to be retweeted and reached fifteen hundred people six times faster than the truth ,",
+    "start": 126.2017,
+    "end": 133.8527,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 4,
+    "text": "not mainly because of automated bots, but because shocked and outraged human beings spread novelty faster than quiet facts can catch up.",
+    "start": 134.1727,
+    "end": 143.2689,
+    "pause_after": 0.46
+  },
+  {
+    "beat_idx": 5,
+    "text": "Once outrage grabs your eyes, the second mechanism closes the walls around you.",
+    "start": 143.7289,
+    "end": 149.4104,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 5,
+    "text": "In twenty twenty-one, Matteo Cinelli and colleagues examined more than one hundred million posts across Facebook, Twitter, Reddit, and Gab in P N A S, revealing stark homophilic echo chambers on algorithm-curated feeds.",
+    "start": 149.7304,
+    "end": 165.0992,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 5,
+    "text": "Yet blaming software alone misses half the story.",
+    "start": 165.4192,
+    "end": 168.926,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 5,
+    "text": "Back in nineteen fifty-seven, Leon Festinger showed that encountering beliefs contradicting our own sparks cognitive dissonance , an uneasy inner friction our brain instinctively tries to escape.",
+    "start": 169.246,
+    "end": 182.0442,
+    "pause_after": 0.46
+  },
+  {
+    "beat_idx": 6,
+    "text": "When Eytan Bakshy and colleagues studied ten point one million Facebook users in Science, they uncovered a humbling twist:",
+    "start": 182.5042,
+    "end": 190.4569,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 6,
+    "text": "algorithmic ranking reduced exposure to opposing news by roughly fifteen percent,",
+    "start": 190.7769,
+    "end": 196.2249,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 6,
+    "text": "while our own click choices filtered out around seventy percent!",
+    "start": 196.5449,
+    "end": 200.4705,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 6,
+    "text": "And as Gordon Pennycook and colleagues demonstrated in twenty eighteen, once the same claim repeats inside that cozy bubble, our brain mistakes simple familiarity for verified truth , even when a warning label sits right underneath it.",
+    "start": 200.7905,
+    "end": 216.9583,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 7,
+    "text": "Put simply: the algorithm offers the door,",
+    "start": 217.4383,
+    "end": 220.3706,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 7,
+    "text": "and our preference for emotional comfort gently turns the latch from within.",
+    "start": 220.6906,
+    "end": 225.2515,
+    "pause_after": 0.44
+  },
+  {
+    "beat_idx": 8,
+    "text": "Have you ever felt a sudden pang of loyalty , or even genuine sadness , over a podcaster, streamer, or public figure you have never met in person?",
+    "start": 225.6915,
+    "end": 235.3857,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 8,
+    "text": "You know their laugh, their morning coffee routine, and their private stories,",
+    "start": 235.7057,
+    "end": 240.5097,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 8,
+    "text": "yet they have no idea you exist.",
+    "start": 240.8297,
+    "end": 243.2677,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 8,
+    "text": "That quiet one-way bond is the third lever modern platforms rely on to keep you returning night after night.",
+    "start": 243.5877,
+    "end": 250.9514,
+    "pause_after": 0.38
+  },
+  {
+    "beat_idx": 9,
+    "text": "Back in nineteen fifty-six, Donald Horton and Richard Wohl introduced the term parasocial interaction in the journal Psychiatry to describe how television hosts gazing directly into the lens created an illusion of face-to-face intimacy.",
+    "start": 251.3314,
+    "end": 267.4961,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 9,
+    "text": "Decades later, studies by Jaye Derrick in two thousand nine and Bradley Bond in twenty sixteen on three hundred sixteen adolescents proved that modern social media supercharges that illusion:",
+    "start": 267.8161,
+    "end": 280.3382,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 9,
+    "text": "a single heart reaction, livestream shout-out, or conversational bedroom camera angle convinces our ancient social brain that we are sitting across from a trusted ally.",
+    "start": 280.6582,
+    "end": 291.4038,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 10,
+    "text": "For hundreds of thousands of years, any familiar face looking warmly into your eyes every evening belonged to your actual tribe.",
+    "start": 291.8838,
+    "end": 300.6409,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 10,
+    "text": "Your rational mind knows it is glass and light ,",
+    "start": 300.9609,
+    "end": 304.0371,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 10,
+    "text": "yet your emotional circuitry lowers its guard, making parasocial loyalty one of the strongest amplifiers of digital persuasion and tribal outrage.",
+    "start": 304.3571,
+    "end": 314.1818,
+    "pause_after": 1.85
+  },
+  {
+    "beat_idx": 12,
+    "text": "Bring in the fourth mechanism , low-cost tribal signaling, where reposting condemnation earns quick social approval from your circle ,",
+    "start": 316.0318,
+    "end": 324.4982,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 12,
+    "text": "and the entire machine becomes crystal clear:",
+    "start": 324.8182,
+    "end": 327.8321,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 12,
+    "text": "moral outrage sparks arousal, echo chambers supply certainty, parasocial bonds supply trust, and tribal signaling rewards you for passing the fire along.",
+    "start": 328.1521,
+    "end": 338.535,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 12,
+    "text": "Every time you stay agitated, your social brain pays the tax in sleep, patience, and peace of mind.",
+    "start": 338.855,
+    "end": 346.6977,
+    "pause_after": 0.48
+  },
+  {
+    "beat_idx": 13,
+    "text": "You do not need to abandon technology to protect your peace.",
+    "start": 347.1777,
+    "end": 351.0732,
+    "pause_after": 0.55
+  },
+  {
+    "beat_idx": 13,
+    "text": "Simply reclaim small pockets of friction:",
+    "start": 351.6232,
+    "end": 354.7287,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 13,
+    "text": "pause sixty seconds whenever a headline raises your pulse and ask whether it aims to inform you or simply recruit your anger;",
+    "start": 355.0487,
+    "end": 363.3567,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 13,
+    "text": "keep a few calm, chronological sources outside algorithmic feeds;",
+    "start": 363.6767,
+    "end": 368.4107,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 13,
+    "text": "and pair every evening of screen voices with at least one small, genuine connection in the physical world.",
+    "start": 368.7307,
+    "end": 375.4773,
+    "pause_after": 0.54
+  },
+  {
+    "beat_idx": 14,
+    "text": "Notice tomorrow morning, without any self-judgment, which of these four wires pulls at your sleeve first ,",
+    "start": 376.0173,
+    "end": 382.5041,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 14,
+    "text": "an outrage headline, a reassuring echo chamber, or a comforting parasocial stream.",
+    "start": 382.8241,
+    "end": 388.8634,
+    "pause_after": 0.32
+  },
+  {
+    "beat_idx": 14,
+    "text": "Share your reflections calmly in the comments below, and thank you for spending this quiet evening with MindBull.",
+    "start": 389.1834,
+    "end": 396.1429,
+    "pause_after": 0.5
+  }
+]

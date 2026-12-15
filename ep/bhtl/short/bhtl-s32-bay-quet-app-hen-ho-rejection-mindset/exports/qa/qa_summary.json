@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s32-bay-quet-app-hen-ho-rejection-mindset",
+  "episode_id": "BHTL-S32",
+  "base_name": "BHTL-S32 - Bẫy quẹt app hẹn hò (Rejection Mind-Set) - Tại sao lựa chọn nhiều gấp 100 lần",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s32-bay-quet-app-hen-ho-rejection-mindset\\exports\\BHTL-S32 - Bẫy quẹt app hẹn hò (Rejection Mind-Set) - Tại sao lựa chọn nhiều gấp 100 lần - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s32-bay-quet-app-hen-ho-rejection-mindset\\exports\\BHTL-S32 - Bẫy quẹt app hẹn hò (Rejection Mind-Set) - Tại sao lựa chọn nhiều gấp 100 lần.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.3,
+      "duration_sec": 125.72,
+      "size_mb": 61.05,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.7,
+      "max_static_sec": 27.42,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s32-bay-quet-app-hen-ho-rejection-mindset\\exports\\qa\\BHTL-S32 - Bẫy quẹt app hẹn hò (Rejection Mind-Set) - Tại sao lựa chọn nhiều gấp 100 lần-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 61.05 MB (> 60 MB).",
+        "Beat b01 kéo dài 20.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 27.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 24.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 16.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 20.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 10.3s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

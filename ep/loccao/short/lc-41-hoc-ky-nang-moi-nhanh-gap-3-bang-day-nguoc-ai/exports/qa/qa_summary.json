@@ -1,0 +1,27 @@
+{
+  "slug": "lc-41-hoc-ky-nang-moi-nhanh-gap-3-bang-day-nguoc-ai",
+  "episode_id": "LC-41",
+  "base_name": "LC-41 - Cách học 1 công nghệ hoặc kỹ năng mới nhanh gấp 3 bằng phương pháp dạy ngược AI",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\ep\\loccao\\short\\lc-41-hoc-ky-nang-moi-nhanh-gap-3-bang-day-nguoc-ai\\exports\\LC-41 - Cách học 1 công nghệ hoặc kỹ năng mới nhanh gấp 3 bằng phương pháp dạy ngược AI - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\ep\\loccao\\short\\lc-41-hoc-ky-nang-moi-nhanh-gap-3-bang-day-nguoc-ai\\exports\\LC-41 - Cách học 1 công nghệ hoặc kỹ năng mới nhanh gấp 3 bằng phương pháp dạy ngược AI.mp4",
+      "passed": true,
+      "lufs": -14.0,
+      "true_peak_db": -1.4,
+      "duration_sec": 51.32,
+      "size_mb": 41.2,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.5,
+      "max_static_sec": 16.09,
+      "contact_sheet": "E:\\Video\\ep\\loccao\\short\\lc-41-hoc-ky-nang-moi-nhanh-gap-3-bang-day-nguoc-ai\\exports\\qa\\LC-41 - Cách học 1 công nghệ hoặc kỹ năng mới nhanh gấp 3 bằng phương pháp dạy ngược AI-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 12.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 16.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 9.9s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

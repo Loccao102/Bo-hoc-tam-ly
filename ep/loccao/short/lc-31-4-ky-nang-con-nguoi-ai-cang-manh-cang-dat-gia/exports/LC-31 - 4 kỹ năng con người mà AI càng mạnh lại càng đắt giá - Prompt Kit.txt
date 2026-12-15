@@ -1,0 +1,14 @@
+LOC CAO — PROMPT KIT (LC-31)
+TIÊU ĐỀ: Prompt chấm điểm 4 kỹ năng AI không thay được & bài tập rèn mỗi tuần
+CÔNG CỤ: Bảng tự đánh giá 4 kỹ năng cốt lõi (WEF Future of Jobs 2025)
+TỪ KHÓA COMMENT: CORE
+
+=== PROMPT COPY-PASTE ===
+Tôi đang làm vị trí [Tên vị trí của bạn]. Hãy giúp tôi tự đánh giá 4 kỹ năng con người mà AI không thay thế được (Tư duy phản biện · Thẩm mỹ chọn lọc · Giao tiếp thuyết phục · Trách nhiệm giải trình):
+1. Hỏi tôi 4 câu hỏi tình huống ngắn để chấm điểm từng kỹ năng (thang 1–10).
+2. Chỉ ra 1 kỹ năng yếu nhất đang kìm hãm thu nhập của tôi hiện tại.
+3. Thiết kế 1 thói quen thực hành 15 phút/tuần ngay trong công việc hiện tại để nâng điểm kỹ năng đó trong 60 ngày.
+
+=== LƯU Ý THỰC CHIẾN ===
+- AI có thể viết ra 10 phương án trong 5 giây — nhưng AI KHÔNG thể ký tên chịu trách nhiệm nếu phương án đó làm công ty mất tiền.
+- Càng nhiều nội dung rác do AI tạo ra, gu thẩm mỹ chọn lọc (Taste) của con người càng đắt giá.

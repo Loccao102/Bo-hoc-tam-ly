@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s92-tam-ly-thu-long-secret-tests",
+  "episode_id": "BHTL-S92",
+  "base_name": "BHTL-S92 - Tâm lý Thử lòng người yêu (Secret Tests) - Vì sao càng cố tình giận dỗi, nói",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s92-tam-ly-thu-long-secret-tests\\exports\\BHTL-S92 - Tâm lý Thử lòng người yêu (Secret Tests) - Vì sao càng cố tình giận dỗi, nói - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s92-tam-ly-thu-long-secret-tests\\exports\\BHTL-S92 - Tâm lý Thử lòng người yêu (Secret Tests) - Vì sao càng cố tình giận dỗi, nói.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.9,
+      "duration_sec": 128.39,
+      "size_mb": 61.09,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.0,
+      "max_static_sec": 26.29,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s92-tam-ly-thu-long-secret-tests\\exports\\qa\\BHTL-S92 - Tâm lý Thử lòng người yêu (Secret Tests) - Vì sao càng cố tình giận dỗi, nói-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 61.09 MB (> 60 MB).",
+        "Beat b01 kéo dài 25.6s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 26.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 19.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 20.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 21.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 10.2s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

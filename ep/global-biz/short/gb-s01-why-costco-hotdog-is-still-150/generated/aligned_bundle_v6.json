@@ -1,0 +1,306 @@
+{
+  "channel": "global-biz",
+  "episodeId": "GB-S01",
+  "title": "Why Costco Still Keeps Its $1.50 Hot Dog",
+  "subtitle": "Loss-Leader Economics & The $4.8B Membership Engine",
+  "fps": 30,
+  "totalFrames": 2592,
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 284,
+      "visual_module": "ParallaxArchive25D",
+      "headline": "Forty Years. Zero Price Hikes.",
+      "kicker": "PRICING ANOMALY · 1985–2024",
+      "narration": "How can Costco still sell a quarter-pound beef hot dog and soda for one dollar fifty when inflation says it should cost over four fifty?",
+      "statCallout": "$1.50 IN 1985 → $1.50 TODAY",
+      "asset_path": "art/gb-s01/costco_warehouse_exterior.jpg",
+      "cutout_path": "art/gb-s01/costco_hotdog_combo_cutout.png",
+      "source_credit": "Wikimedia Commons · Costco Wholesale",
+      "highlight_words": [
+        "Costco",
+        "one",
+        "fifty",
+        "inflation"
+      ],
+      "visualProps": {
+        "depthText": "$1.50",
+        "caption": "Same quarter-pound beef hot dog and 20 oz soda combo locked since 1985."
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 284,
+      "durationFrames": 273,
+      "visual_module": "ParallaxArchive25D",
+      "headline": "Inflation Tripled. Costco Froze.",
+      "kicker": "40-YEAR PRICE FREEZE",
+      "narration": "Over forty years, American consumer prices surged over two hundred percent — yet Costco's menu board never moved a single cent.",
+      "statCallout": "+203% CPI VS 0% HIKE",
+      "asset_path": "art/gb-s01/costco_hotdog_combo.jpg",
+      "source_credit": "Wikimedia Commons · Costco Food Court",
+      "highlight_words": [
+        "tripled",
+        "two",
+        "hundred",
+        "percent"
+      ],
+      "visualProps": {
+        "depthText": "$4.55",
+        "caption": "US inflation surged +203% since 1985 — what should cost $4.55 today stays frozen at $1.50."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 557,
+      "durationFrames": 221,
+      "visual_module": "LineChart",
+      "headline": "The $3.05 Gap That Should Break Math",
+      "kicker": "MACRO INFLATION CURVE",
+      "narration": "That flat line created a three-dollar-per-combo inflation gap that would bankrupt an ordinary restaurant chain.",
+      "statCallout": "$1.50 BASE → $4.55 CPI",
+      "highlight_words": [
+        "three-dollar",
+        "gap",
+        "bankrupt"
+      ],
+      "visualProps": {
+        "title": "WHAT $1.50 IN 1985 SHOULD COST TODAY",
+        "subtitle": "US BUREAU OF LABOR STATISTICS CPI",
+        "unit": "",
+        "trendNegative": true,
+        "points": [
+          {
+            "label": "1985",
+            "value": 150,
+            "callout": "$1.50 BASE"
+          },
+          {
+            "label": "1995",
+            "value": 212
+          },
+          {
+            "label": "2005",
+            "value": 272
+          },
+          {
+            "label": "2015",
+            "value": 330
+          },
+          {
+            "label": "2020",
+            "value": 361
+          },
+          {
+            "label": "2024",
+            "value": 455,
+            "callout": "$4.55 CPI",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 778,
+      "durationFrames": 245,
+      "visual_module": "NewspaperZoom",
+      "headline": "The Co-Founder's Famous Ultimatum",
+      "kicker": "EXECUTIVE ARCHIVE · 2018",
+      "narration": "When the incoming CEO warned they were losing money, co-founder Jim Sinegal snapped: raise the hot dog and I will kill you.",
+      "statCallout": "“FIGURE IT OUT.” — JIM SINEGAL",
+      "highlight_words": [
+        "Jim",
+        "Sinegal",
+        "kill",
+        "you"
+      ],
+      "visualProps": {
+        "masthead": "425 BUSINESS · EXECUTIVE RECORD",
+        "date": "SEPTEMBER 2018",
+        "docType": "FOUNDER DIRECTIVE",
+        "headline": "Costco Co-Founder Blocks Price Hike on $1.50 Combo",
+        "excerptBefore": "Recalling his warning that combos were losing money, CEO Craig Jelinek quoted co-founder Jim Sinegal: ",
+        "highlightedText": "“If you raise the effing hot dog, I will kill you. Figure it out.”",
+        "excerptAfter": " Management abandoned any hike and rebuilt the meat supply chain instead."
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 1023,
+      "durationFrames": 270,
+      "visual_module": "BarChart",
+      "headline": "10X Every MLB Ballpark Combined",
+      "kicker": "SCALE OF THE LOSS LEADER",
+      "narration": "So Costco scaled volume past two hundred million combos a year — ten times more than every Major League Baseball stadium combined.",
+      "statCallout": "200M+ COMBOS PER YEAR",
+      "highlight_words": [
+        "two",
+        "hundred",
+        "million",
+        "MLB"
+      ],
+      "visualProps": {
+        "title": "ANNUAL HOT DOGS SOLD (MILLIONS)",
+        "subtitle": "COSTCO EARNINGS VS NHDSC BENCHMARK",
+        "unit": "M",
+        "bars": [
+          {
+            "label": "All 30 MLB",
+            "value": 20,
+            "displayValue": "20M"
+          },
+          {
+            "label": "Costco",
+            "value": 200,
+            "displayValue": "200M+",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1293,
+      "durationFrames": 246,
+      "visual_module": "KenBurnsPhoto",
+      "headline": "Owning the Meat Factories Outright",
+      "kicker": "VERTICAL INTEGRATION",
+      "narration": "And they built their own American meat-processing plants in California and Illinois, erasing third-party supplier markups.",
+      "statCallout": "TRACY, CA · MORRIS, IL",
+      "asset_path": "art/gb-s01/gb_v8_meat_factory.png",
+      "source_credit": "Ledger & Lore Industrial Operations Archive",
+      "highlight_words": [
+        "California",
+        "Illinois",
+        "markups"
+      ],
+      "visualProps": {
+        "caption": "Kirkland Signature in-house plants lowered combo costs without touching the $1.50 price."
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1539,
+      "durationFrames": 260,
+      "visual_module": "CostBreakdown",
+      "headline": "Razor-Thin 4% Cart Profit",
+      "kicker": "WAREHOUSE UNIT ECONOMICS",
+      "narration": "Yet even inside the warehouse, Costco keeps barely four percent operating profit on a typical one-hundred-fifty-six-dollar cart.",
+      "statCallout": "~11% GROSS MARGIN CAP",
+      "highlight_words": [
+        "four",
+        "percent",
+        "cart"
+      ],
+      "visualProps": {
+        "title": "TYPICAL $156 COSTCO CART",
+        "subtitle": "FY2024 UNIT ECONOMICS (USD)",
+        "currency": "USD",
+        "retailPrice": 156,
+        "slices": [
+          {
+            "label": "Merchandise COGS (89%)",
+            "amount": 139,
+            "color": "#F59E0B"
+          },
+          {
+            "label": "Warehouse & Labor Overhead",
+            "amount": 11,
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Net Operating Profit (~4%)",
+            "amount": 6,
+            "color": "#10B981",
+            "isMarkup": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1799,
+      "durationFrames": 277,
+      "visual_module": "BarChart",
+      "headline": "Fees Equal 52% of Operating Profit",
+      "kicker": "SEC FORM 10-K · FY2024",
+      "narration": "Here is the secret in their SEC filing: four point eight billion dollars in membership fees delivers over half of total operating profit.",
+      "statCallout": "$4.83B PURE FEE ENGINE",
+      "highlight_words": [
+        "SEC",
+        "four",
+        "point",
+        "eight",
+        "half"
+      ],
+      "visualProps": {
+        "title": "FY2024 PROFIT ENGINE ($ BILLIONS)",
+        "subtitle": "COSTCO FORM 10-K (FY2024)",
+        "unit": "B",
+        "bars": [
+          {
+            "label": "Member Fees",
+            "value": 4.83,
+            "displayValue": "$4.8B",
+            "highlight": true
+          },
+          {
+            "label": "Net Income",
+            "value": 7.37,
+            "displayValue": "$7.4B"
+          },
+          {
+            "label": "Op. Income",
+            "value": 9.29,
+            "displayValue": "$9.3B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b09",
+      "startFrame": 2076,
+      "durationFrames": 284,
+      "visual_module": "ParallaxArchive25D",
+      "headline": "A Subscription Disguised as a Grocer",
+      "kicker": "THE REAL BUSINESS MODEL",
+      "narration": "One hundred thirty-six million cardholders renew at ninety percent because that hot dog guarantees Costco is always on their side.",
+      "statCallout": "92.9% US/CAN RENEWAL",
+      "asset_path": "art/gb-s01/costco_interior.jpg",
+      "source_credit": "Wikimedia Commons · Costco Wholesale Warehouse",
+      "highlight_words": [
+        "thirty-six",
+        "ninety",
+        "subscription"
+      ],
+      "visualProps": {
+        "depthText": "92.9%",
+        "caption": "136.8M paid cardholders renew at 92.9% — generating $4.8B/yr (52% of Costco's operating profit)."
+      }
+    },
+    {
+      "id": "b10",
+      "startFrame": 2360,
+      "durationFrames": 232,
+      "visual_module": "ParallaxArchive25D",
+      "headline": "The Cheapest Retention Ad on Earth.",
+      "kicker": "LEDGER & LORE · FORENSIC AUDIT",
+      "narration": "Costco never sold cheap hot dogs — it sold trust, then billed the world every year for it. Follow Ledger and Lore.",
+      "statCallout": "NEXT: RAZOR & BLADE TRAP",
+      "asset_path": "art/gb-s01/gb_v8_hotdog_counter.png",
+      "cutout_path": "art/gb-s01/costco_hotdog_combo_cutout.png",
+      "source_credit": "Ledger & Lore Corporate Forensics",
+      "highlight_words": [
+        "trust",
+        "Ledger",
+        "Lore"
+      ],
+      "visualProps": {
+        "depthText": "$4.8B",
+        "caption": "Subscribe to @LedgerAndLore for forensic corporate breakdowns."
+      }
+    }
+  ]
+}

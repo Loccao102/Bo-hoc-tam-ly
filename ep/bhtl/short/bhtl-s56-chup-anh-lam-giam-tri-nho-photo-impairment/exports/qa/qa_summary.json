@@ -1,0 +1,29 @@
+{
+  "slug": "bhtl-s56-chup-anh-lam-giam-tri-nho-photo-impairment",
+  "episode_id": "BHTL-S56",
+  "base_name": "BHTL-S56 - Hiệu ứng chụp ảnh làm giảm trí nhớ - Vì sao đi concert, du lịch chụp 500 tấm mà",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s56-chup-anh-lam-giam-tri-nho-photo-impairment\\exports\\BHTL-S56 - Hiệu ứng chụp ảnh làm giảm trí nhớ - Vì sao đi concert, du lịch chụp 500 tấm mà - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s56-chup-anh-lam-giam-tri-nho-photo-impairment\\exports\\BHTL-S56 - Hiệu ứng chụp ảnh làm giảm trí nhớ - Vì sao đi concert, du lịch chụp 500 tấm mà.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.7,
+      "duration_sec": 96.75,
+      "size_mb": 48.38,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.3,
+      "max_static_sec": 22.82,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s56-chup-anh-lam-giam-tri-nho-photo-impairment\\exports\\qa\\BHTL-S56 - Hiệu ứng chụp ảnh làm giảm trí nhớ - Vì sao đi concert, du lịch chụp 500 tấm mà-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 19.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 17.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 22.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 11.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 11.5s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

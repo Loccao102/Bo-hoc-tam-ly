@@ -1,0 +1,114 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.0545,
+    "end": 2.1475,
+    "pause_after": 0.0727,
+    "text": "Hồi mới bắt đầu nối <en>API</en> AI vào hệ thống tự động,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 2.2203,
+    "end": 7.2571,
+    "pause_after": 0.2727,
+    "text": "lỗi đau ví nhất của nhiều anh em xây thật là để quên một vòng lặp thử lại hoặc lấy model đắt nhất đi làm việc vặt ,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 7.5298,
+    "end": 10.2295,
+    "pause_after": 0.2727,
+    "text": "sáng dậy mở bảng điều khiển thấy bay mất vài chục đô oan uổng."
+  },
+  {
+    "beat_idx": 0,
+    "start": 10.5023,
+    "end": 15.2472,
+    "pause_after": 0.3091,
+    "text": "Tôi là Bao , đây là đúng bốn chốt chặn giúp mình giữ chi phí <en>API</en> chạy thật luôn dưới mười đô mỗi tháng."
+  },
+  {
+    "beat_idx": 1,
+    "start": 15.5563,
+    "end": 20.5365,
+    "pause_after": 0.2727,
+    "text": "Chốt một: ngay lúc tạo khóa <en>API</en>, đặt trần cứng <en>Spend Cap</en> mười đô và tắt sạch tự động nạp tiền."
+  },
+  {
+    "beat_idx": 1,
+    "start": 20.8093,
+    "end": 25.17,
+    "pause_after": 0.0727,
+    "text": "Chốt hai: phân tầng model , tám mươi phần trăm việc lọc và tóm tắt dùng model nhỏ hoặc gói miễn phí,"
+  },
+  {
+    "beat_idx": 1,
+    "start": 25.2427,
+    "end": 26.8405,
+    "pause_after": 0.2727,
+    "text": "việc suy luận khó mới gọi model lớn."
+  },
+  {
+    "beat_idx": 1,
+    "start": 27.1133,
+    "end": 30.9788,
+    "pause_after": 0.2727,
+    "text": "Chốt ba: cắt sạch ngữ cảnh thừa không gửi lại cả lịch sử dài, bật <en>Prompt Caching</en>."
+  },
+  {
+    "beat_idx": 1,
+    "start": 31.2515,
+    "end": 34.1931,
+    "pause_after": 1.4545,
+    "text": "Chốt bốn: luôn khóa giới hạn số lần thử lại và độ dài đầu ra."
+  },
+  {
+    "beat_idx": 3,
+    "start": 35.6476,
+    "end": 37.4413,
+    "pause_after": 0.0727,
+    "text": "Trước khi cắm thẻ chạy bất kỳ tự động hóa nào,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 37.514,
+    "end": 42.7295,
+    "pause_after": 0.0727,
+    "text": "bạn cứ thả thông số số lượt mỗi ngày vào câu <en>Prompt</en> kiểm toán này để tính trước tiền <en>token</en> và chia tầng model rõ"
+  },
+  {
+    "beat_idx": 3,
+    "start": 42.8023,
+    "end": 43.1153,
+    "pause_after": 0.2727,
+    "text": "ràng."
+  },
+  {
+    "beat_idx": 3,
+    "start": 43.388,
+    "end": 45.5892,
+    "pause_after": 0.3273,
+    "text": "Vừa nhẹ ví, vừa ngủ ngon không lo cháy thẻ qua đêm."
+  },
+  {
+    "beat_idx": 4,
+    "start": 45.9165,
+    "end": 46.4837,
+    "pause_after": 0.2727,
+    "text": "Tôi là Bao."
+  },
+  {
+    "beat_idx": 4,
+    "start": 46.7565,
+    "end": 52.2311,
+    "pause_after": 0.0727,
+    "text": "Bình luận chữ <en>API</en> bên dưới để mình gửi trọn bộ bốn chốt chặn cấu hình <en>Spend Cap</en> và mẹo tối ưu chi phí AI dưới mười"
+  },
+  {
+    "beat_idx": 4,
+    "start": 52.3038,
+    "end": 53.0815,
+    "pause_after": 0.3818,
+    "text": "đô mỗi tháng nhé."
+  }
+]

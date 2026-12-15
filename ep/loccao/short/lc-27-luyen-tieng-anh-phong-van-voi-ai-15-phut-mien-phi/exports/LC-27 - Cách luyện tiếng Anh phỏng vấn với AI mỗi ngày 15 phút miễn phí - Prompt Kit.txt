@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-27)
+TIÊU ĐỀ: Prompt luyện phỏng vấn tiếng Anh 15 phút/ngày theo đúng JD & sửa lỗi trực tiếp
+CÔNG CỤ: ChatGPT Voice Mode / Gemini Live (miễn phí trên điện thoại)
+TỪ KHÓA COMMENT: ENG
+
+=== PROMPT COPY-PASTE ===
+Act as a strict Hiring Manager interviewing me in English for this role: [Dán JD vào đây].
+Rules:
+1. Ask me 1 realistic behavioral or technical question at a time and wait for my spoken answer.
+2. After each answer, give me brief feedback in 3 bullets: (a) 1 grammar/vocabulary upgrade to sound natural at work, (b) how to tighten my answer using STAR structure under 60 seconds, (c) 1 sharper native-style rewrite.
+3. Then immediately ask 1 follow-up question digging deeper into my answer. Start now with Question 1.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Bật chế độ Voice (nói chuyện trực tiếp) trên app điện thoại — đừng chỉ gõ chữ vì phỏng vấn thật là phản xạ nói.
+- Dán đúng bản mô tả công việc (JD) bạn sắp ứng tuyển để AI hỏi trúng 80% bộ từ vựng chuyên ngành.

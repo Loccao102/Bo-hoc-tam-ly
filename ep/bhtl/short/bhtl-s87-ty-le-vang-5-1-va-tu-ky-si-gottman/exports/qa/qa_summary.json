@@ -1,0 +1,31 @@
+{
+  "slug": "bhtl-s87-ty-le-vang-5-1-va-tu-ky-si-gottman",
+  "episode_id": "BHTL-S87",
+  "base_name": "BHTL-S87 - Tỷ lệ vàng 5 -1 & Tứ kỵ sĩ của John Gottman - Dấu hiệu khoa học báo trước cặp",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s87-ty-le-vang-5-1-va-tu-ky-si-gottman\\exports\\BHTL-S87 - Tỷ lệ vàng 5 -1 & Tứ kỵ sĩ của John Gottman - Dấu hiệu khoa học báo trước cặp - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s87-ty-le-vang-5-1-va-tu-ky-si-gottman\\exports\\BHTL-S87 - Tỷ lệ vàng 5 -1 & Tứ kỵ sĩ của John Gottman - Dấu hiệu khoa học báo trước cặp.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.5,
+      "duration_sec": 129.05,
+      "size_mb": 68.08,
+      "resolution": "1080x1920",
+      "asr_match_pct": 97.9,
+      "max_static_sec": 26.29,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s87-ty-le-vang-5-1-va-tu-ky-si-gottman\\exports\\qa\\BHTL-S87 - Tỷ lệ vàng 5 -1 & Tứ kỵ sĩ của John Gottman - Dấu hiệu khoa học báo trước cặp-qa-sheet.jpg",
+      "warnings": [
+        "File Short nặng 68.08 MB (> 60 MB).",
+        "Beat b01 kéo dài 23.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 26.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 24.7s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 17.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 18.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 12.5s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

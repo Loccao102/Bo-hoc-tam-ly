@@ -1,0 +1,30 @@
+{
+  "slug": "bhtl-s33-hieu-ung-giai-uc-che-truc-tuyen",
+  "episode_id": "BHTL-S33",
+  "base_name": "BHTL-S33 - Hiệu ứng giải ức chế trực tuyến - Vì sao ngoài đời hiền khô nhưng lên mạng lại",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\bhtl-s33-hieu-ung-giai-uc-che-truc-tuyen\\exports\\BHTL-S33 - Hiệu ứng giải ức chế trực tuyến - Vì sao ngoài đời hiền khô nhưng lên mạng lại - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\bhtl-s33-hieu-ung-giai-uc-che-truc-tuyen\\exports\\BHTL-S33 - Hiệu ứng giải ức chế trực tuyến - Vì sao ngoài đời hiền khô nhưng lên mạng lại.mp4",
+      "passed": true,
+      "lufs": -14.5,
+      "true_peak_db": -1.4,
+      "duration_sec": 110.39,
+      "size_mb": 52.84,
+      "resolution": "1080x1920",
+      "asr_match_pct": 96.9,
+      "max_static_sec": 25.49,
+      "contact_sheet": "E:\\Video\\episodes\\bhtl-s33-hieu-ung-giai-uc-che-truc-tuyen\\exports\\qa\\BHTL-S33 - Hiệu ứng giải ức chế trực tuyến - Vì sao ngoài đời hiền khô nhưng lên mạng lại-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 22.1s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 25.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 17.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 13.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b06 kéo dài 14.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b07 kéo dài 10.5s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

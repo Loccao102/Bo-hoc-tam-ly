@@ -1,0 +1,28 @@
+{
+  "slug": "lc-19-1-loi-chet-nguoi-trong-8-10-ban-cv-sinh-vien-it",
+  "episode_id": "LC-19",
+  "base_name": "LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-19-1-loi-chet-nguoi-trong-8-10-ban-cv-sinh-vien-it\\exports\\LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-19-1-loi-chet-nguoi-trong-8-10-ban-cv-sinh-vien-it\\exports\\LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa.mp4",
+      "passed": true,
+      "lufs": -14.1,
+      "true_peak_db": -1.2,
+      "duration_sec": 71.49,
+      "size_mb": 46.55,
+      "resolution": "1080x1920",
+      "asr_match_pct": 95.3,
+      "max_static_sec": 16.46,
+      "contact_sheet": "E:\\Video\\episodes\\lc-19-1-loi-chet-nguoi-trong-8-10-ban-cv-sinh-vien-it\\exports\\qa\\LC-19 - 1 lỗi chết người trong 8-10 bản CV sinh viên IT mình vừa sửa-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 14.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 16.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 16.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b05 kéo dài 11.0s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

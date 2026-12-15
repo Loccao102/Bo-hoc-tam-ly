@@ -1,0 +1,27 @@
+{
+  "slug": "lc-25-bien-bang-excel-sheets-roi-mu-thanh-bao-cao-sach-3-phut",
+  "episode_id": "LC-25",
+  "base_name": "LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-25-bien-bang-excel-sheets-roi-mu-thanh-bao-cao-sach-3-phut\\exports\\LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-25-bien-bang-excel-sheets-roi-mu-thanh-bao-cao-sach-3-phut\\exports\\LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI.mp4",
+      "passed": true,
+      "lufs": -14.0,
+      "true_peak_db": -1.1,
+      "duration_sec": 54.42,
+      "size_mb": 39.74,
+      "resolution": "1080x1920",
+      "asr_match_pct": 96.3,
+      "max_static_sec": 17.25,
+      "contact_sheet": "E:\\Video\\episodes\\lc-25-bien-bang-excel-sheets-roi-mu-thanh-bao-cao-sach-3-phut\\exports\\qa\\LC-25 - Biến bảng Excel-Sheets rối mù thành báo cáo sạch trong 3 phút bằng AI-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 12.0s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 17.3s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 12.6s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}

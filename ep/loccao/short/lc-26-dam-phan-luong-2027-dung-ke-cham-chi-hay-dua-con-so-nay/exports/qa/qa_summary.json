@@ -1,0 +1,27 @@
+{
+  "slug": "lc-26-dam-phan-luong-2027-dung-ke-cham-chi-hay-dua-con-so-nay",
+  "episode_id": "LC-26",
+  "base_name": "LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này",
+  "passed": true,
+  "cover_16x9": null,
+  "cover_9x16": "E:\\Video\\episodes\\lc-26-dam-phan-luong-2027-dung-ke-cham-chi-hay-dua-con-so-nay\\exports\\LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này - thumb.png",
+  "reports": [
+    {
+      "file": "E:\\Video\\episodes\\lc-26-dam-phan-luong-2027-dung-ke-cham-chi-hay-dua-con-so-nay\\exports\\LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này.mp4",
+      "passed": true,
+      "lufs": -14.1,
+      "true_peak_db": -1.4,
+      "duration_sec": 55.05,
+      "size_mb": 40.38,
+      "resolution": "1080x1920",
+      "asr_match_pct": 98.0,
+      "max_static_sec": 15.15,
+      "contact_sheet": "E:\\Video\\episodes\\lc-26-dam-phan-luong-2027-dung-ke-cham-chi-hay-dua-con-so-nay\\exports\\qa\\LC-26 - Đàm phán lương 2027 - Đừng kể bạn làm chăm thế nào, hãy đưa ra con số này-qa-sheet.jpg",
+      "warnings": [
+        "Beat b01 kéo dài 13.5s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 15.2s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 13.0s (ngưỡng khuyên dùng <= 9s)."
+      ]
+    }
+  ]
+}
