@@ -1,0 +1,212 @@
+{
+  "id": "VT-S12",
+  "episodeId": "VT-S12",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Bình giữ nhiệt 1,1 triệu vs 150K: Cưa đôi lớp chân không — khác thép hay khác phân phối?",
+  "subtitle": "BÒ BÓC GIÁ · EVERYDAY GEAR TEARDOWN",
+  "fps": 30,
+  "totalFrames": 1800,
+  "audioFile": "audio/vt-s12-binh-giu-nhiet-1-trieu-1-vs-150k.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BILL-QUIZ · 3 GIÂY",
+      "headline": "Bình 1,1 Triệu VS 150K — Tiền Thép Chênh Mấy Chục K?",
+      "statCallout": "1.100K VS 150K",
+      "narration": "Cưa đôi bình giữ nhiệt một triệu mốt và một trăm rưỡi, đố bạn ba giây tiền thép tại xưởng chênh bao nhiêu?",
+      "pauseAfter": 0.8,
+      "highlight_words": ["một", "triệu", "mốt", "một", "trăm", "rưỡi"],
+      "cow_mood": "shocked",
+      "sfx_cue": "boom_subtle",
+      "source_credit": "Wikimedia Commons · Bò Bóc Giá Studio",
+      "visualProps": {
+        "sceneType": "price_quiz",
+        "priceTag": "1.100.000Đ",
+        "stampText": "ĐOÁN TRONG 3 GIÂY"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "XƯỞNG GIA CÔNG OEM",
+      "headline": "Bình 150K: Thép Mỏng, Giá Xưởng Tầm 60K",
+      "statCallout": "FOB PHỔ THÔNG: ~60K",
+      "narration": "Cùng tụi mình mở ước tính giá xưởng gia công theo đơn đặt hàng nhé. Bình một trăm rưỡi dùng thép mỏng, khoang chân không đơn giản, giá xưởng tầm sáu mươi nghìn.",
+      "highlight_words": ["xưởng", "thép", "mỏng", "sáu", "mươi", "nghìn"],
+      "cow_mood": "detective",
+      "source_credit": "Ước tính chuỗi cung ứng gia dụng · Bò Bóc Giá",
+      "visualProps": {
+        "caption": "BÌNH PHỔ THÔNG 150K · GIÁ XUẤT XƯỞNG ~60.000Đ"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 435,
+      "durationFrames": 285,
+      "visual_module": "ExplodedLayer",
+      "kicker": "CẮT DỌC 4 LỚP VẬT LIỆU",
+      "headline": "Bình 1,1 Triệu Có Nâng Cấp Thép & Lớp Mạ Đồng Thật",
+      "statCallout": "THÉP 304 + MẠ ĐỒNG: 95K",
+      "narration": "Bình một triệu mốt nâng cấp thật: hai vách thép không gỉ chuẩn thực phẩm dày dặn tốn bảy mươi lăm nghìn. Bên trong tráng thêm lớp mạ đồng phản xạ nhiệt hai mươi nghìn, giữ đá lâu gấp đôi.",
+      "highlight_words": ["thép", "không", "gỉ", "mạ", "đồng", "gấp", "đôi"],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "productName": "BÌNH GIỮ NHIỆT CAO CẤP 1,1 TRIỆU",
+        "productSubtitle": "TÁCH 4 LỚP CẤU TẠO CHÂN KHÔNG (ƯỚC TÍNH)",
+        "layers": [
+          {
+            "name": "Hai vách thép không gỉ 304",
+            "material": "Inox 304 dày 0,6-0,7mm",
+            "spec": "Chuẩn an toàn thực phẩm, hút chân không sâu",
+            "costLabel": "75.000đ",
+            "color": "#06B6D4"
+          },
+          {
+            "name": "Lớp mạ đồng phản xạ nhiệt",
+            "material": "Màng đồng trong khoang chân không",
+            "spec": "Giảm thất thoát bức xạ, giữ đá lâu gấp đôi",
+            "costLabel": "20.000đ",
+            "color": "#F59E0B"
+          },
+          {
+            "name": "Sơn tĩnh điện chống trầy",
+            "material": "Phủ nhám bền màu bám tay",
+            "spec": "Chống bong tróc khi va đập",
+            "costLabel": "25.000đ",
+            "color": "#10B981"
+          },
+          {
+            "name": "Nắp an toàn, gioăng & hộp",
+            "material": "Nhựa không chất độc hại + cao su kín hơi",
+            "spec": "Kèm ống hút & bao bì xuất xưởng",
+            "costLabel": "60.000đ",
+            "color": "#38BDF8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 720,
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "PHỦ SƠN & NẮP KÍN HƠI",
+      "headline": "Sơn Tĩnh Điện 25K · Nắp, Gioăng & Hộp 60K",
+      "statCallout": "+85.000Đ HOÀN THIỆN",
+      "narration": "Sơn tĩnh điện chống trầy hai mươi lăm nghìn, nắp nhựa an toàn, vòng cao su kín hơi và hộp sáu mươi nghìn.",
+      "highlight_words": ["sơn", "tĩnh", "điện", "gioăng", "sáu", "mươi"],
+      "cow_mood": "amazed",
+      "source_credit": "Wikimedia Commons · Bò Bóc Giá Studio",
+      "visualProps": {
+        "caption": "SƠN TĨNH ĐIỆN + NẮP NHỰA AN TOÀN + VÒNG CAO SU KÍN HƠI"
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 930,
+      "durationFrames": 225,
+      "visual_module": "BarChart",
+      "kicker": "SO SÁNH GIÁ XUẤT XƯỞNG",
+      "headline": "Giá Xưởng Chỉ Chênh Đúng 120 Nghìn Đồng",
+      "statCallout": "180K = 16,4% GIÁ BÁN",
+      "narration": "Tổng giá xuất xưởng một trăm tám mươi nghìn, chênh một trăm hai mươi nghìn, bằng mười sáu phần trăm giá bán.",
+      "highlight_words": ["một", "trăm", "tám", "mươi", "mười", "sáu"],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "GIÁ XUẤT XƯỞNG FOB HAI PHÂN KHÚC",
+        "subtitle": "ƯỚC TÍNH XƯỞNG GIA CÔNG (ĐƠN VỊ: NGHÌN ĐỒNG)",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Bình phổ thông (Bán 150K)",
+            "value": 60,
+            "displayValue": "60K FOB",
+            "note": "Thép mỏng, không mạ đồng"
+          },
+          {
+            "label": "Bình cao cấp (Bán 1.100K)",
+            "value": 180,
+            "displayValue": "180K FOB",
+            "highlight": true,
+            "note": "Chênh lệch vật liệu thật: +120K"
+          },
+          {
+            "label": "Giá bán lẻ bình cao cấp",
+            "value": 1100,
+            "displayValue": "1.100K",
+            "isDanger": true,
+            "note": "FOB chỉ chiếm 16,4%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1155,
+      "durationFrames": 210,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHI PHÍ ẨN HÀNG RỖNG",
+      "headline": "Khuôn Đúc, Cước Biển Hàng Cồng Kềnh & Thuế",
+      "statCallout": "920K CÒN LẠI ĐI ĐÂU?",
+      "narration": "Hơn chín trăm nghìn là khấu hao khuôn đúc, vận tải biển và thuế.",
+      "highlight_words": ["khấu", "hao", "vận", "tải", "thuế"],
+      "cow_mood": "skeptical",
+      "visualProps": {
+        "publication": "HỒ SƠ CHUỖI CUNG ỨNG GIA DỤNG · LOGISTICS & BÁN LẺ",
+        "date": "2025–2026",
+        "headline": "Bình Rỗng Thể Tích Lớn Đội Cước Biển & Chiết Khấu Kệ 40%",
+        "excerpt": "Mỗi container chở bình giữ nhiệt 1 lít bị giới hạn theo thể tích rỗng; cộng khấu hao khuôn nắp, kiểm định an toàn tiếp xúc thực phẩm và chiết khấu cửa hàng bán lẻ 40%.",
+        "highlights": ["Chiết khấu đại lý 40%", "Cước biển + Thuế + Kho ~13%"]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1365,
+      "durationFrames": 255,
+      "visual_module": "CostBreakdown",
+      "kicker": "CHIA BÁNH HÓA ĐƠN 1,1 TRIỆU",
+      "headline": "Chiết Khấu Đại Lý 40% & Lãi Hãng",
+      "statCallout": "CHIẾT KHẤU 40% · FOB 16%",
+      "narration": "Cùng chiết khấu đại lý bốn mươi phần trăm và lãi hãng.",
+      "highlight_words": ["chiết", "khấu", "bốn", "mươi", "phân", "phối"],
+      "cow_mood": "explaining",
+      "visualProps": {
+        "title": "CƠ CẤU HÓA ĐƠN 1.100.000Đ",
+        "subtitle": "ƯỚC TÍNH NGÀNH BÌNH GIỮ NHIỆT INOX 304",
+        "currency": "VND",
+        "retailPrice": 1100000,
+        "slices": [
+          { "label": "Giá vốn xưởng FOB (16,4%)", "amount": 180000, "color": "#06B6D4" },
+          { "label": "Chiết khấu đại lý / Sàn (40%)", "amount": 440000, "color": "#F59E0B" },
+          { "label": "Vận tải biển, Thuế & Kho (13,2%)", "amount": 145000, "color": "#64748B" },
+          { "label": "Khấu hao khuôn & Kiểm định (5,9%)", "amount": 65000, "color": "#8B5CF6" },
+          { "label": "Tiếp thị & Lãi hãng (24,5%)", "amount": 270000, "color": "#10B981", "isMarkup": true }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1620,
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ BÓC GIÁ · KẾT LUẬN",
+      "headline": "Bạn Chọn Bình 150K Hay Bình 1,1 Triệu?",
+      "statCallout": "+120K THÉP · +830K HỆ THỐNG",
+      "narration": "Bạn dùng bình tầm giá nào? Thả tim, bình luận và đăng ký Bò Bóc Giá nhé.",
+      "highlight_words": ["bình", "thả", "tim", "bình", "luận", "đăng", "ký"],
+      "cow_mood": "detective",
+      "source_credit": "Bò Bóc Giá · Everyday Gear Series",
+      "visualProps": {
+        "sceneType": "outro_cta",
+        "ctaText": "BÌNH LUẬN CHIẾC BÌNH BẠN ĐANG DÙNG"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "channel": "vn-teardown",
+  "episode_id": "VT-S11",
+  "out_dir": "studio/public/art/vn-teardown/vt-s11",
+  "items": [
+    {
+      "filename": "eyewear_store_display.jpg",
+      "source": "wikimedia",
+      "query": "Eyeglasses display luxury optical store",
+      "remove_bg": false,
+      "max_dim": 1400,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "eyewear_cnc_workshop.jpg",
+      "source": "wikimedia",
+      "query": "Eyeglasses frame manufacturing workshop",
+      "remove_bg": false,
+      "max_dim": 1400,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "eyeglasses_hinge_macro.jpg",
+      "source": "wikimedia",
+      "query": "Eyeglasses acetate frame metal hinge close up",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "eyewear_collection_studio.jpg",
+      "source": "wikimedia",
+      "query": "Modern eyeglasses frames on dark desk",
+      "remove_bg": false,
+      "max_dim": 1400,
+      "attribution": "Wikimedia Commons"
+    }
+  ]
+}

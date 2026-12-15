@@ -5,7 +5,7 @@
 - **Pillar:** **Pillar 2 — Câu chuyện & Pillar 4 — Hào khí Yêu nước** *(Launch Wave — Tuần 1, Tập chốt cuối tuần)*
 - **Engine:** `ENGINE_D_HISTORY_WAR_ROOM` (v6 Mixed-Media + `HistoricalQuoteIntro`)
 - **Format:** `SHORT` (9:16 · ~60s · VieNeu-TTS 1.0x)
-- **Word Count:** 168 từ
+- **Word Count:** 196 từ *(Giọng văn Gen Z Học Sử 70/30 · Quy đổi cổ ngữ hiện đại · CTA chuẩn)*
 - **English Terms:** `[]`
 - **Verified Evidence & Sources (Chính sử vs Bình luận sử học):**
   - **Chính sử — *Đại Việt Sử Ký Toàn Thư*, Bản Kỷ quyển V (Trần Nhân Tông, tháng Chạp năm Giáp Thân — cuối 1284 / đầu 1285 dương lịch):**
@@ -19,7 +19,7 @@
 
 | Variant | Góc tiếp cận | Câu mở đầu (kèm `HistoricalQuoteIntro`) | Điểm |
 |---|---|---|---|
-| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Nên hòa hay nên đánh? Đánh! Muôn người cùng hô một lời, như từ một miệng phát ra. Trong ba giây, bạn có biết tiếng hô chấn động ấy vang lên ở hội nghị nào không? [pause 0.8s]" | **15/15** |
+| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Nên hòa hay nên đánh? Đánh! Muôn người cùng hô một lời, như từ một miệng phát ra. Trong ba giây, đố bạn tiếng hô này ở hội nghị nào? [pause 0.8s]" | **15/15** |
 | **B** | Cú sốc thể chế thời phong kiến | "Giữa thế kỷ mười ba phong kiến, khi năm mươi vạn quân Nguyên Mông sắp tràn sang, vua nhà Trần lại làm một việc cực kỳ táo bạo: mời thẳng đại diện dân thường vào cung hỏi ý kiến." | **14/15** |
 | **C** | Bí mật sức mạnh Đại Việt | "Bí mật giúp Đại Việt ba lần đánh bại đế chế Mông Nguyên không chỉ nằm ở gươm giáo, mà bắt đầu từ một tiếng hô chấn động trong điện Diên Hồng năm một nghìn hai trăm tám mươi tư." | **14/15** |
 
@@ -28,21 +28,21 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 169 từ · Quote-Quiz Opener)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 196 từ · Quote-Quiz Opener · Gen Z Học Sử)
 
-Nên hòa hay nên đánh? Đánh! Muôn người cùng hô một lời, như từ một miệng phát ra. Trong ba giây, bạn có biết tiếng hô ấy vang lên ở hội nghị nào không? [pause 0.8s]
+Nên hòa hay nên đánh? Đánh! Muôn người cùng hô một lời, như từ một miệng phát ra. Trong ba giây, đố bạn tiếng hô này ở hội nghị nào?
 
-Đó chính là Hội nghị Diên Hồng năm một nghìn hai trăm tám mươi tư, ghi nguyên văn trong Đại Việt Sử Ký Toàn Thư!
+Hội nghị Diên Hồng năm một nghìn hai trăm tám mươi tư, ghi nguyên văn trong chính sử Toàn Thư!
 
-Trước sức ép năm mươi vạn quân Nguyên Mông sắp tràn sang, Thượng hoàng Trần Thánh Tông làm một điều hiếm thấy thời phong kiến.
+Thử nghĩ xem các bạn ạ: giữa thế kỷ mười ba phong kiến, năm mươi vạn — tức năm trăm nghìn quân Nguyên — sắp tràn sang. Vậy mà Thượng hoàng Trần Thánh Tông, tức vua cha đồng trị nước, lại chơi nước cờ táo bạo.
 
-Thay vì họp kín trong cung, triều đình mời các bô lão đại diện trăm họ cả nước về điện Diên Hồng, ban yến rồi hỏi thẳng ý dân.
+Thay vì họp kín, triều đình mời các bô lão — những cụ già uy tín đại diện trăm họ — về điện Diên Hồng mở tiệc hỏi thẳng ý dân.
 
-Tiếng hô đồng thanh quyết đánh ấy biến cuộc chiến của triều đình thành cuộc chiến của toàn dân Đại Việt.
+Đọc đoạn này tụi mình nổi da gà thật sự: tiếng hô đồng thanh ấy biến trận chiến của triều đình thành cuộc chiến toàn dân Đại Việt.
 
-Nhiều sử gia gọi đây là cuộc trưng cầu dân ý đầu tiên trong lịch sử Việt Nam, tạo sức mạnh đánh tan quân Nguyên.
+Nhiều sử gia gọi đây là cuộc trưng cầu dân ý đầu tiên ở Việt Nam, giúp đánh tan giặc.
 
-Bạn có đoán đúng Diên Hồng ngay ba giây đầu không? Theo bạn, vì sao nhà Trần dám tin tuyệt đối vào lòng dân? Bình luận nhé.
+Bạn đoán đúng chứ? Vì sao nhà Trần dám đặt trọn niềm tin vào lòng dân? Thả tim, đăng ký kênh và bình luận nhé!
 
 ---
 

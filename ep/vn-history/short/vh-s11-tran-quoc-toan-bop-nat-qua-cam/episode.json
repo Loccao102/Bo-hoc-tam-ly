@@ -19,7 +19,7 @@
       "statCallout": "— ???",
       "sfx_cue": "gong_reveal",
       "pauseAfter": 0.8,
-      "narration": "Phá cường địch, báo hoàng ân! Trong ba giây, bạn có biết sáu chữ trên lá cờ này là của vị thiếu niên nào không?",
+      "narration": "Phá cường địch, báo hoàng ân! Trong ba giây, đố bạn sáu chữ trên cờ này của ai?",
       "highlight_words": [
         "Phá",
         "cường",
@@ -57,7 +57,7 @@
       "statCallout": "HỘI NGHỊ BÌNH THAN",
       "sfx_cue": "boom_subtle",
       "cow_mood": "amazed",
-      "narration": "Đó chính là Hoài Văn hầu Trần Quốc Toản! Tháng mười năm một nghìn hai trăm tám mươi hai, nhà Trần họp hội nghị Bình Than bàn kế chống quân Nguyên Mông.",
+      "narration": "Hoài Văn hầu Trần Quốc Toản — bậc quý tộc hoàng tộc nhà Trần! Năm một nghìn hai trăm tám mươi hai, triều đình họp Bình Than chống giặc Nguyên.",
       "highlight_words": [
         "Trần",
         "Quốc",
@@ -126,7 +126,7 @@
       "kicker": "NỖI UẤT ỨC TUỔI MƯỜI SÁU",
       "headline": "Bị Giữ Ngoài Thuyền Rồng Vì Tuổi Còn Nhỏ",
       "statCallout": "16 TUỔI · CHÍ LỚN",
-      "narration": "Vì tuổi còn nhỏ nên Quốc Toản không được vào dự. Thấy chàng đứng ngoài đầy hổ thẹn, vua Trần Nhân Tông ban cho một quả cam để vỗ về.",
+      "narration": "Mười sáu tuổi tụi mình còn lo kiểm tra, còn chàng đứng ngoài ấm ức vì nhỏ tuổi, được vua ban quả cam.",
       "highlight_words": [
         "tuổi",
         "nhỏ",
@@ -154,7 +154,7 @@
       "kicker": "CHÍNH SỬ XÁC NHẬN · 1282",
       "headline": "Tay Bóp Nát Quả Cam Lúc Nào Không Biết",
       "statCallout": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ",
-      "narration": "Đại Việt Sử Ký Toàn Thư chép rõ: Quốc Toản quá uất ức trước giặc dữ ngang ngược, tay bóp nát quả cam lúc nào không hay.",
+      "narration": "Đọc chính sử Toàn Thư nổi da gà: quá giận giặc dữ, chàng bóp nát quả cam lúc nào chẳng hay.",
       "highlight_words": [
         "Toàn",
         "Thư",
@@ -183,7 +183,7 @@
       "kicker": "LỰC LƯỢNG TỰ DỰNG · 1285",
       "headline": "Một Thiếu Niên Dựng Đội Quân Hơn 1.000 Người",
       "statCallout": "1.000+ GIA NÔ",
-      "narration": "Chàng lập tức về chiêu mộ hơn nghìn gia nô thân thuộc, tự sắm vũ khí. Rồi chàng thêu cờ sáu chữ vàng, dẫn thẳng ra mặt trận chống năm mươi vạn quân Nguyên.",
+      "narration": "Chàng gom hơn nghìn gia nô — tức người hầu trong phủ — thêu cờ sáu chữ vàng đánh năm mươi vạn, tức năm trăm nghìn quân Nguyên.",
       "highlight_words": [
         "hơn",
         "nghìn",
@@ -229,7 +229,7 @@
       "headline": "Xông Pha Hàm Tử, Chương Dương, Tây Kết",
       "statCallout": "LÁ CỜ 6 CHỮ VÀNG",
       "cow_mood": "strategist",
-      "narration": "Năm một nghìn hai trăm tám mươi lăm, lá cờ sáu chữ vàng tung bay qua Hàm Tử, Chương Dương, Tây Kết. Góp công lớn quét sạch giặc rồi chàng anh dũng hy sinh.",
+      "narration": "Ba năm sau, lá cờ ấy rực sáng qua Hàm Tử, Chương Dương, Tây Kết.",
       "highlight_words": [
         "Hàm",
         "Tử",
@@ -324,7 +324,7 @@
       "kicker": "VINH DANH BẤT TỬ · 1285",
       "headline": "Vua Tự Làm Văn Tế, Truy Tặng Hoài Văn Vương",
       "statCallout": "HOÀI VĂN VƯƠNG",
-      "narration": "Khi Quốc Toản mất, vua Trần Nhân Tông vô cùng thương tiếc, đích thân làm văn tế và truy tặng tước Hoài Văn vương.",
+      "narration": "Khi chàng hy sinh, vua tự viết văn tế, truy tặng tước Hoài Văn vương — bậc cao nhất hoàng tộc.",
       "highlight_words": [
         "Trần",
         "Nhân",
@@ -354,17 +354,17 @@
       "headline": "Bạn Đoán Ra Ở Giây Thứ Mấy?",
       "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
       "cow_mood": "explaining",
-      "narration": "Bạn có đoán đúng Trần Quốc Toản ngay ba giây đầu không? Hãy thả tim, bấm đăng ký kênh và bình luận cảm nghĩ của bạn về khí phách tuổi mười sáu nhé.",
+      "narration": "Bạn đoán đúng trong ba giây chứ? Bản lĩnh tuổi mười sáu ấy làm bạn nể nhất điều gì? Hãy thả tim, đăng ký kênh và bình luận nhé!",
       "highlight_words": [
         "Trần",
         "Quốc",
         "Toản",
-        "thả",
-        "tim",
-        "đăng",
-        "ký",
-        "bình",
-        "luận"
+        "ba",
+        "giây",
+        "bản",
+        "lĩnh",
+        "mười",
+        "sáu"
       ],
       "asset_path": "art/vh-s11/tran_temple_nam_dinh.jpg",
       "source_credit": "Đền Trần Nam Định · Bò Học Lịch Sử",

@@ -1,0 +1,82 @@
+{
+  "b05": {
+    "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b05_relief.jpg",
+    "bounds": [
+      78.75,
+      0.0,
+      123.75,
+      40.9799
+    ],
+    "zoom": 5
+  },
+  "b08": {
+    "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b08_relief.jpg",
+    "bounds": [
+      90.0,
+      5.61599,
+      123.75,
+      36.59789
+    ],
+    "zoom": 6
+  },
+  "b10": {
+    "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b10_relief.jpg",
+    "bounds": [
+      78.75,
+      0.0,
+      123.75,
+      40.9799
+    ],
+    "zoom": 5
+  },
+  "b12": {
+    "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b12_relief.jpg",
+    "bounds": [
+      90.0,
+      11.1784,
+      118.125,
+      31.95216
+    ],
+    "zoom": 6
+  },
+  "b20": {
+    "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b20_relief.jpg",
+    "bounds": [
+      95.625,
+      11.1784,
+      118.125,
+      31.95216
+    ],
+    "zoom": 6
+  },
+  "b22": {
+    "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b22_relief.jpg",
+    "bounds": [
+      95.625,
+      11.1784,
+      118.125,
+      31.95216
+    ],
+    "zoom": 6
+  },
+  "b25": {
+    "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b25_relief.jpg",
+    "bounds": [
+      98.4375,
+      13.9234,
+      115.3125,
+      29.53523
+    ],
+    "zoom": 7
+  },
+  "b37": {
+    "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b37_relief.jpg",
+    "bounds": [
+      90.0,
+      5.61599,
+      123.75,
+      36.59789
+    ],
+    "zoom": 6
+  }
+}

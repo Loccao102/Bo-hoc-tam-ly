@@ -1,0 +1,206 @@
+{
+  "id": "VT-S11",
+  "episodeId": "VT-S11",
+  "channel": "vn-teardown",
+  "format": "short",
+  "title": "Gọng kính thời trang 5 triệu trong TTTM: Giá xuất xưởng thật sự chỉ bằng 3 ly trà sữa?",
+  "subtitle": "BÒ BÓC GIÁ · EYEWEAR TEARDOWN",
+  "fps": 30,
+  "totalFrames": 1800,
+  "audioFile": "audio/vt-s11-gong-kinh-5-trieu-gia-xuong-bao-nhieu.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 225,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BILL-QUIZ · 3 GIÂY",
+      "headline": "Gọng Kính 5 Triệu — Giá Xưởng Mấy Ly Trà Sữa?",
+      "statCallout": "5.000.000Đ VS ???",
+      "narration": "Quẹt thẻ năm triệu mua gọng kính trung tâm thương mại, đố bạn trong ba giây tiền nhựa và bản lề bằng mấy ly trà sữa?",
+      "pauseAfter": 0.8,
+      "highlight_words": ["năm", "triệu", "ba", "giây", "trà", "sữa"],
+      "cow_mood": "shocked",
+      "sfx_cue": "boom_subtle",
+      "source_credit": "Wikimedia Commons · Bò Bóc Giá Studio",
+      "visualProps": {
+        "sceneType": "price_quiz",
+        "priceTag": "5.000.000Đ",
+        "stampText": "ĐOÁN TRONG 3 GIÂY"
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 225,
+      "durationFrames": 210,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "XƯỞNG GIA CÔNG OEM",
+      "headline": "Cầm Thước Kẹp Soi Bảng Chi Phí Xưởng",
+      "statCallout": "ƯỚC TÍNH NGÀNH",
+      "narration": "Cùng tụi mình soi ước tính giá xưởng gia công theo đơn đặt hàng nhé.",
+      "highlight_words": ["ước", "tính", "xưởng", "gia", "công"],
+      "cow_mood": "detective",
+      "source_credit": "Ước tính chuỗi cung ứng mắt kính · Bò Bóc Giá",
+      "visualProps": {
+        "caption": "BÁO GIÁ XƯỞNG GIA CÔNG THEO ĐƠN ĐẶT HÀNG"
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 435,
+      "durationFrames": 270,
+      "visual_module": "ExplodedLayer",
+      "kicker": "TÁCH 4 LỚP VẬT LIỆU",
+      "headline": "Nhựa Thực Vật Ép Nén Chỉ 70 Nghìn",
+      "statCallout": "PHÔI NHỰA: 70K",
+      "narration": "Gọng xịn cắt từ nhựa thực vật ép nén từ sợi bông nên đầm tay, nhưng phôi nhựa chỉ bảy mươi nghìn.",
+      "highlight_words": ["nhựa", "thực", "vật", "bảy", "mươi", "nghìn"],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "productName": "GỌNG KÍNH THỜI TRANG 5 TRIỆU",
+        "productSubtitle": "TÁCH 4 LỚP CHI PHÍ XƯỞNG (ƯỚC TÍNH)",
+        "layers": [
+          {
+            "name": "Phôi nhựa thực vật",
+            "material": "Cellulose Acetate 6-8mm",
+            "spec": "Ép nén từ sợi bông, cắt CNC",
+            "costLabel": "70.000đ",
+            "color": "#06B6D4"
+          },
+          {
+            "name": "Bản lề & lõi thép",
+            "material": "Hợp kim chống gỉ 5 khớp",
+            "spec": "Lõi thép luồn càng kính",
+            "costLabel": "50.000đ",
+            "color": "#38BDF8"
+          },
+          {
+            "name": "Đánh bóng & tròng UV",
+            "material": "Tròng mẫu lọc tia cực tím",
+            "spec": "Đánh bóng trống quay thủ công",
+            "costLabel": "65.000đ",
+            "color": "#10B981"
+          },
+          {
+            "name": "Hộp cứng & khăn lau",
+            "material": "Vỏ hộp da PU ép nổi",
+            "spec": "Đóng gói xuất xưởng",
+            "costLabel": "35.000đ",
+            "color": "#F59E0B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 705,
+      "durationFrames": 225,
+      "visual_module": "KenBurnsPhoto",
+      "kicker": "BẢN LỀ & HOÀN THIỆN",
+      "headline": "Bản Lề 50K · Đánh Bóng, Tròng & Hộp 100K",
+      "statCallout": "+150.000Đ HOÀN THIỆN",
+      "narration": "Bản lề kim loại chống gỉ và lõi thép năm mươi nghìn. Đánh bóng, tròng lọc tia cực tím và hộp một trăm nghìn.",
+      "highlight_words": ["bản", "lề", "năm", "mươi", "một", "trăm"],
+      "cow_mood": "explaining",
+      "source_credit": "Wikimedia Commons · Bò Bóc Giá Studio",
+      "visualProps": {
+        "caption": "BẢN LỀ 5 KHỚP + LÕI THÉP + TRÒNG LỌC UV + HỘP"
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 930,
+      "durationFrames": 225,
+      "visual_module": "BarChart",
+      "kicker": "ĐỐI CHIẾU GIÁ XUẤT XƯỞNG",
+      "headline": "Tổng Giá Xưởng 220K — Chưa Tới 5% Giá Bán",
+      "statCallout": "220K = 4,4% GIÁ BÁN",
+      "narration": "Tổng giá xuất xưởng hai trăm hai mươi nghìn, bằng ba ly trà sữa, chưa tới năm phần trăm giá bán.",
+      "highlight_words": ["hai", "trăm", "hai", "mươi", "năm", "phần", "trăm"],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "title": "GIÁ XUẤT XƯỞNG VS GIÁ KỆ TTTM",
+        "subtitle": "ƯỚC TÍNH NGÀNH MẮT KÍNH (ĐƠN VỊ: NGHÌN ĐỒNG)",
+        "unit": "K",
+        "bars": [
+          {
+            "label": "Giá xuất xưởng FOB",
+            "value": 220,
+            "displayValue": "220K (4,4%)",
+            "highlight": true,
+            "note": "Bằng ~3 ly trà sữa"
+          },
+          {
+            "label": "Giá bán lẻ tại TTTM",
+            "value": 5000,
+            "displayValue": "5.000K (100%)",
+            "isDanger": true,
+            "note": "Gấp 22,7 lần giá xưởng"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1155,
+      "durationFrames": 225,
+      "visual_module": "NewspaperZoom",
+      "kicker": "BÁO CÁO TÀI CHÍNH CÔNG KHAI",
+      "headline": "Biên Lợi Nhuận Gộp Ngành Mắt Kính Vượt 60%",
+      "statCallout": "GROSS MARGIN ~63,5%",
+      "narration": "Theo báo cáo tài chính công khai tập đoàn mắt kính lớn nhất thế giới, biên lợi nhuận gộp vượt sáu mươi phần trăm. Đó là phần chênh trước khi trừ mặt bằng và quảng cáo.",
+      "highlight_words": ["biên", "lợi", "nhuận", "gộp", "sáu", "mươi"],
+      "cow_mood": "skeptical",
+      "visualProps": {
+        "publication": "BÁO CÁO TÀI CHÍNH THƯỜNG NIÊN · ESSILORLUXOTTICA",
+        "date": "2024–2025",
+        "headline": "Biên Lợi Nhuận Gộp Toàn Tập Đoàn Đạt ~63,5%",
+        "excerpt": "Phần chênh lệch giữa doanh thu và giá vốn sản xuất trước khi trừ chi phí mặt bằng trung tâm thương mại, nhân sự, bản quyền thương hiệu (10–15%) và quảng cáo.",
+        "highlights": ["Gross Margin ~63,5%", "Phí bản quyền 10–15%"]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1380,
+      "durationFrames": 240,
+      "visual_module": "CostBreakdown",
+      "kicker": "CHIA BÁNH HÓA ĐƠN 5 TRIỆU",
+      "headline": "Gần Nửa Hóa Đơn Là Mặt Bằng & Chiết Khấu",
+      "statCallout": "4,78 TRIỆU ĐI ĐÂU?",
+      "narration": "Gần nửa hóa đơn trả cho mặt bằng, chiết khấu đại lý, còn lại là bản quyền, thuế và lãi hãng.",
+      "highlight_words": ["mặt", "bằng", "chiết", "khấu", "bản", "quyền"],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "CƠ CẤU HÓA ĐƠN 5.000.000Đ",
+        "subtitle": "ƯỚC TÍNH CHUỖI CUNG ỨNG NGÀNH MẮT KÍNH",
+        "currency": "VND",
+        "retailPrice": 5000000,
+        "slices": [
+          { "label": "Giá vốn xưởng FOB (4,4%)", "amount": 220000, "color": "#06B6D4" },
+          { "label": "Mặt bằng & Chiết khấu TTTM (47%)", "amount": 2350000, "color": "#F59E0B" },
+          { "label": "Bản quyền & Khuôn mẫu (14%)", "amount": 700000, "color": "#8B5CF6" },
+          { "label": "Thuế nhập khẩu & Vận chuyển (11%)", "amount": 550000, "color": "#64748B" },
+          { "label": "Tiếp thị & Lãi ròng hãng (23,6%)", "amount": 1180000, "color": "#10B981", "isMarkup": true }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1620,
+      "durationFrames": 180,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ BÓC GIÁ · THẢO LUẬN",
+      "headline": "Bạn Chi Bao Nhiêu Cho Một Chiếc Gọng Kính?",
+      "statCallout": "4,4% XƯỞNG · 95,6% HỆ THỐNG",
+      "narration": "Bạn chi bao nhiêu cho gọng kính? Thả tim, bình luận và đăng ký Bò Bóc Giá nhé.",
+      "highlight_words": ["gọng", "kính", "thả", "tim", "bình", "luận", "đăng", "ký"],
+      "cow_mood": "explaining",
+      "source_credit": "Bò Bóc Giá · Eyewear Teardown",
+      "visualProps": {
+        "sceneType": "outro_cta",
+        "ctaText": "BÌNH LUẬN MỨC GIÁ BẠN CHỌN"
+      }
+    }
+  ]
+}

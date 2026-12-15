@@ -57,6 +57,114 @@
           "uploaded_at": "2026-12-10T08:50:32.042964+00:00"
         }
       }
+    },
+    {
+      "slot": "2026-12-19T21:00:00+07:00",
+      "episode": "MB-L03",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "How Algorithms Hijack Your Social Brain: 4 Mechanisms Behind Digital Outrage",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/X6oq4M8Q85k",
+          "video_id": "X6oq4M8Q85k",
+          "scheduled_at": "2026-12-19T21:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:06:34.070464+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-20T21:00:00+07:00",
+      "episode": "MB-L03-S01",
+      "format": "short",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Why Outrage Spreads Faster Than Truth Online",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/TPwhVBbcLqw",
+          "video_id": "TPwhVBbcLqw",
+          "scheduled_at": "2026-12-20T21:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:07:08.278051+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-21T21:00:00+07:00",
+      "episode": "MB-L03-S02",
+      "format": "short",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Parasocial Illusion - Why Your Brain Thinks Creators Are Your Real Friends",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/roxoef41qUc",
+          "video_id": "roxoef41qUc",
+          "scheduled_at": "2026-12-21T21:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:07:41.503201+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-22T21:00:00+07:00",
+      "episode": "MB-L04",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Why You Overthink at 2 AM: The Neuroscience of Nighttime Anxiety",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/JG_uXRydqK4",
+          "video_id": "JG_uXRydqK4",
+          "scheduled_at": "2026-12-22T21:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:09:21.057200+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-23T21:00:00+07:00",
+      "episode": "MB-L04-S01",
+      "format": "short",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "The White Bear Trap - Why Trying to Stop Overthinking Makes It Louder",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/SMRhH671tds",
+          "video_id": "SMRhH671tds",
+          "scheduled_at": "2026-12-23T21:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:09:50.087971+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-24T21:00:00+07:00",
+      "episode": "MB-L04-S02",
+      "format": "short",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Why Your Brain Replays Embarrassing Memories at 2 AM",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/BKkBsGIaEdU",
+          "video_id": "BKkBsGIaEdU",
+          "scheduled_at": "2026-12-24T21:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:10:22.223325+00:00"
+        }
+      }
     }
   ]
 }

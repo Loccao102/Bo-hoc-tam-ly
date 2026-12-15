@@ -1,0 +1,101 @@
+{
+  "episodeId": "VL-L01",
+  "slug": "vl-l01-chi-pheo-lang-vu-dai",
+  "channel": "vn-lit",
+  "assets": [
+    {
+      "filename": "tonkin_road_archival.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/tonkin_road_archival.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b01",
+        "b17",
+        "b30"
+      ]
+    },
+    {
+      "filename": "village_gate_archival.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/village_gate_archival.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b03",
+        "b08",
+        "b18",
+        "b31"
+      ]
+    },
+    {
+      "filename": "northern_village_dawn.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/northern_village_dawn.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b04",
+        "b20",
+        "b22",
+        "b23"
+      ]
+    },
+    {
+      "filename": "farmers_vietnam.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/farmers_vietnam.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b06",
+        "b11"
+      ]
+    },
+    {
+      "filename": "brick_kiln_twilight.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/brick_kiln_twilight.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b09",
+        "b33"
+      ]
+    },
+    {
+      "filename": "chi_pheo_1957_cover.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/chi_pheo_1957_cover.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b13",
+        "b35"
+      ]
+    },
+    {
+      "filename": "hoa_lo_prison.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/hoa_lo_prison.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b15"
+      ]
+    },
+    {
+      "filename": "rice_congee.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/rice_congee.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b25",
+        "b27",
+        "b38"
+      ]
+    },
+    {
+      "filename": "nam_cao_portrait.jpg",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/nam_cao_portrait.jpg",
+      "status": "on_disk",
+      "beats": [
+        "b34",
+        "b37"
+      ]
+    },
+    {
+      "filename": "nam_cao_portrait_cutout.png",
+      "path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/nam_cao_portrait_cutout.png",
+      "status": "on_disk",
+      "beats": [
+        "b34"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
 - **Pillar:** **Pillar 1 — Nhân vật (Characters)** *(Launch Wave — Tuần 1)*
 - **Engine:** `ENGINE_D_HISTORY_WAR_ROOM` (v6 Mixed-Media + `HistoricalQuoteIntro`)
 - **Format:** `SHORT` (9:16 · ~60s · VieNeu-TTS 1.0x)
-- **Word Count:** 169 từ
+- **Word Count:** 186 từ *(Giọng văn Gen Z Học Sử 70/30 · Quy đổi cổ ngữ hiện đại · CTA chuẩn)*
 - **English Terms:** `[]`
 - **Verified Evidence & Sources (Chính sử vs Bình luận sử gia):**
   - **Chính sử — *Đại Việt Sử Ký Toàn Thư*, Bản Kỷ quyển V (Trần Thái Tông):**
@@ -19,7 +19,7 @@
 
 | Variant | Góc tiếp cận | Câu mở đầu (kèm `HistoricalQuoteIntro`) | Điểm |
 |---|---|---|---|
-| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo! Trong ba giây, bạn có biết chủ nhân thật sự của câu nói này là ai không? [pause 0.8s]" | **15/15** |
+| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo! Trong ba giây, đố bạn câu này của ai? [pause 0.8s]" | **15/15** |
 | **B** | Phá hiểu lầm phổ biến | "Rất nhiều người tưởng câu nói Đầu thần chưa rơi xuống đất là của Trần Hưng Đạo, nhưng sự thật chủ nhân câu nói đó là một nhân vật còn gây tranh cãi gấp bội." | **14/15** |
 | **C** | Xung đột thiện – ác | "Sử cũ vừa chê trách ông tàn nhẫn nhất triều Trần, nhưng cũng thừa nhận nếu không có ông thì Đại Việt khó đứng vững trước vó ngựa Mông Cổ năm một nghìn hai trăm năm mươi tám." | **14/15** |
 
@@ -28,21 +28,23 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 169 từ · Quote-Quiz Opener)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 186 từ · Quote-Quiz Opener · Gen Z Học Sử)
 
-Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo! Trong ba giây, bạn có biết chủ nhân thật sự của câu nói này là ai không? [pause 0.8s]
+Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo! Trong ba giây, đố bạn câu này của ai?
 
-Không phải Trần Hưng Đạo đâu, mà chính là Thái sư Trần Thủ Độ! Nhiều người chỉ nhớ ông qua những nước cờ cứng rắn khi chuyển giao ngôi báu Lý sang Trần.
+Đừng đoán nhầm Trần Hưng Đạo nhé! Đó là Thái sư Trần Thủ Độ — đại thần đứng đầu triều, ngang Thủ tướng quyền lực nhất.
 
-Nhưng nhìn công bằng, chính ông là kiến trúc sư đặt nền móng kỷ cương cho một trăm bảy mươi lăm năm triều Trần rực rỡ.
+Sử cũ chê ông cứng rắn khi chuyển ngôi Lý sang Trần, nhưng ông dựng móng cho một trăm bảy mươi lăm năm triều Trần.
 
-Ông giữ phép nước cực kỳ nghiêm minh, ngay cả vợ mình xin chức quan nhỏ cho họ hàng cũng bị ông thẳng thừng từ chối.
+Ông chống cửa sau cực gắt luôn! Vợ là Linh Từ Quốc mẫu — phu nhân danh giá nhất triều — xin chức câu đương nhỏ cấp xã cho họ hàng cũng bị gạt phăng.
 
-Tháng giêng năm một nghìn hai trăm năm mươi tám, khi quân Mông Cổ đánh chiếm Thăng Long, vua Trần Thái Tông lo âu hỏi kế.
+Tháng giêng năm một nghìn hai trăm năm mươi tám, giặc Mông Cổ tràn vào Thăng Long, vua lo lắng hỏi kế.
 
-Câu tâu thép của ông đã xốc lại cả triều đình, mở màn trận Đông Bộ Đầu quét sạch giặc dữ.
+Câu tâu thép ấy xốc dậy cả triều đình, mở màn trận Đông Bộ Đầu quét sạch giặc.
 
-Bạn có đoán đúng Trần Thủ Độ ngay ba giây đầu không? Với bạn, ông là quyền thần cứng rắn hay đại công thần? Bình luận nhé.
+Có sáng có tối, nhưng bản lĩnh ấy cứu vận nước ngay thử thách đầu tiên.
+
+Bạn đoán đúng chứ? Ông là quyền thần cứng rắn hay đại công thần? Hãy thả tim, đăng ký Bò Học Lịch Sử và bình luận nhé!
 
 ---
 

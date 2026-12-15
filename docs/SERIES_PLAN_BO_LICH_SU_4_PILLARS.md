@@ -3,7 +3,7 @@
 > **Phiên bản:** Media Factory v6.0 Launch Edition (`ENGINE_D_HISTORY_WAR_ROOM`)  
 > **Kênh:** **Bò Học Lịch Sử** (`@BoHocLichSu`) — *Lịch sử sống động qua câu nói bất hủ, thân phận con người và sa bàn chiến lược*  
 > **Đối tượng mục tiêu:** Khán giả Việt Nam 16–32 tuổi (Gen Z, sinh viên, người đi làm trẻ yêu lịch sử, tự hào dân tộc, thích kể chuyện điện ảnh thay vì học thuộc sách giáo khoa)  
-> **Định dạng trọng tâm:** `SHORT` 9:16 (`55–65 giây` · `150–175 từ` VieNeu-TTS 1.0x) + `LONG` 16:9 (từ tuần 4 trở đi cho các chuyên đề lớn)
+> **Định dạng trọng tâm (Dual-Format Hub-and-Spoke):** `SHORT` 9:16 (`55–65 giây` · `150–175 từ` VieNeu-TTS 1.0x) + `LONG` 16:9 (**`10–20 phút` · `1.500–2.800 từ`** VieNeu-TTS 1.0x, triển khai từ tuần 4 trở đi)
 
 ---
 
@@ -138,9 +138,32 @@ Khi khai trương một kênh lịch sử hoàn toàn mới, **sai lầm phổ b
 
 ---
 
-## 5. Cổng Kiểm Duyệt Bắt Buộc Trước Khi Render (`qa_gate_v5.py`)
+## 5. Lộ Trình Long-Form 10–20 Phút & Bản Đồ Liên Kết Short Vệ Tinh (Hub-and-Spoke)
+
+Từ **Tuần 4 trở đi**, kênh chuyển sang vận hành song song **Dual-Format Hub-and-Spoke**: mỗi **1 tập Long-Form (`1920x1080` · `10–20 phút` · `1.500–2.800 từ` · `36–60 beats` · 6–7 YouTube Chapters)** đóng vai trò trục nội dung trung tâm (*Hub*), kết nối hai chiều với **2–4 tập Short 9:16 vệ tinh (*Spokes*)** dùng công thức Quote-Quiz 3–5 giây.
+
+- **2 chế độ kể chuyện dài:** **Mode A — Toàn cảnh (*Grand Chronicle*, `14–20 phút`)** kể trọn tiến trình sự kiện/cuộc đời; **Mode B — Góc nhìn chuyên sâu (*POV / Deep-Dive Case Study*, `10–15 phút`)** mổ xẻ câu chuyện quen thuộc qua lăng kính pháp lý, thể chế, hậu cần hoặc hồ sơ điều tra.
+- **Chuẩn xuất bản kỹ thuật:** Đường dẫn `ep/vn-history/long/<slug>/`, composition `ShowrunnerLong16x9` + `GeoHistoryCover-16x9`, mỗi beat khai báo trường `"chapter"` để `pipeline/render_v5.py` tự động xuất `outputs/chapters.txt` sạch 6–7 chương chuẩn YouTube.
+
+### Bảng 6 Tập Long-Form Mũi Nhọn (`VH-L01`..`VH-L06`) & Bản Đồ Ghép Nối Short Vệ Tinh
+
+| Mã tập | Tiêu đề Long-Form (`1920x1080`) | Trụ cột chính | Chế độ & Thời lượng | Short vệ tinh liên kết (*Hub ↔ Spokes*) | Đường dẫn bundle (`ep/vn-history/long/...`) | Trạng thái |
+|---|---|---|---|---|---|---|
+| **`VH-L01`** | **Nguyễn Trãi & Án oan Lệ Chi Viên (1442):** Từ đỉnh cao *Bình Ngô Đại Cáo* đến 22 năm chờ công lý | 1. Nhân vật + 2. Câu chuyện | Mode A + B (`13–15 phút` · `1.800–2.150 từ`) | `VH-S16` (Lệ Chi Viên), `VH-S05` (Chi Lăng), `VH-S21` (Bình Ngô Đại Cáo) + vệ tinh mở rộng `VH-S16B` (Ải Nam Quan 1407), `VH-S16C` (Chiếu minh oan 1464) | `vh-l01-nguyen-trai-va-an-oan-le-chi-vien` | **Flagship #1 · Script & Bundle QA PASS** |
+| **`VH-L02`** | **Thái sư Trần Thủ Độ (1225–1264):** Kiến trúc quyền lực đặt nền móng 175 năm triều Trần | 1. Nhân vật | Mode B — POV Thể chế (`12–15 phút` · `1.700–2.100 từ`) | `VH-S12` (Trần Thủ Độ 1258), `VH-S15` (Diên Hồng), `VH-S11` (Trần Quốc Toản) | `vh-l02-tran-thu-do-va-kien-truc-quyen-luc-trieu-tran` | `planned` |
+| **`VH-L03`** | **Ba Lần Chống Quân Nguyên Mông (1258–1288):** Cách Đại Việt đánh bại đế chế mạnh nhất thế giới | 3. Trận chiến + 4. Hào khí | Mode A — Grand Chronicle (`16–20 phút` · `2.300–2.800 từ`) | `VH-S11` (Trần Quốc Toản), `VH-S15` (Diên Hồng 1284), `VH-S10` (Vườn không nhà trống 1285), `VH-S04` (Vân Đồn – Bạch Đằng 1288), `VH-S01` (Di sản Bạch Đằng 938) | `vh-l03-ba-lan-chong-nguyen-mong-1258-1288` | `planned` |
+| **`VH-L04`** | **Quang Trung & Tết Kỷ Dậu (1789):** Giải mã cuộc hành quân thần tốc và cỗ máy tượng binh Tây Sơn | 3. Trận chiến + 1. Nhân vật | Mode B — POV Hậu cần & Địa lý (`12–15 phút` · `1.700–2.100 từ`) | `VH-S07` (Quang Trung 5 ngày 1789), `VH-S14` (Nữ tướng Bùi Thị Xuân) | `vh-l04-quang-trung-tet-ky-dau-1789-hanh-quan-than-toc` | `planned` |
+| **`VH-L05`** | **Bến Nhà Rồng (5/6/1911) Đến Hành Trình 30 Năm Tìm Đường Cứu Nước:** Góc nhìn từ hồ sơ lưu trữ gốc | 2. Câu chuyện + 4. Hào khí | Mode A — Grand Chronicle (`14–18 phút` · `2.000–2.500 từ`) | `VH-S13` (Bến Nhà Rồng 5/6/1911) + vệ tinh dự kiến `VH-S13B` (Sổ lương tàu *Amiral Latouche-Tréville*), `VH-S13C` (Bản Yêu sách 1919) | `vh-l05-ben-nha-rong-1911-hanh-trinh-tim-duong-cuu-nuoc` | `planned` |
+| **`VH-L06`** | **Đại Việt Dưới Lăng Kính Luật Pháp & Kinh Tế:** Từ Bộ luật Hồng Đức (1483) đến thương cảng Hội An | 2. Câu chuyện | Mode B — POV Pháp lý & Kinh tế (`11–14 phút` · `1.600–2.000 từ`) | `VH-S03` (Bộ luật Hồng Đức 1483), `VH-S09` (Hội An thế kỷ 17), `VH-S08` (Lương quan triều Nguyễn) | `vh-l06-dai-viet-luat-hong-duc-va-thuong-cang-hoi-an` | `planned` |
+
+> Quy chuẩn khung 6 chương giữ chân YouTube, nhịp Pattern Interrupt mỗi 90–120 giây và lệnh CLI render Long-Form xem chi tiết tại Mục 6 & Mục 7 trong [BO_HOC_LICH_SU_README.md](BO_HOC_LICH_SU_README.md).
+
+---
+
+## 6. Cổng Kiểm Duyệt Bắt Buộc Trước Khi Render (`qa_gate_v5.py`)
 
 1. **Beat 1 bắt buộc là `HistoricalQuoteIntro`:** Dùng `"visual_module": "ParallaxArchive25D"` kèm đầy đủ `visualProps.quote`, `quoteLines`, `quoteAuthor`, `sealText`, `eraTag`, và `center: [lon, lat]` (đảm bảo vượt qua `qa_gate_v5.py` đồng thời tự động kích hoạt `HistoricalQuoteIntro` trong `BoHocLichSuV5.tsx`).
 2. **Bản đồ chuẩn chủ quyền & v6:** Mọi beat `GeoMapV5` / `TacticalBattleV5` có tọa độ `[lon, lat]` giãn cách rõ ràng, luôn bật `"showVietnamIslands": true` khi hiển thị Việt Nam.
 3. **Mascot chuẩn 8 trạng thái:** Chỉ dùng 8 `cow_mood` hợp lệ (`strategist`, `amazed`, `explaining`, `solemn`, `shocked`, `detective`, `calculating`, `skeptical`); bỏ trống `cow_mood` ở Beat 1 để màn hình câu nói bất hủ trang trọng tối đa.
-4. **Cấm tuyệt đối:** Không dùng `SplitCompare`, không dùng `annotations` kiểu `circle`, không để ký tự góc nhọn trong caption đăng tải đa nền tảng.
+4. **Chuẩn Long-Form 16:9:** Khai báo `"format": "long"`, `36–60 beats`, mỗi beat gắn trường `"chapter"` thống nhất theo 6–7 chương để `render_v5.py` xuất `outputs/chapters.txt` sạch cho YouTube.
+5. **Cấm tuyệt đối:** Không dùng `SplitCompare`, không dùng `annotations` kiểu `circle`, không để ký tự góc nhọn trong caption đăng tải đa nền tảng.

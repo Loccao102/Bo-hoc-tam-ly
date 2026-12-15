@@ -19,7 +19,7 @@
       "statCallout": "— ???",
       "sfx_cue": "gong_reveal",
       "pauseAfter": 0.8,
-      "narration": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo! Trong ba giây, bạn có biết chủ nhân thật sự của câu nói này là ai không?",
+      "narration": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo! Trong ba giây, đố bạn câu này của ai?",
       "highlight_words": [
         "Đầu",
         "thần",
@@ -57,7 +57,7 @@
       "statCallout": "THÁI SƯ TRẦN THỦ ĐỘ",
       "sfx_cue": "boom_subtle",
       "cow_mood": "skeptical",
-      "narration": "Không phải Trần Hưng Đạo đâu, mà chính là Thái sư Trần Thủ Độ! Nhiều người chỉ nhớ ông qua những nước cờ cứng rắn khi chuyển giao ngôi báu Lý sang Trần.",
+      "narration": "Đừng đoán nhầm Trần Hưng Đạo nhé! Đó là Thái sư Trần Thủ Độ — đại thần đứng đầu triều, ngang Thủ tướng quyền lực nhất.",
       "highlight_words": [
         "Trần",
         "Thủ",
@@ -85,7 +85,7 @@
       "kicker": "NỀN MÓNG 175 NĂM · 1225–1400",
       "headline": "Kiến Trúc Sư Dựng Nền Hưng Thịnh Triều Trần",
       "statCallout": "175 NĂM TRIỀU TRẦN",
-      "narration": "Nhưng nhìn công bằng, chính Trần Thủ Độ là kiến trúc sư đặt nền móng kỷ cương cho một trăm bảy mươi lăm năm triều Trần rực rỡ.",
+      "narration": "Sử cũ chê ông cứng rắn khi chuyển ngôi Lý sang Trần, nhưng ông dựng móng cho một trăm bảy mươi lăm năm triều Trần.",
       "highlight_words": [
         "kiến",
         "trúc",
@@ -128,7 +128,7 @@
       "kicker": "KỶ CƯƠNG THÉP · KHÔNG NGOẠI LỆ",
       "headline": "Vợ Xin Chức Nhỏ Cho Người Thân Cũng Bị Gạt Bỏ",
       "statCallout": "PHÉP NƯỚC NGHIÊM MINH",
-      "narration": "Ông giữ phép nước cực kỳ nghiêm minh: ngay cả vợ mình là Linh Từ Quốc mẫu xin chức quan nhỏ cho họ hàng, ông cũng thẳng thừng từ chối.",
+      "narration": "Ông chống cửa sau cực gắt luôn! Vợ là Linh Từ Quốc mẫu — phu nhân danh giá nhất triều — xin chức câu đương nhỏ cấp xã cho họ hàng cũng bị gạt phăng.",
       "highlight_words": [
         "phép",
         "nước",
@@ -158,7 +158,7 @@
       "kicker": "THÁNG GIÊNG 1258 · KHÁNG CHIẾN LẦN I",
       "headline": "Quân Mông Cổ Tràn Vào Thăng Long",
       "statCallout": "NGUY BIẾN CẬN KỀ",
-      "narration": "Đỉnh cao nhất là tháng giêng năm một nghìn hai trăm năm mươi tám. Khi quân Mông Cổ đánh chiếm Thăng Long, vua Trần Thái Tông lo âu hỏi kế.",
+      "narration": "Tháng giêng năm một nghìn hai trăm năm mươi tám, giặc Mông Cổ tràn vào Thăng Long, vua lo lắng hỏi kế.",
       "highlight_words": [
         "một",
         "nghìn",
@@ -239,7 +239,7 @@
       "headline": "Câu Tâu Thép Mở Màn Trận Phản Công Thần Tốc",
       "statCallout": "ĐẠI THẮNG ĐÔNG BỘ ĐẦU",
       "cow_mood": "strategist",
-      "narration": "Chính câu tâu thép của Trần Thủ Độ đã xốc lại tinh thần cả triều đình, mở màn trận Đông Bộ Đầu phản công quét sạch giặc khỏi kinh thành.",
+      "narration": "Câu tâu thép ấy xốc dậy cả triều đình, mở màn trận Đông Bộ Đầu quét sạch giặc.",
       "highlight_words": [
         "câu",
         "tâu",
@@ -334,7 +334,7 @@
       "kicker": "DI SẢN ĐA CHIỀU · SỬ VIỆT",
       "headline": "Lịch Sử Cần Cái Nhìn Công Bằng & Tỉnh Táo",
       "statCallout": "175 NĂM HÀO KHÍ ĐÔNG A",
-      "narration": "Một con người có cả ánh sáng lẫn bóng tối, nhưng không thể phủ nhận bản lĩnh thép của ông đã cứu vận nước ngay trong thử thách đầu tiên.",
+      "narration": "Có sáng có tối, nhưng bản lĩnh ấy cứu vận nước ngay thử thách đầu tiên.",
       "highlight_words": [
         "ánh",
         "sáng",
@@ -366,17 +366,17 @@
       "headline": "Quyền Thần Cứng Rắn Hay Đại Công Thần?",
       "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
       "cow_mood": "explaining",
-      "narration": "Bạn có đoán đúng Trần Thủ Độ ở ba giây đầu không? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn về nhân vật đặc biệt này nhé.",
+      "narration": "Bạn đoán đúng chứ? Ông là quyền thần cứng rắn hay đại công thần? Hãy thả tim, đăng ký Bò Học Lịch Sử và bình luận nhé!",
       "highlight_words": [
         "Trần",
         "Thủ",
         "Độ",
-        "thả",
-        "tim",
-        "đăng",
-        "ký",
-        "bình",
-        "luận"
+        "ba",
+        "giây",
+        "quyền",
+        "thần",
+        "công",
+        "thần"
       ],
       "asset_path": "art/vh-s12/den_tran_thai_binh.jpg",
       "source_credit": "Bò Học Lịch Sử · @BoHocLichSu",

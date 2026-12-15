@@ -5,7 +5,7 @@
 - **Pillar:** **Pillar 1 — Nhân vật (Characters)** *(Launch Wave — Tuần 1, Tập mở màn khai kênh)*
 - **Engine:** `ENGINE_D_HISTORY_WAR_ROOM` (v6 Mixed-Media + `HistoricalQuoteIntro`)
 - **Format:** `SHORT` (9:16 · ~60s · VieNeu-TTS 1.0x)
-- **Word Count:** 168 từ
+- **Word Count:** 181 từ *(Giọng văn Gen Z Học Sử 70/30 · Quy đổi cổ ngữ hiện đại · CTA chuẩn)*
 - **English Terms:** `[]`
 - **Verified Evidence & Sources (Chính sử vs Dã sử):**
   - **Chính sử — *Đại Việt Sử Ký Toàn Thư*, Bản Kỷ quyển V (Trần Nhân Tông, năm Nhâm Ngọ 1282 & Ất Dậu 1285):**
@@ -21,7 +21,7 @@
 
 | Variant | Góc tiếp cận | Câu mở đầu (kèm `HistoricalQuoteIntro`) | Điểm |
 |---|---|---|---|
-| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Phá cường địch, báo hoàng ân! Trong ba giây, bạn có biết sáu chữ trên lá cờ này là của vị thiếu niên nào không? [pause 0.8s]" | **15/15** |
+| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Phá cường địch, báo hoàng ân! Trong ba giây, đố bạn sáu chữ trên cờ này của ai? [pause 0.8s]" | **15/15** |
 | **B** | Góc khuất cảm xúc | "Bị gạt ra ngoài cuộc họp sống còn của triều đình vì quá nhỏ tuổi, một thiếu niên nhà Trần đã lặng lẽ bóp nát quả cam vua ban trong lòng bàn tay." | **14/15** |
 | **C** | Đối chiếu hiện đại | "Ở tuổi mười sáu, nhiều người còn đang lo bài kiểm tra trên lớp, còn Hoài Văn hầu Trần Quốc Toản đã tự dựng đội quân hơn nghìn người đi đánh quân Nguyên Mông." | **14/15** |
 
@@ -30,21 +30,23 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 168 từ · Quote-Quiz Opener)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 181 từ · Quote-Quiz Opener · Gen Z Học Sử)
 
-Phá cường địch, báo hoàng ân! Trong ba giây, bạn có biết sáu chữ trên lá cờ này là của vị thiếu niên nào không? [pause 0.8s]
+Phá cường địch, báo hoàng ân! Trong ba giây, đố bạn sáu chữ trên cờ này của ai?
 
-Đó chính là Hoài Văn hầu Trần Quốc Toản! Tháng mười năm một nghìn hai trăm tám mươi hai, nhà Trần họp hội nghị Bình Than bàn kế chống quân Nguyên Mông.
+Hoài Văn hầu Trần Quốc Toản — bậc quý tộc hoàng tộc nhà Trần! Năm một nghìn hai trăm tám mươi hai, triều đình họp Bình Than chống giặc Nguyên.
 
-Vì tuổi còn nhỏ nên Quốc Toản không được vào dự. Thấy chàng đứng ngoài đầy hổ thẹn, vua Trần Nhân Tông ban cho một quả cam để vỗ về.
+Mười sáu tuổi tụi mình còn lo kiểm tra, còn chàng đứng ngoài ấm ức vì nhỏ tuổi, được vua ban quả cam.
 
-Đại Việt Sử Ký Toàn Thư chép rõ: Quốc Toản quá uất ức trước giặc dữ ngang ngược, tay bóp nát quả cam lúc nào không hay.
+Đọc chính sử Toàn Thư nổi da gà: quá giận giặc dữ, chàng bóp nát quả cam lúc nào chẳng hay.
 
-Chàng lập tức về chiêu mộ hơn nghìn gia nô thân thuộc, tự sắm vũ khí, thêu cờ sáu chữ vàng dẫn thẳng ra mặt trận chống năm mươi vạn quân Nguyên.
+Chàng gom hơn nghìn gia nô — tức người hầu trong phủ — thêu cờ sáu chữ vàng đánh năm mươi vạn, tức năm trăm nghìn quân Nguyên.
 
-Năm một nghìn hai trăm tám mươi lăm, lá cờ sáu chữ vàng tung bay qua Hàm Tử, Chương Dương, Tây Kết rồi chàng anh dũng hy sinh.
+Ba năm sau, lá cờ ấy rực sáng qua Hàm Tử, Chương Dương, Tây Kết.
 
-Bạn có đoán đúng Trần Quốc Toản ngay ba giây đầu không? Theo bạn, điều gì hun đúc nên bản lĩnh tuổi mười sáu ấy? Bình luận nhé.
+Khi chàng hy sinh, vua tự viết văn tế, truy tặng tước Hoài Văn vương — bậc cao nhất hoàng tộc.
+
+Bạn đoán đúng trong ba giây chứ? Bản lĩnh tuổi mười sáu ấy làm bạn nể nhất điều gì? Hãy thả tim, đăng ký kênh và bình luận nhé!
 
 ---
 

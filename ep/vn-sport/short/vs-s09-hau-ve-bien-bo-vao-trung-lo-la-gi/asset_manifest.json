@@ -1,0 +1,14 @@
+{
+  "episodeId": "VS-S09",
+  "channel": "vn-sport",
+  "copyrightPolicy": "0% match highlight video — 100% 2D/2.5D TacticalPitch + Opta-style charts + open-license static stadium photography",
+  "assets": [
+    {
+      "id": "football_pitch_aerial_view",
+      "type": "static_photo",
+      "query": "Football pitch green grass stadium aerial",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA / Public Domain"
+    }
+  ]
+}

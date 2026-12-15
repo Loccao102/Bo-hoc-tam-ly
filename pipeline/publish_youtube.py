@@ -176,7 +176,11 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
     """Locate episode directory, MP4 (falling back to Google Drive if missing locally), thumbnail, and metadata."""
     ep_dir = None
     target = episode_id_or_slug.strip()
-    direct = resolve_episode_dir(target)
+    sat_match = re.match(r"^([A-Za-z]+-L\d+)-(S\d+)$", target, re.I)
+    sat_code = target.upper() if sat_match else None
+    lookup_target = sat_match.group(1) if sat_match else target
+
+    direct = resolve_episode_dir(lookup_target)
     if direct.is_dir():
         ep_dir = direct
     else:
@@ -189,7 +193,7 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
             if ej.is_file():
                 try:
                     data = json.loads(ej.read_text(encoding="utf-8"))
-                    if str(data.get("id", "")).upper() == target.upper() or str(data.get("slug", "")).lower() == target.lower():
+                    if str(data.get("id", "")).upper() == lookup_target.upper() or str(data.get("slug", "")).lower() == lookup_target.lower():
                         ep_dir = d
                         break
                 except Exception:
@@ -199,15 +203,22 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
 
     ep_json_path = ep_dir / "episode.json"
     ep_data = json.loads(ep_json_path.read_text(encoding="utf-8")) if ep_json_path.is_file() else {}
-    ep_id_str = str(ep_data.get("id") or ep_dir.name)
-    exports = ep_dir / "exports"
+    ep_id_str = sat_code or str(ep_data.get("id") or ep_dir.name)
+    exports = (ep_dir / "exports" / "shorts") if sat_code else (ep_dir / "exports")
     outputs = ep_dir / "outputs"
     media_dir = exports
-    mp4s = (
-        sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
-        if exports.is_dir()
-        else []
-    )
+    if sat_code:
+        mp4s = (
+            sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and p.name.upper().startswith(sat_code)])
+            if exports.is_dir()
+            else []
+        )
+    else:
+        mp4s = (
+            sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
+            if exports.is_dir()
+            else []
+        )
     if not mp4s and outputs.is_dir():
         out_mp4s = sorted([p for p in outputs.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
         if out_mp4s:
@@ -238,9 +249,14 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
     pkg = ep_data.get("packaging") or {}
     meta = ep_data.get("meta") or {}
     channel = str(ep_data.get("channel") or "bhtl").strip().lower()
-    fmt = str(ep_data.get("format") or "short").strip().lower()
+    fmt = "short" if sat_code else str(ep_data.get("format") or "short").strip().lower()
 
-    yt_title = (pkg.get("titleYt") or meta.get("title") or mp4.stem).strip()
+    if sat_code:
+        # Derive clean title from satellite short filename ("CODE - Title.mp4")
+        raw_stem = mp4.stem
+        yt_title = raw_stem.split(" - ", 1)[1].strip() if " - " in raw_stem else raw_stem
+    else:
+        yt_title = (pkg.get("titleYt") or meta.get("title") or mp4.stem).strip()
     if fmt == "short" and "#shorts" not in yt_title.lower() and len(yt_title) <= 92:
         yt_title = f"{yt_title} #Shorts"
     yt_title = yt_title[:100].strip()

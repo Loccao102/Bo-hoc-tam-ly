@@ -64,6 +64,7 @@ def normalize_bundle_v6(raw: dict[str, Any], slug: str) -> dict[str, Any]:
             "headline": str(b.get("headline") or title),
         }
         for opt_key in (
+            "chapter",
             "kicker",
             "narration",
             "keypoints",
@@ -325,11 +326,24 @@ def align_and_mix_sfx(ep_dir: Path, bundle: dict[str, Any], voice_wav: Path, no_
 
 def export_chapters(bundle: dict[str, Any], out_txt: Path) -> None:
     fps = int(bundle.get("fps") or 30)
-    lines = []
-    for b in bundle["beats"]:
-        sec = int(b["startFrame"] / fps)
-        mm, ss = divmod(sec, 60)
-        lines.append(f"{mm:02d}:{ss:02d} {b.get('headline', '')}")
+    beats = bundle.get("beats") or []
+    has_chapters = any(str(b.get("chapter") or "").strip() for b in beats)
+    lines: list[str] = []
+    if has_chapters:
+        last_ch: str | None = None
+        for idx, b in enumerate(beats):
+            ch = str(b.get("chapter") or b.get("headline") or "").strip()
+            if not ch or ch == last_ch:
+                continue
+            sec = 0 if idx == 0 else int(b["startFrame"] / fps)
+            mm, ss = divmod(sec, 60)
+            lines.append(f"{mm:02d}:{ss:02d} {ch}")
+            last_ch = ch
+    else:
+        for b in beats:
+            sec = int(b["startFrame"] / fps)
+            mm, ss = divmod(sec, 60)
+            lines.append(f"{mm:02d}:{ss:02d} {b.get('headline', '')}")
     out_txt.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

@@ -1,0 +1,2094 @@
+{
+  "id": "VH-L01",
+  "episodeId": "VH-L01",
+  "channel": "vn-history",
+  "format": "long",
+  "title": "Nguyễn Trãi & Án Oan Lệ Chi Viên (1442): Sự Thật Chính Sử Sau Truyền Thuyết Rắn Báo Oán",
+  "subtitle": "HỒ SƠ SỬ VIỆT · ĐẠI VIỆT SỬ KÝ TOÀN THƯ (1407–1464)",
+  "fps": 30,
+  "totalFrames": 28590,
+  "audioFile": "audio/vh-l01-nguyen-trai-va-an-oan-le-chi-vien.wav",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "chapter": "Mở màn — Quote-Quiz 3 Giây & Hồ Sơ Lệ Chi Viên",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · HỒ SƠ SỬ VIỆT",
+      "headline": "Đem đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo.",
+      "statCallout": "— ???",
+      "sfx_cue": "gong_reveal",
+      "narration": "Đem đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo. Trong ba giây, đố bạn biết tác giả hai câu bất hủ này lại chịu án oan nào không?",
+      "highlight_words": [
+        "đại",
+        "nghĩa",
+        "hung",
+        "tàn",
+        "chí",
+        "nhân",
+        "cường",
+        "bạo",
+        "án",
+        "oan"
+      ],
+      "source_credit": "Bình Ngô Đại Cáo (1428) · Đại Việt Sử Ký Toàn Thư",
+      "visualProps": {
+        "quote": "Đem đại nghĩa để thắng hung tàn / Lấy chí nhân để thay cường bạo.",
+        "quoteLines": [
+          "Đem đại nghĩa để thắng hung tàn,",
+          "Lấy chí nhân để thay cường bạo."
+        ],
+        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
+        "sealText": "SỬ VIỆT",
+        "eraTag": "HỒ SƠ SỬ VIỆT · TẬP DÀI",
+        "center": [
+          106.38,
+          21.15
+        ]
+      },
+      "pauseAfter": 0.8
+    },
+    {
+      "id": "b02",
+      "chapter": "Mở màn — Quote-Quiz 3 Giây & Hồ Sơ Lệ Chi Viên",
+      "startFrame": 240,
+      "durationFrames": 855,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "HỒ SƠ ĐẶC BIỆT · NGUYỄN TRÃI (1380–1442)",
+      "headline": "Từ Đỉnh Cao Bình Ngô Đại Cáo Đến Pháp Trường Lệ Chi Viên",
+      "statCallout": "1428 → 1442 → 1464",
+      "sfx_cue": "boom_subtle",
+      "narration": "Đó là cụ Nguyễn Trãi, hiệu Ức Trai — bậc khai quốc công thần, tức người góp công mở đầu triều Lê sơ. Lúc lật lại hồ sơ này, mình thật sự lặng người. Người giúp quét sạch hai mươi năm đô hộ nhà Minh, chỉ mười bốn năm sau đã lên pháp trường. Cụ phải chịu án tru di tam tộc — án xử tử cả ba dòng họ bên cha, bên mẹ và bên vợ.",
+      "highlight_words": [
+        "Nguyễn",
+        "Trãi",
+        "Ức",
+        "Trai",
+        "lặng",
+        "người",
+        "pháp",
+        "trường",
+        "tru",
+        "di",
+        "tam",
+        "tộc"
+      ],
+      "cow_mood": "solemn",
+      "source_credit": "Đền thờ Nguyễn Trãi · Di tích Côn Sơn (Chí Linh, Hải Dương)",
+      "visualProps": {
+        "center": [
+          106.38,
+          21.15
+        ],
+        "depthText": "ỨC TRAI",
+        "storyTakeaway": "Khai quốc công thần viết Bình Ngô Đại Cáo → 14 năm sau chịu án tru di tam tộc"
+      }
+    },
+    {
+      "id": "b03",
+      "chapter": "Mở màn — Quote-Quiz 3 Giây & Hồ Sơ Lệ Chi Viên",
+      "startFrame": 1095,
+      "durationFrames": 600,
+      "visual_module": "NewspaperZoom",
+      "kicker": "HỒ SƠ ĐIỀU TRA LỊCH SỬ · CHÍNH SỬ VS DÃ SỬ",
+      "headline": "Sự Thật Chính Sử Khác Truyền Thuyết Rắn Báo Oán Ở Đâu?",
+      "statCallout": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ",
+      "narration": "Hồi nhỏ đi học, chắc tụi mình ai cũng từng nghe chuyện rắn báo oán quanh án Lệ Chi Viên đúng không? Hôm nay, tụi mình mở thẳng chính sử Đại Việt Sử Ký Toàn Thư, lần ngược năm mươi bảy năm từ Ải Nam Quan tới chiếu minh oan nhé.",
+      "highlight_words": [
+        "rắn",
+        "báo",
+        "oán",
+        "chính",
+        "sử",
+        "Toàn",
+        "Thư",
+        "Ải",
+        "Nam",
+        "Quan",
+        "minh",
+        "oan"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "masthead": "HỒ SƠ ĐIỀU TRA SỬ VIỆT · BẢN KỶ QUYỂN X – XI – XII",
+        "date": "1407 – 1464 · 57 NĂM LỊCH SỬ",
+        "docType": "CHÍNH SỬ ĐỐI CHIẾU",
+        "headline": "Vì sao bậc đại công thần viết Bình Ngô Đại Cáo lại chịu án tru di tam tộc?",
+        "excerptBefore": "Gạt sang một bên lớp sương mù truyền thuyết dân gian về rắn báo oán,",
+        "highlightedText": "chính sử Đại Việt Sử Ký Toàn Thư cho thấy một cuộc khủng hoảng quyền lực cung đình khốc liệt.",
+        "excerptAfter": "Hành trình điều tra trải dài từ Ải Nam Quan (1407), Lam Sơn (1418–1428), Lệ Chi Viên (1442) đến chiếu minh oan (1464)."
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1 — Ải Nam Quan 1407 & Mối Hận Mất Nước",
+      "startFrame": 1695,
+      "durationFrames": 1245,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHƯƠNG 1 · KHỞI NGUỒN MỘT NHÂN CÁCH",
+      "headline": "Sinh Giữa Buổi Giao Thời Trần – Hồ, Đỗ Tiến Sĩ Năm 20 Tuổi",
+      "statCallout": "1380 – 1400 · NHỊ KHÊ",
+      "narration": "Năm một nghìn ba trăm tám mươi, Nguyễn Trãi sinh trong gia đình danh giá. Cha cụ là đại nho Nguyễn Phi Khanh. Ông ngoại là Tư đồ Trần Nguyên Đán — đại thần trọng yếu ngang cỡ Phó Thủ tướng thời nay. Năm một nghìn bốn trăm, tròn hai mươi tuổi, tầm tụi mình còn loay hoay giảng đường, cụ đã đỗ Thái học sinh. Đó là học vị cao nhất kỳ thi quốc gia thời Trần Hồ, tương đương Tiến sĩ đứng đầu cả nước ngày nay. Sau đó cụ giữ chức Ngự sử đài Chánh chưởng, tức Trưởng ban Thanh tra tối cao giám sát quan lại.",
+      "highlight_words": [
+        "Nguyễn",
+        "Phi",
+        "Khanh",
+        "Trần",
+        "Nguyên",
+        "Đán",
+        "hai",
+        "mươi",
+        "tuổi",
+        "Thái",
+        "học",
+        "sinh",
+        "vạch",
+        "đích"
+      ],
+      "cow_mood": "explaining",
+      "source_credit": "Di tích Khu lưu niệm Nguyễn Trãi · Nhị Khê (Thường Tín, Hà Nội)",
+      "visualProps": {
+        "center": [
+          105.85,
+          20.88
+        ],
+        "depthText": "1380",
+        "storyTakeaway": "Cha là đại nho Nguyễn Phi Khanh · Ông ngoại là Tư đồ Trần Nguyên Đán · Đỗ Tiến sĩ năm 1400"
+      }
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1 — Ải Nam Quan 1407 & Mối Hận Mất Nước",
+      "startFrame": 2940,
+      "durationFrames": 690,
+      "visual_module": "GeoMapV5",
+      "kicker": "NĂM 1407 · BIẾN CỐ MẤT NƯỚC",
+      "headline": "Quân Minh Xâm Lược, Triều Hồ Sụp Đổ Trong Biển Lửa",
+      "statCallout": "1407 · ĐẠI NGU THẤT THỦ",
+      "narration": "Tưởng cuộc đời cụ trải thảm đỏ rồi, ai ngờ biến cố ập tới. Mượn cớ phù Trần diệt Hồ, nhà Minh xua quân xâm lược nước Đại Ngu thời nhà Hồ. Giữa năm một nghìn bốn trăm lẻ bảy, triều Hồ sụp đổ, cha con Hồ Quý Ly và cụ Nguyễn Phi Khanh đều bị bắt giải sang phương Bắc.",
+      "highlight_words": [
+        "thảm",
+        "đỏ",
+        "nhà",
+        "Minh",
+        "xâm",
+        "lược",
+        "Hồ",
+        "Quý",
+        "Ly",
+        "bắt",
+        "phương",
+        "Bắc"
+      ],
+      "cow_mood": "shocked",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          105.85,
+          20.6
+        ],
+        "center": [
+          106.25,
+          21.35
+        ],
+        "fromScale": 3200,
+        "scale": 4400,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Tây Đô (Thanh Hóa)",
+            "lon": 105.6,
+            "lat": 20.08,
+            "tag": "KINH ĐÔ NHÀ HỒ"
+          },
+          {
+            "label": "Đông Quan",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "QUÂN MINH CHIẾM ĐÓNG",
+            "isDanger": true
+          },
+          {
+            "label": "Ải Nam Quan",
+            "lon": 106.71,
+            "lat": 21.97,
+            "tag": "ÁP GIẢI SANG MINH",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.6,
+              20.08
+            ],
+            "via": [
+              105.85,
+              21.03
+            ],
+            "to": [
+              106.71,
+              21.97
+            ],
+            "label": "Đoàn tù binh bị giải lên phương Bắc (1407)",
+            "color": "#DC2626"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b05_relief.jpg",
+          "bounds": [
+            78.75,
+            0.0,
+            123.75,
+            40.9799
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1 — Ải Nam Quan 1407 & Mối Hận Mất Nước",
+      "startFrame": 3630,
+      "durationFrames": 750,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ẢI NAM QUAN · 1407 · BƯỚC NGOẶT CUỘC ĐỜI",
+      "headline": "Lời Dặn Xé Lòng Của Người Cha Nơi Biên Ải",
+      "statCallout": "RỬA NHỤC NƯỚC · TRẢ THÙ CHA",
+      "narration": "Đặt mình vào cảnh đó mới thấy xé lòng cỡ nào. Nguyễn Trãi cùng em trai khóc theo xe tù của cha tới Ải Nam Quan. Trước biên ải, Nguyễn Phi Khanh nén lệ dặn: Con có học vấn, hãy quay về rửa nhục nước, trả thù cha, đi theo khóc lóc ích gì! Lời cha biến chữ hiếu thành đại nghĩa non sông.",
+      "highlight_words": [
+        "Ải",
+        "Nam",
+        "Quan",
+        "Nguyễn",
+        "Phi",
+        "Khanh",
+        "rửa",
+        "nhục",
+        "đại",
+        "nghĩa",
+        "non",
+        "sông"
+      ],
+      "cow_mood": "solemn",
+      "source_credit": "Tư liệu lịch sử · Cửa ải biên giới Lạng Sơn (Ải Nam Quan)",
+      "visualProps": {
+        "center": [
+          106.71,
+          21.97
+        ],
+        "depthText": "NAM QUAN",
+        "storyTakeaway": "“Con hãy quay về rửa nhục cho nước, trả thù cho cha!” — Bước ngoặt biến nỗi đau thành chí lớn"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1 — Ải Nam Quan 1407 & Mối Hận Mất Nước",
+      "startFrame": 4380,
+      "durationFrames": 780,
+      "visual_module": "NewspaperZoom",
+      "kicker": "20 NĂM ĐÔ HỘ NHÀ MINH · 1407–1427",
+      "headline": "Đốt Sách, Hủy Văn Hóa & Những Năm Bị Giam Lỏng Ở Đông Quan",
+      "statCallout": "QUẬN GIAO CHỈ",
+      "narration": "Về Đông Quan — tên giặc Minh đặt cho Thăng Long cũ — Nguyễn Trãi bị giam lỏng nhiều năm. Mình đọc lại Toàn Thư đoạn này mà nghẹt thở giùm cụ. Quân Minh đổi nước ta thành quận Giao Chỉ, đốt sạch cổ thư Đại Việt, ép dân lên rừng tìm ngà, xuống biển mò ngọc. Nỗi đau ấy sau này chảy thành máu trong Bình Ngô Đại Cáo.",
+      "highlight_words": [
+        "Đông",
+        "Quan",
+        "nghẹt",
+        "thở",
+        "Giao",
+        "Chỉ",
+        "đốt",
+        "sạch",
+        "Bình",
+        "Ngô",
+        "Đại",
+        "Cáo"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN IX",
+        "date": "1407 – 1417 · THỜI KỲ THUỘC MINH",
+        "docType": "CHÍNH SỬ GHI CHÉP",
+        "headline": "Nhà Minh lập quận Giao Chỉ, thu hủy sách vở & vơ vét sản vật",
+        "excerptBefore": "Quân Minh hạ lệnh thu gom mọi sách vở khắc in của Đại Việt đưa về Kim Lăng hoặc tiêu hủy,",
+        "highlightedText": "ép dân đen xuống biển mò ngọc, vào núi đãi vàng, sưu thuế nặng nề khắp nơi.",
+        "excerptAfter": "Giữa vòng vây quản thúc ở Đông Quan, Nguyễn Trãi âm thầm tìm đường liên kết nghĩa sĩ cứu nước."
+      }
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 1 — Ải Nam Quan 1407 & Mối Hận Mất Nước",
+      "startFrame": 5160,
+      "durationFrames": 690,
+      "visual_module": "GeoMapV5",
+      "kicker": "TÌM ĐƯỜNG CỨU NƯỚC · LAM SƠN",
+      "headline": "Thoát Vòng Vây Đông Quan, Mang Bình Ngô Sách Vào Thanh Hóa",
+      "statCallout": "LỖI GIANG · LAM SƠN",
+      "narration": "Giam được thân xác chứ sao khóa nổi cái đầu kỳ tài. Không chịu cúi đầu, Nguyễn Trãi bí mật thoát khỏi Đông Quan, vượt rừng vào Thanh Hóa. Đó là nơi Lê Lợi dựng cờ Lam Sơn năm một nghìn bốn trăm mười tám. Cụ chẳng mang gươm đao, chỉ mang thứ làm đổi chiều lịch sử: Bình Ngô Sách.",
+      "highlight_words": [
+        "Lê",
+        "Lợi",
+        "Lam",
+        "Sơn",
+        "Bình",
+        "Ngô",
+        "Sách",
+        "đổi",
+        "chiều",
+        "lịch",
+        "sử"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          105.85,
+          21.03
+        ],
+        "center": [
+          105.55,
+          20.42
+        ],
+        "fromScale": 4200,
+        "scale": 5400,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Đông Quan",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "THOÁT VÒNG VÂY"
+          },
+          {
+            "label": "Lam Sơn (Thanh Hóa)",
+            "lon": 105.38,
+            "lat": 19.91,
+            "tag": "DÂNG BÌNH NGÔ SÁCH",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.85,
+              21.03
+            ],
+            "via": [
+              105.62,
+              20.45
+            ],
+            "to": [
+              105.38,
+              19.91
+            ],
+            "label": "Nguyễn Trãi vào Lam Sơn tìm minh chủ",
+            "color": "#FCD34D"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b08_relief.jpg",
+          "bounds": [
+            90.0,
+            5.61599,
+            123.75,
+            36.59789
+          ],
+          "zoom": 6
+        }
+      }
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 2 — Mười Năm Lam Sơn & Đỉnh Cao Bình Ngô Đại Cáo (1418–1428)",
+      "startFrame": 5850,
+      "durationFrames": 690,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CHƯƠNG 2 · CHIẾN LƯỢC TÂM CÔNG",
+      "headline": "Thứ Vũ Khí Đánh Thẳng Vào Lòng Người Địch",
+      "statCallout": "BÌNH NGÔ SÁCH · TÂM CÔNG",
+      "narration": "Sao một nhà Nho không cầm gươm lại được Lê Lợi tin trọng ngay? Vì đầu óc chiến lược của cụ sắc lạnh cực kỳ. Buổi đầu nghĩa quân chỉ vài nghìn người, đánh trực diện nhà Minh khác gì trứng chọi đá. Cụ liền đề xuất kế Tâm công: thu phục lòng dân và đánh gãy ý chí giặc.",
+      "highlight_words": [
+        "chiến",
+        "lược",
+        "trứng",
+        "chọi",
+        "đá",
+        "Tâm",
+        "công",
+        "lòng",
+        "dân",
+        "ý",
+        "chí"
+      ],
+      "cow_mood": "strategist",
+      "source_credit": "Khu di tích lịch sử Lam Kinh · Thọ Xuân, Thanh Hóa",
+      "visualProps": {
+        "center": [
+          105.38,
+          19.91
+        ],
+        "depthText": "TÂM CÔNG",
+        "storyTakeaway": "Không đối đầu trực diện khi còn yếu → Đánh vào lòng người, chia rẽ ý chí quân Minh"
+      }
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 2 — Mười Năm Lam Sơn & Đỉnh Cao Bình Ngô Đại Cáo (1418–1428)",
+      "startFrame": 6540,
+      "durationFrames": 705,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "1424–1426 · XOAY CHUYỂN CỤC DIỆN",
+      "headline": "Chuyển Hướng Vào Nghệ An, Giải Phóng Cả Miền Trung",
+      "statCallout": "THẾ CHẺ TRE TỪ NAM RA BẮC",
+      "narration": "Khoan đã, tụi mình đừng tưởng lên kế hoạch xong là thắng liền nhé. Nghĩa quân từng nhiều phen cạn lương trên núi Chí Linh. Tới năm một nghìn bốn trăm hai mươi tư, Lam Sơn chuyển hướng đánh Nghệ An lập bàn đạp. Từ đó quân ta giải phóng Tân Bình, Thuận Hóa rồi tiến ra Bắc vây chặt Đông Quan.",
+      "highlight_words": [
+        "Chí",
+        "Linh",
+        "Nghệ",
+        "An",
+        "bàn",
+        "đạp",
+        "Tân",
+        "Bình",
+        "Thuận",
+        "Hóa",
+        "Đông",
+        "Quan"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          105.5,
+          19.5
+        ],
+        "center": [
+          105.9,
+          19.2
+        ],
+        "fromScale": 3200,
+        "scale": 3600,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Lam Sơn",
+            "lon": 105.38,
+            "lat": 19.91,
+            "tag": "CĂN CỨ KHỞI NGHĨA"
+          },
+          {
+            "label": "Nghệ An",
+            "lon": 105.68,
+            "lat": 18.67,
+            "tag": "BÀN ĐẠP 1424",
+            "isDanger": true
+          },
+          {
+            "label": "Thuận Hóa",
+            "lon": 107.58,
+            "lat": 16.46,
+            "tag": "GIẢI PHÓNG 1425"
+          },
+          {
+            "label": "Đông Quan",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "TIẾN RA BẮC 1426",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.38,
+              19.91
+            ],
+            "via": [
+              105.5,
+              19.25
+            ],
+            "to": [
+              105.68,
+              18.67
+            ],
+            "label": "Nam tiến lập đất đứng chân (1424)",
+            "color": "#F59E0B"
+          },
+          {
+            "from": [
+              105.68,
+              18.67
+            ],
+            "via": [
+              106.5,
+              17.5
+            ],
+            "to": [
+              107.58,
+              16.46
+            ],
+            "label": "Mở rộng Tân Bình – Thuận Hóa",
+            "color": "#FCD34D"
+          },
+          {
+            "from": [
+              105.68,
+              18.67
+            ],
+            "via": [
+              105.8,
+              20.05
+            ],
+            "to": [
+              105.85,
+              21.03
+            ],
+            "label": "Bắc tiến vây Đông Quan (1426)",
+            "color": "#E59824"
+          }
+        ],
+        "phases": [
+          {
+            "timeTag": "1418–1423",
+            "label": "Nằm gai nếm mật",
+            "active": false
+          },
+          {
+            "timeTag": "1424–1425",
+            "label": "Làm chủ Nghệ An – Thuận Hóa",
+            "active": true
+          },
+          {
+            "timeTag": "1426–1427",
+            "label": "Tổng phản công Bắc Bộ",
+            "active": false
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b10_relief.jpg",
+          "bounds": [
+            78.75,
+            0.0,
+            123.75,
+            40.9799
+          ],
+          "zoom": 5
+        }
+      }
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2 — Mười Năm Lam Sơn & Đỉnh Cao Bình Ngô Đại Cáo (1418–1428)",
+      "startFrame": 7245,
+      "durationFrames": 720,
+      "visual_module": "NewspaperZoom",
+      "kicker": "QUÂN TRUNG TỪ MỆNH TẬP · VŨ KHÍ NGÒI BÚT",
+      "headline": "Những Bức Thư Có Sức Mạnh Bằng Mười Vạn Tinh Binh",
+      "statCallout": "HẠ THÀNH KHÔNG TỐN MÁU",
+      "narration": "Giữa tiếng trống trận, vũ khí đỉnh nhất của Nguyễn Trãi lại là ngòi bút! Đúng nghĩa chiến tranh tâm lý cổ đại. Không tốn một mũi tên, mấy chục bức thư Quân trung từ mệnh tập gãi đúng nỗi nhớ nhà của lính giặc. Bao thành lũy tự mở cổng hàng. Tướng Minh đọc chắc tức nổ phổi mà chẳng cãi nổi.",
+      "highlight_words": [
+        "ngòi",
+        "bút",
+        "chiến",
+        "tranh",
+        "tâm",
+        "lý",
+        "Quân",
+        "trung",
+        "từ",
+        "mệnh",
+        "tập",
+        "mở",
+        "cổng",
+        "hàng"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "masthead": "QUÂN TRUNG TỪ MỆNH TẬP · NGUYỄN TRÃI (1424–1427)",
+        "date": "1426 – 1427 · CHIẾN TRANH TÂM LÝ",
+        "docType": "THƯ DỤ HÀNG KINH ĐIỂN",
+        "headline": "Ngòi bút tâm công đánh sập ý chí cố thủ của tướng lĩnh nhà Minh",
+        "excerptBefore": "Sử gia Phan Huy Chú sau này ca ngợi văn từ Nguyễn Trãi:",
+        "highlightedText": "“Có sức mạnh bằng mười vạn quân”, khiến nhiều thành trì quân Minh tự mở cửa quy hàng.",
+        "excerptAfter": "Kết hợp chặt chẽ giữa mũi tiến công quân sự sắc bén và đòn đánh tâm lý ngoại giao mềm dẻo."
+      }
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2 — Mười Năm Lam Sơn & Đỉnh Cao Bình Ngô Đại Cáo (1418–1428)",
+      "startFrame": 7965,
+      "durationFrames": 825,
+      "visual_module": "TacticalBattleV5",
+      "kicker": "1426–1427 · TỐT ĐỘNG – CHI LĂNG – XƯƠNG GIANG",
+      "headline": "Vây Thành Diệt Viện: Đập Tan 15 Vạn Viện Binh Nhà Minh",
+      "statCallout": "CHÉM TƯỚNG LIỄU THĂNG",
+      "narration": "Đánh tâm lý đi đôi với đánh trận cực gắt. Cuối năm một nghìn bốn trăm hai mươi sáu, trận Tốt Động bẻ gãy chủ lực Vương Thông. Tháng mười năm sau, nhà Minh điều mười lăm vạn viện binh — tức một trăm năm mươi nghìn lính — sang cứu nguy. Bằng thế vây thành diệt viện, quân Lam Sơn chém gục Liễu Thăng ở Chi Lăng rồi quét sạch giặc tại Xương Giang.",
+      "highlight_words": [
+        "Tốt",
+        "Động",
+        "mười",
+        "lăm",
+        "vạn",
+        "Liễu",
+        "Thăng",
+        "Chi",
+        "Lăng",
+        "Xương",
+        "Giang"
+      ],
+      "cow_mood": "strategist",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.45,
+          21.55
+        ],
+        "center": [
+          106.12,
+          21.22
+        ],
+        "fromScale": 5200,
+        "scale": 6400,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Ải Chi Lăng",
+            "lon": 106.56,
+            "lat": 21.65,
+            "tag": "CHÉM LIỄU THĂNG (10/1427)",
+            "isDanger": true
+          },
+          {
+            "label": "Xương Giang",
+            "lon": 106.2,
+            "lat": 21.27,
+            "tag": "XÓA SỔ VIỆN BINH",
+            "isDanger": true
+          },
+          {
+            "label": "Đông Quan",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "VƯƠNG THÔNG XIN HÀNG"
+          },
+          {
+            "label": "Tốt Động",
+            "lon": 105.67,
+            "lat": 20.88,
+            "tag": "ĐẠI THẮNG 1426"
+          }
+        ],
+        "clashes": [
+          {
+            "lon": 106.56,
+            "lat": 21.65,
+            "label": "CHI LĂNG",
+            "delayFrames": 36
+          },
+          {
+            "lon": 106.2,
+            "lat": 21.27,
+            "label": "XƯƠNG GIANG",
+            "delayFrames": 72
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              106.71,
+              21.97
+            ],
+            "via": [
+              106.56,
+              21.65
+            ],
+            "to": [
+              106.2,
+              21.27
+            ],
+            "label": "10 vạn viện binh Liễu Thăng bị tiêu diệt",
+            "color": "#DC2626"
+          },
+          {
+            "from": [
+              106.2,
+              21.27
+            ],
+            "via": [
+              106.02,
+              21.15
+            ],
+            "to": [
+              105.85,
+              21.03
+            ],
+            "label": "Khép chặt vòng vây Đông Quan",
+            "color": "#FCD34D"
+          }
+        ],
+        "phases": [
+          {
+            "timeTag": "11/1426",
+            "label": "Tốt Động – Chúc Động",
+            "active": false
+          },
+          {
+            "timeTag": "10/1427",
+            "label": "Chi Lăng – Xương Giang",
+            "active": true
+          },
+          {
+            "timeTag": "12/1427",
+            "label": "Hội thề Đông Quan",
+            "active": false
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b12_relief.jpg",
+          "bounds": [
+            90.0,
+            11.1784,
+            118.125,
+            31.95216
+          ],
+          "zoom": 6
+        }
+      }
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2 — Mười Năm Lam Sơn & Đỉnh Cao Bình Ngô Đại Cáo (1418–1428)",
+      "startFrame": 8790,
+      "durationFrames": 735,
+      "visual_module": "BarChart",
+      "kicker": "TOÀN CẢNH 10 NĂM KHÁNG CHIẾN · 1418–1427",
+      "headline": "Nghệ Thuật Lấy Ít Địch Nhiều & Lấy Trí Thắng Bạo",
+      "statCallout": "10 NĂM · TỪ VÀI NGHÌN → TOÀN THẮNG",
+      "narration": "Tụi mình nhìn bảng tương quan này mới thấy cú lội ngược dòng mười năm Lam Sơn phi thường cỡ nào. Xuất phát chỉ vài nghìn nghĩa quân giữa rừng Thanh Hóa, Đại Việt vô hiệu hóa gọn tám vạn quân Đông Quan — tức tám mươi nghìn lính. Rồi quân ta đập tan một trăm năm mươi nghìn viện binh tinh nhuệ nhà Minh.",
+      "highlight_words": [
+        "ngược",
+        "dòng",
+        "mười",
+        "năm",
+        "vài",
+        "nghìn",
+        "tám",
+        "vạn",
+        "mười",
+        "lăm",
+        "vạn"
+      ],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "Quy Mô Đối Đầu Trong Chiến Dịch Quyết Định 1427",
+        "subtitle": "SỬ LIỆU CHÍNH SỬ ĐẠI VIỆT · ĐƠN VỊ: NGƯỜI",
+        "unit": "",
+        "bars": [
+          {
+            "label": "Nghĩa quân Lam Sơn buổi đầu (1418)",
+            "value": 2000,
+            "displayValue": "~2.000 người"
+          },
+          {
+            "label": "Phục binh chặn Ải Chi Lăng (10/1427)",
+            "value": 10000,
+            "displayValue": "10.000 quân",
+            "highlight": true
+          },
+          {
+            "label": "Quân Minh cố thủ Đông Quan",
+            "value": 80000,
+            "displayValue": "~80.000 quân"
+          },
+          {
+            "label": "Hai đạo viện binh Minh (Liễu Thăng + Mộc Thạnh)",
+            "value": 150000,
+            "displayValue": "150.000 quân",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2 — Mười Năm Lam Sơn & Đỉnh Cao Bình Ngô Đại Cáo (1418–1428)",
+      "startFrame": 9525,
+      "durationFrames": 720,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "THÁNG 12/1427 · HỘI THỀ ĐÔNG QUAN",
+      "headline": "Cấp Thuyền, Ngựa, Lương Thảo Cho Tù Binh Giặc Về Nước",
+      "statCallout": "NHÂN ĐẠO HIẾM CÓ THỜI TRUNG ĐẠI",
+      "narration": "Điều khiến mình nể cụ nhất lại là cách đối xử với kẻ bại trận. Tháng mười hai năm một nghìn bốn trăm hai mươi bảy, tại Hội thề Đông Quan, Lê Lợi và Nguyễn Trãi tha chết cho hàng vạn tù binh Minh. Hàng vạn tức hàng chục nghìn người, còn được cấp thuyền ngựa lương thảo về nước giữ hòa bình.",
+      "highlight_words": [
+        "Hội",
+        "thề",
+        "Đông",
+        "Quan",
+        "tha",
+        "chết",
+        "thuyền",
+        "ngựa",
+        "hòa",
+        "bình"
+      ],
+      "cow_mood": "amazed",
+      "source_credit": "Hoàng thành Thăng Long · Di tích lịch sử Đông Quan (Hà Nội)",
+      "visualProps": {
+        "center": [
+          105.85,
+          21.03
+        ],
+        "depthText": "HÒA BÌNH",
+        "storyTakeaway": "Tha hàng vạn tù binh Minh, cấp thuyền ngựa về nước → Giữ thể diện phương Bắc, khóa chặt hòa bình!"
+      }
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2 — Mười Năm Lam Sơn & Đỉnh Cao Bình Ngô Đại Cáo (1418–1428)",
+      "startFrame": 10245,
+      "durationFrames": 915,
+      "visual_module": "NewspaperZoom",
+      "kicker": "ĐẦU NĂM 1428 · ĐỈNH CAO CUỘC ĐỜI",
+      "headline": "Bình Ngô Đại Cáo: Tuyên Ngôn Nhân Nghĩa Vang Vọng Ngàn Năm",
+      "statCallout": "QUAN PHỤC HẦU · QUỐC TÍNH HỌ LÊ",
+      "narration": "Đầu năm một nghìn bốn trăm hai mươi tám, Nguyễn Trãi viết Bình Ngô Đại Cáo. Đó là bản tuyên ngôn độc lập vang vọng ngàn năm, khẳng định nền nhân nghĩa Đại Việt. Cụ được phong Quan phục hầu — tước phong bậc đại công thần — và ban quốc tính, tức đặc ân mang họ Lê của nhà vua. Đỉnh vinh quang rực rỡ nhất đời cụ là đây, nhưng mây đen triều đường cũng bắt đầu kéo tới.",
+      "highlight_words": [
+        "Bình",
+        "Ngô",
+        "Đại",
+        "Cáo",
+        "nhân",
+        "nghĩa",
+        "Quan",
+        "phục",
+        "hầu",
+        "mây",
+        "đen"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "masthead": "BÌNH NGÔ ĐẠI CÁO · THÁNG CHẠP ĐINH MÙI / ĐẦU NĂM 1428",
+        "date": "1428 · TUYÊN NGÔN ĐỘC LẬP LẦN THỨ HAI",
+        "docType": "THIÊN CỔ HÙNG VĂN",
+        "headline": "Nguyễn Trãi thay lời Lê Thái Tổ công bố nền độc lập Đại Việt",
+        "excerptBefore": "“Việc nhân nghĩa cốt ở yên dân, quân điếu phạt trước lo trừ bạo.”",
+        "highlightedText": "“Đem đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo.”",
+        "excerptAfter": "Nguyễn Trãi được phong Quan phục hầu, giữ chức Nhập nội Hành khiển — nhưng sóng ngầm triều đường cũng bắt đầu từ đây."
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 3 — Khúc Bi Tráng Giữa Chốn Triều Đường (1428–1442)",
+      "startFrame": 11160,
+      "durationFrames": 735,
+      "visual_module": "LineChart",
+      "kicker": "CHƯƠNG 3 · ĐỒ THỊ QUYỀN LỰC TRIỀU LÊ SƠ",
+      "headline": "14 Năm Sau Khai Quốc: Từ Đỉnh Vinh Quang Đến Rìa Quyền Lực",
+      "statCallout": "1428 → 1442 · SÓNG NGẦM TRIỀU ĐÌNH",
+      "narration": "Các bạn đi làm hay khởi nghiệp nghe đoạn này chắc thấm lắm. Lúc gian khó trong rừng núi thì đồng cam cộng khổ, tới ngày thành công chia ghế chia quyền mới lộ bản chất. Sau năm một nghìn bốn trăm hai mươi tám, nhìn đồ thị vị thế Nguyễn Trãi mà xót: mười bốn năm cụ trượt dài giữa sóng ngầm thanh trừng.",
+      "highlight_words": [
+        "khởi",
+        "nghiệp",
+        "chia",
+        "ghế",
+        "chia",
+        "quyền",
+        "mười",
+        "bốn",
+        "năm",
+        "trượt",
+        "dài",
+        "thanh",
+        "trừng"
+      ],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "Đồ Thị Vị Thế & An Toàn Chính Trị Của Nguyễn Trãi (1428–1442)",
+        "subtitle": "PHÂN TÍCH BIÊN NIÊN SỬ · CHỈ SỐ ẢNH HƯỞNG (THANG 100)",
+        "unit": "",
+        "thresholdValue": 40,
+        "thresholdLabel": "VÙNG NGUY HIỂM · BỊ CÔ LẬP",
+        "points": [
+          {
+            "label": "1428",
+            "value": 95,
+            "callout": "Bình Ngô Đại Cáo"
+          },
+          {
+            "label": "1429",
+            "value": 25,
+            "callout": "Án Trần Nguyên Hãn",
+            "isDanger": true
+          },
+          {
+            "label": "1434",
+            "value": 52,
+            "callout": "Tâu việc trị nước"
+          },
+          {
+            "label": "1437",
+            "value": 34,
+            "callout": "Tranh cãi lễ nhạc",
+            "isDanger": true
+          },
+          {
+            "label": "1439",
+            "value": 30,
+            "callout": "Cáo quan về Côn Sơn"
+          },
+          {
+            "label": "1441",
+            "value": 68,
+            "callout": "Vua mời trở lại"
+          },
+          {
+            "label": "8/1442",
+            "value": 5,
+            "callout": "Biến cố Lệ Chi Viên",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 3 — Khúc Bi Tráng Giữa Chốn Triều Đường (1428–1442)",
+      "startFrame": 11895,
+      "durationFrames": 690,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "XUNG ĐỘT CẤU TRÚC · VÕ TƯỚNG VS VĂN THẦN",
+      "headline": "Hai Tầm Nhìn Đối Lập Trong Nội Bộ Triều Lê Sơ",
+      "statCallout": "VÕ CÔNG THẦN VS TRÍ THỨC",
+      "narration": "Gốc rễ mâu thuẫn rất rõ. Một bên là võ tướng công thần nắm binh quyền, quen giữ đặc quyền riêng. Bên kia là văn thần như Nguyễn Trãi, Trần Nguyên Hãn, Phạm Văn Xảo, muốn dựng pháp trị vì trăm họ. Cụ Trãi lại thuộc kiểu làm chuyên môn cực đỉnh, quá thẳng tính, không chịu luồn cúi phe phái.",
+      "highlight_words": [
+        "võ",
+        "tướng",
+        "văn",
+        "thần",
+        "pháp",
+        "trị",
+        "chuyên",
+        "môn",
+        "thẳng",
+        "tính",
+        "phe",
+        "phái"
+      ],
+      "cow_mood": "detective",
+      "source_credit": "Tư liệu lịch sử · Kinh thành Đông Kinh (Thăng Long, thế kỷ XV)",
+      "visualProps": {
+        "center": [
+          105.85,
+          21.03
+        ],
+        "depthText": "TRIỀU ĐƯỜNG",
+        "storyTakeaway": "Nhóm võ tướng giữ đặc quyền binh lực ↔ Nhóm văn thần đòi kỷ cương, nhân trị và trọng hiền tài"
+      }
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 3 — Khúc Bi Tráng Giữa Chốn Triều Đường (1428–1442)",
+      "startFrame": 12585,
+      "durationFrames": 645,
+      "visual_module": "NewspaperZoom",
+      "kicker": "NĂM 1429 · CƠN ĐỊA CHẤN ĐẦU TIÊN",
+      "headline": "Trần Nguyên Hãn & Phạm Văn Xảo Bị Hại — Nguyễn Trãi Từng Vào Ngục",
+      "statCallout": "CHÍNH SỬ BẢN KỶ QUYỂN X",
+      "narration": "Chỉ một năm sau ngày toàn thắng, cơn địa chấn đầu tiên nổ ra. Toàn Thư chép năm một nghìn bốn trăm hai mươi chín, Trần Nguyên Hãn và Phạm Văn Xảo thiệt mạng vì gièm pha. Nguyễn Trãi cũng từng bị giam lỏng rồi thả, từ đó gần như bị gạt ra rìa quyền lực.",
+      "highlight_words": [
+        "địa",
+        "chấn",
+        "Trần",
+        "Nguyên",
+        "Hãn",
+        "Phạm",
+        "Văn",
+        "Xảo",
+        "giam",
+        "lỏng",
+        "quyền",
+        "lực"
+      ],
+      "cow_mood": "shocked",
+      "visualProps": {
+        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN X (1429)",
+        "date": "NĂM KỶ DẬU (1429) · CHÍNH SỬ NHÀ LÊ SƠ",
+        "docType": "ÁN NGHI KỴ CÔNG THẦN",
+        "headline": "Tả tướng quốc Trần Nguyên Hãn và Phạm Văn Xảo thiệt mạng vì gièm pha",
+        "excerptBefore": "Sau ngày khai quốc chưa đầy hai năm, nỗi nghi kỵ giữa triều đình bùng phát:",
+        "highlightedText": "Trần Nguyên Hãn tự vẫn trên sông, Phạm Văn Xảo bị giết; Nguyễn Trãi cũng bị liên lụy giam giữ một thời gian.",
+        "excerptAfter": "Cú sốc năm 1429 là hồi chuông báo trước số phận mong manh của giới văn thần giữa triều đình mới."
+      }
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3 — Khúc Bi Tráng Giữa Chốn Triều Đường (1428–1442)",
+      "startFrame": 13230,
+      "durationFrames": 885,
+      "visual_module": "BarChart",
+      "kicker": "1433–1439 · TRIỀU VUA NHỎ & QUYỀN THẦN",
+      "headline": "Vua Lê Thái Tông Lên Ngôi Năm 10 Tuổi — Nỗi Cô Độc Của Lão Thần",
+      "statCallout": "10 TUỔI LÊN NGÔI · 1433",
+      "narration": "Mọi thứ càng ngột ngạt khi năm một nghìn bốn trăm ba mươi ba, Lê Thái Tổ băng hà. Lê Thái Tông lên ngôi mới mười tuổi. Quyền bính rơi vào tay Đại tư đồ Lê Sát — chức đại thần quyền lực tương đương Phó Thủ tướng điều hành việc nước. Nguyễn Trãi vẫn thẳng tính, vừa can gián vừa tranh cãi lễ nhạc với hoạn quan thân cận Lương Đăng, khiến phe quyền thần càng ghim cụ.",
+      "highlight_words": [
+        "Lê",
+        "Thái",
+        "Tông",
+        "mười",
+        "tuổi",
+        "Lê",
+        "Sát",
+        "thẳng",
+        "Lương",
+        "Đăng",
+        "lễ",
+        "nhạc"
+      ],
+      "cow_mood": "skeptical",
+      "visualProps": {
+        "title": "Các Mốc Tuổi Đời Đáng Chú Ý Trong Bi Kịch Triều Lê Sơ",
+        "subtitle": "SỬ LIỆU CHÍNH SỬ · ĐƠN VỊ: TUỔI",
+        "unit": " tuổi",
+        "bars": [
+          {
+            "label": "Lê Nhân Tông lên ngôi sau án Lệ Chi Viên (1442)",
+            "value": 2,
+            "displayValue": "2 tuổi",
+            "isDanger": true
+          },
+          {
+            "label": "Lê Thái Tông khi lên ngôi vua (1433)",
+            "value": 10,
+            "displayValue": "10 tuổi"
+          },
+          {
+            "label": "Lê Thái Tông khi đột ngột băng hà (1442)",
+            "value": 20,
+            "displayValue": "20 tuổi",
+            "isDanger": true
+          },
+          {
+            "label": "Nguyễn Trãi khi chịu án tru di tam tộc (1442)",
+            "value": 62,
+            "displayValue": "62 tuổi",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3 — Khúc Bi Tráng Giữa Chốn Triều Đường (1428–1442)",
+      "startFrame": 14115,
+      "durationFrames": 885,
+      "visual_module": "GeoMapV5",
+      "kicker": "NĂM 1439 · CÔN SƠN CA",
+      "headline": "Cáo Quan Rời Đông Kinh Về Ẩn Cư Nơi Rừng Thông Côn Sơn",
+      "statCallout": "1439 · RỜI CHỐN QUAN TRƯỜNG",
+      "narration": "Đặt mình vào góc nhìn cụ lúc đó mới thấy nghẹt thở cỡ nào. Chán ngấy cảnh đấu đá chốn công sở triều đường, năm một nghìn bốn trăm ba mươi chín, gần sáu mươi tuổi, cụ quyết định cáo quan. Cáo quan tức chủ động từ chức xin nghỉ hưu sớm, đúng kiểu bỏ phố về rừng. Cụ rời Đông Kinh về Côn Sơn nghe suối, ngắm rừng thông, viết Côn Sơn ca cho nhẹ đầu.",
+      "highlight_words": [
+        "nghỉ",
+        "hưu",
+        "sớm",
+        "bỏ",
+        "phố",
+        "về",
+        "rừng",
+        "Côn",
+        "Sơn",
+        "nghe",
+        "suối",
+        "nhẹ",
+        "đầu"
+      ],
+      "cow_mood": "solemn",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          105.85,
+          21.03
+        ],
+        "center": [
+          106.18,
+          21.1
+        ],
+        "fromScale": 6200,
+        "scale": 7600,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Đông Kinh (Thăng Long)",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "CHỐN TRIỀU ĐƯỜNG ĐẦY SÓNG GIÓ"
+          },
+          {
+            "label": "Côn Sơn (Hải Dương)",
+            "lon": 106.38,
+            "lat": 21.15,
+            "tag": "CÁO QUAN ẨN CƯ (1439)",
+            "isDanger": false
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.85,
+              21.03
+            ],
+            "via": [
+              106.12,
+              21.11
+            ],
+            "to": [
+              106.38,
+              21.15
+            ],
+            "label": "Nguyễn Trãi cáo quan về Côn Sơn (1439)",
+            "color": "#FCD34D"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b20_relief.jpg",
+          "bounds": [
+            95.625,
+            11.1784,
+            118.125,
+            31.95216
+          ],
+          "zoom": 6
+        }
+      }
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3 — Khúc Bi Tráng Giữa Chốn Triều Đường (1428–1442)",
+      "startFrame": 15000,
+      "durationFrames": 885,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "1440–1442 · ÁNH SÁNG CUỐI TRƯỚC GIÔNG BÃO",
+      "headline": "Vua Trưởng Thành Mời Ra Giúp Nước & Lễ Nghi Học Sĩ Nguyễn Thị Lộ",
+      "statCallout": "LỄ NGHI HỌC SĨ NGUYỄN THỊ LỘ",
+      "narration": "Ngỡ tuổi già cụ sẽ bình yên. Nhưng khi Lê Thái Tông trưởng thành, loại bỏ nhóm Lê Sát để tự cầm quyền, vua mời Nguyễn Trãi trở lại giúp nước. Vua còn phong vợ thứ tài sắc Nguyễn Thị Lộ làm Lễ nghi Học sĩ — nữ quan chuyên dạy lễ nghi và văn thơ ngay trong hoàng cung. Tưởng đổi vận, ai ngờ vinh dự ấy lại báo hiệu cơn bão dữ nhất đời cụ.",
+      "highlight_words": [
+        "Lê",
+        "Thái",
+        "Tông",
+        "Nguyễn",
+        "Thị",
+        "Lộ",
+        "Lễ",
+        "nghi",
+        "Học",
+        "sĩ",
+        "cơn",
+        "bão"
+      ],
+      "cow_mood": "explaining",
+      "source_credit": "Tư liệu lịch sử · Đền thờ Nguyễn Trãi & Nguyễn Thị Lộ tại Côn Sơn",
+      "visualProps": {
+        "center": [
+          106.38,
+          21.15
+        ],
+        "depthText": "1440–1442",
+        "storyTakeaway": "Vua Lê Thái Tông tin trọng mời Nguyễn Trãi trở lại & phong Nguyễn Thị Lộ làm Lễ nghi Học sĩ"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 4 — Đêm Định Mệnh Ở Lệ Chi Viên (Tháng 8/1442)",
+      "startFrame": 15885,
+      "durationFrames": 735,
+      "visual_module": "GeoMapV5",
+      "kicker": "CHƯƠNG 4 · THÁNG 8 ÂM LỊCH 1442",
+      "headline": "Chuyến Tuần Du Miền Đông Định Mệnh Của Vua Lê Thái Tông",
+      "statCallout": "ĐÔNG KINH → CÔN SƠN → LỆ CHI VIÊN",
+      "narration": "Giờ tụi mình bước vào tháng tám âm lịch năm một nghìn bốn trăm bốn mươi hai. Cuối tháng bảy âm lịch, vua Lê Thái Tông mới hai mươi tuổi rời Đông Kinh đi tuần du miền Đông — tức chuyến kinh lý, duyệt binh ở Chí Linh. Trên đường đi, vua ghé thăm Nguyễn Trãi tại Côn Sơn rồi xuôi về kinh qua Bắc Ninh.",
+      "highlight_words": [
+        "tháng",
+        "tám",
+        "hai",
+        "mươi",
+        "tuổi",
+        "tuần",
+        "du",
+        "Chí",
+        "Linh",
+        "Côn",
+        "Sơn",
+        "Bắc",
+        "Ninh"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          105.85,
+          21.03
+        ],
+        "center": [
+          106.15,
+          21.09
+        ],
+        "fromScale": 6500,
+        "scale": 8200,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Đông Kinh",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "KHỞI HÀNH (27/7 ÂL)"
+          },
+          {
+            "label": "Côn Sơn",
+            "lon": 106.38,
+            "lat": 21.15,
+            "tag": "GHÉ THĂM NGUYỄN TRÃI"
+          },
+          {
+            "label": "Lệ Chi Viên (Gia Bình)",
+            "lon": 106.21,
+            "lat": 21.05,
+            "tag": "ĐÊM 4/8 ÂM LỊCH",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              105.85,
+              21.03
+            ],
+            "via": [
+              106.14,
+              21.14
+            ],
+            "to": [
+              106.38,
+              21.15
+            ],
+            "label": "Tuần du miền Đông (cuối tháng 7 ÂL)",
+            "color": "#FCD34D"
+          },
+          {
+            "from": [
+              106.38,
+              21.15
+            ],
+            "via": [
+              106.3,
+              21.1
+            ],
+            "to": [
+              106.21,
+              21.05
+            ],
+            "label": "Xa giá hồi cung dừng tại Lệ Chi Viên",
+            "color": "#DC2626"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b22_relief.jpg",
+          "bounds": [
+            95.625,
+            11.1784,
+            118.125,
+            31.95216
+          ],
+          "zoom": 6
+        }
+      }
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 4 — Đêm Định Mệnh Ở Lệ Chi Viên (Tháng 8/1442)",
+      "startFrame": 16620,
+      "durationFrames": 705,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "CUỘC HỘI NGỘ CUỐI CÙNG · CÔN SƠN",
+      "headline": "Vị Vua 20 Tuổi & Lão Thần 62 Tuổi Giữa Rừng Thông",
+      "statCallout": "TÌNH VUA TÔI ĐẬM SÂU",
+      "narration": "Các bạn hình dung buổi chiều Côn Sơn năm ấy xem! Vị vua trẻ hai mươi tuổi lên tận rừng thông thăm lão thần sáu mươi hai tuổi từng cùng cha dựng nghiệp. Khi xa giá rời đi, bà Nguyễn Thị Lộ theo hầu như thường lệ. Chẳng ai ngờ chỉ vài canh giờ sau, cả vương triều rơi xuống vực thẳm.",
+      "highlight_words": [
+        "Côn",
+        "Sơn",
+        "hai",
+        "mươi",
+        "sáu",
+        "mươi",
+        "hai",
+        "Nguyễn",
+        "Thị",
+        "Lộ",
+        "vực",
+        "thẳm"
+      ],
+      "cow_mood": "solemn",
+      "source_credit": "Di tích Khu danh thắng Côn Sơn · Chí Linh, Hải Dương",
+      "visualProps": {
+        "center": [
+          106.38,
+          21.15
+        ],
+        "depthText": "4/8 ÂL",
+        "storyTakeaway": "Chiều rời Côn Sơn ấm áp tình vua tôi → Chỉ vài canh giờ sau biến thành bi kịch ngàn năm"
+      }
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 4 — Đêm Định Mệnh Ở Lệ Chi Viên (Tháng 8/1442)",
+      "startFrame": 17325,
+      "durationFrames": 780,
+      "visual_module": "NewspaperZoom",
+      "kicker": "ĐÊM MÙNG 4 THÁNG 8 ÂM LỊCH · 7/9/1442",
+      "headline": "Vua Lê Thái Tông Đột Ngột Băng Hà Tại Lệ Chi Viên",
+      "statCallout": "BĂNG HÀ Ở TUỔI 20",
+      "narration": "Đêm mùng bốn tháng tám âm lịch, đoàn vua nghỉ tại Lệ Chi Viên, tức Trại Vải ở Gia Bình, Bắc Ninh. Mình trích đúng chính sử Đại Việt Sử Ký Toàn Thư nhé. Đêm ấy vua thức cùng Nguyễn Thị Lộ, bỗng phát bệnh nặng rồi đột ngột băng hà ở tuổi hai mươi. Nhà vua không kịp để lại di chiếu — tức lời trăn trối truyền ngôi.",
+      "highlight_words": [
+        "mùng",
+        "bốn",
+        "Lệ",
+        "Chi",
+        "Viên",
+        "Toàn",
+        "Thư",
+        "đột",
+        "ngột",
+        "băng",
+        "hà",
+        "di",
+        "chiếu"
+      ],
+      "cow_mood": "shocked",
+      "visualProps": {
+        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN XI (1442)",
+        "date": "ĐÊM 4/8 ÂM LỊCH (7/9/1442) · LỆ CHI VIÊN",
+        "docType": "CHÍNH SỬ BIÊN NIÊN",
+        "headline": "Vua Lê Thái Tông đột ngột băng hà tại Trại Vải (Gia Bình, Bắc Ninh)",
+        "excerptBefore": "Xa giá về đến Lệ Chi Viên thuộc huyện Gia Định (nay là Gia Bình, Bắc Ninh). Đêm ấy vua thức cùng Nguyễn Thị Lộ,",
+        "highlightedText": "bỗng nhiên phát bệnh nặng rồi băng hà ngay trong đêm ở tuổi hai mươi.",
+        "excerptAfter": "Sử thần chép rõ sự việc xảy ra đột ngột ngoài kinh thành — không hề có một chữ nào nhắc đến truyền thuyết rắn báo oán."
+      }
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 4 — Đêm Định Mệnh Ở Lệ Chi Viên (Tháng 8/1442)",
+      "startFrame": 18105,
+      "durationFrames": 690,
+      "visual_module": "GeoMapV5",
+      "kicker": "NGÀY 5–6/8 ÂM LỊCH · BÍ MẬT TRONG ĐÊM",
+      "headline": "Giấu Tang Suốt Đường Về Kinh Thành Đông Kinh",
+      "statCallout": "PHÁT TANG NGÀY 6/8 ÂL",
+      "narration": "Nghe tới khúc này các bạn thấy cấn cấn chưa? Các đại thần hộ giá lập tức giấu kín tin vua mất, rước gấp linh cữu xuyên đêm từ Lệ Chi Viên về Đông Kinh. Tới mùng sáu tháng tám âm lịch, khi lập hoàng tử Bang Cơ mới hai tuổi lên ngôi Lê Nhân Tông, triều đình mới phát tang.",
+      "highlight_words": [
+        "cấn",
+        "giấu",
+        "kín",
+        "Đông",
+        "Kinh",
+        "Bang",
+        "Cơ",
+        "hai",
+        "tuổi",
+        "Lê",
+        "Nhân",
+        "Tông",
+        "phát",
+        "tang"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.21,
+          21.05
+        ],
+        "center": [
+          105.98,
+          21.04
+        ],
+        "fromScale": 7800,
+        "scale": 8800,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Lệ Chi Viên",
+            "lon": 106.21,
+            "lat": 21.05,
+            "tag": "BĂNG HÀ ĐÊM 4/8 ÂL",
+            "isDanger": true
+          },
+          {
+            "label": "Đông Kinh (Hoàng cung)",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "PHÁT TANG 6/8 · BẮT GIAM",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              106.21,
+              21.05
+            ],
+            "via": [
+              106.03,
+              21.04
+            ],
+            "to": [
+              105.85,
+              21.03
+            ],
+            "label": "Rước kín linh cữu trong đêm về Đông Kinh",
+            "color": "#DC2626",
+            "dashed": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b25_relief.jpg",
+          "bounds": [
+            98.4375,
+            13.9234,
+            115.3125,
+            29.53523
+          ],
+          "zoom": 7
+        }
+      }
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 4 — Đêm Định Mệnh Ở Lệ Chi Viên (Tháng 8/1442)",
+      "startFrame": 18795,
+      "durationFrames": 735,
+      "visual_module": "LineChart",
+      "kicker": "12 NGÀY ĐỊNH MỆNH · 7 NGÀY XÉT XỬ THẦN TỐC",
+      "headline": "Tốc Độ Kết Án Bất Thường Nhất Trong Lịch Sử Tố Tụng Đại Việt",
+      "statCallout": "4/8 → 16/8 ÂM LỊCH (12 NGÀY)",
+      "narration": "Tới khúc này mình đọc chính sử mà lạnh sống lưng thật sự. Bà Nguyễn Thị Lộ bị bắt tra khảo, rồi lệnh bắt ập xuống Nguyễn Trãi. Từ hôm phát tang mùng sáu tới hành hình mười sáu tháng tám, phiên tòa khép kín chạy vỏn vẹn khoảng bảy ngày! Không đối chất, không tự bào chữa — các bạn thấy có mùi không?",
+      "highlight_words": [
+        "lạnh",
+        "sống",
+        "lưng",
+        "khép",
+        "kín",
+        "bảy",
+        "ngày",
+        "đối",
+        "chất",
+        "bào",
+        "chữa"
+      ],
+      "cow_mood": "shocked",
+      "visualProps": {
+        "title": "Đồng Hồ 12 Ngày Từ Biến Cố Đến Pháp Trường (Tháng 8 ÂL / 1442)",
+        "subtitle": "BIÊN NIÊN NGÀY ÂM LỊCH · MỨC ĐỘ KHẨN CẤP ÁN TỐ TỤNG",
+        "unit": "",
+        "thresholdValue": 70,
+        "thresholdLabel": "BÁO ĐỘNG ĐỎ · ÁN TỬ KHÉP KÍN",
+        "points": [
+          {
+            "label": "4/8 ÂL",
+            "value": 30,
+            "callout": "Vua băng hà"
+          },
+          {
+            "label": "6/8 ÂL",
+            "value": 55,
+            "callout": "Phát tang · Lập vua 2 tuổi"
+          },
+          {
+            "label": "8/8 ÂL",
+            "value": 78,
+            "callout": "Bắt Nguyễn Thị Lộ & Nguyễn Trãi",
+            "isDanger": true
+          },
+          {
+            "label": "12/8 ÂL",
+            "value": 92,
+            "callout": "Xét xử khép kín (~7 ngày)",
+            "isDanger": true
+          },
+          {
+            "label": "16/8 ÂL",
+            "value": 100,
+            "callout": "Hành hình tru di tam tộc",
+            "isDanger": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4 — Đêm Định Mệnh Ở Lệ Chi Viên (Tháng 8/1442)",
+      "startFrame": 19530,
+      "durationFrames": 795,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "NGÀY 16 THÁNG 8 ÂM LỊCH · 19/9/1442",
+      "headline": "Pháp Trường Đẫm Lệ & Bản Án Tru Di Tam Tộc",
+      "statCallout": "19/9/1442 · ĐẠI ÁN LỊCH SỬ",
+      "narration": "Ngày mười sáu tháng tám âm lịch năm Nhâm Tuất, vị đại công thần từng cứu cả giang sơn bước lên pháp trường. Cùng chịu án tru di tam tộc với cụ là bà Nguyễn Thị Lộ và cả ba dòng họ. Giữa cơn bão máu lửa, chỉ bà Phạm Thị Mẫn đang mang thai kịp trốn vào Nam, giữ lại giọt máu duy nhất Nguyễn Anh Vũ.",
+      "highlight_words": [
+        "mười",
+        "sáu",
+        "tháng",
+        "tám",
+        "tru",
+        "di",
+        "tam",
+        "tộc",
+        "Phạm",
+        "Thị",
+        "Mẫn",
+        "Nguyễn",
+        "Anh",
+        "Vũ"
+      ],
+      "cow_mood": "solemn",
+      "source_credit": "Di tích Lệ Chi Viên · Xã Đại Lai, huyện Gia Bình, tỉnh Bắc Ninh",
+      "visualProps": {
+        "center": [
+          106.21,
+          21.05
+        ],
+        "depthText": "1442",
+        "storyTakeaway": "16/8 âm lịch (19/9/1442): Án tru di tam tộc — Chỉ còn một người thiếp mang thai trốn thoát về Nam"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 5 — Phá Án Lịch Sử: Chính Sử vs Truyền Thuyết Rắn Báo Oán",
+      "startFrame": 20325,
+      "durationFrames": 735,
+      "visual_module": "NewspaperZoom",
+      "kicker": "CHƯƠNG 5 · GIẢI MÃ LỚP SƯƠNG MÙ DÃ SỬ",
+      "headline": "Truyền Thuyết Rắn Báo Oán Hoàn Toàn Không Có Trong Chính Sử",
+      "statCallout": "DÃ SỬ DÂN GIAN ≠ CHÍNH SỬ",
+      "narration": "Giờ tụi mình mở hồ sơ phá án nhé! Hồi nhỏ đi học kiểu gì tụi mình cũng nghe truyền thuyết rắn báo oán ở Nhị Khê đúng không? Lúc bé nghe rợn người thật, nhưng lớn lên lật Đại Việt Sử Ký Toàn Thư ra tra từng trang thì... ủa, không có một chữ nào luôn! Đó hoàn toàn là dã sử dân gian.",
+      "highlight_words": [
+        "rắn",
+        "báo",
+        "oán",
+        "Nhị",
+        "Khê",
+        "Toàn",
+        "Thư",
+        "không",
+        "dã",
+        "sử",
+        "dân",
+        "gian"
+      ],
+      "cow_mood": "detective",
+      "visualProps": {
+        "masthead": "PHÂN ĐỊNH SỬ LIỆU · CHÍNH SỬ VS DÃ SỬ DÂN GIAN",
+        "date": "KIỂM CHỨNG NGUỒN GỐC TƯ LIỆU",
+        "docType": "ĐÍNH CHÍNH SỬ HỌC",
+        "headline": "Giai thoại “rắn báo oán / Nguyễn Thị Lộ hóa rắn” là sáng tác dân gian đời sau",
+        "excerptBefore": "Chính sử Đại Việt Sử Ký Toàn Thư chỉ ghi sự kiện lịch sử có thật: đêm 4/8/1442 vua băng hà tại Lệ Chi Viên, án 16/8/1442 và chiếu minh oan 1464.",
+        "highlightedText": "Hoàn toàn KHÔNG có chi tiết rắn báo oán hay yêu quái trong chính sử.",
+        "excerptAfter": "Dã sử ra đời như một cách dân gian giải thích nỗi oan quá phi lý mà thời phong kiến không dám nói thẳng."
+      }
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 5 — Phá Án Lịch Sử: Chính Sử vs Truyền Thuyết Rắn Báo Oán",
+      "startFrame": 21060,
+      "durationFrames": 720,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "TÂM LÝ DÂN GIAN THỜI PHONG KIẾN",
+      "headline": "Vì Sao Người Xưa Phải Mượn Chuyện Huyền Bí Để Kể Về Lệ Chi Viên?",
+      "statCallout": "NỖI ĐAU KHÔNG THỂ NÓI THẲNG",
+      "narration": "Khoan đã, tụi mình dừng lại nghĩ thử một giây nhé: sao người xưa kể chuyện rắn? Hóa ra ông bà mình thâm thúy lắm. Thời vua chúa làm sao ai dám thẳng mặt tố cáo quyền thần giết oan công thần. Lương tâm nhân dân tin Nguyễn Trãi vô tội, nên mượn chuyện rắn để thương xót cụ một cách an toàn.",
+      "highlight_words": [
+        "thâm",
+        "thúy",
+        "lương",
+        "tâm",
+        "vô",
+        "tội",
+        "rắn",
+        "thương",
+        "xót",
+        "an",
+        "toàn"
+      ],
+      "cow_mood": "explaining",
+      "source_credit": "Tư liệu văn hóa dân gian · Vùng Nhị Khê – Tây Hồ (Hà Nội)",
+      "visualProps": {
+        "center": [
+          105.82,
+          21.06
+        ],
+        "depthText": "DÃ SỬ",
+        "storyTakeaway": "Không thể công khai chỉ trích hoàng tộc đương triều → Dân gian mượn truyền thuyết để giữ nỗi thương tiếc"
+      }
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 5 — Phá Án Lịch Sử: Chính Sử vs Truyền Thuyết Rắn Báo Oán",
+      "startFrame": 21780,
+      "durationFrames": 720,
+      "visual_module": "BarChart",
+      "kicker": "PHÉP THỬ ĐIỀU TRA SỐ 1 · ĐỘNG CƠ & LỢI ÍCH",
+      "headline": "Nếu Vua Lê Thái Tông Mất: Ai Mất Tất Cả, Ai Nắm Trọn Quyền Lực?",
+      "statCallout": "CÁN CÂN ĐỘNG CƠ NĂM 1442",
+      "narration": "Gạt sương mù truyền thuyết đi, phép thử đầu tiên: ai có động cơ? Nguyễn Trãi lúc ấy đã sáu mươi hai tuổi, còn Lê Thái Tông là chỗ dựa duy nhất bảo vệ cụ. Vua mất, cụ rơi thẳng vào miệng cọp. Có bậc mưu lược nào tự xóa sổ tấm khiên duy nhất để kéo ba họ vào chỗ chết không?",
+      "highlight_words": [
+        "động",
+        "cơ",
+        "chỗ",
+        "dựa",
+        "miệng",
+        "cọp",
+        "tấm",
+        "khiên",
+        "chỗ",
+        "chết"
+      ],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "Phân Tích Cán Cân Lợi Ích Sau Cái Chết Đột Ngột Của Vua (8/1442)",
+        "subtitle": "LOGIC ĐIỀU TRA SỬ HỌC · ĐÁNH GIÁ MỨC ĐỘ TÁC ĐỘNG",
+        "unit": "%",
+        "bars": [
+          {
+            "label": "Động cơ sát hại vua của Nguyễn Trãi (mất chỗ dựa duy nhất)",
+            "value": 0,
+            "displayValue": "0% — Vô lý"
+          },
+          {
+            "label": "Rủi ro bị thanh trừng của phe văn thần khi vua mất",
+            "value": 95,
+            "displayValue": "Cực cao",
+            "isDanger": true
+          },
+          {
+            "label": "Quyền lực tập trung vào nhóm đại thần & hậu cung nhiếp chính",
+            "value": 100,
+            "displayValue": "Toàn quyền",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 5 — Phá Án Lịch Sử: Chính Sử vs Truyền Thuyết Rắn Báo Oán",
+      "startFrame": 22500,
+      "durationFrames": 780,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "PHÉP THỬ ĐIỀU TRA SỐ 2 · SÓNG NGẦM HẬU CUNG",
+      "headline": "Cuộc Chiến Ngôi Thái Tử Giữa Hai Vị Phi Tần Trong Hoàng Cung",
+      "statCallout": "BANG CƠ VS TƯ THÀNH",
+      "narration": "Phép thử thứ hai còn gay cấn hơn: sóng ngầm hậu cung. Nhiều nhà sử học hiện đại chỉ ra cuộc tranh ngôi Thái tử giữa hai vị phi tần trong cung. Một bên là Thần phi Nguyễn Thị Anh, mẹ Lê Nhân Tông. Bên kia là Tiệp dư Ngô Thị Ngọc Dao, mẹ Lê Thánh Tông — người từng được vợ chồng Nguyễn Trãi ra tay che chở.",
+      "highlight_words": [
+        "hậu",
+        "cung",
+        "Thái",
+        "tử",
+        "Nguyễn",
+        "Thị",
+        "Anh",
+        "Ngô",
+        "Thị",
+        "Ngọc",
+        "Dao",
+        "che",
+        "chở"
+      ],
+      "cow_mood": "detective",
+      "source_credit": "Hoàng thành Thăng Long · Khảo cứu sử học hiện đại về hậu cung Lê sơ",
+      "visualProps": {
+        "center": [
+          105.84,
+          21.03
+        ],
+        "depthText": "HẬU CUNG",
+        "storyTakeaway": "Sử học nhận định: Vợ chồng Nguyễn Trãi từng che chở mẹ con Lê Tư Thành → Xung đột trực tiếp phe nhiếp chính"
+      }
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 5 — Phá Án Lịch Sử: Chính Sử vs Truyền Thuyết Rắn Báo Oán",
+      "startFrame": 23280,
+      "durationFrames": 735,
+      "visual_module": "NewspaperZoom",
+      "kicker": "PHÉP THỬ ĐIỀU TRA SỐ 3 · Y HỌC & CHÍNH TRỊ",
+      "headline": "Bạo Bệnh Đột Ngột & Nhu Cầu Một “Vật Tế Thần” Để Khóa Miệng Triều Đình",
+      "statCallout": "KHÔNG CẦN RẮN · CHỈ CẦN QUYỀN LỰC",
+      "narration": "Về y học, nói công tâm chính sử thế kỷ mười lăm không đủ chứng cứ khẳng định vua mất vì sốt rét ác tính, đột quỵ hay đầu độc. Nhưng có một điều rõ mồn một. Khi vua trẻ băng hà đột ngột, phe cầm quyền cần ngay một vật tế thần để dập nghi vấn và nhổ tận gốc phái văn thần.",
+      "highlight_words": [
+        "y",
+        "học",
+        "đột",
+        "quỵ",
+        "đầu",
+        "độc",
+        "vật",
+        "tế",
+        "thần",
+        "nhổ",
+        "tận",
+        "gốc"
+      ],
+      "cow_mood": "skeptical",
+      "visualProps": {
+        "masthead": "TỔNG HỢP NHẬN ĐỊNH SỬ HỌC HIỆN ĐẠI · VỤ ÁN LỆ CHI VIÊN",
+        "date": "KHÁCH QUAN · MINH BẠCH CHỨNG CỨ",
+        "docType": "KẾT LUẬN ĐIỀU TRA",
+        "headline": "Cái chết đột ngột của nhà vua bị biến thành công cụ thanh trừng chính trị",
+        "excerptBefore": "Dù nguyên nhân y học cụ thể đêm 4/8/1442 (bạo bệnh, trúng phong hay đầu độc cung đình) khó xác tín tuyệt đối,",
+        "highlightedText": "bản án xét xử thần tốc trong ~7 ngày chứng minh đây là cuộc thanh trừng phe phái triệt để.",
+        "excerptAfter": "Mọi giả thuyết về âm mưu hậu cung đều được giới sử học phân tách rõ với phần chính sử đã xác nhận."
+      }
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 5 — Phá Án Lịch Sử: Chính Sử vs Truyền Thuyết Rắn Báo Oán",
+      "startFrame": 24015,
+      "durationFrames": 705,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÀI HỌC TỈNH TÁO CỦA LỊCH SỬ",
+      "headline": "Bi Kịch Của Cơ Chế Quyền Lực Không Có Sự Kiểm Soát",
+      "statCallout": "OAN KHUẤT KHÔNG PHẢI DO ĐỊNH MỆNH",
+      "narration": "Tới đây mình mới thấy sự thật còn đau lòng hơn chuyện rắn báo oán gấp trăm lần. Lệ Chi Viên chẳng phải lời nguyền siêu nhiên, mà là bi kịch rất con người của lòng đố kỵ, đấu đá phe phái và nền tố tụng thiếu kiểm soát. Nhưng may là, bánh xe công lý cuối cùng vẫn quay lại.",
+      "highlight_words": [
+        "siêu",
+        "nhiên",
+        "đố",
+        "kỵ",
+        "phe",
+        "phái",
+        "kiểm",
+        "soát",
+        "công",
+        "lý"
+      ],
+      "cow_mood": "solemn",
+      "source_credit": "Bò Học Lịch Sử · Hồ sơ Điều tra Lệ Chi Viên (1442)",
+      "visualProps": {
+        "center": [
+          106.21,
+          21.05
+        ],
+        "depthText": "SỰ THẬT",
+        "storyTakeaway": "Không có lời nguyền siêu nhiên — Chỉ có bi kịch phe phái & một cơ chế tố tụng thiếu kiểm soát"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 6 — Chiếu Minh Oan 1464 & Ánh Sao Khuê Ngàn Năm",
+      "startFrame": 24720,
+      "durationFrames": 645,
+      "visual_module": "BarChart",
+      "kicker": "CHƯƠNG 6 · 22 NĂM CHỜ CÔNG LÝ (1442–1464)",
+      "headline": "Hai Mươi Hai Năm Trong Bóng Tối Trước Ngày Ánh Sáng Trở Về",
+      "statCallout": "22 NĂM CHỜ MINH OAN",
+      "narration": "Hai mươi hai năm — đúng bằng tuổi thơ tới lúc tốt nghiệp đại học thời nay — cái tên Nguyễn Trãi bị phủ kín trong im lặng. Tới năm một nghìn bốn trăm sáu mươi, hoàng tử Tư Thành lên ngôi Lê Thánh Tông, mở kỷ nguyên thịnh trị và lật lại hồ sơ Lệ Chi Viên.",
+      "highlight_words": [
+        "Hai",
+        "mươi",
+        "hai",
+        "năm",
+        "đại",
+        "học",
+        "Lê",
+        "Thánh",
+        "Tông",
+        "lật",
+        "lại",
+        "hồ",
+        "sơ"
+      ],
+      "cow_mood": "calculating",
+      "visualProps": {
+        "title": "Dòng Thời Gian Khắc Cốt Ghi Tâm Của Cuộc Đời & Di Sản Nguyễn Trãi",
+        "subtitle": "CHÍNH SỬ ĐẠI VIỆT SỬ KÝ TOÀN THƯ · ĐƠN VỊ: NĂM",
+        "unit": " năm",
+        "bars": [
+          {
+            "label": "Mười năm khởi nghĩa Lam Sơn (1418–1428)",
+            "value": 10,
+            "displayValue": "10 năm"
+          },
+          {
+            "label": "Từ Bình Ngô Đại Cáo đến án Lệ Chi Viên (1428–1442)",
+            "value": 14,
+            "displayValue": "14 năm",
+            "isDanger": true
+          },
+          {
+            "label": "Đằng đẵng chờ chiếu minh oan (1442–1464)",
+            "value": 22,
+            "displayValue": "22 năm",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 6 — Chiếu Minh Oan 1464 & Ánh Sao Khuê Ngàn Năm",
+      "startFrame": 25365,
+      "durationFrames": 825,
+      "visual_module": "NewspaperZoom",
+      "kicker": "THÁNG 7 NĂM GIÁP THÂN · NĂM 1464",
+      "headline": "Chiếu Minh Oan Lịch Sử Của Vua Lê Thánh Tông",
+      "statCallout": "TRUY TẶNG TÁN TRÙ BÁ",
+      "narration": "Tháng bảy năm Giáp Thân, tức năm một nghìn bốn trăm sáu mươi tư, vua Lê Thánh Tông xuống chiếu minh oan cho Nguyễn Trãi. Nhà vua truy tặng tước Tán Trù bá — tước phong bậc đại công thần để khôi phục danh dự — và cấp một trăm mẫu ruộng tế. Vua còn sai tìm hậu duệ Nguyễn Anh Vũ về bổ làm quan Tri huyện, tức người đứng đầu một huyện.",
+      "highlight_words": [
+        "Giáp",
+        "Thân",
+        "chiếu",
+        "minh",
+        "oan",
+        "Tán",
+        "Trù",
+        "bá",
+        "Nguyễn",
+        "Anh",
+        "Vũ",
+        "Tri",
+        "huyện"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "masthead": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ · BẢN KỶ QUYỂN XII (1464)",
+        "date": "THÁNG 7 NĂM GIÁP THÂN (1464) · QUANG THUẬN THỨ 5",
+        "docType": "CHIẾU MINH OAN HOÀNG ĐẾ",
+        "headline": "Vua Lê Thánh Tông minh oan cho Nguyễn Trãi, tìm hậu duệ Nguyễn Anh Vũ bổ làm quan",
+        "excerptBefore": "Sau 22 năm oan khuất, vua Lê Thánh Tông xuống chiếu tẩy oan, truy tặng tước Tán Trù bá, cấp 100 mẫu ruộng tế, và đề thơ bất hủ:",
+        "highlightedText": "“Ức Trai tâm thượng quang khuê tảo” — Tấm lòng Ức Trai sáng tựa sao Khuê.",
+        "excerptAfter": "Cậu bé Nguyễn Anh Vũ — giọt máu còn sót lại năm 1442 — được tìm thấy và bổ nhiệm làm Tri huyện."
+      }
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 6 — Chiếu Minh Oan 1464 & Ánh Sao Khuê Ngàn Năm",
+      "startFrame": 26190,
+      "durationFrames": 825,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "ỨC TRAI TÂM THƯỢNG QUANG KHUÊ TẢO",
+      "headline": "Ngọn Đèn Sao Khuê & Hành Trình Gìn Giữ Ức Trai Di Tập",
+      "statCallout": "SÁNG TỰA SAO KHUÊ",
+      "narration": "Chính Lê Thánh Tông tự tay đề tặng bảy chữ vàng khiến hậu thế đọc mà rưng rưng. Đó là câu: Ức Trai tâm thượng quang khuê tảo — tấm lòng sáng tựa sao Khuê. Nhà vua còn lệnh sưu tầm di thảo — tức những bản viết tay còn sót lại — làm nên Ức Trai di tập. Quyền lực giết được một con người, nhưng không bao giờ giết nổi tư tưởng nhân nghĩa.",
+      "highlight_words": [
+        "Ức",
+        "Trai",
+        "quang",
+        "khuê",
+        "tảo",
+        "sao",
+        "Khuê",
+        "di",
+        "tập",
+        "tư",
+        "tưởng",
+        "nhân",
+        "nghĩa"
+      ],
+      "cow_mood": "solemn",
+      "source_credit": "Tượng đài & Đền thờ Nguyễn Trãi · Di tích Côn Sơn (Hải Dương)",
+      "visualProps": {
+        "center": [
+          106.38,
+          21.15
+        ],
+        "depthText": "SAO KHUÊ",
+        "storyTakeaway": "“Ức Trai tâm thượng quang khuê tảo” — Quyền lực có thể giết một con người, không thể giết tư tưởng!"
+      }
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 6 — Chiếu Minh Oan 1464 & Ánh Sao Khuê Ngàn Năm",
+      "startFrame": 27015,
+      "durationFrames": 795,
+      "visual_module": "GeoMapV5",
+      "kicker": "DI SẢN 600 NĂM · DANH NHÂN VĂN HÓA THẾ GIỚI",
+      "headline": "Từ Nhị Khê, Lam Sơn, Côn Sơn Đến Tầm Vóc Nhân Loại",
+      "statCallout": "UNESCO TÔN VINH · 1980",
+      "narration": "Nhìn bản đồ đời cụ từ Nhị Khê, Ải Nam Quan, Lam Sơn, Thăng Long đến Côn Sơn và Lệ Chi Viên, thế hệ trẻ tụi mình mới thấm. Sử không phải con số khô khan, mà là trái tim kiêu hãnh vì dân. Năm một nghìn chín trăm tám mươi, tổ chức văn hóa giáo dục Liên Hợp Quốc tôn vinh cụ là Danh nhân văn hóa thế giới.",
+      "highlight_words": [
+        "Nhị",
+        "Khê",
+        "Lam",
+        "Sơn",
+        "Thăng",
+        "Long",
+        "Côn",
+        "Sơn",
+        "thế",
+        "hệ",
+        "trẻ",
+        "Danh",
+        "nhân",
+        "văn",
+        "hóa"
+      ],
+      "cow_mood": "amazed",
+      "visualProps": {
+        "projection": "vietnam",
+        "fromCenter": [
+          106.1,
+          21.05
+        ],
+        "center": [
+          105.95,
+          20.65
+        ],
+        "fromScale": 6200,
+        "scale": 4400,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "label": "Ải Nam Quan",
+            "lon": 106.71,
+            "lat": 21.97,
+            "tag": "1407 · LỜI DẶN CHA"
+          },
+          {
+            "label": "Lam Sơn",
+            "lon": 105.38,
+            "lat": 19.91,
+            "tag": "1418 · BÌNH NGÔ SÁCH"
+          },
+          {
+            "label": "Thăng Long",
+            "lon": 105.85,
+            "lat": 21.03,
+            "tag": "1428 · BÌNH NGÔ ĐẠI CÁO"
+          },
+          {
+            "label": "Côn Sơn",
+            "lon": 106.38,
+            "lat": 21.15,
+            "tag": "1439 · CÔN SƠN CA"
+          },
+          {
+            "label": "Lệ Chi Viên",
+            "lon": 106.21,
+            "lat": 21.05,
+            "tag": "1442 → 1464 · MINH OAN",
+            "isDanger": true
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              106.71,
+              21.97
+            ],
+            "via": [
+              105.85,
+              21.03
+            ],
+            "to": [
+              105.38,
+              19.91
+            ],
+            "label": "Hành trình cứu nước (1407–1428)",
+            "color": "#FCD34D"
+          },
+          {
+            "from": [
+              105.85,
+              21.03
+            ],
+            "via": [
+              106.21,
+              21.05
+            ],
+            "to": [
+              106.38,
+              21.15
+            ],
+            "label": "Di sản bất tử 600 năm",
+            "color": "#E59824"
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/b37_relief.jpg",
+          "bounds": [
+            90.0,
+            5.61599,
+            123.75,
+            36.59789
+          ],
+          "zoom": 6
+        }
+      }
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 6 — Chiếu Minh Oan 1464 & Ánh Sao Khuê Ngàn Năm",
+      "startFrame": 27810,
+      "durationFrames": 780,
+      "visual_module": "ParallaxArchive25D",
+      "kicker": "BÒ HỌC LỊCH SỬ · GÓC NHÌN CỦA BẠN",
+      "headline": "Khoảnh Khắc Nào Trong Đời Nguyễn Trãi Khiến Bạn Day Dứt Nhất?",
+      "statCallout": "BÌNH LUẬN CÙNG BÒ SỬ GIA",
+      "narration": "Khép lại buổi kể chuyện hôm nay, mình muốn nghe cảm nhận của bạn! Khoảnh khắc nào trong đời cụ Nguyễn Trãi khiến bạn day dứt nhất? Là lời dặn Ải Nam Quan, ngòi bút Bình Ngô Đại Cáo, hay hai mươi hai năm chờ ánh sao Khuê? Hãy thả tim, đăng ký kênh Bò Học Lịch Sử và bình luận góc nhìn của bạn bên dưới nhé!",
+      "highlight_words": [
+        "Ải",
+        "Nam",
+        "Quan",
+        "Bình",
+        "Ngô",
+        "Đại",
+        "Cáo",
+        "sao",
+        "Khuê",
+        "Bò",
+        "Học",
+        "Lịch",
+        "Sử"
+      ],
+      "cow_mood": "explaining",
+      "source_credit": "Bò Học Lịch Sử · Hồ sơ Sử Việt Tập Dài (VH-L01)",
+      "visualProps": {
+        "center": [
+          106.38,
+          21.15
+        ],
+        "storyTakeaway": "Khoảnh khắc nào của Nguyễn Trãi khiến bạn day dứt nhất? Bình luận cùng Bò Học Lịch Sử!"
+      }
+    }
+  ]
+}

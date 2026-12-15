@@ -1,0 +1,268 @@
+{
+  "id": "VS-S09",
+  "episodeId": "VS-S09",
+  "channel": "vn-sport",
+  "format": "short",
+  "title": "Hậu Vệ Biên Bó Vào Trung Lộ: Vì Sao Hậu Vệ Cánh Lại Chạy Vào Giữa Sân?",
+  "subtitle": "SA BÀN 90' · GIẢI MÃ CHIẾN THUẬT HIỆN ĐẠI",
+  "fps": 30,
+  "totalFrames": 1800,
+  "audioFile": "audio/vs-s09-hau-ve-bien-bo-vao-trung-lo-la-gi.wav",
+  "english_terms": [
+    "Inverted Fullback",
+    "Box Midfield",
+    "Rest-Defense",
+    "Premier League"
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 240,
+      "pauseAfter": 0.5,
+      "visual_module": "BreakingNews",
+      "kicker": "SA BÀN CHIẾN THUẬT · NGOẠI HẠNG ANH",
+      "headline": "Vì Sao Hậu Vệ Cánh Thời Nay Lại Chạy Vào Giữa Sân?",
+      "statCallout": "HẬU VỆ BÓ TRONG",
+      "narration": "Hồi xưa hậu vệ cánh chỉ cần chạy dọc đường biên rồi tạt bổng. Sao bóng đá thời nay họ lại chạy ngược vào giữa sân đá như tiền vệ?",
+      "highlight_words": ["hậu vệ cánh", "đường biên", "chạy ngược vào giữa sân", "tiền vệ"],
+      "visualProps": {
+        "badge": "SA BÀN CHIẾN THUẬT",
+        "desk": "SA BÀN 90' · GIẢI MÃ ĐỘI HÌNH",
+        "depthText": "BÓ TRONG",
+        "newsHeadline": "Một bước di chuyển đảo ngược giáo trình hậu vệ cánh suốt năm mươi năm",
+        "ticker": "SA BÀN 90'  ◆  HẬU VỆ BIÊN BÓ VÀO TRUNG LỘ  ◆  ÁP ĐẢO 4 ĐÁNH 3  ◆  KHIÊN 5 NGƯỜI CHỐNG PHẢN CÔNG  ◆  ",
+        "facts": [
+          { "label": "VỊ TRÍ CŨ", "value": "BÁM BIÊN DỌC" },
+          { "label": "VAI TRÒ MỚI", "value": "TIỀN VỆ TRỤ" },
+          { "label": "LỢI THẾ", "value": "4 ĐÁNH 3" }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 240,
+      "durationFrames": 240,
+      "visual_module": "NewspaperZoom",
+      "kicker": "TỪ ĐIỂN SA BÀN · GIẢI NGHĨA",
+      "headline": "Hậu Vệ Biên Bó Vào Trung Lộ Hoạt Động Thế Nào?",
+      "statCallout": "4-3-3 → 3-2-5",
+      "narration": "Đó là bài hậu vệ biên bó vào trung lộ. Hậu vệ cánh không bám biên nữa, mà chạy vào giữa sân đứng cạnh tiền vệ trụ khi đội nhà cầm bóng.",
+      "highlight_words": ["hậu vệ biên bó vào trung lộ", "giữa sân", "tiền vệ trụ"],
+      "visualProps": {
+        "masthead": "TỪ ĐIỂN CHIẾN THUẬT · SA BÀN 90'",
+        "date": "PHÂN TÍCH ĐỘI HÌNH HIỆN ĐẠI",
+        "headline": "Biến Hình Đội Hình Ngay Khoảnh Khắc Kiểm Soát Bóng",
+        "excerptBefore": "Thay vì dâng cao bám sát vạch vôi, ",
+        "highlightedText": "hậu vệ cánh chạy ngược vào giữa sân đá như tiền vệ trung tâm",
+        "excerptAfter": " giúp đội nhà lập tức chuyển từ 4-3-3 sang khối 3-2-5 đầy uy lực."
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 480,
+      "durationFrames": 240,
+      "visual_module": "TacticalPitch",
+      "kicker": "LỢI ÍCH SỐ 1 · ÁP ĐẢO TUYẾN GIỮA",
+      "headline": "Bốn Tiền Vệ Đánh Ba — Chiếm Trọn Quyền Kiểm Soát",
+      "statCallout": "4 ĐÁNH 3 TRUNG LỘ",
+      "narration": "Mở sa bàn là thấy ngay ba lợi ích cực gắt. Một là tuyến giữa lập tức có bốn đánh ba, kiểm soát trọn nhịp trận đấu.",
+      "highlight_words": ["bốn tiền vệ đánh ba", "kiểm soát hoàn toàn"],
+      "visualProps": {
+        "matchTitle": "CHUYỂN ĐỔI 4-3-3 → KHỐI 4 TIỀN VỆ TRUNG LỘ",
+        "formation": "3-2-2-3 BOX",
+        "homeXg": 2.35,
+        "awayXg": 0.58,
+        "possessionHome": 66,
+        "statNote": "ÁP ĐẢO QUÂN SỐ 4 ĐÁNH 3 Ở GIỮA SÂN",
+        "boxLinkNumbers": [6, 8, 10, 2],
+        "telestratorNumbers": [2, 6],
+        "ballPath": [
+          { "t": 0.0, "x": 24, "y": 50, "loft": 0.1 },
+          { "t": 0.45, "x": 45, "y": 60, "loft": 0.2 },
+          { "t": 0.80, "x": 45, "y": 40, "loft": 0.2 },
+          { "t": 1.0, "x": 64, "y": 35, "loft": 0.3 }
+        ],
+        "players": [
+          { "number": 1, "label": "GK", "team": "home", "x": 8, "y": 50 },
+          { "number": 3, "label": "CB", "team": "home", "x": 26, "y": 24 },
+          { "number": 4, "label": "CB", "team": "home", "x": 24, "y": 50 },
+          { "number": 5, "label": "CB", "team": "home", "x": 26, "y": 76 },
+          { "number": 2, "label": "BÓ TRONG", "team": "home", "keyframes": [{"t":0,"x":28,"y":86},{"t":0.5,"x":44,"y":64},{"t":1,"x":45,"y":60}] },
+          { "number": 6, "label": "TRỤ", "team": "home", "x": 45, "y": 40 },
+          { "number": 8, "label": "CM", "team": "home", "x": 64, "y": 35 },
+          { "number": 10, "label": "CM", "team": "home", "x": 64, "y": 65 },
+          { "number": 7, "label": "CÁNH", "team": "home", "x": 76, "y": 14 },
+          { "number": 11, "label": "CÁNH", "team": "home", "x": 76, "y": 86 },
+          { "number": 9, "label": "ST", "team": "home", "x": 80, "y": 50 },
+          { "number": 14, "team": "away", "x": 55, "y": 34 },
+          { "number": 16, "team": "away", "x": 55, "y": 50 },
+          { "number": 18, "team": "away", "x": 55, "y": 66 }
+        ],
+        "arrows": [
+          { "from": [28, 86], "to": [45, 60], "dashed": false, "label": "BÓ TRUNG LỘ" }
+        ]
+      }
+    },
+    {
+      "id": "b04",
+      "startFrame": 720,
+      "durationFrames": 240,
+      "pauseAfter": 0.5,
+      "visual_module": "TacticalPitch",
+      "kicker": "LỢI ÍCH SỐ 2 · GIẢI PHÓNG CÁNH",
+      "headline": "Tiền Đạo Cánh Thoải Mái Đối Đầu Một Chọi Một",
+      "statCallout": "MỞ BIÊN 1 ĐẤU 1",
+      "narration": "Hai là tiền đạo cánh không bị dẫm chân ngoài biên, thoải mái đối đầu một chọi một với hậu vệ đối phương.",
+      "highlight_words": ["tiền đạo cánh", "một chọi một"],
+      "visualProps": {
+        "matchTitle": "HÚT ĐỐI THỦ VÀO GIỮA → MỞ BIÊN 1 CHỌI 1",
+        "formation": "MỞ CÁNH 1v1",
+        "homeXg": 2.52,
+        "awayXg": 0.52,
+        "possessionHome": 68,
+        "statNote": "KHOẢNG TRỐNG MÊNH MÔNG NGOÀI BIÊN",
+        "telestratorNumbers": [8, 7],
+        "ballPath": [
+          { "t": 0.0, "x": 45, "y": 60, "loft": 0.1 },
+          { "t": 0.45, "x": 64, "y": 35, "loft": 0.2 },
+          { "t": 1.0, "x": 82, "y": 14, "loft": 0.7 }
+        ],
+        "players": [
+          { "number": 4, "team": "home", "x": 28, "y": 50 },
+          { "number": 2, "label": "BÓ TRONG", "team": "home", "x": 45, "y": 60 },
+          { "number": 6, "label": "TRỤ", "team": "home", "x": 45, "y": 40 },
+          { "number": 8, "label": "CM", "team": "home", "x": 64, "y": 35 },
+          { "number": 7, "label": "CÁNH 1v1", "team": "home", "keyframes": [{"t":0,"x":74,"y":14},{"t":0.6,"x":80,"y":14},{"t":1,"x":85,"y":18}] },
+          { "number": 9, "label": "ST", "team": "home", "x": 80, "y": 50, "endX": 86, "endY": 48 },
+          { "number": 3, "label": "LB", "team": "away", "x": 76, "y": 24, "endX": 80, "endY": 20 },
+          { "number": 5, "team": "away", "x": 70, "y": 44 },
+          { "number": 6, "team": "away", "x": 68, "y": 58 }
+        ],
+        "arrows": [
+          { "from": [64, 35], "to": [82, 14], "dashed": true, "label": "CHUYỀN MỞ 1v1" }
+        ]
+      }
+    },
+    {
+      "id": "b05",
+      "startFrame": 960,
+      "durationFrames": 240,
+      "visual_module": "TacticalPitch",
+      "kicker": "LỢI ÍCH SỐ 3 · CHỐNG PHẢN CÔNG",
+      "headline": "Tấm Khiên Năm Người Khóa Chặt Trung Lộ Khi Mất Bóng",
+      "statCallout": "KHIÊN 3+2 AN TOÀN",
+      "narration": "Ba là khi mất bóng, ba trung vệ cùng hai tiền vệ trụ đã dựng sẵn tấm khiên năm người.",
+      "highlight_words": ["tấm khiên năm người", "khóa chặt trung lộ", "dập tắt phản công"],
+      "visualProps": {
+        "matchTitle": "BỐ TRÍ CHỐNG PHẢN CÔNG 3+2 NGAY KHI MẤT BÓNG",
+        "formation": "3+2 SHIELD",
+        "homeXg": 2.18,
+        "awayXg": 0.44,
+        "possessionHome": 65,
+        "statNote": "5 NGƯỜI ÁN NGỮ SẴN GIỮA SÂN",
+        "telestratorNumbers": [2, 6, 4],
+        "ballPath": [
+          { "t": 0.0, "x": 64, "y": 50, "loft": 0.1 },
+          { "t": 0.55, "x": 54, "y": 50, "loft": 0.2 },
+          { "t": 1.0, "x": 50, "y": 42, "loft": 0.2 }
+        ],
+        "players": [
+          { "number": 3, "label": "CB", "team": "home", "x": 32, "y": 28, "endX": 37, "endY": 32 },
+          { "number": 4, "label": "CB", "team": "home", "x": 30, "y": 50, "endX": 35, "endY": 50 },
+          { "number": 5, "label": "CB", "team": "home", "x": 32, "y": 72, "endX": 37, "endY": 68 },
+          { "number": 6, "label": "TRỤ", "team": "home", "keyframes": [{"t":0,"x":46,"y":40},{"t":0.6,"x":51,"y":45},{"t":1,"x":54,"y":47}] },
+          { "number": 2, "label": "BÓ TRONG", "team": "home", "keyframes": [{"t":0,"x":46,"y":60},{"t":0.6,"x":51,"y":55},{"t":1,"x":54,"y":53}] },
+          { "number": 10, "label": "PHẢN CÔNG", "team": "away", "x": 64, "y": 50, "endX": 54, "endY": 50 }
+        ],
+        "arrows": [
+          { "from": [51, 45], "to": [57, 49], "dashed": false, "label": "VÂY ÉP NGAY" }
+        ]
+      }
+    },
+    {
+      "id": "b06",
+      "startFrame": 1200,
+      "durationFrames": 180,
+      "visual_module": "BarChart",
+      "kicker": "HIỆU QUẢ DỮ LIỆU · NGOẠI HẠNG ANH",
+      "headline": "Tăng Kiểm Soát — Tăng 1v1 — Giảm Mạnh Bàn Thua Phản Công",
+      "statCallout": "-29% PHẢN CÔNG",
+      "narration": "Họ khóa chặt trung lộ và dập tắt phản công ngay lập tức.",
+      "highlight_words": ["cỗ máy kiểm soát bóng"],
+      "visualProps": {
+        "title": "HIỆU QUẢ CHIẾN THUẬT HẬU VỆ BÓ TRONG",
+        "subtitle": "CHỈ SỐ CẢI THIỆN SO VỚI ĐÁ CHỒNG BIÊN CỔ ĐIỂN",
+        "bars": [
+          { "label": "Kiểm soát khu vực giữa sân", "value": 82, "displayValue": "+18% hiệu quả", "highlight": true },
+          { "label": "Pha đối đầu 1v1 ngoài biên", "value": 90, "displayValue": "+31% cơ hội", "highlight": true },
+          { "label": "Số pha bị phản công trung lộ", "value": 36, "displayValue": "-29% rủi ro" }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1380,
+      "durationFrames": 180,
+      "visual_module": "PlayerStatCard",
+      "kicker": "HỒ SƠ KỸ NĂNG · VAI TRÒ LAI",
+      "headline": "Chân Chuyền Như Tiền Vệ — Phòng Ngự Như Trung Vệ",
+      "statCallout": "91% CHUYỀN CHUẨN",
+      "narration": "Bởi vậy hậu vệ cánh thời nay phải đọc không gian sắc bén như tiền vệ.",
+      "highlight_words": ["hậu vệ cánh hiện đại", "đọc không gian"],
+      "visualProps": {
+        "playerName": "HẬU VỆ BÓ TRONG",
+        "jerseyNumber": "02",
+        "clubSeason": "CHUẨN VAI TRÒ LAI NGOẠI HẠNG ANH",
+        "rating": "9.0",
+        "axes": [
+          { "label": "Chuyền chuẩn", "value": 92 },
+          { "label": "Thoát áp sát", "value": 89 },
+          { "label": "Đọc vị trí", "value": 94 },
+          { "label": "Chặn phản công", "value": 90 },
+          { "label": "Chuyển hướng", "value": 88 },
+          { "label": "Tranh chấp", "value": 85 }
+        ],
+        "kpis": [
+          { "label": "CHUYỀN CHUẨN", "value": "91%", "accent": true },
+          { "label": "THOÁT ÁP SÁT", "value": "89%" },
+          { "label": "ĐỌC VỊ TRÍ", "value": "94%" }
+        ]
+      }
+    },
+    {
+      "id": "b08",
+      "startFrame": 1560,
+      "durationFrames": 240,
+      "visual_module": "SocialBuzz",
+      "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
+      "headline": "Hậu Vệ Bó Trong Thông Minh Hay Chồng Biên Tốc Độ Cổ Điển?",
+      "statCallout": "57% VS 43%",
+      "narration": "Anh em thích hậu vệ bó trong hay chồng biên tốc độ? Hãy thả tim, đăng ký kênh và bình luận cùng Sa Bàn Chín Mươi nhé!",
+      "highlight_words": ["thả tim", "đăng ký kênh", "bình luận"],
+      "visualProps": {
+        "question": "Bạn chọn hậu vệ biên bó vào trung lộ hay chồng biên cổ điển?",
+        "proLabel": "BÓ TRONG HIỆN ĐẠI",
+        "conLabel": "CHỒNG BIÊN CỔ ĐIỂN",
+        "proPct": 57,
+        "votesLabel": "15.640 LƯỢT BÌNH CHỌN · SA BÀN 90'",
+        "posts": [
+          {
+            "author": "Mê Sa Bàn 90",
+            "handle": "@saban_tactics",
+            "stance": "BÓ TRONG",
+            "text": "Vừa áp đảo tuyến giữa vừa khóa chặt phản công — quá thực dụng cho bóng đá đỉnh cao!",
+            "isPro": true
+          },
+          {
+            "author": "Cánh Phải Tốc Độ",
+            "handle": "@wingback_vn",
+            "stance": "CHỒNG BIÊN",
+            "text": "Vẫn nhớ những pha dốc bóng tốc độ cao rồi tạt sớm cháy lưới của hậu vệ cánh cổ điển!",
+            "isPro": false
+          }
+        ]
+      }
+    }
+  ]
+}

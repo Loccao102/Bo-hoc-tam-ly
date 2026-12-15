@@ -560,9 +560,11 @@
           "uploaded_at": "2026-12-10T08:36:23.738124+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "quota_wait": true,
-          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-19T18:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:45:10.684482+00:00"
         }
       }
     },
@@ -592,8 +594,11 @@
           "uploaded_at": "2026-12-10T08:37:03.238822+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-20T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:45:28.861324+00:00"
         }
       }
     },
@@ -641,8 +646,11 @@
           "uploaded_at": "2026-12-10T08:39:09.801992+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-21T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:45:41.216589+00:00"
         }
       }
     },
@@ -672,8 +680,11 @@
           "uploaded_at": "2026-12-10T08:40:31.296544+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-21T18:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:45:54.103895+00:00"
         }
       }
     },
@@ -703,8 +714,11 @@
           "uploaded_at": "2026-12-10T08:41:09.546755+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-22T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:46:05.275029+00:00"
         }
       }
     },
@@ -734,8 +748,11 @@
           "uploaded_at": "2026-12-10T08:42:02.734930+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-22T18:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:46:27.725805+00:00"
         }
       }
     },
@@ -765,8 +782,11 @@
           "uploaded_at": "2026-12-14T02:36:24.312803+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-23T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:46:39.573300+00:00"
         }
       }
     },
@@ -797,7 +817,8 @@
         },
         "tiktok": {
           "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "quota_wait": true,
+          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
         }
       }
     },
@@ -1189,6 +1210,312 @@
           "video_id": "4VitfSNU73Q",
           "scheduled_at": "2026-12-31T20:00:00+07:00",
           "uploaded_at": "2026-12-14T02:31:44.251622+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-01T12:00:00+07:00",
+      "episode": "BHTL-S13",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Thiên kiến nhóm nội (Minimal Group): Chỉ cần tung đồng xu chia đội cũng đủ tạo phân biệt đối xử?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/W27DxZoTxyw",
+          "video_id": "W27DxZoTxyw",
+          "scheduled_at": "2027-01-01T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:47:24.506181+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1997005438349967",
+          "video_id": "1997005438349967",
+          "scheduled_at": "2027-01-01T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:47:44.151855+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-01T20:00:00+07:00",
+      "episode": "BHTL-L08",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Vì sao bạn luôn nói 'không sao đâu' dù trong lòng tức điên? Tâm lý People Pleaser",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/Vjs4ifdiUts",
+          "video_id": "Vjs4ifdiUts",
+          "scheduled_at": "2027-01-01T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:49:03.386141+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-02T12:00:00+07:00",
+      "episode": "BHTL-L08-S01",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao đi làm chỉ ngồi cười nói lịch sự cả ngày mà tối về lại mệt rã rời",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/X_-RGpmsJ3o",
+          "video_id": "X_-RGpmsJ3o",
+          "scheduled_at": "2027-01-02T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:49:26.810510+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/4406400402837494",
+          "video_id": "4406400402837494",
+          "scheduled_at": "2027-01-02T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:49:41.184976+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-02T20:00:00+07:00",
+      "episode": "BHTL-L08-S02",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Ngại từ chối vì sợ người ta giận Thực ra họ quên lời từ chối của bạn nhanh",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/GMCHzvb-_OM",
+          "video_id": "GMCHzvb-_OM",
+          "scheduled_at": "2027-01-02T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:50:08.503738+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1025992759949911",
+          "video_id": "1025992759949911",
+          "scheduled_at": "2027-01-02T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:50:24.190415+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-03T12:00:00+07:00",
+      "episode": "BHTL-S14",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng Pygmalion: Kỳ vọng của người xung quanh đang âm thầm nhào nặn năng lực của bạn!",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/z_YQS4Hprj0",
+          "video_id": "z_YQS4Hprj0",
+          "scheduled_at": "2027-01-03T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:51:10.001810+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/2299825434747209",
+          "video_id": "2299825434747209",
+          "scheduled_at": "2027-01-03T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:51:28.774724+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-03T20:00:00+07:00",
+      "episode": "BHTL-S24",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng Hào quang (Halo Effect): Tại sao người có ngoại hình sáng lại dễ được tin tưởng hơn?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/FhCPRnT8TWM",
+          "video_id": "FhCPRnT8TWM",
+          "scheduled_at": "2027-01-03T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:52:10.902272+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1964188158296616",
+          "video_id": "1964188158296616",
+          "scheduled_at": "2027-01-03T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:52:35.590935+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-04T12:00:00+07:00",
+      "episode": "BHTL-S28",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Lỗi quy kết cơ bản: Tại sao người khác đi trễ là do vô kỷ luật, còn mình là do kẹt xe?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/XE_KK2rNgUY",
+          "video_id": "XE_KK2rNgUY",
+          "scheduled_at": "2027-01-04T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:53:19.680238+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1812285516551084",
+          "video_id": "1812285516551084",
+          "scheduled_at": "2027-01-04T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:53:44.352735+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-04T20:00:00+07:00",
+      "episode": "BHTL-L09",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Vì sao càng trưởng thành, tình bạn càng dễ 'im lặng rồi mất hút' dù chẳng ai cãi nhau?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/2gCuD4t0T_Q",
+          "video_id": "2gCuD4t0T_Q",
+          "scheduled_at": "2027-01-04T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:55:01.518333+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-05T12:00:00+07:00",
+      "episode": "BHTL-L09-S01",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng Khoảng trống thiện cảm - Sau mỗi cuộc trò chuyện, người ta quý bạn",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/5N2Ohv3YfGk",
+          "video_id": "5N2Ohv3YfGk",
+          "scheduled_at": "2027-01-05T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:55:27.443233+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1502727765344121",
+          "video_id": "1502727765344121",
+          "scheduled_at": "2027-01-05T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:55:42.946755+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-05T20:00:00+07:00",
+      "episode": "BHTL-L09-S02",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Đừng ngại nhắn tin hỏi thăm bạn cũ - Một câu dạo này sao rồi khiến họ vui",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/oyAQefbAokk",
+          "video_id": "oyAQefbAokk",
+          "scheduled_at": "2027-01-05T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:56:09.149039+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1499579105683622",
+          "video_id": "1499579105683622",
+          "scheduled_at": "2027-01-05T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:56:24.247992+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-06T12:00:00+07:00",
+      "episode": "BHTL-S31",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng Google: Điện thoại đang biến trí nhớ bạn thành 'thư mục chỉ nhớ nơi tìm'!",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/vu8piD2Tinc",
+          "video_id": "vu8piD2Tinc",
+          "scheduled_at": "2027-01-06T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:57:09.326895+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/2033460220659880",
+          "video_id": "2033460220659880",
+          "scheduled_at": "2027-01-06T12:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:57:28.340709+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-06T20:00:00+07:00",
+      "episode": "BHTL-S36",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng IKEA: Tại sao bạn yêu món đồ tự lắp ráp hơn đồ mua sẵn đẹp hơn?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/ffZddXBYxHg",
+          "video_id": "ffZddXBYxHg",
+          "scheduled_at": "2027-01-06T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:58:17.870892+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1145677268232133",
+          "video_id": "1145677268232133",
+          "scheduled_at": "2027-01-06T20:00:00+07:00",
+          "uploaded_at": "2026-12-15T03:58:39.099829+00:00"
         }
       }
     }

@@ -1,0 +1,39 @@
+{
+  "channel": "vn-teardown",
+  "episode_id": "VT-S12",
+  "out_dir": "studio/public/art/vn-teardown/vt-s12",
+  "items": [
+    {
+      "filename": "insulated_tumbler_hero.jpg",
+      "source": "wikimedia",
+      "query": "Stainless steel insulated vacuum tumbler bottle",
+      "remove_bg": false,
+      "max_dim": 1400,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "stainless_steel_factory.jpg",
+      "source": "wikimedia",
+      "query": "Stainless steel bottle manufacturing factory",
+      "remove_bg": false,
+      "max_dim": 1400,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "tumbler_lid_seal_macro.jpg",
+      "source": "wikimedia",
+      "query": "Insulated bottle lid silicone gasket close up",
+      "remove_bg": false,
+      "max_dim": 1200,
+      "attribution": "Wikimedia Commons"
+    },
+    {
+      "filename": "tumbler_desk_setup.jpg",
+      "source": "wikimedia",
+      "query": "Reusable metal water bottle on desk with laptop",
+      "remove_bg": false,
+      "max_dim": 1400,
+      "attribution": "Wikimedia Commons"
+    }
+  ]
+}

@@ -412,9 +412,11 @@
           "uploaded_at": "2026-12-10T08:56:50.712708+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "quota_wait": true,
-          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-18T18:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:59:01.037347+00:00"
         }
       }
     },
@@ -434,6 +436,13 @@
           "video_id": "Bnb3kt4qfmM",
           "scheduled_at": "2026-12-19T11:30:00+07:00",
           "uploaded_at": "2026-12-10T08:57:13.725392+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-19T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:59:17.842623+00:00"
         }
       }
     },
@@ -453,6 +462,13 @@
           "video_id": "NfZamMlPXWU",
           "scheduled_at": "2026-12-19T18:30:00+07:00",
           "uploaded_at": "2026-12-10T08:57:37.850283+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-19T18:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:59:32.603398+00:00"
         }
       }
     },
@@ -472,6 +488,13 @@
           "video_id": "XuCrRPfc9jE",
           "scheduled_at": "2026-12-20T11:30:00+07:00",
           "uploaded_at": "2026-12-10T08:58:04.370543+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-20T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:59:42.873185+00:00"
         }
       }
     },
@@ -491,6 +514,13 @@
           "video_id": "oUJOuck8y6o",
           "scheduled_at": "2026-12-20T18:30:00+07:00",
           "uploaded_at": "2026-12-10T08:58:34.533684+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-20T18:30:00+07:00",
+          "uploaded_at": "2026-12-15T03:59:53.969897+00:00"
         }
       }
     },
@@ -510,6 +540,13 @@
           "video_id": "PH9EiK_F9og",
           "scheduled_at": "2026-12-21T11:30:00+07:00",
           "uploaded_at": "2026-12-10T08:59:01.402484+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-21T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T04:00:06.959354+00:00"
         }
       }
     },
@@ -529,6 +566,13 @@
           "video_id": "v850sSWofVY",
           "scheduled_at": "2026-12-21T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:32:19.573495+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-21T18:30:00+07:00",
+          "uploaded_at": "2026-12-15T04:00:18.852331+00:00"
         }
       }
     },
@@ -548,6 +592,13 @@
           "video_id": "s_KOhuf6J84",
           "scheduled_at": "2026-12-22T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:32:41.607285+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-22T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T04:00:29.495525+00:00"
         }
       }
     },
@@ -567,6 +618,13 @@
           "video_id": "pMufD4vIyMc",
           "scheduled_at": "2026-12-22T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:33:04.199746+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-22T18:30:00+07:00",
+          "uploaded_at": "2026-12-15T04:00:40.080443+00:00"
         }
       }
     },
@@ -586,6 +644,11 @@
           "video_id": "o7BEfdyvoMM",
           "scheduled_at": "2026-12-23T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:33:26.304508+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "quota_wait": true,
+          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
         }
       }
     },
@@ -700,6 +763,158 @@
           "video_id": "5WMcRCKC0_w",
           "scheduled_at": "2026-12-26T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:35:47.786463+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-26T19:00:00+07:00",
+      "episode": "LC-34",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Đóng gói 1 trang Portfolio chứng minh năng lực trong đúng 1 buổi tối (Notion + 60s)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/nqBFw4orkgU",
+          "video_id": "nqBFw4orkgU",
+          "scheduled_at": "2026-12-26T19:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:01:07.132130+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-27T11:30:00+07:00",
+      "episode": "LC-35",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Vì sao 90% người học AI kiểu xem clip đều không dùng được vào việc thật? (Tutorial Hell)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/pbnF4fV8f3I",
+          "video_id": "pbnF4fV8f3I",
+          "scheduled_at": "2026-12-27T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T04:01:31.865801+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-27T19:00:00+07:00",
+      "episode": "LC-36",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Quy trình viết email & đề xuất công việc sắc gọn, sạch mùi văn AI (3 bước thực chiến)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/YGeGhHjaVnY",
+          "video_id": "YGeGhHjaVnY",
+          "scheduled_at": "2026-12-27T19:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:01:58.421058+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-28T11:30:00+07:00",
+      "episode": "LC-37",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Bẫy 'ổn định giả': Ở 1 chỗ 3 năm nhưng thực chất chỉ có 1 năm kinh nghiệm lặp lại 3 lần",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/a2E318S9GPE",
+          "video_id": "a2E318S9GPE",
+          "scheduled_at": "2026-12-28T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T04:02:24.126104+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-28T19:00:00+07:00",
+      "episode": "LC-38",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Tự tạo bộ QA Checklist tự động trước khi bàn giao việc: Giảm 80% sửa đi sửa lại",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/ZMm9ONRB4-o",
+          "video_id": "ZMm9ONRB4-o",
+          "scheduled_at": "2026-12-28T19:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:02:50.707773+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-29T11:30:00+07:00",
+      "episode": "LC-39",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Kinh tế 1 người (Solopreneur) 2027: Vì sao đội 1–2 người làm ngang team 10 người?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/TNK3eBdn1gg",
+          "video_id": "TNK3eBdn1gg",
+          "scheduled_at": "2026-12-29T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T04:03:19.720285+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-29T19:00:00+07:00",
+      "episode": "LC-40",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Nhật ký xây thật: Sai lầm đốt tiền API oan & 4 chốt chặn khóa chi phí AI dưới 10 đô",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/omRaCy4y75I",
+          "video_id": "omRaCy4y75I",
+          "scheduled_at": "2026-12-29T19:00:00+07:00",
+          "uploaded_at": "2026-12-15T04:03:49.216602+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-30T11:30:00+07:00",
+      "episode": "LC-41",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách học công nghệ hoặc kỹ năng mới nhanh gấp 3 bằng phương pháp dạy ngược AI (Feynman)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/FQGgnNtc_d4",
+          "video_id": "FQGgnNtc_d4",
+          "scheduled_at": "2026-12-30T11:30:00+07:00",
+          "uploaded_at": "2026-12-15T04:04:19.955623+00:00"
         }
       }
     }

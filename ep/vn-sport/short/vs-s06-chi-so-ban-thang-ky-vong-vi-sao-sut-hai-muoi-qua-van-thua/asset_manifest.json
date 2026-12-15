@@ -1,0 +1,14 @@
+{
+  "episodeId": "VS-S06",
+  "channel": "vn-sport",
+  "copyrightPolicy": "0% match highlight video — 100% 2D/2.5D TacticalPitch + Opta-style charts + open-license static stadium photography",
+  "assets": [
+    {
+      "id": "football_pitch_penalty_box",
+      "type": "static_photo",
+      "query": "Football pitch penalty area top view stadium",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA / Public Domain"
+    }
+  ]
+}

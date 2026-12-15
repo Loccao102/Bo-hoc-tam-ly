@@ -5,7 +5,7 @@
 - **Pillar:** **Pillar 2 — Câu chuyện & Pillar 4 — Hào khí Yêu nước** *(Launch Wave — Tuần 1)*
 - **Engine:** `ENGINE_D_HISTORY_WAR_ROOM` (v6 Mixed-Media + `HistoricalQuoteIntro`)
 - **Format:** `SHORT` (9:16 · ~60s · VieNeu-TTS 1.0x)
-- **Word Count:** 166 từ
+- **Word Count:** 182 từ *(Giọng văn Gen Z Học Sử 70/30 · Quy đổi cổ ngữ hiện đại · CTA chuẩn)*
 - **English Terms:** `[]`
 - **Verified Evidence & Sources (Hồ sơ lưu trữ vs Hồi ký):**
   - **Hồ sơ lưu trữ hàng hải chính thức (*Archives Nationales d'Outre-Mer* — Pháp & Bảo tàng Hồ Chí Minh):**
@@ -20,7 +20,7 @@
 
 | Variant | Góc tiếp cận | Câu mở đầu (kèm `HistoricalQuoteIntro`) | Điểm |
 |---|---|---|---|
-| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Tôi muốn đi ra ngoài, xem họ làm thế nào, rồi trở về giúp đồng bào chúng ta. Trong ba giây, bạn có biết câu nói này gắn với bước ngoặt lịch sử nào không? [pause 0.8s]" | **15/15** |
+| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Tôi muốn đi ra ngoài, xem họ làm thế nào, rồi trở về giúp đồng bào. Trong ba giây, đố bạn câu này gắn bước ngoặt nào? [pause 0.8s]" | **15/15** |
 | **B** | Cú sốc hoàn cảnh | "Hai mươi mốt tuổi, không tiền bạc, không người bảo lãnh, một chàng trai Việt Nam đã bước lên con tàu buôn Pháp từ bến Nhà Rồng chỉ với hai bàn tay trắng." | **14/15** |
 | **C** | Chi tiết đắt giá | "Trong sổ lương thủy thủ một con tàu Pháp năm một nghìn chín trăm mười một, có một người phụ bếp Việt Nam ký tên Văn Ba — ít ai ngờ ba mươi năm sau anh sẽ thay đổi cả lịch sử dân tộc." | **15/15** |
 
@@ -29,21 +29,21 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 168 từ · Quote-Quiz Opener)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 182 từ · Quote-Quiz Opener · Gen Z Học Sử)
 
-Tôi muốn đi ra ngoài, xem họ làm thế nào, rồi trở về giúp đồng bào chúng ta. Trong ba giây, bạn có biết câu nói này gắn với bước ngoặt nào không? [pause 0.8s]
+Tôi muốn đi ra ngoài, xem họ làm thế nào, rồi trở về giúp đồng bào. Trong ba giây, đố bạn câu này gắn bước ngoặt nào?
 
-Đó là ngày mùng năm tháng sáu năm một nghìn chín trăm mười một tại bến Nhà Rồng, khi chàng trai hai mươi mốt tuổi Nguyễn Tất Thành bước lên tàu buôn Pháp.
+Mùng năm tháng sáu năm một nghìn chín trăm mười một tại bến Nhà Rồng! Hai mươi mốt tuổi tụi mình vừa ra trường, còn Nguyễn Tất Thành lên tàu buôn Pháp.
 
-Khi bạn thân hỏi lấy tiền đâu mà đi, anh giơ hai bàn tay lên khẳng định: tiền ở đây, làm bất cứ việc gì để sống và đi.
+Không tiền, không người đỡ đầu. Bạn hỏi lấy đâu tiền, anh giơ hai bàn tay đáp: tiền đây, làm mọi việc để sống và đi!
 
-Anh kính trọng các bậc tiền bối như Phan Bội Châu hay Phan Châu Trinh, nhưng quyết tìm một lối đi hoàn toàn mới.
+Anh kính trọng các tiền bối — những chí sĩ đi trước như Phan Bội Châu, Phan Châu Trinh — nhưng quyết tìm lối đi mới.
 
-Trong sổ lương tàu Pháp, anh đăng ký tên Văn Ba, làm phụ bếp khuân than, rửa chảo giữa lòng tàu nóng rực suốt một tháng vượt đại dương.
+Trong sổ lương tàu Pháp, anh ký tên Văn Ba, làm phụ bếp. Đó là chân khuân than, đốt lò, rửa chảo dưới hầm tàu nóng rực suốt một tháng vượt biển.
 
-Từ hai bàn tay trắng ấy, hành trình ba mươi năm tìm đường cứu nước bắt đầu.
+Từ hai bàn tay trắng ấy, hành trình ba mươi năm cứu nước bắt đầu.
 
-Bạn có đoán đúng ngay ba giây đầu không? Ở tuổi hai mươi mốt, điều gì làm bạn xúc động nhất? Bình luận nhé.
+Bạn đoán đúng chứ? Ở tuổi hai mươi mốt, chi tiết nào làm bạn xúc động nhất? Thả tim, đăng ký kênh và bình luận nhé!
 
 ---
 

@@ -5,7 +5,7 @@
 - **Pillar:** **Pillar 1 — Nhân vật (Characters)** *(Launch Wave — Tuần 2)*
 - **Engine:** `ENGINE_D_HISTORY_WAR_ROOM` (v6 Mixed-Media + `HistoricalQuoteIntro`)
 - **Format:** `SHORT` (9:16 · ~60s · VieNeu-TTS 1.0x)
-- **Word Count:** 168 từ
+- **Word Count:** 181 từ *(Giọng văn Gen Z Học Sử 70/30 · Quy đổi cổ ngữ hiện đại · CTA chuẩn)*
 - **English Terms:** `[]`
 - **Verified Evidence & Sources (Chính sử vs Dã sử):**
   - **Chính sử — *Đại Nam Chính Biên Liệt Truyện* (Sơ tập, quyển 30 — truyện Trần Quang Diệu & Bùi Thị Xuân) & *Đại Nam Thực Lục*:**
@@ -20,7 +20,7 @@
 
 | Variant | Góc tiếp cận | Câu mở đầu (kèm `HistoricalQuoteIntro`) | Điểm |
 |---|---|---|---|
-| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Ai về Bình Định mà coi, con gái Bình Định bỏ roi đi quyền. Trong ba giây, bạn có biết câu ca đất võ này gợi nhớ nữ tướng huyền thoại nào không? [pause 0.8s]" | **15/15** |
+| **A (LOCKED)** | Quote-Quiz 3 giây (Active Recall) | "Ai về Bình Định mà coi, con gái Bình Định bỏ roi đi quyền. Trong ba giây, đố bạn câu ca đất võ này nhắc nữ tướng nào? [pause 0.8s]" | **15/15** |
 | **B** | Cú sốc tượng binh | "Ít ai ngờ người cầm đầu đội quân voi chiến đáng sợ nhất nhà Tây Sơn lại là một nữ tướng sinh ra trên đất võ Bình Định." | **14/15** |
 | **C** | Cận cảnh trận Trấn Ninh | "Đầu năm một nghìn tám trăm linh hai tại lũy Trấn Ninh, giữa làn mưa đạn quân Nguyễn, một nữ tướng vẫn đánh trống thúc voi chiến lao thẳng vào vòng vây." | **14/15** |
 
@@ -29,21 +29,21 @@
 
 ---
 
-## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 168 từ · Quote-Quiz Opener)
+## TTS-Ready Vietnamese Narration (`VieNeu-TTS` — 181 từ · Quote-Quiz Opener · Gen Z Học Sử)
 
-Ai về Bình Định mà coi, con gái Bình Định bỏ roi đi quyền. Trong ba giây, bạn có biết câu ca đất võ này gợi nhớ nữ tướng huyền thoại nào không? [pause 0.8s]
+Ai về Bình Định mà coi, con gái Bình Định bỏ roi đi quyền. Trong ba giây, đố bạn câu ca đất võ này nhắc nữ tướng nào?
 
-Đó chính là Nữ Đô đốc Bùi Thị Xuân — biểu tượng bất khuất của nhà Tây Sơn!
+Nữ Đô đốc Bùi Thị Xuân — nữ tướng cầm quân ngang cấp Tư lệnh thời nay, biểu tượng thép của nhà Tây Sơn!
 
-Sinh ra trên đất võ Bình Định, bà nổi tiếng với tài thuần hóa và huấn luyện đội tượng binh voi chiến tinh nhuệ bậc nhất thời bấy giờ.
+Đọc sử khúc này tụi mình trầm trồ thật sự! Bà luyện đội tượng binh — tức đội voi chiến, vũ khí hạng nặng đáng sợ nhất chiến trường xưa.
 
-Chính sử Đại Nam Liệt Truyện ghi rõ đầu năm một nghìn tám trăm linh hai, bà trực tiếp chỉ huy voi chiến trong trận Trấn Ninh.
+Nể hơn là chính sử Đại Nam Liệt Truyện — sử sách của chính đối thủ triều Nguyễn — vẫn ghi nhận rõ ràng. Đầu năm một nghìn tám trăm linh hai, bà trực tiếp chỉ huy trận Trấn Ninh.
 
-Giữa lúc quân Tây Sơn bất lợi, bà đánh trống thúc voi xông thẳng vào trận địa, giữ vững khí thế đến tận phút cuối.
+Giữa lúc quân Tây Sơn thất thế, bà vẫn cưỡi voi đánh trống thúc quân xông thẳng vòng vây.
 
-Khi thất thế bị bắt đưa về Phú Xuân, đối mặt cái chết thảm khốc, nữ tướng vẫn hiên ngang không khuất phục.
+Bị bắt về Phú Xuân, đối mặt cái chết thảm khốc, nữ tướng vẫn hiên ngang bất khuất.
 
-Bạn có đoán đúng Bùi Thị Xuân ngay ba giây đầu không? Điều gì khiến bạn khâm phục nhất ở bà? Bình luận nhé.
+Bạn đoán đúng trong ba giây chứ? Điều gì ở Nữ Đô đốc làm bạn nể nhất? Thả tim, đăng ký kênh và bình luận nhé!
 
 ---
 
