@@ -41,6 +41,29 @@ def run(cmd: list[str], cwd: Path | None = None) -> None:
     subprocess.run([str(x) for x in cmd], cwd=str(cwd or ROOT), env=env, check=True)
 
 
+def run_remotion_render(base_cmd: list, concurrency: int, cwd: Path) -> None:
+    """Run a Remotion render command, retrying at lower concurrency on Windows Chrome 0xC0000005 crashes."""
+    attempts = [max(1, concurrency)]
+    if concurrency > 4:
+        attempts.append(4)
+    if min(attempts) > 2:
+        attempts.append(2)
+    last_err: subprocess.CalledProcessError | None = None
+    for idx, conc in enumerate(attempts):
+        cmd = [*base_cmd, "--concurrency", str(conc)]
+        if idx > 0:
+            print(f"[retry] Remotion crashed (exit {last_err.returncode if last_err else '?'}), retrying with --concurrency {conc}...", flush=True)
+        try:
+            run(cmd, cwd=cwd)
+            return
+        except subprocess.CalledProcessError as exc:
+            last_err = exc
+            if exc.returncode not in (3221225477, -1073741819, 1) or idx == len(attempts) - 1:
+                raise
+    if last_err:
+        raise last_err
+
+
 def render_outro_piano_wav(dest: Path, dur_s: float = 4.0, is_sleep: bool = False, is_loccao: bool = False) -> None:
     """Synthesize a clean warm Felt Piano / Rhodes arpeggio fadeout (ZERO stray voice!) for Short or Long-form Outros."""
     import numpy as np
@@ -106,15 +129,21 @@ def main() -> None:
     if not script.is_file():
         ap.error(f"Script not found: {script}")
 
-    emit_progress("import_dsl", 8, f"Parsing {script.name}")
-    run([sys.executable, ROOT / "pipeline" / "import_episode_dsl.py", script])
+    if script.suffix.lower() == ".json":
+        emit_progress("import_dsl", 8, f"Using prebuilt {script.name}")
+        episode = json.loads(script.read_text(encoding="utf-8"))
+        slug = str(episode.get("slug") or script.parent.name)
+        ep_dir = script.parent
+    else:
+        emit_progress("import_dsl", 8, f"Parsing {script.name}")
+        run([sys.executable, ROOT / "pipeline" / "import_episode_dsl.py", script])
 
-    import yaml
-    raw = script.read_text(encoding="utf-8")
-    fm = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.DOTALL).group(1))
-    slug = str(fm.get("slug") or script.stem)
-    ep_dir = resolve_episode_dir(slug)
-    episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
+        import yaml
+        raw = script.read_text(encoding="utf-8")
+        fm = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.DOTALL).group(1))
+        slug = str(fm.get("slug") or script.stem)
+        ep_dir = resolve_episode_dir(slug)
+        episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
 
     if not args.skip_tts and args.mode != "re_slice_shorts":
         emit_progress("tts", 18, f"Synthesizing voice ({episode['lang']})")
@@ -326,12 +355,12 @@ def main() -> None:
             cover_9 = out_thumb
 
         # Render 9:16 frames
-        run([
+        run_remotion_render([
             *remotion, "render", "src/index.ts", short_comp, pic,
             "--frames", f"{sf}-{ef}",
-            "--concurrency", str(args.concurrency), "--scale", str(args.scale),
+            "--scale", str(args.scale),
             "--muted", "--codec", "h264", "--crf", "18",
-        ], cwd=STUDIO)
+        ], int(args.concurrency), cwd=STUDIO)
 
         # Mux 9:16 with already linear-normalized Audio 01 + gentle Editorial/Felt Piano (ZERO double-loudnorm!)
         # Append channel-branded Short Outro + warm piano/Rhodes fadeout!

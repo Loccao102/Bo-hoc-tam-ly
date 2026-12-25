@@ -1,0 +1,287 @@
+{
+  "id": "VH-L04-S04",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "le_so_dynasty",
+  "shortTopic": "Lam Sơn & Chi Lăng 1427",
+  "title": "Chi Lăng: chiếc chai chết người cho viện binh nhà Minh",
+  "hookBanner": "CHI LĂNG: CÁI CHAI NHỐT 10 VẠN QUÂN",
+  "longHubId": "VH-L04",
+  "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2868,
+  "sliceSource": {
+    "longId": "VH-L04",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "sliceId": "VH-L04-S04",
+    "startBeat": "b27",
+    "endBeat": "b31",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b27",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 0,
+      "durationFrames": 629,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Giờ đến trận mình hứa với bạn từ đầu. Chi Lăng là một thung lũng hẹp ở Lạng Sơn, hai bên là núi đá, ở giữa là đường nhỏ và đầm lầy. Quân đông vào đây không phát huy được, chẳng khác gì cho cả đàn voi chui vào một cái chai. Và nghĩa quân chọn nơi này làm nấm mồ cho viện binh.",
+      "lines": [
+        {
+          "text": "Giờ đến trận mình hứa với bạn từ đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chi Lăng là một thung lũng hẹp ở Lạng Sơn, hai bên là núi đá, ở giữa là đường nhỏ và đầm lầy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân đông vào đây không phát huy được, chẳng khác gì cho cả đàn voi chui vào một cái chai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Và nghĩa quân chọn nơi này làm nấm mồ cho viện binh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/chi_lang_pass.jpg",
+        "photoTitle": "Ải Chi Lăng, Lạng Sơn",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "CỔ CHAI CHI LĂNG",
+        "noteText": "Núi hai bên · đường hẹp · đầm lầy giữa lối.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "hookBanner": "CHI LĂNG: CÁI CHAI NHỐT 10 VẠN QUÂN"
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 629,
+      "durationFrames": 574,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Phải giải thích hai khái niệm trước. Đánh viện là đánh đạo quân đến cứu thành, thay vì lao vào đập thành. Vây thành diệt viện là cứ vây quân trong thành cho chúng kiệt sức, rồi dồn lực tiêu diệt cánh quân cứu viện trên đường. Mất viện binh, quân trong thành coi như hết hy vọng.",
+      "lines": [
+        {
+          "text": "Phải giải thích hai khái niệm trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đánh viện là đánh đạo quân đến cứu thành, thay vì lao vào đập thành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Vây thành diệt viện là cứ vây quân trong thành cho chúng kiệt sức, rồi dồn lực tiêu diệt cánh quân cứu viện trên đường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mất viện binh, quân trong thành coi như hết hy vọng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "chalk_write"
+      ],
+      "chalkboard": {
+        "title": "Chiến Thuật Chi Lăng",
+        "subtitle": "BA KHÁI NIỆM CẦN NHỚ",
+        "bullets": [
+          "Đánh viện: Đánh đạo quân đến cứu thành",
+          "Vây thành diệt viện: Vây kín rồi bẻ gãy cánh cứu viện",
+          "Phục kích: Giấu quân, chờ địch lọt vào bẫy",
+          "Nhử địch: Giả thua để kéo địch vào chỗ hiểm"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 1203,
+      "durationFrames": 610,
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Tin nóng mùa thu năm một nghìn bốn trăm hai mươi bảy. Vua Minh sai Liễu Thăng cầm mười vạn quân, đi đường Quảng Tây. Còn Mộc Thạnh đem năm vạn quân đi đường Vân Nam, cùng tiến vào cứu Đông Quan. Quân đông, nhiều ngựa, đầy khí thế. Chỉ có điều Liễu Thăng quá tự tin vào bản thân mình.",
+      "lines": [
+        {
+          "text": "Tin nóng mùa thu năm một nghìn bốn trăm hai mươi bảy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Vua Minh sai Liễu Thăng cầm mười vạn quân, đi đường Quảng Tây.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Còn Mộc Thạnh đem năm vạn quân đi đường Vân Nam, cùng tiến vào cứu Đông Quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân đông, nhiều ngựa, đầy khí thế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chỉ có điều Liễu Thăng quá tự tin vào bản thân mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "su_gia_host",
+          "mood": "shocked",
+          "action": "talk"
+        },
+        "headline": "BÁO ĐỘNG: Viện Binh Minh Hai Đường Tiến Vào Đại Việt!",
+        "ticker": "LIỄU THĂNG · QUẢNG TÂY · MỘC THẠNH · VÂN NAM · MỤC TIÊU: GIẢI VÂY ĐÔNG QUAN"
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Đông quá trời!",
+        "delayFrames": 48
+      }
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 1813,
+      "durationFrames": 518,
+      "stage": "quote_night",
+      "shot": "thought_bubble",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Nguyễn Trãi tính từng bước. Ông muốn Liễu Thăng nghĩ ta yếu và dễ ăn, để hắn vội vàng. Nghĩa quân giả vờ thua, giả vờ lùi, thậm chí gửi thư nhún nhường. Ông đang chơi một ván tâm lý đúng chất tâm công: để địch tự cho mình đã thắng trước.",
+      "lines": [
+        {
+          "text": "Nguyễn Trãi tính từng bước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông muốn Liễu Thăng nghĩ ta yếu và dễ ăn, để hắn vội vàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân giả vờ thua, giả vờ lùi, thậm chí gửi thư nhún nhường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông đang chơi một ván tâm lý đúng chất tâm công: để địch tự cho mình đã thắng trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "tran_thu_do",
+          "label": "Nguyễn Trãi",
+          "mood": "thinking",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "yuan_soldier",
+          "label": "Liễu Thăng chủ quan",
+          "mood": "smug",
+          "action": "jump"
+        },
+        "bubbleText": "Cứ để hắn tưởng ta yếu...",
+        "bubbleStyle": "dream"
+      }
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 2331,
+      "durationFrames": 537,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Cuối mùa thu năm Đinh Mùi, Liễu Thăng dẫn quân tiền đạo vượt ải Pha Lũy rồi tiến vào Chi Lăng. Các toán nghĩa quân ra khiêu chiến rồi giả thua bỏ chạy, nhử hắn tiến sâu. Phía hai bên sườn núi, phục binh của Lê Sát, Lưu Nhân Chú nín thở chờ hiệu lệnh.",
+      "lines": [
+        {
+          "text": "Cuối mùa thu năm Đinh Mùi, Liễu Thăng dẫn quân tiền đạo vượt ải Pha Lũy rồi tiến vào Chi Lăng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Các toán nghĩa quân ra khiêu chiến rồi giả thua bỏ chạy, nhử hắn tiến sâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Phía hai bên sườn núi, phục binh của Lê Sát, Lưu Nhân Chú nín thở chờ hiệu lệnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/chi_lang_ambush.png",
+        "photoTitle": "Phục binh Chi Lăng",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "BẪY NÚI",
+        "noteText": "Nhử địch vào cổ chai rồi đánh từ hai sườn núi.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
+      "ctaButtons": true
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "id": "VH-L03-S03",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tay_son",
+  "shortTopic": "Quang Trung thần tốc 1789",
+  "title": "Ăn Tết sớm ngày 30 tháng Chạp: hẹn mồng 7 vào Thăng Long",
+  "hookBanner": "TẾT NAY TA ĂN SỚM, MỒNG 7 VÀO THĂNG LONG!",
+  "longHubId": "VH-L03",
+  "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1802,
+  "sliceSource": {
+    "longId": "VH-L03",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "sliceId": "VH-L03-S03",
+    "startBeat": "b20",
+    "endBeat": "b24",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "binh_than_dock",
+      "shot": "ots_right",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Ngày hai mươi tháng chạp, đại quân tới Tam Điệp – Biện Sơn. Ngô Văn Sở mang gươm xin chịu tội rút lui. Nhưng Quang Trung cười lớn, khen Ngô Thì Nhậm biết giữ sức quân rất khôn khéo.",
+      "actors": [
+        {
+          "preset": "vua_nhan_tong",
+          "label": "Ngô Thì Nhậm",
+          "x": 878,
+          "scale": 1.05,
+          "mood": "shocked",
+          "action": "bow",
+          "prop": "book",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 5
+        },
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "tay_son",
+        "mood": "smug",
+        "prop": "flag",
+        "bubbleText": "Khen thay vì phạt!",
+        "delayFrames": 46
+      },
+      "startFrame": 0,
+      "durationFrames": 367,
+      "lines": [
+        {
+          "text": "Ngày hai mươi tháng chạp, đại quân tới Tam Điệp – Biện Sơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngô Văn Sở mang gươm xin chịu tội rút lui.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng Quang Trung cười lớn, khen Ngô Thì Nhậm biết giữ sức quân rất khôn khéo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "hookBanner": "TẾT NAY TA ĂN SỚM, MỒNG 7 VÀO THĂNG LONG!"
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Rồi tới màn tâm lý chiến đỉnh cao nhất. Ngày ba mươi tháng chạp, nhà vua cho quân mở tiệc ăn Tết sớm. Ông hẹn rõ: đến mồng bảy sẽ vào Thăng Long khai xuân.",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "linh_gac",
+          "label": "Toàn quân",
+          "x": 686,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "jump",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 7
+        }
+      ],
+      "startFrame": 367,
+      "durationFrames": 334,
+      "lines": [
+        {
+          "text": "Rồi tới màn tâm lý chiến đỉnh cao nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngày ba mươi tháng chạp, nhà vua cho quân mở tiệc ăn Tết sớm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông hẹn rõ: đến mồng bảy sẽ vào Thăng Long khai xuân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "vu_dai_village",
+      "shot": "thought_bubble",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Bên kia Thăng Long, Tôn Sĩ Nghị vẫn yên tâm mở tiệc giao thừa. Hắn đinh ninh Tây Sơn sẽ đợi qua tháng giêng mới đánh. Chủ quan cỡ đó thì thua chỉ là chuyện sớm muộn.",
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "yuan_soldier",
+          "mood": "smug",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "vua_thai_tong",
+          "mood": "happy",
+          "action": "jump",
+          "prop": "fan"
+        },
+        "bubbleText": "Tết nhất ai mà đi đánh nhau? Uống tiếp đi!",
+        "bubbleStyle": "dream"
+      },
+      "startFrame": 701,
+      "durationFrames": 350,
+      "lines": [
+        {
+          "text": "Bên kia Thăng Long, Tôn Sĩ Nghị vẫn yên tâm mở tiệc giao thừa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hắn đinh ninh Tây Sơn sẽ đợi qua tháng giêng mới đánh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chủ quan cỡ đó thì thua chỉ là chuyện sớm muộn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "foley": [
+        "chalk_write"
+      ],
+      "sfx": "whoosh",
+      "narration": "Nhìn dòng thời gian tốc độ ánh sáng này đi bạn. Hai mươi lăm tháng mười một lên ngôi, hai mươi chín tuyển quân Nghệ An. Hai mươi tháng chạp tới Tam Điệp, ba mươi ăn Tết sớm xuất kích ngay.",
+      "actors": [],
+      "timeline": {
+        "title": "Dòng Thời Gian Thần Tốc (Tháng 11 – Tháng 12 Mậu Thân)",
+        "nodes": [
+          {
+            "year": "24/11",
+            "label": "Tin cấp báo",
+            "detail": "Quân Thanh vào Thăng Long",
+            "isHighlight": false
+          },
+          {
+            "year": "25/11",
+            "label": "Lên ngôi núi Bân",
+            "detail": "Niên hiệu Quang Trung",
+            "isHighlight": true
+          },
+          {
+            "year": "29/11",
+            "label": "Nghệ An tuyển quân",
+            "detail": "10 ngày gom 10 vạn binh",
+            "isHighlight": false
+          },
+          {
+            "year": "20/12",
+            "label": "Tam Điệp hội quân",
+            "detail": "Chia 5 đạo giáp công",
+            "isHighlight": false
+          },
+          {
+            "year": "30/12",
+            "label": "Ăn Tết sớm",
+            "detail": "Đêm giao thừa xuất kích",
+            "isHighlight": true
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "walk",
+          "prop": "pointer"
+        }
+      },
+      "startFrame": 1051,
+      "durationFrames": 384,
+      "lines": [
+        {
+          "text": "Nhìn dòng thời gian tốc độ ánh sáng này đi bạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai mươi lăm tháng mười một lên ngôi, hai mươi chín tuyển quân Nghệ An.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai mươi tháng chạp tới Tam Điệp, ba mươi ăn Tết sớm xuất kích ngay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Quang Trung chia quân làm năm mũi giáp công cực gắt. Đạo chủ lực đánh thẳng Gián Khẩu, Hà Hồi, Ngọc Hồi. Cánh Tây đánh úp Đống Đa, còn thủy quân Tuyết và Lộc chặn đường rút phía Bắc.",
+      "actors": [],
+      "map": {
+        "region": "red_river",
+        "center": [
+          105.95,
+          20.8
+        ],
+        "scale": 4800,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            105.92,
+            20.15
+          ],
+          [
+            105.87,
+            20.52
+          ],
+          [
+            105.85,
+            20.92
+          ],
+          [
+            105.85,
+            21.03
+          ]
+        ],
+        "routeColor": "#DC2626",
+        "titleBadge": "5 MŨI GIÁP CÔNG · ĐẠI PHÁ KỶ DẬU 1789",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "Tam Điệp",
+            "lon": 105.92,
+            "lat": 20.15,
+            "dx": -102,
+            "dy": 8
+          },
+          {
+            "label": "Hà Hồi",
+            "lon": 105.87,
+            "lat": 20.82,
+            "dx": 14,
+            "dy": 8
+          },
+          {
+            "label": "Ngọc Hồi",
+            "lon": 105.85,
+            "lat": 20.93,
+            "isDanger": true,
+            "dx": 16,
+            "dy": 0
+          },
+          {
+            "label": "Đống Đa",
+            "lon": 105.82,
+            "lat": 21.01,
+            "isDanger": true,
+            "dx": -108,
+            "dy": -8
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "angry",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "left",
+        "talk": true,
+        "seed": 1
+      },
+      "startFrame": 1435,
+      "durationFrames": 367,
+      "lines": [
+        {
+          "text": "Quang Trung chia quân làm năm mũi giáp công cực gắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đạo chủ lực đánh thẳng Gián Khẩu, Hà Hồi, Ngọc Hồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cánh Tây đánh úp Đống Đa, còn thủy quân Tuyết và Lộc chặn đường rút phía Bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
+      "ctaButtons": true
+    }
+  ]
+}

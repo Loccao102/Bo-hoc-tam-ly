@@ -1,0 +1,218 @@
+{
+  "id": "VL-S01",
+  "channel": "vn-lit",
+  "format": "short",
+  "title": "Chí Phèo: \"Ai cho tao lương thiện?\" — Hồ sơ một nạn nhân (Hoạt hình Chubby Ink)",
+  "longHubId": "VL-L01",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Bò Học Văn",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 180,
+      "stage": "quote_night",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "sfx": "gong",
+      "narration": "Ai cho tao lương thiện? Trong ba giây, đố bạn câu hỏi xé lòng này của nhân vật văn học nào?",
+      "pauseAfter": 0.75,
+      "card": {
+        "type": "quote_quiz",
+        "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC 1941",
+        "title": "“Ai cho tao lương thiện?”",
+        "badge": "NHÂN VẬT NÀO ĐÂY?"
+      },
+      "actors": [
+        { "preset": "chi_pheo", "x": 540, "y": 1445, "scale": 1.65, "mood": "sad", "action": "idle", "showLabel": false, "seed": 1 }
+      ],
+      "fx": {
+        "reactions": [
+          { "x": 360, "y": 980, "text": "?", "color": "#F59E0B", "scale": 1.25 },
+          { "x": 720, "y": 1020, "text": "?", "color": "#EF4444", "scale": 1.15 }
+        ]
+      }
+    },
+    {
+      "id": "b02",
+      "startFrame": 180,
+      "durationFrames": 210,
+      "stage": "vu_dai_village",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "sfx": "boom",
+      "narration": "Chính là Chí Phèo của Nam Cao! Hồi cấp ba học thuộc để đi thi, nhưng lớn rồi đọc lại mới thấy đây thật ra là hồ sơ một nạn nhân.",
+      "pauseAfter": 0.3,
+      "burstColors": { "bg": "#172554", "ray": "#F59E0B" },
+      "camera": { "mode": "medium", "zoom": 1.05, "dolly": "in" },
+      "card": {
+        "type": "chronicle",
+        "kicker": "LẬT MỞ HỒ SƠ · ĐÔI LỨA XỨNG ĐÔI (1941)",
+        "body": "Đừng chỉ nhớ câu chửi đời — Nam Cao viết đây là",
+        "highlight": "bi kịch bị cướp quyền làm người!"
+      },
+      "actors": [
+        { "preset": "chi_pheo", "x": 540, "scale": 2.9, "mood": "shocked", "action": "talk", "talk": true, "seed": 2 }
+      ],
+      "fx": {
+        "reactions": [
+          { "x": 810, "y": 820, "text": "OAN!", "color": "#EF4444", "scale": 1.2 }
+        ]
+      }
+    },
+    {
+      "id": "b03",
+      "startFrame": 390,
+      "durationFrames": 240,
+      "stage": "vu_dai_village",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "sfx": "pop",
+      "narration": "Năm hai mươi tuổi, Chí hiền như đất. Anh mơ có vợ hiền, chồng cuốc mướn cày thuê, thậm chí biết thấy nhục khi bà Ba gọi lên bóp chân.",
+      "pauseAfter": 0.3,
+      "panels": [
+        {
+          "bgColor": "#65A30D",
+          "accentColor": "#FEF08A",
+          "caption": "1. Tuổi 20 hiền như đất",
+          "sfxText": "NGOAN!",
+          "sfxColor": "#15803D",
+          "actors": [
+            { "preset": "chi_pheo_young", "dx": -0.22, "mood": "happy", "action": "nod", "facing": 1, "seed": 11 }
+          ]
+        },
+        {
+          "bgColor": "#1E3A8A",
+          "accentColor": "#93C5FD",
+          "caption": "2. Đi tù oan 7–8 năm",
+          "sfxText": "TOANG!",
+          "sfxColor": "#DC2626",
+          "actors": [
+            { "preset": "ba_kien", "dx": -0.26, "mood": "smug", "action": "point_up", "prop": "fan", "facing": 1, "scale": 1.15, "seed": 12 },
+            { "preset": "chi_pheo_young", "dx": 0.24, "mood": "shocked", "action": "panic_wave", "facing": -1, "scale": 1.12, "seed": 13 }
+          ]
+        },
+        {
+          "bgColor": "#991B1B",
+          "accentColor": "#FCA5A5",
+          "caption": "3. Bị biến thành tay sai",
+          "sfxText": "BIẾN!",
+          "sfxColor": "#F59E0B",
+          "actors": [
+            { "preset": "chi_pheo", "dx": -0.18, "mood": "angry", "action": "point_up", "prop": "sword", "facing": 1, "talk": true, "seed": 14 }
+          ]
+        }
+      ],
+      "actors": []
+    },
+    {
+      "id": "b04",
+      "startFrame": 630,
+      "durationFrames": 240,
+      "stage": "vu_dai_village",
+      "shot": "split_vs",
+      "transition": "flash",
+      "sfx": "whoosh",
+      "narration": "Rồi cơn ghen của Bá Kiến ập tới. Bá Kiến là cường hào, kiểu chức sắc nắm hết ruộng đất ở làng. Ông đẩy Chí vào tù suốt bảy tám năm.",
+      "pauseAfter": 0.3,
+      "splitVs": {
+        "leftBg": "#1E3A8A",
+        "rightBg": "#3F6212",
+        "leftTitle": "Bá Kiến (cường hào)",
+        "rightTitle": "Chí (canh điền · 0 tội danh)",
+        "badgeText": "OAN!",
+        "leftActor": { "preset": "ba_kien", "mood": "smug", "action": "point_up", "prop": "fan", "talk": true, "seed": 6 },
+        "rightActor": { "preset": "chi_pheo_young", "mood": "shocked", "action": "panic_wave", "seed": 7 }
+      },
+      "actors": []
+    },
+    {
+      "id": "b05",
+      "startFrame": 870,
+      "durationFrames": 240,
+      "stage": "vu_dai_village",
+      "shot": "ots_right",
+      "transition": "whip_right",
+      "sfx": "boom",
+      "narration": "Bá Kiến siêu thâm! Ông không triệt hạ Chí lúc ra tù mà dúi tiền với rượu, nuôi Chí thành con dao đi đòi nợ thuê cho mình.",
+      "pauseAfter": 0.3,
+      "card": {
+        "type": "bubble",
+        "kicker": "MƯU THÂM CƯỜNG HÀO · MỀM NẮN RẮN BUÔNG",
+        "body": "Lấy đầu bò trị đầu bò: biến nạn nhân thành công cụ đàn áp chính người làng Vũ Đại!"
+      },
+      "actors": [
+        { "preset": "chi_pheo", "x": 960, "mood": "angry", "seed": 8 },
+        { "preset": "ba_kien", "x": 380, "mood": "smug", "action": "talk", "talk": true, "prop": "fan", "showLabel": true, "seed": 9 }
+      ]
+    },
+    {
+      "id": "b06",
+      "startFrame": 1110,
+      "durationFrames": 240,
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "sfx": "pop",
+      "narration": "Ánh sáng duy nhất là bát cháo hành của Thị Nở. Lần đầu có người cho ăn miễn phí, Chí bật khóc và thèm được làm hòa với cả làng.",
+      "pauseAfter": 0.35,
+      "card": {
+        "type": "chronicle",
+        "kicker": "BUỔI SÁNG TỈNH RƯỢU · HỒI SINH",
+        "body": "Chỉ một bát cháo hành nóng hổi đủ đánh thức",
+        "highlight": "phần người ngủ quên bao năm!"
+      },
+      "actors": [
+        { "preset": "thi_no", "x": 365, "scale": 1.54, "mood": "happy", "action": "talk", "prop": "bowl", "showLabel": true, "seed": 10 },
+        { "preset": "chi_pheo", "x": 735, "scale": 1.54, "facing": -1, "mood": "happy", "action": "nod", "talk": true, "showLabel": true, "seed": 11 }
+      ],
+      "fx": {
+        "reactions": [
+          { "x": 550, "y": 1015, "text": "♥", "color": "#DC2626", "scale": 1.2 }
+        ]
+      }
+    },
+    {
+      "id": "b07",
+      "startFrame": 1350,
+      "durationFrames": 210,
+      "stage": "sunset_memorial",
+      "shot": "spotlight_stage",
+      "transition": "cut",
+      "sfx": "gong",
+      "narration": "Nhưng bà cô Thị Nở buông một câu chặn đứng đường về. Chí càng uống càng tỉnh, ôm mặt khóc trước khi khép lại bi kịch làng Vũ Đại.",
+      "pauseAfter": 0.45,
+      "card": {
+        "type": "memorial",
+        "kicker": "ĐỊNH KIẾN LÀNG XÃ · BỨC TƯỜNG VÔ HÌNH",
+        "title": "“Ai cho tao lương thiện?”",
+        "body": "Đáng sợ nhất không phải nghèo đói — mà là xã hội không chừa đường quay về."
+      },
+      "actors": [
+        { "preset": "chi_pheo", "x": 540, "y": 1445, "scale": 1.62, "mood": "sad", "action": "bow", "showLabel": true, "seed": 12 }
+      ]
+    },
+    {
+      "id": "b08",
+      "startFrame": 1560,
+      "durationFrames": 240,
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "sfx": "pop",
+      "narration": "Đọc lại ở tuổi lớn mới thấm thật sự! Hãy thả tim, đăng ký Bò Học Văn và bình luận chi tiết khiến bạn ám ảnh nhất nhé!",
+      "pauseAfter": 0.4,
+      "card": {
+        "type": "bubble",
+        "kicker": "XEM BẢN PHÂN TÍCH DÀI · 15 PHÚT",
+        "body": "Với bạn: ai mới là thủ phạm lớn nhất đẩy Chí Phèo vào bước đường cùng?"
+      },
+      "actors": [
+        { "preset": "bo_van_host", "x": 355, "scale": 1.52, "mood": "happy", "action": "talk", "talk": true, "prop": "book", "showLabel": true, "seed": 13 },
+        { "preset": "thi_no", "x": 745, "scale": 1.5, "facing": -1, "mood": "happy", "action": "nod", "prop": "bowl", "showLabel": true, "seed": 14 }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Hồ sơ đầy đủ: Giải mã cả làng Vũ Đại (VL-L01)"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "schemaVersion": "3.0",
+  "id": "LC-44",
+  "slug": "lc-44-viet-spec-ngan-truoc-khi-prompt-ai",
+  "channel": "loccao",
+  "lang": "vi",
+  "format": "short",
+  "theme": "loccao-obsidian",
+  "artStyle": "loccao_motion",
+  "hudStyle": "loccao",
+  "outfit": "bao",
+  "storyArc": "result_first_demo",
+  "tone": "mentor_practical",
+  "takeawayMode": "",
+  "ctaMode": "save_prompt",
+  "english_terms": [
+    "Spec",
+    "PRD",
+    "Prompt",
+    "edge case",
+    "checklist"
+  ],
+  "packaging": {
+    "titleYt": "Ngừng prompt kiểu đoán mò: Cách viết bản Spec 1 trang giúp AI làm đúng ngay lượt đầu",
+    "titleTiktok": "Bỏ 5 phút viết bản đặc tả ngắn trước khi prompt — đỡ cãi nhau với AI cả buổi chiều",
+    "pinComment": "Lưu lại mẫu Spec 5 dòng này cho dự án tiếp theo — bình luận chữ SPEC để Bao gửi bản mẫu copy dùng ngay nhé.",
+    "nextEpisodeHook": "Tập sau: Cách tự dựng công cụ nhỏ nội bộ trong một buổi chiều thay vì chờ cả quý!"
+  },
+  "promptKit": {
+    "keyword": "SPEC",
+    "tool": "Khung Spec 1 trang 5 mục trước khi giao việc lớn cho AI",
+    "title": "Prompt phỏng vấn ngược để tạo bản đặc tả (Spec) rõ ràng trong 5 phút",
+    "prompt": "Tôi muốn xây / làm: [Mô tả ý tưởng ngắn trong 2 câu].\nĐỪNG bắt tay vào làm hoặc viết code ngay.\nHãy đóng vai Trưởng nhóm Sản phẩm phỏng vấn ngược tôi tối đa 5 câu ngắn để chốt đủ 5 mục trong bản Spec:\n1. Mục tiêu chính & người dùng cuối.\n2. Đầu vào và đầu ra cụ thể.\n3. Các trường hợp ngoại lệ (edge case) bắt buộc phải xử lý.\n4. Những thứ KHÔNG làm ở phiên bản đầu tiên.\n5. Tiêu chí nghiệm thu (làm thế nào biết đã xong chuẩn).\nSau khi tôi trả lời, xuất lại bản Spec gọn trên 1 trang để tôi duyệt trước khi chạy.",
+    "tips": [
+      "Mục 'KHÔNG làm ở bản đầu' là phần quan trọng nhất giúp tránh cả bạn lẫn AI tự vẽ thêm việc thừa.",
+      "Lưu bản Spec ngay cạnh thư mục dự án để mỗi phiên làm việc mới đều có chung nguồn sự thật."
+    ]
+  },
+  "audioStyle": "documentary",
+  "musicPreset": "loccao_editorial",
+  "targetLufs": -14.0,
+  "fps": 30,
+  "meta": {
+    "title": "Viết bản đặc tả một trang trước khi gõ prompt: tiết kiệm cả giờ sửa lại",
+    "hudTitle": "Mùa 3 · Tập 44 · Viết Spec trước khi Prompt AI",
+    "coverTitle": "VIẾT SPEC TRƯỚC",
+    "coverHighlight": "ĐỠ SỬA LẠI CẢ GIỜ",
+    "coverKicker": "LOC CAO · MÙA 3 · TẬP 44",
+    "coverSub": "1 trang đặc tả ngắn · Đầu vào rõ thì AI mới làm đúng ý",
+    "coverPhoto": "art/loccao/office_notes_desk.jpg",
+    "coverMood": "confident",
+    "coverStamp": "SPEC 1 TRANG",
+    "subtitle": "Tôi là Bao — AI làm trật không phải vì kém, mà vì bạn chưa chốt rõ mục tiêu, ràng buộc và tiêu chí xong.",
+    "brand": "Loc Cao",
+    "series": "MÙA 3 · THỰC CHIẾN AI",
+    "episodeLabel": "TẬP 44",
+    "nextTeaser": ""
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Mùa 3 · Tập 44: Viết bản đặc tả một trang trước khi gõ prompt: tiết kiệm cả giờ sửa lại",
+      "chapterNumber": 1,
+      "skipShort": false,
+      "accent": "coral"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "chapterId": "ch01",
+      "scene": "DocXrayScene",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "closeup",
+      "register": "casual",
+      "say": "Bỏ năm phút viết bản đặc tả ngắn sẽ đỡ cả tiếng sửa đi sửa lại với AI. AI làm trật thường do đề bài quá mơ hồ. Tôi là Bao — xem ngay sự khác biệt này.",
+      "sayTts": "Bỏ năm phút viết bản đặc tả ngắn sẽ đỡ cả tiếng sửa đi sửa lại với AI. || AI làm trật thường do đề bài quá mơ hồ. || Tôi là Bao — xem ngay sự khác biệt này.",
+      "headline": "5 PHÚT VIẾT SPEC ĐỠ 1 TIẾNG CÃI NHAU VỚI AI",
+      "kicker": "TÔI LÀ BAO · MÙA 3 · TẬP 44",
+      "stamp": null,
+      "stampTone": "gold",
+      "mood": "confident",
+      "pose": "talk",
+      "prop": "clipboard",
+      "lookAt": "audience",
+      "camera": "push_in",
+      "trans": "fade",
+      "twistSilence": false,
+      "pauseAfter": 0.34,
+      "minDur": 0.0,
+      "sfx": [],
+      "sceneProps": {
+        "kicker": "SOI CÂU YÊU CẦU MƠ HỒ VS BẢN ĐẶC TẢ RÕ RÀNG",
+        "title": "Cùng một việc — khác nhau hoàn toàn ở bước chuẩn bị đầu vào",
+        "docType": "ĐỀ BÀI CHO AI",
+        "scanMetric": "CHẤT LƯỢNG ĐẦU RA",
+        "auditPairs": [
+          {
+            "bad": "Làm giúp tôi một trang quản lý khách hàng cho gọn đẹp nhé.",
+            "good": "Trang 1 màn hình: thêm/sửa khách, lọc theo trạng thái, lưu cục bộ, chưa cần đăng nhập.",
+            "tag": "PHẠM VI"
+          },
+          {
+            "bad": "Viết xong thấy thiếu gì tôi bảo sửa sau.",
+            "good": "Ràng buộc: chạy nhanh trên điện thoại, báo lỗi khi bỏ trống số điện thoại.",
+            "tag": "RÀNG BUỘC"
+          },
+          {
+            "bad": "Tự nghĩ thêm tính năng cho chuyên nghiệp.",
+            "good": "Tiêu chí xong: thêm 5 khách thử, tìm kiếm ra đúng kết quả dưới 1 giây.",
+            "tag": "NGHIỆM THU"
+          }
+        ],
+        "verdict": "NGHĨ RÕ TRÊN GIẤY TRƯỚC — AI LÀM CHUẨN NGAY TỪ BẢN ĐẦU!",
+        "register": "casual",
+        "chapterTitle": "Mùa 3 · Tập 44: Viết bản đặc tả một trang trước khi gõ prompt: tiết kiệm cả giờ sửa lại",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    },
+    {
+      "id": "b02",
+      "chapterId": "ch01",
+      "scene": "ActionChecklistMotion",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "standard",
+      "register": "research",
+      "say": "Bản đặc tả chuẩn chỉ cần đúng năm dòng ngắn. Một là mục tiêu chính. Hai là đầu vào và đầu ra. Ba là các ca ngoại lệ cần chặn. Bốn là những thứ tuyệt đối chưa làm ở bản đầu. Và năm là tiêu chí nghiệm thu rõ ràng để biết chắc khi nào đã hoàn thành.",
+      "sayTts": "Bản đặc tả chuẩn chỉ cần đúng năm dòng ngắn. || Một là mục tiêu chính. || Hai là đầu vào và đầu ra. || Ba là các ca ngoại lệ cần chặn. || Bốn là những thứ tuyệt đối chưa làm ở bản đầu. || Và năm là tiêu chí nghiệm thu rõ ràng để biết chắc khi nào đã hoàn thành.",
+      "headline": "KHUNG SPEC 5 DÒNG TRƯỚC MỌI TÁC VỤ LỚN",
+      "kicker": "MỤC TIÊU · RÀNG BUỘC · KHÔNG LÀM · NGHIỆM THU",
+      "stamp": "5 MỤC SPEC",
+      "stampTone": "teal",
+      "mood": "confident",
+      "pose": "present",
+      "prop": "checklist",
+      "lookAt": "audience",
+      "camera": "pan_slow",
+      "trans": "wipe",
+      "twistSilence": false,
+      "pauseAfter": 0.36,
+      "minDur": 0.0,
+      "sfx": [],
+      "sceneProps": {
+        "kicker": "VIẾT NGẮN TRÊN ĐÚNG 1 TRANG — KHÔNG CẦN DÀI DÒNG",
+        "title": "5 mục bắt buộc phải chốt trước khi bấm Enter",
+        "items": [
+          {
+            "step": "01",
+            "title": "Mục tiêu & người dùng",
+            "detail": "Giải quyết vấn đề gì và ai là người trực tiếp sử dụng đầu ra này.",
+            "badge": "MỤC TIÊU"
+          },
+          {
+            "step": "02",
+            "title": "Đầu vào & đầu ra",
+            "detail": "Dữ liệu đưa vào định dạng gì và kết quả trả ra theo cấu trúc nào.",
+            "badge": "CẤU TRÚC"
+          },
+          {
+            "step": "03",
+            "title": "Ca ngoại lệ (edge case)",
+            "detail": "File trống, dữ liệu sai định dạng hoặc thiếu quyền thì xử lý thế nào.",
+            "badge": "NGOẠI LỆ"
+          },
+          {
+            "step": "04",
+            "title": "Danh sách KHÔNG làm",
+            "detail": "Khóa phạm vi để AI không tự vẽ thêm tính năng thừa làm rối hệ thống.",
+            "badge": "GIỚI HẠN"
+          },
+          {
+            "step": "05",
+            "title": "Tiêu chí nghiệm thu",
+            "detail": "Liệt kê rõ 3 điều kiện kiểm tra đạt là dừng, không sửa lan man.",
+            "badge": "HOÀN THÀNH"
+          }
+        ],
+        "footerNote": "Nếu chính bạn chưa trả lời được 5 dòng này thì chưa nên bắt đầu code!",
+        "register": "research",
+        "chapterTitle": "Mùa 3 · Tập 44: Viết bản đặc tả một trang trước khi gõ prompt: tiết kiệm cả giờ sửa lại",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    },
+    {
+      "id": "b03",
+      "chapterId": "ch01",
+      "scene": "BaoTwistScene",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "standard",
+      "register": "research",
+      "say": "",
+      "sayTts": "",
+      "headline": "ĐẦU VÀO MƠ HỒ · ĐẦU RA NHANH CHÓNG CŨNG CHỈ LÀ RÁC ĐẸP",
+      "kicker": "NGUYÊN TẮC SPEC-FIRST",
+      "stamp": null,
+      "stampTone": "teal",
+      "mood": "confident",
+      "pose": "point_up",
+      "prop": "none",
+      "lookAt": "audience",
+      "camera": "push_in",
+      "trans": "fade",
+      "twistSilence": true,
+      "pauseAfter": 0.55,
+      "minDur": 1.4,
+      "sfx": [],
+      "sceneProps": {
+        "kicker": "BÀI HỌC TỪ CÁC ĐỘI LÀM PHẦN MỀM LÂU NĂM",
+        "headline": "AI KHUẾCH ĐẠI SỰ RÕ RÀNG · HOẶC KHUẾCH ĐẠI SỰ MƠ HỒ",
+        "highlightWord": "SPEC TRƯỚC",
+        "subline": "Chốt rõ thứ KHÔNG làm quan trọng ngang với việc liệt kê tính năng cần làm.",
+        "badge": "CHỐT ĐỀ TRƯỚC",
+        "register": "research",
+        "chapterTitle": "Mùa 3 · Tập 44: Viết bản đặc tả một trang trước khi gõ prompt: tiết kiệm cả giờ sửa lại",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    },
+    {
+      "id": "b04",
+      "chapterId": "ch01",
+      "scene": "PromptTerminalScene",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "standard",
+      "register": "research",
+      "say": "Lười tự viết thì dùng mẹo này. Bắt AI hỏi ngược bạn năm câu ngắn trước khi làm. Gom lại thành một bản đặc tả gọn để duyệt. Duyệt chuẩn rồi mới bấm chạy, nhanh hơn hẳn.",
+      "sayTts": "Lười tự viết thì dùng mẹo này. || Bắt AI hỏi ngược bạn năm câu ngắn trước khi làm. || Gom lại thành một bản đặc tả gọn để duyệt. || Duyệt chuẩn rồi mới bấm chạy, nhanh hơn hẳn.",
+      "headline": "BẮT AI PHỎNG VẤN NGƯỢC ĐỂ CHỐT SPEC TRONG 5 PHÚT",
+      "kicker": "DUYỆT ĐỀ BÀI TRƯỚC KHI THỰC THI",
+      "stamp": "COPY MẪU SPEC",
+      "stampTone": "gold",
+      "mood": "confident",
+      "pose": "present",
+      "prop": "laptop",
+      "lookAt": "audience",
+      "camera": "push_in",
+      "trans": "bloom",
+      "twistSilence": false,
+      "pauseAfter": 0.36,
+      "minDur": 0.0,
+      "sfx": [],
+      "sceneProps": {
+        "kicker": "ÁP DỤNG ĐƯỢC CHO CẢ LẬP TRÌNH, VIẾT BÁO CÁO LẪN THIẾT KẾ QUY TRÌNH",
+        "title": "Prompt phỏng vấn ngược để xuất bản Spec 1 trang",
+        "toolBadge": "CHATGPT · CLAUDE · GEMINI",
+        "promptLines": [
+          "Tôi muốn làm: [Ý tưởng 2 câu]. ĐỪNG làm ngay.",
+          "Hỏi ngược tối đa 5 câu để chốt [Mục tiêu · Đầu vào/ra · Edge case · KHÔNG làm · Nghiệm thu].",
+          "Xuất lại bản Spec gọn 1 trang để tôi duyệt rồi mới bắt tay thực thi."
+        ],
+        "outputTitle": "SAU KHI DUYỆT SPEC",
+        "outputLines": [
+          "✓ Giảm hẳn cảnh AI tự bịa yêu cầu và viết thừa chức năng không dùng tới",
+          "✓ Dễ bàn giao lại cho đồng nghiệp hoặc phiên chat khác mà không lệch hướng"
+        ],
+        "source": "Một bản Spec tốt là tài sản sống còn dù bạn làm một mình hay làm theo nhóm!",
+        "register": "research",
+        "chapterTitle": "Mùa 3 · Tập 44: Viết bản đặc tả một trang trước khi gõ prompt: tiết kiệm cả giờ sửa lại",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    },
+    {
+      "id": "b05",
+      "chapterId": "ch01",
+      "scene": "BaoStoryStage",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "closeup",
+      "register": "casual",
+      "say": "Tôi là Bao. Thả tim và đăng ký kênh nhé. Bình luận chữ SPEC để nhận mẫu đặc tả một trang dùng ngay tuần này.",
+      "sayTts": "Tôi là Bao. || Thả tim và đăng ký kênh nhé. || Bình luận chữ <en>Spec</en> để nhận mẫu đặc tả một trang dùng ngay tuần này.",
+      "headline": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN SPEC NHẬN BẢN MẪU",
+      "kicker": "LOC CAO · MÙA 3 · TẬP 44",
+      "stamp": null,
+      "stampTone": "red",
+      "mood": "excited",
+      "pose": "point_up",
+      "prop": "megaphone",
+      "lookAt": "audience",
+      "camera": "push_in",
+      "trans": "bloom",
+      "twistSilence": false,
+      "pauseAfter": 0.42,
+      "minDur": 0.0,
+      "sfx": [],
+      "sceneProps": {
+        "media": "workspace_laptop_notes",
+        "kicker": "LOC CAO · MÙA 3 · TẬP 44",
+        "headline": "BÌNH LUẬN \"SPEC\" NHẬN MẪU 1 TRANG",
+        "subline": "Thả tim & đăng ký kênh để làm việc bài bản hơn với AI mỗi ngày!",
+        "badge": "LIKE · SUBSCRIBE · COMMENT",
+        "widget": "ping",
+        "widgetLabel": "NHẬN MẪU SPEC",
+        "photo": "art/loccao/workspace_laptop_notes.jpg",
+        "photoCaption": "Góc làm việc gọn gàng kết hợp ghi chú và hệ thống tự động hóa cá nhân (Nguồn: Pixel.la / Wikimedia Commons)",
+        "credit": "Wikimedia Commons · Pixel.la (CC0)",
+        "rights": "CC0",
+        "provenance": "Ảnh bàn làm việc thực tế từ Wikimedia Commons",
+        "register": "casual",
+        "chapterTitle": "Mùa 3 · Tập 44: Viết bản đặc tả một trang trước khi gõ prompt: tiết kiệm cả giờ sửa lại",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    }
+  ],
+  "shortClips": [],
+  "mediaAssets": {
+    "office_notes_desk": {
+      "photo": "art/loccao/office_notes_desk.jpg",
+      "photoCaption": "Ghi chép quy trình và tài liệu làm việc thực tế trên bàn văn phòng (Nguồn: Shixart1985 / Wikimedia Commons)",
+      "credit": "Wikimedia Commons · Shixart1985 (CC BY 2.0)",
+      "rights": "CC BY 2.0",
+      "provenance": "Ảnh văn phòng thực tế từ Wikimedia Commons",
+      "cleared": true
+    },
+    "workspace_laptop_notes": {
+      "photo": "art/loccao/workspace_laptop_notes.jpg",
+      "photoCaption": "Góc làm việc gọn gàng kết hợp ghi chú và hệ thống tự động hóa cá nhân (Nguồn: Pixel.la / Wikimedia Commons)",
+      "credit": "Wikimedia Commons · Pixel.la (CC0)",
+      "rights": "CC0",
+      "provenance": "Ảnh bàn làm việc thực tế từ Wikimedia Commons",
+      "cleared": true
+    }
+  }
+}

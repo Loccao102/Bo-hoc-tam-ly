@@ -816,9 +816,11 @@
           "uploaded_at": "2026-12-14T02:36:53.537737+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "quota_wait": true,
-          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-23T18:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:27:16.877684+00:00"
         }
       }
     },
@@ -848,8 +850,11 @@
           "uploaded_at": "2026-12-14T02:37:26.358443+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-24T11:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:27:27.330420+00:00"
         }
       }
     },
@@ -897,8 +902,11 @@
           "uploaded_at": "2026-12-14T02:37:47.385426+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-25T11:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:27:37.607408+00:00"
         }
       }
     },
@@ -928,9 +936,11 @@
           "uploaded_at": "2026-12-14T02:38:09.937940+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "quota_wait": true,
-          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-25T18:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:28:30.699980+00:00"
         }
       }
     },
@@ -958,6 +968,13 @@
           "video_id": "1719062033158579",
           "scheduled_at": "2026-12-26T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:38:29.529875+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-26T11:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:28:37.866039+00:00"
         }
       }
     },

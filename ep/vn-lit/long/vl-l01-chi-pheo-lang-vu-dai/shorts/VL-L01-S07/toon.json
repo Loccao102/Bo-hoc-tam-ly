@@ -1,0 +1,243 @@
+{
+  "id": "VL-L01-S07",
+  "channel": "vn-lit",
+  "format": "short",
+  "era": "vu_dai_1940",
+  "shortTopic": "Chí Phèo",
+  "title": "Thị Nở nhìn xuống bụng & cái lò gạch cũ bỏ không ám ảnh mãi",
+  "hookBanner": "VÒNG LẶP LÒ GẠCH CŨ KHÔNG HỒI KẾT",
+  "longHubId": "VL-L01",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1501,
+  "sliceSource": {
+    "longId": "VL-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "sliceId": "VL-L01-S07",
+    "startBeat": "b48",
+    "endBeat": "b52",
+    "startSec": 512.4198,
+    "endSec": 558.4355,
+    "audioMode": "sliced_from_long"
+  },
+  "beats": [
+    {
+      "id": "b48",
+      "chapter": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+",
+      "startFrame": 0,
+      "durationFrames": 355,
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "solemn",
+      "narration": "Sau thảm kịch ấy, cả làng Vũ Đại ùa tới bàn tán, còn lý trưởng chỉ lo kiếm chác chút lợi. Tuyệt nhiên chẳng có ai thật sự rơi một giọt nước mắt khóc thương anh canh điền năm xưa. Với đám đông vô cảm, một kiếp người chỉ tồn tại như tin giật gân bên chén trà nóng.",
+      "lines": [
+        {
+          "text": "Sau thảm kịch ấy, cả làng Vũ Đại ùa tới bàn tán, còn lý trưởng chỉ lo kiếm chác chút lợi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Tuyệt nhiên chẳng có ai thật sự rơi một giọt nước mắt khóc thương anh canh điền năm xưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Với đám đông vô cảm, một kiếp người chỉ tồn tại như tin giật gân bên chén trà nóng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/chi_pheo_1957_cover.jpg",
+        "photoTitle": "Ấn bản Chí Phèo năm 1957 (tư liệu)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "KẾT THÚC?",
+        "noteText": "Cả làng bàn tán xôn xao, nhưng không ai hỏi: ai đã giết anh canh điền năm xưa?",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "sad",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "hookBanner": "VÒNG LẶP LÒ GẠCH CŨ KHÔNG HỒI KẾT"
+    },
+    {
+      "id": "b49",
+      "chapter": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+",
+      "startFrame": 355,
+      "durationFrames": 360,
+      "stage": "vu_dai_village",
+      "shot": "custom_scene",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Chỉ riêng Thị Nở là lặng đi, bất giác nhìn nhanh xuống bụng mình khi nghe tin dữ. Trong đầu Thị bỗng thoáng hiện một cái lò gạch cũ bỏ không, xa nhà cửa và vắng người qua lại. Câu chuyện không khép lại bằng dấu chấm, mà bằng một nỗi ám ảnh lạnh người mãi mãi.",
+      "lines": [
+        {
+          "text": "Chỉ riêng Thị Nở là lặng đi, bất giác nhìn nhanh xuống bụng mình khi nghe tin dữ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Trong đầu Thị bỗng thoáng hiện một cái lò gạch cũ bỏ không, xa nhà cửa và vắng người qua lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.34
+        },
+        {
+          "text": "Câu chuyện không khép lại bằng dấu chấm, mà bằng một nỗi ám ảnh lạnh người mãi mãi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.5
+        }
+      ],
+      "actors": [],
+      "ambience": "rain_night",
+      "foley": [
+        "whoosh"
+      ],
+      "customScene": "vl_l01_lo_gach_cu"
+    },
+    {
+      "id": "b51",
+      "chapter": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+",
+      "startFrame": 715,
+      "durationFrames": 345,
+      "stage": "vu_dai_village",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Hơn tám thập kỷ trôi qua rồi mà kiệt tác này vẫn khiến người đọc nghẹn lòng. Mình thấy xót nhất không phải lúc Chí chết, mà là lúc muốn quay về nhưng không ai mở cửa. Khi định kiến nặng hơn lòng trắc ẩn, cơ hội làm người coi như tắt hẳn hoàn toàn.",
+      "lines": [
+        {
+          "text": "Hơn tám thập kỷ trôi qua rồi mà kiệt tác này vẫn khiến người đọc nghẹn lòng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Mình thấy xót nhất không phải lúc Chí chết, mà là lúc muốn quay về nhưng không ai mở cửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Khi định kiến nặng hơn lòng trắc ẩn, cơ hội làm người coi như tắt hẳn hoàn toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "gong"
+      ],
+      "scaleMetaphor": {
+        "title": "Cán Cân Lớn Nhất Của Tác Phẩm",
+        "leftLabel": "Cơ hội quay về",
+        "rightLabel": "Định kiến tập thể",
+        "tilt": 0.78
+      }
+    },
+    {
+      "id": "b52",
+      "chapter": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+",
+      "startFrame": 1060,
+      "durationFrames": 324,
+      "stage": "vu_dai_village",
+      "shot": "thought_bubble",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Tuổi hai mươi hai trở lên hôm nay không còn lý trưởng, cường hào hay tuần đinh xưa nữa. Nhưng những chiếc nhãn dán trên mạng xã hội và chốn công sở vẫn cực kỳ tàn nhẫn. Đôi khi chỉ một bình luận cay nghiệt cũng đủ bít mất đường về của một con người.",
+      "lines": [
+        {
+          "text": "Tuổi hai mươi hai trở lên hôm nay không còn lý trưởng, cường hào hay tuần đinh xưa nữa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Nhưng những chiếc nhãn dán trên mạng xã hội và chốn công sở vẫn cực kỳ tàn nhẫn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đôi khi chỉ một bình luận cay nghiệt cũng đủ bít mất đường về của một con người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "vu_dai_1940",
+        "mood": "thinking",
+        "prop": "book",
+        "bubbleText": "Ngẫm lại nha!",
+        "delayFrames": 50
+      },
+      "thought": {
+        "thinker": {
+          "preset": "bo_van_host",
+          "mood": "thinking",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "chi_pheo_young",
+          "mood": "happy",
+          "action": "idle"
+        },
+        "bubbleText": "Thời nay vẫn có những chiếc nhãn dán bít mất đường về...",
+        "bubbleStyle": "thought"
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1384,
+      "durationFrames": 117,
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "lines": [
+        {
+          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "card": {
+        "type": "memorial",
+        "kicker": "XEM TIẾP TRỌN BỘ",
+        "title": "Chí Phèo",
+        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
+    }
+  ]
+}

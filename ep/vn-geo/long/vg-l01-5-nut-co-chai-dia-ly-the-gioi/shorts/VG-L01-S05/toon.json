@@ -1,0 +1,271 @@
+{
+  "id": "VG-L01-S05",
+  "channel": "vn-geo",
+  "format": "short",
+  "era": "modern_geo",
+  "shortTopic": "5 nút cổ chai địa lý thế giới",
+  "title": "Eo biển Bosphorus: Khe nước 700 m quyết định giá lúa mì",
+  "hookBanner": "RỘNG CHƯA TỚI 1 KM: CẢ BIỂN ĐEN PHẢI CHUI QUA!",
+  "longHubId": "VG-L01",
+  "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2371,
+  "sliceSource": {
+    "longId": "VG-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "sliceId": "VG-L01-S05",
+    "startBeat": "b36",
+    "endBeat": "b40",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b36",
+      "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
+      "startFrame": 0,
+      "durationFrames": 537,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Eo biển Bosphorus cắt đôi Istanbul, một bờ thuộc châu Âu, một bờ thuộc châu Á. Đây là cánh cửa tự nhiên duy nhất đưa tàu từ Biển Đen thoát ra Địa Trung Hải. Sốc nhất là chiều rộng chỗ hẹp nhất của nó chỉ vỏn vẹn khoảng bảy trăm mét thôi.",
+      "lines": [
+        {
+          "text": "Eo biển Bosphorus cắt đôi Istanbul, một bờ thuộc châu Âu, một bờ thuộc châu Á.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đây là cánh cửa tự nhiên duy nhất đưa tàu từ Biển Đen thoát ra Địa Trung Hải.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sốc nhất là chiều rộng chỗ hẹp nhất của nó chỉ vỏn vẹn khoảng bảy trăm mét thôi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/gh-s05-fall-of-constantinople-1453-warships-overland/bosphorus_strait.jpg",
+        "photoTitle": "Eo biển Bosphorus xuyên qua lòng Istanbul",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "HẸP ~700 MÉT",
+        "noteText": "Dài ~31 km · Lối ra duy nhất từ Biển Đen ra Địa Trung Hải.",
+        "host": {
+          "preset": "bo_dia_ly",
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "hookBanner": "RỘNG CHƯA TỚI 1 KM: CẢ BIỂN ĐEN PHẢI CHUI QUA!"
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
+      "startFrame": 537,
+      "durationFrames": 449,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Đừng bị vẻ thơ mộng của cầu treo Istanbul đánh lừa nhé. Bosphorus uốn hình chữ S với khúc cua gắt và dòng chảy ngược chiều. Công ước Montreux năm một nghìn chín trăm ba mươi sáu trao quyền cho Thổ Nhĩ Kỳ.",
+      "lines": [
+        {
+          "text": "Đừng bị vẻ thơ mộng của cầu treo Istanbul đánh lừa nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bosphorus uốn hình chữ S với khúc cua gắt và dòng chảy ngược chiều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Công ước Montreux năm một nghìn chín trăm ba mươi sáu trao quyền cho Thổ Nhĩ Kỳ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "chalkboard": {
+        "title": "Vì Sao Bosphorus Đặc Biệt Khó Lái?",
+        "subtitle": "HIỆP ƯỚC & ĐỊA HÌNH",
+        "bullets": [
+          "Dài khoảng 31 km với nhiều khúc cua gắt như chữ S",
+          "Dòng chảy phức tạp, sương mù dễ hạn chế tầm nhìn",
+          "Công ước Montreux (1936): quy định tàu qua lại"
+        ],
+        "host": {
+          "preset": "thuyen_truong",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
+      "startFrame": 986,
+      "durationFrames": 547,
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Biển Đen nằm kín trong đất liền nhưng lại là vựa lúa mì, ngô và dầu ăn hàng đầu. Rất nhiều nước Trung Đông và Bắc Phi phụ thuộc nặng nề vào nguồn lương thực này. Tất cả đều phải xếp hàng chui qua một khe nước rộng chưa tới một cây số.",
+      "lines": [
+        {
+          "text": "Biển Đen nằm kín trong đất liền nhưng lại là vựa lúa mì, ngô và dầu ăn hàng đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Rất nhiều nước Trung Đông và Bắc Phi phụ thuộc nặng nề vào nguồn lương thực này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tất cả đều phải xếp hàng chui qua một khe nước rộng chưa tới một cây số.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "scaleMetaphor": {
+        "title": "Khe Nước Nhỏ, Nồi Cơm Lớn",
+        "leftLabel": "Eo hẹp ~700 m",
+        "rightLabel": "Ngũ cốc Biển Đen",
+        "tilt": 0.8
+      }
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
+      "startFrame": 1533,
+      "durationFrames": 419,
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "narration": "Giao thông trên mặt nước Bosphorus mỗi ngày đông nghẹt thở. Tàu ngũ cốc và tàu dầu chen cùng phà chở dân đi làm hai bờ. Hàng chục nghìn lượt tàu qua lại, bận như ngã tư giờ cao điểm.",
+      "lines": [
+        {
+          "text": "Giao thông trên mặt nước Bosphorus mỗi ngày đông nghẹt thở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tàu ngũ cốc và tàu dầu chen cùng phà chở dân đi làm hai bờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàng chục nghìn lượt tàu qua lại, bận như ngã tư giờ cao điểm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "whoosh"
+      ],
+      "crowdPreset": {
+        "preset": "thuyen_truong",
+        "count": 5,
+        "mood": "happy",
+        "action": "walk",
+        "prop": "globe",
+        "facing": 1
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "modern_geo",
+        "mood": "happy",
+        "prop": "globe",
+        "bubbleText": "Kẹt hơn ngã tư!",
+        "delayFrames": 55
+      }
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
+      "startFrame": 1952,
+      "durationFrames": 419,
+      "stage": "sunset_memorial",
+      "shot": "flashback_sepia",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Vì vậy suốt lịch sử, đế chế nào cũng muốn nắm chìa khóa này. Từ Constantinople năm một nghìn bốn trăm năm mươi ba tới Istanbul nay. Dòng nước vẫn vậy, chỉ cờ trên thành lũy đổi qua bao đời.",
+      "lines": [
+        {
+          "text": "Vì vậy suốt lịch sử, đế chế nào cũng muốn nắm chìa khóa này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ Constantinople năm một nghìn bốn trăm năm mươi ba tới Istanbul nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dòng nước vẫn vậy, chỉ cờ trên thành lũy đổi qua bao đời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [
+        {
+          "preset": "silhouette_hero",
+          "x": 371,
+          "scale": 1.05,
+          "mood": "idle",
+          "action": "idle",
+          "showLabel": true,
+          "label": "Đế chế xưa",
+          "seed": 2
+        },
+        {
+          "preset": "bo_dia_ly",
+          "x": 698,
+          "scale": 1.05,
+          "facing": -1,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "book",
+          "talk": true,
+          "showLabel": true,
+          "seed": 4
+        }
+      ],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "flashbackYear": "1453",
+      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
+      "ctaButtons": true
+    }
+  ]
+}

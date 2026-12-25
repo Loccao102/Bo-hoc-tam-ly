@@ -1,0 +1,210 @@
+{
+  "id": "VH-L02-S03",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+  "title": "Trần Quốc Toản bóp nát quả cam: Chính sử hay giai thoại?",
+  "hookBanner": "KHÔNG ĐƯỢC HỌP, BÓP NÁT CAM!",
+  "longHubId": "VH-L02",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1863,
+  "sliceSource": {
+    "longId": "VH-L02",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "sliceId": "VH-L02-S03",
+    "startBeat": "b22",
+    "endBeat": "b24",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "peephole_pov",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Hôm nay, mình hé mắt nhìn vào Bến Bình Than năm một nghìn hai trăm tám mươi hai. Nơi vua Trần Nhân Tông họp kín với các vương hầu để bàn kế đánh giặc. Ngoài kia sông Lục Đầu lặng sóng, nhưng trong khoang thuyền ngự, từng quyết định sinh tử đang được đặt lên bàn.",
+      "ambience": "river",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [
+        {
+          "preset": "vua_nhan_tong",
+          "x": 540,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 0.987,
+          "talk": true,
+          "seed": 10,
+          "label": "Vua Trần Nhân Tông"
+        }
+      ],
+      "peepholeLabel": "BẾN BÌNH THAN · 1282",
+      "id": "b22",
+      "startFrame": 0,
+      "durationFrames": 575,
+      "lines": [
+        {
+          "text": "Hôm nay, mình hé mắt nhìn vào Bến Bình Than năm một nghìn hai trăm tám mươi hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nơi vua Trần Nhân Tông họp kín với các vương hầu để bàn kế đánh giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngoài kia sông Lục Đầu lặng sóng, nhưng trong khoang thuyền ngự, từng quyết định sinh tử đang được đặt lên bàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "hookBanner": "KHÔNG ĐƯỢC HỌP, BÓP NÁT CAM!"
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "binh_than_dock",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Và ngay ngoài cửa khoang thuyền diễn ra cảnh tượng bất hủ về chàng thiếu niên Hoài Văn Hầu Trần Quốc Toản. Chính sử chép ông còn nhỏ tuổi nên không được dự bàn việc nước. Quốc Toản tức giận, tay bóp nát quả cam vua ban mà không hề hay biết. Sau đó ông về nhà chiêu mộ hơn nghìn gia nô thân thuộc, dựng cờ sáu chữ vàng Phá cường địch báo hoàng ân.",
+      "foley": [
+        "pop"
+      ],
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#7C2D12",
+          "accentColor": "#F59E0B",
+          "caption": "1. Không được dự họp",
+          "sfxText": "CHẶN!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "angry",
+              "action": "idle",
+              "prop": "none",
+              "scale": 1.1,
+              "seed": 11
+            }
+          ]
+        },
+        {
+          "bgColor": "#991B1B",
+          "accentColor": "#FDE047",
+          "caption": "2. Bóp nát quả cam",
+          "sfxText": "BÓP!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "shocked",
+              "action": "point_up",
+              "prop": "none",
+              "scale": 1.12,
+              "seed": 12
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E3A8A",
+          "accentColor": "#F59E0B",
+          "caption": "3. Phất cờ 6 chữ vàng",
+          "sfxText": "PHẤT!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "determined",
+              "action": "raise_flag",
+              "prop": "flag",
+              "flagText": "PHÁ CƯỜNG ĐỊCH",
+              "scale": 1.08,
+              "seed": 13
+            }
+          ]
+        }
+      ],
+      "id": "b23",
+      "startFrame": 575,
+      "durationFrames": 772,
+      "lines": [
+        {
+          "text": "Và ngay ngoài cửa khoang thuyền diễn ra cảnh tượng bất hủ về chàng thiếu niên Hoài Văn Hầu Trần Quốc Toản.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính sử chép ông còn nhỏ tuổi nên không được dự bàn việc nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quốc Toản tức giận, tay bóp nát quả cam vua ban mà không hề hay biết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sau đó ông về nhà chiêu mộ hơn nghìn gia nô thân thuộc, dựng cờ sáu chữ vàng Phá cường địch báo hoàng ân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Tượng đài Trần Quốc Toản hôm nay là biểu tượng của tuổi trẻ dấn thân. Chuyện bóp nát quả cam được chép ngay trong Đại Việt Sử Ký Toàn Thư. Tuy nhiên, nhiều lời thoại xung quanh là phần dân gian kể thêm để tô đậm khí chất anh hùng.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s11/tran_quoc_toan_statue.jpg",
+        "photoTitle": "Tượng Trần Quốc Toản — khí phách tuổi trẻ thời Trần",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CHÍNH SỬ",
+        "noteText": "Đại Việt Sử Ký Toàn Thư ghi rõ chuyện bóp nát cam và cờ sáu chữ.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b24",
+      "startFrame": 1347,
+      "durationFrames": 516,
+      "lines": [
+        {
+          "text": "Tượng đài Trần Quốc Toản hôm nay là biểu tượng của tuổi trẻ dấn thân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chuyện bóp nát quả cam được chép ngay trong Đại Việt Sử Ký Toàn Thư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tuy nhiên, nhiều lời thoại xung quanh là phần dân gian kể thêm để tô đậm khí chất anh hùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
+      "ctaButtons": true
+    }
+  ]
+}

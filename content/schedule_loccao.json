@@ -646,9 +646,11 @@
           "uploaded_at": "2026-12-14T02:33:26.304508+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "quota_wait": true,
-          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-23T11:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:29:19.835187+00:00"
         }
       }
     },
@@ -668,6 +670,13 @@
           "video_id": "Jrjc1BeOf2U",
           "scheduled_at": "2026-12-23T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:33:48.993770+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-23T18:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:29:39.159411+00:00"
         }
       }
     },
@@ -687,6 +696,13 @@
           "video_id": "yebDnyEO0V4",
           "scheduled_at": "2026-12-24T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:34:16.438748+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-24T11:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:29:46.350461+00:00"
         }
       }
     },
@@ -706,6 +722,13 @@
           "video_id": "dWmz1D8Ox-M",
           "scheduled_at": "2026-12-24T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:34:38.618853+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-24T18:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:29:55.882659+00:00"
         }
       }
     },
@@ -725,6 +748,13 @@
           "video_id": "L6xfj5VAAd8",
           "scheduled_at": "2026-12-25T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:35:01.695995+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-25T11:30:00+07:00",
+          "uploaded_at": "2026-12-25T05:30:04.597654+00:00"
         }
       }
     },

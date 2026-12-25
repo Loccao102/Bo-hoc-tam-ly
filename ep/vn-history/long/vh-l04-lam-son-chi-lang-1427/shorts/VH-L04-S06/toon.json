@@ -1,0 +1,358 @@
+{
+  "id": "VH-L04-S06",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "le_so_dynasty",
+  "shortTopic": "Lam Sơn & Chi Lăng 1427",
+  "title": "Xương Giang, Vương Thông & hội thề Đông Quan",
+  "hookBanner": "THẮNG RỒI VẪN CHO ĐỊCH ĐƯỜNG VỀ: VÌ SAO?",
+  "longHubId": "VH-L04",
+  "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 3378,
+  "sliceSource": {
+    "longId": "VH-L04",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "sliceId": "VH-L04-S06",
+    "startBeat": "b37",
+    "endBeat": "b42",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b37",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 0,
+      "durationFrames": 518,
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Sau Chi Lăng, tàn quân Minh kéo xuống thành Xương Giang, nay thuộc Bắc Giang. Nghĩa quân bao vây dày đặc, gấp rút đào hào, đắp lũy, chặn đường tiếp viện. Dân quanh vùng góp lương, góp thuyền, làm lính đưa tin. Cả vùng như hóa thành một tấm lưới khổng lồ.",
+      "lines": [
+        {
+          "text": "Sau Chi Lăng, tàn quân Minh kéo xuống thành Xương Giang, nay thuộc Bắc Giang.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân bao vây dày đặc, gấp rút đào hào, đắp lũy, chặn đường tiếp viện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Dân quanh vùng góp lương, góp thuyền, làm lính đưa tin.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cả vùng như hóa thành một tấm lưới khổng lồ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 315,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "smug",
+          "action": "idle",
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "yuan_soldier",
+          "x": 765,
+          "scale": 1.05,
+          "mood": "sad",
+          "action": "idle",
+          "facing": -1,
+          "label": "Quân Minh trong thành",
+          "flagText": "BỊ VÂY",
+          "showLabel": true,
+          "seed": 3
+        }
+      ],
+      "hookBanner": "THẮNG RỒI VẪN CHO ĐỊCH ĐƯỜNG VỀ: VÌ SAO?"
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 518,
+      "durationFrames": 546,
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Nhìn bảng thế lực lúc này sẽ thấy rõ. Quân Minh còn đông nhưng tinh thần, lương thực và tin tức đều đang tụt dốc. Nghĩa quân ít hơn nhưng dòng lương và lòng dân thì đầy ắp. Khi bạn thắng ở cả ba mặt trận này, trận đánh thực ra đã xong từ trước.",
+      "lines": [
+        {
+          "text": "Nhìn bảng thế lực lúc này sẽ thấy rõ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh còn đông nhưng tinh thần, lương thực và tin tức đều đang tụt dốc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân ít hơn nhưng dòng lương và lòng dân thì đầy ắp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Khi bạn thắng ở cả ba mặt trận này, trận đánh thực ra đã xong từ trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "chartHost": {
+        "title": "Cán Cân Thế Lực Quanh Xương Giang",
+        "subtitle": "ƯỚC LƯỢNG MINH HỌA",
+        "bars": [
+          {
+            "label": "Lòng dân Đại Việt",
+            "value": 95,
+            "display": "CAO NHẤT",
+            "highlight": true
+          },
+          {
+            "label": "Tinh thần nghĩa quân",
+            "value": 90,
+            "display": "CAO"
+          },
+          {
+            "label": "Số quân Minh",
+            "value": 70,
+            "display": "CÒN ĐÔNG"
+          },
+          {
+            "label": "Tinh thần quân Minh",
+            "value": 20,
+            "display": "TỤT DỐC",
+            "color": "#64748B"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 1064,
+      "durationFrames": 546,
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Trong thành Xương Giang, tướng Hoàng Phúc vẫn cố thủ, nhìn qua khe tường chỉ thấy cờ nghĩa quân phấp phới khắp nơi. Nghĩa quân dựng thang, hợp sức tấn công dữ dội. Thành bị hạ, Hoàng Phúc bị bắt. Cánh quân Mộc Thạnh nghe tin cũng hoảng loạn mà rút chạy khỏi biên giới.",
+      "lines": [
+        {
+          "text": "Trong thành Xương Giang, tướng Hoàng Phúc vẫn cố thủ, nhìn qua khe tường chỉ thấy cờ nghĩa quân phấp phới khắp nơi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân dựng thang, hợp sức tấn công dữ dội.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Thành bị hạ, Hoàng Phúc bị bắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cánh quân Mộc Thạnh nghe tin cũng hoảng loạn mà rút chạy khỏi biên giới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "peepholeLabel": "HOÀNG PHÚC NHÌN RA TỪ THÀNH XƯƠNG GIANG"
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 1610,
+      "durationFrames": 611,
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Tới đây Lê Lợi phải đặt lên bàn cân một câu hỏi rất con người. Một bên là cơn giận của dân bị giày xéo suốt hai mươi năm. Bên kia là lòng nhân và sự yên ổn của cả đất nước. Nguyễn Trãi nói ngắn gọn rằng, giết thêm thì thù mãi không dứt, cho đường sống mới là dứt điểm.",
+      "lines": [
+        {
+          "text": "Tới đây Lê Lợi phải đặt lên bàn cân một câu hỏi rất con người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một bên là cơn giận của dân bị giày xéo suốt hai mươi năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Bên kia là lòng nhân và sự yên ổn của cả đất nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nguyễn Trãi nói ngắn gọn rằng, giết thêm thì thù mãi không dứt, cho đường sống mới là dứt điểm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "Trả Thù Hay Mở Đường Sống?",
+        "leftLabel": "Cơn giận hai mươi năm",
+        "rightLabel": "Hòa bình lâu dài",
+        "tilt": 0.7
+      },
+      "foley": [
+        "gong"
+      ]
+    },
+    {
+      "id": "b41",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 2221,
+      "durationFrames": 537,
+      "stage": "atlas_studio",
+      "shot": "court_tribunal",
+      "transition": "iris",
+      "bgmMood": "solemn",
+      "narration": "Vương Thông bị kẹt trong Đông Quan, hết viện binh, hết đường chống. Hắn đành xin giảng hòa. Nghĩa quân không đòi giết kẻ bại trận. Phán quyết ở đây rất lạ, đó là cho phép họ rút về nước an toàn, kèm thuyền và lương thảo, miễn là cam kết không quay lại.",
+      "lines": [
+        {
+          "text": "Vương Thông bị kẹt trong Đông Quan, hết viện binh, hết đường chống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hắn đành xin giảng hòa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân không đòi giết kẻ bại trận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Phán quyết ở đây rất lạ, đó là cho phép họ rút về nước an toàn, kèm thuyền và lương thảo, miễn là cam kết không quay lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "vua_thai_tong",
+          "label": "Lê Lợi",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        },
+        "accused": {
+          "preset": "yuan_soldier",
+          "label": "Vương Thông",
+          "mood": "sad",
+          "action": "panic_wave"
+        },
+        "headline": "Phiên Phán Quyết Ở Đông Quan",
+        "verdictBadge": "CHO ĐƯỜNG VỀ!"
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Tha luôn á?",
+        "delayFrames": 50
+      }
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 2758,
+      "durationFrames": 620,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Tháng mười hai năm một nghìn bốn trăm hai mươi bảy, hai bên làm hội thề Đông Quan. Đây là lần thề thứ hai trong câu chuyện, nhưng lần này người thề là kẻ thắng và kẻ thua. Quân Minh rút về, trả lại thành trì, chấm dứt hai mươi năm đô hộ. Cuộc khởi nghĩa mười năm khép lại bằng lòng nhân.",
+      "lines": [
+        {
+          "text": "Tháng mười hai năm một nghìn bốn trăm hai mươi bảy, hai bên làm hội thề Đông Quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đây là lần thề thứ hai trong câu chuyện, nhưng lần này người thề là kẻ thắng và kẻ thua.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh rút về, trả lại thành trì, chấm dứt hai mươi năm đô hộ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cuộc khởi nghĩa mười năm khép lại bằng lòng nhân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/dong_quan_oath.png",
+        "photoTitle": "Hội thề Đông Quan, cuối năm 1427",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "HỘI THỀ ĐÔNG QUAN",
+        "noteText": "Quân Minh rút về nước, chấm dứt hai mươi năm đô hộ.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
+      "ctaButtons": true
+    }
+  ]
+}

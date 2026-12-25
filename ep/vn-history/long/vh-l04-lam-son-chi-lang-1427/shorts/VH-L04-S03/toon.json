@@ -1,0 +1,360 @@
+{
+  "id": "VH-L04-S03",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "le_so_dynasty",
+  "shortTopic": "Lam Sơn & Chi Lăng 1427",
+  "title": "Nguyễn Trãi & tâm công: đánh vào lòng người",
+  "hookBanner": "TÂM CÔNG LÀ GÌ MÀ THẮNG CẢ THÀNH TRÌ?",
+  "longHubId": "VH-L04",
+  "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2877,
+  "sliceSource": {
+    "longId": "VH-L04",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "sliceId": "VH-L04-S03",
+    "startBeat": "b19",
+    "endBeat": "b23",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b19",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 0,
+      "durationFrames": 574,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Nhân vật tiếp theo là Nguyễn Trãi, người mang đến cho cuộc khởi nghĩa một bộ não. Cha ông, Nguyễn Phi Khanh, bị giặc bắt sang Trung Hoa, và lời cha dặn là phải quay về rửa nhục cho nước. Ông tìm đến Lê Lợi, dâng kế sách Bình Ngô, mà cốt lõi nằm ở hai chữ tâm công.",
+      "lines": [
+        {
+          "text": "Nhân vật tiếp theo là Nguyễn Trãi, người mang đến cho cuộc khởi nghĩa một bộ não.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cha ông, Nguyễn Phi Khanh, bị giặc bắt sang Trung Hoa, và lời cha dặn là phải quay về rửa nhục cho nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông tìm đến Lê Lợi, dâng kế sách Bình Ngô, mà cốt lõi nằm ở hai chữ tâm công.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/nguyen_trai.jpg",
+        "photoTitle": "Nguyễn Trãi (1380–1442)",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "BỘ NÃO LAM SƠN",
+        "noteText": "Bình Ngô sách: đánh vào lòng người là thượng sách.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "hookBanner": "TÂM CÔNG LÀ GÌ MÀ THẮNG CẢ THÀNH TRÌ?"
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 574,
+      "durationFrames": 601,
+      "stage": "atlas_studio",
+      "shot": "split_vs",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Tâm công là đánh vào lòng người. Đánh thành là dùng sức, còn tâm công là dùng chữ nghĩa và lẽ phải khiến quân thù chán chiến tranh, khiến thành tự mở cửa. Nguyễn Trãi nói, đánh bằng lòng người là thượng sách, phá thành chỉ là hạ sách. Nghe là hiểu vì sao ông là bộ não rồi đúng không?",
+      "lines": [
+        {
+          "text": "Tâm công là đánh vào lòng người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đánh thành là dùng sức, còn tâm công là dùng chữ nghĩa và lẽ phải khiến quân thù chán chiến tranh, khiến thành tự mở cửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nguyễn Trãi nói, đánh bằng lòng người là thượng sách, phá thành chỉ là hạ sách.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghe là hiểu vì sao ông là bộ não rồi đúng không?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#7F1D1D",
+        "rightBg": "#1E3A8A",
+        "leftTitle": "ĐÁNH THÀNH",
+        "rightTitle": "TÂM CÔNG",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "yuan_soldier",
+          "label": "Dùng sức phá thành",
+          "mood": "angry",
+          "action": "talk",
+          "talk": true,
+          "seed": 3
+        },
+        "rightActor": {
+          "preset": "tran_thu_do",
+          "label": "Nguyễn Trãi · đánh vào lòng người",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 4
+        }
+      }
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 1175,
+      "durationFrames": 601,
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Cuối năm một nghìn bốn trăm hai mươi bốn, nghĩa quân bàn một nước đi táo bạo. Tướng Nguyễn Chích đề nghị bỏ vùng đất cũ chật hẹp, tiến vào Nghệ An phía nam. Nơi này đất rộng, người đông, lương thực dồi dào, và quân Minh ở đó khá mỏng. Đây chính là cú rẽ mở ra cả ván cờ.",
+      "lines": [
+        {
+          "text": "Cuối năm một nghìn bốn trăm hai mươi bốn, nghĩa quân bàn một nước đi táo bạo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Tướng Nguyễn Chích đề nghị bỏ vùng đất cũ chật hẹp, tiến vào Nghệ An phía nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nơi này đất rộng, người đông, lương thực dồi dào, và quân Minh ở đó khá mỏng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đây chính là cú rẽ mở ra cả ván cờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 844,
+          "scale": 1.05,
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true,
+          "label": "Bò Sử Gia",
+          "flagText": "GEN Z HỌC SỬ",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "map": {
+        "region": "vietnam",
+        "showVietnamIslands": true
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Vào Nghệ An!",
+        "delayFrames": 50
+      }
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 1776,
+      "durationFrames": 564,
+      "stage": "atlas_studio",
+      "shot": "crowd_march",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Từ đó, nghĩa quân đi đâu cũng được dân đón như người nhà. Dân mang gạo, mang con em ra nhập ngũ. Họ hạ liên tiếp các đồn giặc, vây thành Nghệ An, rồi quay ra bắc giải phóng cả vùng rộng lớn. Từ đội quân ăn rừng, họ thành đội quân có hậu phương thật sự.",
+      "lines": [
+        {
+          "text": "Từ đó, nghĩa quân đi đâu cũng được dân đón như người nhà.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Dân mang gạo, mang con em ra nhập ngũ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Họ hạ liên tiếp các đồn giặc, vây thành Nghệ An, rồi quay ra bắc giải phóng cả vùng rộng lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Từ đội quân ăn rừng, họ thành đội quân có hậu phương thật sự.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 270,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "walk",
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "linh_gac",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "walk",
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 810,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "walk",
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 3
+        }
+      ]
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 2340,
+      "durationFrames": 537,
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Cái hay của Lam Sơn là cấu trúc đoàn kết. Lê Lợi quyết định chiến lược, Nguyễn Trãi lo ngoại giao và tâm lý. Các tướng như Lê Sát, Lưu Nhân Chú dẫn quân, còn dân chúng lo hậu cần. Mỗi mắt xích đều không thể thiếu, thiếu một cái là cả dây đứt.",
+      "lines": [
+        {
+          "text": "Cái hay của Lam Sơn là cấu trúc đoàn kết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lê Lợi quyết định chiến lược, Nguyễn Trãi lo ngoại giao và tâm lý.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Các tướng như Lê Sát, Lưu Nhân Chú dẫn quân, còn dân chúng lo hậu cần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mỗi mắt xích đều không thể thiếu, thiếu một cái là cả dây đứt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "relationGraph": {
+        "title": "Bộ Máy Lam Sơn",
+        "nodes": [
+          {
+            "id": "ll",
+            "label": "Lê Lợi",
+            "role": "Chủ tướng",
+            "x": 0.5,
+            "y": 0.22,
+            "color": "#FEF3C7",
+            "preset": "vua_thai_tong"
+          },
+          {
+            "id": "nt",
+            "label": "Nguyễn Trãi",
+            "role": "Mưu sĩ · tâm công",
+            "x": 0.2,
+            "y": 0.5,
+            "color": "#DBEAFE",
+            "preset": "tran_thu_do"
+          },
+          {
+            "id": "tg",
+            "label": "Các tướng",
+            "role": "Dẫn quân",
+            "x": 0.8,
+            "y": 0.5,
+            "color": "#FEE2E2",
+            "preset": "tran_quoc_toan"
+          },
+          {
+            "id": "dn",
+            "label": "Dân chúng",
+            "role": "Lương thực · tin tức",
+            "x": 0.5,
+            "y": 0.78,
+            "color": "#DCFCE7",
+            "preset": "linh_gac"
+          }
+        ],
+        "edges": [
+          {
+            "from": "nt",
+            "to": "ll",
+            "label": "Hiến kế"
+          },
+          {
+            "from": "ll",
+            "to": "tg",
+            "label": "Ra lệnh"
+          },
+          {
+            "from": "dn",
+            "to": "tg",
+            "label": "Cấp lương"
+          },
+          {
+            "from": "tg",
+            "to": "dn",
+            "label": "Bảo vệ",
+            "dashed": true
+          }
+        ]
+      },
+      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
+      "ctaButtons": true
+    }
+  ]
+}

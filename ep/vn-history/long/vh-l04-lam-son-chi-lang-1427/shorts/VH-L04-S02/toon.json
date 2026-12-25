@@ -1,0 +1,301 @@
+{
+  "id": "VH-L04-S02",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "le_so_dynasty",
+  "shortTopic": "Lam Sơn & Chi Lăng 1427",
+  "title": "Núi Chí Linh đói khát & Lê Lai mặc áo vua cứu chúa",
+  "hookBanner": "LÊ LAI MẶC ÁO VUA ĐI CHẾT THAY CHÚA",
+  "longHubId": "VH-L04",
+  "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2648,
+  "sliceSource": {
+    "longId": "VH-L04",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "sliceId": "VH-L04-S02",
+    "startBeat": "b10",
+    "endBeat": "b14",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b10",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 0,
+      "durationFrames": 518,
+      "stage": "atlas_studio",
+      "shot": "side_scroll_chase",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Khởi đầu không hề màu hồng. Quân Minh biết tin liền kéo quân tiễu trừ, nghĩa quân bị đánh bất ngờ, phải bỏ căn cứ, vừa đánh vừa chạy. Họ lên núi Chí Linh, nơi rừng sâu hiểm trở. Quân giặc càng truy, nghĩa quân càng lùi, lùi đến tận chân tường.",
+      "lines": [
+        {
+          "text": "Khởi đầu không hề màu hồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh biết tin liền kéo quân tiễu trừ, nghĩa quân bị đánh bất ngờ, phải bỏ căn cứ, vừa đánh vừa chạy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Họ lên núi Chí Linh, nơi rừng sâu hiểm trở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân giặc càng truy, nghĩa quân càng lùi, lùi đến tận chân tường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "yuan_soldier",
+          "label": "Quân Minh truy kích",
+          "mood": "angry"
+        },
+        "runner": {
+          "preset": "linh_gac",
+          "label": "Nghĩa quân rút lui",
+          "mood": "sweat_panic"
+        },
+        "bannerText": "BỊ TRUY ĐUỔI · LÙI LÊN NÚI CHÍ LINH"
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Chạy thôi!",
+        "delayFrames": 50
+      },
+      "foley": [
+        "whoosh"
+      ],
+      "hookBanner": "LÊ LAI MẶC ÁO VUA ĐI CHẾT THAY CHÚA"
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 518,
+      "durationFrames": 547,
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Rồi quân Minh bao vây chặt cả ngọn núi, giống như mắt thần nhìn xuống, không để lọt một ai. Trong rừng chẳng còn gì ăn, người ta nhai rau rừng, củ mài, thậm chí chia nhau từng nắm muối. Có lúc Lê Lợi bước đi mà tự hỏi, liệu mình còn cứu được ai không.",
+      "lines": [
+        {
+          "text": "Rồi quân Minh bao vây chặt cả ngọn núi, giống như mắt thần nhìn xuống, không để lọt một ai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Trong rừng chẳng còn gì ăn, người ta nhai rau rừng, củ mài, thậm chí chia nhau từng nắm muối.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Có lúc Lê Lợi bước đi mà tự hỏi, liệu mình còn cứu được ai không.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "peepholeLabel": "NÚI CHÍ LINH BỊ VÂY KÍN"
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 1065,
+      "durationFrames": 491,
+      "stage": "quote_night",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Chính khoảnh khắc ngặt nghèo ấy, Lê Lai bước ra. Ông có dáng người giống Lê Lợi. Ông xin mặc áo bào của chủ tướng, dẫn quân xông ra, hô to mình là Bình Định Vương. Quân Minh tưởng bắt được thủ lĩnh, dồn hết lực lượng đuổi theo.",
+      "lines": [
+        {
+          "text": "Chính khoảnh khắc ngặt nghèo ấy, Lê Lai bước ra.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông có dáng người giống Lê Lợi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông xin mặc áo bào của chủ tướng, dẫn quân xông ra, hô to mình là Bình Định Vương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh tưởng bắt được thủ lĩnh, dồn hết lực lượng đuổi theo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "talk",
+          "prop": "none",
+          "talk": true,
+          "label": "Lê Lai",
+          "flagText": "ÁO BÀO THAY CHÚA",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 698,
+          "scale": 1.05,
+          "mood": "shocked",
+          "action": "idle",
+          "facing": -1,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "flashbackYear": "MÙA THU NĂM MẬU TUẤT",
+      "foley": [
+        "gong"
+      ]
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 1556,
+      "durationFrames": 583,
+      "stage": "quote_night",
+      "shot": "thought_bubble",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Lê Lai chiến đấu đến cạn sức, bị bắt và bị giặc giết. Nhờ thế, Lê Lợi cùng nghĩa quân thoát khỏi vòng vây. Mình tưởng tượng Lê Lợi đứng trên núi, nhìn khói lửa phía xa mà nghẹn lời. Một người đi chết để cả cuộc khởi nghĩa được sống, món nợ ấy không bao giờ trả hết.",
+      "lines": [
+        {
+          "text": "Lê Lai chiến đấu đến cạn sức, bị bắt và bị giặc giết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nhờ thế, Lê Lợi cùng nghĩa quân thoát khỏi vòng vây.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mình tưởng tượng Lê Lợi đứng trên núi, nhìn khói lửa phía xa mà nghẹn lời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một người đi chết để cả cuộc khởi nghĩa được sống, món nợ ấy không bao giờ trả hết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "musicCut": true,
+      "thought": {
+        "thinker": {
+          "preset": "vua_thai_tong",
+          "label": "Lê Lợi",
+          "mood": "sad",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Lê Lai",
+          "mood": "happy",
+          "action": "nod"
+        },
+        "bubbleText": "Anh Lai ơi, ta sẽ không để anh chết vô ích...",
+        "bubbleStyle": "dream"
+      }
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 2139,
+      "durationFrames": 509,
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Sau đó, tình hình còn tệ hơn. Lực lượng hao mòn từng ngày, lương thực cạn kiệt. Truyền thuyết kể Lê Lợi từng cho giết cả voi, ngựa quý của mình để nuôi quân. Với một vị tướng, giết con ngựa chiến cũng giống như tự cắt tay chân mình vậy.",
+      "lines": [
+        {
+          "text": "Sau đó, tình hình còn tệ hơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lực lượng hao mòn từng ngày, lương thực cạn kiệt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Truyền thuyết kể Lê Lợi từng cho giết cả voi, ngựa quý của mình để nuôi quân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Với một vị tướng, giết con ngựa chiến cũng giống như tự cắt tay chân mình vậy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "chartHost": {
+        "title": "Những Năm Đói Khát Ở Chí Linh",
+        "subtitle": "MỨC ĐỘ KHẮC NGHIỆT · MINH HỌA",
+        "bars": [
+          {
+            "label": "Thiếu lương thực",
+            "value": 92,
+            "display": "RẤT NẶNG",
+            "highlight": true
+          },
+          {
+            "label": "Bị truy kích liên tục",
+            "value": 85,
+            "display": "NẶNG"
+          },
+          {
+            "label": "Thiếu vũ khí",
+            "value": 70,
+            "display": "TRẦM TRỌNG"
+          },
+          {
+            "label": "Tinh thần nghĩa quân",
+            "value": 88,
+            "display": "VẪN CAO",
+            "color": "#16A34A"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
+      "ctaButtons": true
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "VH-L03-S04",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tay_son",
+  "shortTopic": "Quang Trung thần tốc 1789",
+  "title": "Đồn Hà Hồi đầu hàng không tốn một mũi tên đêm mồng 3 Tết",
+  "hookBanner": "KHÔNG TỐN 1 MŨI TÊN: LẤY GỌN ĐỒN HÀ HỒI!",
+  "longHubId": "VH-L03",
+  "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2175,
+  "sliceSource": {
+    "longId": "VH-L03",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "sliceId": "VH-L03-S04",
+    "startBeat": "b28",
+    "endBeat": "b32",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b28",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "ambience": "rain_night",
+      "foley": [
+        "heartbeat"
+      ],
+      "sfx": "whoosh",
+      "narration": "Đêm ba mươi rạng sáng mồng một Tết Kỷ Dậu. Sương mù phủ kín mặt sông Gián Khẩu lạnh cắt da. Lính gác tiền tiêu quân Thanh mắt nhắm mắt mở, còn đang mơ màng chuyện bánh trái ngày xuân. Chẳng ai ngờ từ trong bóng tối, hàng ngàn bóng người áo vải đang áp sát từng bước êm ru.",
+      "peepholeLabel": "VỌNG GÁC TIỀN TIÊU SÔNG GIÁN KHẨU",
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "label": "Lính canh quân Thanh",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "shocked",
+          "action": "idle",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 6
+        }
+      ],
+      "startFrame": 0,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Đêm ba mươi rạng sáng mồng một Tết Kỷ Dậu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sương mù phủ kín mặt sông Gián Khẩu lạnh cắt da.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lính gác tiền tiêu quân Thanh mắt nhắm mắt mở, còn đang mơ màng chuyện bánh trái ngày xuân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chẳng ai ngờ từ trong bóng tối, hàng ngàn bóng người áo vải đang áp sát từng bước êm ru.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "hookBanner": "KHÔNG TỐN 1 MŨI TÊN: LẤY GỌN ĐỒN HÀ HỒI!"
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Một tiếng lệnh gọn lỏn. Quân Tây Sơn ập vào như lũ quét, đánh tan đồn Gián Khẩu chỉ trong chớp mắt. Tàn quân định tháo chạy về báo tin đều bị đội kỵ binh chặn bắt gọn gàng. Nhờ giữ kín thông tin tuyệt đối, đồn nào sụp đồn đó mà Tôn Sĩ Nghị ở Thăng Long vẫn ngủ ngon lành.",
+      "crowdPreset": {
+        "preset": "linh_gac",
+        "count": 7,
+        "mood": "angry",
+        "action": "walk",
+        "prop": "spear",
+        "facing": 1
+      },
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "label": "Tiên phong Tây Sơn",
+          "x": 394,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": false,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 3
+        },
+        {
+          "preset": "yuan_soldier",
+          "label": "Quân Thanh",
+          "x": 686,
+          "scale": 1.05,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 6
+        }
+      ],
+      "startFrame": 435,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Một tiếng lệnh gọn lỏn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Tây Sơn ập vào như lũ quét, đánh tan đồn Gián Khẩu chỉ trong chớp mắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tàn quân định tháo chạy về báo tin đều bị đội kỵ binh chặn bắt gọn gàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhờ giữ kín thông tin tuyệt đối, đồn nào sụp đồn đó mà Tôn Sĩ Nghị ở Thăng Long vẫn ngủ ngon lành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "quote_night",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "musicCut": true,
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Nửa đêm mồng ba tháng giêng, đại quân của Quang Trung lặng lẽ áp sát đồn Hà Hồi. Đây là chốt chặn quan trọng chỉ cách trung tâm Thăng Long chừng hai mươi cây số. Thay vì vội vã công thành đổ máu, nhà vua ra một lệnh cực kỳ bất ngờ. Quân sĩ vây kín bốn mặt rồi đồng loạt bắc loa gọi hàng.",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "linh_gac",
+          "label": "Đội bắc loa",
+          "x": 686,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "spear",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 7
+        }
+      ],
+      "startFrame": 870,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Nửa đêm mồng ba tháng giêng, đại quân của Quang Trung lặng lẽ áp sát đồn Hà Hồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đây là chốt chặn quan trọng chỉ cách trung tâm Thăng Long chừng hai mươi cây số.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thay vì vội vã công thành đổ máu, nhà vua ra một lệnh cực kỳ bất ngờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân sĩ vây kín bốn mặt rồi đồng loạt bắc loa gọi hàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Hàng vạn tiếng hô vang rền cùng lúc từ mọi hướng: hàng đi thì sống, chống lại thì chết. Tiếng dạ ran cả một vùng đồng bằng tĩnh mịch lúc nửa đêm. Tưởng rằng quân Tây Sơn đông đến cả chục vạn vây kín không còn kẽ hở, lính Thanh trong đồn sợ đến rụng rời tay chân. Thế là cổng đồn tự mở toang, cả đồn Hà Hồi đầu hàng không tốn một mũi tên.",
+      "burstColors": {
+        "bg": "#0F172A",
+        "ray": "#38BDF8"
+      },
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "label": "Quân Thanh đồn Hà Hồi",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 6
+        }
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "tay_son",
+        "mood": "smug",
+        "prop": "flag",
+        "bubbleText": "Chiến thắng không tốn tên!",
+        "delayFrames": 46
+      },
+      "startFrame": 1305,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Hàng vạn tiếng hô vang rền cùng lúc từ mọi hướng: hàng đi thì sống, chống lại thì chết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tiếng dạ ran cả một vùng đồng bằng tĩnh mịch lúc nửa đêm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tưởng rằng quân Tây Sơn đông đến cả chục vạn vây kín không còn kẽ hở, lính Thanh trong đồn sợ đến rụng rời tay chân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế là cổng đồn tự mở toang, cả đồn Hà Hồi đầu hàng không tốn một mũi tên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "atlas_studio",
+      "shot": "split_vs",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Quang Trung thu trọn kho lương thực và vũ khí của đồn Hà Hồi để bồi bổ ngay cho quân mình. Hãy xem hiệu quả của một đòn tâm lý chiến đỉnh cao. Một bên giữ nguyên quân số và bảo toàn thể lực cho trận quyết chiến kế tiếp. Một bên tinh thần sụp đổ hoàn toàn trước cả khi giáp mặt nhau.",
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#15803D",
+        "rightBg": "#334155",
+        "leftTitle": "Tây Sơn: Bảo toàn 100% quân lực",
+        "rightTitle": "Quân Thanh: Vỡ trận vì sợ",
+        "badgeText": "TÂM LÝ",
+        "leftActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "sword",
+          "seed": 2
+        },
+        "rightActor": {
+          "preset": "yuan_soldier",
+          "label": "Đồn Hà Hồi",
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "seed": 6
+        }
+      },
+      "startFrame": 1740,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Quang Trung thu trọn kho lương thực và vũ khí của đồn Hà Hồi để bồi bổ ngay cho quân mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hãy xem hiệu quả của một đòn tâm lý chiến đỉnh cao.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên giữ nguyên quân số và bảo toàn thể lực cho trận quyết chiến kế tiếp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên tinh thần sụp đổ hoàn toàn trước cả khi giáp mặt nhau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
+      "ctaButtons": true
+    }
+  ]
+}

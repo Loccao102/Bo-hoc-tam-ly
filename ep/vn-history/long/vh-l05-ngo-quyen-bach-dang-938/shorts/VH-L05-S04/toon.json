@@ -1,0 +1,338 @@
+{
+  "id": "VH-L05-S04",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Ngô Quyền & Bạch Đằng 938",
+  "title": "Nhật triều Vịnh Bắc Bộ: Phép màu vật lý phía sau bãi cọc Bạch Đằng",
+  "hookBanner": "BÍ MẬT VẬT LÝ GIÚP GIẤU KÍN RỪNG CỌC!",
+  "longHubId": "VH-L05",
+  "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2679,
+  "sliceSource": {
+    "longId": "VH-L05",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "sliceId": "VH-L05-S04",
+    "startBeat": "b26",
+    "endBeat": "b30",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b26",
+      "chapter": "Chương 4: Bài Toán Thủy Triều & Bãi Cọc Gỗ Lim Bịt Sắt",
+      "startFrame": 0,
+      "durationFrames": 543,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Đây chính là cửa sông Bạch Đằng, ranh giới tự nhiên giữa Hải Phòng và Quảng Ninh ngày nay. Hai bên bờ là núi đá vôi sừng sững, giữa dòng là luồng sông sâu và rộng. Với đoàn chiến thuyền lớn của Nam Hán, đây là đại lộ duy nhất tiến sâu vào đất liền.",
+      "lines": [
+        {
+          "text": "Đây chính là cửa sông Bạch Đằng, ranh giới tự nhiên giữa Hải Phòng và Quảng Ninh ngày nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hai bên bờ là núi đá vôi sừng sững, giữa dòng là luồng sông sâu và rộng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Với đoàn chiến thuyền lớn của Nam Hán, đây là đại lộ duy nhất tiến sâu vào đất liền.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "page_flip"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s01/cua_song_bach_dang.jpg",
+        "photoTitle": "Khung cảnh sông Bạch Đằng nhìn từ trên cao",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CHIẾN TRƯỜNG",
+        "noteText": "Cửa sông rộng, hai bên có bãi lầy và núi đá che khuất rất tốt.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "hookBanner": "BÍ MẬT VẬT LÝ GIÚP GIẤU KÍN RỪNG CỌC!"
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4: Bài Toán Thủy Triều & Bãi Cọc Gỗ Lim Bịt Sắt",
+      "startFrame": 543,
+      "durationFrames": 534,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Và đây là phép màu vật lý làm nên chiến thắng. Vùng Vịnh Bắc Bộ có chế độ nhật triều cực kỳ rõ rệt và đều đặn. Nghĩa là mỗi ngày nước chỉ dâng lên một lần và rút xuống một lần, nhưng biên độ chênh lệch lên tới gần ba đến bốn mét.",
+      "lines": [
+        {
+          "text": "Và đây là phép màu vật lý làm nên chiến thắng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Vùng Vịnh Bắc Bộ có chế độ nhật triều cực kỳ rõ rệt và đều đặn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Nghĩa là mỗi ngày nước chỉ dâng lên một lần và rút xuống một lần, nhưng biên độ chênh lệch lên tới gần ba đến bốn mét.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "chalkboard": {
+        "title": "VẬT LÝ THỦY TRIỀU: NHẬT TRIỀU VỊNH BẮC BỘ",
+        "subtitle": "Chìa khóa sinh tử của trận Bạch Đằng",
+        "bullets": [
+          "Nhật triều: Mỗi ngày 1 lần nước lên, 1 lần nước rút",
+          "Chênh lệch mực nước rất lớn: từ gần 3 đến 4 mét",
+          "Khi triều lên: Giấu kín hoàn toàn bãi cọc dưới mặt sông",
+          "Khi triều rút: Dòng chảy xiết đẩy thuyền giặc đập thẳng vào cọc"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Khoa Học",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "happy",
+        "prop": "globe",
+        "bubbleText": "Vật lý đỉnh cao!",
+        "delayFrames": 70
+      }
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4: Bài Toán Thủy Triều & Bãi Cọc Gỗ Lim Bịt Sắt",
+      "startFrame": 1077,
+      "durationFrames": 507,
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Biểu đồ minh họa mực nước tương đối trên sông Bạch Đằng trong một chu kỳ triều. Ở đỉnh triều, mặt nước phủ cao vượt lên trên đầu mũi cọc khoảng một mét. Chỉ cần vài giờ sau khi nước rút mạnh, cả rừng cọc sắc nhọn đồng loạt lộ diện.",
+      "lines": [
+        {
+          "text": "Biểu đồ minh họa mực nước tương đối trên sông Bạch Đằng trong một chu kỳ triều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Ở đỉnh triều, mặt nước phủ cao vượt lên trên đầu mũi cọc khoảng một mét.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Chỉ cần vài giờ sau khi nước rút mạnh, cả rừng cọc sắc nhọn đồng loạt lộ diện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "chartHost": {
+        "title": "MỰC NƯỚC SÔNG BẠCH ĐẰNG THEO CHU KỲ TRIỀU (MINH HỌA)",
+        "subtitle": "So với đỉnh mũi cọc gỗ lim đặt ngầm dưới lòng sông",
+        "bars": [
+          {
+            "label": "Sáng sớm",
+            "value": 32,
+            "display": "Thấp",
+            "color": "#546E7A"
+          },
+          {
+            "label": "Trưa (Đỉnh triều)",
+            "value": 96,
+            "display": "Che kín cọc",
+            "color": "#1E6F9F",
+            "highlight": true
+          },
+          {
+            "label": "Đầu giờ chiều",
+            "value": 64,
+            "display": "Bắt đầu rút",
+            "color": "#F59E0B"
+          },
+          {
+            "label": "Chiều muộn",
+            "value": 18,
+            "display": "Lộ rừng cọc",
+            "color": "#C93B2B",
+            "highlight": true
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4: Bài Toán Thủy Triều & Bãi Cọc Gỗ Lim Bịt Sắt",
+      "startFrame": 1584,
+      "durationFrames": 552,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Những thân gỗ quý như lim, táu được chọn làm cọc phải cực kỳ cứng và bền dưới nước. Người thợ đẽo vót một đầu thật nhọn rồi bịt thêm sắt sắc lẹm để dễ xuyên thủng đáy thuyền gỗ. Khi đóng nghiêng xuôi theo hướng biển, lực xé lúc nước rút càng thêm khủng khiếp.",
+      "lines": [
+        {
+          "text": "Những thân gỗ quý như lim, táu được chọn làm cọc phải cực kỳ cứng và bền dưới nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Người thợ đẽo vót một đầu thật nhọn rồi bịt thêm sắt sắc lẹm để dễ xuyên thủng đáy thuyền gỗ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Khi đóng nghiêng xuôi theo hướng biển, lực xé lúc nước rút càng thêm khủng khiếp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s01/bach_dang_stakes.jpg",
+        "photoTitle": "Hiện vật cọc gỗ Bạch Đằng trưng bày tại bảo tàng",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CỌC BỊT SẮT",
+        "noteText": "Cọc gỗ đầu nhọn bịt sắt cắm ngầm ở nơi dòng nước hiểm yếu nhất.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4: Bài Toán Thủy Triều & Bãi Cọc Gỗ Lim Bịt Sắt",
+      "startFrame": 2136,
+      "durationFrames": 543,
+      "stage": "binh_than_dock",
+      "shot": "comic_triptych",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Cả chiến dịch dựng trận diễn ra khẩn trương qua ba công đoạn phối hợp nhịp nhàng. Công đoạn đầu tiên là đốn hàng nghìn thân gỗ lớn từ rừng sâu kéo về bãi tập kết. Sau đó là vót nhọn, bịt sắt và lợi dụng lúc nước cạn để đóng chặt xuống lòng sông.",
+      "lines": [
+        {
+          "text": "Cả chiến dịch dựng trận diễn ra khẩn trương qua ba công đoạn phối hợp nhịp nhàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Công đoạn đầu tiên là đốn hàng nghìn thân gỗ lớn từ rừng sâu kéo về bãi tập kết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Sau đó là vót nhọn, bịt sắt và lợi dụng lúc nước cạn để đóng chặt xuống lòng sông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "panels": [
+        {
+          "bgColor": "#2D4739",
+          "accentColor": "#F59E0B",
+          "caption": "1. Đốn gỗ lim, táu",
+          "sfxText": "CHẶT!",
+          "actors": [
+            {
+              "preset": "gia_no",
+              "mood": "angry",
+              "action": "walk",
+              "prop": "hoe",
+              "scale": 1.15,
+              "seed": 30
+            }
+          ]
+        },
+        {
+          "bgColor": "#3B2F2F",
+          "accentColor": "#C93B2B",
+          "caption": "2. Vót nhọn, bịt mũi sắt",
+          "sfxText": "KENG!",
+          "actors": [
+            {
+              "preset": "linh_gac",
+              "mood": "smug",
+              "action": "point_up",
+              "prop": "spear",
+              "scale": 1.15,
+              "seed": 31
+            }
+          ]
+        },
+        {
+          "bgColor": "#16324F",
+          "accentColor": "#38BDF8",
+          "caption": "3. Đóng ngầm dưới đáy sông",
+          "sfxText": "RẦM!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "happy",
+              "action": "raise_flag",
+              "prop": "sword",
+              "scale": 1.15,
+              "seed": 32
+            }
+          ]
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
+      "ctaButtons": true
+    }
+  ]
+}

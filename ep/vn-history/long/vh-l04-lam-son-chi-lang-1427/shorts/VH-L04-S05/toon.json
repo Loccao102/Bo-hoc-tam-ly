@@ -1,0 +1,287 @@
+{
+  "id": "VH-L04-S05",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "le_so_dynasty",
+  "shortTopic": "Lam Sơn & Chi Lăng 1427",
+  "title": "Liễu Thăng sa lầy Mã Yên & viện binh tan vỡ",
+  "hookBanner": "LIỄU THĂNG BỊ CHÉM CHỈ SAU VÀI CANH GIỜ",
+  "longHubId": "VH-L04",
+  "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2054,
+  "sliceSource": {
+    "longId": "VH-L04",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "sliceId": "VH-L04-S05",
+    "startBeat": "b32",
+    "endBeat": "b35",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b32",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 0,
+      "durationFrames": 591,
+      "stage": "atlas_studio",
+      "shot": "comic_triptych",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "narration": "Ba khung hình diễn ra rất nhanh. Một, tiền quân ta thua chạy dụ giặc. Hai, Liễu Thăng nổi hứng cưỡi ngựa đuổi sát, bỏ xa đại quân phía sau. Ba, hắn lao vào bãi lầy Mã Yên, nơi quân ta nổi lên từ hai phía, tên đá như mưa. Tất cả chỉ diễn ra trong vài canh giờ.",
+      "lines": [
+        {
+          "text": "Ba khung hình diễn ra rất nhanh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một, tiền quân ta thua chạy dụ giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hai, Liễu Thăng nổi hứng cưỡi ngựa đuổi sát, bỏ xa đại quân phía sau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ba, hắn lao vào bãi lầy Mã Yên, nơi quân ta nổi lên từ hai phía, tên đá như mưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Tất cả chỉ diễn ra trong vài canh giờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#1E293B",
+          "caption": "1. Giả thua nhử địch",
+          "sfxText": "Chạy!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "linh_gac",
+              "scale": 1.2,
+              "mood": "sweat_panic",
+              "action": "walk",
+              "label": "Nghĩa quân Lam Sơn",
+              "flagText": "ĐỒNG TÂM",
+              "showLabel": true,
+              "seed": 1
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "2. Liễu Thăng phóng ngựa đuổi",
+          "sfxText": "Hự!",
+          "sfxColor": "#FCA5A5",
+          "actors": [
+            {
+              "preset": "yuan_soldier",
+              "scale": 1.2,
+              "mood": "smug",
+              "action": "walk",
+              "label": "Liễu Thăng",
+              "flagText": "KIÊU BINH",
+              "showLabel": true,
+              "seed": 2
+            }
+          ]
+        },
+        {
+          "bgColor": "#14532D",
+          "caption": "3. Sa lầy Mã Yên",
+          "sfxText": "Ầm!",
+          "sfxColor": "#86EFAC",
+          "actors": [
+            {
+              "preset": "yuan_soldier",
+              "scale": 1.2,
+              "mood": "shocked",
+              "action": "panic_wave",
+              "label": "Liễu Thăng",
+              "flagText": "SA LẦY",
+              "showLabel": true,
+              "seed": 3
+            }
+          ]
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Trúng bẫy rồi!",
+        "delayFrames": 56
+      },
+      "hookBanner": "LIỄU THĂNG BỊ CHÉM CHỈ SAU VÀI CANH GIỜ"
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 591,
+      "durationFrames": 473,
+      "stage": "atlas_studio",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Ngựa Liễu Thăng sa lầy, quân Minh phía sau không tiến kịp, quân ta từ trên núi tràn xuống. Đạo quân lớn bị cắt thành từng khúc, chẳng ai biết mình đang chạy về đâu. Cảnh tượng hỗn loạn, kiểu cả đoàn tàu bị trật bánh giữa núi.",
+      "lines": [
+        {
+          "text": "Ngựa Liễu Thăng sa lầy, quân Minh phía sau không tiến kịp, quân ta từ trên núi tràn xuống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đạo quân lớn bị cắt thành từng khúc, chẳng ai biết mình đang chạy về đâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cảnh tượng hỗn loạn, kiểu cả đoàn tàu bị trật bánh giữa núi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "linh_gac",
+          "label": "Phục binh Lam Sơn",
+          "mood": "angry"
+        },
+        "runner": {
+          "preset": "yuan_soldier",
+          "label": "Liễu Thăng",
+          "mood": "sweat_panic"
+        },
+        "bannerText": "MÃ YÊN · BẪY SẬP · QUÂN MINH TAN VỠ"
+      }
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 1064,
+      "durationFrames": 509,
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Liễu Thăng, viên tướng cầm mười vạn quân, ngã xuống ở Mã Yên, bị chém giữa trận. Tin tướng chết bay như gió. Cả đạo quân mất đầu tàu trong chớp mắt. Chỉ một cú phục kích đúng chỗ đã làm sụp cả kế hoạch cứu Đông Quan của nhà Minh.",
+      "lines": [
+        {
+          "text": "Liễu Thăng, viên tướng cầm mười vạn quân, ngã xuống ở Mã Yên, bị chém giữa trận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Tin tướng chết bay như gió.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cả đạo quân mất đầu tàu trong chớp mắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chỉ một cú phục kích đúng chỗ đã làm sụp cả kế hoạch cứu Đông Quan của nhà Minh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "shocked",
+          "action": "panic_wave",
+          "label": "Liễu Thăng",
+          "flagText": "NGÃ NGỰA MÃ YÊN",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "musicCut": true,
+      "burstColors": {
+        "bg": "#1C1917",
+        "ray": "#7F1D1D"
+      },
+      "foley": [
+        "boom"
+      ]
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 1573,
+      "durationFrames": 481,
+      "stage": "atlas_studio",
+      "shot": "ots_left",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Quân Minh còn lại rối loạn. Lương Minh lên thay nhưng cũng bị đánh bại ở Cần Trạm và bị giết. Thượng thư Lý Khánh uất ức mà chết. Đoàn viện binh thứ nhất coi như tan nát, tàn quân chỉ còn biết dồn xuống thành Xương Giang.",
+      "lines": [
+        {
+          "text": "Quân Minh còn lại rối loạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lương Minh lên thay nhưng cũng bị đánh bại ở Cần Trạm và bị giết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Thượng thư Lý Khánh uất ức mà chết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đoàn viện binh thứ nhất coi như tan nát, tàn quân chỉ còn biết dồn xuống thành Xương Giang.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 338,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "yuan_soldier",
+          "x": 731,
+          "scale": 1.05,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "facing": -1,
+          "label": "Tàn quân Minh",
+          "flagText": "HOẢNG LOẠN",
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
+      "ctaButtons": true
+    }
+  ]
+}

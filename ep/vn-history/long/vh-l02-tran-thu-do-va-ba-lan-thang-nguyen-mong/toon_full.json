@@ -1,0 +1,3078 @@
+{
+  "id": "VH-L02",
+  "channel": "vn-history",
+  "format": "long",
+  "era": "tran_dynasty",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 31298,
+  "title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VH-L02-S01",
+      "targetDay": 1,
+      "title": "Câu nói 10 chữ của Trần Thủ Độ khiến cả triều đình tỉnh ngủ",
+      "hookBanner": "ĐẦU THẦN CHƯA RƠI XUỐNG ĐẤT!",
+      "startBeat": "b02",
+      "endBeat": "b06",
+      "ctaLine": "Xem tập full Trần Thủ Độ & 3 lần thắng Nguyên Mông ở liên kết!"
+    },
+    {
+      "id": "VH-L02-S02",
+      "targetDay": 2,
+      "title": "Vườn không nhà trống: Vì sao kỵ binh Mông Cổ chết đứng ở Thăng Long?",
+      "hookBanner": "ĐÁNH SÒNG PHẲNG LÀ THUA!",
+      "startBeat": "b15",
+      "endBeat": "b18",
+      "ctaLine": "Xem tập full Trần Thủ Độ & 3 lần thắng Nguyên Mông ở liên kết!"
+    },
+    {
+      "id": "VH-L02-S03",
+      "targetDay": 3,
+      "title": "Trần Quốc Toản bóp nát quả cam: Chính sử hay giai thoại?",
+      "hookBanner": "KHÔNG ĐƯỢC HỌP, BÓP NÁT CAM!",
+      "startBeat": "b22",
+      "endBeat": "b24",
+      "ctaLine": "Xem tập full Trần Thủ Độ & 3 lần thắng Nguyên Mông ở liên kết!"
+    },
+    {
+      "id": "VH-L02-S04",
+      "targetDay": 4,
+      "title": "Hội nghị Diên Hồng 1284: Bài toán đồng thuận toàn dân đỉnh nhất sử Việt",
+      "hookBanner": "NÊN HÒA HAY NÊN ĐÁNH?",
+      "startBeat": "b25",
+      "endBeat": "b27",
+      "ctaLine": "Xem tập full Trần Thủ Độ & 3 lần thắng Nguyên Mông ở liên kết!"
+    },
+    {
+      "id": "VH-L02-S05",
+      "targetDay": 5,
+      "title": "Tháng 5/1285: Chuỗi phản công thần tốc đánh tan 50 vạn quân Nguyên",
+      "hookBanner": "COMBO 4 TRẬN THẮNG LIÊN TIẾP!",
+      "startBeat": "b32",
+      "endBeat": "b34",
+      "ctaLine": "Xem tập full Trần Thủ Độ & 3 lần thắng Nguyên Mông ở liên kết!"
+    },
+    {
+      "id": "VH-L02-S06",
+      "targetDay": 6,
+      "title": "Trần Khánh Dư chặt dạ dày giặc ở Vân Đồn trước khi khóa sổ Bạch Đằng",
+      "hookBanner": "ĐÁNH VÀO DẠ DÀY ĐỐI THỦ!",
+      "startBeat": "b39",
+      "endBeat": "b42",
+      "ctaLine": "Xem tập full Trần Thủ Độ & 3 lần thắng Nguyên Mông ở liên kết!"
+    },
+    {
+      "id": "VH-L02-S07",
+      "targetDay": 7,
+      "title": "Công và tội của Thái sư Trần Thủ Độ: Nhìn lịch sử không tô hồng",
+      "hookBanner": "CÔNG GIỮ NƯỚC & PHÉP NƯỚC NGHIÊM!",
+      "startBeat": "b47",
+      "endBeat": "b50",
+      "ctaLine": "Xem tập full Trần Thủ Độ & 3 lần thắng Nguyên Mông ở liên kết!"
+    }
+  ],
+  "beats": [
+    {
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "narration": "Đế chế Mông Cổ từng quét sạch một nửa thế giới, từ châu Á tới tận Đông Âu. Vậy mà một đất nước nhỏ bé như Đại Việt lại đánh bại họ tới ba lần liên tiếp. Bí mật không chỉ nằm ở mũi giáo, mà bắt đầu từ một câu nói lạnh như thép.",
+      "ambience": "river",
+      "foley": [
+        "boom"
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 960,
+          "mood": "determined",
+          "action": "point_up",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.14,
+          "talk": true,
+          "seed": 82,
+          "label": "Thái sư Trần Thủ Độ"
+        }
+      ],
+      "musicCut": true,
+      "id": "intro01",
+      "chapter": "Mở đầu",
+      "lines": [
+        {
+          "text": "Đế chế Mông Cổ từng quét sạch một nửa thế giới, từ châu Á tới tận Đông Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà một đất nước nhỏ bé như Đại Việt lại đánh bại họ tới ba lần liên tiếp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bí mật không chỉ nằm ở mũi giáo, mà bắt đầu từ một câu nói lạnh như thép.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "durationFrames": 562,
+      "startFrame": 0
+    },
+    {
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Chào mừng bạn đến với Bò Học Lịch Sử. Hôm nay mình sẽ kể trọn vẹn ba mươi năm rực lửa của triều Trần chỉ trong một tập duy nhất. Từ nền kỷ cương sắt của Trần Thủ Độ, hội nghị Diên Hồng, cho tới đòn cắt lương Vân Đồn và rừng cọc Bạch Đằng. Giờ thì pha một ly nước, và bước vào chương đầu tiên thôi nào!",
+      "foley": [
+        "chalk"
+      ],
+      "actors": [],
+      "chalkboard": {
+        "title": "LỘ TRÌNH TẬP HÔM NAY (1258–1288)",
+        "subtitle": "30 năm Đại Việt đối đầu đế chế lớn nhất hành tinh",
+        "bullets": [
+          "Trần Thủ Độ & câu nói kéo cả triều đình đứng dậy",
+          "Vườn không nhà trống & tiếng hô Diên Hồng",
+          "Chặt lương Vân Đồn & khép sổ trên sông Bạch Đằng"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "intro02",
+      "chapter": "Mở đầu",
+      "lines": [
+        {
+          "text": "Chào mừng bạn đến với Bò Học Lịch Sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay mình sẽ kể trọn vẹn ba mươi năm rực lửa của triều Trần chỉ trong một tập duy nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ nền kỷ cương sắt của Trần Thủ Độ, hội nghị Diên Hồng, cho tới đòn cắt lương Vân Đồn và rừng cọc Bạch Đằng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giờ thì pha một ly nước, và bước vào chương đầu tiên thôi nào!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "durationFrames": 700,
+      "startFrame": 562
+    },
+    {
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Tư liệu chính hôm nay dựa theo Đại Việt Sử Ký Toàn Thư và Khâm Định Việt Sử Thông Giám Cương Mục. Mọi chi tiết thuộc chính sử và giai thoại truyền miệng sẽ được mình tách bạch rõ ràng để bạn không bị nhầm giữa sử thật và phim ảnh.",
+      "ambience": "none",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s15/dai_viet_su_ky.jpg",
+        "photoTitle": "Đại Việt Sử Ký Toàn Thư (bản khắc cổ)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CHÍNH SỬ",
+        "noteText": "Đối chiếu cùng Khâm Định Việt Sử Thông Giám Cương Mục (thế kỷ XIX).",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b04",
+      "startFrame": 1262,
+      "durationFrames": 526,
+      "lines": [
+        {
+          "text": "Tư liệu chính hôm nay dựa theo Đại Việt Sử Ký Toàn Thư và Khâm Định Việt Sử Thông Giám Cương Mục.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mọi chi tiết thuộc chính sử và giai thoại truyền miệng sẽ được mình tách bạch rõ ràng để bạn không bị nhầm giữa sử thật và phim ảnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Trước khi đi tiếp, mình giải mã nhanh ba thuật ngữ để bạn xem cho mượt nhé. Thái sư là chức đại thần đứng đầu triều đình, cố vấn tối cao bên cạnh vua. Thượng hoàng là vua cha đã nhường ngôi nhưng vẫn cầm quyền định hướng chiến lược. Còn Hào khí Đông A là tinh thần đoàn kết bất khuất của triều Trần, vì chữ Trần ghép lại từ chữ Đông và chữ A.",
+      "ambience": "none",
+      "foley": [
+        "chalk"
+      ],
+      "actors": [],
+      "chalkboard": {
+        "title": "GIẢI MÃ NHANH 3 TỪ KHÓA TRIỀU TRẦN",
+        "subtitle": "Hiểu đúng để xem trọn câu chuyện không bị rối",
+        "bullets": [
+          "Thái sư: Chức đại thần cao nhất, tổng đạo diễn triều chính",
+          "Thượng hoàng: Vua cha nhường ngôi nhưng vẫn cùng cầm lái",
+          "Hào khí Đông A: Chữ Trần = Đông + A, khí phách toàn dân"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b03",
+      "startFrame": 1788,
+      "durationFrames": 772,
+      "lines": [
+        {
+          "text": "Trước khi đi tiếp, mình giải mã nhanh ba thuật ngữ để bạn xem cho mượt nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thái sư là chức đại thần đứng đầu triều đình, cố vấn tối cao bên cạnh vua.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thượng hoàng là vua cha đã nhường ngôi nhưng vẫn cầm quyền định hướng chiến lược.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn Hào khí Đông A là tinh thần đoàn kết bất khuất của triều Trần, vì chữ Trần ghép lại từ chữ Đông và chữ A.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "narration": "Nhìn sơ đồ quyền lực nhà Trần buổi đầu, bạn sẽ thấy một bộ máy cực kỳ hiếm có trong lịch sử. Trần Thủ Độ nắm chặt kỷ cương bên trong, dù bản thân ông từng bị chính sử chê là có nhiều nước đi tàn nhẫn khi lập triều. Nhờ vậy, vua Trần Thái Tông rồi đến các thế hệ vua sau mới có một hậu phương không loạn từ bên trong.",
+      "ambience": "none",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "relationGraph": {
+        "title": "BỘ MÁY QUYỀN LỰC NHÀ TRẦN THẾ KỶ XIII",
+        "nodes": [
+          {
+            "id": "ttd",
+            "label": "Trần Thủ Độ",
+            "role": "Thái sư · Kỷ cương",
+            "x": 0.22,
+            "y": 0.56,
+            "color": "#991B1B",
+            "preset": "tran_thu_do"
+          },
+          {
+            "id": "tt",
+            "label": "Trần Thái Tông",
+            "role": "Hoàng đế đầu tiên",
+            "x": 0.5,
+            "y": 0.22,
+            "color": "#B45309",
+            "preset": "vua_thai_tong"
+          },
+          {
+            "id": "nt",
+            "label": "Trần Nhân Tông",
+            "role": "Vua kháng chiến",
+            "x": 0.78,
+            "y": 0.56,
+            "color": "#1E6F9F",
+            "preset": "vua_nhan_tong"
+          }
+        ],
+        "edges": [
+          {
+            "from": "ttd",
+            "to": "tt",
+            "label": "Dựng triều & giữ kỷ cương",
+            "color": "#991B1B"
+          },
+          {
+            "from": "tt",
+            "to": "nt",
+            "label": "Truyền ngôi & tư duy tự chủ",
+            "color": "#B45309"
+          }
+        ]
+      },
+      "id": "b05",
+      "startFrame": 2560,
+      "durationFrames": 742,
+      "lines": [
+        {
+          "text": "Nhìn sơ đồ quyền lực nhà Trần buổi đầu, bạn sẽ thấy một bộ máy cực kỳ hiếm có trong lịch sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trần Thủ Độ nắm chặt kỷ cương bên trong, dù bản thân ông từng bị chính sử chê là có nhiều nước đi tàn nhẫn khi lập triều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhờ vậy, vua Trần Thái Tông rồi đến các thế hệ vua sau mới có một hậu phương không loạn từ bên trong.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương một. Kẻ cứng nhất triều Trần và câu nói để đời.",
+      "foley": [
+        "gong"
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "TRẦN THỦ ĐỘ & BA LẦN THẮNG NGUYÊN MÔNG · 1258–1288",
+        "title": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+        "subtitle": "Thế kỷ XIII · Đại Việt đối đầu đế chế lớn nhất địa cầu"
+      },
+      "id": "b01",
+      "startFrame": 3302,
+      "durationFrames": 136,
+      "lines": [
+        {
+          "text": "Chương một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Kẻ cứng nhất triều Trần và câu nói để đời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Nếu phải chọn một nhân vật có dây thần kinh làm bằng thép của sử Việt, nhiều người gọi tên Trần Thủ Độ. Khi đế chế Mông Cổ vừa nuốt chửng nửa thế giới, ông chỉ nói đúng một câu khiến cả triều đình tỉnh ngủ. Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+      "ambience": "river",
+      "foley": [
+        "boom"
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 960,
+          "mood": "determined",
+          "action": "point_up",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 1,
+          "label": "Thái sư Trần Thủ Độ"
+        }
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "shocked",
+        "prop": "fan",
+        "bubbleText": "Thần kinh thép thật sự!",
+        "delayFrames": 55
+      },
+      "id": "b02",
+      "startFrame": 3438,
+      "durationFrames": 585,
+      "lines": [
+        {
+          "text": "Nếu phải chọn một nhân vật có dây thần kinh làm bằng thép của sử Việt, nhiều người gọi tên Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi đế chế Mông Cổ vừa nuốt chửng nửa thế giới, ông chỉ nói đúng một câu khiến cả triều đình tỉnh ngủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Hôm nay, mình kể một giai thoại nổi tiếng nhất về tính cách thẳng như kẻ chỉ của Trần Thủ Độ. Vợ ông là Linh Từ Quốc Mẫu từng xin ông cho một người quen làm chức câu đương. Ông không nói nhiều, chỉ bảo nếu ngươi làm chức đó nhờ ta thì phải chặt một ngón chân cho dễ phân biệt. Ông quen sợ xanh mặt, rút lui ngay lập tức.",
+      "ambience": "river",
+      "foley": [
+        "chuckle"
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 620,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.08,
+          "talk": true,
+          "seed": 2,
+          "label": "Thái sư"
+        },
+        {
+          "preset": "gia_no",
+          "x": 1240,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none",
+          "facing": -1,
+          "scale": 1.0,
+          "talk": false,
+          "seed": 3,
+          "label": "Người xin chức"
+        }
+      ],
+      "id": "b06",
+      "startFrame": 4023,
+      "durationFrames": 732,
+      "lines": [
+        {
+          "text": "Hôm nay, mình kể một giai thoại nổi tiếng nhất về tính cách thẳng như kẻ chỉ của Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vợ ông là Linh Từ Quốc Mẫu từng xin ông cho một người quen làm chức câu đương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông không nói nhiều, chỉ bảo nếu ngươi làm chức đó nhờ ta thì phải chặt một ngón chân cho dễ phân biệt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông quen sợ xanh mặt, rút lui ngay lập tức.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+      "stage": "atlas_studio",
+      "shot": "court_tribunal",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Cũng chính thái sư từng giữ nguyên kỷ cương trước cả vua Trần Thái Tông trong chuyện bổ nhiệm quan lại. Khi có người tố cáo Trần Thủ Độ chuyên quyền, nhà vua dẫn thẳng ông đến nghe. Ông cười đáp rằng đúng là thần chuyên quyền, vì nếu thần không giữ phép nước nghiêm, làm sao giữ được giang sơn.",
+      "foley": [
+        "gavel"
+      ],
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "vua_thai_tong",
+          "label": "Vua Thái Tông",
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "book"
+        },
+        "accused": {
+          "preset": "tran_thu_do",
+          "label": "Trần Thủ Độ",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "imperial_seal"
+        },
+        "headline": "KIỂM TRA CHUYÊN QUYỀN TRONG TRIỀU ĐÌNH",
+        "verdictBadge": "KỶ CƯƠNG ĐẶT LÊN TRÊN HẾT"
+      },
+      "id": "b07",
+      "startFrame": 4755,
+      "durationFrames": 624,
+      "lines": [
+        {
+          "text": "Cũng chính thái sư từng giữ nguyên kỷ cương trước cả vua Trần Thái Tông trong chuyện bổ nhiệm quan lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi có người tố cáo Trần Thủ Độ chuyên quyền, nhà vua dẫn thẳng ông đến nghe.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông cười đáp rằng đúng là thần chuyên quyền, vì nếu thần không giữ phép nước nghiêm, làm sao giữ được giang sơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Khu di tích Đền Trần ở Thái Bình và Nam Định ngày nay vẫn lưu giữ dấu ấn khởi phát của dòng họ này. Đó là nơi hình thành một tập thể vương hầu nổi tiếng vừa giỏi cầm quân, vừa biết gạt hiềm khích riêng khi đất nước lâm nguy.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s12/den_tran_thai_binh.jpg",
+        "photoTitle": "Đền Trần Thái Bình — đất phát tích nhà Trần",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "DI TÍCH",
+        "noteText": "Nhà Trần nổi tiếng nhờ đoàn kết nội tộc mỗi khi ngoại xâm áp sát.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b08",
+      "startFrame": 5379,
+      "durationFrames": 526,
+      "lines": [
+        {
+          "text": "Khu di tích Đền Trần ở Thái Bình và Nam Định ngày nay vẫn lưu giữ dấu ấn khởi phát của dòng họ này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là nơi hình thành một tập thể vương hầu nổi tiếng vừa giỏi cầm quân, vừa biết gạt hiềm khích riêng khi đất nước lâm nguy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Nhưng yên bình không kéo dài bao lâu. Ở phía Bắc, kỵ binh Mông Cổ đã quét sạch từ châu Á sang tận Đông Âu. Mùa đông năm một nghìn hai trăm năm mươi bảy, vó ngựa ấy gõ thẳng vào cửa ngõ Đại Việt bên bờ sông Hồng.",
+      "ambience": "wind",
+      "foley": [
+        "war_drum"
+      ],
+      "actors": [],
+      "map": {
+        "region": "vietnam",
+        "titleBadge": "ĐẠI VIỆT GIỮA VÒNG VÂY MÔNG CỔ · 1257",
+        "sourceNote": "Natural Earth / world-atlas 50m · Hoàng Sa & Trường Sa",
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "lon": 105.85,
+            "lat": 21.03,
+            "label": "Thăng Long",
+            "color": "#C93B2B"
+          },
+          {
+            "lon": 104.0,
+            "lat": 22.5,
+            "label": "Cửa ngõ phía Bắc",
+            "color": "#F59E0B",
+            "isDanger": true
+          }
+        ],
+        "route": [
+          [
+            103.5,
+            23.4
+          ],
+          [
+            104.8,
+            21.8
+          ],
+          [
+            105.85,
+            21.03
+          ]
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "shocked",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true
+      },
+      "id": "b09",
+      "startFrame": 5905,
+      "durationFrames": 506,
+      "lines": [
+        {
+          "text": "Nhưng yên bình không kéo dài bao lâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở phía Bắc, kỵ binh Mông Cổ đã quét sạch từ châu Á sang tận Đông Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mùa đông năm một nghìn hai trăm năm mươi bảy, vó ngựa ấy gõ thẳng vào cửa ngõ Đại Việt bên bờ sông Hồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "narration": "Chương hai. Năm một nghìn hai trăm năm mươi tám. Cơn bão Mông Cổ đầu tiên và chiến lược vườn không nhà trống.",
+      "foley": [
+        "gong"
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "KHÁNG CHIẾN LẦN THỨ NHẤT · 1258",
+        "title": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+        "subtitle": "Lấy tĩnh chế động · Kéo giãn đội hình kỵ binh thảo nguyên"
+      },
+      "id": "b10",
+      "startFrame": 6411,
+      "durationFrames": 244,
+      "lines": [
+        {
+          "text": "Chương hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm một nghìn hai trăm năm mươi tám.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cơn bão Mông Cổ đầu tiên và chiến lược vườn không nhà trống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Bản tin khẩn tháng một năm một nghìn hai trăm năm mươi tám. Đại tướng Ngột Lương Hợp Thai dẫn đội kỵ binh thiện chiến tiến xuống từ hướng Vân Nam. Họ vừa đánh tan nước Đại Lý chỉ trong chớp mắt và đòi mượn đường qua Đại Việt để kẹp đánh Nam Tống.",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "su_gia_host",
+          "label": "Bò Thời Sự",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        },
+        "headline": "KHẨN: NGỘT LƯƠNG HỢP THAI TIẾN VÀO BÌNH LỆ NGUYÊN",
+        "ticker": "Kỵ binh Mông Cổ đòi mượn đường đánh Nam Tống · Triều đình nhà Trần bác bỏ tối hậu thư..."
+      },
+      "id": "b11",
+      "startFrame": 6655,
+      "durationFrames": 555,
+      "lines": [
+        {
+          "text": "Bản tin khẩn tháng một năm một nghìn hai trăm năm mươi tám.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đại tướng Ngột Lương Hợp Thai dẫn đội kỵ binh thiện chiến tiến xuống từ hướng Vân Nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ vừa đánh tan nước Đại Lý chỉ trong chớp mắt và đòi mượn đường qua Đại Việt để kẹp đánh Nam Tống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "binh_than_dock",
+      "shot": "split_vs",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Một bên là kỵ binh Mông Cổ, cỗ máy chiến tranh quen đè bẹp thành trì từ sa mạc đến đồng tuyết châu Âu. Một bên là Đại Việt, đất nước nhỏ bé nhưng thuộc từng con sông, từng bãi sình và từng cánh rừng rậm. Nhìn bề ngoài ai cũng nghĩ Đại Việt sẽ thua trong vài tuần.",
+      "foley": [
+        "sword"
+      ],
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#1E293B",
+        "rightBg": "#7F1D1D",
+        "leftTitle": "KỴ BINH MÔNG CỔ",
+        "rightTitle": "QUÂN DÂN ĐẠI VIỆT",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "yuan_soldier",
+          "label": "Ngột Lương Hợp Thai",
+          "mood": "smug",
+          "action": "raise_flag",
+          "prop": "spear",
+          "seed": 4
+        },
+        "rightActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Quân nhà Trần",
+          "mood": "determined",
+          "action": "raise_flag",
+          "prop": "sword",
+          "flagText": "ĐÔNG A",
+          "seed": 5
+        }
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "tran_dynasty",
+        "mood": "thinking",
+        "prop": "book",
+        "bubbleText": "Đánh sòng phẳng là thua!",
+        "delayFrames": 45
+      },
+      "id": "b12",
+      "startFrame": 7210,
+      "durationFrames": 604,
+      "lines": [
+        {
+          "text": "Một bên là kỵ binh Mông Cổ, cỗ máy chiến tranh quen đè bẹp thành trì từ sa mạc đến đồng tuyết châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên là Đại Việt, đất nước nhỏ bé nhưng thuộc từng con sông, từng bãi sình và từng cánh rừng rậm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhìn bề ngoài ai cũng nghĩ Đại Việt sẽ thua trong vài tuần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "binh_than_dock",
+      "shot": "closeup_bust",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Trên trận Bình Lệ Nguyên, quân Trần dàn hàng cản giặc nhưng sức xung kích của kỵ binh Mông Cổ quá mạnh. Vua Trần Thái Tông đích thân cầm quân vẫn phải rút về giữ tuyến sau. Áp lực đè nặng đến mức ngay cả bậc hoàng đế cũng bắt đầu dao động.",
+      "foley": [
+        "boom"
+      ],
+      "musicCut": true,
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 960,
+          "mood": "sweat_panic",
+          "action": "idle",
+          "prop": "sword",
+          "facing": 1,
+          "scale": 1.18,
+          "talk": true,
+          "seed": 6,
+          "label": "Vua Trần Thái Tông"
+        }
+      ],
+      "id": "b13",
+      "startFrame": 7814,
+      "durationFrames": 545,
+      "lines": [
+        {
+          "text": "Trên trận Bình Lệ Nguyên, quân Trần dàn hàng cản giặc nhưng sức xung kích của kỵ binh Mông Cổ quá mạnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vua Trần Thái Tông đích thân cầm quân vẫn phải rút về giữ tuyến sau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Áp lực đè nặng đến mức ngay cả bậc hoàng đế cũng bắt đầu dao động.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "binh_than_dock",
+      "shot": "ots_left",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Vua chèo thuyền sang hỏi em ruột là Trần Nhật Hiệu cách đối phó. Nhật Hiệu chỉ lặng lẽ chấm ngón tay xuống nước rồi viết lên mạn thuyền hai chữ Nhập Tống, tức là sang nhờ nước Tống che chở. Nghe thấy thế, vua lập tức chèo sang thuyền của Thái sư Trần Thủ Độ.",
+      "ambience": "river",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 560,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.0,
+          "talk": true,
+          "seed": 7,
+          "label": "Vua Thái Tông"
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 1320,
+          "mood": "determined",
+          "action": "idle",
+          "prop": "imperial_seal",
+          "facing": -1,
+          "scale": 1.12,
+          "talk": false,
+          "seed": 8,
+          "label": "Thái sư Trần Thủ Độ"
+        }
+      ],
+      "id": "b14",
+      "startFrame": 8359,
+      "durationFrames": 575,
+      "lines": [
+        {
+          "text": "Vua chèo thuyền sang hỏi em ruột là Trần Nhật Hiệu cách đối phó.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhật Hiệu chỉ lặng lẽ chấm ngón tay xuống nước rồi viết lên mạn thuyền hai chữ Nhập Tống, tức là sang nhờ nước Tống che chở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nghe thấy thế, vua lập tức chèo sang thuyền của Thái sư Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "binh_than_dock",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Và ngay giữa dòng sông lạnh buốt ấy, lịch sử Việt Nam đã ghi lại một trong những câu thoại đắt giá nhất. Trần Thủ Độ ngẩng đầu nhìn vua, nói chắc như đinh đóng cột. Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo. Không hoa mỹ, không khẩu hiệu dài dòng, nhưng sức nặng đủ kéo cả triều đình đứng dậy.",
+      "foley": [
+        "gong"
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 960,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.2,
+          "talk": true,
+          "seed": 9,
+          "label": "Trần Thủ Độ (1258)"
+        }
+      ],
+      "flashbackYear": "1258",
+      "id": "b15",
+      "startFrame": 8934,
+      "durationFrames": 663,
+      "lines": [
+        {
+          "text": "Và ngay giữa dòng sông lạnh buốt ấy, lịch sử Việt Nam đã ghi lại một trong những câu thoại đắt giá nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trần Thủ Độ ngẩng đầu nhìn vua, nói chắc như đinh đóng cột.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Không hoa mỹ, không khẩu hiệu dài dòng, nhưng sức nặng đủ kéo cả triều đình đứng dậy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Chiến lược vườn không nhà trống của nhà Trần nghe tưởng đơn giản nhưng cực kỳ tàn nhẫn với kẻ xâm lược. Quân Mông Cổ thắng nhờ đánh nhanh, cướp lương tại chỗ và sống bằng sức ngựa. Khi thành Thăng Long trống trơn, không gạo, không cỏ, không dân, cả đạo quân hùng mạnh bỗng kẹt cứng giữa cái nóng ẩm.",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "BÀI TOÁN HẬU CẦN TẠI THĂNG LONG 1258",
+        "leftLabel": "Kỵ binh đói lương, ngựa thiếu cỏ",
+        "rightLabel": "Chủ nhà chủ động rút, chờ thời cơ",
+        "tilt": -15
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "smug",
+        "prop": "fan",
+        "bubbleText": "Kỵ binh cũng phải ăn cơm!",
+        "delayFrames": 50
+      },
+      "id": "b16",
+      "startFrame": 9597,
+      "durationFrames": 634,
+      "lines": [
+        {
+          "text": "Chiến lược vườn không nhà trống của nhà Trần nghe tưởng đơn giản nhưng cực kỳ tàn nhẫn với kẻ xâm lược.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Mông Cổ thắng nhờ đánh nhanh, cướp lương tại chỗ và sống bằng sức ngựa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi thành Thăng Long trống trơn, không gạo, không cỏ, không dân, cả đạo quân hùng mạnh bỗng kẹt cứng giữa cái nóng ẩm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Kinh thành Thăng Long thời Trần từng là trung tâm sầm uất bậc nhất cả nước. Thế nhưng khi cần, cả vua lẫn dân sẵn sàng bỏ lại kinh đô trống không để đổi lấy không gian phản công ở trận Đông Bộ Đầu.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s12/thang_long_citadel.jpg",
+        "photoTitle": "Hoàng thành Thăng Long — tâm điểm 3 cuộc kháng chiến",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "THĂNG LONG",
+        "noteText": "Triều Trần từng 3 lần chủ động rút khỏi kinh thành để bảo toàn lực lượng.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b17",
+      "startFrame": 10231,
+      "durationFrames": 457,
+      "lines": [
+        {
+          "text": "Kinh thành Thăng Long thời Trần từng là trung tâm sầm uất bậc nhất cả nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế nhưng khi cần, cả vua lẫn dân sẵn sàng bỏ lại kinh đô trống không để đổi lấy không gian phản công ở trận Đông Bộ Đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "binh_than_dock",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Chỉ sau chín ngày đói khát trong thành trống, quân Mông Cổ bị đánh úp thẳng vào bến Đông Bộ Đầu. Chúng vội vã tháo chạy về Bắc đến mức bỏ cả lương thảo dọc đường. Trên đường rút, quân nhà Trần và dân làng Quy Hóa còn chặn đánh khiến giặc vừa đói vừa tả tơi. Dân gian gọi mỉa chúng là giặc Phật vì cướp chẳng được gì.",
+      "foley": [
+        "horse"
+      ],
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "tran_quoc_toan",
+          "label": "Quân nhà Trần",
+          "mood": "angry",
+          "action": "run",
+          "prop": "sword"
+        },
+        "runner": {
+          "preset": "yuan_soldier",
+          "label": "Ngột Lương Hợp Thai",
+          "mood": "sweat_panic",
+          "action": "run",
+          "prop": "none"
+        },
+        "bannerText": "PHẢN CÔNG ĐÔNG BỘ ĐẦU · GIẶC THÁO CHẠY"
+      },
+      "id": "b18",
+      "startFrame": 10688,
+      "durationFrames": 713,
+      "lines": [
+        {
+          "text": "Chỉ sau chín ngày đói khát trong thành trống, quân Mông Cổ bị đánh úp thẳng vào bến Đông Bộ Đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chúng vội vã tháo chạy về Bắc đến mức bỏ cả lương thảo dọc đường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trên đường rút, quân nhà Trần và dân làng Quy Hóa còn chặn đánh khiến giặc vừa đói vừa tả tơi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dân gian gọi mỉa chúng là giặc Phật vì cướp chẳng được gì.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Lần đầu tiên, đế chế chưa từng biết thua ở Á Âu lại phải rút khỏi Đại Việt chỉ trong chưa đầy một tháng. Tuy nhiên, triều Trần hiểu rất rõ đó chỉ mới là hiệp một. Họ dành suốt hai mươi sáu năm tiếp theo để rèn quân, tích lương và chuẩn bị cho cơn sóng thần lớn hơn nhiều.",
+      "foley": [
+        "tick"
+      ],
+      "actors": [],
+      "timeline": {
+        "title": "KHOẢNG LẶNG 26 NĂM ĐỂ RÈN NỘI LỰC",
+        "nodes": [
+          {
+            "year": "1258",
+            "label": "Thắng lần 1",
+            "detail": "Đông Bộ Đầu, quét sạch giặc trong 1 tháng",
+            "isHighlight": true
+          },
+          {
+            "year": "1264",
+            "label": "Thái sư mất",
+            "detail": "Trần Thủ Độ để lại nền kỷ cương sắt"
+          },
+          {
+            "year": "1279",
+            "label": "Nam Tống sụp đổ",
+            "detail": "Hốt Tất Liệt lập nhà Nguyên, dồn lực về Nam"
+          },
+          {
+            "year": "1284",
+            "label": "Chuẩn bị lần 2",
+            "detail": "Cả nước sẵn sàng đón đại quân 50 vạn"
+          }
+        ]
+      },
+      "id": "b19",
+      "startFrame": 11401,
+      "durationFrames": 624,
+      "lines": [
+        {
+          "text": "Lần đầu tiên, đế chế chưa từng biết thua ở Á Âu lại phải rút khỏi Đại Việt chỉ trong chưa đầy một tháng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tuy nhiên, triều Trần hiểu rất rõ đó chỉ mới là hiệp một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ dành suốt hai mươi sáu năm tiếp theo để rèn quân, tích lương và chuẩn bị cho cơn sóng thần lớn hơn nhiều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "narration": "Chương ba. Năm một nghìn hai trăm tám mươi tư. Bến Bình Than, quả cam bị bóp và hội nghị Diên Hồng.",
+      "foley": [
+        "gong"
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "TIỀN SẢNH TRẬN ĐÁNH LỚN · 1282–1284",
+        "title": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+        "subtitle": "Khi cả vương triều, bô lão và thiếu niên cùng chung một tiếng hô"
+      },
+      "id": "b20",
+      "startFrame": 12025,
+      "durationFrames": 234,
+      "lines": [
+        {
+          "text": "Chương ba.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm một nghìn hai trăm tám mươi tư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bến Bình Than, quả cam bị bóp và hội nghị Diên Hồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Năm một nghìn hai trăm tám mươi tư, Hốt Tất Liệt đã diệt xong Nam Tống và dồn toàn lực xuống Đại Việt. Lần này, quân Nguyên không còn đi lẻ một cánh như năm năm tám nữa. Thoát Hoan và Toa Đô tạo thành hai gọng kìm khổng lồ với hàng chục vạn quân theo sử cũ ghi chép.",
+      "foley": [
+        "boom"
+      ],
+      "actors": [],
+      "chartHost": {
+        "title": "SO SÁNH QUY MÔ GIẶC QUA 3 LẦN XÂM LƯỢC (ƯỚC LƯỢNG SỬ CŨ)",
+        "subtitle": "Chính sử ghi chép cả quân chiến đấu lẫn phu vận lương",
+        "bars": [
+          {
+            "label": "Lần 1 (1258)",
+            "value": 15,
+            "display": "~3–4 vạn",
+            "color": "#64748B"
+          },
+          {
+            "label": "Lần 2 (1285)",
+            "value": 95,
+            "display": "~50 vạn",
+            "color": "#C93B2B",
+            "highlight": true
+          },
+          {
+            "label": "Lần 3 (1287)",
+            "value": 72,
+            "display": "~30–50 vạn",
+            "color": "#D97706"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b21",
+      "startFrame": 12259,
+      "durationFrames": 614,
+      "lines": [
+        {
+          "text": "Năm một nghìn hai trăm tám mươi tư, Hốt Tất Liệt đã diệt xong Nam Tống và dồn toàn lực xuống Đại Việt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lần này, quân Nguyên không còn đi lẻ một cánh như năm năm tám nữa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thoát Hoan và Toa Đô tạo thành hai gọng kìm khổng lồ với hàng chục vạn quân theo sử cũ ghi chép.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "peephole_pov",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Hôm nay, mình hé mắt nhìn vào Bến Bình Than năm một nghìn hai trăm tám mươi hai. Nơi vua Trần Nhân Tông họp kín với các vương hầu để bàn kế đánh giặc. Ngoài kia sông Lục Đầu lặng sóng, nhưng trong khoang thuyền ngự, từng quyết định sinh tử đang được đặt lên bàn.",
+      "ambience": "river",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [
+        {
+          "preset": "vua_nhan_tong",
+          "x": 960,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.05,
+          "talk": true,
+          "seed": 10,
+          "label": "Vua Trần Nhân Tông"
+        }
+      ],
+      "peepholeLabel": "BẾN BÌNH THAN · 1282",
+      "id": "b22",
+      "startFrame": 12873,
+      "durationFrames": 575,
+      "lines": [
+        {
+          "text": "Hôm nay, mình hé mắt nhìn vào Bến Bình Than năm một nghìn hai trăm tám mươi hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nơi vua Trần Nhân Tông họp kín với các vương hầu để bàn kế đánh giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngoài kia sông Lục Đầu lặng sóng, nhưng trong khoang thuyền ngự, từng quyết định sinh tử đang được đặt lên bàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "binh_than_dock",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Và ngay ngoài cửa khoang thuyền diễn ra cảnh tượng bất hủ về chàng thiếu niên Hoài Văn Hầu Trần Quốc Toản. Chính sử chép ông còn nhỏ tuổi nên không được dự bàn việc nước. Quốc Toản tức giận, tay bóp nát quả cam vua ban mà không hề hay biết. Sau đó ông về nhà chiêu mộ hơn nghìn gia nô thân thuộc, dựng cờ sáu chữ vàng Phá cường địch báo hoàng ân.",
+      "foley": [
+        "pop"
+      ],
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#7C2D12",
+          "accentColor": "#F59E0B",
+          "caption": "1. Không được dự họp",
+          "sfxText": "CHẶN!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "angry",
+              "action": "idle",
+              "prop": "none",
+              "scale": 1.1,
+              "seed": 11
+            }
+          ]
+        },
+        {
+          "bgColor": "#991B1B",
+          "accentColor": "#FDE047",
+          "caption": "2. Bóp nát quả cam",
+          "sfxText": "BÓP!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "shocked",
+              "action": "point_up",
+              "prop": "none",
+              "scale": 1.12,
+              "seed": 12
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E3A8A",
+          "accentColor": "#F59E0B",
+          "caption": "3. Phất cờ 6 chữ vàng",
+          "sfxText": "PHẤT!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "determined",
+              "action": "raise_flag",
+              "prop": "flag",
+              "flagText": "PHÁ CƯỜNG ĐỊCH",
+              "scale": 1.08,
+              "seed": 13
+            }
+          ]
+        }
+      ],
+      "id": "b23",
+      "startFrame": 13448,
+      "durationFrames": 772,
+      "lines": [
+        {
+          "text": "Và ngay ngoài cửa khoang thuyền diễn ra cảnh tượng bất hủ về chàng thiếu niên Hoài Văn Hầu Trần Quốc Toản.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính sử chép ông còn nhỏ tuổi nên không được dự bàn việc nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quốc Toản tức giận, tay bóp nát quả cam vua ban mà không hề hay biết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sau đó ông về nhà chiêu mộ hơn nghìn gia nô thân thuộc, dựng cờ sáu chữ vàng Phá cường địch báo hoàng ân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Tượng đài Trần Quốc Toản hôm nay là biểu tượng của tuổi trẻ dấn thân. Chuyện bóp nát quả cam được chép ngay trong Đại Việt Sử Ký Toàn Thư. Tuy nhiên, nhiều lời thoại xung quanh là phần dân gian kể thêm để tô đậm khí chất anh hùng.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s11/tran_quoc_toan_statue.jpg",
+        "photoTitle": "Tượng Trần Quốc Toản — khí phách tuổi trẻ thời Trần",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CHÍNH SỬ",
+        "noteText": "Đại Việt Sử Ký Toàn Thư ghi rõ chuyện bóp nát cam và cờ sáu chữ.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b24",
+      "startFrame": 14220,
+      "durationFrames": 516,
+      "lines": [
+        {
+          "text": "Tượng đài Trần Quốc Toản hôm nay là biểu tượng của tuổi trẻ dấn thân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chuyện bóp nát quả cam được chép ngay trong Đại Việt Sử Ký Toàn Thư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tuy nhiên, nhiều lời thoại xung quanh là phần dân gian kể thêm để tô đậm khí chất anh hùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Đỉnh cao dân chủ thời phong kiến diễn ra tại thềm điện Diên Hồng tháng chạp năm một nghìn hai trăm tám mươi tư. Thượng hoàng Trần Thánh Tông triệu tập các bô lão đại diện làng xã khắp nơi về kinh để hỏi đúng một câu. Nên hòa hay nên đánh. Hàng trăm tiếng nói già nua nhưng rền vang như sấm cùng đồng thanh hô lớn: Đánh!",
+      "ambience": "crowd",
+      "foley": [
+        "war_drum"
+      ],
+      "actors": [],
+      "crowdPreset": {
+        "preset": "gia_no",
+        "count": 7,
+        "action": "raise_flag",
+        "mood": "angry",
+        "prop": "spear",
+        "facing": 1
+      },
+      "id": "b25",
+      "startFrame": 14736,
+      "durationFrames": 703,
+      "lines": [
+        {
+          "text": "Đỉnh cao dân chủ thời phong kiến diễn ra tại thềm điện Diên Hồng tháng chạp năm một nghìn hai trăm tám mươi tư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thượng hoàng Trần Thánh Tông triệu tập các bô lão đại diện làng xã khắp nơi về kinh để hỏi đúng một câu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nên hòa hay nên đánh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàng trăm tiếng nói già nua nhưng rền vang như sấm cùng đồng thanh hô lớn: Đánh!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Vua Trần Nhân Tông không chỉ là vị tướng chỉ huy giữa bão lửa. Sau khi đất nước sạch bóng giặc, ông còn nhường ngôi lên núi Yên Tử lập thiền phái Trúc Lâm. Khác với nhiều đế vương khác, các vua Trần thắng trận rồi vẫn chọn buông bỏ quyền lực để dân an.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s15/tran_nhan_tong.jpg",
+        "photoTitle": "Tượng Phật hoàng Trần Nhân Tông",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "NHÂN VẬT",
+        "noteText": "Vị vua vừa chỉ huy thắng 2 lần Nguyên Mông vừa lập thiền phái Trúc Lâm.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b26",
+      "startFrame": 15439,
+      "durationFrames": 565,
+      "lines": [
+        {
+          "text": "Vua Trần Nhân Tông không chỉ là vị tướng chỉ huy giữa bão lửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sau khi đất nước sạch bóng giặc, ông còn nhường ngôi lên núi Yên Tử lập thiền phái Trúc Lâm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khác với nhiều đế vương khác, các vua Trần thắng trận rồi vẫn chọn buông bỏ quyền lực để dân an.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "thought_bubble",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Bạn thử đặt mình vào góc nhìn một người nông dân làng cổ thời ấy. Lúc vua hỏi ý kiến bô lão, không phải chỉ để lấy tiếng. Khi cả nước cùng gật đầu chọn đánh, mỗi gia đình tự nguyện xăm hai chữ Sát Thát lên tay. Họ sẵn sàng đốt nhà mình để bỏ không cho giặc.",
+      "foley": [
+        "pop"
+      ],
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "book"
+        },
+        "dreamActor": {
+          "preset": "gia_no",
+          "label": "Dân làng",
+          "mood": "determined",
+          "action": "raise_flag",
+          "prop": "spear"
+        },
+        "bubbleText": "Hội nghị Diên Hồng là bài toán đồng thuận toàn dân đỉnh nhất lịch sử!",
+        "bubbleStyle": "thought"
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "tran_dynasty",
+        "mood": "amazed",
+        "prop": "flag",
+        "bubbleText": "Đồng lòng thế này ai cản nổi!",
+        "delayFrames": 50
+      },
+      "id": "b27",
+      "startFrame": 16004,
+      "durationFrames": 604,
+      "lines": [
+        {
+          "text": "Bạn thử đặt mình vào góc nhìn một người nông dân làng cổ thời ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lúc vua hỏi ý kiến bô lão, không phải chỉ để lấy tiếng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi cả nước cùng gật đầu chọn đánh, mỗi gia đình tự nguyện xăm hai chữ Sát Thát lên tay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ sẵn sàng đốt nhà mình để bỏ không cho giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "narration": "Chương bốn. Năm một nghìn hai trăm tám mươi lăm. Bỏ kinh thành rút lui và đòn phản công Đông Bộ Đầu.",
+      "foley": [
+        "gong"
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "KHÁNG CHIẾN LẦN THỨ HAI · 1285",
+        "title": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+        "subtitle": "Gọng kìm Nam – Bắc · Tuyệt đỉnh nghệ thuật tránh mũi nhọn, đánh bụng yếu"
+      },
+      "id": "b28",
+      "startFrame": 16608,
+      "durationFrames": 234,
+      "lines": [
+        {
+          "text": "Chương bốn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm một nghìn hai trăm tám mươi lăm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bỏ kinh thành rút lui và đòn phản công Đông Bộ Đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Đầu năm một nghìn hai trăm tám mươi lăm, hai mũi giặc đồng loạt ập xuống. Mũi Bắc của Thoát Hoan tràn qua Lạng Sơn. Mũi Nam của Toa Đô từ Chiêm Thành đánh thốc lên Nghệ An và Thanh Hóa. Hai gọng kìm siết chặt khiến bản đồ Đại Việt đỏ rực nguy hiểm.",
+      "ambience": "wind",
+      "foley": [
+        "war_drum"
+      ],
+      "actors": [],
+      "map": {
+        "region": "vietnam",
+        "titleBadge": "THẾ GỌNG KÌM THOÁT HOAN – TOA ĐÔ · 1285",
+        "sourceNote": "Natural Earth / world-atlas 50m · Hoàng Sa & Trường Sa",
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "lon": 106.76,
+            "lat": 21.85,
+            "label": "Thoát Hoan (Bắc)",
+            "color": "#C93B2B",
+            "isDanger": true
+          },
+          {
+            "lon": 105.85,
+            "lat": 21.03,
+            "label": "Thăng Long",
+            "color": "#F59E0B"
+          },
+          {
+            "lon": 105.68,
+            "lat": 18.67,
+            "label": "Toa Đô (Nam)",
+            "color": "#C93B2B",
+            "isDanger": true
+          }
+        ],
+        "route": [
+          [
+            106.76,
+            21.85
+          ],
+          [
+            105.85,
+            21.03
+          ]
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "sweat_panic",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true
+      },
+      "id": "b29",
+      "startFrame": 16842,
+      "durationFrames": 565,
+      "lines": [
+        {
+          "text": "Đầu năm một nghìn hai trăm tám mươi lăm, hai mũi giặc đồng loạt ập xuống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mũi Bắc của Thoát Hoan tràn qua Lạng Sơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mũi Nam của Toa Đô từ Chiêm Thành đánh thốc lên Nghệ An và Thanh Hóa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai gọng kìm siết chặt khiến bản đồ Đại Việt đỏ rực nguy hiểm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "binh_than_dock",
+      "shot": "ots_right",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Tình thế căng như dây đàn. Vua Trần Nhân Tông nhìn quân giặc quá đông, thử hỏi Quốc công Tiết chế Trần Hưng Đạo xem có nên hàng không. Vị tướng áo nâu trả lời lạnh lùng mà oai phong. Nếu bệ hạ muốn hàng, xin hãy chém đầu thần trước đã.",
+      "foley": [
+        "sword"
+      ],
+      "musicCut": true,
+      "actors": [
+        {
+          "preset": "vua_nhan_tong",
+          "x": 600,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.05,
+          "talk": true,
+          "seed": 14,
+          "label": "Vua Trần Nhân Tông"
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 1300,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "facing": -1,
+          "scale": 1.15,
+          "talk": false,
+          "seed": 15,
+          "label": "Trần Hưng Đạo"
+        }
+      ],
+      "id": "b30",
+      "startFrame": 17407,
+      "durationFrames": 535,
+      "lines": [
+        {
+          "text": "Tình thế căng như dây đàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vua Trần Nhân Tông nhìn quân giặc quá đông, thử hỏi Quốc công Tiết chế Trần Hưng Đạo xem có nên hàng không.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vị tướng áo nâu trả lời lạnh lùng mà oai phong.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu bệ hạ muốn hàng, xin hãy chém đầu thần trước đã.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Đền Trần Nam Định là nơi khắc ghi công lao của cả dòng họ Trần, đặc biệt là Hưng Đạo Đại Vương Trần Quốc Tuấn. Ông đã gạt bỏ mối hiềm khích riêng giữa cha mình và nhánh trưởng để giữ trọn khối đại đoàn kết trong giờ phút hiểm nghèo.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s11/tran_temple_nam_dinh.jpg",
+        "photoTitle": "Đền Trần Nam Định — nơi thờ các vua Trần & Đức Thánh Trần",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "ĐOÀN KẾT",
+        "noteText": "Trần Quốc Tuấn từng tắm cho Trần Quang Khải để xóa tan hiềm khích nội bộ.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b31",
+      "startFrame": 17942,
+      "durationFrames": 526,
+      "lines": [
+        {
+          "text": "Đền Trần Nam Định là nơi khắc ghi công lao của cả dòng họ Trần, đặc biệt là Hưng Đạo Đại Vương Trần Quốc Tuấn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông đã gạt bỏ mối hiềm khích riêng giữa cha mình và nhánh trưởng để giữ trọn khối đại đoàn kết trong giờ phút hiểm nghèo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Chiến thuật nhà Trần cực kỳ thực dụng. Hễ giặc kéo vào Thăng Long thì ta chủ động rút ra biển, giữ nguyên lực lượng chiến đấu. Thoát Hoan chiếm được kinh thành nhưng rơi vào đúng cái bẫy năm xưa. Thành vắng tanh, trời hè oi bức, dịch bệnh lan nhanh và lương thực cạn kiệt từng ngày.",
+      "ambience": "river",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "x": 680,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "spear",
+          "facing": 1,
+          "scale": 1.05,
+          "talk": true,
+          "seed": 16,
+          "label": "Thoát Hoan (kẹt ở Thăng Long)"
+        },
+        {
+          "preset": "tran_quoc_toan",
+          "x": 1260,
+          "mood": "smug",
+          "action": "idle",
+          "prop": "sword",
+          "facing": -1,
+          "scale": 1.02,
+          "talk": false,
+          "seed": 17,
+          "label": "Quân Trần chờ ngoài biển"
+        }
+      ],
+      "id": "b32",
+      "startFrame": 18468,
+      "durationFrames": 604,
+      "lines": [
+        {
+          "text": "Chiến thuật nhà Trần cực kỳ thực dụng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hễ giặc kéo vào Thăng Long thì ta chủ động rút ra biển, giữ nguyên lực lượng chiến đấu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thoát Hoan chiếm được kinh thành nhưng rơi vào đúng cái bẫy năm xưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thành vắng tanh, trời hè oi bức, dịch bệnh lan nhanh và lương thực cạn kiệt từng ngày.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "cut",
+      "bgmMood": "playful",
+      "narration": "Rồi tháng năm năm một nghìn hai trăm tám mươi lăm, mùa phản công bùng nổ như pháo hoa liên hoàn. Hàm Tử đánh tan mũi quân Nguyên phía Nam. Chương Dương đoạt lại bến sông sát kinh thành. Tây Kết chém rơi đầu tướng Toa Đô ngay giữa bãi lau. Chưa đầy một tháng, toàn bộ đế chế xâm lược sụp đổ dây chuyền.",
+      "foley": [
+        "war_drum"
+      ],
+      "actors": [],
+      "timeline": {
+        "title": "CHUỖI PHẢN CÔNG THẦN TỐC THÁNG 5–6 NĂM 1285",
+        "nodes": [
+          {
+            "year": "Tháng 5",
+            "label": "Hàm Tử",
+            "detail": "Trần Nhật Duật đánh tan cánh quân phía Nam"
+          },
+          {
+            "year": "Tháng 5",
+            "label": "Chương Dương",
+            "detail": "Trần Quang Khải đoạt lại cửa ngõ Thăng Long",
+            "isHighlight": true
+          },
+          {
+            "year": "Tháng 6",
+            "label": "Tây Kết",
+            "detail": "Toa Đô tử trận, mũi Nam bị xóa sổ"
+          },
+          {
+            "year": "Tháng 6",
+            "label": "Vạn Kiếp",
+            "detail": "Thoát Hoan thoát thân chạy về phương Bắc"
+          }
+        ]
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "amazed",
+        "prop": "flag",
+        "bubbleText": "Combo 4 trận thắng liên tiếp!",
+        "delayFrames": 50
+      },
+      "id": "b33",
+      "startFrame": 19072,
+      "durationFrames": 663,
+      "lines": [
+        {
+          "text": "Rồi tháng năm năm một nghìn hai trăm tám mươi lăm, mùa phản công bùng nổ như pháo hoa liên hoàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàm Tử đánh tan mũi quân Nguyên phía Nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chương Dương đoạt lại bến sông sát kinh thành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tây Kết chém rơi đầu tướng Toa Đô ngay giữa bãi lau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chưa đầy một tháng, toàn bộ đế chế xâm lược sụp đổ dây chuyền.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "binh_than_dock",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Tình tiết Thoát Hoan phải chui vào ống đồng cho quân kéo chạy qua biên giới được sách An Nam Chí Lược và nhiều tài liệu ghi lại đầy châm biếm. Dù chi tiết ấy mang màu sắc giai thoại, sự thật không thể chối cãi là đạo quân năm mươi vạn đã tháo chạy nhục nhã.",
+      "foley": [
+        "chuckle"
+      ],
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "x": 960,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.18,
+          "talk": true,
+          "seed": 18,
+          "label": "Thoát Hoan rút chạy"
+        }
+      ],
+      "id": "b34",
+      "startFrame": 19735,
+      "durationFrames": 585,
+      "lines": [
+        {
+          "text": "Tình tiết Thoát Hoan phải chui vào ống đồng cho quân kéo chạy qua biên giới được sách An Nam Chí Lược và nhiều tài liệu ghi lại đầy châm biếm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dù chi tiết ấy mang màu sắc giai thoại, sự thật không thể chối cãi là đạo quân năm mươi vạn đã tháo chạy nhục nhã.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Chính tại những ngôi đền cổ thời Trần hôm nay, người đời vẫn truyền tụng thơ của Trần Quang Khải sau ngày toàn thắng. Chương Dương cướp giáo giặc. Hàm Tử bắt quân thù.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s15/tran_temple.jpg",
+        "photoTitle": "Đền thờ nhà Trần — nơi lưu giữ ký ức chiến thắng Chương Dương, Hàm Tử",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CHIẾN CÔNG",
+        "noteText": "Tác giả bài thơ Tụng Giá Hoàn Kinh Sư: Thượng tướng Trần Quang Khải.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b35",
+      "startFrame": 20320,
+      "durationFrames": 358,
+      "lines": [
+        {
+          "text": "Chính tại những ngôi đền cổ thời Trần hôm nay, người đời vẫn truyền tụng thơ của Trần Quang Khải sau ngày toàn thắng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chương Dương cướp giáo giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàm Tử bắt quân thù.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Nếu bạn để ý, bí quyết lần thắng thứ hai của nhà Trần không nằm ở số lượng giáo mác mà ở nhịp độ. Địch muốn đánh nhanh ăn gọn thì ta kéo dài. Địch đói lương mất tinh thần thì ta đánh đồng loạt nhiều cửa ngõ cùng lúc. Đấy gọi là chọn đúng thời điểm thay vì liều mạng sớm.",
+      "foley": [
+        "chalk"
+      ],
+      "actors": [],
+      "chalkboard": {
+        "title": "BÍ QUYẾT THẮNG LẦN 2 (1285)",
+        "subtitle": "Không đánh bằng sĩ diện, đánh bằng nhịp độ và hậu cần",
+        "bullets": [
+          "Tránh mũi nhọn: Không dàn trận quyết chiến khi giặc còn sung sức",
+          "Triệt nguồn cung: Bỏ thành trống làm kỵ binh hụt hơi",
+          "Tổng phản công đúng giờ: Đánh đồng loạt Hàm Tử – Chương Dương – Tây Kết"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "smug",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b36",
+      "startFrame": 20678,
+      "durationFrames": 634,
+      "lines": [
+        {
+          "text": "Nếu bạn để ý, bí quyết lần thắng thứ hai của nhà Trần không nằm ở số lượng giáo mác mà ở nhịp độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Địch muốn đánh nhanh ăn gọn thì ta kéo dài.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Địch đói lương mất tinh thần thì ta đánh đồng loạt nhiều cửa ngõ cùng lúc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đấy gọi là chọn đúng thời điểm thay vì liều mạng sớm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "narration": "Chương năm. Năm một nghìn hai trăm tám mươi bảy đến một nghìn hai trăm tám mươi tám. Bẫy lương Vân Đồn và rừng cọc Bạch Đằng.",
+      "foley": [
+        "gong"
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "TRẬN QUYẾT CHIẾN CUỐI CÙNG · 1287–1288",
+        "title": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+        "subtitle": "Chặt dạ dày đối phương trước khi khóa chặt đường rút trên sông"
+      },
+      "id": "b37",
+      "startFrame": 21312,
+      "durationFrames": 284,
+      "lines": [
+        {
+          "text": "Chương năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm một nghìn hai trăm tám mươi bảy đến một nghìn hai trăm tám mươi tám.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bẫy lương Vân Đồn và rừng cọc Bạch Đằng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Hốt Tất Liệt vẫn chưa chịu bỏ cuộc. Cuối năm một nghìn hai trăm tám mươi bảy, ông ta mở chiến dịch lần thứ ba và lần này rút kinh nghiệm sâu sắc. Quân Nguyên không còn trông chờ cướp gạo tại chỗ nữa mà điều hẳn một đoàn thuyền lương khổng lồ của Trương Văn Hổ đi đường biển.",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "su_gia_host",
+          "label": "Bò Thời Sự",
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        },
+        "headline": "LẦN 3: GIẶC RÚT KINH NGHIỆM, MANG THEO HẠM ĐỘI LƯƠNG THẢO",
+        "ticker": "Trương Văn Hổ hộ tống hàng chục vạn thạch gạo qua vùng biển Vân Đồn..."
+      },
+      "id": "b38",
+      "startFrame": 21596,
+      "durationFrames": 614,
+      "lines": [
+        {
+          "text": "Hốt Tất Liệt vẫn chưa chịu bỏ cuộc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cuối năm một nghìn hai trăm tám mươi bảy, ông ta mở chiến dịch lần thứ ba và lần này rút kinh nghiệm sâu sắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Nguyên không còn trông chờ cướp gạo tại chỗ nữa mà điều hẳn một đoàn thuyền lương khổng lồ của Trương Văn Hổ đi đường biển.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "binh_than_dock",
+      "shot": "split_vs",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Thế là Trần Khánh Dư lập tức tung đòn hiểm vào đúng cái dạ dày của giặc tại vùng biển Vân Đồn. Ông cố tình để đoàn chiến thuyền mạnh của Ô Mã Nhi đi qua trước, rồi mới tập kích tan nát đoàn thuyền lương nặng nề đi phía sau. Ô Mã Nhi đến Vạn Kiếp mới ngớ người vì không còn một hạt gạo nào.",
+      "foley": [
+        "boom"
+      ],
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#0C4A6E",
+        "rightBg": "#7F1D1D",
+        "leftTitle": "TRẦN KHÁNH DƯ (VÂN ĐỒN)",
+        "rightTitle": "THUYỀN LƯƠNG TRƯƠNG VĂN HỔ",
+        "badgeText": "CHẶT!",
+        "leftActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Phục kích biển",
+          "mood": "smug",
+          "action": "raise_flag",
+          "prop": "sword",
+          "seed": 19
+        },
+        "rightActor": {
+          "preset": "yuan_soldier",
+          "label": "Mất sạch gạo",
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none",
+          "seed": 20
+        }
+      },
+      "id": "b39",
+      "startFrame": 22210,
+      "durationFrames": 683,
+      "lines": [
+        {
+          "text": "Thế là Trần Khánh Dư lập tức tung đòn hiểm vào đúng cái dạ dày của giặc tại vùng biển Vân Đồn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông cố tình để đoàn chiến thuyền mạnh của Ô Mã Nhi đi qua trước, rồi mới tập kích tan nát đoàn thuyền lương nặng nề đi phía sau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ô Mã Nhi đến Vạn Kiếp mới ngớ người vì không còn một hạt gạo nào.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "narration": "Khoảnh khắc mất sạch thuyền lương tại Vân Đồn, bài toán của Thoát Hoan đảo chiều hoàn toàn. Ở cửa biển, Trần Hưng Đạo đã bí mật đóng hàng nghìn cây cọc gỗ xuống lòng sông Bạch Đằng. Ông tái hiện đúng nước cờ thiên tài của Ngô Quyền ba trăm năm mươi năm trước.",
+      "foley": [
+        "chalk"
+      ],
+      "actors": [],
+      "chartHost": {
+        "title": "TÁC ĐỘNG TRẬN VÂN ĐỒN ĐẾN CHIẾN DỊCH NGUYÊN 1288",
+        "subtitle": "Chênh lệch nguồn lực trước và sau khi hạm đội lương bị đánh chìm",
+        "bars": [
+          {
+            "label": "Trước Vân Đồn",
+            "value": 92,
+            "display": "Đủ lương tiến sâu",
+            "color": "#C93B2B"
+          },
+          {
+            "label": "Sau Vân Đồn",
+            "value": 24,
+            "display": "Đói lương, buộc rút",
+            "color": "#1E6F9F",
+            "highlight": true
+          },
+          {
+            "label": "Tinh thần quân Trần",
+            "value": 98,
+            "display": "Cực kỳ sung mãn",
+            "color": "#15803D"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "tran_dynasty",
+        "mood": "smug",
+        "prop": "book",
+        "bubbleText": "Đánh vào ví và dạ dày!",
+        "delayFrames": 50
+      },
+      "id": "b40",
+      "startFrame": 22893,
+      "durationFrames": 565,
+      "lines": [
+        {
+          "text": "Khoảnh khắc mất sạch thuyền lương tại Vân Đồn, bài toán của Thoát Hoan đảo chiều hoàn toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở cửa biển, Trần Hưng Đạo đã bí mật đóng hàng nghìn cây cọc gỗ xuống lòng sông Bạch Đằng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông tái hiện đúng nước cờ thiên tài của Ngô Quyền ba trăm năm mươi năm trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Những chiếc cọc gỗ Bạch Đằng tìm thấy tại Quảng Ninh ngày nay vẫn là bằng chứng vật lý sống động. Khác với trận Ngô Quyền dùng cọc bịt sắt nhọn, bãi cọc năm một nghìn hai trăm tám mươi tám đóng dày nhiều lớp. Mục tiêu là khóa chặt toàn bộ đội thuyền rút lui.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s01/bach_dang_stakes.jpg",
+        "photoTitle": "Bãi cọc gỗ sông Bạch Đằng (hiện vật khảo cổ)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "KHẢO CỔ",
+        "noteText": "Gỗ lim, gỗ táu cắm nghiêng đón hướng dòng triều rút ở Quảng Ninh.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b41",
+      "startFrame": 23458,
+      "durationFrames": 575,
+      "lines": [
+        {
+          "text": "Những chiếc cọc gỗ Bạch Đằng tìm thấy tại Quảng Ninh ngày nay vẫn là bằng chứng vật lý sống động.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khác với trận Ngô Quyền dùng cọc bịt sắt nhọn, bãi cọc năm một nghìn hai trăm tám mươi tám đóng dày nhiều lớp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mục tiêu là khóa chặt toàn bộ đội thuyền rút lui.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Ngày mùng chín tháng tư năm một nghìn hai trăm tám mươi tám, thủy quân của Ô Mã Nhi buộc phải rút ra biển. Chúng đi theo đường sông Bạch Đằng mà không ngờ phía dưới mặt nước phẳng lặng là cả trận địa phục kích. Từng phút trôi qua, nước triều đang tụt dần.",
+      "ambience": "river",
+      "foley": [
+        "war_drum"
+      ],
+      "actors": [],
+      "map": {
+        "region": "red_river",
+        "titleBadge": "SÔNG BẠCH ĐẰNG · THÁNG 4 NĂM 1288",
+        "sourceNote": "Bản đồ địa lý minh họa",
+        "pins": [
+          {
+            "lon": 106.31,
+            "lat": 21.11,
+            "label": "Vạn Kiếp",
+            "color": "#F59E0B"
+          },
+          {
+            "lon": 106.76,
+            "lat": 20.94,
+            "label": "Bãi cọc Bạch Đằng",
+            "color": "#C93B2B",
+            "isDanger": true
+          }
+        ],
+        "route": [
+          [
+            106.31,
+            21.11
+          ],
+          [
+            106.58,
+            21.01
+          ],
+          [
+            106.76,
+            20.94
+          ]
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "excited",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true
+      },
+      "id": "b42",
+      "startFrame": 24033,
+      "durationFrames": 565,
+      "lines": [
+        {
+          "text": "Ngày mùng chín tháng tư năm một nghìn hai trăm tám mươi tám, thủy quân của Ô Mã Nhi buộc phải rút ra biển.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chúng đi theo đường sông Bạch Đằng mà không ngờ phía dưới mặt nước phẳng lặng là cả trận địa phục kích.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từng phút trôi qua, nước triều đang tụt dần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "binh_than_dock",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Diễn biến trận đánh như một kịch bản điện ảnh được tính bằng giây. Thuyền nhẹ nhà Trần ra khiêu chiến rồi giả thua chạy sâu vào trong bẫy. Khi đỉnh triều qua đi và nước rút ồ ạt, các mũi cọc trồi lên xé toạc đáy thuyền giặc. Pháo lửa và quân mai phục hai bên bờ ập xuống khép kín đường sống.",
+      "foley": [
+        "boom"
+      ],
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#0C4A6E",
+          "accentColor": "#38BDF8",
+          "caption": "1. Nhử địch vào sâu",
+          "sfxText": "CHÈO!",
+          "actors": [
+            {
+              "preset": "gia_no",
+              "mood": "smug",
+              "action": "walk",
+              "prop": "spear",
+              "scale": 1.08,
+              "seed": 21
+            }
+          ]
+        },
+        {
+          "bgColor": "#7C2D12",
+          "accentColor": "#F59E0B",
+          "caption": "2. Nước rút, cọc nhô",
+          "sfxText": "RẮC!",
+          "actors": [
+            {
+              "preset": "yuan_soldier",
+              "mood": "sweat_panic",
+              "action": "panic_wave",
+              "prop": "none",
+              "scale": 1.1,
+              "seed": 22
+            }
+          ]
+        },
+        {
+          "bgColor": "#991B1B",
+          "accentColor": "#FDE047",
+          "caption": "3. Bắt sống Ô Mã Nhi",
+          "sfxText": "BẮT!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "happy",
+              "action": "raise_flag",
+              "prop": "flag",
+              "flagText": "TOÀN THẮNG",
+              "scale": 1.08,
+              "seed": 23
+            }
+          ]
+        }
+      ],
+      "id": "b43",
+      "startFrame": 24598,
+      "durationFrames": 654,
+      "lines": [
+        {
+          "text": "Diễn biến trận đánh như một kịch bản điện ảnh được tính bằng giây.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thuyền nhẹ nhà Trần ra khiêu chiến rồi giả thua chạy sâu vào trong bẫy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi đỉnh triều qua đi và nước rút ồ ạt, các mũi cọc trồi lên xé toạc đáy thuyền giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Pháo lửa và quân mai phục hai bên bờ ập xuống khép kín đường sống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Cửa sông Bạch Đằng lộng gió hôm nay đã từng là nơi chôn vùi hàng trăm chiến thuyền của đế chế hùng mạnh nhất thế giới thế kỷ mười ba. Tướng Ô Mã Nhi và Phàn Tiếp đều bị bắt sống. Hốt Tất Liệt từ đó không bao giờ còn dám mở thêm một cuộc xâm lược thứ tư xuống Đại Việt.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s01/cua_song_bach_dang.jpg",
+        "photoTitle": "Cửa sông Bạch Đằng ngày nay",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "TOÀN THẮNG",
+        "noteText": "Ngày 9/4/1288: Kết thúc hoàn toàn 3 cuộc kháng chiến chống Nguyên Mông.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b44",
+      "startFrame": 25252,
+      "durationFrames": 634,
+      "lines": [
+        {
+          "text": "Cửa sông Bạch Đằng lộng gió hôm nay đã từng là nơi chôn vùi hàng trăm chiến thuyền của đế chế hùng mạnh nhất thế giới thế kỷ mười ba.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tướng Ô Mã Nhi và Phàn Tiếp đều bị bắt sống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hốt Tất Liệt từ đó không bao giờ còn dám mở thêm một cuộc xâm lược thứ tư xuống Đại Việt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "narration": "Ba lần thắng lớn không phải nhờ phép màu. Nó là tổng hòa của kỷ cương thép từ Trần Thủ Độ và lòng dân ở Diên Hồng. Cộng thêm sự tỉnh táo của Trần Hưng Đạo và đòn hậu cần Vân Đồn. Đến các sử gia phương Bắc cũng phải thừa nhận Đại Việt rất khó nhằn.",
+      "ambience": "crowd",
+      "foley": [
+        "cheer"
+      ],
+      "musicCut": true,
+      "actors": [],
+      "crowdPreset": {
+        "preset": "tran_quoc_toan",
+        "count": 6,
+        "action": "raise_flag",
+        "mood": "happy",
+        "prop": "flag",
+        "facing": 1
+      },
+      "id": "b45",
+      "startFrame": 25886,
+      "durationFrames": 585,
+      "lines": [
+        {
+          "text": "Ba lần thắng lớn không phải nhờ phép màu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nó là tổng hòa của kỷ cương thép từ Trần Thủ Độ và lòng dân ở Diên Hồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cộng thêm sự tỉnh táo của Trần Hưng Đạo và đòn hậu cần Vân Đồn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đến các sử gia phương Bắc cũng phải thừa nhận Đại Việt rất khó nhằn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Chương sáu. Hào khí Đông A và bài học cho thế hệ hôm nay.",
+      "foley": [
+        "gong"
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "DI SẢN VƯỢT THỜI GIAN · THẾ KỶ XIII – XXI",
+        "title": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+        "subtitle": "Gạt cái tôi, giữ kỷ cương và chuẩn bị trước khi bão tới"
+      },
+      "id": "b46",
+      "startFrame": 26471,
+      "durationFrames": 156,
+      "lines": [
+        {
+          "text": "Chương sáu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hào khí Đông A và bài học cho thế hệ hôm nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "court_tribunal",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Nhưng công bằng mà nói, người làm sử không tô hồng toàn bộ Trần Thủ Độ. Chính sử cũng ghi lại không ít tranh cãi về những biện pháp khắc nghiệt của ông. Nhất là lúc chuyển giao quyền lực từ nhà Lý sang nhà Trần. Thế nên nhìn sử cho tỉnh táo là thấy cả công lẫn tội của cùng một con người.",
+      "foley": [
+        "gavel"
+      ],
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "su_gia_host",
+          "label": "Góc Nhìn Sử Học",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "book"
+        },
+        "accused": {
+          "preset": "tran_thu_do",
+          "label": "Trần Thủ Độ",
+          "mood": "determined",
+          "action": "idle",
+          "prop": "imperial_seal"
+        },
+        "headline": "ĐÁNH GIÁ CÔNG – TỘI CỦA THÁI SƯ",
+        "verdictBadge": "CÔNG GIỮ NƯỚC LỚN · PHÉP NƯỚC NGHIÊM"
+      },
+      "id": "b47",
+      "startFrame": 26627,
+      "durationFrames": 654,
+      "lines": [
+        {
+          "text": "Nhưng công bằng mà nói, người làm sử không tô hồng toàn bộ Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính sử cũng ghi lại không ít tranh cãi về những biện pháp khắc nghiệt của ông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhất là lúc chuyển giao quyền lực từ nhà Lý sang nhà Trần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế nên nhìn sử cho tỉnh táo là thấy cả công lẫn tội của cùng một con người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Nếu đặt lên bàn cân di sản ba mươi năm kháng chiến, điều nặng ký nhất không chỉ là chiến thắng quân sự. Đó là cách một tập thể nhỏ thắng gã khổng lồ bằng cách giữ nội bộ sạch. Họ lắng nghe người dân và không bao giờ hoảng loạn trước quy mô đối thủ.",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "CÔNG THỨC CHIẾN THẮNG CỦA TẬP THỂ NHỎ",
+        "leftLabel": "Nội bộ lục đục, đánh bằng sĩ diện",
+        "rightLabel": "Kỷ cương chặt, đoàn kết, chọn đúng thời cơ",
+        "tilt": 16
+      },
+      "id": "b48",
+      "startFrame": 27281,
+      "durationFrames": 575,
+      "lines": [
+        {
+          "text": "Nếu đặt lên bàn cân di sản ba mươi năm kháng chiến, điều nặng ký nhất không chỉ là chiến thắng quân sự.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là cách một tập thể nhỏ thắng gã khổng lồ bằng cách giữ nội bộ sạch.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ lắng nghe người dân và không bao giờ hoảng loạn trước quy mô đối thủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "thought_bubble",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Với người trẻ hôm nay, câu nói đầu thần chưa rơi xuống đất không chỉ nằm trong sách giáo khoa. Đó là tinh thần khi bạn đứng giữa một dự án khó, một kỳ thi nặng hay một biến cố gia đình mà ai xung quanh cũng đòi bỏ cuộc sớm. Giữ cái đầu lạnh và làm từng bước chắc chắn đôi khi giá trị hơn mọi lời động viên sáo rỗng.",
+      "foley": [
+        "pop"
+      ],
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "idle",
+          "prop": "book"
+        },
+        "dreamActor": {
+          "preset": "tran_thu_do",
+          "label": "Bản lĩnh thép",
+          "mood": "determined",
+          "action": "point_up",
+          "prop": "imperial_seal"
+        },
+        "bubbleText": "Giữa cơn bão, một người giữ được bình tĩnh có thể cứu cả tập thể!",
+        "bubbleStyle": "thought"
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "happy",
+        "prop": "fan",
+        "bubbleText": "Chốt lại quá chất!",
+        "delayFrames": 45
+      },
+      "id": "b49",
+      "startFrame": 27856,
+      "durationFrames": 732,
+      "lines": [
+        {
+          "text": "Với người trẻ hôm nay, câu nói đầu thần chưa rơi xuống đất không chỉ nằm trong sách giáo khoa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là tinh thần khi bạn đứng giữa một dự án khó, một kỳ thi nặng hay một biến cố gia đình mà ai xung quanh cũng đòi bỏ cuộc sớm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giữ cái đầu lạnh và làm từng bước chắc chắn đôi khi giá trị hơn mọi lời động viên sáo rỗng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Bốn mảnh ghép làm nên kỳ tích thế kỷ mười ba nằm gọn trong sơ đồ này. Kỷ cương từ Trần Thủ Độ. Lòng dân từ Hội nghị Diên Hồng. Chiến lược từ Trần Hưng Đạo. Và đòn kinh tế hậu cần từ Trần Khánh Dư. Thiếu bất kỳ một mảnh nào, lịch sử có lẽ đã rẽ sang một hướng rất khác.",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "relationGraph": {
+        "title": "4 MẢNH GHÉP LÀM NÊN CHIẾN THẮNG NGUYÊN MÔNG",
+        "nodes": [
+          {
+            "id": "t1",
+            "label": "Trần Thủ Độ",
+            "role": "Kỷ cương thép",
+            "x": 0.2,
+            "y": 0.3,
+            "color": "#991B1B",
+            "preset": "tran_thu_do"
+          },
+          {
+            "id": "t2",
+            "label": "Diên Hồng",
+            "role": "Đồng thuận dân",
+            "x": 0.8,
+            "y": 0.3,
+            "color": "#15803D",
+            "preset": "gia_no"
+          },
+          {
+            "id": "t3",
+            "label": "Trần Hưng Đạo",
+            "role": "Chiến lược Bạch Đằng",
+            "x": 0.25,
+            "y": 0.72,
+            "color": "#B45309",
+            "preset": "vua_nhan_tong"
+          },
+          {
+            "id": "t4",
+            "label": "Trần Khánh Dư",
+            "role": "Cắt lương Vân Đồn",
+            "x": 0.75,
+            "y": 0.72,
+            "color": "#1E6F9F",
+            "preset": "tran_quoc_toan"
+          }
+        ],
+        "edges": [
+          {
+            "from": "t1",
+            "to": "t3",
+            "label": "Giữ hậu phương",
+            "color": "#991B1B"
+          },
+          {
+            "from": "t2",
+            "to": "t3",
+            "label": "Tiếp sức toàn dân",
+            "color": "#15803D"
+          },
+          {
+            "from": "t4",
+            "to": "t3",
+            "label": "Tạo thế Bạch Đằng",
+            "color": "#1E6F9F"
+          }
+        ]
+      },
+      "id": "b50",
+      "startFrame": 28588,
+      "durationFrames": 644,
+      "lines": [
+        {
+          "text": "Bốn mảnh ghép làm nên kỳ tích thế kỷ mười ba nằm gọn trong sơ đồ này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Kỷ cương từ Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lòng dân từ Hội nghị Diên Hồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chiến lược từ Trần Hưng Đạo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và đòn kinh tế hậu cần từ Trần Khánh Dư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thiếu bất kỳ một mảnh nào, lịch sử có lẽ đã rẽ sang một hướng rất khác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Cùng điểm lại toàn bộ ba mươi năm rực lửa ấy chỉ trên một dòng thời gian duy nhất. Hành trình kéo dài từ mùa đông một nghìn hai trăm năm mươi tám đến mùa xuân tám mươi tám. Triều Trần đã chứng minh một đất nước biết tự hiểu mình thì không dễ bị khuất phục.",
+      "foley": [
+        "tick"
+      ],
+      "actors": [],
+      "timeline": {
+        "title": "TOÀN CẢNH 30 NĂM KHÁNG CHIẾN CHỐNG NGUYÊN MÔNG",
+        "nodes": [
+          {
+            "year": "1258",
+            "label": "Lần 1",
+            "detail": "Đông Bộ Đầu · Trần Thủ Độ giữ vững tinh thần"
+          },
+          {
+            "year": "1284",
+            "label": "Diên Hồng",
+            "detail": "Bô lão đồng thanh hô Đánh"
+          },
+          {
+            "year": "1285",
+            "label": "Lần 2",
+            "detail": "Hàm Tử – Chương Dương – Tây Kết",
+            "isHighlight": true
+          },
+          {
+            "year": "1288",
+            "label": "Lần 3",
+            "detail": "Vân Đồn & Bạch Đằng khép lại chiến tranh",
+            "isHighlight": true
+          }
+        ]
+      },
+      "id": "b51",
+      "startFrame": 29232,
+      "durationFrames": 585,
+      "lines": [
+        {
+          "text": "Cùng điểm lại toàn bộ ba mươi năm rực lửa ấy chỉ trên một dòng thời gian duy nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hành trình kéo dài từ mùa đông một nghìn hai trăm năm mươi tám đến mùa xuân tám mươi tám.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Triều Trần đã chứng minh một đất nước biết tự hiểu mình thì không dễ bị khuất phục.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "binh_than_dock",
+      "shot": "closeup_bust",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Bảy trăm năm đã trôi qua, nhưng mỗi lần nhắc tới tiếng hô Diên Hồng hay câu nói của Trần Thủ Độ, chúng ta vẫn thấy tim đập nhanh hơn một nhịp. Lịch sử không phải để học thuộc ngày tháng, mà để nhớ rằng mình từng đứng vững thế nào trước giông bão.",
+      "foley": [
+        "boom"
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 960,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "flag",
+          "facing": 1,
+          "scale": 1.12,
+          "talk": true,
+          "seed": 24,
+          "label": "Bò Sử Gia",
+          "flagText": "ĐÔNG A"
+        }
+      ],
+      "id": "b52",
+      "startFrame": 29817,
+      "durationFrames": 555,
+      "lines": [
+        {
+          "text": "Bảy trăm năm đã trôi qua, nhưng mỗi lần nhắc tới tiếng hô Diên Hồng hay câu nói của Trần Thủ Độ, chúng ta vẫn thấy tim đập nhanh hơn một nhịp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lịch sử không phải để học thuộc ngày tháng, mà để nhớ rằng mình từng đứng vững thế nào trước giông bão.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Kết luận",
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Tóm lại, ba lần thắng Nguyên Mông đến từ kỷ cương bên trong, lòng dân đồng thuận và cái đầu lạnh trước gã khổng lồ. Cảm ơn bạn đã đồng hành hết tập hôm nay cùng Bò Học Lịch Sử. Nếu thấy sử Việt cuốn hơn tưởng tượng, đừng quên nhấn like, thả tim và chia sẻ video này nhé. Bấm đăng ký kênh, bật chuông thông báo để đón tập mới hàng tuần. Và bình luận bên dưới xem bạn ấn tượng nhất với nhân vật nào thời Trần nha!",
+      "ambience": "river",
+      "foley": [
+        "cheer"
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 960,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "flag",
+          "facing": 1,
+          "scale": 1.16,
+          "talk": true,
+          "seed": 25,
+          "label": "Bò Sử Gia",
+          "flagText": "HẸN GẶP LẠI"
+        }
+      ],
+      "id": "b53",
+      "startFrame": 30372,
+      "durationFrames": 926,
+      "lines": [
+        {
+          "text": "Tóm lại, ba lần thắng Nguyên Mông đến từ kỷ cương bên trong, lòng dân đồng thuận và cái đầu lạnh trước gã khổng lồ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cảm ơn bạn đã đồng hành hết tập hôm nay cùng Bò Học Lịch Sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu thấy sử Việt cuốn hơn tưởng tượng, đừng quên nhấn like, thả tim và chia sẻ video này nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bấm đăng ký kênh, bật chuông thông báo để đón tập mới hàng tuần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và bình luận bên dưới xem bạn ấn tượng nhất với nhân vật nào thời Trần nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": "VH-L03-S01",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tay_son",
+  "shortTopic": "Quang Trung thần tốc 1789",
+  "title": "29 vạn quân Thanh & cú lên ngôi thần tốc ở núi Bân",
+  "hookBanner": "VỪA LÊN NGÔI LÀ XUẤT QUÂN ĐÁNH 29 VẠN QUÂN!",
+  "longHubId": "VH-L03",
+  "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2052,
+  "sliceSource": {
+    "longId": "VH-L03",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "sliceId": "VH-L03-S01",
+    "startBeat": "b02",
+    "endBeat": "b07",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b02",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Bạn thử tưởng tượng cảnh này nha. Hai mươi chín vạn quân Thanh đang đóng kín Thăng Long. Vậy mà chỉ trong năm ngày Tết Kỷ Dậu, một vị vua mới lên ngôi đã quét sạch tất cả. Nghe như phim hành động, nhưng đó là lịch sử có thật.",
+      "burstColors": {
+        "bg": "#7F1D1D",
+        "ray": "#F59E0B"
+      },
+      "actors": [
+        {
+          "preset": "silhouette_hero",
+          "label": "Quang Trung",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": false,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 9
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "tay_son",
+        "mood": "shocked",
+        "prop": "flag",
+        "bubbleText": "5 ngày?!",
+        "delayFrames": 48
+      },
+      "startFrame": 0,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Bạn thử tưởng tượng cảnh này nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai mươi chín vạn quân Thanh đang đóng kín Thăng Long.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà chỉ trong năm ngày Tết Kỷ Dậu, một vị vua mới lên ngôi đã quét sạch tất cả.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nghe như phim hành động, nhưng đó là lịch sử có thật.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "hookBanner": "VỪA LÊN NGÔI LÀ XUẤT QUÂN ĐÁNH 29 VẠN QUÂN!"
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "binh_than_dock",
+      "shot": "split_vs",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "pop",
+      "narration": "Cuối năm một nghìn bảy trăm tám mươi tám, Lê Chiêu Thống yếu thế, vội cầu viện nhà Thanh. Tôn Sĩ Nghị lĩnh đại quân tràn xuống phương Nam. Bắc Hà rơi vào cảnh ngàn cân treo sợi tóc, dân chúng hoang mang cực độ.",
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#7F1D1D",
+        "rightBg": "#1E293B",
+        "leftTitle": "Lê Chiêu Thống: Cầu viện",
+        "rightTitle": "Tôn Sĩ Nghị: Đại quân Thanh",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "vua_thai_tong",
+          "label": "Lê Chiêu Thống",
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "seed": 4
+        },
+        "rightActor": {
+          "preset": "yuan_soldier",
+          "label": "Tôn Sĩ Nghị",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "sword",
+          "seed": 6
+        }
+      },
+      "startFrame": 435,
+      "durationFrames": 417,
+      "lines": [
+        {
+          "text": "Cuối năm một nghìn bảy trăm tám mươi tám, Lê Chiêu Thống yếu thế, vội cầu viện nhà Thanh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tôn Sĩ Nghị lĩnh đại quân tràn xuống phương Nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bắc Hà rơi vào cảnh ngàn cân treo sợi tóc, dân chúng hoang mang cực độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Quân Thanh tiến từ Lạng Sơn, Cao Bằng và Tuyên Quang, chiếm gọn Thăng Long. Quân Tây Sơn do Ngô Văn Sở chỉ huy phải rút về Tam Điệp bảo toàn lực lượng. Nước cờ rút lui thông minh này do Ngô Thì Nhậm hiến kế.",
+      "actors": [],
+      "map": {
+        "region": "vietnam",
+        "center": [
+          107.2,
+          16.2
+        ],
+        "scale": 1520,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            106.76,
+            21.85
+          ],
+          [
+            105.85,
+            21.03
+          ],
+          [
+            105.92,
+            20.15
+          ]
+        ],
+        "routeColor": "#DC2626",
+        "titleBadge": "MẶT TRẬN BẮC HÀ · CUỐI NĂM 1788",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "Lạng Sơn",
+            "lon": 106.76,
+            "lat": 21.85,
+            "isDanger": true,
+            "dx": 14,
+            "dy": -12
+          },
+          {
+            "label": "Thăng Long",
+            "lon": 105.85,
+            "lat": 21.03,
+            "isDanger": true,
+            "dx": -118,
+            "dy": -8
+          },
+          {
+            "label": "Tam Điệp",
+            "lon": 105.92,
+            "lat": 20.15,
+            "dx": 14,
+            "dy": 12
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "thinking",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true,
+        "seed": 1
+      },
+      "startFrame": 852,
+      "durationFrames": 425,
+      "lines": [
+        {
+          "text": "Quân Thanh tiến từ Lạng Sơn, Cao Bằng và Tuyên Quang, chiếm gọn Thăng Long.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Tây Sơn do Ngô Văn Sở chỉ huy phải rút về Tam Điệp bảo toàn lực lượng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nước cờ rút lui thông minh này do Ngô Thì Nhậm hiến kế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "sfx": "whoosh",
+      "narration": "Tin cấp báo vượt đèo Hải Vân chạy thẳng vào Phú Xuân, tức Huế ngày nay. Ngày hai mươi tư tháng mười một âm lịch, Bắc Bình Vương Nguyễn Huệ nhận tin. Ông lập tức quyết định thân chinh ra Bắc đánh lớn.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s14/hue_citadel_river.jpg",
+        "photoTitle": "Kinh thành Phú Xuân bên dòng sông Hương",
+        "sourceLabel": "Tư liệu ảnh địa danh lịch sử Huế",
+        "stampText": "CĂN CỨ PHÚ XUÂN",
+        "noteText": "Ngày 24/11 năm Mậu Thân (1788): Nguyễn Huệ nhận tin cấp báo từ Bắc Hà.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 1277,
+      "durationFrames": 400,
+      "lines": [
+        {
+          "text": "Tin cấp báo vượt đèo Hải Vân chạy thẳng vào Phú Xuân, tức Huế ngày nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngày hai mươi tư tháng mười một âm lịch, Bắc Bình Vương Nguyễn Huệ nhận tin.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông lập tức quyết định thân chinh ra Bắc đánh lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "musicCut": true,
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Tướng sĩ khuyên Nguyễn Huệ chính vị hoàng đế để danh chính ngôn thuận. Ngày hai mươi lăm tháng mười một, đàn tế trời dựng lên ở núi Bân. Nguyễn Huệ lên ngôi Hoàng đế, lấy niên hiệu Quang Trung.",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Hoàng đế Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "raise_flag",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "startFrame": 1677,
+      "durationFrames": 375,
+      "lines": [
+        {
+          "text": "Tướng sĩ khuyên Nguyễn Huệ chính vị hoàng đế để danh chính ngôn thuận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngày hai mươi lăm tháng mười một, đàn tế trời dựng lên ở núi Bân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nguyễn Huệ lên ngôi Hoàng đế, lấy niên hiệu Quang Trung.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
+      "ctaButtons": true
+    }
+  ]
+}

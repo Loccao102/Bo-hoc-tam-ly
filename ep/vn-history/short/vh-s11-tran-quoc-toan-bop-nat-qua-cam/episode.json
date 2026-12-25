@@ -18,8 +18,8 @@
       "headline": "Phá cường địch, báo hoàng ân",
       "statCallout": "— ???",
       "sfx_cue": "gong_reveal",
-      "pauseAfter": 0.8,
-      "narration": "Phá cường địch, báo hoàng ân! Trong ba giây, đố bạn sáu chữ trên cờ này của ai?",
+      "pauseAfter": 0.7,
+      "narration": "Phá cường địch, báo hoàng ân! Đố bạn ba giây nhé: câu này cực ngầu, cực gắt, nhưng tác giả lại bị chặn ngay ngoài cửa! Ai đây ta?",
       "highlight_words": [
         "Phá",
         "cường",
@@ -57,7 +57,7 @@
       "statCallout": "HỘI NGHỊ BÌNH THAN",
       "sfx_cue": "boom_subtle",
       "cow_mood": "amazed",
-      "narration": "Hoài Văn hầu Trần Quốc Toản — bậc quý tộc hoàng tộc nhà Trần! Năm một nghìn hai trăm tám mươi hai, triều đình họp Bình Than chống giặc Nguyên.",
+      "narration": "Đáp án là Trần Quốc Toản — quý tộc trẻ hoàng tộc nhà Trần! Năm một nghìn hai trăm tám mươi hai, cả triều đình tụ họp bến Bình Than bàn đánh giặc Nguyên.",
       "highlight_words": [
         "Trần",
         "Quốc",
@@ -126,7 +126,7 @@
       "kicker": "NỖI UẤT ỨC TUỔI MƯỜI SÁU",
       "headline": "Bị Giữ Ngoài Thuyền Rồng Vì Tuổi Còn Nhỏ",
       "statCallout": "16 TUỔI · CHÍ LỚN",
-      "narration": "Mười sáu tuổi tụi mình còn lo kiểm tra, còn chàng đứng ngoài ấm ức vì nhỏ tuổi, được vua ban quả cam.",
+      "narration": "Tụi mình mười sáu tuổi còn xin tiền ăn vặt, thì anh đòi vào họp việc nước! Vua cười bảo: cháu còn bé quá, cầm tạm quả cam ăn cho đỡ buồn nhé!",
       "highlight_words": [
         "tuổi",
         "nhỏ",
@@ -154,7 +154,7 @@
       "kicker": "CHÍNH SỬ XÁC NHẬN · 1282",
       "headline": "Tay Bóp Nát Quả Cam Lúc Nào Không Biết",
       "statCallout": "ĐẠI VIỆT SỬ KÝ TOÀN THƯ",
-      "narration": "Đọc chính sử Toàn Thư nổi da gà: quá giận giặc dữ, chàng bóp nát quả cam lúc nào chẳng hay.",
+      "narration": "Nhìn vậy thôi chứ trong lòng anh nóng như lửa! Chính sử Toàn Thư chép khét lẹt: giận giặc quá, tay bóp nát luôn quả cam lúc nào chẳng hay!",
       "highlight_words": [
         "Toàn",
         "Thư",
@@ -183,7 +183,7 @@
       "kicker": "LỰC LƯỢNG TỰ DỰNG · 1285",
       "headline": "Một Thiếu Niên Dựng Đội Quân Hơn 1.000 Người",
       "statCallout": "1.000+ GIA NÔ",
-      "narration": "Chàng gom hơn nghìn gia nô — tức người hầu trong phủ — thêu cờ sáu chữ vàng đánh năm mươi vạn, tức năm trăm nghìn quân Nguyên.",
+      "narration": "Thế là anh gọi hơn nghìn gia nô, tức người hầu trong phủ, may cờ sáu chữ vàng đi đánh năm mươi vạn, tức năm trăm nghìn quân Nguyên. Nghe choáng chưa?",
       "highlight_words": [
         "hơn",
         "nghìn",
@@ -229,7 +229,7 @@
       "headline": "Xông Pha Hàm Tử, Chương Dương, Tây Kết",
       "statCallout": "LÁ CỜ 6 CHỮ VÀNG",
       "cow_mood": "strategist",
-      "narration": "Ba năm sau, lá cờ ấy rực sáng qua Hàm Tử, Chương Dương, Tây Kết.",
+      "narration": "Mà đỉnh thật nha! Ba năm sau, lá cờ đỏ vàng ấy băng qua Hàm Tử, Chương Dương, Tây Kết khiến quân giặc phải dè chừng tháo lui!",
       "highlight_words": [
         "Hàm",
         "Tử",
@@ -324,7 +324,7 @@
       "kicker": "VINH DANH BẤT TỬ · 1285",
       "headline": "Vua Tự Làm Văn Tế, Truy Tặng Hoài Văn Vương",
       "statCallout": "HOÀI VĂN VƯƠNG",
-      "narration": "Khi chàng hy sinh, vua tự viết văn tế, truy tặng tước Hoài Văn vương — bậc cao nhất hoàng tộc.",
+      "narration": "Chỉ tiếc là anh ra đi khi tuổi đời còn rất trẻ. Vua thương lắm, tự tay viết văn tế rồi truy tặng Hoài Văn vương, tước bậc cao nhất hoàng tộc.",
       "highlight_words": [
         "Trần",
         "Nhân",
@@ -354,7 +354,7 @@
       "headline": "Bạn Đoán Ra Ở Giây Thứ Mấy?",
       "statCallout": "THẢ TIM & ĐĂNG KÝ KÊNH",
       "cow_mood": "explaining",
-      "narration": "Bạn đoán đúng trong ba giây chứ? Bản lĩnh tuổi mười sáu ấy làm bạn nể nhất điều gì? Hãy thả tim, đăng ký kênh và bình luận nhé!",
+      "narration": "Bạn đoán đúng trong ba giây hay bị đánh lừa rồi? Bình luận khoe ngay, thả tim và đăng ký Bò Học Lịch Sử xem tập hoạt hình tiếp theo nhé!",
       "highlight_words": [
         "Trần",
         "Quốc",

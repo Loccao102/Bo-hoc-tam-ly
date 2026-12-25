@@ -1,0 +1,324 @@
+{
+  "id": "VH-L04-S01",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "le_so_dynasty",
+  "shortTopic": "Lam Sơn & Chi Lăng 1427",
+  "title": "Nước mất, Lê Lợi từ chối làm quan & hội thề mười chín người",
+  "hookBanner": "19 NGƯỜI THỀ ĐÁNH CẢ ĐẾ CHẾ MINH?!",
+  "longHubId": "VH-L04",
+  "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2677,
+  "sliceSource": {
+    "longId": "VH-L04",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "sliceId": "VH-L04-S01",
+    "startBeat": "b02",
+    "endBeat": "b06",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b02",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 0,
+      "durationFrames": 602,
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Nếu bạn nghĩ lịch sử chỉ là học thuộc năm tháng và tên người, hôm nay mình xin phép đổi suy nghĩ của bạn. Mười năm khởi nghĩa Lam Sơn thật ra là một bộ phim sinh tồn: đói, phản bội, hy sinh, rồi lật kèo ở ải Chi Lăng. Mình kể trọn trong mười bốn phút, bạn ngồi cho chắc nhé!",
+      "lines": [
+        {
+          "text": "Nếu bạn nghĩ lịch sử chỉ là học thuộc năm tháng và tên người, hôm nay mình xin phép đổi suy nghĩ của bạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mười năm khởi nghĩa Lam Sơn thật ra là một bộ phim sinh tồn: đói, phản bội, hy sinh, rồi lật kèo ở ải Chi Lăng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mình kể trọn trong mười bốn phút, bạn ngồi cho chắc nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 394,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "book",
+          "talk": true,
+          "label": "Bò Sử Gia",
+          "flagText": "GEN Z HỌC SỬ",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 698,
+          "scale": 1.05,
+          "mood": "thinking",
+          "action": "idle",
+          "facing": -1,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "le_so_dynasty",
+        "mood": "happy",
+        "prop": "book",
+        "bubbleText": "Bắt đầu nào!",
+        "delayFrames": 54
+      },
+      "foley": [
+        "whoosh"
+      ],
+      "hookBanner": "19 NGƯỜI THỀ ĐÁNH CẢ ĐẾ CHẾ MINH?!"
+    },
+    {
+      "id": "b03",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 602,
+      "durationFrames": 527,
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Quay về năm một nghìn bốn trăm lẻ bảy. Nhà Hồ thất bại, quân Minh tràn vào và biến nước Đại Ngu thành một quận của chúng. Chúng đốt sách, bắt thợ giỏi mang về Kim Lăng, đánh thuế đến cả muối và cá. Dân ta bị bóp nghẹt đúng nghĩa luôn đó.",
+      "lines": [
+        {
+          "text": "Quay về năm một nghìn bốn trăm lẻ bảy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nhà Hồ thất bại, quân Minh tràn vào và biến nước Đại Ngu thành một quận của chúng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chúng đốt sách, bắt thợ giỏi mang về Kim Lăng, đánh thuế đến cả muối và cá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Dân ta bị bóp nghẹt đúng nghĩa luôn đó.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "chalk_write"
+      ],
+      "timeline": {
+        "title": "Đại Việt Dưới Ách Nhà Minh",
+        "nodes": [
+          {
+            "year": "1407",
+            "label": "Nhà Hồ thất bại",
+            "detail": "Quân Minh chiếm nước ta",
+            "isHighlight": true
+          },
+          {
+            "year": "1407–1417",
+            "label": "Cai trị hà khắc",
+            "detail": "Đốt sách, bắt thợ, nặng thuế"
+          },
+          {
+            "year": "Lam Sơn",
+            "label": "Lê Lợi chiêu mộ người tài",
+            "detail": "Hào trưởng được dân mến phục"
+          },
+          {
+            "year": "1416",
+            "label": "Hội thề Lũng Nhai",
+            "detail": "Mười chín người thề sống chết"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "sad",
+          "action": "walk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 1129,
+      "durationFrames": 473,
+      "stage": "quote_night",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "narration": "Ở Lam Sơn, Thanh Hóa, có ông Lê Lợi, một hào trưởng giàu có, được dân quanh vùng mến phục. Quân Minh nhiều lần dụ ông ra làm quan. Ông từ chối thẳng, vì ông biết một người cúi đầu thì cả vùng sẽ phải cúi đầu theo.",
+      "lines": [
+        {
+          "text": "Ở Lam Sơn, Thanh Hóa, có ông Lê Lợi, một hào trưởng giàu có, được dân quanh vùng mến phục.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh nhiều lần dụ ông ra làm quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông từ chối thẳng, vì ông biết một người cúi đầu thì cả vùng sẽ phải cúi đầu theo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "thinking",
+          "action": "talk",
+          "talk": true,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "yuan_soldier",
+          "x": 698,
+          "scale": 1.05,
+          "mood": "smug",
+          "action": "talk",
+          "talk": true,
+          "facing": -1,
+          "label": "Quan nhà Minh",
+          "flagText": "DỤ LÀM QUAN",
+          "showLabel": true,
+          "seed": 3
+        }
+      ],
+      "flashbackYear": "LAM SƠN · THỜI TRẺ",
+      "foley": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 1602,
+      "durationFrames": 501,
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Làm quan cho giặc thì sướng thật đó, ruộng đất, bổng lộc không thiếu. Nhưng Lê Lợi nhìn thấy người làng đói rách, thấy cha ông bị coi như cỏ rác. Một người có tất cả mà vẫn chọn đánh cược mạng sống, đó mới gọi là khí chất thủ lĩnh.",
+      "lines": [
+        {
+          "text": "Làm quan cho giặc thì sướng thật đó, ruộng đất, bổng lộc không thiếu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nhưng Lê Lợi nhìn thấy người làng đói rách, thấy cha ông bị coi như cỏ rác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một người có tất cả mà vẫn chọn đánh cược mạng sống, đó mới gọi là khí chất thủ lĩnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "talk",
+          "talk": true,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "burstColors": {
+        "bg": "#450A0A",
+        "ray": "#7F1D1D"
+      }
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 2103,
+      "durationFrames": 574,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "narration": "Giờ học từ vựng nhanh nè. Hội thề nghĩa là cùng nhau thề trước trời đất, thường uống máu ăn thề, đã thề là không còn đường lui. Hào trưởng là người đứng đầu một vùng, vừa giàu vừa có tiếng nói. Còn khởi nghĩa là dân đứng lên chống kẻ cai trị bằng sức của chính mình.",
+      "lines": [
+        {
+          "text": "Giờ học từ vựng nhanh nè.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hội thề nghĩa là cùng nhau thề trước trời đất, thường uống máu ăn thề, đã thề là không còn đường lui.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hào trưởng là người đứng đầu một vùng, vừa giàu vừa có tiếng nói.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Còn khởi nghĩa là dân đứng lên chống kẻ cai trị bằng sức của chính mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "chalk_write"
+      ],
+      "chalkboard": {
+        "title": "Từ Vựng Gen Z Học Sử",
+        "subtitle": "HIỂU ĐÚNG TRONG MỘT PHÚT",
+        "bullets": [
+          "Hội thề: Cùng thề trước trời đất, thề là không đường lui",
+          "Hào trưởng: Người đứng đầu một vùng, giàu và có uy tín",
+          "Khởi nghĩa: Dân tự đứng lên chống kẻ cai trị",
+          "Đô hộ: Nước ngoài chiếm đóng và cai trị trực tiếp"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
+      "ctaButtons": true
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "id": "VL-L01-CH1",
+  "channel": "vn-lit",
+  "format": "long",
+  "era": "vu_dai_1940",
+  "shortTopic": "Chí Phèo",
+  "title": "Toàn bộ chuyện Chí Phèo (Chương 1): Không Phải Lưu Manh Bẩm Sinh",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 135,
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "narration": "Chương một. Không phải lưu manh bẩm sinh.",
+      "lines": [
+        {
+          "text": "Chương một. Không phải lưu manh bẩm sinh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "chapterCard": {
+        "kicker": "CHÍ PHÈO · ĐỌC LẠI Ở TUỔI TRƯỞNG THÀNH",
+        "title": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
+        "subtitle": "Nam Cao · 1941"
+      },
+      "actors": []
+    },
+    {
+      "id": "b02",
+      "startFrame": 135,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "custom_scene",
+      "customScene": "vl_l01_lo_gach_cu",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "ambience": "rain_night",
+      "foley": [
+        "whoosh"
+      ],
+      "narration": "Câu chuyện bắt đầu ở một cái lò gạch cũ giữa sớm lạnh buốt. Khoan, ai đặt em bé ở đây vậy trời?",
+      "lines": [
+        {
+          "text": "Câu chuyện bắt đầu không phải trong quán rượu, mà ở một cái lò gạch cũ giữa buổi sớm lạnh buốt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.25
+        },
+        {
+          "text": "Khoan nha, ai lại để em bé ngay cửa lò lạnh thế này?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "vu_dai_1940",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Trời lạnh quá!",
+        "delayFrames": 60
+      },
+      "actors": []
+    },
+    {
+      "id": "b03",
+      "startFrame": 435,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "narration": "Nam Cao viết tác phẩm năm một nghìn chín trăm bốn mươi mốt, tên gốc là Cái lò gạch cũ rồi mới đổi sang Chí Phèo.",
+      "lines": [
+        {
+          "text": "Nam Cao viết kiệt tác năm một nghìn chín trăm bốn mươi mốt, tên gốc là Cái lò gạch cũ rồi mới đổi sang Chí Phèo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        }
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/nam_cao_portrait.jpg",
+        "photoTitle": "Nhà văn Nam Cao (1917–1951)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "NGUYÊN TÁC",
+        "noteText": "Tên gốc: Cái lò gạch cũ → Đôi lứa xứng đôi (1941) → Chí Phèo (1946).",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "actors": []
+    },
+    {
+      "id": "b04",
+      "startFrame": 735,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "flashback_sepia",
+      "flashbackYear": "TUỔI HAI MƯƠI",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "ambience": "crickets_village",
+      "foley": [
+        "whoosh"
+      ],
+      "narration": "Quay ngược thời gian một chút nha. Hồi hai mươi tuổi, Chí là anh canh điền, tức người làm thuê cày ruộng cực kỳ hiền lành.",
+      "lines": [
+        {
+          "text": "Quay ngược thời gian một chút nha. Hồi hai mươi tuổi, Chí là anh canh điền, tức người làm thuê cày ruộng cực hiền.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo_young",
+          "x": 680,
+          "scale": 1.62,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "hoe",
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "dan_lang",
+          "x": 1240,
+          "scale": 1.56,
+          "facing": -1,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "showLabel": true,
+          "seed": 3
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "startFrame": 1035,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "thought_bubble",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "ambience": "crickets_village",
+      "foley": [
+        "pop"
+      ],
+      "narration": "Ước mơ của anh giản dị lắm. Chỉ mong có một mái ấm nhỏ, chồng cuốc mướn cày thuê, vợ dệt vải nuôi nhau.",
+      "lines": [
+        {
+          "text": "Ước mơ của anh giản dị lắm. Chỉ mong chồng cuốc mướn cày thuê, vợ dệt vải nuôi nhau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.2
+        },
+        {
+          "text": "Ước mơ xanh mượt luôn, mà sắp biến cố rồi đó!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        }
+      ],
+      "thought": {
+        "thinker": {
+          "preset": "chi_pheo_young",
+          "mood": "thinking",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "thi_no",
+          "mood": "happy",
+          "action": "jump",
+          "prop": "bowl"
+        },
+        "bubbleText": "Chồng cuốc mướn cày thuê, vợ dệt vải...",
+        "bubbleStyle": "dream"
+      },
+      "actors": []
+    },
+    {
+      "id": "b06",
+      "startFrame": 1335,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "custom_scene",
+      "customScene": "vl_l01_nha_ba_kien",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "ambience": "crickets_village",
+      "foley": [
+        "boom"
+      ],
+      "narration": "Giông bão ập xuống từ nhà Bá Kiến. Ông ta là cường hào, tức chức sắc nắm hết ruộng đất và quyền lực trong làng.",
+      "lines": [
+        {
+          "text": "Thế nhưng giông bão ập xuống từ nhà Bá Kiến. Ông ta là cường hào, chức sắc nắm hết ruộng đất và quyền lực ở làng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.2
+        },
+        {
+          "text": "Mềm thì nắn, rắn thì buông, thằng Chí coi chừng đấy!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        }
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "vu_dai_1940",
+        "mood": "sweat_panic",
+        "prop": "book",
+        "bubbleText": "Ghi lại ngay!",
+        "delayFrames": 55
+      },
+      "actors": []
+    },
+    {
+      "id": "b07",
+      "startFrame": 1635,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "peephole_pov",
+      "peepholeLabel": "ÁNH MẮT GHEN TUÔNG SAU RÈM TRE",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "ambience": "study_room",
+      "foley": [
+        "heartbeat"
+      ],
+      "narration": "Chí thấy nhục khi bà Ba gọi lên bóp chân, chứng tỏ lòng tự trọng còn nguyên vẹn. Nhưng Bá Kiến lại nổi cơn ghen vô cớ.",
+      "lines": [
+        {
+          "text": "Chí thấy nhục khi bà Ba gọi lên bóp chân, chứng tỏ lòng tự trọng còn nguyên vẹn. Nhưng Bá Kiến lại nổi cơn ghen vô cớ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        }
+      ],
+      "actors": [
+        {
+          "preset": "ba_kien",
+          "x": 960,
+          "scale": 1.98,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "fan",
+          "talk": true,
+          "seed": 5
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "startFrame": 1935,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "court_tribunal",
+      "transition": "flash",
+      "musicCut": true,
+      "bgmMood": "tense",
+      "foley": [
+        "record_scratch",
+        "boom"
+      ],
+      "narration": "Không tội danh. Không phiên tòa. Chỉ bằng một lời đẩy đưa, Chí bị ném thẳng vào nhà tù thực dân bảy tám năm.",
+      "lines": [
+        {
+          "text": "Không tội danh. Không phiên tòa xét xử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        },
+        {
+          "text": "Chỉ bằng một lời đẩy đưa của cường hào, Chí bị ném thẳng vào nhà tù thực dân bảy tám năm trời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "tribunal": {
+        "judge": {
+          "preset": "ba_kien",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "fan",
+          "talk": true
+        },
+        "accused": {
+          "preset": "chi_pheo_young",
+          "mood": "shocked",
+          "action": "panic_wave"
+        },
+        "headline": "Phiên Xử Không Bản Án Tại Làng Vũ Đại",
+        "verdictBadge": "TÙ 7–8 NĂM!"
+      },
+      "actors": []
+    },
+    {
+      "id": "b09",
+      "startFrame": 2235,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "retro_tv_news",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "narration": "Nếu thời đó có bản tin nóng thì tiêu đề sẽ là: anh nông dân hiền lành đi tù, kẻ trở về mang đầy sẹo.",
+      "lines": [
+        {
+          "text": "Nếu thời đó có bản tin nóng thì tiêu đề chắc chắn là: anh nông dân hiền lành bước vào ngục tối, kẻ bước ra đầy sẹo!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.25
+        },
+        {
+          "text": "Thề luôn, khác một trời một vực!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "vu_dai_1940",
+        "mood": "smug",
+        "prop": "book",
+        "bubbleText": "Khác quá trời!",
+        "delayFrames": 48
+      },
+      "tvNews": {
+        "anchor": {
+          "preset": "bo_van_host",
+          "mood": "shocked",
+          "action": "talk"
+        },
+        "headline": "CHẤN ĐỘNG VŨ ĐẠI: Chí Phèo Trở Về Sau Bảy Năm Biệt Tích!",
+        "ticker": "KHÔNG PHIÊN TÒA • KHÔNG BẢN ÁN • BIẾN DẠNG NHÂN HÌNH"
+      },
+      "actors": []
+    },
+    {
+      "id": "b10",
+      "startFrame": 2535,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "relation_graph",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "narration": "Nhìn sơ đồ này là thấy ngay cái bẫy. Bá Kiến không giết Chí mà dúi tiền và rượu, biến nạn nhân thành con dao đòi nợ thuê.",
+      "lines": [
+        {
+          "text": "Nhìn sơ đồ này là thấy ngay cái bẫy. Bá Kiến không giết Chí mà dúi tiền và rượu, biến nạn nhân thành con dao đòi nợ thuê.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        }
+      ],
+      "relationGraph": {
+        "title": "Mạng Lưới Thao Túng Làng Vũ Đại",
+        "nodes": [
+          {
+            "id": "bk",
+            "label": "Bá Kiến",
+            "role": "Cường hào",
+            "x": 0.2,
+            "y": 0.32,
+            "color": "#FEE2E2",
+            "preset": "ba_kien"
+          },
+          {
+            "id": "cp",
+            "label": "Chí Phèo",
+            "role": "Nạn nhân → Tay sai",
+            "x": 0.52,
+            "y": 0.65,
+            "color": "#FEF3C7",
+            "preset": "chi_pheo"
+          },
+          {
+            "id": "dl",
+            "label": "Dân làng",
+            "role": "Định kiến",
+            "x": 0.82,
+            "y": 0.32,
+            "color": "#E2E8F0",
+            "preset": "dan_lang"
+          }
+        ],
+        "edges": [
+          {
+            "from": "bk",
+            "to": "cp",
+            "label": "Đẩy tù & mua chuộc"
+          },
+          {
+            "from": "cp",
+            "to": "dl",
+            "label": "Rạch mặt ăn vạ",
+            "color": "#991B1B"
+          },
+          {
+            "from": "dl",
+            "to": "cp",
+            "label": "Khóa đường về",
+            "dashed": true,
+            "color": "#475569"
+          }
+        ]
+      },
+      "actors": []
+    },
+    {
+      "id": "b11",
+      "startFrame": 2835,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "custom_scene",
+      "customScene": "vl_l01_so_do_vu_dai",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "narration": "Tóm lại, có đúng bốn tầng áp bức ép một con người bình thường hóa quái vật: cường hào, nhà tù, sự tha hóa và định kiến làng xã.",
+      "lines": [
+        {
+          "text": "Tóm lại, có đúng bốn tầng áp bức ép người lương thiện hóa quái vật: cường hào, nhà tù, sự tha hóa và định kiến làng xã.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "actors": []
+    },
+    {
+      "id": "b12",
+      "startFrame": 3135,
+      "durationFrames": 300,
+      "stage": "vu_dai_village",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "narration": "Khi đặt quyền làm người lên bàn cân với định kiến cả làng, cán cân lập tức nghiêng hẳn. Hãy thả tim, đăng ký và bình luận suy nghĩ của bạn nhé!",
+      "lines": [
+        {
+          "text": "Khi đặt quyền làm người lên bàn cân với định kiến cả làng, cán cân lập tức nghiêng hẳn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        },
+        {
+          "text": "Hãy thả tim, đăng ký Bò Học Văn và bình luận xem bạn thấy ai đáng thương nhất nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "scaleMetaphor": {
+        "title": "Cán Cân Làng Vũ Đại (1941)",
+        "leftLabel": "Quyền làm người",
+        "rightLabel": "Định kiến & Cường hào",
+        "tilt": 0.8
+      },
+      "actors": []
+    }
+  ],
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng"
+}

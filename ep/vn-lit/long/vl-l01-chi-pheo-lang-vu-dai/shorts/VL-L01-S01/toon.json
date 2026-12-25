@@ -1,0 +1,334 @@
+{
+  "id": "VL-L01-S01",
+  "channel": "vn-lit",
+  "format": "short",
+  "era": "vu_dai_1940",
+  "shortTopic": "Chí Phèo",
+  "title": "Chí Phèo không sinh ra là lưu manh: từ lò gạch cũ đến tuổi 20 hiền lành",
+  "hookBanner": "LÒ GẠCH CŨ → ANH CANH ĐIỀN HIỀN LÀNH",
+  "longHubId": "VL-L01",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1862,
+  "sliceSource": {
+    "longId": "VL-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "sliceId": "VL-L01-S01",
+    "startBeat": "b02",
+    "endBeat": "b08",
+    "startSec": 50.155,
+    "endSec": 108.2385,
+    "audioMode": "sliced_from_long"
+  },
+  "beats": [
+    {
+      "id": "b02",
+      "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
+      "startFrame": 0,
+      "durationFrames": 303,
+      "stage": "vu_dai_village",
+      "shot": "custom_scene",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Chuyện mở ra ở một cái lò gạch cũ bỏ không, giữa sớm sương lạnh buốt da. Một anh đi thả ống lươn nhặt được đứa bé đỏ hỏn trong chiếc váy đụp rách. Khoan nha, đời người ta mà bắt đầu bằng hai bàn tay trắng đúng nghĩa luôn đó!",
+      "lines": [
+        {
+          "text": "Chuyện mở ra ở một cái lò gạch cũ bỏ không, giữa sớm sương lạnh buốt da.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Một anh đi thả ống lươn nhặt được đứa bé đỏ hỏn trong chiếc váy đụp rách.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        },
+        {
+          "text": "Khoan nha, đời người ta mà bắt đầu bằng hai bàn tay trắng đúng nghĩa luôn đó!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "rain_night",
+      "foley": [
+        "whoosh"
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "vu_dai_1940",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Trời lạnh quá!",
+        "delayFrames": 54
+      },
+      "customScene": "vl_l01_lo_gach_cu",
+      "hookBanner": "LÒ GẠCH CŨ → ANH CANH ĐIỀN HIỀN LÀNH"
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
+      "startFrame": 303,
+      "durationFrames": 339,
+      "stage": "vu_dai_village",
+      "shot": "timeline_scroll",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Đứa bé ấy không họ, không tên cha mẹ, cứ chuyền tay người nghèo mà lớn lên. Từ anh thả ống lươn sang bà góa mù, rồi bà bán lại cho bác phó cối không con. Bác phó cối mất, nó lại bơ vơ đi ở đợ hết nhà này sang nhà khác trong làng.",
+      "lines": [
+        {
+          "text": "Đứa bé ấy không họ, không tên cha mẹ, cứ chuyền tay người nghèo mà lớn lên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Từ anh thả ống lươn sang bà góa mù, rồi bà bán lại cho bác phó cối không con.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Bác phó cối mất, nó lại bơ vơ đi ở đợ hết nhà này sang nhà khác trong làng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "timeline": {
+        "title": "Tuổi Thơ Không Điểm Tựa Của Chí Phèo",
+        "nodes": [
+          {
+            "year": "Sơ sinh",
+            "label": "Cái lò gạch cũ",
+            "detail": "Anh thả ống lươn nhặt về",
+            "isHighlight": true
+          },
+          {
+            "year": "Ấu thơ",
+            "label": "Bà góa mù",
+            "detail": "Nuôi nấng tạm bợ"
+          },
+          {
+            "year": "Lớn lên",
+            "label": "Bác phó cối",
+            "detail": "Thương như con ruột"
+          },
+          {
+            "year": "Mồ côi",
+            "label": "Đi ở đợ",
+            "detail": "Chuyền tay khắp làng"
+          }
+        ],
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "sad",
+          "action": "walk",
+          "prop": "pointer"
+        }
+      }
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
+      "startFrame": 642,
+      "durationFrames": 351,
+      "stage": "vu_dai_village",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "narration": "Ấy vậy mà năm hai mươi tuổi, Chí vẫn lớn lên cực kỳ hiền lành và biết điều. Anh làm canh điền, tức người nông dân làm thuê cày ruộng kiếm bát cơm cho nhà Lý Kiến. Chưa từng trộm cắp, chịu khó làm ăn, lại còn biết xấu hổ mỗi khi người ta nhìn kỳ lạ.",
+      "lines": [
+        {
+          "text": "Ấy vậy mà năm hai mươi tuổi, Chí vẫn lớn lên cực kỳ hiền lành và biết điều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Anh làm canh điền, tức người nông dân làm thuê cày ruộng kiếm bát cơm cho nhà Lý Kiến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chưa từng trộm cắp, chịu khó làm ăn, lại còn biết xấu hổ mỗi khi người ta nhìn kỳ lạ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo_young",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "hoe",
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "dan_lang",
+          "x": 698,
+          "scale": 1.05,
+          "facing": -1,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "showLabel": true,
+          "seed": 3
+        }
+      ],
+      "ambience": "crickets_village",
+      "foley": [
+        "whoosh"
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "vu_dai_1940",
+        "mood": "happy",
+        "prop": "book",
+        "bubbleText": "Hiền quá trời!",
+        "delayFrames": 52
+      },
+      "flashbackYear": "TUỔI HAI MƯƠI"
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
+      "startFrame": 993,
+      "durationFrames": 379,
+      "stage": "vu_dai_village",
+      "shot": "thought_bubble",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "narration": "Ước mơ của Chí hồi ấy giản dị lắm, chẳng có gì cao sang hay tham lam đâu. Hắn chỉ mong có một mái ấm nhỏ, chồng cuốc mướn cày thuê, vợ dệt vải nuôi nhau. Khá lên thì mua dăm sào ruộng, nuôi con lợn làm vốn phòng lúc ốm đau. Xanh mượt vậy mà đời không tha!",
+      "lines": [
+        {
+          "text": "Ước mơ của Chí hồi ấy giản dị lắm, chẳng có gì cao sang hay tham lam đâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hắn chỉ mong có một mái ấm nhỏ, chồng cuốc mướn cày thuê, vợ dệt vải nuôi nhau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Khá lên thì mua dăm sào ruộng, nuôi con lợn làm vốn phòng lúc ốm đau. Xanh mượt vậy mà đời không tha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "ambience": "crickets_village",
+      "foley": [
+        "pop"
+      ],
+      "thought": {
+        "thinker": {
+          "preset": "chi_pheo_young",
+          "mood": "thinking",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "thi_no",
+          "mood": "happy",
+          "action": "jump",
+          "prop": "bowl"
+        },
+        "bubbleText": "Chồng cuốc mướn cày thuê, vợ dệt vải nuôi nhau...",
+        "bubbleStyle": "dream"
+      }
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
+      "startFrame": 1372,
+      "durationFrames": 373,
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Tất cả diễn ra ở làng Vũ Đại, một làng quê Bắc Bộ trước năm một nghìn chín trăm bốn mươi lăm. Bên ngoài là lũy tre xanh yên bình, nhưng bên trong lại ngột ngạt như cái lồng chia hai cực. Một bên nắm sạch ruộng đất, sổ sách và luật lệ. Bên kia chỉ có đôi bàn tay trắng.",
+      "lines": [
+        {
+          "text": "Tất cả diễn ra ở làng Vũ Đại, một làng quê Bắc Bộ trước năm một nghìn chín trăm bốn mươi lăm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Bên ngoài là lũy tre xanh yên bình, nhưng bên trong lại ngột ngạt như cái lồng chia hai cực.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một bên nắm sạch ruộng đất, sổ sách và luật lệ. Bên kia chỉ có đôi bàn tay trắng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "crickets_village",
+      "foley": [
+        "page_flip"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/northern_village_dawn.jpg",
+        "photoTitle": "Làng quê đồng bằng Bắc Bộ (tư liệu)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "BỐI CẢNH",
+        "noteText": "Lũy tre yên bình bên ngoài, nhưng bên trong là cái lồng giai cấp chật hẹp.",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1745,
+      "durationFrames": 117,
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "lines": [
+        {
+          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "card": {
+        "type": "memorial",
+        "kicker": "XEM TIẾP TRỌN BỘ",
+        "title": "Chí Phèo",
+        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "VH-L03-S06",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tay_son",
+  "shortTopic": "Quang Trung thần tốc 1789",
+  "title": "Tôn Sĩ Nghị chạy thục mạng & cầu phao sông Nhị Hà gãy sập",
+  "hookBanner": "29 VẠN QUÂN THANH ĐẠI BẠI TRONG MỒNG 5 TẾT!",
+  "longHubId": "VH-L03",
+  "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1740,
+  "sliceSource": {
+    "longId": "VH-L03",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "sliceId": "VH-L03-S06",
+    "startBeat": "b41",
+    "endBeat": "b44",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b41",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "quote_night",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "sfx": "whoosh",
+      "narration": "Đồn Khương Thượng bốc cháy ngùn ngụt, thái thú Sầm Nghi Đống tuyệt vọng thắt cổ tự tử. Tin hai cứ điểm lớn cùng sụp đổ ập về khiến Tôn Sĩ Nghị hoảng loạn bỏ cả áo giáp, không kịp đóng yên ngựa. Hắn nhảy lên lưng ngựa chạy thục mạng vượt sông Nhị Hà thoát thân về hướng Bắc. Binh lính hai bên giẫm đạp lên nhau, cảnh tượng hỗn loạn không thể tả xiết.",
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "tran_quoc_toan",
+          "label": "Nghĩa quân Tây Sơn",
+          "mood": "angry",
+          "prop": "sword"
+        },
+        "runner": {
+          "preset": "yuan_soldier",
+          "label": "Tôn Sĩ Nghị",
+          "mood": "sweat_panic",
+          "prop": "none"
+        },
+        "bannerText": "MỒNG 5 TẾT · TÔN SĨ NGHỊ BỎ ẤN TÍN THÁO CHẠY!"
+      },
+      "startFrame": 0,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Đồn Khương Thượng bốc cháy ngùn ngụt, thái thú Sầm Nghi Đống tuyệt vọng thắt cổ tự tử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tin hai cứ điểm lớn cùng sụp đổ ập về khiến Tôn Sĩ Nghị hoảng loạn bỏ cả áo giáp, không kịp đóng yên ngựa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hắn nhảy lên lưng ngựa chạy thục mạng vượt sông Nhị Hà thoát thân về hướng Bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Binh lính hai bên giẫm đạp lên nhau, cảnh tượng hỗn loạn không thể tả xiết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "hookBanner": "29 VẠN QUÂN THANH ĐẠI BẠI TRONG MỒNG 5 TẾT!"
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Chưa hết đâu nha. Quân Thanh rút chạy ùn ùn qua chiếc cầu phao bắc ngang sông Nhị Hà, tức sông Hồng ngày nay. Người đông quá tải khiến cầu phao gãy sập, hàng ngàn binh lính rơi xuống dòng nước mùa đông lạnh buốt. Lối thoát phía Bắc lại bị các đạo thủy quân Tây Sơn phục kích sẵn từ trước. Đội quân từng xưng hùng xưng bá giờ tan rã hoàn toàn.",
+      "actors": [],
+      "map": {
+        "region": "red_river",
+        "center": [
+          105.87,
+          21.02
+        ],
+        "scale": 13500,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            105.85,
+            20.93
+          ],
+          [
+            105.85,
+            21.03
+          ],
+          [
+            105.9,
+            21.06
+          ]
+        ],
+        "routeColor": "#DC2626",
+        "titleBadge": "ĐỨT CẦU PHAO SÔNG NHỊ HÀ · MỒNG 5 TẾT",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "Ngọc Hồi",
+            "lon": 105.85,
+            "lat": 20.93,
+            "dx": 14,
+            "dy": 8
+          },
+          {
+            "label": "Thăng Long",
+            "lon": 105.85,
+            "lat": 21.03,
+            "isDanger": true,
+            "dx": -118,
+            "dy": -8
+          },
+          {
+            "label": "Cầu phao Nhị Hà",
+            "lon": 105.88,
+            "lat": 21.04,
+            "isDanger": true,
+            "dx": 16,
+            "dy": -12
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "shocked",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true,
+        "seed": 1
+      },
+      "startFrame": 435,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Chưa hết đâu nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Thanh rút chạy ùn ùn qua chiếc cầu phao bắc ngang sông Nhị Hà, tức sông Hồng ngày nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người đông quá tải khiến cầu phao gãy sập, hàng ngàn binh lính rơi xuống dòng nước mùa đông lạnh buốt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lối thoát phía Bắc lại bị các đạo thủy quân Tây Sơn phục kích sẵn từ trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đội quân từng xưng hùng xưng bá giờ tan rã hoàn toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b43",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "sunset_memorial",
+      "shot": "ots_left",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Lê Chiêu Thống vội vã chạy theo Tôn Sĩ Nghị sang tận đất Bắc, kết thúc hoàn toàn vai trò lịch sử của triều Hậu Lê. Mình nhìn công bằng nha: cuộc chiến nào cũng để lại nỗi đau cho người dân và binh lính hai bên. Nhưng về mặt giữ nước, đây là một trong những chiến thắng chống ngoại xâm chớp nhoáng nhất lịch sử nhân loại.",
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "label": "Lê Chiêu Thống",
+          "x": 180,
+          "scale": 1.05,
+          "mood": "sad",
+          "action": "walk",
+          "prop": "none",
+          "talk": false,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 4
+        },
+        {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "x": 664,
+          "scale": 1.05,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "startFrame": 870,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Lê Chiêu Thống vội vã chạy theo Tôn Sĩ Nghị sang tận đất Bắc, kết thúc hoàn toàn vai trò lịch sử của triều Hậu Lê.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mình nhìn công bằng nha: cuộc chiến nào cũng để lại nỗi đau cho người dân và binh lính hai bên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng về mặt giữ nước, đây là một trong những chiến thắng chống ngoại xâm chớp nhoáng nhất lịch sử nhân loại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b44",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "foley": [
+        "chalk_write"
+      ],
+      "sfx": "pop",
+      "narration": "Tổng kết nhanh tốc độ phá đồn trong năm ngày Tết Kỷ Dậu. Rạng sáng mồng một hạ Gián Khẩu. Đêm mồng ba thu gọn Hà Hồi không tốn mũi tên. Trưa mồng năm phá tan Ngọc Hồi và Khương Thượng. Lịch hẹn mồng bảy vào Thăng Long thậm chí còn được hoàn thành sớm hơn hẳn hai ngày.",
+      "actors": [],
+      "chartHost": {
+        "title": "Kỷ Lục Tiến Độ Chiến Dịch Kỷ Dậu 1789",
+        "subtitle": "HẸN MỒNG 7 · HOÀN THÀNH MỒNG 5",
+        "bars": [
+          {
+            "label": "Mồng 1: Phá đồn Gián Khẩu",
+            "value": 25,
+            "display": "Xong!",
+            "color": "#D97706"
+          },
+          {
+            "label": "Mồng 3: Hàng đồn Hà Hồi",
+            "value": 55,
+            "display": "Xong!",
+            "color": "#EA580C"
+          },
+          {
+            "label": "Mồng 5: Ngọc Hồi & Đống Đa",
+            "value": 100,
+            "display": "Thăng Long!",
+            "highlight": true
+          },
+          {
+            "label": "Mồng 7 (Lịch hẹn ban đầu)",
+            "value": 100,
+            "display": "Sớm 2 ngày!",
+            "color": "#15803D"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 1305,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Tổng kết nhanh tốc độ phá đồn trong năm ngày Tết Kỷ Dậu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Rạng sáng mồng một hạ Gián Khẩu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đêm mồng ba thu gọn Hà Hồi không tốn mũi tên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trưa mồng năm phá tan Ngọc Hồi và Khương Thượng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lịch hẹn mồng bảy vào Thăng Long thậm chí còn được hoàn thành sớm hơn hẳn hai ngày.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
+      "ctaButtons": true
+    }
+  ]
+}

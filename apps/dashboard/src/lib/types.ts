@@ -4,8 +4,11 @@ export type ChannelId =
   | "loccao"
   | "global-biz"
   | "global-geo"
+  | "global-history"
+  | "vn-geo"
   | "vn-sport"
   | "vn-history"
+  | "vn-lit"
   | "vn-teardown";
 
 export interface ChannelInfo {
@@ -35,10 +38,10 @@ export const ALL_CHANNELS: ChannelInfo[] = [
     name: "MindBull EN",
     handle: "@mindbullen",
     group: "core",
-    lang: "English · 16:9 & 9:16",
+    lang: "English · Tạm dừng",
     mode: "DUAL",
-    subtitle: "Kokoro-82M British Professor + Calm Piano",
-    dotColor: "bg-teal-600",
+    subtitle: "Đã dừng sản xuất kịch bản mới (giữ nguyên file cũ)",
+    dotColor: "bg-slate-500",
   },
   {
     id: "loccao",
@@ -71,6 +74,26 @@ export const ALL_CHANNELS: ChannelInfo[] = [
     dotColor: "bg-red-600",
   },
   {
+    id: "global-history",
+    name: "Chronos & Crown",
+    handle: "@chronosandcrown",
+    group: "expansion",
+    lang: "English · 16:9 & 9:16",
+    mode: "DUAL",
+    subtitle: "Kokoro-82M · Military History & Empires",
+    dotColor: "bg-yellow-500",
+  },
+  {
+    id: "vn-geo",
+    name: "Bò Học Địa Lý",
+    handle: "@bohocdialy",
+    group: "expansion",
+    lang: "Tiếng Việt · Long-First (16:9 → 20/60/20)",
+    mode: "DUAL",
+    subtitle: "ToonEngine v5 · Hải Đăng storyteller · Địa chính trị",
+    dotColor: "bg-sky-400",
+  },
+  {
     id: "vn-sport",
     name: "Sa Bàn 90'",
     handle: "@saban90",
@@ -85,10 +108,20 @@ export const ALL_CHANNELS: ChannelInfo[] = [
     name: "Bò Học Lịch Sử",
     handle: "@bohoclichsu",
     group: "expansion",
-    lang: "Tiếng Việt · 16:9 & 9:16",
+    lang: "Tiếng Việt · Long-First (16:9 → 20/60/20)",
     mode: "DUAL",
-    subtitle: "VieNeu-TTS + BullHost · Sử Việt & Thế Giới",
+    subtitle: "ToonEngine v5 · Hải Đăng storyteller · Sử Việt & Thế Giới",
     dotColor: "bg-red-800",
+  },
+  {
+    id: "vn-lit",
+    name: "Bò Học Văn",
+    handle: "@bohocvan",
+    group: "expansion",
+    lang: "Tiếng Việt · Long-First (16:9 → 20/60/20)",
+    mode: "DUAL",
+    subtitle: "ToonEngine v5 · Hải Đăng storyteller · Văn học Việt Nam",
+    dotColor: "bg-rose-700",
   },
   {
     id: "vn-teardown",
@@ -235,11 +268,11 @@ export const CHANNEL_META: Record<
     accentHex: "#D45243",
   },
   mindbull: {
-    name: "MindBull EN",
-    short: "MindBull · EN",
-    color: "text-teal-300",
-    badge: "bg-teal-500/15 text-teal-300 border-teal-500/30",
-    accentHex: "#2C7A7B",
+    name: "MindBull EN (Tạm dừng)",
+    short: "MindBull · PAUSED",
+    color: "text-slate-400",
+    badge: "bg-slate-500/15 text-slate-400 border-slate-500/30",
+    accentHex: "#64748B",
   },
   loccao: {
     name: "Loc Cao",
@@ -262,6 +295,20 @@ export const CHANNEL_META: Record<
     badge: "bg-red-600/15 text-red-300 border-red-600/30",
     accentHex: "#DC2626",
   },
+  "global-history": {
+    name: "Chronos & Crown",
+    short: "Chronos · EN",
+    color: "text-yellow-300",
+    badge: "bg-yellow-500/15 text-yellow-300 border-yellow-500/30",
+    accentHex: "#D4AF37",
+  },
+  "vn-geo": {
+    name: "Bò Học Địa Lý",
+    short: "Bò Địa Lý · VI",
+    color: "text-sky-300",
+    badge: "bg-sky-500/15 text-sky-300 border-sky-500/30",
+    accentHex: "#0EA5E9",
+  },
   "vn-sport": {
     name: "Sa Bàn 90'",
     short: "Sa Bàn · VI",
@@ -275,6 +322,13 @@ export const CHANNEL_META: Record<
     color: "text-rose-300",
     badge: "bg-red-800/20 text-rose-300 border-red-800/40",
     accentHex: "#991B1B",
+  },
+  "vn-lit": {
+    name: "Bò Học Văn",
+    short: "Bò Văn · VI",
+    color: "text-rose-200",
+    badge: "bg-rose-700/20 text-rose-200 border-rose-700/40",
+    accentHex: "#881337",
   },
   "vn-teardown": {
     name: "Bò Bóc Giá",

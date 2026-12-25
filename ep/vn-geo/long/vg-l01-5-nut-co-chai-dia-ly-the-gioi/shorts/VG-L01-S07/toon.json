@@ -1,0 +1,457 @@
+{
+  "id": "VG-L01-S07",
+  "channel": "vn-geo",
+  "format": "short",
+  "era": "modern_geo",
+  "shortTopic": "5 nút cổ chai địa lý thế giới",
+  "title": "Việt Nam ngay mặt tiền Biển Đông: Cái Mép – Thị Vải & Hải Phòng",
+  "hookBanner": "VIỆT NAM ĐỨNG NGAY MẶT TIỀN HÀNG HẢI THẾ GIỚI!",
+  "longHubId": "VG-L01",
+  "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2879,
+  "sliceSource": {
+    "longId": "VG-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "sliceId": "VG-L01-S07",
+    "startBeat": "b48",
+    "endBeat": "b53",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b48",
+      "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
+      "startFrame": 0,
+      "durationFrames": 547,
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Đường bờ biển hình chữ S của Việt Nam dài hơn ba nghìn hai trăm sáu mươi cây số. Nó ôm trọn mặt tây Biển Đông, tuyến hàng hải tấp nập bậc nhất trên hành tinh. Trên vùng biển thiêng liêng ấy là quần đảo Hoàng Sa và Trường Sa của Việt Nam.",
+      "lines": [
+        {
+          "text": "Đường bờ biển hình chữ S của Việt Nam dài hơn ba nghìn hai trăm sáu mươi cây số.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nó ôm trọn mặt tây Biển Đông, tuyến hàng hải tấp nập bậc nhất trên hành tinh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trên vùng biển thiêng liêng ấy là quần đảo Hoàng Sa và Trường Sa của Việt Nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "map": {
+        "region": "vietnam",
+        "center": [
+          109.2,
+          15.6
+        ],
+        "scale": 1560,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            105.0,
+            4.5
+          ],
+          [
+            108.8,
+            8.8
+          ],
+          [
+            111.0,
+            13.0
+          ],
+          [
+            114.2,
+            21.5
+          ]
+        ],
+        "routeColor": "#F59E0B",
+        "titleBadge": "VIỆT NAM · MẶT TIỀN BIỂN ĐÔNG",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "Hải Phòng",
+            "lon": 106.7,
+            "lat": 20.85,
+            "dx": -115,
+            "dy": -14
+          },
+          {
+            "label": "Cái Mép",
+            "lon": 107.02,
+            "lat": 10.52,
+            "dx": -105,
+            "dy": 18
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "bo_dia_ly",
+        "label": "Bò Địa Lý",
+        "mood": "happy",
+        "action": "raise_flag",
+        "prop": "flag",
+        "side": "left",
+        "talk": true,
+        "seed": 1
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "modern_geo",
+        "mood": "happy",
+        "prop": "flag",
+        "bubbleText": "Mặt tiền vàng luôn!",
+        "delayFrames": 62
+      },
+      "hookBanner": "VIỆT NAM ĐỨNG NGAY MẶT TIỀN HÀNG HẢI THẾ GIỚI!"
+    },
+    {
+      "id": "b49",
+      "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
+      "startFrame": 547,
+      "durationFrames": 429,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Biển Đông không chỉ là tuyến chở dầu và hàng hóa cho Đông Á. Đó là ngư trường giàu có và phên giậu an ninh của nước ta. Hiểu Biển Đông giúp ta thêm tự hào về chủ quyền biển đảo.",
+      "lines": [
+        {
+          "text": "Biển Đông không chỉ là tuyến chở dầu và hàng hóa cho Đông Á.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là ngư trường giàu có và phên giậu an ninh của nước ta.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hiểu Biển Đông giúp ta thêm tự hào về chủ quyền biển đảo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vg-s01/truong_sa_sea.jpg",
+        "photoTitle": "Vùng biển quần đảo Trường Sa (Việt Nam)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CHỦ QUYỀN BIỂN ĐẢO",
+        "noteText": "Quần đảo Hoàng Sa & Trường Sa nằm giữa tuyến hàng hải Biển Đông.",
+        "host": {
+          "preset": "bo_dia_ly",
+          "mood": "happy",
+          "action": "nod",
+          "prop": "flag",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b50",
+      "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
+      "startFrame": 976,
+      "durationFrames": 537,
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Ở phía nam, Việt Nam sở hữu cụm cảng nước sâu Cái Mép Thị Vải đầy triển vọng. Vị trí nằm ngay sát tuyến tàu quốc tế đi từ Malacca hướng ra Thái Bình Dương. Tàu mẹ siêu lớn cập thẳng vào đây, chẳng phải lúc nào cũng vòng sang nước khác.",
+      "lines": [
+        {
+          "text": "Ở phía nam, Việt Nam sở hữu cụm cảng nước sâu Cái Mép Thị Vải đầy triển vọng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vị trí nằm ngay sát tuyến tàu quốc tế đi từ Malacca hướng ra Thái Bình Dương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tàu mẹ siêu lớn cập thẳng vào đây, chẳng phải lúc nào cũng vòng sang nước khác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "map": {
+        "region": "saigon",
+        "center": [
+          106.75,
+          10.65
+        ],
+        "scale": 4200,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            106.6,
+            10.75
+          ],
+          [
+            107.02,
+            10.52
+          ],
+          [
+            107.6,
+            10.1
+          ]
+        ],
+        "routeColor": "#0284C7",
+        "titleBadge": "CỬA NGÕ PHÍA NAM · CÁI MÉP – THỊ VẢI",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "TP.HCM",
+            "lon": 106.68,
+            "lat": 10.77,
+            "dx": -98,
+            "dy": -26
+          },
+          {
+            "label": "Cái Mép – Thị Vải",
+            "lon": 107.02,
+            "lat": 10.52,
+            "dx": 14,
+            "dy": 8
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "thuyen_truong",
+        "label": "Thuyền trưởng",
+        "mood": "smug",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "left",
+        "talk": true,
+        "seed": 4
+      }
+    },
+    {
+      "id": "b51",
+      "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
+      "startFrame": 1513,
+      "durationFrames": 419,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Cần cẩu Cái Mép đón thẳng tàu đi Bắc Mỹ và châu Âu. Rút bớt trung chuyển giúp hàng Việt tiết kiệm thời gian lẫn chi phí. Đó là cách bờ biển đẹp biến thành lợi thế cạnh tranh thật.",
+      "lines": [
+        {
+          "text": "Cần cẩu Cái Mép đón thẳng tàu đi Bắc Mỹ và châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Rút bớt trung chuyển giúp hàng Việt tiết kiệm thời gian lẫn chi phí.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là cách bờ biển đẹp biến thành lợi thế cạnh tranh thật.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vg-s01/cai_mep_port.jpg",
+        "photoTitle": "Cụm cảng nước sâu Cái Mép – Thị Vải",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CẢNG NƯỚC SÂU",
+        "noteText": "Đón tàu mẹ container đi thẳng Bắc Mỹ và châu Âu.",
+        "host": {
+          "preset": "bo_dia_ly",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b52",
+      "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
+      "startFrame": 1932,
+      "durationFrames": 518,
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Kéo mắt lên phía bắc, ta có cửa ngõ vịnh Bắc Bộ với cụm cảng Hải Phòng. Nơi đây mở đường ra biển cho cả đồng bằng sông Hồng và vùng công nghiệp lớn. Một đầu Cái Mép, một đầu Hải Phòng, chữ S đón trọn làn gió đại dương.",
+      "lines": [
+        {
+          "text": "Kéo mắt lên phía bắc, ta có cửa ngõ vịnh Bắc Bộ với cụm cảng Hải Phòng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nơi đây mở đường ra biển cho cả đồng bằng sông Hồng và vùng công nghiệp lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một đầu Cái Mép, một đầu Hải Phòng, chữ S đón trọn làn gió đại dương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "map": {
+        "region": "red_river",
+        "center": [
+          106.25,
+          20.92
+        ],
+        "scale": 7800,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            105.85,
+            21.02
+          ],
+          [
+            106.68,
+            20.85
+          ],
+          [
+            107.15,
+            20.7
+          ]
+        ],
+        "routeColor": "#15803D",
+        "titleBadge": "CỬA NGÕ PHÍA BẮC · HẢI PHÒNG",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "Hà Nội",
+            "lon": 105.85,
+            "lat": 21.02,
+            "dx": -96,
+            "dy": -24
+          },
+          {
+            "label": "Cảng Hải Phòng",
+            "lon": 106.68,
+            "lat": 20.85,
+            "dx": 14,
+            "dy": 12
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "ban_hoc_dia",
+        "label": "Bạn Học Địa",
+        "mood": "happy",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "left",
+        "talk": true,
+        "seed": 5
+      }
+    },
+    {
+      "id": "b53",
+      "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
+      "startFrame": 2450,
+      "durationFrames": 429,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Từ bến Lạch Huyện Hải Phòng, tàu hàng tỏa thẳng tới Nhật và Hàn. Hàng hóa trong nước ra đại dương với độ trễ cực kỳ thấp. Đầu tư tốt hậu cần, Việt Nam hoàn toàn có cửa bứt phá mạnh.",
+      "lines": [
+        {
+          "text": "Từ bến Lạch Huyện Hải Phòng, tàu hàng tỏa thẳng tới Nhật và Hàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàng hóa trong nước ra đại dương với độ trễ cực kỳ thấp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đầu tư tốt hậu cần, Việt Nam hoàn toàn có cửa bứt phá mạnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vg-s04/hai_phong_port.jpg",
+        "photoTitle": "Hệ thống bến cảng hiện đại tại Hải Phòng",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CỬA NGÕ BẮC BỘ",
+        "noteText": "Kết nối đồng bằng sông Hồng ra tuyến hàng hải quốc tế.",
+        "host": {
+          "preset": "bo_dia_ly",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "modern_geo",
+        "mood": "happy",
+        "prop": "globe",
+        "bubbleText": "Hai cửa ngõ quá đỉnh!",
+        "delayFrames": 58
+      },
+      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
+      "ctaButtons": true
+    }
+  ]
+}

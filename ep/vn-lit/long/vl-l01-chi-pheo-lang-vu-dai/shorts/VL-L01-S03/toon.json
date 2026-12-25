@@ -1,0 +1,391 @@
+{
+  "id": "VL-L01-S03",
+  "channel": "vn-lit",
+  "format": "short",
+  "era": "vu_dai_1940",
+  "shortTopic": "Chí Phèo",
+  "title": "Trở về làng Vũ Đại: Mất cả nhân hình lẫn nhân tính",
+  "hookBanner": "NẠN NHÂN VẪN NHỚ RÕ MẶT KẺ THÙ!",
+  "longHubId": "VL-L01",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1881,
+  "sliceSource": {
+    "longId": "VL-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "sliceId": "VL-L01-S03",
+    "startBeat": "b16",
+    "endBeat": "b21",
+    "startSec": 167.8446,
+    "endSec": 226.5757,
+    "audioMode": "sliced_from_long"
+  },
+  "beats": [
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 0,
+      "durationFrames": 329,
+      "stage": "vu_dai_village",
+      "shot": "retro_tv_news",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "narration": "Thời đó mà có bản tin nóng lúc bảy giờ tối thì tiêu đề chắc gây sốc cả vùng. Anh nông dân hiền lành bước vào ngục tối, kẻ bước ra mang gương mặt đầy sẹo! Bảy tám năm biệt tích, cả làng Vũ Đại sắp phải đối mặt với một cơn bão hoàn toàn mới.",
+      "lines": [
+        {
+          "text": "Thời đó mà có bản tin nóng lúc bảy giờ tối thì tiêu đề chắc gây sốc cả vùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Anh nông dân hiền lành bước vào ngục tối, kẻ bước ra mang gương mặt đầy sẹo!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Bảy tám năm biệt tích, cả làng Vũ Đại sắp phải đối mặt với một cơn bão hoàn toàn mới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "vu_dai_1940",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Không tòa án?!",
+        "delayFrames": 48
+      },
+      "tvNews": {
+        "anchor": {
+          "preset": "bo_van_host",
+          "mood": "shocked",
+          "action": "talk"
+        },
+        "headline": "CHẤN ĐỘNG VŨ ĐẠI: Chí Phèo Trở Về Sau Bảy Tám Năm Biệt Tích!",
+        "ticker": "KHÔNG PHIÊN TÒA • KHÔNG BẢN ÁN • BIẾN DẠNG NHÂN HÌNH LẪN NHÂN TÍNH"
+      },
+      "hookBanner": "NẠN NHÂN VẪN NHỚ RÕ MẶT KẺ THÙ!"
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 329,
+      "durationFrames": 341,
+      "stage": "vu_dai_village",
+      "shot": "split_vs",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Đặt hai Chí Phèo cạnh nhau mà thấy nghẹt thở, khác một trời một vực luôn. Ngày trước là anh nông dân áo nâu hiền lành, mắt sáng trong và biết thẹn thùng. Ngày về: cái đầu trọc lốc, răng cạo trắng hớn, mặt đầy sẹo, ngực xăm rồng phượng dữ tợn.",
+      "lines": [
+        {
+          "text": "Đặt hai Chí Phèo cạnh nhau mà thấy nghẹt thở, khác một trời một vực luôn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Ngày trước là anh nông dân áo nâu hiền lành, mắt sáng trong và biết thẹn thùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ngày về: cái đầu trọc lốc, răng cạo trắng hớn, mặt đầy sẹo, ngực xăm rồng phượng dữ tợn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "boom"
+      ],
+      "splitVs": {
+        "leftBg": "#3F6212",
+        "rightBg": "#7F1D1D",
+        "leftTitle": "NĂM HAI MƯƠI TUỔI",
+        "rightTitle": "NGÀY BƯỚC RA TÙ",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "chi_pheo_young",
+          "label": "Anh canh điền",
+          "mood": "happy",
+          "action": "nod",
+          "prop": "hoe",
+          "talk": false,
+          "seed": 2
+        },
+        "rightActor": {
+          "preset": "chi_pheo",
+          "label": "Chí Phèo ra tù",
+          "mood": "angry",
+          "action": "talk",
+          "prop": "wine_jug",
+          "talk": true,
+          "seed": 7
+        }
+      }
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 670,
+      "durationFrames": 339,
+      "stage": "vu_dai_village",
+      "shot": "comic_triptych",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Từ hôm trở về, Chí Phèo trượt dài trong ba thói quen khiến cả làng khiếp vía. Một là say khướt triền miên. Hai là gặp ai cũng chửi bằng những lời cay độc nhất. Ba là rút mảnh chai sành tự rạch mặt chảy máu ròng ròng để đòi tiền ăn vạ.",
+      "lines": [
+        {
+          "text": "Từ hôm trở về, Chí Phèo trượt dài trong ba thói quen khiến cả làng khiếp vía.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.25
+        },
+        {
+          "text": "Một là say khướt triền miên. Hai là gặp ai cũng chửi bằng những lời cay độc nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ba là rút mảnh chai sành tự rạch mặt chảy máu ròng ròng để đòi tiền ăn vạ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "panels": [
+        {
+          "bgColor": "#451A03",
+          "caption": "1. Say triền miên",
+          "sfxText": "Ực!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "chi_pheo",
+              "mood": "smug",
+              "action": "talk",
+              "prop": "wine_jug",
+              "scale": 1.28,
+              "seed": 1
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "2. Chửi cả làng",
+          "sfxText": "Gào!",
+          "sfxColor": "#FCA5A5",
+          "actors": [
+            {
+              "preset": "chi_pheo",
+              "mood": "angry",
+              "action": "panic_wave",
+              "scale": 1.28,
+              "seed": 2
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E293B",
+          "caption": "3. Rạch mặt ăn vạ",
+          "sfxText": "Rẹt!",
+          "sfxColor": "#F87171",
+          "actors": [
+            {
+              "preset": "chi_pheo",
+              "mood": "shocked",
+              "action": "panic_wave",
+              "scale": 1.28,
+              "seed": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 1009,
+      "durationFrames": 345,
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Bi kịch ấy có tên gọi thật chua xót: mất cả nhân hình lẫn nhân tính. Nhưng vừa ra tù, Chí có chạy đi phá làng phá xóm ngay không? Câu trả lời là không! Hắn xách vỏ chai tìm tới đúng cổng nhà Bá Kiến. Nạn nhân vẫn nhớ rõ mặt kẻ thù.",
+      "lines": [
+        {
+          "text": "Bi kịch ấy có tên gọi thật chua xót: mất cả nhân hình lẫn nhân tính.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng vừa ra tù, Chí có chạy đi phá làng phá xóm ngay không?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Câu trả lời là không!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hắn xách vỏ chai tìm tới đúng cổng nhà Bá Kiến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nạn nhân vẫn nhớ rõ mặt kẻ thù.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "talk",
+          "prop": "wine_jug",
+          "talk": true,
+          "seed": 9
+        }
+      ],
+      "foley": [
+        "heartbeat"
+      ],
+      "burstColors": {
+        "bg": "#450A0A",
+        "ray": "#7F1D1D"
+      }
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\"",
+      "startFrame": 1354,
+      "durationFrames": 78,
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương ba. Nghệ thuật mềm nắn rắn buông.",
+      "lines": [
+        {
+          "text": "Chương ba. Nghệ thuật mềm nắn rắn buông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "MƯU THÂM CỦA KẺ CẦM ĐẦU LÀNG VŨ ĐẠI",
+        "title": "Chương 3: Nghệ Thuật “Mềm Nắn Rắn Buông”",
+        "subtitle": "Biến nạn nhân thành con dao đòi nợ"
+      }
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\"",
+      "startFrame": 1432,
+      "durationFrames": 332,
+      "stage": "vu_dai_village",
+      "shot": "ots_right",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Giữa trưa vắng, Chí lảo đảo xông vào sân nhà Bá Kiến réo thẳng tên ông mà chửi. Hắn rút mảnh chai rạch lên má mình, máu chảy đầm đìa trước mặt gia nhân hoảng hốt. Đám vợ con cuống cuồng định đánh đuổi, nhưng cụ Bá lập tức khoát tay ngăn lại.",
+      "lines": [
+        {
+          "text": "Giữa trưa vắng, Chí lảo đảo xông vào sân nhà Bá Kiến réo thẳng tên ông mà chửi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hắn rút mảnh chai rạch lên má mình, máu chảy đầm đìa trước mặt gia nhân hoảng hốt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đám vợ con cuống cuồng định đánh đuổi, nhưng cụ Bá lập tức khoát tay ngăn lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "ba_kien",
+          "x": 911,
+          "mood": "smug",
+          "seed": 5
+        },
+        {
+          "preset": "chi_pheo",
+          "x": 394,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "panic_wave",
+          "prop": "wine_jug",
+          "talk": true,
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "ambience": "crickets_village",
+      "foley": [
+        "boom"
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1764,
+      "durationFrames": 117,
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "lines": [
+        {
+          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "card": {
+        "type": "memorial",
+        "kicker": "XEM TIẾP TRỌN BỘ",
+        "title": "Chí Phèo",
+        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
+    }
+  ]
+}
