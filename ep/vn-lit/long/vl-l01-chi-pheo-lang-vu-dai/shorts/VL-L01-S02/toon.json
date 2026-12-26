@@ -1,0 +1,346 @@
+{
+  "id": "VL-L01-S02",
+  "channel": "vn-lit",
+  "format": "short",
+  "era": "vu_dai_1940",
+  "shortTopic": "Chí Phèo",
+  "title": "Cơn ghen của Bá Kiến & 7–8 năm nhà tù không bản án",
+  "hookBanner": "KHÔNG TỘI DANH · KHÔNG PHIÊN TÒA",
+  "longHubId": "VL-L01",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2131,
+  "sliceSource": {
+    "longId": "VL-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "sliceId": "VL-L01-S02",
+    "startBeat": "b11",
+    "endBeat": "b16",
+    "startSec": 111.6844,
+    "endSec": 178.7262,
+    "audioMode": "sliced_from_long"
+  },
+  "beats": [
+    {
+      "id": "b11",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 0,
+      "durationFrames": 341,
+      "stage": "vu_dai_village",
+      "shot": "custom_scene",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "narration": "Biến cố ập xuống ngay trong căn nhà ngang khang trang bề thế của nhà Bá Kiến. Thời đó ông còn đang làm lý trưởng, có tới bốn bà vợ, tiền tiêu không hết, uy thế nghiêng làng. Chỉ khổ thằng canh điền thấp cổ bé họng, cả đời chẳng dám cãi ai nửa lời.",
+      "lines": [
+        {
+          "text": "Biến cố ập xuống ngay trong căn nhà ngang khang trang bề thế của nhà Bá Kiến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Thời đó ông còn đang làm lý trưởng, có tới bốn bà vợ, tiền tiêu không hết, uy thế nghiêng làng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chỉ khổ thằng canh điền thấp cổ bé họng, cả đời chẳng dám cãi ai nửa lời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "crickets_village",
+      "foley": [
+        "boom"
+      ],
+      "customScene": "vl_l01_nha_ba_kien",
+      "hookBanner": "KHÔNG TỘI DANH · KHÔNG PHIÊN TÒA"
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 341,
+      "durationFrames": 347,
+      "stage": "vu_dai_village",
+      "shot": "peephole_pov",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "narration": "Bà Ba trẻ trung hay ốm vặt, cứ năm lần bảy lượt gọi Chí lên nhà ngang bóp chân, bóp đùi. Chi tiết đắt giá nhất là: Chí thấy nhục chứ hoàn toàn không thấy thích thú chút nào. Thấy nhục nghĩa là lòng tự trọng và ranh giới đạo đức trong anh còn nguyên vẹn.",
+      "lines": [
+        {
+          "text": "Bà Ba trẻ trung hay ốm vặt, cứ năm lần bảy lượt gọi Chí lên nhà ngang bóp chân, bóp đùi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Chi tiết đắt giá nhất là: Chí thấy nhục chứ hoàn toàn không thấy thích thú chút nào.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Thấy nhục nghĩa là lòng tự trọng và ranh giới đạo đức trong anh còn nguyên vẹn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "ba_kien",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "fan",
+          "talk": true,
+          "seed": 5
+        }
+      ],
+      "ambience": "study_room",
+      "foley": [
+        "heartbeat"
+      ],
+      "peepholeLabel": "ÁNH MẮT GHEN TUÔNG SAU RÈM TRE"
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 688,
+      "durationFrames": 337,
+      "stage": "vu_dai_village",
+      "shot": "ots_left",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Nhưng Bá Kiến có thèm hỏi Chí nghĩ gì đâu. Ông ta lập tức nổi cơn ghen vô cớ. Gã cường hào cáo già không đánh đập ầm ĩ cho mang tiếng xấu trước dân làng. Ông ta chỉ cười nhạt sau chén trà, rồi lẳng lặng dùng quyền lực đẩy Chí biến mất.",
+      "lines": [
+        {
+          "text": "Nhưng Bá Kiến có thèm hỏi Chí nghĩ gì đâu. Ông ta lập tức nổi cơn ghen vô cớ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Gã cường hào cáo già không đánh đập ầm ĩ cho mang tiếng xấu trước dân làng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Ông ta chỉ cười nhạt sau chén trà, rồi lẳng lặng dùng quyền lực đẩy Chí biến mất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo_young",
+          "x": 169,
+          "mood": "sweat_panic",
+          "seed": 1
+        },
+        {
+          "preset": "ba_kien",
+          "x": 686,
+          "scale": 1.05,
+          "mood": "smug",
+          "action": "talk",
+          "prop": "fan",
+          "talk": true,
+          "showLabel": true,
+          "seed": 5
+        }
+      ],
+      "ambience": "crickets_village",
+      "foley": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 1025,
+      "durationFrames": 327,
+      "stage": "vu_dai_village",
+      "shot": "court_tribunal",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "narration": "Không tội danh. Không phiên tòa xét xử. Không một ai đứng ra bào chữa. Chỉ bằng một lời đẩy đưa của kẻ nắm quyền, Chí bị tống thẳng vào ngục tối. Nhà tù thực dân đã cướp mất trọn bảy tám năm tuổi thanh xuân đẹp nhất đời anh.",
+      "lines": [
+        {
+          "text": "Không tội danh. Không phiên tòa xét xử. Không một ai đứng ra bào chữa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.34
+        },
+        {
+          "text": "Chỉ bằng một lời đẩy đưa của kẻ nắm quyền, Chí bị tống thẳng vào ngục tối.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.34
+        },
+        {
+          "text": "Nhà tù thực dân đã cướp mất trọn bảy tám năm tuổi thanh xuân đẹp nhất đời anh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.48
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "record_scratch",
+        "boom"
+      ],
+      "musicCut": true,
+      "tribunal": {
+        "judge": {
+          "preset": "ba_kien",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "fan",
+          "talk": true
+        },
+        "accused": {
+          "preset": "chi_pheo_young",
+          "mood": "shocked",
+          "action": "panic_wave"
+        },
+        "headline": "Phiên Xử Không Bản Án Tại Làng Vũ Đại",
+        "verdictBadge": "TÙ BẢY TÁM NĂM!"
+      }
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 1352,
+      "durationFrames": 333,
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Nhà tù thực dân thời Pháp thuộc chẳng hề cải tạo con người trở nên tốt đẹp hơn. Nó nhốt chung người vô tội với đủ hạng lưu manh, đòn roi và sự hận thù. Gần tám năm không hiểu mình phạm tội gì, niềm tin vào cái thiện trong Chí vỡ vụn.",
+      "lines": [
+        {
+          "text": "Nhà tù thực dân thời Pháp thuộc chẳng hề cải tạo con người trở nên tốt đẹp hơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Nó nhốt chung người vô tội với đủ hạng lưu manh, đòn roi và sự hận thù.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Gần tám năm không hiểu mình phạm tội gì, niềm tin vào cái thiện trong Chí vỡ vụn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/hoa_lo_prison.jpg",
+        "photoTitle": "Tư liệu nhà tù thời thực dân (minh họa Hỏa Lò)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "THỰC DÂN",
+        "noteText": "Không cải tạo con người — chỉ nghiền nát tự trọng và cấy vào hận thù.",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "sad",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
+      "startFrame": 1685,
+      "durationFrames": 329,
+      "stage": "vu_dai_village",
+      "shot": "retro_tv_news",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "narration": "Thời đó mà có bản tin nóng lúc bảy giờ tối thì tiêu đề chắc gây sốc cả vùng. Anh nông dân hiền lành bước vào ngục tối, kẻ bước ra mang gương mặt đầy sẹo! Bảy tám năm biệt tích, cả làng Vũ Đại sắp phải đối mặt với một cơn bão hoàn toàn mới.",
+      "lines": [
+        {
+          "text": "Thời đó mà có bản tin nóng lúc bảy giờ tối thì tiêu đề chắc gây sốc cả vùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Anh nông dân hiền lành bước vào ngục tối, kẻ bước ra mang gương mặt đầy sẹo!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Bảy tám năm biệt tích, cả làng Vũ Đại sắp phải đối mặt với một cơn bão hoàn toàn mới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "vu_dai_1940",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Không tòa án?!",
+        "delayFrames": 48
+      },
+      "tvNews": {
+        "anchor": {
+          "preset": "bo_van_host",
+          "mood": "shocked",
+          "action": "talk"
+        },
+        "headline": "CHẤN ĐỘNG VŨ ĐẠI: Chí Phèo Trở Về Sau Bảy Tám Năm Biệt Tích!",
+        "ticker": "KHÔNG PHIÊN TÒA • KHÔNG BẢN ÁN • BIẾN DẠNG NHÂN HÌNH LẪN NHÂN TÍNH"
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 2014,
+      "durationFrames": 117,
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "lines": [
+        {
+          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "card": {
+        "type": "memorial",
+        "kicker": "XEM TIẾP TRỌN BỘ",
+        "title": "Chí Phèo",
+        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
+    }
+  ]
+}

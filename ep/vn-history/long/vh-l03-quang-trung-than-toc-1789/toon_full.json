@@ -1,0 +1,3346 @@
+{
+  "id": "VH-L03",
+  "channel": "vn-history",
+  "format": "long",
+  "era": "tay_son",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Quang Trung thần tốc 1789",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 21112,
+  "title": "Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút",
+  "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VH-L03-S01",
+      "targetDay": 1,
+      "title": "29 vạn quân Thanh & cú lên ngôi thần tốc ở núi Bân",
+      "hookBanner": "VỪA LÊN NGÔI LÀ XUẤT QUÂN ĐÁNH 29 VẠN QUÂN!",
+      "ctaLine": "Xem tập full Quang Trung thần tốc 1789 ở liên kết!",
+      "startBeat": "b02",
+      "endBeat": "b07"
+    },
+    {
+      "id": "VH-L03-S02",
+      "targetDay": 2,
+      "title": "Tuyển 10 vạn quân Nghệ An trong 10 ngày & chiến thuật võng cáng",
+      "hookBanner": "ĐI BỘ 24/7 KHÔNG NGHỈ: BÍ MẬT VÕNG CÁNG TÂY SƠN",
+      "ctaLine": "Xem tập full Quang Trung thần tốc 1789 ở liên kết!",
+      "startBeat": "b12",
+      "endBeat": "b16"
+    },
+    {
+      "id": "VH-L03-S03",
+      "targetDay": 3,
+      "title": "Ăn Tết sớm ngày 30 tháng Chạp: hẹn mồng 7 vào Thăng Long",
+      "hookBanner": "TẾT NAY TA ĂN SỚM, MỒNG 7 VÀO THĂNG LONG!",
+      "ctaLine": "Xem tập full Quang Trung thần tốc 1789 ở liên kết!",
+      "startBeat": "b20",
+      "endBeat": "b24"
+    },
+    {
+      "id": "VH-L03-S04",
+      "targetDay": 4,
+      "title": "Đồn Hà Hồi đầu hàng không tốn một mũi tên đêm mồng 3 Tết",
+      "hookBanner": "KHÔNG TỐN 1 MŨI TÊN: LẤY GỌN ĐỒN HÀ HỒI!",
+      "ctaLine": "Xem tập full Quang Trung thần tốc 1789 ở liên kết!",
+      "startBeat": "b28",
+      "endBeat": "b32"
+    },
+    {
+      "id": "VH-L03-S05",
+      "targetDay": 5,
+      "title": "Khiên rơm ướt & voi chiến phá tan pháo đài Ngọc Hồi",
+      "hookBanner": "VŨ KHÍ BÍ MẬT PHÁ PHÁO ĐÀI LỬA NGỌC HỒI!",
+      "ctaLine": "Xem tập full Quang Trung thần tốc 1789 ở liên kết!",
+      "startBeat": "b36",
+      "endBeat": "b40"
+    },
+    {
+      "id": "VH-L03-S06",
+      "targetDay": 6,
+      "title": "Tôn Sĩ Nghị chạy thục mạng & cầu phao sông Nhị Hà gãy sập",
+      "hookBanner": "29 VẠN QUÂN THANH ĐẠI BẠI TRONG MỒNG 5 TẾT!",
+      "ctaLine": "Xem tập full Quang Trung thần tốc 1789 ở liên kết!",
+      "startBeat": "b41",
+      "endBeat": "b44"
+    },
+    {
+      "id": "VH-L03-S07",
+      "targetDay": 7,
+      "title": "Cành đào Nhật Tân là sử thật hay giai thoại? Di sản Quang Trung",
+      "hookBanner": "CÀNH ĐÀO NHẬT TÂN: SỬ THẬT HAY TRUYỀN THUYẾT?",
+      "ctaLine": "Xem tập full Quang Trung thần tốc 1789 ở liên kết!",
+      "startBeat": "b46",
+      "endBeat": "b50"
+    }
+  ],
+  "beats": [
+    {
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "narration": "Hai mươi chín vạn quân Thanh đang đóng kín kinh thành Thăng Long, chuẩn bị ăn Tết trong men chiến thắng. Vậy mà chỉ trong đúng năm ngày mùng một đến mùng năm Tết, toàn bộ đội quân ấy sụp đổ hoàn toàn. Đây là chiến dịch thần tốc điên rồ nhất sử Việt.",
+      "ambience": "wind",
+      "foley": [
+        "boom"
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 960,
+          "mood": "determined",
+          "action": "raise_flag",
+          "prop": "flag",
+          "facing": 1,
+          "scale": 1.14,
+          "talk": true,
+          "seed": 83,
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN"
+        }
+      ],
+      "musicCut": true,
+      "id": "intro01",
+      "chapter": "Mở đầu",
+      "lines": [
+        {
+          "text": "Hai mươi chín vạn quân Thanh đang đóng kín kinh thành Thăng Long, chuẩn bị ăn Tết trong men chiến thắng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà chỉ trong đúng năm ngày mùng một đến mùng năm Tết, toàn bộ đội quân ấy sụp đổ hoàn toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đây là chiến dịch thần tốc điên rồ nhất sử Việt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "durationFrames": 552,
+      "startFrame": 0
+    },
+    {
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Chào mừng bạn đến với Bò Học Lịch Sử. Trong tập hôm nay, tụi mình sẽ giải mã trọn vẹn chiến dịch Kỷ Dậu một nghìn bảy trăm tám mươi chín. Cách Quang Trung tuyển quân dọc đường, cho lính ăn Tết sớm, và dùng lá chắn rơm ướt phá tan đồn Ngọc Hồi. Mình đi vào ngay câu chuyện nhé!",
+      "foley": [
+        "chalk"
+      ],
+      "actors": [],
+      "chalkboard": {
+        "title": "HÔM NAY TỤI MÌNH GIẢI MÃ GÌ?",
+        "subtitle": "Chiến dịch Kỷ Dậu 1789 · Đỉnh cao tốc độ hành quân",
+        "bullets": [
+          "Lên ngôi ở Phú Xuân & lời hịch núi Bân",
+          "Hậu cần thần tốc & bữa Tết sớm trước giờ G",
+          "Mùng 5 Tết: Ngọc Hồi – Đống Đa chấn động phương Bắc"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "intro02",
+      "chapter": "Mở đầu",
+      "lines": [
+        {
+          "text": "Chào mừng bạn đến với Bò Học Lịch Sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trong tập hôm nay, tụi mình sẽ giải mã trọn vẹn chiến dịch Kỷ Dậu một nghìn bảy trăm tám mươi chín.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cách Quang Trung tuyển quân dọc đường, cho lính ăn Tết sớm, và dùng lá chắn rơm ướt phá tan đồn Ngọc Hồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mình đi vào ngay câu chuyện nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "durationFrames": 631,
+      "startFrame": 552
+    },
+    {
+      "id": "b03",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "sfx": "whoosh",
+      "narration": "Mình nói rõ nguồn tư liệu ngay từ đầu nha. Tập này bám theo Đại Nam Chính Biên Liệt Truyện và Khâm Định Việt Sử Thông Giám Cương Mục. Mình đối chiếu thêm với Hoàng Lê Nhất Thống Chí của Ngô gia văn phái. Chỗ nào là giai thoại văn học, mình sẽ ghi chú rõ ràng.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s07/hoang_le_nhat_thong_chi.jpg",
+        "photoTitle": "Hoàng Lê Nhất Thống Chí (Ngô gia văn phái)",
+        "sourceLabel": "Tư liệu lịch sử & văn học cuối thế kỷ XVIII",
+        "stampText": "ĐỐI CHIẾU NGUỒN",
+        "noteText": "Chính sử: Đại Nam Chính Biên Liệt Truyện & Cương Mục · Văn học: Hoàng Lê Nhất Thống Chí.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 1183,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Mình nói rõ nguồn tư liệu ngay từ đầu nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tập này bám theo Đại Nam Chính Biên Liệt Truyện và Khâm Định Việt Sử Thông Giám Cương Mục.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mình đối chiếu thêm với Hoàng Lê Nhất Thống Chí của Ngô gia văn phái.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỗ nào là giai thoại văn học, mình sẽ ghi chú rõ ràng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b13",
+      "chapter": "Mở đầu",
+      "stage": "binh_than_dock",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "sfx": "pop",
+      "narration": "Mình dịch nhanh vài từ khóa quân sự nha. Suất đinh là đàn ông đủ tuổi đi lính. Tượng binh là đội voi chiến công phá như xe tăng cổ đại. Còn khiên rơm ướt là tấm ván bện rơm nhúng nước chống đạn lửa.",
+      "actors": [],
+      "chalkboard": {
+        "title": "Giải Mã Thuật Ngữ Chiến Dịch Kỷ Dậu 1789",
+        "subtitle": "HIỂU ĐÚNG TRONG MỘT PHÚT",
+        "bullets": [
+          "Suất đinh: Nam giới trưởng thành trong sổ làng (3 đinh lấy 1 lính)",
+          "Tượng binh: Đội voi chiến, sức công phá như xe tăng cổ đại",
+          "Khiên rơm ướt: Rơm bện nhúng nước chống đạn lửa & cung tên",
+          "Hành quân võng cáng: 3 người thay nhau khiêng 1 người ngủ"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 1618,
+      "durationFrames": 417,
+      "lines": [
+        {
+          "text": "Mình dịch nhanh vài từ khóa quân sự nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Suất đinh là đàn ông đủ tuổi đi lính.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tượng binh là đội voi chiến công phá như xe tăng cổ đại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn khiên rơm ướt là tấm ván bện rơm nhúng nước chống đạn lửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b01",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Chương một. Cơn bão phương Bắc và lời hịch núi Bân.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "QUANG TRUNG THẦN TỐC · KỶ DẬU 1789",
+        "title": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+        "subtitle": "Đại Nam Chính Biên Liệt Truyện · Hoàng Lê Nhất Thống Chí"
+      },
+      "startFrame": 2035,
+      "durationFrames": 143,
+      "lines": [
+        {
+          "text": "Chương một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cơn bão phương Bắc và lời hịch núi Bân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Bạn thử tưởng tượng cảnh này nha. Hai mươi chín vạn quân Thanh đang đóng kín Thăng Long. Vậy mà chỉ trong năm ngày Tết Kỷ Dậu, một vị vua mới lên ngôi đã quét sạch tất cả. Nghe như phim hành động, nhưng đó là lịch sử có thật.",
+      "burstColors": {
+        "bg": "#7F1D1D",
+        "ray": "#F59E0B"
+      },
+      "actors": [
+        {
+          "preset": "silhouette_hero",
+          "label": "Quang Trung",
+          "x": 960,
+          "scale": 2.45,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": false,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 9
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "tay_son",
+        "mood": "shocked",
+        "prop": "flag",
+        "bubbleText": "5 ngày?!",
+        "delayFrames": 48
+      },
+      "startFrame": 2178,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Bạn thử tưởng tượng cảnh này nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai mươi chín vạn quân Thanh đang đóng kín Thăng Long.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà chỉ trong năm ngày Tết Kỷ Dậu, một vị vua mới lên ngôi đã quét sạch tất cả.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nghe như phim hành động, nhưng đó là lịch sử có thật.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "binh_than_dock",
+      "shot": "split_vs",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "pop",
+      "narration": "Cuối năm một nghìn bảy trăm tám mươi tám, Lê Chiêu Thống yếu thế, vội cầu viện nhà Thanh. Tôn Sĩ Nghị lĩnh đại quân tràn xuống phương Nam. Bắc Hà rơi vào cảnh ngàn cân treo sợi tóc, dân chúng hoang mang cực độ.",
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#7F1D1D",
+        "rightBg": "#1E293B",
+        "leftTitle": "Lê Chiêu Thống: Cầu viện",
+        "rightTitle": "Tôn Sĩ Nghị: Đại quân Thanh",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "vua_thai_tong",
+          "label": "Lê Chiêu Thống",
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "seed": 4
+        },
+        "rightActor": {
+          "preset": "yuan_soldier",
+          "label": "Tôn Sĩ Nghị",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "sword",
+          "seed": 6
+        }
+      },
+      "startFrame": 2613,
+      "durationFrames": 417,
+      "lines": [
+        {
+          "text": "Cuối năm một nghìn bảy trăm tám mươi tám, Lê Chiêu Thống yếu thế, vội cầu viện nhà Thanh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tôn Sĩ Nghị lĩnh đại quân tràn xuống phương Nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bắc Hà rơi vào cảnh ngàn cân treo sợi tóc, dân chúng hoang mang cực độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Quân Thanh tiến từ Lạng Sơn, Cao Bằng và Tuyên Quang, chiếm gọn Thăng Long. Quân Tây Sơn do Ngô Văn Sở chỉ huy phải rút về Tam Điệp bảo toàn lực lượng. Nước cờ rút lui thông minh này do Ngô Thì Nhậm hiến kế.",
+      "actors": [],
+      "map": {
+        "region": "vietnam",
+        "center": [
+          107.2,
+          16.2
+        ],
+        "scale": 1520,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            106.76,
+            21.85
+          ],
+          [
+            105.85,
+            21.03
+          ],
+          [
+            105.92,
+            20.15
+          ]
+        ],
+        "routeColor": "#DC2626",
+        "titleBadge": "MẶT TRẬN BẮC HÀ · CUỐI NĂM 1788",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "Lạng Sơn",
+            "lon": 106.76,
+            "lat": 21.85,
+            "isDanger": true,
+            "dx": 14,
+            "dy": -12
+          },
+          {
+            "label": "Thăng Long",
+            "lon": 105.85,
+            "lat": 21.03,
+            "isDanger": true,
+            "dx": -118,
+            "dy": -8
+          },
+          {
+            "label": "Tam Điệp",
+            "lon": 105.92,
+            "lat": 20.15,
+            "dx": 14,
+            "dy": 12
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "thinking",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true,
+        "seed": 1
+      },
+      "startFrame": 3030,
+      "durationFrames": 425,
+      "lines": [
+        {
+          "text": "Quân Thanh tiến từ Lạng Sơn, Cao Bằng và Tuyên Quang, chiếm gọn Thăng Long.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Tây Sơn do Ngô Văn Sở chỉ huy phải rút về Tam Điệp bảo toàn lực lượng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nước cờ rút lui thông minh này do Ngô Thì Nhậm hiến kế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "sfx": "whoosh",
+      "narration": "Tin cấp báo vượt đèo Hải Vân chạy thẳng vào Phú Xuân, tức Huế ngày nay. Ngày hai mươi tư tháng mười một âm lịch, Bắc Bình Vương Nguyễn Huệ nhận tin. Ông lập tức quyết định thân chinh ra Bắc đánh lớn.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s14/hue_citadel_river.jpg",
+        "photoTitle": "Kinh thành Phú Xuân bên dòng sông Hương",
+        "sourceLabel": "Tư liệu ảnh địa danh lịch sử Huế",
+        "stampText": "CĂN CỨ PHÚ XUÂN",
+        "noteText": "Ngày 24/11 năm Mậu Thân (1788): Nguyễn Huệ nhận tin cấp báo từ Bắc Hà.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 3455,
+      "durationFrames": 400,
+      "lines": [
+        {
+          "text": "Tin cấp báo vượt đèo Hải Vân chạy thẳng vào Phú Xuân, tức Huế ngày nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngày hai mươi tư tháng mười một âm lịch, Bắc Bình Vương Nguyễn Huệ nhận tin.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông lập tức quyết định thân chinh ra Bắc đánh lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "musicCut": true,
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Tướng sĩ khuyên Nguyễn Huệ chính vị hoàng đế để danh chính ngôn thuận. Ngày hai mươi lăm tháng mười một, đàn tế trời dựng lên ở núi Bân. Nguyễn Huệ lên ngôi Hoàng đế, lấy niên hiệu Quang Trung.",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Hoàng đế Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 960,
+          "scale": 1.78,
+          "mood": "angry",
+          "action": "raise_flag",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "startFrame": 3855,
+      "durationFrames": 375,
+      "lines": [
+        {
+          "text": "Tướng sĩ khuyên Nguyễn Huệ chính vị hoàng đế để danh chính ngôn thuận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngày hai mươi lăm tháng mười một, đàn tế trời dựng lên ở núi Bân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nguyễn Huệ lên ngôi Hoàng đế, lấy niên hiệu Quang Trung.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "binh_than_dock",
+      "shot": "retro_tv_news",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Nếu hồi đó có bản tin thời sự, chắc chắn màn hình sẽ cháy rực. Vừa đăng quang buổi sáng, nhà vua lập tức hạ lệnh xuất quân ra Bắc. Không chờ hết năm, chiến dịch thần tốc khai hỏa ngay.",
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "shocked",
+          "action": "talk"
+        },
+        "headline": "NÓNG: Quang Trung Lên Ngôi Tại Núi Bân, Lập Tức Xuất Quân Ra Bắc!",
+        "ticker": "NĂM MẬU THÂN 1788 • PHÚ XUÂN RỰC LỬA • TOÀN QUÂN HƯỚNG VỀ THĂNG LONG"
+      },
+      "startFrame": 4230,
+      "durationFrames": 384,
+      "lines": [
+        {
+          "text": "Nếu hồi đó có bản tin thời sự, chắc chắn màn hình sẽ cháy rực.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vừa đăng quang buổi sáng, nhà vua lập tức hạ lệnh xuất quân ra Bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Không chờ hết năm, chiến dịch thần tốc khai hỏa ngay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Lời Hịch Núi Bân",
+      "stage": "binh_than_dock",
+      "shot": "relation_graph",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "foley": [
+        "chalk_write"
+      ],
+      "sfx": "pop",
+      "narration": "Nhìn sơ đồ bốn phe là rõ ngay thế trận. Phía Bắc có liên minh Lê Chiêu Thống và Tôn Sĩ Nghị đầy chủ quan. Phía Nam là Quang Trung nắm toàn quyền chỉ huy. Ở giữa, Ngô Thì Nhậm và Ngô Văn Sở giữ chặt Tam Điệp chờ hội quân.",
+      "actors": [],
+      "relationGraph": {
+        "title": "Bàn Cờ Chính Trị – Quân Sự Cuối Năm 1788",
+        "nodes": [
+          {
+            "id": "qt",
+            "label": "Quang Trung",
+            "role": "Phú Xuân · Tổng chỉ huy",
+            "x": 0.22,
+            "y": 0.72,
+            "color": "#FEE2E2",
+            "preset": "tran_quoc_toan"
+          },
+          {
+            "id": "ntn",
+            "label": "Ngô Thì Nhậm",
+            "role": "Tam Điệp · Mưu sĩ rút lui",
+            "x": 0.5,
+            "y": 0.52,
+            "color": "#FEF3C7",
+            "preset": "vua_nhan_tong"
+          },
+          {
+            "id": "lct",
+            "label": "Lê Chiêu Thống",
+            "role": "Thăng Long · Cầu viện",
+            "x": 0.78,
+            "y": 0.72,
+            "color": "#E2E8F0",
+            "preset": "vua_thai_tong"
+          },
+          {
+            "id": "tsn",
+            "label": "Tôn Sĩ Nghị",
+            "role": "29 vạn quân Thanh",
+            "x": 0.72,
+            "y": 0.24,
+            "color": "#DBEAFE",
+            "preset": "yuan_soldier"
+          }
+        ],
+        "edges": [
+          {
+            "from": "qt",
+            "to": "ntn",
+            "label": "Hội quân thần tốc",
+            "color": "#B91C1C"
+          },
+          {
+            "from": "lct",
+            "to": "tsn",
+            "label": "Cầu viện",
+            "dashed": true,
+            "color": "#475569"
+          },
+          {
+            "from": "tsn",
+            "to": "ntn",
+            "label": "Chủ quan khinh địch",
+            "color": "#1E3A8A"
+          }
+        ]
+      },
+      "startFrame": 4614,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Nhìn sơ đồ bốn phe là rõ ngay thế trận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phía Bắc có liên minh Lê Chiêu Thống và Tôn Sĩ Nghị đầy chủ quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phía Nam là Quang Trung nắm toàn quyền chỉ huy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở giữa, Ngô Thì Nhậm và Ngô Văn Sở giữ chặt Tam Điệp chờ hội quân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Chương hai. Siêu chiến dịch tuyển quân Nghệ An và Thanh Hóa.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "XÂY DỰNG LỰC LƯỢNG · THẦN TỐC VƯỢT TRỤC BẮC – NAM",
+        "title": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+        "subtitle": "Cứ ba đinh lấy một lính · Nghệ An là hậu phương lớn"
+      },
+      "startFrame": 5049,
+      "durationFrames": 153,
+      "lines": [
+        {
+          "text": "Chương hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Siêu chiến dịch tuyển quân Nghệ An và Thanh Hóa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "sfx": "whoosh",
+      "narration": "Từ Phú Xuân ra Thăng Long dài hàng trăm cây số đường núi gập ghềnh. Không có xe cơ giới, mọi bước chân đều dựa vào kỷ luật thép. Vậy mà đoàn quân cứ băng băng tiến về phía Bắc.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s01/vietnam_relief_map.jpg",
+        "photoTitle": "Bản đồ địa hình Việt Nam (trục Phú Xuân – Nghệ An – Thăng Long)",
+        "sourceLabel": "Tư liệu bản đồ địa hình",
+        "stampText": "HÀNH QUÂN THẦN TỐC",
+        "noteText": "Vượt hơn 500 km đường bộ và thủy trong mùa đông rét buốt.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 5202,
+      "durationFrames": 375,
+      "lines": [
+        {
+          "text": "Từ Phú Xuân ra Thăng Long dài hàng trăm cây số đường núi gập ghềnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Không có xe cơ giới, mọi bước chân đều dựa vào kỷ luật thép.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà đoàn quân cứ băng băng tiến về phía Bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "whoosh",
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Ngày hai mươi chín tháng mười một, đại quân dừng tại Nghệ An. Quang Trung lệnh tuyển quân: cứ ba suất đinh lấy một lính. Suất đinh là đàn ông trưởng thành trong sổ làng xưa. Chỉ mười ngày, quân số tăng vọt lên mười vạn.",
+      "crowdPreset": {
+        "preset": "linh_gac",
+        "count": 7,
+        "mood": "angry",
+        "action": "walk",
+        "prop": "spear",
+        "facing": 1
+      },
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Vua Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 680,
+          "scale": 1.54,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "gia_no",
+          "label": "Dân binh Nghệ An",
+          "x": 1240,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 8
+        }
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "tay_son",
+        "mood": "happy",
+        "prop": "flag",
+        "bubbleText": "10 ngày 10 vạn!",
+        "delayFrames": 50
+      },
+      "startFrame": 5577,
+      "durationFrames": 425,
+      "lines": [
+        {
+          "text": "Ngày hai mươi chín tháng mười một, đại quân dừng tại Nghệ An.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quang Trung lệnh tuyển quân: cứ ba suất đinh lấy một lính.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Suất đinh là đàn ông trưởng thành trong sổ làng xưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ mười ngày, quân số tăng vọt lên mười vạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "binh_than_dock",
+      "shot": "side_scroll_chase",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "sfx": "whoosh",
+      "narration": "Bí quyết đi không ngừng nghỉ là đội hình ba người một võng. Hai người khiêng chạy, một người nằm ngủ và ăn lương khô. Đến lượt thì đổi ca ngay trên đường đi. Đây là kiểu chạy ca hai mươi tư trên bảy đúng nghĩa.",
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "linh_gac",
+          "label": "Ca khiêng võng",
+          "mood": "happy",
+          "prop": "spear"
+        },
+        "runner": {
+          "preset": "gia_no",
+          "label": "Ca nghỉ hồi sức",
+          "mood": "smug",
+          "prop": "none"
+        },
+        "bannerText": "CHIẾN THUẬT VÕNG CÁNG · ĐỔI CA LIÊN TỤC 24/7!"
+      },
+      "startFrame": 6002,
+      "durationFrames": 425,
+      "lines": [
+        {
+          "text": "Bí quyết đi không ngừng nghỉ là đội hình ba người một võng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai người khiêng chạy, một người nằm ngủ và ăn lương khô.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đến lượt thì đổi ca ngay trên đường đi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đây là kiểu chạy ca hai mươi tư trên bảy đúng nghĩa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "vu_dai_village",
+      "shot": "ots_left",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Ở Nghệ An, Quang Trung mời La Sơn Phu Tử Nguyễn Thiếp bàn kế. Ông hỏi: trận này đánh được không và mất bao lâu. Nguyễn Thiếp đáp chắc nịch: quân Thanh mỏi mệt, trong mười ngày sẽ phá tan.",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 320,
+          "scale": 1.55,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "vua_nhan_tong",
+          "label": "Nguyễn Thiếp",
+          "x": 1180,
+          "scale": 1.55,
+          "mood": "smug",
+          "action": "nod",
+          "prop": "book",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 5
+        }
+      ],
+      "startFrame": 6427,
+      "durationFrames": 375,
+      "lines": [
+        {
+          "text": "Ở Nghệ An, Quang Trung mời La Sơn Phu Tử Nguyễn Thiếp bàn kế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông hỏi: trận này đánh được không và mất bao lâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nguyễn Thiếp đáp chắc nịch: quân Thanh mỏi mệt, trong mười ngày sẽ phá tan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "quote_night",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Tại bãi duyệt binh Nghệ An, bài hịch xuất quân bất hủ vang lên. Đánh cho để dài tóc, đánh cho để đen răng. Đánh cho nó chích luân bất phản, phiến giáp bất hoàn. Đánh cho sử tri Nam quốc anh hùng chi hữu chủ.",
+      "flashbackYear": "NGHỆ AN · 1788",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 680,
+          "scale": 1.68,
+          "mood": "angry",
+          "action": "raise_flag",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "linh_gac",
+          "label": "Tướng sĩ Nghệ An",
+          "x": 1220,
+          "scale": 1.5,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 7
+        }
+      ],
+      "startFrame": 6802,
+      "durationFrames": 425,
+      "lines": [
+        {
+          "text": "Tại bãi duyệt binh Nghệ An, bài hịch xuất quân bất hủ vang lên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đánh cho để dài tóc, đánh cho để đen răng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đánh cho nó chích luân bất phản, phiến giáp bất hoàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đánh cho sử tri Nam quốc anh hùng chi hữu chủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "foley": [
+        "chalk_write"
+      ],
+      "sfx": "pop",
+      "narration": "Tới Thanh Hóa, quân số Tây Sơn đạt xấp xỉ mười vạn và hơn trăm voi chiến. So với hai mươi chín vạn quân Thanh theo sử cũ, mình ít hơn gần ba lần. Nhưng tinh thần và kỷ luật thì ăn đứt hoàn toàn.",
+      "actors": [],
+      "chartHost": {
+        "title": "Tương Quan Quân Số Trước Giờ Giao Chiến (Ước Lượng Sử Cũ)",
+        "subtitle": "SỐ LƯỢNG KHÔNG PHẢI LÀ TẤT CẢ",
+        "bars": [
+          {
+            "label": "Quân Thanh (ghi nhận sử cũ)",
+            "value": 95,
+            "display": "29 vạn",
+            "color": "#475569"
+          },
+          {
+            "label": "Quân Tây Sơn (sau tuyển Nghệ – Thanh)",
+            "value": 36,
+            "display": "10 vạn",
+            "highlight": true
+          },
+          {
+            "label": "Đội tượng binh (voi chiến)",
+            "value": 16,
+            "display": "100+ voi",
+            "color": "#D97706"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 7227,
+      "durationFrames": 417,
+      "lines": [
+        {
+          "text": "Tới Thanh Hóa, quân số Tây Sơn đạt xấp xỉ mười vạn và hơn trăm voi chiến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "So với hai mươi chín vạn quân Thanh theo sử cũ, mình ít hơn gần ba lần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng tinh thần và kỷ luật thì ăn đứt hoàn toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "sfx": "whoosh",
+      "narration": "Đội ngũ Tây Sơn có nhiều danh tướng quả cảm. Trong ký ức dân gian, Đô đốc Bùi Thị Xuân gắn liền với đội tượng binh. Sức mạnh voi chiến thật sự là cơn ác mộng với kỵ binh phương Bắc.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s14/bui_thi_xuan.jpg",
+        "photoTitle": "Đô đốc Bùi Thị Xuân – biểu tượng nữ tướng thời Tây Sơn",
+        "sourceLabel": "Tư liệu tranh lịch sử & ký ức dân gian",
+        "stampText": "TƯỢNG BINH TÂY SƠN",
+        "noteText": "Voi chiến đóng vai trò đột kích tuyến đầu, phá vỡ đội hình kỵ binh đối phương.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 7644,
+      "durationFrames": 384,
+      "lines": [
+        {
+          "text": "Đội ngũ Tây Sơn có nhiều danh tướng quả cảm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trong ký ức dân gian, Đô đốc Bùi Thị Xuân gắn liền với đội tượng binh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sức mạnh voi chiến thật sự là cơn ác mộng với kỵ binh phương Bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Chương ba. Ăn Tết sớm và thế trận năm mũi giáp công.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "TAM ĐIỆP – BIỆN SƠN · ĐÊM BA MƯƠI THÁNG CHẠP",
+        "title": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+        "subtitle": "Hẹn mồng bảy vào Thăng Long khai xuân"
+      },
+      "startFrame": 8028,
+      "durationFrames": 153,
+      "lines": [
+        {
+          "text": "Chương ba.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ăn Tết sớm và thế trận năm mũi giáp công.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "binh_than_dock",
+      "shot": "ots_right",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Ngày hai mươi tháng chạp, đại quân tới Tam Điệp – Biện Sơn. Ngô Văn Sở mang gươm xin chịu tội rút lui. Nhưng Quang Trung cười lớn, khen Ngô Thì Nhậm biết giữ sức quân rất khôn khéo.",
+      "actors": [
+        {
+          "preset": "vua_nhan_tong",
+          "label": "Ngô Thì Nhậm",
+          "x": 1560,
+          "scale": 1.55,
+          "mood": "shocked",
+          "action": "bow",
+          "prop": "book",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 5
+        },
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 680,
+          "scale": 1.64,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "tay_son",
+        "mood": "smug",
+        "prop": "flag",
+        "bubbleText": "Khen thay vì phạt!",
+        "delayFrames": 46
+      },
+      "startFrame": 8181,
+      "durationFrames": 367,
+      "lines": [
+        {
+          "text": "Ngày hai mươi tháng chạp, đại quân tới Tam Điệp – Biện Sơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngô Văn Sở mang gươm xin chịu tội rút lui.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng Quang Trung cười lớn, khen Ngô Thì Nhậm biết giữ sức quân rất khôn khéo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Rồi tới màn tâm lý chiến đỉnh cao nhất. Ngày ba mươi tháng chạp, nhà vua cho quân mở tiệc ăn Tết sớm. Ông hẹn rõ: đến mồng bảy sẽ vào Thăng Long khai xuân.",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 680,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "linh_gac",
+          "label": "Toàn quân",
+          "x": 1220,
+          "scale": 1.5,
+          "mood": "happy",
+          "action": "jump",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 7
+        }
+      ],
+      "startFrame": 8548,
+      "durationFrames": 334,
+      "lines": [
+        {
+          "text": "Rồi tới màn tâm lý chiến đỉnh cao nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngày ba mươi tháng chạp, nhà vua cho quân mở tiệc ăn Tết sớm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông hẹn rõ: đến mồng bảy sẽ vào Thăng Long khai xuân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "vu_dai_village",
+      "shot": "thought_bubble",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Bên kia Thăng Long, Tôn Sĩ Nghị vẫn yên tâm mở tiệc giao thừa. Hắn đinh ninh Tây Sơn sẽ đợi qua tháng giêng mới đánh. Chủ quan cỡ đó thì thua chỉ là chuyện sớm muộn.",
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "yuan_soldier",
+          "mood": "smug",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "vua_thai_tong",
+          "mood": "happy",
+          "action": "jump",
+          "prop": "fan"
+        },
+        "bubbleText": "Tết nhất ai mà đi đánh nhau? Uống tiếp đi!",
+        "bubbleStyle": "dream"
+      },
+      "startFrame": 8882,
+      "durationFrames": 350,
+      "lines": [
+        {
+          "text": "Bên kia Thăng Long, Tôn Sĩ Nghị vẫn yên tâm mở tiệc giao thừa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hắn đinh ninh Tây Sơn sẽ đợi qua tháng giêng mới đánh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chủ quan cỡ đó thì thua chỉ là chuyện sớm muộn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "foley": [
+        "chalk_write"
+      ],
+      "sfx": "whoosh",
+      "narration": "Nhìn dòng thời gian tốc độ ánh sáng này đi bạn. Hai mươi lăm tháng mười một lên ngôi, hai mươi chín tuyển quân Nghệ An. Hai mươi tháng chạp tới Tam Điệp, ba mươi ăn Tết sớm xuất kích ngay.",
+      "actors": [],
+      "timeline": {
+        "title": "Dòng Thời Gian Thần Tốc (Tháng 11 – Tháng 12 Mậu Thân)",
+        "nodes": [
+          {
+            "year": "24/11",
+            "label": "Tin cấp báo",
+            "detail": "Quân Thanh vào Thăng Long",
+            "isHighlight": false
+          },
+          {
+            "year": "25/11",
+            "label": "Lên ngôi núi Bân",
+            "detail": "Niên hiệu Quang Trung",
+            "isHighlight": true
+          },
+          {
+            "year": "29/11",
+            "label": "Nghệ An tuyển quân",
+            "detail": "10 ngày gom 10 vạn binh",
+            "isHighlight": false
+          },
+          {
+            "year": "20/12",
+            "label": "Tam Điệp hội quân",
+            "detail": "Chia 5 đạo giáp công",
+            "isHighlight": false
+          },
+          {
+            "year": "30/12",
+            "label": "Ăn Tết sớm",
+            "detail": "Đêm giao thừa xuất kích",
+            "isHighlight": true
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "walk",
+          "prop": "pointer"
+        }
+      },
+      "startFrame": 9232,
+      "durationFrames": 384,
+      "lines": [
+        {
+          "text": "Nhìn dòng thời gian tốc độ ánh sáng này đi bạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai mươi lăm tháng mười một lên ngôi, hai mươi chín tuyển quân Nghệ An.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai mươi tháng chạp tới Tam Điệp, ba mươi ăn Tết sớm xuất kích ngay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Quang Trung chia quân làm năm mũi giáp công cực gắt. Đạo chủ lực đánh thẳng Gián Khẩu, Hà Hồi, Ngọc Hồi. Cánh Tây đánh úp Đống Đa, còn thủy quân Tuyết và Lộc chặn đường rút phía Bắc.",
+      "actors": [],
+      "map": {
+        "region": "red_river",
+        "center": [
+          105.95,
+          20.8
+        ],
+        "scale": 4800,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            105.92,
+            20.15
+          ],
+          [
+            105.87,
+            20.52
+          ],
+          [
+            105.85,
+            20.92
+          ],
+          [
+            105.85,
+            21.03
+          ]
+        ],
+        "routeColor": "#DC2626",
+        "titleBadge": "5 MŨI GIÁP CÔNG · ĐẠI PHÁ KỶ DẬU 1789",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "Tam Điệp",
+            "lon": 105.92,
+            "lat": 20.15,
+            "dx": -102,
+            "dy": 8
+          },
+          {
+            "label": "Hà Hồi",
+            "lon": 105.87,
+            "lat": 20.82,
+            "dx": 14,
+            "dy": 8
+          },
+          {
+            "label": "Ngọc Hồi",
+            "lon": 105.85,
+            "lat": 20.93,
+            "isDanger": true,
+            "dx": 16,
+            "dy": 0
+          },
+          {
+            "label": "Đống Đa",
+            "lon": 105.82,
+            "lat": 21.01,
+            "isDanger": true,
+            "dx": -108,
+            "dy": -8
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "angry",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "left",
+        "talk": true,
+        "seed": 1
+      },
+      "startFrame": 9616,
+      "durationFrames": 367,
+      "lines": [
+        {
+          "text": "Quang Trung chia quân làm năm mũi giáp công cực gắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đạo chủ lực đánh thẳng Gián Khẩu, Hà Hồi, Ngọc Hồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cánh Tây đánh úp Đống Đa, còn thủy quân Tuyết và Lộc chặn đường rút phía Bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "atlas_studio",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Thế trận bao vây khóa chặt mọi đường sống. Một mũi đâm chính diện, một mũi thọc sườn. Hai mũi thủy quân bịt kín đường rút chạy về phương Bắc.",
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#991B1B",
+          "accentColor": "#FECACA",
+          "caption": "Đạo chủ lực: Quang Trung",
+          "sfxText": "TRỰC DIỆN!",
+          "sfxColor": "#FACC15",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "dx": -0.2,
+              "mood": "angry",
+              "action": "point_up",
+              "prop": "sword",
+              "facing": 1,
+              "seed": 11
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E3A8A",
+          "accentColor": "#BFDBFE",
+          "caption": "Cánh Tây: Đống Đa",
+          "sfxText": "BỌC SƯỜN!",
+          "sfxColor": "#38BDF8",
+          "actors": [
+            {
+              "preset": "tran_thu_do",
+              "dx": -0.2,
+              "mood": "angry",
+              "action": "idle",
+              "prop": "sword",
+              "facing": 1,
+              "seed": 12
+            }
+          ]
+        },
+        {
+          "bgColor": "#15803D",
+          "accentColor": "#BBF7D0",
+          "caption": "Thủy quân: Tuyết & Lộc",
+          "sfxText": "CHẶN RÚT!",
+          "sfxColor": "#F59E0B",
+          "actors": [
+            {
+              "preset": "linh_gac",
+              "dx": -0.2,
+              "mood": "happy",
+              "action": "walk",
+              "prop": "spear",
+              "facing": 1,
+              "seed": 13
+            }
+          ]
+        }
+      ],
+      "startFrame": 9983,
+      "durationFrames": 292,
+      "lines": [
+        {
+          "text": "Thế trận bao vây khóa chặt mọi đường sống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một mũi đâm chính diện, một mũi thọc sườn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai mũi thủy quân bịt kín đường rút chạy về phương Bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 3: Ăn Tết Sớm & Năm Mũi Giáp Công",
+      "stage": "quote_night",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Đặt hai bên lên bàn cân nha. Một bên đông quân nhưng kiêu ngạo, chủ quan. Một bên kỷ luật thép, thần tốc và thuộc nằm lòng địa hình.",
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "Cán Cân Thế Trận Trước Đêm Mồng Ba",
+        "leftLabel": "Tốc độ & kỷ luật Tây Sơn",
+        "rightLabel": "Đông quân nhưng chủ quan",
+        "tilt": -0.78
+      },
+      "startFrame": 10275,
+      "durationFrames": 284,
+      "lines": [
+        {
+          "text": "Đặt hai bên lên bàn cân nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên đông quân nhưng kiêu ngạo, chủ quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên kỷ luật thép, thần tốc và thuộc nằm lòng địa hình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Chương bốn. Đêm mồng ba phá đồn Gián Khẩu và Hà Hồi.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "BẤT NGỜ TUYỆT ĐỐI · MỒNG MỘT ĐẾN MỒNG BA TẾT",
+        "title": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+        "subtitle": "Không tốn một mũi tên mà lấy trọn đồn Hà Hồi"
+      },
+      "startFrame": 10559,
+      "durationFrames": 153,
+      "lines": [
+        {
+          "text": "Chương bốn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đêm mồng ba phá đồn Gián Khẩu và Hà Hồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "ambience": "rain_night",
+      "foley": [
+        "heartbeat"
+      ],
+      "sfx": "whoosh",
+      "narration": "Đêm ba mươi rạng sáng mồng một Tết Kỷ Dậu. Sương mù phủ kín mặt sông Gián Khẩu lạnh cắt da. Lính gác tiền tiêu quân Thanh mắt nhắm mắt mở, còn đang mơ màng chuyện bánh trái ngày xuân. Chẳng ai ngờ từ trong bóng tối, hàng ngàn bóng người áo vải đang áp sát từng bước êm ru.",
+      "peepholeLabel": "VỌNG GÁC TIỀN TIÊU SÔNG GIÁN KHẨU",
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "label": "Lính canh quân Thanh",
+          "x": 960,
+          "scale": 1.95,
+          "mood": "shocked",
+          "action": "idle",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 6
+        }
+      ],
+      "startFrame": 10712,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Đêm ba mươi rạng sáng mồng một Tết Kỷ Dậu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sương mù phủ kín mặt sông Gián Khẩu lạnh cắt da.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lính gác tiền tiêu quân Thanh mắt nhắm mắt mở, còn đang mơ màng chuyện bánh trái ngày xuân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chẳng ai ngờ từ trong bóng tối, hàng ngàn bóng người áo vải đang áp sát từng bước êm ru.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Một tiếng lệnh gọn lỏn. Quân Tây Sơn ập vào như lũ quét, đánh tan đồn Gián Khẩu chỉ trong chớp mắt. Tàn quân định tháo chạy về báo tin đều bị đội kỵ binh chặn bắt gọn gàng. Nhờ giữ kín thông tin tuyệt đối, đồn nào sụp đồn đó mà Tôn Sĩ Nghị ở Thăng Long vẫn ngủ ngon lành.",
+      "crowdPreset": {
+        "preset": "linh_gac",
+        "count": 7,
+        "mood": "angry",
+        "action": "walk",
+        "prop": "spear",
+        "facing": 1
+      },
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "label": "Tiên phong Tây Sơn",
+          "x": 700,
+          "scale": 1.54,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": false,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 3
+        },
+        {
+          "preset": "yuan_soldier",
+          "label": "Quân Thanh",
+          "x": 1220,
+          "scale": 1.48,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 6
+        }
+      ],
+      "startFrame": 11147,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Một tiếng lệnh gọn lỏn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Tây Sơn ập vào như lũ quét, đánh tan đồn Gián Khẩu chỉ trong chớp mắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tàn quân định tháo chạy về báo tin đều bị đội kỵ binh chặn bắt gọn gàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhờ giữ kín thông tin tuyệt đối, đồn nào sụp đồn đó mà Tôn Sĩ Nghị ở Thăng Long vẫn ngủ ngon lành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "quote_night",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "musicCut": true,
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Nửa đêm mồng ba tháng giêng, đại quân của Quang Trung lặng lẽ áp sát đồn Hà Hồi. Đây là chốt chặn quan trọng chỉ cách trung tâm Thăng Long chừng hai mươi cây số. Thay vì vội vã công thành đổ máu, nhà vua ra một lệnh cực kỳ bất ngờ. Quân sĩ vây kín bốn mặt rồi đồng loạt bắc loa gọi hàng.",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 680,
+          "scale": 1.55,
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "linh_gac",
+          "label": "Đội bắc loa",
+          "x": 1220,
+          "scale": 1.5,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "spear",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 7
+        }
+      ],
+      "startFrame": 11582,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Nửa đêm mồng ba tháng giêng, đại quân của Quang Trung lặng lẽ áp sát đồn Hà Hồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đây là chốt chặn quan trọng chỉ cách trung tâm Thăng Long chừng hai mươi cây số.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thay vì vội vã công thành đổ máu, nhà vua ra một lệnh cực kỳ bất ngờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân sĩ vây kín bốn mặt rồi đồng loạt bắc loa gọi hàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Hàng vạn tiếng hô vang rền cùng lúc từ mọi hướng: hàng đi thì sống, chống lại thì chết. Tiếng dạ ran cả một vùng đồng bằng tĩnh mịch lúc nửa đêm. Tưởng rằng quân Tây Sơn đông đến cả chục vạn vây kín không còn kẽ hở, lính Thanh trong đồn sợ đến rụng rời tay chân. Thế là cổng đồn tự mở toang, cả đồn Hà Hồi đầu hàng không tốn một mũi tên.",
+      "burstColors": {
+        "bg": "#0F172A",
+        "ray": "#38BDF8"
+      },
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "label": "Quân Thanh đồn Hà Hồi",
+          "x": 960,
+          "scale": 2.45,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 6
+        }
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "tay_son",
+        "mood": "smug",
+        "prop": "flag",
+        "bubbleText": "Chiến thắng không tốn tên!",
+        "delayFrames": 46
+      },
+      "startFrame": 12017,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Hàng vạn tiếng hô vang rền cùng lúc từ mọi hướng: hàng đi thì sống, chống lại thì chết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tiếng dạ ran cả một vùng đồng bằng tĩnh mịch lúc nửa đêm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tưởng rằng quân Tây Sơn đông đến cả chục vạn vây kín không còn kẽ hở, lính Thanh trong đồn sợ đến rụng rời tay chân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế là cổng đồn tự mở toang, cả đồn Hà Hồi đầu hàng không tốn một mũi tên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "atlas_studio",
+      "shot": "split_vs",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Quang Trung thu trọn kho lương thực và vũ khí của đồn Hà Hồi để bồi bổ ngay cho quân mình. Hãy xem hiệu quả của một đòn tâm lý chiến đỉnh cao. Một bên giữ nguyên quân số và bảo toàn thể lực cho trận quyết chiến kế tiếp. Một bên tinh thần sụp đổ hoàn toàn trước cả khi giáp mặt nhau.",
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#15803D",
+        "rightBg": "#334155",
+        "leftTitle": "Tây Sơn: Bảo toàn 100% quân lực",
+        "rightTitle": "Quân Thanh: Vỡ trận vì sợ",
+        "badgeText": "TÂM LÝ",
+        "leftActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "sword",
+          "seed": 2
+        },
+        "rightActor": {
+          "preset": "yuan_soldier",
+          "label": "Đồn Hà Hồi",
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "seed": 6
+        }
+      },
+      "startFrame": 12452,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Quang Trung thu trọn kho lương thực và vũ khí của đồn Hà Hồi để bồi bổ ngay cho quân mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hãy xem hiệu quả của một đòn tâm lý chiến đỉnh cao.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên giữ nguyên quân số và bảo toàn thể lực cho trận quyết chiến kế tiếp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên tinh thần sụp đổ hoàn toàn trước cả khi giáp mặt nhau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "atlas_studio",
+      "shot": "court_tribunal",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "record_scratch",
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Nếu phải mở phiên tòa quân sự xét xử sự chủ quan của Tôn Sĩ Nghị, chắc bản án dài cả sớ. Trụ cột phòng tuyến phía Nam sập liên tiếp từ Gián Khẩu đến Hà Hồi mà chủ tướng vẫn chưa kịp trở tay. Tin dữ vừa dội về phủ chúa Tây Long, cả triều đình Lê Chiêu Thống lẫn bộ sậu quân Thanh đều hoảng loạn tột độ.",
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        },
+        "accused": {
+          "preset": "yuan_soldier",
+          "label": "Tôn Sĩ Nghị",
+          "mood": "sweat_panic",
+          "action": "panic_wave"
+        },
+        "headline": "Phiên Xử Sai Lầm Chí Mạng Tại Phòng Tuyến Phía Nam",
+        "verdictBadge": "QUÁ CHỦ QUAN!"
+      },
+      "startFrame": 12887,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Nếu phải mở phiên tòa quân sự xét xử sự chủ quan của Tôn Sĩ Nghị, chắc bản án dài cả sớ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trụ cột phòng tuyến phía Nam sập liên tiếp từ Gián Khẩu đến Hà Hồi mà chủ tướng vẫn chưa kịp trở tay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tin dữ vừa dội về phủ chúa Tây Long, cả triều đình Lê Chiêu Thống lẫn bộ sậu quân Thanh đều hoảng loạn tột độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 4: Đêm Mồng Ba Phá Đồn Gián Khẩu, Hà Hồi",
+      "stage": "quote_night",
+      "shot": "spotlight_stage",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Nhưng thử thách thật sự bây giờ mới lộ diện. Đồn Ngọc Hồi, cửa ngõ thép cuối cùng bảo vệ phía Nam Thăng Long, đã kịp báo động. Quân tinh nhuệ nhà Thanh kéo kín tường lũy, hỏa pháo và chông sắt giăng đặc mặt đất. Muốn vào được Thăng Long, Quang Trung bắt buộc phải xé toạc pháo đài rực lửa này.",
+      "actors": [
+        {
+          "preset": "silhouette_hero",
+          "label": "Trước giờ quyết chiến Ngọc Hồi",
+          "x": 960,
+          "scale": 1.74,
+          "mood": "angry",
+          "action": "idle",
+          "prop": "sword",
+          "talk": false,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 9
+        }
+      ],
+      "startFrame": 13322,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Nhưng thử thách thật sự bây giờ mới lộ diện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đồn Ngọc Hồi, cửa ngõ thép cuối cùng bảo vệ phía Nam Thăng Long, đã kịp báo động.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân tinh nhuệ nhà Thanh kéo kín tường lũy, hỏa pháo và chông sắt giăng đặc mặt đất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Muốn vào được Thăng Long, Quang Trung bắt buộc phải xé toạc pháo đài rực lửa này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Chương năm. Hỏa lực rơm ướt Ngọc Hồi và mũi thọc sâu Đống Đa.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "RẠNG SÁNG MỒNG NĂM TẾT · TRẬN ĐÁNH LỊCH SỬ",
+        "title": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+        "subtitle": "Tượng binh · Khiên rơm ướt · Đồn Khương Thượng sụp đổ"
+      },
+      "startFrame": 13757,
+      "durationFrames": 173,
+      "lines": [
+        {
+          "text": "Chương năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hỏa lực rơm ướt Ngọc Hồi và mũi thọc sâu Đống Đa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Rạng sáng ngày mồng năm tháng giêng năm Kỷ Dậu. Sương sớm vừa tan, đồn Ngọc Hồi hiện ra như một bức tường lửa khổng lồ. Phía trên lũy đất cao là súng thần công, cung tên tẩm lửa và hàng rào chông sắt dày đặc. Mũi tấn công chính diện nào lao vào kiểu bình thường cũng dễ bị quét sạch.",
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "label": "Tướng Hứa Thế Hanh",
+          "x": 680,
+          "scale": 1.52,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "spear",
+          "talk": false,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 6
+        },
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 1220,
+          "scale": 1.55,
+          "mood": "angry",
+          "action": "idle",
+          "prop": "sword",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "startFrame": 13930,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Rạng sáng ngày mồng năm tháng giêng năm Kỷ Dậu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sương sớm vừa tan, đồn Ngọc Hồi hiện ra như một bức tường lửa khổng lồ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phía trên lũy đất cao là súng thần công, cung tên tẩm lửa và hàng rào chông sắt dày đặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mũi tấn công chính diện nào lao vào kiểu bình thường cũng dễ bị quét sạch.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "binh_than_dock",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "sfx": "pop",
+      "narration": "Và đây là phát minh chiến thuật khiến sách sử đời sau vẫn phải ngả mũ thán phục. Quang Trung cho hơn một trăm voi chiến đi đầu càn lướt. Ngay phía sau, ông ghép từng tấm ván gỗ lớn rồi quấn rơm rạ bện dày bên ngoài. Sau đó dội nước cho rơm ướt sũng để chặn đạn súng và ống phun lửa từ trên đồn bắn xuống.",
+      "actors": [],
+      "chalkboard": {
+        "title": "Đội Hình Phá Đồn Ngọc Hồi (Mồng 5 Tết)",
+        "subtitle": "GIẢI PHÁP CÔNG THÀNH CỰC THÔNG MINH",
+        "bullets": [
+          "Tuyến 1: Hơn 100 voi chiến (tượng binh) húc tung hàng rào",
+          "Tuyến 2: 20 cảm tử quân khiêng mỗi tấm ván bện rơm ướt",
+          "Tác dụng: Rơm ướt giảm lực đạn & dập lửa từ súng hỏa mai",
+          "Tuyến 3: Khi sát lũy, hạ ván xuống rút đoản đao xông vào"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "tay_son",
+        "mood": "happy",
+        "prop": "flag",
+        "bubbleText": "Sáng tạo đỉnh cao!",
+        "delayFrames": 48
+      },
+      "startFrame": 14365,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Và đây là phát minh chiến thuật khiến sách sử đời sau vẫn phải ngả mũ thán phục.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quang Trung cho hơn một trăm voi chiến đi đầu càn lướt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngay phía sau, ông ghép từng tấm ván gỗ lớn rồi quấn rơm rạ bện dày bên ngoài.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sau đó dội nước cho rơm ướt sũng để chặn đạn súng và ống phun lửa từ trên đồn bắn xuống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "boom",
+        "whoosh"
+      ],
+      "sfx": "boom",
+      "narration": "Bình minh ló dạng, tiếng trống trận vang rền rung chuyển cả mặt đất. Hơn một trăm voi chiến rống vang lao thẳng vào đội hình kỵ binh Thanh. Phía sau, từng hàng khiên rơm ướt tiến lên vững như tường thành di động. Vua Quang Trung tự mình cưỡi voi đốc chiến, khói súng mù mịt phủ đen cả một góc trời.",
+      "crowdPreset": {
+        "preset": "linh_gac",
+        "count": 7,
+        "mood": "angry",
+        "action": "walk",
+        "prop": "spear",
+        "facing": 1
+      },
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung đốc chiến",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 700,
+          "scale": 1.62,
+          "mood": "angry",
+          "action": "raise_flag",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "yuan_soldier",
+          "label": "Quân Thanh vỡ trận",
+          "x": 1220,
+          "scale": 1.48,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 6
+        }
+      ],
+      "startFrame": 14800,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Bình minh ló dạng, tiếng trống trận vang rền rung chuyển cả mặt đất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hơn một trăm voi chiến rống vang lao thẳng vào đội hình kỵ binh Thanh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phía sau, từng hàng khiên rơm ướt tiến lên vững như tường thành di động.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vua Quang Trung tự mình cưỡi voi đốc chiến, khói súng mù mịt phủ đen cả một góc trời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "binh_than_dock",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "musicCut": true,
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Khoảnh khắc quyết định đến rồi. Đạn pháo nã tới tấp nhưng liên tiếp trượt khỏi lớp rơm ướt dày cộp. Khi vừa áp sát chân lũy, các chiến sĩ cảm tử đồng loạt hạ tấm ván xuống, rút đoản đao lao thẳng vào bên trong. Gió bấc đổi chiều thổi ngược khói lửa vào mặt quân Thanh khiến chúng không nhìn thấy đường bắn nữa.",
+      "burstColors": {
+        "bg": "#991B1B",
+        "ray": "#F59E0B"
+      },
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Xung phong!",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 960,
+          "scale": 2.5,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "startFrame": 15235,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Khoảnh khắc quyết định đến rồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đạn pháo nã tới tấp nhưng liên tiếp trượt khỏi lớp rơm ướt dày cộp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi vừa áp sát chân lũy, các chiến sĩ cảm tử đồng loạt hạ tấm ván xuống, rút đoản đao lao thẳng vào bên trong.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Gió bấc đổi chiều thổi ngược khói lửa vào mặt quân Thanh khiến chúng không nhìn thấy đường bắn nữa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "sfx": "whoosh",
+      "narration": "Đúng lúc Ngọc Hồi đang rực cháy, mũi thọc sâu thứ hai đánh thẳng vào đồn Khương Thượng, tức khu vực Gò Đống Đa ngày nay. Mình nói rõ chi tiết sử học chỗ này cho chính xác nè. Hoàng Lê Nhất Thống Chí nhắc tới Đô đốc Long, còn nhiều tài liệu chính sử khác lại ghi công Đô đốc Đặng Tiến Đông. Dù cách chép có khác nhau về tên tướng, đòn đánh úp vào Đống Đa đều là cú chí mạng bóp nghẹt Thăng Long.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s07/go_dong_da.jpg",
+        "photoTitle": "Gò Đống Đa – Di tích chiến thắng Khương Thượng (1789)",
+        "sourceLabel": "Tư liệu ảnh di tích lịch sử Hà Nội",
+        "stampText": "ĐỐNG ĐA 1789",
+        "noteText": "Văn học ghi Đô đốc Long; nhiều chính sử ghi Đô đốc Đặng Tiến Đông chỉ huy cánh Tây.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 15670,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Đúng lúc Ngọc Hồi đang rực cháy, mũi thọc sâu thứ hai đánh thẳng vào đồn Khương Thượng, tức khu vực Gò Đống Đa ngày nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mình nói rõ chi tiết sử học chỗ này cho chính xác nè.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hoàng Lê Nhất Thống Chí nhắc tới Đô đốc Long, còn nhiều tài liệu chính sử khác lại ghi công Đô đốc Đặng Tiến Đông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dù cách chép có khác nhau về tên tướng, đòn đánh úp vào Đống Đa đều là cú chí mạng bóp nghẹt Thăng Long.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b41",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "quote_night",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "sfx": "whoosh",
+      "narration": "Đồn Khương Thượng bốc cháy ngùn ngụt, thái thú Sầm Nghi Đống tuyệt vọng thắt cổ tự tử. Tin hai cứ điểm lớn cùng sụp đổ ập về khiến Tôn Sĩ Nghị hoảng loạn bỏ cả áo giáp, không kịp đóng yên ngựa. Hắn nhảy lên lưng ngựa chạy thục mạng vượt sông Nhị Hà thoát thân về hướng Bắc. Binh lính hai bên giẫm đạp lên nhau, cảnh tượng hỗn loạn không thể tả xiết.",
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "tran_quoc_toan",
+          "label": "Nghĩa quân Tây Sơn",
+          "mood": "angry",
+          "prop": "sword"
+        },
+        "runner": {
+          "preset": "yuan_soldier",
+          "label": "Tôn Sĩ Nghị",
+          "mood": "sweat_panic",
+          "prop": "none"
+        },
+        "bannerText": "MỒNG 5 TẾT · TÔN SĨ NGHỊ BỎ ẤN TÍN THÁO CHẠY!"
+      },
+      "startFrame": 16105,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Đồn Khương Thượng bốc cháy ngùn ngụt, thái thú Sầm Nghi Đống tuyệt vọng thắt cổ tự tử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tin hai cứ điểm lớn cùng sụp đổ ập về khiến Tôn Sĩ Nghị hoảng loạn bỏ cả áo giáp, không kịp đóng yên ngựa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hắn nhảy lên lưng ngựa chạy thục mạng vượt sông Nhị Hà thoát thân về hướng Bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Binh lính hai bên giẫm đạp lên nhau, cảnh tượng hỗn loạn không thể tả xiết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "foley": [
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Chưa hết đâu nha. Quân Thanh rút chạy ùn ùn qua chiếc cầu phao bắc ngang sông Nhị Hà, tức sông Hồng ngày nay. Người đông quá tải khiến cầu phao gãy sập, hàng ngàn binh lính rơi xuống dòng nước mùa đông lạnh buốt. Lối thoát phía Bắc lại bị các đạo thủy quân Tây Sơn phục kích sẵn từ trước. Đội quân từng xưng hùng xưng bá giờ tan rã hoàn toàn.",
+      "actors": [],
+      "map": {
+        "region": "red_river",
+        "center": [
+          105.87,
+          21.02
+        ],
+        "scale": 13500,
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "showVietnamIslands": true,
+        "route": [
+          [
+            105.85,
+            20.93
+          ],
+          [
+            105.85,
+            21.03
+          ],
+          [
+            105.9,
+            21.06
+          ]
+        ],
+        "routeColor": "#DC2626",
+        "titleBadge": "ĐỨT CẦU PHAO SÔNG NHỊ HÀ · MỒNG 5 TẾT",
+        "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
+        "pins": [
+          {
+            "label": "Ngọc Hồi",
+            "lon": 105.85,
+            "lat": 20.93,
+            "dx": 14,
+            "dy": 8
+          },
+          {
+            "label": "Thăng Long",
+            "lon": 105.85,
+            "lat": 21.03,
+            "isDanger": true,
+            "dx": -118,
+            "dy": -8
+          },
+          {
+            "label": "Cầu phao Nhị Hà",
+            "lon": 105.88,
+            "lat": 21.04,
+            "isDanger": true,
+            "dx": 16,
+            "dy": -12
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "shocked",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true,
+        "seed": 1
+      },
+      "startFrame": 16540,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Chưa hết đâu nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Thanh rút chạy ùn ùn qua chiếc cầu phao bắc ngang sông Nhị Hà, tức sông Hồng ngày nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người đông quá tải khiến cầu phao gãy sập, hàng ngàn binh lính rơi xuống dòng nước mùa đông lạnh buốt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lối thoát phía Bắc lại bị các đạo thủy quân Tây Sơn phục kích sẵn từ trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đội quân từng xưng hùng xưng bá giờ tan rã hoàn toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b43",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "sunset_memorial",
+      "shot": "ots_left",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Lê Chiêu Thống vội vã chạy theo Tôn Sĩ Nghị sang tận đất Bắc, kết thúc hoàn toàn vai trò lịch sử của triều Hậu Lê. Mình nhìn công bằng nha: cuộc chiến nào cũng để lại nỗi đau cho người dân và binh lính hai bên. Nhưng về mặt giữ nước, đây là một trong những chiến thắng chống ngoại xâm chớp nhoáng nhất lịch sử nhân loại.",
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "label": "Lê Chiêu Thống",
+          "x": 320,
+          "scale": 1.48,
+          "mood": "sad",
+          "action": "walk",
+          "prop": "none",
+          "talk": false,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 4
+        },
+        {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "x": 1180,
+          "scale": 1.55,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "startFrame": 16975,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Lê Chiêu Thống vội vã chạy theo Tôn Sĩ Nghị sang tận đất Bắc, kết thúc hoàn toàn vai trò lịch sử của triều Hậu Lê.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mình nhìn công bằng nha: cuộc chiến nào cũng để lại nỗi đau cho người dân và binh lính hai bên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng về mặt giữ nước, đây là một trong những chiến thắng chống ngoại xâm chớp nhoáng nhất lịch sử nhân loại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b44",
+      "chapter": "Chương 5: Hỏa Lực Rơm Ướt Ngọc Hồi & Đống Đa",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "foley": [
+        "chalk_write"
+      ],
+      "sfx": "pop",
+      "narration": "Tổng kết nhanh tốc độ phá đồn trong năm ngày Tết Kỷ Dậu. Rạng sáng mồng một hạ Gián Khẩu. Đêm mồng ba thu gọn Hà Hồi không tốn mũi tên. Trưa mồng năm phá tan Ngọc Hồi và Khương Thượng. Lịch hẹn mồng bảy vào Thăng Long thậm chí còn được hoàn thành sớm hơn hẳn hai ngày.",
+      "actors": [],
+      "chartHost": {
+        "title": "Kỷ Lục Tiến Độ Chiến Dịch Kỷ Dậu 1789",
+        "subtitle": "HẸN MỒNG 7 · HOÀN THÀNH MỒNG 5",
+        "bars": [
+          {
+            "label": "Mồng 1: Phá đồn Gián Khẩu",
+            "value": 25,
+            "display": "Xong!",
+            "color": "#D97706"
+          },
+          {
+            "label": "Mồng 3: Hàng đồn Hà Hồi",
+            "value": 55,
+            "display": "Xong!",
+            "color": "#EA580C"
+          },
+          {
+            "label": "Mồng 5: Ngọc Hồi & Đống Đa",
+            "value": 100,
+            "display": "Thăng Long!",
+            "highlight": true
+          },
+          {
+            "label": "Mồng 7 (Lịch hẹn ban đầu)",
+            "value": 100,
+            "display": "Sớm 2 ngày!",
+            "color": "#15803D"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 17410,
+      "durationFrames": 435,
+      "lines": [
+        {
+          "text": "Tổng kết nhanh tốc độ phá đồn trong năm ngày Tết Kỷ Dậu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Rạng sáng mồng một hạ Gián Khẩu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đêm mồng ba thu gọn Hà Hồi không tốn mũi tên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trưa mồng năm phá tan Ngọc Hồi và Khương Thượng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lịch hẹn mồng bảy vào Thăng Long thậm chí còn được hoàn thành sớm hơn hẳn hai ngày.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b45",
+      "chapter": "Chương 6: Mồng Năm Vào Thăng Long & Di Sản",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Chương sáu. Mồng năm vào Thăng Long và di sản Quang Trung.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "KHẢI HOÀN CA · MÙA XUÂN ĐỘC LẬP 1789",
+        "title": "Chương 6: Mồng Năm Vào Thăng Long & Di Sản",
+        "subtitle": "Áo bào sạm đen khói súng · Bài học bất hủ cho hậu thế"
+      },
+      "startFrame": 17845,
+      "durationFrames": 153,
+      "lines": [
+        {
+          "text": "Chương sáu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mồng năm vào Thăng Long và di sản Quang Trung.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b46",
+      "chapter": "Chương 6: Mồng Năm Vào Thăng Long & Di Sản",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "sfx": "whoosh",
+      "narration": "Chiều mồng năm Tết, Hoàng thành Thăng Long rợp bóng cờ đỏ Tây Sơn. Quang Trung cưỡi voi vào thành trong tiếng reo hò dậy trời. Chiếc áo bào trên người nhà vua đã sạm đen khói súng trận Ngọc Hồi.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s12/thang_long_citadel.jpg",
+        "photoTitle": "Hoàng thành Thăng Long – Điểm hẹn khai xuân năm Kỷ Dậu",
+        "sourceLabel": "Tư liệu ảnh di sản Hà Nội",
+        "stampText": "MỒNG 5 KHẢI HOÀN",
+        "noteText": "Chiều mồng 5 Tết Kỷ Dậu (30/1/1789), Quang Trung tiến vào kinh thành Thăng Long.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 17998,
+      "durationFrames": 384,
+      "lines": [
+        {
+          "text": "Chiều mồng năm Tết, Hoàng thành Thăng Long rợp bóng cờ đỏ Tây Sơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quang Trung cưỡi voi vào thành trong tiếng reo hò dậy trời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chiếc áo bào trên người nhà vua đã sạm đen khói súng trận Ngọc Hồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b47",
+      "chapter": "Chương 6: Mồng Năm Vào Thăng Long & Di Sản",
+      "stage": "vu_dai_village",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Mình đính chính nhanh chi tiết cành đào Nhật Tân nha. Chuyện gửi đào về Phú Xuân tặng công chúa Ngọc Hân nghe rất lãng mạn. Nhưng đó chủ yếu là giai thoại dân gian, chưa có xác thực trong chính sử.",
+      "flashbackYear": "GIAI THOẠI CÀNH ĐÀO",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 680,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "idle",
+          "prop": "none",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "gia_no",
+          "label": "Dân làng Nhật Tân",
+          "x": 1220,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 8
+        }
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "tay_son",
+        "mood": "thinking",
+        "prop": "flag",
+        "bubbleText": "Phân biệt sử & truyện!",
+        "delayFrames": 48
+      },
+      "startFrame": 18382,
+      "durationFrames": 392,
+      "lines": [
+        {
+          "text": "Mình đính chính nhanh chi tiết cành đào Nhật Tân nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chuyện gửi đào về Phú Xuân tặng công chúa Ngọc Hân nghe rất lãng mạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng đó chủ yếu là giai thoại dân gian, chưa có xác thực trong chính sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b48",
+      "chapter": "Chương 6: Mồng Năm Vào Thăng Long & Di Sản",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "sfx": "whoosh",
+      "narration": "Có ba bài học cốt lõi từ phép màu Kỷ Dậu. Thứ nhất là tốc độ và bất ngờ. Thứ hai là sáng tạo chiến thuật ngay tại trận. Thứ ba là ngoại giao mềm dẻo giữ hòa bình.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s07/quang_trung_museum.jpg",
+        "photoTitle": "Bảo tàng Quang Trung (Tây Sơn, Bình Định)",
+        "sourceLabel": "Tư liệu ảnh di tích lịch sử quốc gia",
+        "stampText": "DI SẢN TÂY SƠN",
+        "noteText": "Tốc độ – Sáng tạo chiến thuật – Ngoại giao mềm dẻo giữ hòa bình.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 18774,
+      "durationFrames": 367,
+      "lines": [
+        {
+          "text": "Có ba bài học cốt lõi từ phép màu Kỷ Dậu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thứ nhất là tốc độ và bất ngờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thứ hai là sáng tạo chiến thuật ngay tại trận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thứ ba là ngoại giao mềm dẻo giữ hòa bình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b49",
+      "chapter": "Chương 6: Mồng Năm Vào Thăng Long & Di Sản",
+      "stage": "atlas_studio",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Sau chiến thắng, Quang Trung không hề kiêu ngạo hiếu chiến. Ông giao Ngô Thì Nhậm ngoại giao khéo léo với nhà Thanh để yên biên ải. Đó mới là tầm vóc thật sự của một bậc đế vương.",
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#B91C1C",
+          "accentColor": "#FECACA",
+          "caption": "Tốc độ thần tốc",
+          "sfxText": "NHANH!",
+          "sfxColor": "#FACC15",
+          "actors": [
+            {
+              "preset": "linh_gac",
+              "dx": -0.2,
+              "mood": "angry",
+              "action": "walk",
+              "prop": "spear",
+              "facing": 1,
+              "seed": 21
+            }
+          ]
+        },
+        {
+          "bgColor": "#D97706",
+          "accentColor": "#FEF3C7",
+          "caption": "Sáng tạo chiến thuật",
+          "sfxText": "MƯU!",
+          "sfxColor": "#FFFFFF",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "dx": -0.2,
+              "mood": "smug",
+              "action": "point_up",
+              "prop": "sword",
+              "facing": 1,
+              "seed": 22
+            }
+          ]
+        },
+        {
+          "bgColor": "#0F766E",
+          "accentColor": "#99F6E4",
+          "caption": "Ngoại giao hòa bình",
+          "sfxText": "BỀN!",
+          "sfxColor": "#FACC15",
+          "actors": [
+            {
+              "preset": "vua_nhan_tong",
+              "dx": -0.2,
+              "mood": "happy",
+              "action": "talk",
+              "prop": "book",
+              "facing": 1,
+              "seed": 23
+            }
+          ]
+        }
+      ],
+      "startFrame": 19141,
+      "durationFrames": 367,
+      "lines": [
+        {
+          "text": "Sau chiến thắng, Quang Trung không hề kiêu ngạo hiếu chiến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông giao Ngô Thì Nhậm ngoại giao khéo léo với nhà Thanh để yên biên ải.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó mới là tầm vóc thật sự của một bậc đế vương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b50",
+      "chapter": "Chương 6: Mồng Năm Vào Thăng Long & Di Sản",
+      "stage": "sunset_memorial",
+      "shot": "archive_desk",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "ambience": "study_room",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Mỗi mồng năm Tết, cả nước lại hướng về Gò Đống Đa. Nền độc lập hôm nay được đổi bằng trí tuệ và dũng khí cha ông. Hào khí Kỷ Dậu vẫn cháy sáng hơn hai trăm năm qua.",
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s07/quang_trung_statue.jpg",
+        "photoTitle": "Tượng đài Hoàng đế Quang Trung",
+        "sourceLabel": "Tư liệu ảnh tượng đài lịch sử",
+        "stampText": "HOÀNG ĐẾ QUANG TRUNG",
+        "noteText": "Chiến thắng không chỉ để tự hào, mà để bảo vệ nền hòa bình bền lâu.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "startFrame": 19508,
+      "durationFrames": 367,
+      "lines": [
+        {
+          "text": "Mỗi mồng năm Tết, cả nước lại hướng về Gò Đống Đa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nền độc lập hôm nay được đổi bằng trí tuệ và dũng khí cha ông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hào khí Kỷ Dậu vẫn cháy sáng hơn hai trăm năm qua.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b51",
+      "chapter": "Chương 6: Mồng Năm Vào Thăng Long & Di Sản",
+      "stage": "atlas_studio",
+      "shot": "split_vs",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Trước khi khép lại, mình hỏi bạn một câu mở nha. Bạn thấy yếu tố nào quyết định chiến thắng Kỷ Dậu lớn nhất? Là tốc độ võng cáng, hay là khiên rơm ướt ở Ngọc Hồi?",
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#B91C1C",
+        "rightBg": "#0F766E",
+        "leftTitle": "Tốc độ võng cáng",
+        "rightTitle": "Khiên rơm ướt & tâm lý",
+        "badgeText": "BẠN CHỌN?",
+        "leftActor": {
+          "preset": "linh_gac",
+          "label": "Thần tốc",
+          "mood": "angry",
+          "action": "walk",
+          "prop": "spear",
+          "seed": 7
+        },
+        "rightActor": {
+          "preset": "su_gia_host",
+          "label": "Chiến thuật",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "seed": 1
+        }
+      },
+      "startFrame": 19875,
+      "durationFrames": 350,
+      "lines": [
+        {
+          "text": "Trước khi khép lại, mình hỏi bạn một câu mở nha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bạn thấy yếu tố nào quyết định chiến thắng Kỷ Dậu lớn nhất?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Là tốc độ võng cáng, hay là khiên rơm ướt ở Ngọc Hồi?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b52",
+      "chapter": "Kết luận",
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "foley": [
+        "pop"
+      ],
+      "sfx": "pop",
+      "narration": "Kết luận ngắn gọn, chiến thắng Kỷ Dậu không phải nhờ phép màu mà nhờ tốc độ, kỷ luật và chiến thuật cực kỳ sắc bén. Cảm ơn bạn đã xem trọn tập cùng Bò Học Lịch Sử. Nếu thấy hào hứng, hãy nhấn like, thả tim và chia sẻ cho hội bạn mê sử nhé. Bấm đăng ký kênh kèm nút chuông để không lỡ tập tiếp theo. Bình luận bên dưới trận đánh nào của vua Quang Trung làm bạn nổi da gà nhất nha!",
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "x": 680,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 1220,
+          "scale": 1.52,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "sword",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "tay_son",
+        "mood": "happy",
+        "prop": "flag",
+        "bubbleText": "Hẹn tập sau!",
+        "delayFrames": 44
+      },
+      "startFrame": 20225,
+      "durationFrames": 887,
+      "lines": [
+        {
+          "text": "Kết luận ngắn gọn, chiến thắng Kỷ Dậu không phải nhờ phép màu mà nhờ tốc độ, kỷ luật và chiến thuật cực kỳ sắc bén.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cảm ơn bạn đã xem trọn tập cùng Bò Học Lịch Sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu thấy hào hứng, hãy nhấn like, thả tim và chia sẻ cho hội bạn mê sử nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bấm đăng ký kênh kèm nút chuông để không lỡ tập tiếp theo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bình luận bên dưới trận đánh nào của vua Quang Trung làm bạn nổi da gà nhất nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.6
+        }
+      ]
+    }
+  ]
+}

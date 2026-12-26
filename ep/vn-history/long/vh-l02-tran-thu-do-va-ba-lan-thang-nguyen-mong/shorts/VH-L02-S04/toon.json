@@ -1,0 +1,184 @@
+{
+  "id": "VH-L02-S04",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+  "title": "Hội nghị Diên Hồng 1284: Bài toán đồng thuận toàn dân đỉnh nhất sử Việt",
+  "hookBanner": "NÊN HÒA HAY NÊN ĐÁNH?",
+  "longHubId": "VH-L02",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1872,
+  "sliceSource": {
+    "longId": "VH-L02",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "sliceId": "VH-L02-S04",
+    "startBeat": "b25",
+    "endBeat": "b27",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Đỉnh cao dân chủ thời phong kiến diễn ra tại thềm điện Diên Hồng tháng chạp năm một nghìn hai trăm tám mươi tư. Thượng hoàng Trần Thánh Tông triệu tập các bô lão đại diện làng xã khắp nơi về kinh để hỏi đúng một câu. Nên hòa hay nên đánh. Hàng trăm tiếng nói già nua nhưng rền vang như sấm cùng đồng thanh hô lớn: Đánh!",
+      "ambience": "crowd",
+      "foley": [
+        "war_drum"
+      ],
+      "actors": [],
+      "crowdPreset": {
+        "preset": "gia_no",
+        "count": 7,
+        "action": "raise_flag",
+        "mood": "angry",
+        "prop": "spear",
+        "facing": 1
+      },
+      "id": "b25",
+      "startFrame": 0,
+      "durationFrames": 703,
+      "lines": [
+        {
+          "text": "Đỉnh cao dân chủ thời phong kiến diễn ra tại thềm điện Diên Hồng tháng chạp năm một nghìn hai trăm tám mươi tư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thượng hoàng Trần Thánh Tông triệu tập các bô lão đại diện làng xã khắp nơi về kinh để hỏi đúng một câu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nên hòa hay nên đánh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàng trăm tiếng nói già nua nhưng rền vang như sấm cùng đồng thanh hô lớn: Đánh!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "hookBanner": "NÊN HÒA HAY NÊN ĐÁNH?"
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Vua Trần Nhân Tông không chỉ là vị tướng chỉ huy giữa bão lửa. Sau khi đất nước sạch bóng giặc, ông còn nhường ngôi lên núi Yên Tử lập thiền phái Trúc Lâm. Khác với nhiều đế vương khác, các vua Trần thắng trận rồi vẫn chọn buông bỏ quyền lực để dân an.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s15/tran_nhan_tong.jpg",
+        "photoTitle": "Tượng Phật hoàng Trần Nhân Tông",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "NHÂN VẬT",
+        "noteText": "Vị vua vừa chỉ huy thắng 2 lần Nguyên Mông vừa lập thiền phái Trúc Lâm.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b26",
+      "startFrame": 703,
+      "durationFrames": 565,
+      "lines": [
+        {
+          "text": "Vua Trần Nhân Tông không chỉ là vị tướng chỉ huy giữa bão lửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sau khi đất nước sạch bóng giặc, ông còn nhường ngôi lên núi Yên Tử lập thiền phái Trúc Lâm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khác với nhiều đế vương khác, các vua Trần thắng trận rồi vẫn chọn buông bỏ quyền lực để dân an.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
+      "stage": "atlas_studio",
+      "shot": "thought_bubble",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Bạn thử đặt mình vào góc nhìn một người nông dân làng cổ thời ấy. Lúc vua hỏi ý kiến bô lão, không phải chỉ để lấy tiếng. Khi cả nước cùng gật đầu chọn đánh, mỗi gia đình tự nguyện xăm hai chữ Sát Thát lên tay. Họ sẵn sàng đốt nhà mình để bỏ không cho giặc.",
+      "foley": [
+        "pop"
+      ],
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "book"
+        },
+        "dreamActor": {
+          "preset": "gia_no",
+          "label": "Dân làng",
+          "mood": "determined",
+          "action": "raise_flag",
+          "prop": "spear"
+        },
+        "bubbleText": "Hội nghị Diên Hồng là bài toán đồng thuận toàn dân đỉnh nhất lịch sử!",
+        "bubbleStyle": "thought"
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "tran_dynasty",
+        "mood": "amazed",
+        "prop": "flag",
+        "bubbleText": "Đồng lòng thế này ai cản nổi!",
+        "delayFrames": 50
+      },
+      "id": "b27",
+      "startFrame": 1268,
+      "durationFrames": 604,
+      "lines": [
+        {
+          "text": "Bạn thử đặt mình vào góc nhìn một người nông dân làng cổ thời ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lúc vua hỏi ý kiến bô lão, không phải chỉ để lấy tiếng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi cả nước cùng gật đầu chọn đánh, mỗi gia đình tự nguyện xăm hai chữ Sát Thát lên tay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ sẵn sàng đốt nhà mình để bỏ không cho giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
+      "ctaButtons": true
+    }
+  ]
+}

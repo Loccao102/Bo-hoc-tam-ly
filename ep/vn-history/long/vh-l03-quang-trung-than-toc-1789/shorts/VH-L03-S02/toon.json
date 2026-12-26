@@ -1,0 +1,294 @@
+{
+  "id": "VH-L03-S02",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tay_son",
+  "shortTopic": "Quang Trung thần tốc 1789",
+  "title": "Tuyển 10 vạn quân Nghệ An trong 10 ngày & chiến thuật võng cáng",
+  "hookBanner": "ĐI BỘ 24/7 KHÔNG NGHỈ: BÍ MẬT VÕNG CÁNG TÂY SƠN",
+  "longHubId": "VH-L03",
+  "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1650,
+  "sliceSource": {
+    "longId": "VH-L03",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "sliceId": "VH-L03-S02",
+    "startBeat": "b12",
+    "endBeat": "b16",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "whoosh",
+        "boom"
+      ],
+      "sfx": "boom",
+      "narration": "Ngày hai mươi chín tháng mười một, đại quân dừng tại Nghệ An. Quang Trung lệnh tuyển quân: cứ ba suất đinh lấy một lính. Suất đinh là đàn ông trưởng thành trong sổ làng xưa. Chỉ mười ngày, quân số tăng vọt lên mười vạn.",
+      "crowdPreset": {
+        "preset": "linh_gac",
+        "count": 7,
+        "mood": "angry",
+        "action": "walk",
+        "prop": "spear",
+        "facing": 1
+      },
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Vua Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "gia_no",
+          "label": "Dân binh Nghệ An",
+          "x": 698,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 8
+        }
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "tay_son",
+        "mood": "happy",
+        "prop": "flag",
+        "bubbleText": "10 ngày 10 vạn!",
+        "delayFrames": 50
+      },
+      "startFrame": 0,
+      "durationFrames": 425,
+      "lines": [
+        {
+          "text": "Ngày hai mươi chín tháng mười một, đại quân dừng tại Nghệ An.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quang Trung lệnh tuyển quân: cứ ba suất đinh lấy một lính.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Suất đinh là đàn ông trưởng thành trong sổ làng xưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ mười ngày, quân số tăng vọt lên mười vạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "hookBanner": "ĐI BỘ 24/7 KHÔNG NGHỈ: BÍ MẬT VÕNG CÁNG TÂY SƠN"
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "binh_than_dock",
+      "shot": "side_scroll_chase",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "sfx": "whoosh",
+      "narration": "Bí quyết đi không ngừng nghỉ là đội hình ba người một võng. Hai người khiêng chạy, một người nằm ngủ và ăn lương khô. Đến lượt thì đổi ca ngay trên đường đi. Đây là kiểu chạy ca hai mươi tư trên bảy đúng nghĩa.",
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "linh_gac",
+          "label": "Ca khiêng võng",
+          "mood": "happy",
+          "prop": "spear"
+        },
+        "runner": {
+          "preset": "gia_no",
+          "label": "Ca nghỉ hồi sức",
+          "mood": "smug",
+          "prop": "none"
+        },
+        "bannerText": "CHIẾN THUẬT VÕNG CÁNG · ĐỔI CA LIÊN TỤC 24/7!"
+      },
+      "startFrame": 425,
+      "durationFrames": 425,
+      "lines": [
+        {
+          "text": "Bí quyết đi không ngừng nghỉ là đội hình ba người một võng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai người khiêng chạy, một người nằm ngủ và ăn lương khô.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đến lượt thì đổi ca ngay trên đường đi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đây là kiểu chạy ca hai mươi tư trên bảy đúng nghĩa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "vu_dai_village",
+      "shot": "ots_left",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "foley": [
+        "whoosh"
+      ],
+      "sfx": "whoosh",
+      "narration": "Ở Nghệ An, Quang Trung mời La Sơn Phu Tử Nguyễn Thiếp bàn kế. Ông hỏi: trận này đánh được không và mất bao lâu. Nguyễn Thiếp đáp chắc nịch: quân Thanh mỏi mệt, trong mười ngày sẽ phá tan.",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 180,
+          "scale": 1.05,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "vua_nhan_tong",
+          "label": "Nguyễn Thiếp",
+          "x": 664,
+          "scale": 1.05,
+          "mood": "smug",
+          "action": "nod",
+          "prop": "book",
+          "talk": true,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 5
+        }
+      ],
+      "startFrame": 850,
+      "durationFrames": 375,
+      "lines": [
+        {
+          "text": "Ở Nghệ An, Quang Trung mời La Sơn Phu Tử Nguyễn Thiếp bàn kế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông hỏi: trận này đánh được không và mất bao lâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nguyễn Thiếp đáp chắc nịch: quân Thanh mỏi mệt, trong mười ngày sẽ phá tan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ]
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Tuyển Quân Nghệ An – Thanh Hóa",
+      "stage": "quote_night",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "foley": [
+        "gong"
+      ],
+      "sfx": "gong",
+      "narration": "Tại bãi duyệt binh Nghệ An, bài hịch xuất quân bất hủ vang lên. Đánh cho để dài tóc, đánh cho để đen răng. Đánh cho nó chích luân bất phản, phiến giáp bất hoàn. Đánh cho sử tri Nam quốc anh hùng chi hữu chủ.",
+      "flashbackYear": "NGHỆ AN · 1788",
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Quang Trung",
+          "flagText": "TÂY SƠN ĐẠI PHÁ",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "raise_flag",
+          "prop": "sword",
+          "talk": true,
+          "facing": 1,
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "linh_gac",
+          "label": "Tướng sĩ Nghệ An",
+          "x": 686,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "spear",
+          "talk": false,
+          "facing": -1,
+          "showLabel": true,
+          "seed": 7
+        }
+      ],
+      "startFrame": 1225,
+      "durationFrames": 425,
+      "lines": [
+        {
+          "text": "Tại bãi duyệt binh Nghệ An, bài hịch xuất quân bất hủ vang lên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đánh cho để dài tóc, đánh cho để đen răng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đánh cho nó chích luân bất phản, phiến giáp bất hoàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đánh cho sử tri Nam quốc anh hùng chi hữu chủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
+      "ctaButtons": true
+    }
+  ]
+}

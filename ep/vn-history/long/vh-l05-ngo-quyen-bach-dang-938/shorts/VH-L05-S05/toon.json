@@ -1,0 +1,273 @@
+{
+  "id": "VH-L05-S05",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Ngô Quyền & Bạch Đằng 938",
+  "title": "Thuyền nhẹ nhử địch: Đòn tâm lý hạ gục Lưu Hoằng Thao",
+  "hookBanner": "CÁI BẪY HOÀN HẢO TRÊN SÔNG BẠCH ĐẰNG!",
+  "longHubId": "VH-L05",
+  "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2448,
+  "sliceSource": {
+    "longId": "VH-L05",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "sliceId": "VH-L05-S05",
+    "startBeat": "b36",
+    "endBeat": "b40",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b36",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 0,
+      "durationFrames": 472,
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "narration": "Mùa đông năm chín trăm ba mươi tám, khi nước triều dâng cao nhất. Hạm đội khổng lồ của Lưu Hoằng Thao giương buồm rầm rập tiến vào cửa sông Bạch Đằng. Tiếng trống trận vang rền mặt nước, cờ xí che rợp cả một góc trời.",
+      "lines": [
+        {
+          "text": "Mùa đông năm chín trăm ba mươi tám, khi nước triều dâng cao nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hạm đội khổng lồ của Lưu Hoằng Thao giương buồm rầm rập tiến vào cửa sông Bạch Đằng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Tiếng trống trận vang rền mặt nước, cờ xí che rợp cả một góc trời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "whoosh",
+        "gong"
+      ],
+      "crowdPreset": {
+        "preset": "yuan_soldier",
+        "count": 6,
+        "action": "walk",
+        "mood": "smug",
+        "prop": "flag",
+        "facing": -1
+      },
+      "hookBanner": "CÁI BẪY HOÀN HẢO TRÊN SÔNG BẠCH ĐẰNG!"
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 472,
+      "durationFrames": 516,
+      "stage": "binh_than_dock",
+      "shot": "split_vs",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Trên mặt sông lúc ấy là sự chênh lệch rõ rệt về kích cỡ thuyền chiến. Quân ta dùng thuyền nhỏ nhẹ, đáy nông và cực kỳ cơ động để luồn lách. Quân Nam Hán cậy chiến thuyền đồ sộ, mớn nước sâu nên càng nặng nề khi gặp dòng chảy xiết.",
+      "lines": [
+        {
+          "text": "Trên mặt sông lúc ấy là sự chênh lệch rõ rệt về kích cỡ thuyền chiến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Quân ta dùng thuyền nhỏ nhẹ, đáy nông và cực kỳ cơ động để luồn lách.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Quân Nam Hán cậy chiến thuyền đồ sộ, mớn nước sâu nên càng nặng nề khi gặp dòng chảy xiết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "whoosh"
+      ],
+      "splitVs": {
+        "leftBg": "#16324F",
+        "rightBg": "#4A1C1C",
+        "leftTitle": "THUYỀN NHẸ TA",
+        "rightTitle": "CHIẾN THUYỀN NAM HÁN",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "linh_gac",
+          "label": "Cơ động, đáy nông",
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "spear",
+          "seed": 38
+        },
+        "rightActor": {
+          "preset": "yuan_soldier",
+          "label": "Đồ sộ, mớn sâu",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "flag",
+          "flagText": "HÁN",
+          "seed": 39
+        }
+      }
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 988,
+      "durationFrames": 507,
+      "stage": "binh_than_dock",
+      "shot": "side_scroll_chase",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Quân tiên phong của Ngô Quyền xông ra khiêu chiến rồi lập tức giả thua quay đầu. Tiếng hò reo vang lên như vỡ trận, dụ đoàn thuyền giặc đuổi theo thật nhanh. Hoằng Thao mắc bẫy, thúc toàn bộ hạm đội vượt thẳng qua vùng bãi cọc đang chìm sâu.",
+      "lines": [
+        {
+          "text": "Quân tiên phong của Ngô Quyền xông ra khiêu chiến rồi lập tức giả thua quay đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Tiếng hò reo vang lên như vỡ trận, dụ đoàn thuyền giặc đuổi theo thật nhanh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hoằng Thao mắc bẫy, thúc toàn bộ hạm đội vượt thẳng qua vùng bãi cọc đang chìm sâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "whoosh"
+      ],
+      "chase": {
+        "chaser": {
+          "preset": "yuan_soldier",
+          "label": "Lưu Hoằng Thao",
+          "mood": "angry",
+          "action": "run",
+          "prop": "sword"
+        },
+        "runner": {
+          "preset": "linh_gac",
+          "label": "Thuyền nhử ta",
+          "mood": "smug",
+          "action": "run",
+          "prop": "flag"
+        },
+        "bannerText": "MỒI NHỬ HOÀN HẢO — QUA BÃI CỌC!"
+      }
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 1495,
+      "durationFrames": 481,
+      "stage": "binh_than_dock",
+      "shot": "thought_bubble",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "narration": "Trong đầu Lưu Hoằng Thao lúc này chắc đang đắc ý lắm. Hắn thấy quân Giao Châu bỏ chạy tán loạn thì tưởng rằng mình sắp toàn thắng đến nơi. Quả nhiên đúng y như dự đoán ban đầu của Ngô Quyền về kẻ cầm quân kiêu ngạo.",
+      "lines": [
+        {
+          "text": "Trong đầu Lưu Hoằng Thao lúc này chắc đang đắc ý lắm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hắn thấy quân Giao Châu bỏ chạy tán loạn thì tưởng rằng mình sắp toàn thắng đến nơi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Quả nhiên đúng y như dự đoán ban đầu của Ngô Quyền về kẻ cầm quân kiêu ngạo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "pop"
+      ],
+      "thought": {
+        "thinker": {
+          "preset": "yuan_soldier",
+          "label": "Lưu Hoằng Thao",
+          "mood": "smug",
+          "action": "idle",
+          "prop": "sword"
+        },
+        "dreamActor": {
+          "preset": "vua_nhan_tong",
+          "label": "Vua cha",
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "imperial_seal"
+        },
+        "bubbleText": "Đúng là quân yếu ớt! Đuổi sát vào lấy công nào!",
+        "bubbleStyle": "dream"
+      }
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 1976,
+      "durationFrames": 472,
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "narration": "Đúng lúc đó, mực nước trên sông Bạch Đằng bất ngờ đảo chiều. Thủy triều rút mạnh ra biển, dòng chảy cuộn xiết kéo phăng mọi thứ lùi lại. Từng mũi cọc gỗ lim bịt sắt nhọn hoắt bắt đầu nhô lên khỏi làn bọt trắng xóa.",
+      "lines": [
+        {
+          "text": "Đúng lúc đó, mực nước trên sông Bạch Đằng bất ngờ đảo chiều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Thủy triều rút mạnh ra biển, dòng chảy cuộn xiết kéo phăng mọi thứ lùi lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Từng mũi cọc gỗ lim bịt sắt nhọn hoắt bắt đầu nhô lên khỏi làn bọt trắng xóa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "silhouette_hero",
+          "label": "Ngô Quyền",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "raise_flag",
+          "prop": "sword",
+          "showLabel": true,
+          "seed": 40
+        }
+      ],
+      "ambience": "river_wind",
+      "foley": [
+        "boom"
+      ],
+      "peepholeLabel": "NƯỚC RÚT! PHẢN CÔNG!",
+      "musicCut": true,
+      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
+      "ctaButtons": true
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "VH-L02-S02",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+  "title": "Vườn không nhà trống: Vì sao kỵ binh Mông Cổ chết đứng ở Thăng Long?",
+  "hookBanner": "ĐÁNH SÒNG PHẲNG LÀ THUA!",
+  "longHubId": "VH-L02",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2467,
+  "sliceSource": {
+    "longId": "VH-L02",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "sliceId": "VH-L02-S02",
+    "startBeat": "b15",
+    "endBeat": "b18",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "binh_than_dock",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Và ngay giữa dòng sông lạnh buốt ấy, lịch sử Việt Nam đã ghi lại một trong những câu thoại đắt giá nhất. Trần Thủ Độ ngẩng đầu nhìn vua, nói chắc như đinh đóng cột. Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo. Không hoa mỹ, không khẩu hiệu dài dòng, nhưng sức nặng đủ kéo cả triều đình đứng dậy.",
+      "foley": [
+        "gong"
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 540,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.05,
+          "talk": true,
+          "seed": 9,
+          "label": "Trần Thủ Độ (1258)"
+        }
+      ],
+      "flashbackYear": "1258",
+      "id": "b15",
+      "startFrame": 0,
+      "durationFrames": 663,
+      "lines": [
+        {
+          "text": "Và ngay giữa dòng sông lạnh buốt ấy, lịch sử Việt Nam đã ghi lại một trong những câu thoại đắt giá nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trần Thủ Độ ngẩng đầu nhìn vua, nói chắc như đinh đóng cột.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Không hoa mỹ, không khẩu hiệu dài dòng, nhưng sức nặng đủ kéo cả triều đình đứng dậy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "hookBanner": "ĐÁNH SÒNG PHẲNG LÀ THUA!"
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Chiến lược vườn không nhà trống của nhà Trần nghe tưởng đơn giản nhưng cực kỳ tàn nhẫn với kẻ xâm lược. Quân Mông Cổ thắng nhờ đánh nhanh, cướp lương tại chỗ và sống bằng sức ngựa. Khi thành Thăng Long trống trơn, không gạo, không cỏ, không dân, cả đạo quân hùng mạnh bỗng kẹt cứng giữa cái nóng ẩm.",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "BÀI TOÁN HẬU CẦN TẠI THĂNG LONG 1258",
+        "leftLabel": "Kỵ binh đói lương, ngựa thiếu cỏ",
+        "rightLabel": "Chủ nhà chủ động rút, chờ thời cơ",
+        "tilt": -15
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "smug",
+        "prop": "fan",
+        "bubbleText": "Kỵ binh cũng phải ăn cơm!",
+        "delayFrames": 50
+      },
+      "id": "b16",
+      "startFrame": 663,
+      "durationFrames": 634,
+      "lines": [
+        {
+          "text": "Chiến lược vườn không nhà trống của nhà Trần nghe tưởng đơn giản nhưng cực kỳ tàn nhẫn với kẻ xâm lược.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Mông Cổ thắng nhờ đánh nhanh, cướp lương tại chỗ và sống bằng sức ngựa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi thành Thăng Long trống trơn, không gạo, không cỏ, không dân, cả đạo quân hùng mạnh bỗng kẹt cứng giữa cái nóng ẩm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Kinh thành Thăng Long thời Trần từng là trung tâm sầm uất bậc nhất cả nước. Thế nhưng khi cần, cả vua lẫn dân sẵn sàng bỏ lại kinh đô trống không để đổi lấy không gian phản công ở trận Đông Bộ Đầu.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s12/thang_long_citadel.jpg",
+        "photoTitle": "Hoàng thành Thăng Long — tâm điểm 3 cuộc kháng chiến",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "THĂNG LONG",
+        "noteText": "Triều Trần từng 3 lần chủ động rút khỏi kinh thành để bảo toàn lực lượng.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b17",
+      "startFrame": 1297,
+      "durationFrames": 457,
+      "lines": [
+        {
+          "text": "Kinh thành Thăng Long thời Trần từng là trung tâm sầm uất bậc nhất cả nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế nhưng khi cần, cả vua lẫn dân sẵn sàng bỏ lại kinh đô trống không để đổi lấy không gian phản công ở trận Đông Bộ Đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
+      "stage": "binh_than_dock",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Chỉ sau chín ngày đói khát trong thành trống, quân Mông Cổ bị đánh úp thẳng vào bến Đông Bộ Đầu. Chúng vội vã tháo chạy về Bắc đến mức bỏ cả lương thảo dọc đường. Trên đường rút, quân nhà Trần và dân làng Quy Hóa còn chặn đánh khiến giặc vừa đói vừa tả tơi. Dân gian gọi mỉa chúng là giặc Phật vì cướp chẳng được gì.",
+      "foley": [
+        "horse"
+      ],
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "tran_quoc_toan",
+          "label": "Quân nhà Trần",
+          "mood": "angry",
+          "action": "run",
+          "prop": "sword"
+        },
+        "runner": {
+          "preset": "yuan_soldier",
+          "label": "Ngột Lương Hợp Thai",
+          "mood": "sweat_panic",
+          "action": "run",
+          "prop": "none"
+        },
+        "bannerText": "PHẢN CÔNG ĐÔNG BỘ ĐẦU · GIẶC THÁO CHẠY"
+      },
+      "id": "b18",
+      "startFrame": 1754,
+      "durationFrames": 713,
+      "lines": [
+        {
+          "text": "Chỉ sau chín ngày đói khát trong thành trống, quân Mông Cổ bị đánh úp thẳng vào bến Đông Bộ Đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chúng vội vã tháo chạy về Bắc đến mức bỏ cả lương thảo dọc đường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trên đường rút, quân nhà Trần và dân làng Quy Hóa còn chặn đánh khiến giặc vừa đói vừa tả tơi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dân gian gọi mỉa chúng là giặc Phật vì cướp chẳng được gì.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
+      "ctaButtons": true
+    }
+  ]
+}

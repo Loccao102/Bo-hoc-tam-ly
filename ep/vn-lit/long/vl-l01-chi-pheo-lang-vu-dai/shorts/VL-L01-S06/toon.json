@@ -1,0 +1,352 @@
+{
+  "id": "VL-L01-S06",
+  "channel": "vn-lit",
+  "format": "short",
+  "era": "vu_dai_1940",
+  "shortTopic": "Chí Phèo",
+  "title": "Bức tường định kiến của bà cô Thị Nở & câu hỏi \"Ai cho tao lương thiện?\"",
+  "hookBanner": "AI CHO TAO LƯƠNG THIỆN?",
+  "longHubId": "VL-L01",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2288,
+  "sliceSource": {
+    "longId": "VL-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "sliceId": "VL-L01-S06",
+    "startBeat": "b41",
+    "endBeat": "b46",
+    "startSec": 435.8821,
+    "endSec": 508.0203,
+    "audioMode": "sliced_from_long"
+  },
+  "beats": [
+    {
+      "id": "b41",
+      "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
+      "startFrame": 0,
+      "durationFrames": 358,
+      "stage": "vu_dai_village",
+      "shot": "ots_left",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Bà cô mắng xối xả: đàn ông chết hết rồi sao mà lại đi lấy thằng chỉ biết rạch mặt ăn vạ! Bà đâu thèm biết Chí vừa tỉnh rượu, vừa rơi nước mắt trước bát cháo hành ấm nóng. Người ta chỉ nhìn cái nhãn dán cũ mà chẳng bao giờ buồn hỏi người bên trong đã đổi thay chưa.",
+      "lines": [
+        {
+          "text": "Bà cô mắng xối xả: đàn ông chết hết rồi sao mà lại đi lấy thằng chỉ biết rạch mặt ăn vạ!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Bà đâu thèm biết Chí vừa tỉnh rượu, vừa rơi nước mắt trước bát cháo hành ấm nóng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Người ta chỉ nhìn cái nhãn dán cũ mà chẳng bao giờ buồn hỏi người bên trong đã đổi thay chưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [
+        {
+          "preset": "thi_no",
+          "x": 169,
+          "mood": "sad",
+          "seed": 4
+        },
+        {
+          "preset": "dan_lang",
+          "label": "Bà cô Thị Nở",
+          "x": 686,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "point_up",
+          "talk": true,
+          "showLabel": true,
+          "seed": 8
+        }
+      ],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "hookBanner": "AI CHO TAO LƯƠNG THIỆN?"
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
+      "startFrame": 358,
+      "durationFrames": 337,
+      "stage": "quote_night",
+      "shot": "spotlight_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Thị Nở quay lại trút hết cơn giận, hất đổ toàn bộ hy vọng mong manh vừa nhen nhóm. Cánh cửa làm người vừa hé mở một chút, nay lập tức đóng sầm lại ngay trước mặt Chí. Ngoài trời vẫn còn thoang thoảng mùi cháo hành của buổi sáng hy vọng vừa tan vỡ.",
+      "lines": [
+        {
+          "text": "Thị Nở quay lại trút hết cơn giận, hất đổ toàn bộ hy vọng mong manh vừa nhen nhóm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cánh cửa làm người vừa hé mở một chút, nay lập tức đóng sầm lại ngay trước mặt Chí.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ngoài trời vẫn còn thoang thoảng mùi cháo hành của buổi sáng hy vọng vừa tan vỡ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.46
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "sad",
+          "action": "idle",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "ambience": "rain_night",
+      "foley": [
+        "heartbeat"
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "vu_dai_1940",
+        "mood": "sad",
+        "prop": "book",
+        "bubbleText": "Đau quá trời...",
+        "delayFrames": 48
+      }
+    },
+    {
+      "id": "b43",
+      "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
+      "startFrame": 695,
+      "durationFrames": 359,
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Chí tìm ngay đến rượu để quên đi, đúng như cách hắn vẫn chạy trốn suốt bao năm qua. Nhưng bi kịch cay đắng lên tới đỉnh điểm: càng uống rượu, hắn lại càng tỉnh táo hơn! Hắn ôm mặt khóc rưng rức. Rượu không còn đủ sức ru ngủ phần lương tri vừa thức dậy nữa.",
+      "lines": [
+        {
+          "text": "Chí tìm ngay đến rượu để quên đi, đúng như cách hắn vẫn chạy trốn suốt bao năm qua.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Nhưng bi kịch cay đắng lên tới đỉnh điểm: càng uống rượu, hắn lại càng tỉnh táo hơn!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        },
+        {
+          "text": "Hắn ôm mặt khóc rưng rức. Rượu không còn đủ sức ru ngủ phần lương tri vừa thức dậy nữa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.46
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "sad",
+          "action": "idle",
+          "prop": "wine_jug",
+          "talk": false,
+          "seed": 10
+        }
+      ],
+      "ambience": "rain_night",
+      "foley": [
+        "heartbeat"
+      ],
+      "burstColors": {
+        "bg": "#1E1B4B",
+        "ray": "#312E81"
+      }
+    },
+    {
+      "id": "b44",
+      "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
+      "startFrame": 1054,
+      "durationFrames": 386,
+      "stage": "vu_dai_village",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Chí xách con dao nhọn lao ra khỏi lều, ban đầu định chạy sang nhà bà cô Thị Nở trả thù. Nhưng giữa cơn tỉnh táo đến lạnh người, bước chân hắn đột ngột rẽ ngoặt sang hướng khác. Hắn không đến nhà bà cô, mà đi thẳng tới đúng nhà Bá Kiến — gọi đúng tên gốc rễ bi kịch!",
+      "lines": [
+        {
+          "text": "Chí xách con dao nhọn lao ra khỏi lều, ban đầu định chạy sang nhà bà cô Thị Nở trả thù.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Nhưng giữa cơn tỉnh táo đến lạnh người, bước chân hắn đột ngột rẽ ngoặt sang hướng khác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.3
+        },
+        {
+          "text": "Hắn không đến nhà bà cô, mà đi thẳng tới đúng nhà Bá Kiến — gọi đúng tên gốc rễ bi kịch!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.46
+        }
+      ],
+      "actors": [],
+      "ambience": "rain_night",
+      "foley": [
+        "heartbeat",
+        "boom"
+      ],
+      "chase": {
+        "chaser": {
+          "preset": "chi_pheo",
+          "label": "Chí Phèo",
+          "mood": "angry",
+          "prop": "sword"
+        },
+        "runner": {
+          "preset": "ba_kien",
+          "label": "Bá Kiến",
+          "mood": "shocked",
+          "prop": "fan"
+        },
+        "bannerText": "XÁCH DAO SANG ĐÚNG NHÀ BÁ KIẾN!"
+      }
+    },
+    {
+      "id": "b45",
+      "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
+      "startFrame": 1440,
+      "durationFrames": 338,
+      "stage": "vu_dai_village",
+      "shot": "custom_scene",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Hãy nhìn lại cả bốn tầng áp bức đã khép vòng vây không chừa một khe hở nào. Tầng cường hào thao túng, tầng nhà tù thực dân, và tầng tha hóa biến nạn nhân thành tay sai. Tầng cuối cùng nghiệt ngã nhất: bức tường định kiến của cả làng xã khóa chặt lối về.",
+      "lines": [
+        {
+          "text": "Hãy nhìn lại cả bốn tầng áp bức đã khép vòng vây không chừa một khe hở nào.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Tầng cường hào thao túng, tầng nhà tù thực dân, và tầng tha hóa biến nạn nhân thành tay sai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Tầng cuối cùng nghiệt ngã nhất: bức tường định kiến của cả làng xã khóa chặt lối về.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "customScene": "vl_l01_so_do_vu_dai"
+    },
+    {
+      "id": "b46",
+      "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
+      "startFrame": 1778,
+      "durationFrames": 393,
+      "stage": "quote_night",
+      "shot": "court_tribunal",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Đứng giữa sân nhà Bá Kiến, Chí Phèo gào lên câu hỏi xé lòng nhất nền văn học Việt Nam. Tao muốn làm người lương thiện. Nhưng ai cho tao lương thiện? Làm sao mất được vết sẹo trên mặt? Không một ai trả lời được. Chí vung dao kết liễu Bá Kiến, rồi tự kết liễu chính đời mình.",
+      "lines": [
+        {
+          "text": "Đứng giữa sân nhà Bá Kiến, Chí Phèo gào lên câu hỏi xé lòng nhất nền văn học Việt Nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.34
+        },
+        {
+          "text": "Tao muốn làm người lương thiện. Nhưng ai cho tao lương thiện? Làm sao mất được vết sẹo trên mặt?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.52
+        },
+        {
+          "text": "Không một ai trả lời được. Chí vung dao kết liễu Bá Kiến, rồi tự kết liễu chính đời mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.56
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "record_scratch",
+        "gong"
+      ],
+      "musicCut": true,
+      "tribunal": {
+        "judge": {
+          "preset": "ba_kien",
+          "mood": "shocked",
+          "action": "panic_wave",
+          "prop": "none"
+        },
+        "accused": {
+          "preset": "chi_pheo",
+          "mood": "angry",
+          "action": "talk",
+          "prop": "sword",
+          "talk": true
+        },
+        "headline": "“Tao muốn làm người lương thiện... Ai cho tao lương thiện?”",
+        "verdictBadge": "KHÔNG LỐI THOÁT!"
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 2171,
+      "durationFrames": 117,
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "lines": [
+        {
+          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "card": {
+        "type": "memorial",
+        "kicker": "XEM TIẾP TRỌN BỘ",
+        "title": "Chí Phèo",
+        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
+    }
+  ]
+}

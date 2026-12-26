@@ -1,0 +1,404 @@
+{
+  "id": "VL-L01-S05",
+  "channel": "vn-lit",
+  "format": "short",
+  "era": "vu_dai_1940",
+  "shortTopic": "Chí Phèo",
+  "title": "Buổi sáng tỉnh rượu & bát cháo hành đầu tiên cứu lấy phần người",
+  "hookBanner": "BÁT CHÁO HÀNH ĐẦU TIÊN TRONG ĐỜI",
+  "longHubId": "VL-L01",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2292,
+  "sliceSource": {
+    "longId": "VL-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "sliceId": "VL-L01-S05",
+    "startBeat": "b31",
+    "endBeat": "b36",
+    "startSec": 326.1821,
+    "endSec": 398.6135,
+    "audioMode": "sliced_from_long"
+  },
+  "beats": [
+    {
+      "id": "b31",
+      "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
+      "startFrame": 0,
+      "durationFrames": 364,
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Sáng hôm sau tỉnh dậy, lần đầu tiên sau bao năm dài đằng đẵng, Chí hết say thật sự. Hắn nghe rõ tiếng chim hót ríu rít ngoài trời, tiếng người đi chợ cười nói râm ran. Cả tiếng anh thuyền chài gõ mái chèo đuổi cá ngoài sông cũng vọng vào trong lều rõ mồn một.",
+      "lines": [
+        {
+          "text": "Sáng hôm sau tỉnh dậy, lần đầu tiên sau bao năm dài đằng đẵng, Chí hết say thật sự.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hắn nghe rõ tiếng chim hót ríu rít ngoài trời, tiếng người đi chợ cười nói râm ran.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cả tiếng anh thuyền chài gõ mái chèo đuổi cá ngoài sông cũng vọng vào trong lều rõ mồn một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo",
+          "x": 371,
+          "scale": 1.05,
+          "mood": "thinking",
+          "action": "idle",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "thi_no",
+          "x": 698,
+          "scale": 1.05,
+          "facing": -1,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "bowl",
+          "showLabel": true,
+          "seed": 4
+        }
+      ],
+      "ambience": "crickets_village",
+      "foley": [
+        "whoosh"
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "vu_dai_1940",
+        "mood": "happy",
+        "prop": "book",
+        "bubbleText": "Ấm lòng ghê!",
+        "delayFrames": 50
+      },
+      "hookBanner": "BÁT CHÁO HÀNH ĐẦU TIÊN TRONG ĐỜI"
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
+      "startFrame": 364,
+      "durationFrames": 375,
+      "stage": "vu_dai_village",
+      "shot": "thought_bubble",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Những âm thanh đời thường ấy bao năm Chí điếc đặc, giờ nghe lại bỗng nhiên thấy sợ. Hắn sợ tuổi già đã sồng sộc tới ngoài cửa, sợ đói rét, sợ ốm đau khi thân xác tàn tạ. Và đáng sợ hơn tất cả là nỗi cô độc của một đời người chẳng có ai ở bên cạnh.",
+      "lines": [
+        {
+          "text": "Những âm thanh đời thường ấy bao năm Chí điếc đặc, giờ nghe lại bỗng nhiên thấy sợ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hắn sợ tuổi già đã sồng sộc tới ngoài cửa, sợ đói rét, sợ ốm đau khi thân xác tàn tạ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Và đáng sợ hơn tất cả là nỗi cô độc của một đời người chẳng có ai ở bên cạnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "pop"
+      ],
+      "thought": {
+        "thinker": {
+          "preset": "chi_pheo",
+          "mood": "sad",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "chi_pheo_young",
+          "mood": "thinking",
+          "action": "idle"
+        },
+        "bubbleText": "Trời ơi, mình sợ già, sợ ốm, sợ cô độc...",
+        "bubbleStyle": "thought"
+      }
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
+      "startFrame": 739,
+      "durationFrames": 361,
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Ngay đúng lúc yếu mềm và chênh vênh nhất, Thị Nở lại bê vào một bát cháo hành bốc khói. Không lời giáo điều cao siêu, không tiền bạc ban phát, chỉ có chút tình thương mộc mạc. Thứ bé nhỏ ấy làm được điều mà cả nhà tù lẫn xã hội rộng lớn đều hoàn toàn bó tay.",
+      "lines": [
+        {
+          "text": "Ngay đúng lúc yếu mềm và chênh vênh nhất, Thị Nở lại bê vào một bát cháo hành bốc khói.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Không lời giáo điều cao siêu, không tiền bạc ban phát, chỉ có chút tình thương mộc mạc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Thứ bé nhỏ ấy làm được điều mà cả nhà tù lẫn xã hội rộng lớn đều hoàn toàn bó tay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/rice_congee.jpg",
+        "photoTitle": "Bát cháo hành nóng — biểu tượng tình người",
+        "sourceLabel": "Tư liệu minh họa",
+        "stampText": "TÌNH NGƯỜI",
+        "noteText": "Lần đầu tiên trong đời, Chí được cho mà không phải đi đòi hay đi cướp.",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "bowl",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
+      "startFrame": 1100,
+      "durationFrames": 357,
+      "stage": "vu_dai_village",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Đọc tới đoạn này nổi da gà luôn. Đây là lần đầu tiên Chí được cho mà chẳng phải cướp. Nhìn làn khói cháo bay nghi ngút, mắt gã lưu manh bỗng rưng rưng rồi ầng ậc nước. Con quỷ dữ khét tiếng làng Vũ Đại bỗng khóc như đứa trẻ vừa tìm lại được hơi ấm.",
+      "lines": [
+        {
+          "text": "Đọc tới đoạn này nổi da gà luôn. Đây là lần đầu tiên Chí được cho mà chẳng phải cướp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.32
+        },
+        {
+          "text": "Nhìn làn khói cháo bay nghi ngút, mắt gã lưu manh bỗng rưng rưng rồi ầng ậc nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.34
+        },
+        {
+          "text": "Con quỷ dữ khét tiếng làng Vũ Đại bỗng khóc như đứa trẻ vừa tìm lại được hơi ấm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.48
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "sad",
+          "action": "idle",
+          "prop": "bowl",
+          "talk": false,
+          "seed": 2
+        }
+      ],
+      "foley": [
+        "heartbeat"
+      ],
+      "musicCut": true,
+      "burstColors": {
+        "bg": "#92400E",
+        "ray": "#FCD34D"
+      }
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
+      "startFrame": 1457,
+      "durationFrames": 374,
+      "stage": "sunset_memorial",
+      "shot": "spotlight_stage",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "narration": "Bát cháo hành không chỉ giải cảm, nó đánh tan lớp men rượu và căm hận phủ kín tâm hồn. Nó đánh thức một khát khao cháy bỏng: Chí thật sự muốn làm hòa với tất cả mọi người. Hắn tin rằng chỉ cần có Thị Nở, cả làng Vũ Đại rồi sẽ dần mở cửa đón mình về.",
+      "lines": [
+        {
+          "text": "Bát cháo hành không chỉ giải cảm, nó đánh tan lớp men rượu và căm hận phủ kín tâm hồn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nó đánh thức một khát khao cháy bỏng: Chí thật sự muốn làm hòa với tất cả mọi người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hắn tin rằng chỉ cần có Thị Nở, cả làng Vũ Đại rồi sẽ dần mở cửa đón mình về.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "idle",
+          "prop": "bowl",
+          "showLabel": true,
+          "seed": 3
+        }
+      ],
+      "ambience": "crickets_village",
+      "foley": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
+      "startFrame": 1831,
+      "durationFrames": 344,
+      "stage": "vu_dai_village",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Tự dưng Chí Phèo trở nên hiền khô, dễ thương và đáng thương đến mức khó tin. Hắn húp cháo nóng, nhìn Thị Nở tủm tỉm cười rồi rụt rè hỏi chuyện sống chung như vợ chồng. Hai con người xấu xí bỗng ngây ngô như một đôi tình nhân mới chớm biết yêu nhau.",
+      "lines": [
+        {
+          "text": "Tự dưng Chí Phèo trở nên hiền khô, dễ thương và đáng thương đến mức khó tin.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hắn húp cháo nóng, nhìn Thị Nở tủm tỉm cười rồi rụt rè hỏi chuyện sống chung như vợ chồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hai con người xấu xí bỗng ngây ngô như một đôi tình nhân mới chớm biết yêu nhau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "pop"
+      ],
+      "panels": [
+        {
+          "bgColor": "#FEF3C7",
+          "caption": "1. Húp cháo nóng",
+          "sfxText": "Ấm!",
+          "sfxColor": "#D97706",
+          "actors": [
+            {
+              "preset": "chi_pheo",
+              "mood": "happy",
+              "prop": "bowl",
+              "scale": 1.24,
+              "seed": 1
+            }
+          ]
+        },
+        {
+          "bgColor": "#FCE7F3",
+          "caption": "2. Thị Nở tủm tỉm",
+          "sfxText": "Hì!",
+          "sfxColor": "#DB2777",
+          "actors": [
+            {
+              "preset": "thi_no",
+              "mood": "happy",
+              "action": "nod",
+              "scale": 1.24,
+              "seed": 2
+            }
+          ]
+        },
+        {
+          "bgColor": "#DCFCE7",
+          "caption": "3. Mơ một mái ấm",
+          "sfxText": "Mơ!",
+          "sfxColor": "#15803D",
+          "actors": [
+            {
+              "preset": "chi_pheo_young",
+              "dx": -0.35,
+              "mood": "happy",
+              "scale": 1.0,
+              "seed": 3
+            },
+            {
+              "preset": "thi_no",
+              "dx": 0.35,
+              "mood": "happy",
+              "facing": -1,
+              "scale": 1.0,
+              "seed": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 2175,
+      "durationFrames": 117,
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "lines": [
+        {
+          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "card": {
+        "type": "memorial",
+        "kicker": "XEM TIẾP TRỌN BỘ",
+        "title": "Chí Phèo",
+        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
+    }
+  ]
+}

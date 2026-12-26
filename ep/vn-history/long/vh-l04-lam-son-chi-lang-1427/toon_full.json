@@ -1,0 +1,3021 @@
+{
+  "id": "VH-L04",
+  "channel": "vn-history",
+  "format": "long",
+  "era": "le_so_dynasty",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Lam Sơn & Chi Lăng 1427",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 27517,
+  "title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+  "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VH-L04-S01",
+      "targetDay": 1,
+      "title": "Nước mất, Lê Lợi từ chối làm quan & hội thề mười chín người",
+      "hookBanner": "19 NGƯỜI THỀ ĐÁNH CẢ ĐẾ CHẾ MINH?!",
+      "startBeat": "b02",
+      "endBeat": "b06",
+      "ctaLine": "Xem tập full Lam Sơn & Chi Lăng 1427 ở liên kết!"
+    },
+    {
+      "id": "VH-L04-S02",
+      "targetDay": 2,
+      "title": "Núi Chí Linh đói khát & Lê Lai mặc áo vua cứu chúa",
+      "hookBanner": "LÊ LAI MẶC ÁO VUA ĐI CHẾT THAY CHÚA",
+      "startBeat": "b10",
+      "endBeat": "b14",
+      "ctaLine": "Xem tập full Lam Sơn & Chi Lăng 1427 ở liên kết!"
+    },
+    {
+      "id": "VH-L04-S03",
+      "targetDay": 3,
+      "title": "Nguyễn Trãi & tâm công: đánh vào lòng người",
+      "hookBanner": "TÂM CÔNG LÀ GÌ MÀ THẮNG CẢ THÀNH TRÌ?",
+      "startBeat": "b19",
+      "endBeat": "b23",
+      "ctaLine": "Xem tập full Lam Sơn & Chi Lăng 1427 ở liên kết!"
+    },
+    {
+      "id": "VH-L04-S04",
+      "targetDay": 4,
+      "title": "Chi Lăng: chiếc chai chết người cho viện binh nhà Minh",
+      "hookBanner": "CHI LĂNG: CÁI CHAI NHỐT 10 VẠN QUÂN",
+      "startBeat": "b27",
+      "endBeat": "b31",
+      "ctaLine": "Xem tập full Lam Sơn & Chi Lăng 1427 ở liên kết!"
+    },
+    {
+      "id": "VH-L04-S05",
+      "targetDay": 5,
+      "title": "Liễu Thăng sa lầy Mã Yên & viện binh tan vỡ",
+      "hookBanner": "LIỄU THĂNG BỊ CHÉM CHỈ SAU VÀI CANH GIỜ",
+      "startBeat": "b32",
+      "endBeat": "b35",
+      "ctaLine": "Xem tập full Lam Sơn & Chi Lăng 1427 ở liên kết!"
+    },
+    {
+      "id": "VH-L04-S06",
+      "targetDay": 6,
+      "title": "Xương Giang, Vương Thông & hội thề Đông Quan",
+      "hookBanner": "THẮNG RỒI VẪN CHO ĐỊCH ĐƯỜNG VỀ: VÌ SAO?",
+      "startBeat": "b37",
+      "endBeat": "b42",
+      "ctaLine": "Xem tập full Lam Sơn & Chi Lăng 1427 ở liên kết!"
+    },
+    {
+      "id": "VH-L04-S07",
+      "targetDay": 7,
+      "title": "Bình Ngô Đại Cáo & ba bài học cho tuổi trẻ",
+      "hookBanner": "BÌNH NGÔ ĐẠI CÁO: NỔI DA GÀ TỪNG CHỮ",
+      "startBeat": "b46",
+      "endBeat": "b50",
+      "ctaLine": "Xem tập full Lam Sơn & Chi Lăng 1427 ở liên kết!"
+    }
+  ],
+  "beats": [
+    {
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "solemn",
+      "narration": "Một cuộc khởi nghĩa phải ăn rễ cây, trốn trong rừng núi suốt nhiều năm liền. Vậy mà cuối cùng vẫn đánh sụp cả đế chế nhà Minh hùng mạnh. Đấy chính là mười năm Lam Sơn. Một câu chuyện về sự lì đòn đến khó tin.",
+      "ambience": "wind",
+      "foley": [
+        "boom"
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 960,
+          "mood": "determined",
+          "action": "point_up",
+          "prop": "sword",
+          "facing": 1,
+          "scale": 1.14,
+          "talk": true,
+          "seed": 84,
+          "label": "Lê Lợi"
+        }
+      ],
+      "musicCut": true,
+      "id": "intro01",
+      "chapter": "Mở đầu",
+      "lines": [
+        {
+          "text": "Một cuộc khởi nghĩa phải ăn rễ cây, trốn trong rừng núi suốt nhiều năm liền.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà cuối cùng vẫn đánh sụp cả đế chế nhà Minh hùng mạnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đấy chính là mười năm Lam Sơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một câu chuyện về sự lì đòn đến khó tin.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "durationFrames": 483,
+      "startFrame": 0
+    },
+    {
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Chào mừng bạn quay lại với Bò Học Lịch Sử. Hôm nay mình sẽ tóm gọn trọn vẹn mười năm khởi nghĩa Lam Sơn dễ hiểu như xem phim. Từ hội thề Lũng Nhai, giai đoạn đói khát núi Chí Linh, bước ngoặt Nghệ An, cho tới bẫy núi Chi Lăng và áng văn Bình Ngô Đại Cáo. Sẵn sàng chưa, vào việc ngay nào!",
+      "foley": [
+        "chalk"
+      ],
+      "actors": [],
+      "chalkboard": {
+        "title": "HÀNH TRÌNH 10 NĂM LAM SƠN (1418–1427)",
+        "subtitle": "Từ lực lượng nhỏ bé đến chiến thắng Chi Lăng – Xương Giang",
+        "bullets": [
+          "Hội thề Lũng Nhai & những năm tháng Chí Linh",
+          "Bước ngoặt tiến vào Nghệ An tạo bàn đạp",
+          "Bẫy Chi Lăng diệt Liễu Thăng & Hội thề Đông Quan"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "intro02",
+      "chapter": "Mở đầu",
+      "lines": [
+        {
+          "text": "Chào mừng bạn quay lại với Bò Học Lịch Sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay mình sẽ tóm gọn trọn vẹn mười năm khởi nghĩa Lam Sơn dễ hiểu như xem phim.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ hội thề Lũng Nhai, giai đoạn đói khát núi Chí Linh, bước ngoặt Nghệ An, cho tới bẫy núi Chi Lăng và áng văn Bình Ngô Đại Cáo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sẵn sàng chưa, vào việc ngay nào!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "durationFrames": 660,
+      "startFrame": 483
+    },
+    {
+      "id": "b01",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 1143,
+      "durationFrames": 100,
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương một. Mất nước, và hội thề Lũng Nhai.",
+      "lines": [
+        {
+          "text": "Chương một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        },
+        {
+          "text": "Mất nước, và hội thề Lũng Nhai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "LAM SƠN · CHI LĂNG 1427",
+        "title": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+        "subtitle": "Lam Sơn · 1407–1418"
+      }
+    },
+    {
+      "id": "b02",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 1243,
+      "durationFrames": 602,
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Nếu bạn nghĩ lịch sử chỉ là học thuộc năm tháng và tên người, hôm nay mình xin phép đổi suy nghĩ của bạn. Mười năm khởi nghĩa Lam Sơn thật ra là một bộ phim sinh tồn: đói, phản bội, hy sinh, rồi lật kèo ở ải Chi Lăng. Mình kể trọn trong mười bốn phút, bạn ngồi cho chắc nhé!",
+      "lines": [
+        {
+          "text": "Nếu bạn nghĩ lịch sử chỉ là học thuộc năm tháng và tên người, hôm nay mình xin phép đổi suy nghĩ của bạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mười năm khởi nghĩa Lam Sơn thật ra là một bộ phim sinh tồn: đói, phản bội, hy sinh, rồi lật kèo ở ải Chi Lăng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mình kể trọn trong mười bốn phút, bạn ngồi cho chắc nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 700,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "book",
+          "talk": true,
+          "label": "Bò Sử Gia",
+          "flagText": "GEN Z HỌC SỬ",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 1240,
+          "scale": 1.55,
+          "mood": "thinking",
+          "action": "idle",
+          "facing": -1,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "le_so_dynasty",
+        "mood": "happy",
+        "prop": "book",
+        "bubbleText": "Bắt đầu nào!",
+        "delayFrames": 54
+      },
+      "foley": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": "b03",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 1845,
+      "durationFrames": 527,
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Quay về năm một nghìn bốn trăm lẻ bảy. Nhà Hồ thất bại, quân Minh tràn vào và biến nước Đại Ngu thành một quận của chúng. Chúng đốt sách, bắt thợ giỏi mang về Kim Lăng, đánh thuế đến cả muối và cá. Dân ta bị bóp nghẹt đúng nghĩa luôn đó.",
+      "lines": [
+        {
+          "text": "Quay về năm một nghìn bốn trăm lẻ bảy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nhà Hồ thất bại, quân Minh tràn vào và biến nước Đại Ngu thành một quận của chúng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chúng đốt sách, bắt thợ giỏi mang về Kim Lăng, đánh thuế đến cả muối và cá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Dân ta bị bóp nghẹt đúng nghĩa luôn đó.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "chalk_write"
+      ],
+      "timeline": {
+        "title": "Đại Việt Dưới Ách Nhà Minh",
+        "nodes": [
+          {
+            "year": "1407",
+            "label": "Nhà Hồ thất bại",
+            "detail": "Quân Minh chiếm nước ta",
+            "isHighlight": true
+          },
+          {
+            "year": "1407–1417",
+            "label": "Cai trị hà khắc",
+            "detail": "Đốt sách, bắt thợ, nặng thuế"
+          },
+          {
+            "year": "Lam Sơn",
+            "label": "Lê Lợi chiêu mộ người tài",
+            "detail": "Hào trưởng được dân mến phục"
+          },
+          {
+            "year": "1416",
+            "label": "Hội thề Lũng Nhai",
+            "detail": "Mười chín người thề sống chết"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "sad",
+          "action": "walk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 2372,
+      "durationFrames": 473,
+      "stage": "quote_night",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "narration": "Ở Lam Sơn, Thanh Hóa, có ông Lê Lợi, một hào trưởng giàu có, được dân quanh vùng mến phục. Quân Minh nhiều lần dụ ông ra làm quan. Ông từ chối thẳng, vì ông biết một người cúi đầu thì cả vùng sẽ phải cúi đầu theo.",
+      "lines": [
+        {
+          "text": "Ở Lam Sơn, Thanh Hóa, có ông Lê Lợi, một hào trưởng giàu có, được dân quanh vùng mến phục.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh nhiều lần dụ ông ra làm quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông từ chối thẳng, vì ông biết một người cúi đầu thì cả vùng sẽ phải cúi đầu theo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 680,
+          "scale": 1.55,
+          "mood": "thinking",
+          "action": "talk",
+          "talk": true,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "yuan_soldier",
+          "x": 1240,
+          "scale": 1.55,
+          "mood": "smug",
+          "action": "talk",
+          "talk": true,
+          "facing": -1,
+          "label": "Quan nhà Minh",
+          "flagText": "DỤ LÀM QUAN",
+          "showLabel": true,
+          "seed": 3
+        }
+      ],
+      "flashbackYear": "LAM SƠN · THỜI TRẺ",
+      "foley": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 2845,
+      "durationFrames": 501,
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Làm quan cho giặc thì sướng thật đó, ruộng đất, bổng lộc không thiếu. Nhưng Lê Lợi nhìn thấy người làng đói rách, thấy cha ông bị coi như cỏ rác. Một người có tất cả mà vẫn chọn đánh cược mạng sống, đó mới gọi là khí chất thủ lĩnh.",
+      "lines": [
+        {
+          "text": "Làm quan cho giặc thì sướng thật đó, ruộng đất, bổng lộc không thiếu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nhưng Lê Lợi nhìn thấy người làng đói rách, thấy cha ông bị coi như cỏ rác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một người có tất cả mà vẫn chọn đánh cược mạng sống, đó mới gọi là khí chất thủ lĩnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 960,
+          "scale": 1.9,
+          "mood": "angry",
+          "action": "talk",
+          "talk": true,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "burstColors": {
+        "bg": "#450A0A",
+        "ray": "#7F1D1D"
+      }
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 3346,
+      "durationFrames": 574,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "narration": "Giờ học từ vựng nhanh nè. Hội thề nghĩa là cùng nhau thề trước trời đất, thường uống máu ăn thề, đã thề là không còn đường lui. Hào trưởng là người đứng đầu một vùng, vừa giàu vừa có tiếng nói. Còn khởi nghĩa là dân đứng lên chống kẻ cai trị bằng sức của chính mình.",
+      "lines": [
+        {
+          "text": "Giờ học từ vựng nhanh nè.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hội thề nghĩa là cùng nhau thề trước trời đất, thường uống máu ăn thề, đã thề là không còn đường lui.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hào trưởng là người đứng đầu một vùng, vừa giàu vừa có tiếng nói.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Còn khởi nghĩa là dân đứng lên chống kẻ cai trị bằng sức của chính mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "chalk_write"
+      ],
+      "chalkboard": {
+        "title": "Từ Vựng Gen Z Học Sử",
+        "subtitle": "HIỂU ĐÚNG TRONG MỘT PHÚT",
+        "bullets": [
+          "Hội thề: Cùng thề trước trời đất, thề là không đường lui",
+          "Hào trưởng: Người đứng đầu một vùng, giàu và có uy tín",
+          "Khởi nghĩa: Dân tự đứng lên chống kẻ cai trị",
+          "Đô hộ: Nước ngoài chiếm đóng và cai trị trực tiếp"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 3920,
+      "durationFrames": 547,
+      "stage": "atlas_studio",
+      "shot": "comic_triptych",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Năm một nghìn bốn trăm mười sáu, tại Lũng Nhai, Lê Lợi cùng mười chín người thân tín làm lễ thề. Họ cùng nguyện sống chết có nhau, đuổi giặc Minh cứu dân. Mười chín người thôi đó, cố nhớ con số này nhé, vì nó nhỏ xíu so với đạo quân sắp phải đối đầu.",
+      "lines": [
+        {
+          "text": "Năm một nghìn bốn trăm mười sáu, tại Lũng Nhai, Lê Lợi cùng mười chín người thân tín làm lễ thề.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Họ cùng nguyện sống chết có nhau, đuổi giặc Minh cứu dân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mười chín người thôi đó, cố nhớ con số này nhé, vì nó nhỏ xíu so với đạo quân sắp phải đối đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#451A03",
+          "caption": "1. Họp kín ở Lũng Nhai",
+          "sfxText": "Suỵt!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "vua_thai_tong",
+              "scale": 1.2,
+              "mood": "thinking",
+              "action": "talk",
+              "label": "Lê Lợi",
+              "flagText": "BÌNH ĐỊNH VƯƠNG",
+              "showLabel": true,
+              "seed": 1
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "2. Uống máu thề",
+          "sfxText": "Thề!",
+          "sfxColor": "#FCA5A5",
+          "actors": [
+            {
+              "preset": "linh_gac",
+              "scale": 1.2,
+              "mood": "angry",
+              "action": "nod",
+              "label": "Nghĩa quân Lam Sơn",
+              "flagText": "ĐỒNG TÂM",
+              "showLabel": true,
+              "seed": 2
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E293B",
+          "caption": "3. Mười chín người, một ý chí",
+          "sfxText": "Đồng lòng!",
+          "sfxColor": "#86EFAC",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "scale": 1.2,
+              "mood": "happy",
+              "action": "nod",
+              "label": "Lê Lai",
+              "flagText": "ÁO BÀO THAY CHÚA",
+              "showLabel": true,
+              "seed": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
+      "startFrame": 4467,
+      "durationFrames": 555,
+      "stage": "atlas_studio",
+      "shot": "ots_left",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Đầu năm một nghìn bốn trăm mười tám, Lê Lợi xưng là Bình Định Vương và chính thức dựng cờ. Nghe oai vậy thôi, chứ lực lượng lúc đó chỉ vài nghìn người, vũ khí thô sơ. Phía bên kia là cả đế chế Minh với hàng chục vạn quân. Nhìn đâu cũng thấy thế yếu.",
+      "lines": [
+        {
+          "text": "Đầu năm một nghìn bốn trăm mười tám, Lê Lợi xưng là Bình Định Vương và chính thức dựng cờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghe oai vậy thôi, chứ lực lượng lúc đó chỉ vài nghìn người, vũ khí thô sơ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Phía bên kia là cả đế chế Minh với hàng chục vạn quân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nhìn đâu cũng thấy thế yếu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 600,
+          "scale": 1.55,
+          "mood": "thinking",
+          "action": "talk",
+          "talk": true,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "linh_gac",
+          "x": 1280,
+          "scale": 1.55,
+          "mood": "sad",
+          "action": "idle",
+          "facing": -1,
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 2
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 5022,
+      "durationFrames": 100,
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương hai. Đói khát núi Chí Linh, và Lê Lai cứu chúa.",
+      "lines": [
+        {
+          "text": "Chương hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        },
+        {
+          "text": "Đói khát núi Chí Linh, và Lê Lai cứu chúa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "LAM SƠN · CHI LĂNG 1427",
+        "title": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+        "subtitle": "Chí Linh · 1418–1423"
+      }
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 5122,
+      "durationFrames": 518,
+      "stage": "atlas_studio",
+      "shot": "side_scroll_chase",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Khởi đầu không hề màu hồng. Quân Minh biết tin liền kéo quân tiễu trừ, nghĩa quân bị đánh bất ngờ, phải bỏ căn cứ, vừa đánh vừa chạy. Họ lên núi Chí Linh, nơi rừng sâu hiểm trở. Quân giặc càng truy, nghĩa quân càng lùi, lùi đến tận chân tường.",
+      "lines": [
+        {
+          "text": "Khởi đầu không hề màu hồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh biết tin liền kéo quân tiễu trừ, nghĩa quân bị đánh bất ngờ, phải bỏ căn cứ, vừa đánh vừa chạy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Họ lên núi Chí Linh, nơi rừng sâu hiểm trở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân giặc càng truy, nghĩa quân càng lùi, lùi đến tận chân tường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "yuan_soldier",
+          "label": "Quân Minh truy kích",
+          "mood": "angry"
+        },
+        "runner": {
+          "preset": "linh_gac",
+          "label": "Nghĩa quân rút lui",
+          "mood": "sweat_panic"
+        },
+        "bannerText": "BỊ TRUY ĐUỔI · LÙI LÊN NÚI CHÍ LINH"
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Chạy thôi!",
+        "delayFrames": 50
+      },
+      "foley": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 5640,
+      "durationFrames": 547,
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Rồi quân Minh bao vây chặt cả ngọn núi, giống như mắt thần nhìn xuống, không để lọt một ai. Trong rừng chẳng còn gì ăn, người ta nhai rau rừng, củ mài, thậm chí chia nhau từng nắm muối. Có lúc Lê Lợi bước đi mà tự hỏi, liệu mình còn cứu được ai không.",
+      "lines": [
+        {
+          "text": "Rồi quân Minh bao vây chặt cả ngọn núi, giống như mắt thần nhìn xuống, không để lọt một ai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Trong rừng chẳng còn gì ăn, người ta nhai rau rừng, củ mài, thậm chí chia nhau từng nắm muối.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Có lúc Lê Lợi bước đi mà tự hỏi, liệu mình còn cứu được ai không.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "peepholeLabel": "NÚI CHÍ LINH BỊ VÂY KÍN"
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 6187,
+      "durationFrames": 491,
+      "stage": "quote_night",
+      "shot": "flashback_sepia",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Chính khoảnh khắc ngặt nghèo ấy, Lê Lai bước ra. Ông có dáng người giống Lê Lợi. Ông xin mặc áo bào của chủ tướng, dẫn quân xông ra, hô to mình là Bình Định Vương. Quân Minh tưởng bắt được thủ lĩnh, dồn hết lực lượng đuổi theo.",
+      "lines": [
+        {
+          "text": "Chính khoảnh khắc ngặt nghèo ấy, Lê Lai bước ra.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông có dáng người giống Lê Lợi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông xin mặc áo bào của chủ tướng, dẫn quân xông ra, hô to mình là Bình Định Vương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh tưởng bắt được thủ lĩnh, dồn hết lực lượng đuổi theo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 680,
+          "scale": 1.55,
+          "mood": "angry",
+          "action": "talk",
+          "prop": "none",
+          "talk": true,
+          "label": "Lê Lai",
+          "flagText": "ÁO BÀO THAY CHÚA",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 1240,
+          "scale": 1.55,
+          "mood": "shocked",
+          "action": "idle",
+          "facing": -1,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "flashbackYear": "MÙA THU NĂM MẬU TUẤT",
+      "foley": [
+        "gong"
+      ]
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 6678,
+      "durationFrames": 583,
+      "stage": "quote_night",
+      "shot": "thought_bubble",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Lê Lai chiến đấu đến cạn sức, bị bắt và bị giặc giết. Nhờ thế, Lê Lợi cùng nghĩa quân thoát khỏi vòng vây. Mình tưởng tượng Lê Lợi đứng trên núi, nhìn khói lửa phía xa mà nghẹn lời. Một người đi chết để cả cuộc khởi nghĩa được sống, món nợ ấy không bao giờ trả hết.",
+      "lines": [
+        {
+          "text": "Lê Lai chiến đấu đến cạn sức, bị bắt và bị giặc giết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nhờ thế, Lê Lợi cùng nghĩa quân thoát khỏi vòng vây.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mình tưởng tượng Lê Lợi đứng trên núi, nhìn khói lửa phía xa mà nghẹn lời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một người đi chết để cả cuộc khởi nghĩa được sống, món nợ ấy không bao giờ trả hết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "musicCut": true,
+      "thought": {
+        "thinker": {
+          "preset": "vua_thai_tong",
+          "label": "Lê Lợi",
+          "mood": "sad",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Lê Lai",
+          "mood": "happy",
+          "action": "nod"
+        },
+        "bubbleText": "Anh Lai ơi, ta sẽ không để anh chết vô ích...",
+        "bubbleStyle": "dream"
+      }
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 7261,
+      "durationFrames": 509,
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Sau đó, tình hình còn tệ hơn. Lực lượng hao mòn từng ngày, lương thực cạn kiệt. Truyền thuyết kể Lê Lợi từng cho giết cả voi, ngựa quý của mình để nuôi quân. Với một vị tướng, giết con ngựa chiến cũng giống như tự cắt tay chân mình vậy.",
+      "lines": [
+        {
+          "text": "Sau đó, tình hình còn tệ hơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lực lượng hao mòn từng ngày, lương thực cạn kiệt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Truyền thuyết kể Lê Lợi từng cho giết cả voi, ngựa quý của mình để nuôi quân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Với một vị tướng, giết con ngựa chiến cũng giống như tự cắt tay chân mình vậy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "chartHost": {
+        "title": "Những Năm Đói Khát Ở Chí Linh",
+        "subtitle": "MỨC ĐỘ KHẮC NGHIỆT · MINH HỌA",
+        "bars": [
+          {
+            "label": "Thiếu lương thực",
+            "value": 92,
+            "display": "RẤT NẶNG",
+            "highlight": true
+          },
+          {
+            "label": "Bị truy kích liên tục",
+            "value": 85,
+            "display": "NẶNG"
+          },
+          {
+            "label": "Thiếu vũ khí",
+            "value": 70,
+            "display": "TRẦM TRỌNG"
+          },
+          {
+            "label": "Tinh thần nghĩa quân",
+            "value": 88,
+            "display": "VẪN CAO",
+            "color": "#16A34A"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 7770,
+      "durationFrames": 555,
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Ở núi Chí Linh, một củ rừng có thể nặng hơn một túi vàng. Cán cân lúc ấy một bên là cái đói, một bên là lòng tin. Đói thì bóp nát bụng người, nhưng lòng tin thì giữ cả đạo quân lại. Và Lê Lợi chọn chia đều từng thứ có được cho mọi người.",
+      "lines": [
+        {
+          "text": "Ở núi Chí Linh, một củ rừng có thể nặng hơn một túi vàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cán cân lúc ấy một bên là cái đói, một bên là lòng tin.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đói thì bóp nát bụng người, nhưng lòng tin thì giữ cả đạo quân lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Và Lê Lợi chọn chia đều từng thứ có được cho mọi người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "Cán Cân Ở Núi Chí Linh",
+        "leftLabel": "Cái đói",
+        "rightLabel": "Lòng tin",
+        "tilt": -0.8
+      },
+      "foley": [
+        "gong"
+      ]
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 8325,
+      "durationFrames": 500,
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "iris",
+      "bgmMood": "playful",
+      "narration": "Bản tin nóng đêm núi rừng. Dù khốn đốn như thế, nghĩa quân vẫn không đầu hàng, cũng không tan rã. Lê Lợi ăn chung, ở chung với lính, không đặc quyền. Chính chuyện nhỏ này giúp quân sĩ tin rằng ông xứng đáng để mình liều mạng đi theo.",
+      "lines": [
+        {
+          "text": "Bản tin nóng đêm núi rừng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Dù khốn đốn như thế, nghĩa quân vẫn không đầu hàng, cũng không tan rã.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lê Lợi ăn chung, ở chung với lính, không đặc quyền.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chính chuyện nhỏ này giúp quân sĩ tin rằng ông xứng đáng để mình liều mạng đi theo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "su_gia_host",
+          "mood": "shocked",
+          "action": "talk"
+        },
+        "headline": "NÓNG: Nghĩa Quân Lam Sơn Bị Vây Vẫn Không Hàng!",
+        "ticker": "ĂN CHUNG · Ở CHUNG · KHÔNG ĐẶC QUYỀN · CHIA ĐỀU TỪNG NẮM MUỐI"
+      }
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
+      "startFrame": 8825,
+      "durationFrames": 556,
+      "stage": "atlas_studio",
+      "shot": "ots_right",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Đến năm một nghìn bốn trăm hai mươi ba, hai bên tạm giảng hòa. Lê Lợi nhận hòa nghĩa là nghỉ đánh để dưỡng sức, gọi là tạm hòa dưỡng binh, chứ không phải đầu hàng. Dân gian thì giữ lệ giỗ Lê Lai trước một ngày, theo câu hăm mốt Lê Lai, hăm hai Lê Lợi.",
+      "lines": [
+        {
+          "text": "Đến năm một nghìn bốn trăm hai mươi ba, hai bên tạm giảng hòa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lê Lợi nhận hòa nghĩa là nghỉ đánh để dưỡng sức, gọi là tạm hòa dưỡng binh, chứ không phải đầu hàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Dân gian thì giữ lệ giỗ Lê Lai trước một ngày, theo câu hăm mốt Lê Lai, hăm hai Lê Lợi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 640,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "idle",
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 1300,
+          "scale": 1.55,
+          "mood": "thinking",
+          "action": "talk",
+          "talk": true,
+          "facing": -1,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "le_so_dynasty",
+        "mood": "happy",
+        "prop": "book",
+        "bubbleText": "Nhớ ơn Lê Lai!",
+        "delayFrames": 52
+      }
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 9381,
+      "durationFrames": 100,
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương ba. Bước ngoặt Nghệ An.",
+      "lines": [
+        {
+          "text": "Chương ba.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        },
+        {
+          "text": "Bước ngoặt Nghệ An.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "LAM SƠN · CHI LĂNG 1427",
+        "title": "Chương 3: Bước Ngoặt Nghệ An",
+        "subtitle": "Nghệ An · 1424–1426"
+      }
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 9481,
+      "durationFrames": 574,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Nhân vật tiếp theo là Nguyễn Trãi, người mang đến cho cuộc khởi nghĩa một bộ não. Cha ông, Nguyễn Phi Khanh, bị giặc bắt sang Trung Hoa, và lời cha dặn là phải quay về rửa nhục cho nước. Ông tìm đến Lê Lợi, dâng kế sách Bình Ngô, mà cốt lõi nằm ở hai chữ tâm công.",
+      "lines": [
+        {
+          "text": "Nhân vật tiếp theo là Nguyễn Trãi, người mang đến cho cuộc khởi nghĩa một bộ não.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cha ông, Nguyễn Phi Khanh, bị giặc bắt sang Trung Hoa, và lời cha dặn là phải quay về rửa nhục cho nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông tìm đến Lê Lợi, dâng kế sách Bình Ngô, mà cốt lõi nằm ở hai chữ tâm công.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/nguyen_trai.jpg",
+        "photoTitle": "Nguyễn Trãi (1380–1442)",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "BỘ NÃO LAM SƠN",
+        "noteText": "Bình Ngô sách: đánh vào lòng người là thượng sách.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 10055,
+      "durationFrames": 601,
+      "stage": "atlas_studio",
+      "shot": "split_vs",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Tâm công là đánh vào lòng người. Đánh thành là dùng sức, còn tâm công là dùng chữ nghĩa và lẽ phải khiến quân thù chán chiến tranh, khiến thành tự mở cửa. Nguyễn Trãi nói, đánh bằng lòng người là thượng sách, phá thành chỉ là hạ sách. Nghe là hiểu vì sao ông là bộ não rồi đúng không?",
+      "lines": [
+        {
+          "text": "Tâm công là đánh vào lòng người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đánh thành là dùng sức, còn tâm công là dùng chữ nghĩa và lẽ phải khiến quân thù chán chiến tranh, khiến thành tự mở cửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nguyễn Trãi nói, đánh bằng lòng người là thượng sách, phá thành chỉ là hạ sách.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghe là hiểu vì sao ông là bộ não rồi đúng không?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#7F1D1D",
+        "rightBg": "#1E3A8A",
+        "leftTitle": "ĐÁNH THÀNH",
+        "rightTitle": "TÂM CÔNG",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "yuan_soldier",
+          "label": "Dùng sức phá thành",
+          "mood": "angry",
+          "action": "talk",
+          "talk": true,
+          "seed": 3
+        },
+        "rightActor": {
+          "preset": "tran_thu_do",
+          "label": "Nguyễn Trãi · đánh vào lòng người",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 4
+        }
+      }
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 10656,
+      "durationFrames": 601,
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Cuối năm một nghìn bốn trăm hai mươi bốn, nghĩa quân bàn một nước đi táo bạo. Tướng Nguyễn Chích đề nghị bỏ vùng đất cũ chật hẹp, tiến vào Nghệ An phía nam. Nơi này đất rộng, người đông, lương thực dồi dào, và quân Minh ở đó khá mỏng. Đây chính là cú rẽ mở ra cả ván cờ.",
+      "lines": [
+        {
+          "text": "Cuối năm một nghìn bốn trăm hai mươi bốn, nghĩa quân bàn một nước đi táo bạo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Tướng Nguyễn Chích đề nghị bỏ vùng đất cũ chật hẹp, tiến vào Nghệ An phía nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nơi này đất rộng, người đông, lương thực dồi dào, và quân Minh ở đó khá mỏng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đây chính là cú rẽ mở ra cả ván cờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 1500,
+          "scale": 1.2,
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true,
+          "label": "Bò Sử Gia",
+          "flagText": "GEN Z HỌC SỬ",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "map": {
+        "region": "vietnam",
+        "showVietnamIslands": true
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Vào Nghệ An!",
+        "delayFrames": 50
+      }
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 11257,
+      "durationFrames": 564,
+      "stage": "atlas_studio",
+      "shot": "crowd_march",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Từ đó, nghĩa quân đi đâu cũng được dân đón như người nhà. Dân mang gạo, mang con em ra nhập ngũ. Họ hạ liên tiếp các đồn giặc, vây thành Nghệ An, rồi quay ra bắc giải phóng cả vùng rộng lớn. Từ đội quân ăn rừng, họ thành đội quân có hậu phương thật sự.",
+      "lines": [
+        {
+          "text": "Từ đó, nghĩa quân đi đâu cũng được dân đón như người nhà.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Dân mang gạo, mang con em ra nhập ngũ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Họ hạ liên tiếp các đồn giặc, vây thành Nghệ An, rồi quay ra bắc giải phóng cả vùng rộng lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Từ đội quân ăn rừng, họ thành đội quân có hậu phương thật sự.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 480,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "walk",
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "linh_gac",
+          "x": 960,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "walk",
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 1440,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "walk",
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 3
+        }
+      ]
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 11821,
+      "durationFrames": 537,
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Cái hay của Lam Sơn là cấu trúc đoàn kết. Lê Lợi quyết định chiến lược, Nguyễn Trãi lo ngoại giao và tâm lý. Các tướng như Lê Sát, Lưu Nhân Chú dẫn quân, còn dân chúng lo hậu cần. Mỗi mắt xích đều không thể thiếu, thiếu một cái là cả dây đứt.",
+      "lines": [
+        {
+          "text": "Cái hay của Lam Sơn là cấu trúc đoàn kết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lê Lợi quyết định chiến lược, Nguyễn Trãi lo ngoại giao và tâm lý.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Các tướng như Lê Sát, Lưu Nhân Chú dẫn quân, còn dân chúng lo hậu cần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mỗi mắt xích đều không thể thiếu, thiếu một cái là cả dây đứt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "relationGraph": {
+        "title": "Bộ Máy Lam Sơn",
+        "nodes": [
+          {
+            "id": "ll",
+            "label": "Lê Lợi",
+            "role": "Chủ tướng",
+            "x": 0.5,
+            "y": 0.22,
+            "color": "#FEF3C7",
+            "preset": "vua_thai_tong"
+          },
+          {
+            "id": "nt",
+            "label": "Nguyễn Trãi",
+            "role": "Mưu sĩ · tâm công",
+            "x": 0.2,
+            "y": 0.5,
+            "color": "#DBEAFE",
+            "preset": "tran_thu_do"
+          },
+          {
+            "id": "tg",
+            "label": "Các tướng",
+            "role": "Dẫn quân",
+            "x": 0.8,
+            "y": 0.5,
+            "color": "#FEE2E2",
+            "preset": "tran_quoc_toan"
+          },
+          {
+            "id": "dn",
+            "label": "Dân chúng",
+            "role": "Lương thực · tin tức",
+            "x": 0.5,
+            "y": 0.78,
+            "color": "#DCFCE7",
+            "preset": "linh_gac"
+          }
+        ],
+        "edges": [
+          {
+            "from": "nt",
+            "to": "ll",
+            "label": "Hiến kế"
+          },
+          {
+            "from": "ll",
+            "to": "tg",
+            "label": "Ra lệnh"
+          },
+          {
+            "from": "dn",
+            "to": "tg",
+            "label": "Cấp lương"
+          },
+          {
+            "from": "tg",
+            "to": "dn",
+            "label": "Bảo vệ",
+            "dashed": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 12358,
+      "durationFrames": 500,
+      "stage": "quote_night",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Lê Lợi và Nguyễn Trãi đúng là cặp đôi chiến lược. Một người ra quyết định dứt khoát, một người hiến kế sâu xa. Họ thống nhất không đánh liều, chỉ đánh khi thắng chắc. Ta ưu tiên diệt quân cứu viện thay vì cố đập thành bằng mọi giá.",
+      "lines": [
+        {
+          "text": "Lê Lợi và Nguyễn Trãi đúng là cặp đôi chiến lược.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một người ra quyết định dứt khoát, một người hiến kế sâu xa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Họ thống nhất không đánh liều, chỉ đánh khi thắng chắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ta ưu tiên diệt quân cứu viện thay vì cố đập thành bằng mọi giá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/le_loi_nguyen_trai.png",
+        "photoTitle": "Lê Lợi và Nguyễn Trãi bàn kế đánh giặc",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "CẶP ĐÔI CHIẾN LƯỢC",
+        "noteText": "Không đánh liều · chỉ đánh khi thắng chắc.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 3: Bước Ngoặt Nghệ An",
+      "startFrame": 12858,
+      "durationFrames": 528,
+      "stage": "atlas_studio",
+      "shot": "spotlight_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Cuối năm một nghìn bốn trăm hai mươi sáu, tướng Vương Thông mang năm vạn quân tiếp viện vào Đông Quan. Nghĩa quân đặt phục binh ở Tốt Động và Chúc Động, đánh cho viện binh tan tác. Vương Thông phải co về thành Đông Quan, chỉ còn biết cố thủ chờ cứu viện.",
+      "lines": [
+        {
+          "text": "Cuối năm một nghìn bốn trăm hai mươi sáu, tướng Vương Thông mang năm vạn quân tiếp viện vào Đông Quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân đặt phục binh ở Tốt Động và Chúc Động, đánh cho viện binh tan tác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Vương Thông phải co về thành Đông Quan, chỉ còn biết cố thủ chờ cứu viện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 960,
+          "scale": 1.62,
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "label": "Bò Sử Gia",
+          "flagText": "GEN Z HỌC SỬ",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "foley": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 13386,
+      "durationFrames": 100,
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương bốn. Bẫy núi Chi Lăng.",
+      "lines": [
+        {
+          "text": "Chương bốn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        },
+        {
+          "text": "Bẫy núi Chi Lăng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "LAM SƠN · CHI LĂNG 1427",
+        "title": "Chương 4: Bẫy Núi Chi Lăng",
+        "subtitle": "Chi Lăng · Lạng Sơn · 1427"
+      }
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 13486,
+      "durationFrames": 629,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Giờ đến trận mình hứa với bạn từ đầu. Chi Lăng là một thung lũng hẹp ở Lạng Sơn, hai bên là núi đá, ở giữa là đường nhỏ và đầm lầy. Quân đông vào đây không phát huy được, chẳng khác gì cho cả đàn voi chui vào một cái chai. Và nghĩa quân chọn nơi này làm nấm mồ cho viện binh.",
+      "lines": [
+        {
+          "text": "Giờ đến trận mình hứa với bạn từ đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chi Lăng là một thung lũng hẹp ở Lạng Sơn, hai bên là núi đá, ở giữa là đường nhỏ và đầm lầy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân đông vào đây không phát huy được, chẳng khác gì cho cả đàn voi chui vào một cái chai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Và nghĩa quân chọn nơi này làm nấm mồ cho viện binh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/chi_lang_pass.jpg",
+        "photoTitle": "Ải Chi Lăng, Lạng Sơn",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "CỔ CHAI CHI LĂNG",
+        "noteText": "Núi hai bên · đường hẹp · đầm lầy giữa lối.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 14115,
+      "durationFrames": 574,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Phải giải thích hai khái niệm trước. Đánh viện là đánh đạo quân đến cứu thành, thay vì lao vào đập thành. Vây thành diệt viện là cứ vây quân trong thành cho chúng kiệt sức, rồi dồn lực tiêu diệt cánh quân cứu viện trên đường. Mất viện binh, quân trong thành coi như hết hy vọng.",
+      "lines": [
+        {
+          "text": "Phải giải thích hai khái niệm trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đánh viện là đánh đạo quân đến cứu thành, thay vì lao vào đập thành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Vây thành diệt viện là cứ vây quân trong thành cho chúng kiệt sức, rồi dồn lực tiêu diệt cánh quân cứu viện trên đường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mất viện binh, quân trong thành coi như hết hy vọng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "chalk_write"
+      ],
+      "chalkboard": {
+        "title": "Chiến Thuật Chi Lăng",
+        "subtitle": "BA KHÁI NIỆM CẦN NHỚ",
+        "bullets": [
+          "Đánh viện: Đánh đạo quân đến cứu thành",
+          "Vây thành diệt viện: Vây kín rồi bẻ gãy cánh cứu viện",
+          "Phục kích: Giấu quân, chờ địch lọt vào bẫy",
+          "Nhử địch: Giả thua để kéo địch vào chỗ hiểm"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 14689,
+      "durationFrames": 610,
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Tin nóng mùa thu năm một nghìn bốn trăm hai mươi bảy. Vua Minh sai Liễu Thăng cầm mười vạn quân, đi đường Quảng Tây. Còn Mộc Thạnh đem năm vạn quân đi đường Vân Nam, cùng tiến vào cứu Đông Quan. Quân đông, nhiều ngựa, đầy khí thế. Chỉ có điều Liễu Thăng quá tự tin vào bản thân mình.",
+      "lines": [
+        {
+          "text": "Tin nóng mùa thu năm một nghìn bốn trăm hai mươi bảy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Vua Minh sai Liễu Thăng cầm mười vạn quân, đi đường Quảng Tây.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Còn Mộc Thạnh đem năm vạn quân đi đường Vân Nam, cùng tiến vào cứu Đông Quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân đông, nhiều ngựa, đầy khí thế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chỉ có điều Liễu Thăng quá tự tin vào bản thân mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "su_gia_host",
+          "mood": "shocked",
+          "action": "talk"
+        },
+        "headline": "BÁO ĐỘNG: Viện Binh Minh Hai Đường Tiến Vào Đại Việt!",
+        "ticker": "LIỄU THĂNG · QUẢNG TÂY · MỘC THẠNH · VÂN NAM · MỤC TIÊU: GIẢI VÂY ĐÔNG QUAN"
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Đông quá trời!",
+        "delayFrames": 48
+      }
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 15299,
+      "durationFrames": 518,
+      "stage": "quote_night",
+      "shot": "thought_bubble",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Nguyễn Trãi tính từng bước. Ông muốn Liễu Thăng nghĩ ta yếu và dễ ăn, để hắn vội vàng. Nghĩa quân giả vờ thua, giả vờ lùi, thậm chí gửi thư nhún nhường. Ông đang chơi một ván tâm lý đúng chất tâm công: để địch tự cho mình đã thắng trước.",
+      "lines": [
+        {
+          "text": "Nguyễn Trãi tính từng bước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông muốn Liễu Thăng nghĩ ta yếu và dễ ăn, để hắn vội vàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân giả vờ thua, giả vờ lùi, thậm chí gửi thư nhún nhường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông đang chơi một ván tâm lý đúng chất tâm công: để địch tự cho mình đã thắng trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "tran_thu_do",
+          "label": "Nguyễn Trãi",
+          "mood": "thinking",
+          "action": "idle"
+        },
+        "dreamActor": {
+          "preset": "yuan_soldier",
+          "label": "Liễu Thăng chủ quan",
+          "mood": "smug",
+          "action": "jump"
+        },
+        "bubbleText": "Cứ để hắn tưởng ta yếu...",
+        "bubbleStyle": "dream"
+      }
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 15817,
+      "durationFrames": 537,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Cuối mùa thu năm Đinh Mùi, Liễu Thăng dẫn quân tiền đạo vượt ải Pha Lũy rồi tiến vào Chi Lăng. Các toán nghĩa quân ra khiêu chiến rồi giả thua bỏ chạy, nhử hắn tiến sâu. Phía hai bên sườn núi, phục binh của Lê Sát, Lưu Nhân Chú nín thở chờ hiệu lệnh.",
+      "lines": [
+        {
+          "text": "Cuối mùa thu năm Đinh Mùi, Liễu Thăng dẫn quân tiền đạo vượt ải Pha Lũy rồi tiến vào Chi Lăng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Các toán nghĩa quân ra khiêu chiến rồi giả thua bỏ chạy, nhử hắn tiến sâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Phía hai bên sườn núi, phục binh của Lê Sát, Lưu Nhân Chú nín thở chờ hiệu lệnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/chi_lang_ambush.png",
+        "photoTitle": "Phục binh Chi Lăng",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "BẪY NÚI",
+        "noteText": "Nhử địch vào cổ chai rồi đánh từ hai sườn núi.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 16354,
+      "durationFrames": 591,
+      "stage": "atlas_studio",
+      "shot": "comic_triptych",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "narration": "Ba khung hình diễn ra rất nhanh. Một, tiền quân ta thua chạy dụ giặc. Hai, Liễu Thăng nổi hứng cưỡi ngựa đuổi sát, bỏ xa đại quân phía sau. Ba, hắn lao vào bãi lầy Mã Yên, nơi quân ta nổi lên từ hai phía, tên đá như mưa. Tất cả chỉ diễn ra trong vài canh giờ.",
+      "lines": [
+        {
+          "text": "Ba khung hình diễn ra rất nhanh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một, tiền quân ta thua chạy dụ giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hai, Liễu Thăng nổi hứng cưỡi ngựa đuổi sát, bỏ xa đại quân phía sau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ba, hắn lao vào bãi lầy Mã Yên, nơi quân ta nổi lên từ hai phía, tên đá như mưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Tất cả chỉ diễn ra trong vài canh giờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#1E293B",
+          "caption": "1. Giả thua nhử địch",
+          "sfxText": "Chạy!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "linh_gac",
+              "scale": 1.2,
+              "mood": "sweat_panic",
+              "action": "walk",
+              "label": "Nghĩa quân Lam Sơn",
+              "flagText": "ĐỒNG TÂM",
+              "showLabel": true,
+              "seed": 1
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "2. Liễu Thăng phóng ngựa đuổi",
+          "sfxText": "Hự!",
+          "sfxColor": "#FCA5A5",
+          "actors": [
+            {
+              "preset": "yuan_soldier",
+              "scale": 1.2,
+              "mood": "smug",
+              "action": "walk",
+              "label": "Liễu Thăng",
+              "flagText": "KIÊU BINH",
+              "showLabel": true,
+              "seed": 2
+            }
+          ]
+        },
+        {
+          "bgColor": "#14532D",
+          "caption": "3. Sa lầy Mã Yên",
+          "sfxText": "Ầm!",
+          "sfxColor": "#86EFAC",
+          "actors": [
+            {
+              "preset": "yuan_soldier",
+              "scale": 1.2,
+              "mood": "shocked",
+              "action": "panic_wave",
+              "label": "Liễu Thăng",
+              "flagText": "SA LẦY",
+              "showLabel": true,
+              "seed": 3
+            }
+          ]
+        }
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Trúng bẫy rồi!",
+        "delayFrames": 56
+      }
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 16945,
+      "durationFrames": 473,
+      "stage": "atlas_studio",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Ngựa Liễu Thăng sa lầy, quân Minh phía sau không tiến kịp, quân ta từ trên núi tràn xuống. Đạo quân lớn bị cắt thành từng khúc, chẳng ai biết mình đang chạy về đâu. Cảnh tượng hỗn loạn, kiểu cả đoàn tàu bị trật bánh giữa núi.",
+      "lines": [
+        {
+          "text": "Ngựa Liễu Thăng sa lầy, quân Minh phía sau không tiến kịp, quân ta từ trên núi tràn xuống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đạo quân lớn bị cắt thành từng khúc, chẳng ai biết mình đang chạy về đâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cảnh tượng hỗn loạn, kiểu cả đoàn tàu bị trật bánh giữa núi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "chase": {
+        "chaser": {
+          "preset": "linh_gac",
+          "label": "Phục binh Lam Sơn",
+          "mood": "angry"
+        },
+        "runner": {
+          "preset": "yuan_soldier",
+          "label": "Liễu Thăng",
+          "mood": "sweat_panic"
+        },
+        "bannerText": "MÃ YÊN · BẪY SẬP · QUÂN MINH TAN VỠ"
+      }
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 17418,
+      "durationFrames": 509,
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Liễu Thăng, viên tướng cầm mười vạn quân, ngã xuống ở Mã Yên, bị chém giữa trận. Tin tướng chết bay như gió. Cả đạo quân mất đầu tàu trong chớp mắt. Chỉ một cú phục kích đúng chỗ đã làm sụp cả kế hoạch cứu Đông Quan của nhà Minh.",
+      "lines": [
+        {
+          "text": "Liễu Thăng, viên tướng cầm mười vạn quân, ngã xuống ở Mã Yên, bị chém giữa trận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Tin tướng chết bay như gió.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cả đạo quân mất đầu tàu trong chớp mắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chỉ một cú phục kích đúng chỗ đã làm sụp cả kế hoạch cứu Đông Quan của nhà Minh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "x": 960,
+          "scale": 1.9,
+          "mood": "shocked",
+          "action": "panic_wave",
+          "label": "Liễu Thăng",
+          "flagText": "NGÃ NGỰA MÃ YÊN",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "musicCut": true,
+      "burstColors": {
+        "bg": "#1C1917",
+        "ray": "#7F1D1D"
+      },
+      "foley": [
+        "boom"
+      ]
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 4: Bẫy Núi Chi Lăng",
+      "startFrame": 17927,
+      "durationFrames": 481,
+      "stage": "atlas_studio",
+      "shot": "ots_left",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Quân Minh còn lại rối loạn. Lương Minh lên thay nhưng cũng bị đánh bại ở Cần Trạm và bị giết. Thượng thư Lý Khánh uất ức mà chết. Đoàn viện binh thứ nhất coi như tan nát, tàn quân chỉ còn biết dồn xuống thành Xương Giang.",
+      "lines": [
+        {
+          "text": "Quân Minh còn lại rối loạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lương Minh lên thay nhưng cũng bị đánh bại ở Cần Trạm và bị giết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Thượng thư Lý Khánh uất ức mà chết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đoàn viện binh thứ nhất coi như tan nát, tàn quân chỉ còn biết dồn xuống thành Xương Giang.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 600,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "yuan_soldier",
+          "x": 1300,
+          "scale": 1.55,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "facing": -1,
+          "label": "Tàn quân Minh",
+          "flagText": "HOẢNG LOẠN",
+          "showLabel": true,
+          "seed": 2
+        }
+      ]
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 18408,
+      "durationFrames": 100,
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương năm. Xương Giang, và hội thề Đông Quan.",
+      "lines": [
+        {
+          "text": "Chương năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        },
+        {
+          "text": "Xương Giang, và hội thề Đông Quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "LAM SƠN · CHI LĂNG 1427",
+        "title": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+        "subtitle": "Xương Giang · Đông Quan · 1427"
+      }
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 18508,
+      "durationFrames": 518,
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Sau Chi Lăng, tàn quân Minh kéo xuống thành Xương Giang, nay thuộc Bắc Giang. Nghĩa quân bao vây dày đặc, gấp rút đào hào, đắp lũy, chặn đường tiếp viện. Dân quanh vùng góp lương, góp thuyền, làm lính đưa tin. Cả vùng như hóa thành một tấm lưới khổng lồ.",
+      "lines": [
+        {
+          "text": "Sau Chi Lăng, tàn quân Minh kéo xuống thành Xương Giang, nay thuộc Bắc Giang.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân bao vây dày đặc, gấp rút đào hào, đắp lũy, chặn đường tiếp viện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Dân quanh vùng góp lương, góp thuyền, làm lính đưa tin.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cả vùng như hóa thành một tấm lưới khổng lồ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 560,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 960,
+          "scale": 1.55,
+          "mood": "smug",
+          "action": "idle",
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "yuan_soldier",
+          "x": 1360,
+          "scale": 1.55,
+          "mood": "sad",
+          "action": "idle",
+          "facing": -1,
+          "label": "Quân Minh trong thành",
+          "flagText": "BỊ VÂY",
+          "showLabel": true,
+          "seed": 3
+        }
+      ]
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 19026,
+      "durationFrames": 546,
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Nhìn bảng thế lực lúc này sẽ thấy rõ. Quân Minh còn đông nhưng tinh thần, lương thực và tin tức đều đang tụt dốc. Nghĩa quân ít hơn nhưng dòng lương và lòng dân thì đầy ắp. Khi bạn thắng ở cả ba mặt trận này, trận đánh thực ra đã xong từ trước.",
+      "lines": [
+        {
+          "text": "Nhìn bảng thế lực lúc này sẽ thấy rõ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh còn đông nhưng tinh thần, lương thực và tin tức đều đang tụt dốc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân ít hơn nhưng dòng lương và lòng dân thì đầy ắp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Khi bạn thắng ở cả ba mặt trận này, trận đánh thực ra đã xong từ trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "chartHost": {
+        "title": "Cán Cân Thế Lực Quanh Xương Giang",
+        "subtitle": "ƯỚC LƯỢNG MINH HỌA",
+        "bars": [
+          {
+            "label": "Lòng dân Đại Việt",
+            "value": 95,
+            "display": "CAO NHẤT",
+            "highlight": true
+          },
+          {
+            "label": "Tinh thần nghĩa quân",
+            "value": 90,
+            "display": "CAO"
+          },
+          {
+            "label": "Số quân Minh",
+            "value": 70,
+            "display": "CÒN ĐÔNG"
+          },
+          {
+            "label": "Tinh thần quân Minh",
+            "value": 20,
+            "display": "TỤT DỐC",
+            "color": "#64748B"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 19572,
+      "durationFrames": 546,
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Trong thành Xương Giang, tướng Hoàng Phúc vẫn cố thủ, nhìn qua khe tường chỉ thấy cờ nghĩa quân phấp phới khắp nơi. Nghĩa quân dựng thang, hợp sức tấn công dữ dội. Thành bị hạ, Hoàng Phúc bị bắt. Cánh quân Mộc Thạnh nghe tin cũng hoảng loạn mà rút chạy khỏi biên giới.",
+      "lines": [
+        {
+          "text": "Trong thành Xương Giang, tướng Hoàng Phúc vẫn cố thủ, nhìn qua khe tường chỉ thấy cờ nghĩa quân phấp phới khắp nơi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân dựng thang, hợp sức tấn công dữ dội.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Thành bị hạ, Hoàng Phúc bị bắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cánh quân Mộc Thạnh nghe tin cũng hoảng loạn mà rút chạy khỏi biên giới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "peepholeLabel": "HOÀNG PHÚC NHÌN RA TỪ THÀNH XƯƠNG GIANG"
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 20118,
+      "durationFrames": 611,
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Tới đây Lê Lợi phải đặt lên bàn cân một câu hỏi rất con người. Một bên là cơn giận của dân bị giày xéo suốt hai mươi năm. Bên kia là lòng nhân và sự yên ổn của cả đất nước. Nguyễn Trãi nói ngắn gọn rằng, giết thêm thì thù mãi không dứt, cho đường sống mới là dứt điểm.",
+      "lines": [
+        {
+          "text": "Tới đây Lê Lợi phải đặt lên bàn cân một câu hỏi rất con người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một bên là cơn giận của dân bị giày xéo suốt hai mươi năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Bên kia là lòng nhân và sự yên ổn của cả đất nước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nguyễn Trãi nói ngắn gọn rằng, giết thêm thì thù mãi không dứt, cho đường sống mới là dứt điểm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "Trả Thù Hay Mở Đường Sống?",
+        "leftLabel": "Cơn giận hai mươi năm",
+        "rightLabel": "Hòa bình lâu dài",
+        "tilt": 0.7
+      },
+      "foley": [
+        "gong"
+      ]
+    },
+    {
+      "id": "b41",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 20729,
+      "durationFrames": 537,
+      "stage": "atlas_studio",
+      "shot": "court_tribunal",
+      "transition": "iris",
+      "bgmMood": "solemn",
+      "narration": "Vương Thông bị kẹt trong Đông Quan, hết viện binh, hết đường chống. Hắn đành xin giảng hòa. Nghĩa quân không đòi giết kẻ bại trận. Phán quyết ở đây rất lạ, đó là cho phép họ rút về nước an toàn, kèm thuyền và lương thảo, miễn là cam kết không quay lại.",
+      "lines": [
+        {
+          "text": "Vương Thông bị kẹt trong Đông Quan, hết viện binh, hết đường chống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hắn đành xin giảng hòa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa quân không đòi giết kẻ bại trận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Phán quyết ở đây rất lạ, đó là cho phép họ rút về nước an toàn, kèm thuyền và lương thảo, miễn là cam kết không quay lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "vua_thai_tong",
+          "label": "Lê Lợi",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        },
+        "accused": {
+          "preset": "yuan_soldier",
+          "label": "Vương Thông",
+          "mood": "sad",
+          "action": "panic_wave"
+        },
+        "headline": "Phiên Phán Quyết Ở Đông Quan",
+        "verdictBadge": "CHO ĐƯỜNG VỀ!"
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "le_so_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Tha luôn á?",
+        "delayFrames": 50
+      }
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 21266,
+      "durationFrames": 620,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Tháng mười hai năm một nghìn bốn trăm hai mươi bảy, hai bên làm hội thề Đông Quan. Đây là lần thề thứ hai trong câu chuyện, nhưng lần này người thề là kẻ thắng và kẻ thua. Quân Minh rút về, trả lại thành trì, chấm dứt hai mươi năm đô hộ. Cuộc khởi nghĩa mười năm khép lại bằng lòng nhân.",
+      "lines": [
+        {
+          "text": "Tháng mười hai năm một nghìn bốn trăm hai mươi bảy, hai bên làm hội thề Đông Quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đây là lần thề thứ hai trong câu chuyện, nhưng lần này người thề là kẻ thắng và kẻ thua.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Quân Minh rút về, trả lại thành trì, chấm dứt hai mươi năm đô hộ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Cuộc khởi nghĩa mười năm khép lại bằng lòng nhân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s05/dong_quan_oath.png",
+        "photoTitle": "Hội thề Đông Quan, cuối năm 1427",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "HỘI THỀ ĐÔNG QUAN",
+        "noteText": "Quân Minh rút về nước, chấm dứt hai mươi năm đô hộ.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b43",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 21886,
+      "durationFrames": 646,
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "narration": "Điểm lại hành trình cho dễ nhớ nè. Một nghìn bốn trăm mười sáu, hội thề Lũng Nhai. Một nghìn bốn trăm mười tám, dựng cờ và Lê Lai hy sinh. Một nghìn bốn trăm hai mươi bốn, vào Nghệ An. Một nghìn bốn trăm hai mươi bảy, Chi Lăng, Xương Giang và hội thề Đông Quan. Mười năm, đúng một vòng khép kín.",
+      "lines": [
+        {
+          "text": "Điểm lại hành trình cho dễ nhớ nè.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một nghìn bốn trăm mười sáu, hội thề Lũng Nhai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một nghìn bốn trăm mười tám, dựng cờ và Lê Lai hy sinh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một nghìn bốn trăm hai mươi bốn, vào Nghệ An.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một nghìn bốn trăm hai mươi bảy, Chi Lăng, Xương Giang và hội thề Đông Quan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mười năm, đúng một vòng khép kín.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "chalk_write"
+      ],
+      "timeline": {
+        "title": "Mười Năm Lam Sơn Trong Một Màn Hình",
+        "nodes": [
+          {
+            "year": "1416",
+            "label": "Hội thề Lũng Nhai",
+            "detail": "Mười chín người thề sống chết"
+          },
+          {
+            "year": "1418",
+            "label": "Dựng cờ · Lê Lai hy sinh",
+            "detail": "Núi Chí Linh bị vây"
+          },
+          {
+            "year": "1424",
+            "label": "Tiến vào Nghệ An",
+            "detail": "Bước ngoặt chiến lược",
+            "isHighlight": true
+          },
+          {
+            "year": "1427",
+            "label": "Chi Lăng · Xương Giang",
+            "detail": "Liễu Thăng bị chém · Đông Quan thề",
+            "isHighlight": true
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "walk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b44",
+      "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
+      "startFrame": 22532,
+      "durationFrames": 565,
+      "stage": "atlas_studio",
+      "shot": "ots_right",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Điều đáng nói là nghĩa quân Lam Sơn không thắng nhờ vũ khí vượt trội. Họ thắng vì biết dùng địa hình, biết chọn đúng điểm yếu của địch, và quan trọng nhất là có lòng dân. Sử gia gọi đó là chiến tranh nhân dân, còn Gen Z mình gọi là cả team cùng một tâm thế.",
+      "lines": [
+        {
+          "text": "Điều đáng nói là nghĩa quân Lam Sơn không thắng nhờ vũ khí vượt trội.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Họ thắng vì biết dùng địa hình, biết chọn đúng điểm yếu của địch, và quan trọng nhất là có lòng dân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Sử gia gọi đó là chiến tranh nhân dân, còn Gen Z mình gọi là cả team cùng một tâm thế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 620,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "label": "Bò Sử Gia",
+          "flagText": "GEN Z HỌC SỬ",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "linh_gac",
+          "x": 1300,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "idle",
+          "facing": -1,
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 2
+        }
+      ]
+    },
+    {
+      "id": "b45",
+      "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
+      "startFrame": 23097,
+      "durationFrames": 100,
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương sáu. Bình Ngô Đại Cáo, và bài học cho hôm nay.",
+      "lines": [
+        {
+          "text": "Chương sáu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        },
+        {
+          "text": "Bình Ngô Đại Cáo, và bài học cho hôm nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.65
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "LAM SƠN · CHI LĂNG 1427",
+        "title": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
+        "subtitle": "Bình Ngô Đại Cáo · 1428"
+      }
+    },
+    {
+      "id": "b46",
+      "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
+      "startFrame": 23197,
+      "durationFrames": 593,
+      "stage": "quote_night",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Đầu năm một nghìn bốn trăm hai mươi tám, Nguyễn Trãi thay mặt Lê Lợi viết Bình Ngô Đại Cáo. Đây là bản tuyên ngôn độc lập thứ hai của nước ta. Nó nói rõ ta là một quốc gia có văn hiến, có lãnh thổ riêng, có triều đại riêng, và có truyền thống đánh giặc giữ nước dài lâu.",
+      "lines": [
+        {
+          "text": "Đầu năm một nghìn bốn trăm hai mươi tám, Nguyễn Trãi thay mặt Lê Lợi viết Bình Ngô Đại Cáo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đây là bản tuyên ngôn độc lập thứ hai của nước ta.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nó nói rõ ta là một quốc gia có văn hiến, có lãnh thổ riêng, có triều đại riêng, và có truyền thống đánh giặc giữ nước dài lâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s16/binh_ngo_dai_cao.jpg",
+        "photoTitle": "Bình Ngô Đại Cáo",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "TUYÊN NGÔN ĐỘC LẬP",
+        "noteText": "Viết đầu năm 1428 · tác giả: Nguyễn Trãi.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b47",
+      "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
+      "startFrame": 23790,
+      "durationFrames": 546,
+      "stage": "quote_night",
+      "shot": "spotlight_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Câu nổi tiếng nhất là, việc nhân nghĩa cốt ở yên dân, quân điếu phạt trước lo trừ bạo. Nghĩa là chiến đấu không phải để trả thù, mà để dân được yên. Lấy đại nghĩa thắng hung tàn, lấy chí nhân thay cường bạo. Đọc lại mà nổi da gà thật sự luôn đó.",
+      "lines": [
+        {
+          "text": "Câu nổi tiếng nhất là, việc nhân nghĩa cốt ở yên dân, quân điếu phạt trước lo trừ bạo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Nghĩa là chiến đấu không phải để trả thù, mà để dân được yên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lấy đại nghĩa thắng hung tàn, lấy chí nhân thay cường bạo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đọc lại mà nổi da gà thật sự luôn đó.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 960,
+          "scale": 1.62,
+          "mood": "smug",
+          "action": "talk",
+          "prop": "book",
+          "talk": true,
+          "label": "Nguyễn Trãi",
+          "flagText": "TÂM CÔNG",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "foley": [
+        "gong"
+      ]
+    },
+    {
+      "id": "b48",
+      "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
+      "startFrame": 24336,
+      "durationFrames": 601,
+      "stage": "quote_night",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "narration": "Nhưng số phận của Nguyễn Trãi sau này lại rất buồn. Mười lăm năm sau, ông bị vu oan trong vụ án Lệ Chi Viên và cả nhà bị giết. Một con người từng viết nên khí phách dân tộc lại mất mạng vì mưu mô trong cung. Lịch sử đôi khi công bằng đến muộn màng, nghe mà đau lòng.",
+      "lines": [
+        {
+          "text": "Nhưng số phận của Nguyễn Trãi sau này lại rất buồn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mười lăm năm sau, ông bị vu oan trong vụ án Lệ Chi Viên và cả nhà bị giết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một con người từng viết nên khí phách dân tộc lại mất mạng vì mưu mô trong cung.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lịch sử đôi khi công bằng đến muộn màng, nghe mà đau lòng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "musicCut": true,
+      "foley": [
+        "page_flip"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s16/nguyen_trai_hd.jpg",
+        "photoTitle": "Nguyễn Trãi, danh nhân văn hóa thế giới",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "OAN KHUẤT LỆ CHI VIÊN",
+        "noteText": "Bị vu oan năm 1442, được minh oan về sau.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "sad",
+          "action": "idle",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b49",
+      "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
+      "startFrame": 24937,
+      "durationFrames": 574,
+      "stage": "atlas_studio",
+      "shot": "ots_left",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Cuối cùng, Lê Lợi lên ngôi hoàng đế năm một nghìn bốn trăm hai mươi tám, quốc hiệu Đại Việt, tức vua Lê Thái Tổ. Khác nhiều ông vua lập quốc, ông không quên những người cùng chịu đói với mình. Lê Lai được tôn vinh, con cháu được chăm lo, và ơn nghĩa ấy còn được nhớ mãi.",
+      "lines": [
+        {
+          "text": "Cuối cùng, Lê Lợi lên ngôi hoàng đế năm một nghìn bốn trăm hai mươi tám, quốc hiệu Đại Việt, tức vua Lê Thái Tổ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Khác nhiều ông vua lập quốc, ông không quên những người cùng chịu đói với mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Lê Lai được tôn vinh, con cháu được chăm lo, và ơn nghĩa ấy còn được nhớ mãi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 620,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "linh_gac",
+          "x": 1300,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "idle",
+          "facing": -1,
+          "label": "Nghĩa quân Lam Sơn",
+          "flagText": "ĐỒNG TÂM",
+          "showLabel": true,
+          "seed": 2
+        }
+      ]
+    },
+    {
+      "id": "b50",
+      "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
+      "startFrame": 25511,
+      "durationFrames": 528,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Quê hương Lam Sơn sau này được xây thành Lam Kinh, nơi đặt lăng tẩm các vua Lê. Ngày nay bạn vẫn có thể đến đó thắp một nén hương. Đứng giữa những nền đá cổ, mình chợt nghĩ, nếu là mình, mình có dám đứng lên khi chưa ai chịu đứng đầu không.",
+      "lines": [
+        {
+          "text": "Quê hương Lam Sơn sau này được xây thành Lam Kinh, nơi đặt lăng tẩm các vua Lê.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ngày nay bạn vẫn có thể đến đó thắp một nén hương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đứng giữa những nền đá cổ, mình chợt nghĩ, nếu là mình, mình có dám đứng lên khi chưa ai chịu đứng đầu không.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "page_flip"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s16/le_thai_tong_lam_kinh.jpg",
+        "photoTitle": "Lam Kinh, Thanh Hóa",
+        "sourceLabel": "Tư liệu lịch sử",
+        "stampText": "ĐẤT TỔ LAM KINH",
+        "noteText": "Nơi khởi nghiệp của Lê Lợi và lăng tẩm các vua Lê.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b51",
+      "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
+      "startFrame": 26039,
+      "durationFrames": 601,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "narration": "Ba bài học rút ra cho tuổi trẻ nè. Một, yếu không có nghĩa là thua, miễn là bạn biết chọn trận đánh phù hợp. Hai, đồng đội thật sự là người dám nhận phần khó nhất cho mình. Ba, thắng rồi vẫn cần nhân nghĩa, vì thắng mà gieo hận thù thì sớm muộn cũng phải đánh lại từ đầu.",
+      "lines": [
+        {
+          "text": "Ba bài học rút ra cho tuổi trẻ nè.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Một, yếu không có nghĩa là thua, miễn là bạn biết chọn trận đánh phù hợp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Hai, đồng đội thật sự là người dám nhận phần khó nhất cho mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ba, thắng rồi vẫn cần nhân nghĩa, vì thắng mà gieo hận thù thì sớm muộn cũng phải đánh lại từ đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "chalk_write"
+      ],
+      "chalkboard": {
+        "title": "Ba Bài Học Từ Lam Sơn",
+        "subtitle": "ÁP DỤNG ĐƯỢC CHO TUỔI TRẺ",
+        "bullets": [
+          "Yếu chưa chắc thua: chọn đúng trận để đánh",
+          "Đồng đội thật là người dám nhận phần khó",
+          "Thắng rồi vẫn cần nhân nghĩa, đừng gieo hận thù",
+          "Sức mạnh lớn nhất là lòng người"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b52",
+      "chapter": "Kết luận",
+      "startFrame": 26640,
+      "durationFrames": 877,
+      "stage": "sunset_memorial",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Đúc kết lại, mười năm Lam Sơn dạy mình rằng lúc yếu thì phải giữ sức, biết thay đổi địa bàn và thắng bằng cả trí lẫn lòng. Cảm ơn bạn đã xem hết tập dài cùng Bò Học Lịch Sử. Thấy video chất lượng thì nhấn like, thả tim và share ủng hộ tụi mình nhé. Đăng ký kênh, bật chuông để theo dõi tiếp các trận đánh lớn của sử Việt. Và bình luận bên dưới bạn thích nhất Lê Lợi hay Nguyễn Trãi nha!",
+      "lines": [
+        {
+          "text": "Đúc kết lại, mười năm Lam Sơn dạy mình rằng lúc yếu thì phải giữ sức, biết thay đổi địa bàn và thắng bằng cả trí lẫn lòng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cảm ơn bạn đã xem hết tập dài cùng Bò Học Lịch Sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thấy video chất lượng thì nhấn like, thả tim và share ủng hộ tụi mình nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đăng ký kênh, bật chuông để theo dõi tiếp các trận đánh lớn của sử Việt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và bình luận bên dưới bạn thích nhất Lê Lợi hay Nguyễn Trãi nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.6
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 680,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "book",
+          "talk": true,
+          "label": "Bò Sử Gia",
+          "flagText": "GEN Z HỌC SỬ",
+          "showLabel": true,
+          "seed": 1
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 1240,
+          "scale": 1.55,
+          "mood": "happy",
+          "action": "nod",
+          "facing": -1,
+          "label": "Lê Lợi",
+          "flagText": "BÌNH ĐỊNH VƯƠNG",
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "ctaButtons": true,
+      "foley": [
+        "gong"
+      ]
+    }
+  ]
+}

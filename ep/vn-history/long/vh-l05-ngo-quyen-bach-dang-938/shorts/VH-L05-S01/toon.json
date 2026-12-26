@@ -1,0 +1,264 @@
+{
+  "id": "VH-L05-S01",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Ngô Quyền & Bạch Đằng 938",
+  "title": "Dùng thủy triều kết thúc 1.000 năm Bắc thuộc trong 1 buổi chiều",
+  "hookBanner": "VŨ KHÍ KHÔNG CẦN THUỐC SÚNG CỦA NGÔ QUYỀN!",
+  "longHubId": "VH-L05",
+  "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2171,
+  "sliceSource": {
+    "longId": "VH-L05",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "sliceId": "VH-L05-S01",
+    "startBeat": "b02",
+    "endBeat": "b06",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b02",
+      "chapter": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
+      "startFrame": 0,
+      "durationFrames": 623,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Mùa đông năm chín trăm ba mươi tám, trên một cửa sông đục ngầu nước lạnh. Một người đàn ông không dùng pháo, không có tàu sắt. Ông chỉ dùng đúng quy luật nước lên nước xuống của biển trời để khép lại hơn một nghìn năm Bắc thuộc. Nghe như phim khoa học viễn tưởng, nhưng nó là lịch sử có thật.",
+      "lines": [
+        {
+          "text": "Mùa đông năm chín trăm ba mươi tám, trên một cửa sông đục ngầu nước lạnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Một người đàn ông không dùng pháo, không có tàu sắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Ông chỉ dùng đúng quy luật nước lên nước xuống của biển trời để khép lại hơn một nghìn năm Bắc thuộc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Nghe như phim khoa học viễn tưởng, nhưng nó là lịch sử có thật.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "silhouette_hero",
+          "label": "Ngô Quyền",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "sword",
+          "showLabel": true,
+          "seed": 2
+        }
+      ],
+      "ambience": "river_wind",
+      "foley": [
+        "whoosh"
+      ],
+      "cameoPeek": {
+        "side": "left",
+        "era": "tran_dynasty",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Thủy triều làm vũ khí?!",
+        "delayFrames": 60
+      },
+      "hookBanner": "VŨ KHÍ KHÔNG CẦN THUỐC SÚNG CỦA NGÔ QUYỀN!"
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
+      "startFrame": 623,
+      "durationFrames": 507,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Khoan nha, mình giải nghĩa nhanh hai từ hay gặp trong sách sử. Bắc thuộc nghĩa là giai đoạn đất nước bị các triều đại phương Bắc cai trị trực tiếp. Còn Tiết độ sứ là chức quan đứng đầu một vùng biên ải lớn, vừa nắm quân vừa thu thuế.",
+      "lines": [
+        {
+          "text": "Khoan nha, mình giải nghĩa nhanh hai từ hay gặp trong sách sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Bắc thuộc nghĩa là giai đoạn đất nước bị các triều đại phương Bắc cai trị trực tiếp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Còn Tiết độ sứ là chức quan đứng đầu một vùng biên ải lớn, vừa nắm quân vừa thu thuế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "chalkboard": {
+        "title": "GIẢI MÃ TỪ KHÓA LỊCH SỬ",
+        "subtitle": "Hiểu đúng bối cảnh thế kỷ X",
+        "bullets": [
+          "Bắc thuộc: Hơn 1.000 năm bị đô hộ từ phương Bắc",
+          "Tiết độ sứ: Chức tổng trấn nắm cả quân lẫn chính quyền",
+          "Tĩnh Hải Quân: Tên đơn vị hành chính vùng Giao Châu thời ấy"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
+      "startFrame": 1130,
+      "durationFrames": 516,
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Cuối thời nhà Đường, phương Bắc rối loạn vì nội chiến liên miên. Năm chín trăm lẻ năm, hào trưởng Khúc Thừa Dụ chớp thời cơ xưng Tiết độ sứ, mở đầu quyền tự chủ. Sau đó họ Khúc rồi Dương Đình Nghệ nối nhau giữ vững nền độc lập non trẻ.",
+      "lines": [
+        {
+          "text": "Cuối thời nhà Đường, phương Bắc rối loạn vì nội chiến liên miên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Năm chín trăm lẻ năm, hào trưởng Khúc Thừa Dụ chớp thời cơ xưng Tiết độ sứ, mở đầu quyền tự chủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Sau đó họ Khúc rồi Dương Đình Nghệ nối nhau giữ vững nền độc lập non trẻ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "timeline": {
+        "title": "DÒNG CHẢY TỰ CHỦ TRƯỚC NĂM 938",
+        "nodes": [
+          {
+            "year": "905",
+            "label": "Khúc Thừa Dụ",
+            "detail": "Tự xưng Tiết độ sứ Tĩnh Hải Quân"
+          },
+          {
+            "year": "907",
+            "label": "Khúc Hạo",
+            "detail": "Cải cách khoan dung, bớt thuế dịch"
+          },
+          {
+            "year": "931",
+            "label": "Dương Đình Nghệ",
+            "detail": "Đánh bại quân Nam Hán xâm lược",
+            "isHighlight": true
+          },
+          {
+            "year": "937",
+            "label": "Biến cố Đại La",
+            "detail": "Kiều Công Tiễn phản bội"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "book",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
+      "startFrame": 1646,
+      "durationFrames": 525,
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Nhìn lên bản đồ đồng bằng Bắc Bộ sẽ thấy ngay thế chiến lược. Tĩnh Hải Quân nằm ngay cửa ngõ sông Hồng và các nhánh sông đổ ra Vịnh Bắc Bộ. Ai muốn tiến vào thành Đại La bằng đường thủy lớn đều buộc phải đi qua hệ thống cửa sông này.",
+      "lines": [
+        {
+          "text": "Nhìn lên bản đồ đồng bằng Bắc Bộ sẽ thấy ngay thế chiến lược.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Tĩnh Hải Quân nằm ngay cửa ngõ sông Hồng và các nhánh sông đổ ra Vịnh Bắc Bộ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Ai muốn tiến vào thành Đại La bằng đường thủy lớn đều buộc phải đi qua hệ thống cửa sông này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "map": {
+        "region": "red_river",
+        "titleBadge": "TĨNH HẢI QUÂN · ĐẦU THẾ KỶ X",
+        "sourceNote": "Bản đồ địa lý minh họa",
+        "pins": [
+          {
+            "lon": 105.85,
+            "lat": 21.03,
+            "label": "Thành Đại La",
+            "color": "#C93B2B"
+          },
+          {
+            "lon": 106.76,
+            "lat": 20.94,
+            "label": "Cửa sông Bạch Đằng",
+            "color": "#1E6F9F"
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "thinking",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true
+      },
+      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
+      "ctaButtons": true
+    }
+  ]
+}

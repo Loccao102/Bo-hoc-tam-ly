@@ -30,6 +30,19 @@ import { ConceptBoardsV9 } from "./v5/ConceptBoardsV9";
 import { MixedMediaConceptsV10 } from "./v5/MixedMediaConceptsV10";
 import { MixedMediaStage } from "./experimental/MixedMediaStage";
 import { FacebookCarouselCard } from "./experimental/FacebookCarouselCard";
+import { ChubbyToonDemo9x16, ChubbyToonSheet16x9 } from "./toon/ChubbyToonDemo";
+import { ToonStyleOptions16x9 } from "./toon/ToonStyleOptions";
+import { VhS11ChubbyToon } from "./toon/VhS11ChubbyToon";
+import vhS11ToonProps from "./toon/vh_s11_toon_props.json";
+import {
+  DEFAULT_LONG_BUNDLE as DEFAULT_TOON_LONG_BUNDLE,
+  DEFAULT_SHORT_BUNDLE as DEFAULT_TOON_SHORT_BUNDLE,
+  ToonEpisodeBundle,
+  ToonEpisodePlayer,
+} from "./toon/ToonEpisodePlayer";
+import { ToonShotCatalog16x9 } from "./toon/ToonShotCatalog16x9";
+import { ArtDirectorBlindTest16x9 } from "./toon/ArtDirectorBlindTest16x9";
+import { BoEraWardrobeShowcase16x9 } from "./toon/BoEraWardrobeShowcase16x9";
 
 const bundle = rawBundle as unknown as ActiveEpisodeBundle;
 const longformBundle = rawBundle as unknown as LongformBundle;
@@ -315,6 +328,95 @@ export const RemotionRoot: React.FC = () => {
         height={1350}
         defaultProps={{
           preset: "post01-cover" as const,
+        }}
+      />
+      <Composition
+        id="ChubbyToonSheet-16x9"
+        component={ChubbyToonSheet16x9}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ChubbyToonDemo-9x16"
+        component={ChubbyToonDemo9x16}
+        durationInFrames={480}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ToonStyleOptions-16x9"
+        component={ToonStyleOptions16x9}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="VhS11ChubbyToon-9x16"
+        component={VhS11ChubbyToon}
+        durationInFrames={vhS11ToonProps.totalFrames || 1603}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={vhS11ToonProps}
+      />
+      <Composition
+        id="BoEraWardrobeShowcase-16x9"
+        component={BoEraWardrobeShowcase16x9}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ArtDirectorBlindTest-16x9"
+        component={ArtDirectorBlindTest16x9}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ToonShotCatalog-16x9"
+        component={ToonShotCatalog16x9}
+        durationInFrames={1}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ToonShort-9x16"
+        component={ToonEpisodePlayer}
+        durationInFrames={DEFAULT_TOON_SHORT_BUNDLE.totalFrames || 180}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ bundle: DEFAULT_TOON_SHORT_BUNDLE as ToonEpisodeBundle }}
+        calculateMetadata={({ props }) => {
+          const b = (props as { bundle?: ToonEpisodeBundle }).bundle;
+          return {
+            durationInFrames: Math.max(30, b?.totalFrames || 1800),
+            fps: b?.fps || 30,
+          };
+        }}
+      />
+      <Composition
+        id="ToonLong-16x9"
+        component={ToonEpisodePlayer}
+        durationInFrames={DEFAULT_TOON_LONG_BUNDLE.totalFrames || 180}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={{ bundle: DEFAULT_TOON_LONG_BUNDLE as ToonEpisodeBundle }}
+        calculateMetadata={({ props }) => {
+          const b = (props as { bundle?: ToonEpisodeBundle }).bundle;
+          return {
+            durationInFrames: Math.max(30, b?.totalFrames || 18000),
+            fps: b?.fps || 30,
+          };
         }}
       />
     </>

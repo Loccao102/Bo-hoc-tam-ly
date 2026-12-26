@@ -1,0 +1,279 @@
+{
+  "id": "VH-L02-S06",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+  "title": "Trần Khánh Dư chặt dạ dày giặc ở Vân Đồn trước khi khóa sổ Bạch Đằng",
+  "hookBanner": "ĐÁNH VÀO DẠ DÀY ĐỐI THỦ!",
+  "longHubId": "VH-L02",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2388,
+  "sliceSource": {
+    "longId": "VH-L02",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "sliceId": "VH-L02-S06",
+    "startBeat": "b39",
+    "endBeat": "b42",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "binh_than_dock",
+      "shot": "split_vs",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Thế là Trần Khánh Dư lập tức tung đòn hiểm vào đúng cái dạ dày của giặc tại vùng biển Vân Đồn. Ông cố tình để đoàn chiến thuyền mạnh của Ô Mã Nhi đi qua trước, rồi mới tập kích tan nát đoàn thuyền lương nặng nề đi phía sau. Ô Mã Nhi đến Vạn Kiếp mới ngớ người vì không còn một hạt gạo nào.",
+      "foley": [
+        "boom"
+      ],
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#0C4A6E",
+        "rightBg": "#7F1D1D",
+        "leftTitle": "TRẦN KHÁNH DƯ (VÂN ĐỒN)",
+        "rightTitle": "THUYỀN LƯƠNG TRƯƠNG VĂN HỔ",
+        "badgeText": "CHẶT!",
+        "leftActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Phục kích biển",
+          "mood": "smug",
+          "action": "raise_flag",
+          "prop": "sword",
+          "seed": 19
+        },
+        "rightActor": {
+          "preset": "yuan_soldier",
+          "label": "Mất sạch gạo",
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none",
+          "seed": 20
+        }
+      },
+      "id": "b39",
+      "startFrame": 0,
+      "durationFrames": 683,
+      "lines": [
+        {
+          "text": "Thế là Trần Khánh Dư lập tức tung đòn hiểm vào đúng cái dạ dày của giặc tại vùng biển Vân Đồn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông cố tình để đoàn chiến thuyền mạnh của Ô Mã Nhi đi qua trước, rồi mới tập kích tan nát đoàn thuyền lương nặng nề đi phía sau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ô Mã Nhi đến Vạn Kiếp mới ngớ người vì không còn một hạt gạo nào.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "hookBanner": "ĐÁNH VÀO DẠ DÀY ĐỐI THỦ!"
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "narration": "Khoảnh khắc mất sạch thuyền lương tại Vân Đồn, bài toán của Thoát Hoan đảo chiều hoàn toàn. Ở cửa biển, Trần Hưng Đạo đã bí mật đóng hàng nghìn cây cọc gỗ xuống lòng sông Bạch Đằng. Ông tái hiện đúng nước cờ thiên tài của Ngô Quyền ba trăm năm mươi năm trước.",
+      "foley": [
+        "chalk"
+      ],
+      "actors": [],
+      "chartHost": {
+        "title": "TÁC ĐỘNG TRẬN VÂN ĐỒN ĐẾN CHIẾN DỊCH NGUYÊN 1288",
+        "subtitle": "Chênh lệch nguồn lực trước và sau khi hạm đội lương bị đánh chìm",
+        "bars": [
+          {
+            "label": "Trước Vân Đồn",
+            "value": 92,
+            "display": "Đủ lương tiến sâu",
+            "color": "#C93B2B"
+          },
+          {
+            "label": "Sau Vân Đồn",
+            "value": 24,
+            "display": "Đói lương, buộc rút",
+            "color": "#1E6F9F",
+            "highlight": true
+          },
+          {
+            "label": "Tinh thần quân Trần",
+            "value": 98,
+            "display": "Cực kỳ sung mãn",
+            "color": "#15803D"
+          }
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "tran_dynasty",
+        "mood": "smug",
+        "prop": "book",
+        "bubbleText": "Đánh vào ví và dạ dày!",
+        "delayFrames": 50
+      },
+      "id": "b40",
+      "startFrame": 683,
+      "durationFrames": 565,
+      "lines": [
+        {
+          "text": "Khoảnh khắc mất sạch thuyền lương tại Vân Đồn, bài toán của Thoát Hoan đảo chiều hoàn toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở cửa biển, Trần Hưng Đạo đã bí mật đóng hàng nghìn cây cọc gỗ xuống lòng sông Bạch Đằng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông tái hiện đúng nước cờ thiên tài của Ngô Quyền ba trăm năm mươi năm trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Những chiếc cọc gỗ Bạch Đằng tìm thấy tại Quảng Ninh ngày nay vẫn là bằng chứng vật lý sống động. Khác với trận Ngô Quyền dùng cọc bịt sắt nhọn, bãi cọc năm một nghìn hai trăm tám mươi tám đóng dày nhiều lớp. Mục tiêu là khóa chặt toàn bộ đội thuyền rút lui.",
+      "foley": [
+        "paper"
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s01/bach_dang_stakes.jpg",
+        "photoTitle": "Bãi cọc gỗ sông Bạch Đằng (hiện vật khảo cổ)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "KHẢO CỔ",
+        "noteText": "Gỗ lim, gỗ táu cắm nghiêng đón hướng dòng triều rút ở Quảng Ninh.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "id": "b41",
+      "startFrame": 1248,
+      "durationFrames": 575,
+      "lines": [
+        {
+          "text": "Những chiếc cọc gỗ Bạch Đằng tìm thấy tại Quảng Ninh ngày nay vẫn là bằng chứng vật lý sống động.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khác với trận Ngô Quyền dùng cọc bịt sắt nhọn, bãi cọc năm một nghìn hai trăm tám mươi tám đóng dày nhiều lớp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mục tiêu là khóa chặt toàn bộ đội thuyền rút lui.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Ngày mùng chín tháng tư năm một nghìn hai trăm tám mươi tám, thủy quân của Ô Mã Nhi buộc phải rút ra biển. Chúng đi theo đường sông Bạch Đằng mà không ngờ phía dưới mặt nước phẳng lặng là cả trận địa phục kích. Từng phút trôi qua, nước triều đang tụt dần.",
+      "ambience": "river",
+      "foley": [
+        "war_drum"
+      ],
+      "actors": [],
+      "map": {
+        "region": "red_river",
+        "titleBadge": "SÔNG BẠCH ĐẰNG · THÁNG 4 NĂM 1288",
+        "sourceNote": "Bản đồ địa lý minh họa",
+        "pins": [
+          {
+            "lon": 106.31,
+            "lat": 21.11,
+            "label": "Vạn Kiếp",
+            "color": "#F59E0B"
+          },
+          {
+            "lon": 106.76,
+            "lat": 20.94,
+            "label": "Bãi cọc Bạch Đằng",
+            "color": "#C93B2B",
+            "isDanger": true
+          }
+        ],
+        "route": [
+          [
+            106.31,
+            21.11
+          ],
+          [
+            106.58,
+            21.01
+          ],
+          [
+            106.76,
+            20.94
+          ]
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "excited",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "right",
+        "talk": true
+      },
+      "id": "b42",
+      "startFrame": 1823,
+      "durationFrames": 565,
+      "lines": [
+        {
+          "text": "Ngày mùng chín tháng tư năm một nghìn hai trăm tám mươi tám, thủy quân của Ô Mã Nhi buộc phải rút ra biển.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chúng đi theo đường sông Bạch Đằng mà không ngờ phía dưới mặt nước phẳng lặng là cả trận địa phục kích.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từng phút trôi qua, nước triều đang tụt dần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
+      "ctaButtons": true
+    }
+  ]
+}

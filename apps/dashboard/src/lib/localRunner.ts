@@ -168,13 +168,25 @@ export function scanLocalScripts(): Record<string, { scriptPath: string; slug: s
   return map;
 }
 
-function findEpisodeDir(slug: string): string | null {
+export function findEpisodeDir(slug: string): string | null {
   if (!fs.existsSync(EPISODES_OUT_DIR)) return null;
+  // Legacy flat layout: ep/<slug>
+  const legacy = path.join(EPISODES_OUT_DIR, slug);
+  if (fs.existsSync(legacy)) return legacy;
   for (const chEntry of fs.readdirSync(EPISODES_OUT_DIR, { withFileTypes: true })) {
     if (!chEntry.isDirectory()) continue;
     for (const fmt of ["short", "long"]) {
       const cand = path.join(EPISODES_OUT_DIR, chEntry.name, fmt, slug);
       if (fs.existsSync(cand)) return cand;
+    }
+    // Check sliced shorts under ep/<ch>/long/*/shorts/<slug>
+    const longRoot = path.join(EPISODES_OUT_DIR, chEntry.name, "long");
+    if (fs.existsSync(longRoot)) {
+      for (const lDir of fs.readdirSync(longRoot, { withFileTypes: true })) {
+        if (!lDir.isDirectory()) continue;
+        const sc = path.join(longRoot, lDir.name, "shorts", slug);
+        if (fs.existsSync(sc)) return sc;
+      }
     }
   }
   return null;
@@ -303,7 +315,10 @@ export async function getEnrichedEpisodes(): Promise<{
         ? ep.script_git_path
         : null;
     const localScriptPath = found?.scriptPath || fallbackExists;
-    const localSlug = found?.slug || null;
+    const derivedSlug = localScriptPath
+      ? path.basename(path.dirname(localScriptPath))
+      : null;
+    const localSlug = found?.slug || derivedSlug || null;
     const exp = inspectExports(localSlug);
     const dl = driveLinks[ep.id.toUpperCase()];
     return {

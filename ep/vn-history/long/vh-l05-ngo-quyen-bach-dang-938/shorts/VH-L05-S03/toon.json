@@ -1,0 +1,299 @@
+{
+  "id": "VH-L05-S03",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Ngô Quyền & Bạch Đằng 938",
+  "title": "Nước cờ thần tốc từ Ái Châu: Dẹp nội phản trước khi giặc tới",
+  "hookBanner": "VÌ SAO NGÔ QUYỀN PHẢI ĐÁNH ĐẠI LA TRƯỚC?",
+  "longHubId": "VH-L05",
+  "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2491,
+  "sliceSource": {
+    "longId": "VH-L05",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "sliceId": "VH-L05-S03",
+    "startBeat": "b18",
+    "endBeat": "b22",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b18",
+      "chapter": "Chương 3: Ái Châu Xuất Quân & Nước Cờ Thần Tốc",
+      "startFrame": 0,
+      "durationFrames": 534,
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Từ vùng Ái Châu phía Nam, Ngô Quyền lập tức hiểu ra mình đang chạy đua với thời gian. Nếu quân Nam Hán tới trước và hợp lực với Công Tiễn, thế trận sẽ cực kỳ bất lợi. Ông quyết định đánh nhanh thắng nhanh, cắt đứt nguồn nội ứng ngay tại Đại La.",
+      "lines": [
+        {
+          "text": "Từ vùng Ái Châu phía Nam, Ngô Quyền lập tức hiểu ra mình đang chạy đua với thời gian.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Nếu quân Nam Hán tới trước và hợp lực với Công Tiễn, thế trận sẽ cực kỳ bất lợi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Ông quyết định đánh nhanh thắng nhanh, cắt đứt nguồn nội ứng ngay tại Đại La.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "map": {
+        "region": "vietnam",
+        "showVietnamIslands": true,
+        "titleBadge": "MŨI TIẾN CÔNG TỪ ÁI CHÂU",
+        "sourceNote": "Bản đồ địa lý minh họa",
+        "route": [
+          [
+            105.77,
+            19.8
+          ],
+          [
+            105.85,
+            21.03
+          ],
+          [
+            106.76,
+            20.94
+          ]
+        ],
+        "routeColor": "#C93B2B",
+        "pins": [
+          {
+            "lon": 105.77,
+            "lat": 19.8,
+            "label": "Ái Châu",
+            "color": "#1E6F9F"
+          },
+          {
+            "lon": 105.85,
+            "lat": 21.03,
+            "label": "Đại La",
+            "color": "#C93B2B"
+          },
+          {
+            "lon": 106.76,
+            "lat": 20.94,
+            "label": "Bạch Đằng",
+            "color": "#2E7D32"
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "thinking",
+        "action": "point_up",
+        "prop": "pointer",
+        "side": "left",
+        "talk": true
+      },
+      "hookBanner": "VÌ SAO NGÔ QUYỀN PHẢI ĐÁNH ĐẠI LA TRƯỚC?"
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3: Ái Châu Xuất Quân & Nước Cờ Thần Tốc",
+      "startFrame": 534,
+      "durationFrames": 463,
+      "stage": "binh_than_dock",
+      "shot": "side_scroll_chase",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Đoàn quân từ Ái Châu tiến ra Bắc như một cơn bão lửa. Nhiều tướng sĩ cũ của Dương Đình Nghệ đồng lòng hưởng ứng theo cờ Ngô Quyền. Ở trong thành Đại La, Kiều Công Tiễn ngày đêm lo sợ đến mất ăn mất ngủ.",
+      "lines": [
+        {
+          "text": "Đoàn quân từ Ái Châu tiến ra Bắc như một cơn bão lửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Nhiều tướng sĩ cũ của Dương Đình Nghệ đồng lòng hưởng ứng theo cờ Ngô Quyền.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Ở trong thành Đại La, Kiều Công Tiễn ngày đêm lo sợ đến mất ăn mất ngủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "whoosh"
+      ],
+      "chase": {
+        "chaser": {
+          "preset": "tran_quoc_toan",
+          "label": "Ngô Quyền",
+          "mood": "angry",
+          "action": "run",
+          "prop": "sword"
+        },
+        "runner": {
+          "preset": "tran_thu_do",
+          "label": "Kiều Công Tiễn",
+          "mood": "sweat_panic",
+          "action": "run",
+          "prop": "none"
+        },
+        "bannerText": "ÁI CHÂU THẦN TỐC TIẾN RA ĐẠI LA"
+      }
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Ái Châu Xuất Quân & Nước Cờ Thần Tốc",
+      "startFrame": 997,
+      "durationFrames": 498,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Vùng thành cổ Đại La chứng kiến khoảnh khắc xoay chuyển cục diện lịch sử. Dù thành lũy kiên cố, nhưng một kẻ cầm quyền mất lòng dân thì chẳng thể giữ được thành. Cánh cổng quyền lực sụp đổ nhanh hơn nhiều so với toan tính của Nam Hán.",
+      "lines": [
+        {
+          "text": "Vùng thành cổ Đại La chứng kiến khoảnh khắc xoay chuyển cục diện lịch sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Dù thành lũy kiên cố, nhưng một kẻ cầm quyền mất lòng dân thì chẳng thể giữ được thành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Cánh cổng quyền lực sụp đổ nhanh hơn nhiều so với toan tính của Nam Hán.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/vh-s12/thang_long_citadel.jpg",
+        "photoTitle": "Tường thành cổ vùng Hà Nội ngày nay",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "HẠ THÀNH",
+        "noteText": "Ngô Quyền dẹp yên nội phản trước khi thủy quân Nam Hán kéo tới.",
+        "host": {
+          "preset": "su_gia_host",
+          "mood": "happy",
+          "action": "nod",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Ái Châu Xuất Quân & Nước Cờ Thần Tốc",
+      "startFrame": 1495,
+      "durationFrames": 498,
+      "stage": "binh_than_dock",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Ngô Quyền hạ thành Đại La và xử tội Kiều Công Tiễn vô cùng dứt khoát. Tin này giáng một đòn mạnh vào kế hoạch đánh trong lẫn ngoài của quân Nam Hán. Khi Lưu Hoằng Thao còn đang trên biển, chỗ dựa duy nhất của hắn đã biến mất.",
+      "lines": [
+        {
+          "text": "Ngô Quyền hạ thành Đại La và xử tội Kiều Công Tiễn vô cùng dứt khoát.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Tin này giáng một đòn mạnh vào kế hoạch đánh trong lẫn ngoài của quân Nam Hán.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Khi Lưu Hoằng Thao còn đang trên biển, chỗ dựa duy nhất của hắn đã biến mất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Ngô Quyền",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "smug",
+          "action": "talk",
+          "prop": "sword",
+          "showLabel": true,
+          "seed": 21
+        }
+      ],
+      "foley": [
+        "gong"
+      ]
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Ái Châu Xuất Quân & Nước Cờ Thần Tốc",
+      "startFrame": 1993,
+      "durationFrames": 498,
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Hãy nhìn lên cán cân chiến lược lúc này nhé. Trước khi diệt Công Tiễn, ta vừa phải lo nội loạn lại vừa gồng mình chống ngoại xâm. Sau khi hạ Đại La, toàn bộ tinh thần và binh lực đã được dồn trọn vào một mục tiêu duy nhất.",
+      "lines": [
+        {
+          "text": "Hãy nhìn lên cán cân chiến lược lúc này nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Trước khi diệt Công Tiễn, ta vừa phải lo nội loạn lại vừa gồng mình chống ngoại xâm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Sau khi hạ Đại La, toàn bộ tinh thần và binh lực đã được dồn trọn vào một mục tiêu duy nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "scaleMetaphor": {
+        "title": "CỤC DIỆN SAU KHI DẸP NỘI PHẢN",
+        "leftLabel": "Nội bộ đoàn kết, một lòng",
+        "rightLabel": "Giặc mất nội ứng, bơ vơ",
+        "tilt": -14
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "tran_dynasty",
+        "mood": "happy",
+        "prop": "pointer",
+        "bubbleText": "Nước cờ quá nét!",
+        "delayFrames": 55
+      },
+      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
+      "ctaButtons": true
+    }
+  ]
+}

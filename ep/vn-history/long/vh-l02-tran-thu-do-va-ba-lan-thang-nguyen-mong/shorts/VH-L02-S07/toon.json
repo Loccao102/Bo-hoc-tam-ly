@@ -1,0 +1,288 @@
+{
+  "id": "VH-L02-S07",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+  "title": "Công và tội của Thái sư Trần Thủ Độ: Nhìn lịch sử không tô hồng",
+  "hookBanner": "CÔNG GIỮ NƯỚC & PHÉP NƯỚC NGHIÊM!",
+  "longHubId": "VH-L02",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2605,
+  "sliceSource": {
+    "longId": "VH-L02",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "sliceId": "VH-L02-S07",
+    "startBeat": "b47",
+    "endBeat": "b50",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "court_tribunal",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Nhưng công bằng mà nói, người làm sử không tô hồng toàn bộ Trần Thủ Độ. Chính sử cũng ghi lại không ít tranh cãi về những biện pháp khắc nghiệt của ông. Nhất là lúc chuyển giao quyền lực từ nhà Lý sang nhà Trần. Thế nên nhìn sử cho tỉnh táo là thấy cả công lẫn tội của cùng một con người.",
+      "foley": [
+        "gavel"
+      ],
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "su_gia_host",
+          "label": "Góc Nhìn Sử Học",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "book"
+        },
+        "accused": {
+          "preset": "tran_thu_do",
+          "label": "Trần Thủ Độ",
+          "mood": "determined",
+          "action": "idle",
+          "prop": "imperial_seal"
+        },
+        "headline": "ĐÁNH GIÁ CÔNG – TỘI CỦA THÁI SƯ",
+        "verdictBadge": "CÔNG GIỮ NƯỚC LỚN · PHÉP NƯỚC NGHIÊM"
+      },
+      "id": "b47",
+      "startFrame": 0,
+      "durationFrames": 654,
+      "lines": [
+        {
+          "text": "Nhưng công bằng mà nói, người làm sử không tô hồng toàn bộ Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính sử cũng ghi lại không ít tranh cãi về những biện pháp khắc nghiệt của ông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhất là lúc chuyển giao quyền lực từ nhà Lý sang nhà Trần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế nên nhìn sử cho tỉnh táo là thấy cả công lẫn tội của cùng một con người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "hookBanner": "CÔNG GIỮ NƯỚC & PHÉP NƯỚC NGHIÊM!"
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Nếu đặt lên bàn cân di sản ba mươi năm kháng chiến, điều nặng ký nhất không chỉ là chiến thắng quân sự. Đó là cách một tập thể nhỏ thắng gã khổng lồ bằng cách giữ nội bộ sạch. Họ lắng nghe người dân và không bao giờ hoảng loạn trước quy mô đối thủ.",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "CÔNG THỨC CHIẾN THẮNG CỦA TẬP THỂ NHỎ",
+        "leftLabel": "Nội bộ lục đục, đánh bằng sĩ diện",
+        "rightLabel": "Kỷ cương chặt, đoàn kết, chọn đúng thời cơ",
+        "tilt": 16
+      },
+      "id": "b48",
+      "startFrame": 654,
+      "durationFrames": 575,
+      "lines": [
+        {
+          "text": "Nếu đặt lên bàn cân di sản ba mươi năm kháng chiến, điều nặng ký nhất không chỉ là chiến thắng quân sự.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là cách một tập thể nhỏ thắng gã khổng lồ bằng cách giữ nội bộ sạch.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ lắng nghe người dân và không bao giờ hoảng loạn trước quy mô đối thủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "thought_bubble",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Với người trẻ hôm nay, câu nói đầu thần chưa rơi xuống đất không chỉ nằm trong sách giáo khoa. Đó là tinh thần khi bạn đứng giữa một dự án khó, một kỳ thi nặng hay một biến cố gia đình mà ai xung quanh cũng đòi bỏ cuộc sớm. Giữ cái đầu lạnh và làm từng bước chắc chắn đôi khi giá trị hơn mọi lời động viên sáo rỗng.",
+      "foley": [
+        "pop"
+      ],
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "idle",
+          "prop": "book"
+        },
+        "dreamActor": {
+          "preset": "tran_thu_do",
+          "label": "Bản lĩnh thép",
+          "mood": "determined",
+          "action": "point_up",
+          "prop": "imperial_seal"
+        },
+        "bubbleText": "Giữa cơn bão, một người giữ được bình tĩnh có thể cứu cả tập thể!",
+        "bubbleStyle": "thought"
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "happy",
+        "prop": "fan",
+        "bubbleText": "Chốt lại quá chất!",
+        "delayFrames": 45
+      },
+      "id": "b49",
+      "startFrame": 1229,
+      "durationFrames": 732,
+      "lines": [
+        {
+          "text": "Với người trẻ hôm nay, câu nói đầu thần chưa rơi xuống đất không chỉ nằm trong sách giáo khoa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là tinh thần khi bạn đứng giữa một dự án khó, một kỳ thi nặng hay một biến cố gia đình mà ai xung quanh cũng đòi bỏ cuộc sớm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giữ cái đầu lạnh và làm từng bước chắc chắn đôi khi giá trị hơn mọi lời động viên sáo rỗng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Bốn mảnh ghép làm nên kỳ tích thế kỷ mười ba nằm gọn trong sơ đồ này. Kỷ cương từ Trần Thủ Độ. Lòng dân từ Hội nghị Diên Hồng. Chiến lược từ Trần Hưng Đạo. Và đòn kinh tế hậu cần từ Trần Khánh Dư. Thiếu bất kỳ một mảnh nào, lịch sử có lẽ đã rẽ sang một hướng rất khác.",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [],
+      "relationGraph": {
+        "title": "4 MẢNH GHÉP LÀM NÊN CHIẾN THẮNG NGUYÊN MÔNG",
+        "nodes": [
+          {
+            "id": "t1",
+            "label": "Trần Thủ Độ",
+            "role": "Kỷ cương thép",
+            "x": 0.2,
+            "y": 0.3,
+            "color": "#991B1B",
+            "preset": "tran_thu_do"
+          },
+          {
+            "id": "t2",
+            "label": "Diên Hồng",
+            "role": "Đồng thuận dân",
+            "x": 0.8,
+            "y": 0.3,
+            "color": "#15803D",
+            "preset": "gia_no"
+          },
+          {
+            "id": "t3",
+            "label": "Trần Hưng Đạo",
+            "role": "Chiến lược Bạch Đằng",
+            "x": 0.25,
+            "y": 0.72,
+            "color": "#B45309",
+            "preset": "vua_nhan_tong"
+          },
+          {
+            "id": "t4",
+            "label": "Trần Khánh Dư",
+            "role": "Cắt lương Vân Đồn",
+            "x": 0.75,
+            "y": 0.72,
+            "color": "#1E6F9F",
+            "preset": "tran_quoc_toan"
+          }
+        ],
+        "edges": [
+          {
+            "from": "t1",
+            "to": "t3",
+            "label": "Giữ hậu phương",
+            "color": "#991B1B"
+          },
+          {
+            "from": "t2",
+            "to": "t3",
+            "label": "Tiếp sức toàn dân",
+            "color": "#15803D"
+          },
+          {
+            "from": "t4",
+            "to": "t3",
+            "label": "Tạo thế Bạch Đằng",
+            "color": "#1E6F9F"
+          }
+        ]
+      },
+      "id": "b50",
+      "startFrame": 1961,
+      "durationFrames": 644,
+      "lines": [
+        {
+          "text": "Bốn mảnh ghép làm nên kỳ tích thế kỷ mười ba nằm gọn trong sơ đồ này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Kỷ cương từ Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lòng dân từ Hội nghị Diên Hồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chiến lược từ Trần Hưng Đạo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và đòn kinh tế hậu cần từ Trần Khánh Dư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thiếu bất kỳ một mảnh nào, lịch sử có lẽ đã rẽ sang một hướng rất khác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
+      "ctaButtons": true
+    }
+  ]
+}

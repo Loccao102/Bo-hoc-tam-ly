@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "3.0",
+  "id": "LC-52",
+  "slug": "lc-52-checklist-code-review-cho-pull-request-ai",
+  "channel": "loccao",
+  "lang": "vi",
+  "format": "short",
+  "theme": "loccao-obsidian",
+  "artStyle": "loccao_motion",
+  "hudStyle": "loccao",
+  "outfit": "bao",
+  "storyArc": "result_first_demo",
+  "tone": "builder_direct",
+  "takeawayMode": "",
+  "ctaMode": "save_prompt",
+  "english_terms": [
+    "Pull Request",
+    "Code Review",
+    "diff",
+    "secret",
+    "package",
+    "edge case",
+    "checklist",
+    "Prompt"
+  ],
+  "packaging": {
+    "titleYt": "Checklist Code Review 5 điểm nóng cho Pull Request do AI sinh ra (tránh lỗi ngầm & lỗ hổng)",
+    "titleTiktok": "Code AI viết nhìn sạch bóng nên bấm duyệt vội? Soi ngay 5 chỗ hay gài lỗi ngầm nhất trước khi merge",
+    "pinComment": "Lưu lại 5 điểm nóng này trước buổi review tiếp theo — bình luận REVIEW để Bao gửi bản checklist dán thẳng vào kho code nhé.",
+    "nextEpisodeHook": "Tập sau: Cách dọn sạch cơn đau hóa đơn và sổ sách cuối tháng cho người làm tự do!"
+  },
+  "promptKit": {
+    "keyword": "REVIEW",
+    "tool": "Bảng kiểm Code Review 5 cổng dành riêng cho PR có dùng AI hỗ trợ",
+    "title": "Prompt soi lỗi ngầm, thư viện ảo và rủi ro bảo mật trên diff Pull Request",
+    "prompt": "Hãy đóng vai Senior Engineer khó tính đang review 1 Pull Request có dùng AI viết.\nĐây là bản diff cần kiểm tra: [Dán diff code].\nCHỈ tập trung soi đúng 5 nhóm rủi ro (KHÔNG nhận xét lặt vặt kiểu đặt tên biến):\n1. Rủi ro bảo mật: lộ secret, thiếu kiểm tra quyền hoặc nối chuỗi truy vấn thô.\n2. Xử lý lỗi & biên (edge case): nuốt lỗi im lặng, thiếu timeout hoặc mảng rỗng.\n3. Thư viện & API: có gọi hàm hoặc package không tồn tại / đã lỗi thời không?\n4. Phình thừa: có tạo lớp trừu tượng hoặc sửa lan sang file không liên quan không?\n5. Bằng chứng test: bài test có thật sự kiểm tra hành vi hay chỉ mock cho qua xanh?",
+    "tips": [
+      "Một Pull Request nhỏ dễ review kỹ — nếu AI sửa hơn vài trăm dòng một lượt, hãy yêu cầu tách nhỏ.",
+      "Tập trung soi logic nghiệp vụ, bảo mật và test; phần định dạng để công cụ tự động lo."
+    ]
+  },
+  "audioStyle": "documentary",
+  "musicPreset": "loccao_editorial",
+  "targetLufs": -14.0,
+  "fps": 30,
+  "meta": {
+    "title": "Bảng kiểm duyệt Pull Request do AI viết để không lọt lỗi ngầm vào sản phẩm",
+    "hudTitle": "Mùa 3 · Tập 52 · Review Pull Request do AI viết",
+    "coverTitle": "REVIEW PR CỦA AI",
+    "coverHighlight": "CHẶN LỖI NGẦM TRƯỚC MERGE",
+    "coverKicker": "LOC CAO · MÙA 3 · TẬP 52",
+    "coverSub": "5 điểm nóng bắt buộc soi · Không bấm duyệt vì thấy đẹp",
+    "coverPhoto": "art/loccao/coding_laptop.jpg",
+    "coverMood": "skeptical",
+    "coverStamp": "5 CỔNG SOI PR",
+    "subtitle": "Tôi là Bao — code AI viết trông rất gọn gàng nên người duyệt dễ chủ quan bỏ qua đúng lỗi chí mạng.",
+    "brand": "Loc Cao",
+    "series": "MÙA 3 · THỰC CHIẾN AI",
+    "episodeLabel": "TẬP 52",
+    "nextTeaser": ""
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Mùa 3 · Tập 52: Bảng kiểm duyệt Pull Request do AI viết để không lọt lỗi ngầm vào sản phẩm",
+      "chapterNumber": 1,
+      "skipShort": false,
+      "accent": "coral"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "chapterId": "ch01",
+      "scene": "DocXrayScene",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "closeup",
+      "register": "casual",
+      "say": "Code AI viết nhìn sạch bóng nên nhiều người bấm duyệt vội. Nhưng lỗi ngầm hay trốn ngay dưới lớp vỏ đẹp. Tôi là Bao — soi đủ năm cổng này trước khi gộp nhánh.",
+      "sayTts": "<en>Code</en> AI viết nhìn sạch bóng nên nhiều người bấm duyệt vội. || Nhưng lỗi ngầm hay trốn ngay dưới lớp vỏ đẹp. || Tôi là Bao — soi đủ năm cổng này trước khi gộp nhánh.",
+      "headline": "ĐỪNG BẤM DUYỆT CHỈ VÌ CODE AI TRÔNG ĐẸP",
+      "kicker": "TÔI LÀ BAO · MÙA 3 · TẬP 52",
+      "stamp": null,
+      "stampTone": "red",
+      "mood": "skeptical",
+      "pose": "talk",
+      "prop": "checklist",
+      "lookAt": "audience",
+      "camera": "push_in",
+      "trans": "fade",
+      "twistSilence": false,
+      "pauseAfter": 0.34,
+      "minDur": 0.0,
+      "sfx": [],
+      "sceneProps": {
+        "kicker": "SOI NHỮNG LỖI ĐẶC TRƯNG CỦA PULL REQUEST DO AI SINH RA",
+        "title": "Bề ngoài trông chuẩn nhưng bên trong rất hay gài bẫy",
+        "docType": "PULL REQUEST",
+        "scanMetric": "RỦI RO LỌT LƯỚI",
+        "auditPairs": [
+          {
+            "bad": "Khối bắt lỗi để trống im lặng — hệ thống hỏng nhưng giao diện vẫn báo ổn.",
+            "good": "Ghi log rõ ràng, trả mã lỗi đúng và không nuốt ngoại lệ.",
+            "tag": "XỬ LÝ LỖI"
+          },
+          {
+            "bad": "Gọi bừa một gói thư viện hoặc hàm nghe hợp lý nhưng không tồn tại thật.",
+            "good": "Kiểm tra trực tiếp tài liệu gốc và chạy thử luồng thật thay vì tin test giả.",
+            "tag": "THƯ VIỆN"
+          },
+          {
+            "bad": "Sửa lan sang ba file khác chỉ để dọn đẹp dù đề bài không hề yêu cầu.",
+            "good": "Giữ thay đổi gọn đúng phạm vi nhiệm vụ để dễ truy vết khi gặp sự cố.",
+            "tag": "PHẠM VI"
+          }
+        ],
+        "verdict": "CODE AI VIẾT VẪN DO CON NGƯỜI CHỊU TRÁCH NHIỆM KHI LÊN PRODUCTION!",
+        "register": "casual",
+        "chapterTitle": "Mùa 3 · Tập 52: Bảng kiểm duyệt Pull Request do AI viết để không lọt lỗi ngầm vào sản phẩm",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    },
+    {
+      "id": "b02",
+      "chapterId": "ch01",
+      "scene": "ActionChecklistMotion",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "standard",
+      "register": "research",
+      "say": "Quét năm cổng: một là bảo mật. Hai là lỗi biên. Ba là thư viện gọi vào có thật không. Bốn là phần sửa lan thừa. Năm là bài test có thật sự bắt lỗi hay chỉ xanh giả.",
+      "sayTts": "Quét năm cổng: || một là bảo mật. || Hai là lỗi biên. || Ba là thư viện gọi vào có thật không. || Bốn là phần sửa lan thừa. || Năm là bài test có thật sự bắt lỗi hay chỉ xanh giả.",
+      "headline": "5 CỔNG SOI PULL REQUEST CÓ DÙNG AI",
+      "kicker": "BẢO MẬT · BIÊN · THƯ VIỆN · PHẠM VI · TEST",
+      "stamp": "5 CỔNG REVIEW",
+      "stampTone": "gold",
+      "mood": "confident",
+      "pose": "present",
+      "prop": "clipboard",
+      "lookAt": "audience",
+      "camera": "pan_slow",
+      "trans": "wipe",
+      "twistSilence": false,
+      "pauseAfter": 0.36,
+      "minDur": 0.0,
+      "sfx": [],
+      "sceneProps": {
+        "kicker": "GẮN THẲNG 5 DÒNG NÀY VÀO MẪU MÔ TẢ PR CỦA NHÓM",
+        "title": "Checklist duyệt nhanh không bỏ lọt lỗi chí mạng",
+        "items": [
+          {
+            "step": "01",
+            "title": "Bảo mật & phân quyền",
+            "detail": "Chặn lộ khóa bí mật, kiểm tra quyền truy cập và đầu vào người dùng.",
+            "badge": "BẢO MẬT"
+          },
+          {
+            "step": "02",
+            "title": "Dữ liệu biên & nuốt lỗi",
+            "detail": "Hỏi xem đầu vào rỗng, mất mạng hoặc quá giờ thì hệ thống cư xử thế nào.",
+            "badge": "AN TOÀN"
+          },
+          {
+            "step": "03",
+            "title": "Thư viện & hàm có thật",
+            "detail": "Cảnh giác gói lạ, phiên bản cũ hoặc tham số bị bịa ra khi thiếu tài liệu.",
+            "badge": "CHÍNH XÁC"
+          },
+          {
+            "step": "04",
+            "title": "Không sửa lan ngoài phạm vi",
+            "detail": "Cắt bỏ các đoạn tái cấu trúc thừa khiến người sau khó hiểu và dễ vỡ tính năng cũ.",
+            "badge": "TINH GỌN"
+          },
+          {
+            "step": "05",
+            "title": "Test thật chứ không giả xanh",
+            "detail": "Đọc khẳng định trong bài test để chắc chắn nó bắt được lỗi thật khi code sai.",
+            "badge": "KIỂM THỬ"
+          }
+        ],
+        "footerNote": "Nếu PR vượt quá vài trăm dòng, yêu cầu tách nhỏ trước khi duyệt!",
+        "register": "research",
+        "chapterTitle": "Mùa 3 · Tập 52: Bảng kiểm duyệt Pull Request do AI viết để không lọt lỗi ngầm vào sản phẩm",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    },
+    {
+      "id": "b03",
+      "chapterId": "ch01",
+      "scene": "BaoTwistScene",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "standard",
+      "register": "research",
+      "say": "",
+      "sayTts": "",
+      "headline": "VIẾT CODE ĐÃ NHANH GẤP NĂM · NÊN DUYỆT CODE PHẢI KỸ GẤP ĐÔI",
+      "kicker": "NÚT THẮT MỚI CỦA ĐỘI KỸ THUẬT",
+      "stamp": null,
+      "stampTone": "teal",
+      "mood": "confident",
+      "pose": "point_up",
+      "prop": "none",
+      "lookAt": "audience",
+      "camera": "push_in",
+      "trans": "fade",
+      "twistSilence": true,
+      "pauseAfter": 0.55,
+      "minDur": 1.4,
+      "sfx": [],
+      "sceneProps": {
+        "kicker": "KHI TỐC ĐỘ SINH CODE TĂNG VỌT",
+        "headline": "NGƯỜI GIỎI REVIEW LÀ CHỐT CHẶN CUỐI CÙNG CỦA CẢ TEAM",
+        "highlightWord": "CHẶN LỖI NGẦM",
+        "subline": "Nút thắt giờ không còn là gõ phím nhanh — mà là nhìn ra rủi ro trước khi bấm merge.",
+        "badge": "CODE REVIEW 2027",
+        "register": "research",
+        "chapterTitle": "Mùa 3 · Tập 52: Bảng kiểm duyệt Pull Request do AI viết để không lọt lỗi ngầm vào sản phẩm",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    },
+    {
+      "id": "b04",
+      "chapterId": "ch01",
+      "scene": "PromptTerminalScene",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "standard",
+      "register": "research",
+      "say": "Bạn có thể dán phần thay đổi vào một cửa sổ mới rồi chạy câu lệnh soi năm nhóm rủi ro này làm vòng lọc đầu tiên. Sau đó chính bạn vẫn phải đọc lại logic nghiệp vụ và quyền hạn trước khi bấm duyệt.",
+      "sayTts": "Bạn có thể dán phần thay đổi vào một cửa sổ mới rồi chạy câu lệnh soi năm nhóm rủi ro này làm vòng lọc đầu tiên. || Sau đó chính bạn vẫn phải đọc lại logic nghiệp vụ và quyền hạn trước khi bấm duyệt.",
+      "headline": "PROMPT LỌC VÒNG ĐẦU CHO DIFF PULL REQUEST",
+      "kicker": "CHẠY Ở CỬA SỔ MỚI ĐỂ SOI KHÁCH QUAN",
+      "stamp": "LƯU CHECKLIST",
+      "stampTone": "teal",
+      "mood": "confident",
+      "pose": "present",
+      "prop": "laptop",
+      "lookAt": "audience",
+      "camera": "push_in",
+      "trans": "bloom",
+      "twistSilence": false,
+      "pauseAfter": 0.36,
+      "minDur": 0.0,
+      "sfx": [],
+      "sceneProps": {
+        "kicker": "KHÔNG NHẬN XÉT VẶT — CHỈ BẮT RỦI RO THẬT",
+        "title": "Prompt đóng vai Senior Engineer soi 5 nhóm lỗi",
+        "toolBadge": "GITHUB · GITLAB · LOCAL",
+        "promptLines": [
+          "Đóng vai Senior Engineer review [Bản diff PR có dùng AI viết].",
+          "Chỉ báo lỗi thuộc 5 nhóm: [Bảo mật · Biên/nuốt lỗi · Package ảo · Sửa lan · Test giả].",
+          "Mỗi lỗi ghi rõ [dòng nào · hậu quả thực tế · cách sửa gọn]."
+        ],
+        "outputTitle": "ĐỘI NGŨ ĐƯỢC LỢI GÌ?",
+        "outputLines": [
+          "✓ Giảm hẳn sự cố vớ vẩn lọt lên môi trường thật vào cuối tuần",
+          "✓ Giữ được chuẩn chất lượng đồng đều dù cả nhóm đều dùng trợ lý code"
+        ],
+        "source": "Định dạng và cú pháp để linter lo — mắt người tập trung vào rủi ro logic!",
+        "register": "research",
+        "chapterTitle": "Mùa 3 · Tập 52: Bảng kiểm duyệt Pull Request do AI viết để không lọt lỗi ngầm vào sản phẩm",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    },
+    {
+      "id": "b05",
+      "chapterId": "ch01",
+      "scene": "BaoStoryStage",
+      "layout": "boxed_card",
+      "bull": "auto",
+      "bg": "default",
+      "hud": "default",
+      "shot": "closeup",
+      "register": "casual",
+      "say": "Tôi là Bao. Thả tim và đăng ký kênh nhé, rồi bình luận chữ REVIEW mình gửi mẫu checklist năm cổng dán thẳng vào kho code của nhóm bạn.",
+      "sayTts": "Tôi là Bao. || Thả tim và đăng ký kênh nhé, || rồi bình luận chữ <en>Review</en> mình gửi mẫu <en>checklist</en> năm cổng dán thẳng vào kho <en>code</en> của nhóm bạn.",
+      "headline": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN REVIEW NHẬN CHECKLIST",
+      "kicker": "LOC CAO · MÙA 3 · TẬP 52",
+      "stamp": null,
+      "stampTone": "red",
+      "mood": "excited",
+      "pose": "point_up",
+      "prop": "megaphone",
+      "lookAt": "audience",
+      "camera": "push_in",
+      "trans": "bloom",
+      "twistSilence": false,
+      "pauseAfter": 0.42,
+      "minDur": 0.0,
+      "sfx": [],
+      "sceneProps": {
+        "media": "office_notes_desk",
+        "kicker": "LOC CAO · MÙA 3 · TẬP 52",
+        "headline": "BÌNH LUẬN \"REVIEW\" NHẬN BẢNG KIỂM",
+        "subline": "Thả tim & đăng ký kênh để code nhanh mà vẫn ngủ ngon cuối tuần!",
+        "badge": "LIKE · SUBSCRIBE · COMMENT",
+        "widget": "ping",
+        "widgetLabel": "NHẬN CHECKLIST PR",
+        "photo": "art/loccao/office_notes_desk.jpg",
+        "photoCaption": "Ghi chép quy trình và tài liệu làm việc thực tế trên bàn văn phòng (Nguồn: Shixart1985 / Wikimedia Commons)",
+        "credit": "Wikimedia Commons · Shixart1985 (CC BY 2.0)",
+        "rights": "CC BY 2.0",
+        "provenance": "Ảnh văn phòng thực tế từ Wikimedia Commons",
+        "register": "casual",
+        "chapterTitle": "Mùa 3 · Tập 52: Bảng kiểm duyệt Pull Request do AI viết để không lọt lỗi ngầm vào sản phẩm",
+        "chapterNumber": 1,
+        "v3": true
+      }
+    }
+  ],
+  "shortClips": [],
+  "mediaAssets": {
+    "coding_laptop": {
+      "photo": "art/loccao/coding_laptop.jpg",
+      "photoCaption": "Lập trình viên và nhân sự công nghệ xây quy trình tự động trên laptop (Nguồn: Crew / Wikimedia Commons)",
+      "credit": "Wikimedia Commons · Crew (CC0)",
+      "rights": "CC0",
+      "provenance": "Ảnh làm việc công nghệ thực tế từ Wikimedia Commons",
+      "cleared": true
+    },
+    "office_notes_desk": {
+      "photo": "art/loccao/office_notes_desk.jpg",
+      "photoCaption": "Ghi chép quy trình và tài liệu làm việc thực tế trên bàn văn phòng (Nguồn: Shixart1985 / Wikimedia Commons)",
+      "credit": "Wikimedia Commons · Shixart1985 (CC BY 2.0)",
+      "rights": "CC BY 2.0",
+      "provenance": "Ảnh văn phòng thực tế từ Wikimedia Commons",
+      "cleared": true
+    }
+  }
+}

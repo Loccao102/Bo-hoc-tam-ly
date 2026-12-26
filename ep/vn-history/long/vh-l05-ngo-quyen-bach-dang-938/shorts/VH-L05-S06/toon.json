@@ -1,0 +1,315 @@
+{
+  "id": "VH-L05-S06",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Ngô Quyền & Bạch Đằng 938",
+  "title": "Giờ G nước rút: Cọc sắt nhô lên, hạm đội Nam Hán tan vỡ",
+  "hookBanner": "KHOẢNH KHẮC ĐỊNH MỆNH MÙA ĐÔNG 938!",
+  "longHubId": "VH-L05",
+  "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2492,
+  "sliceSource": {
+    "longId": "VH-L05",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "sliceId": "VH-L05-S06",
+    "startBeat": "b40",
+    "endBeat": "b44",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b40",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 0,
+      "durationFrames": 472,
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "narration": "Đúng lúc đó, mực nước trên sông Bạch Đằng bất ngờ đảo chiều. Thủy triều rút mạnh ra biển, dòng chảy cuộn xiết kéo phăng mọi thứ lùi lại. Từng mũi cọc gỗ lim bịt sắt nhọn hoắt bắt đầu nhô lên khỏi làn bọt trắng xóa.",
+      "lines": [
+        {
+          "text": "Đúng lúc đó, mực nước trên sông Bạch Đằng bất ngờ đảo chiều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Thủy triều rút mạnh ra biển, dòng chảy cuộn xiết kéo phăng mọi thứ lùi lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Từng mũi cọc gỗ lim bịt sắt nhọn hoắt bắt đầu nhô lên khỏi làn bọt trắng xóa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "silhouette_hero",
+          "label": "Ngô Quyền",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "raise_flag",
+          "prop": "sword",
+          "showLabel": true,
+          "seed": 40
+        }
+      ],
+      "ambience": "river_wind",
+      "foley": [
+        "boom"
+      ],
+      "peepholeLabel": "NƯỚC RÚT! PHẢN CÔNG!",
+      "musicCut": true,
+      "hookBanner": "KHOẢNH KHẮC ĐỊNH MỆNH MÙA ĐÔNG 938!"
+    },
+    {
+      "id": "b41",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 472,
+      "durationFrames": 507,
+      "stage": "binh_than_dock",
+      "shot": "comic_triptych",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Ba nhịp đánh sấm sét diễn ra liên tiếp khiến giặc không kịp trở tay. Ngô Quyền phát lệnh quay đầu phản công quyết liệt từ cả ba phía. Chiến thuyền Nam Hán hoảng loạn rút chạy thì đâm sầm vào rừng cọc sắc, thủng đáy và lật nhào hàng loạt.",
+      "lines": [
+        {
+          "text": "Ba nhịp đánh sấm sét diễn ra liên tiếp khiến giặc không kịp trở tay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Ngô Quyền phát lệnh quay đầu phản công quyết liệt từ cả ba phía.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Chiến thuyền Nam Hán hoảng loạn rút chạy thì đâm sầm vào rừng cọc sắc, thủng đáy và lật nhào hàng loạt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "boom",
+        "whoosh"
+      ],
+      "panels": [
+        {
+          "bgColor": "#16324F",
+          "accentColor": "#F59E0B",
+          "caption": "1. Quay đầu phản công",
+          "sfxText": "XÔNG LÊN!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "angry",
+              "action": "raise_flag",
+              "prop": "flag",
+              "flagText": "ĐẠI VIỆT",
+              "scale": 1.15,
+              "seed": 41
+            }
+          ]
+        },
+        {
+          "bgColor": "#4A1C1C",
+          "accentColor": "#EF4444",
+          "caption": "2. Thuyền giặc va cọc sắt",
+          "sfxText": "RẮC! RẦM!",
+          "actors": [
+            {
+              "preset": "yuan_soldier",
+              "mood": "shocked",
+              "action": "panic_wave",
+              "prop": "none",
+              "scale": 1.15,
+              "seed": 42
+            }
+          ]
+        },
+        {
+          "bgColor": "#2D1E2F",
+          "accentColor": "#38BDF8",
+          "caption": "3. Vỡ trận trên dòng nước xiết",
+          "sfxText": "TAN VỠ!",
+          "actors": [
+            {
+              "preset": "yuan_soldier",
+              "mood": "sweat_panic",
+              "action": "jump",
+              "prop": "none",
+              "scale": 1.15,
+              "seed": 43
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 979,
+      "durationFrames": 498,
+      "stage": "sunset_memorial",
+      "shot": "flashback_sepia",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Nước càng rút nhanh, những chiến thuyền càng mắc kẹt cứng ngắc vào hàng cọc. Quân ta áp sát bắn tên như mưa, lao lên đánh giáp lá cà giữa dòng sông đỏ lửa. Hàng nghìn quân Nam Hán nhảy xuống nước và bị cuốn trôi theo cơn triều dữ.",
+      "lines": [
+        {
+          "text": "Nước càng rút nhanh, những chiến thuyền càng mắc kẹt cứng ngắc vào hàng cọc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Quân ta áp sát bắn tên như mưa, lao lên đánh giáp lá cà giữa dòng sông đỏ lửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hàng nghìn quân Nam Hán nhảy xuống nước và bị cuốn trôi theo cơn triều dữ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "label": "Quân ta",
+          "x": 366,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "raise_flag",
+          "prop": "spear",
+          "showLabel": false,
+          "seed": 44
+        },
+        {
+          "preset": "yuan_soldier",
+          "label": "Quân Nam Hán",
+          "x": 686,
+          "scale": 1.05,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "facing": -1,
+          "showLabel": false,
+          "seed": 45
+        }
+      ],
+      "foley": [
+        "boom"
+      ],
+      "flashbackYear": "938",
+      "cameoPeek": {
+        "side": "left",
+        "era": "tran_dynasty",
+        "mood": "shocked",
+        "prop": "sword",
+        "bubbleText": "Trận địa quá khủng!",
+        "delayFrames": 58
+      }
+    },
+    {
+      "id": "b43",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 1477,
+      "durationFrames": 525,
+      "stage": "quote_night",
+      "shot": "spotlight_stage",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Trong cơn hỗn loạn tột cùng, chủ tướng Lưu Hoằng Thao tử trận ngay giữa dòng Bạch Đằng. Hạm đội từng làm mưa làm gió phương Nam bị tiêu diệt quá nửa chỉ trong một buổi chiều. Đại thắng vang dội nhất trong hàng trăm năm đã chính thức gọi tên Ngô Quyền.",
+      "lines": [
+        {
+          "text": "Trong cơn hỗn loạn tột cùng, chủ tướng Lưu Hoằng Thao tử trận ngay giữa dòng Bạch Đằng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hạm đội từng làm mưa làm gió phương Nam bị tiêu diệt quá nửa chỉ trong một buổi chiều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Đại thắng vang dội nhất trong hàng trăm năm đã chính thức gọi tên Ngô Quyền.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "label": "Ngô Quyền",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "flag",
+          "flagText": "TOÀN THẮNG",
+          "showLabel": true,
+          "seed": 46
+        }
+      ],
+      "foley": [
+        "gong",
+        "boom"
+      ],
+      "musicCut": true
+    },
+    {
+      "id": "b44",
+      "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
+      "startFrame": 2002,
+      "durationFrames": 490,
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Tin dữ bay về cửa ải Hải Môn như sét đánh ngang tai. Vua Nam Hán Lưu Nghiễm nghe tin con trai tử trận thì thương khóc thảm thiết. Lão vội vàng thu gom tàn quân rút thẳng về nước, từ đó bỏ hẳn mộng xâm lược Giao Châu.",
+      "lines": [
+        {
+          "text": "Tin dữ bay về cửa ải Hải Môn như sét đánh ngang tai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Vua Nam Hán Lưu Nghiễm nghe tin con trai tử trận thì thương khóc thảm thiết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Lão vội vàng thu gom tàn quân rút thẳng về nước, từ đó bỏ hẳn mộng xâm lược Giao Châu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "foley": [
+        "pop"
+      ],
+      "tvNews": {
+        "anchor": {
+          "preset": "su_gia_host",
+          "label": "Bò Thời Sự",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        },
+        "headline": "NAM HÁN THẢM BẠI — LƯU NGHIỄM RÚT QUÂN",
+        "ticker": "Bạch Đằng 938 toàn thắng · Chủ tướng Lưu Hoằng Thao tử trận · Biên ải hoàn toàn yên ổn..."
+      },
+      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
+      "ctaButtons": true
+    }
+  ]
+}

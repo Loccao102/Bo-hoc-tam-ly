@@ -1,0 +1,362 @@
+{
+  "id": "VG-L01-S03",
+  "channel": "vn-geo",
+  "format": "short",
+  "era": "modern_geo",
+  "shortTopic": "5 nút cổ chai địa lý thế giới",
+  "title": "Kênh đào Suez & pha kẹt xe 9,6 tỷ đô mỗi ngày của Ever Given",
+  "hookBanner": "1 CON TÀU MẮC CẠN: KẸT 9,6 TỶ USD / NGÀY!",
+  "longHubId": "VG-L01",
+  "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 3021,
+  "sliceSource": {
+    "longId": "VG-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "sliceId": "VG-L01-S03",
+    "startBeat": "b19",
+    "endBeat": "b24",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b19",
+      "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
+      "startFrame": 0,
+      "durationFrames": 567,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Rời vịnh Ba Tư, ta sang Ai Cập gặp con kênh đào năm một nghìn tám trăm sáu mươi chín. Kênh đào Suez dài gần hai trăm cây số, xẻ đất nối Địa Trung Hải với Biển Đỏ. Đây là đường tắt nhanh nhất đưa hàng hóa châu Á sang thẳng thị trường châu Âu.",
+      "lines": [
+        {
+          "text": "Rời vịnh Ba Tư, ta sang Ai Cập gặp con kênh đào năm một nghìn tám trăm sáu mươi chín.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Kênh đào Suez dài gần hai trăm cây số, xẻ đất nối Địa Trung Hải với Biển Đỏ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đây là đường tắt nhanh nhất đưa hàng hóa châu Á sang thẳng thị trường châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/gg-s08-suez-canal-9-6-billion-a-day-trap/suez_aerial.jpg",
+        "photoTitle": "Toàn cảnh Kênh đào Suez nhìn từ trên cao",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "ĐƯỜNG TẮT Á – ÂU",
+        "noteText": "Khánh thành 1869 · Dài ~193 km · Gánh ~12% thương mại toàn cầu.",
+        "host": {
+          "preset": "bo_dia_ly",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "hookBanner": "1 CON TÀU MẮC CẠN: KẸT 9,6 TỶ USD / NGÀY!"
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
+      "startFrame": 567,
+      "durationFrames": 547,
+      "stage": "atlas_studio",
+      "shot": "split_vs",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Đi xuyên qua Suez thì tàu lao thẳng từ Biển Đỏ lên châu Âu nhanh gọn vô cùng. Còn vòng qua mũi Hảo Vọng, quãng đường dài thêm khoảng chín nghìn cây số biển động. Bởi vậy con kênh hẹp này gánh tới mười hai phần trăm thương mại toàn cầu mỗi năm.",
+      "lines": [
+        {
+          "text": "Đi xuyên qua Suez thì tàu lao thẳng từ Biển Đỏ lên châu Âu nhanh gọn vô cùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn vòng qua mũi Hảo Vọng, quãng đường dài thêm khoảng chín nghìn cây số biển động.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bởi vậy con kênh hẹp này gánh tới mười hai phần trăm thương mại toàn cầu mỗi năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "splitVs": {
+        "leftBg": "#15803D",
+        "rightBg": "#991B1B",
+        "leftTitle": "XUYÊN KÊNH SUEZ",
+        "rightTitle": "VÒNG CHÂU PHI",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "bo_dia_ly",
+          "label": "Ngắn & rẻ",
+          "mood": "happy",
+          "action": "nod",
+          "prop": "globe",
+          "talk": false,
+          "seed": 1
+        },
+        "rightActor": {
+          "preset": "thuyen_truong",
+          "label": "+9.000 km",
+          "mood": "angry",
+          "action": "panic_wave",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 2
+        }
+      }
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
+      "startFrame": 1114,
+      "durationFrames": 567,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Tháng ba năm hai nghìn không trăm hai mươi mốt xảy ra pha kẹt xe lịch sử trên biển. Siêu tàu Ever Given dài bốn trăm mét bị gió đẩy xoay ngang, cắm chặt hai đầu bờ. Một cú mắc cạn thôi mà làm cả ngành hàng hải thế giới đứng hình suốt sáu ngày.",
+      "lines": [
+        {
+          "text": "Tháng ba năm hai nghìn không trăm hai mươi mốt xảy ra pha kẹt xe lịch sử trên biển.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Siêu tàu Ever Given dài bốn trăm mét bị gió đẩy xoay ngang, cắm chặt hai đầu bờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một cú mắc cạn thôi mà làm cả ngành hàng hải thế giới đứng hình suốt sáu ngày.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/gg-s08-suez-canal-9-6-billion-a-day-trap/ever_given_blockade.jpg",
+        "photoTitle": "Tàu Ever Given xoay ngang khóa chặt kênh Suez (3/2021)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "KẸT 6 NGÀY",
+        "noteText": "Dài 400 m · Gần 400 tàu xếp hàng chờ hai đầu kênh.",
+        "host": {
+          "preset": "bo_dia_ly",
+          "mood": "shocked",
+          "action": "panic_wave",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "cameoPeek": {
+        "side": "left",
+        "era": "modern_geo",
+        "mood": "shocked",
+        "prop": "book",
+        "bubbleText": "Kẹt xe trên biển!",
+        "delayFrames": 52
+      }
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
+      "startFrame": 1681,
+      "durationFrames": 304,
+      "stage": "quote_night",
+      "shot": "retro_tv_news",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "narration": "Mỗi ngày con kênh nằm im, gần chín phẩy sáu tỷ đô la bị đóng băng. Tính nhanh là khoảng bốn trăm triệu đô kẹt lại sau mỗi giờ.",
+      "lines": [
+        {
+          "text": "Mỗi ngày con kênh nằm im, gần chín phẩy sáu tỷ đô la bị đóng băng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tính nhanh là khoảng bốn trăm triệu đô kẹt lại sau mỗi giờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "none",
+      "foley": [
+        "boom",
+        "pop"
+      ],
+      "musicCut": true,
+      "tvNews": {
+        "anchor": {
+          "preset": "bo_dia_ly",
+          "label": "Bò Địa Lý",
+          "mood": "sweat_panic",
+          "action": "talk",
+          "prop": "pointer"
+        },
+        "headline": "THIỆT HẠI: ~9,6 tỷ USD hàng hóa kẹt lại mỗi ngày!",
+        "ticker": "EVER GIVEN 2021 • ~400 TRIỆU USD MỖI GIỜ • GẦN 400 TÀU CHỜ THÔNG LUỒNG"
+      }
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
+      "startFrame": 1985,
+      "durationFrames": 459,
+      "stage": "binh_than_dock",
+      "shot": "side_scroll_chase",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "narration": "Đội tàu kéo lẫn máy xúc bé tẹo chạy đua với thủy triều suốt sáu ngày. Dân mạng cười ngất trước ảnh máy xúc nhỏ xíu cạnh tàu khổng lồ. Nhưng phía sau ảnh chế ấy là cuộc giải cứu căng như dây đàn.",
+      "lines": [
+        {
+          "text": "Đội tàu kéo lẫn máy xúc bé tẹo chạy đua với thủy triều suốt sáu ngày.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dân mạng cười ngất trước ảnh máy xúc nhỏ xíu cạnh tàu khổng lồ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng phía sau ảnh chế ấy là cuộc giải cứu căng như dây đàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "whoosh"
+      ],
+      "chase": {
+        "chaser": {
+          "preset": "thuyen_truong",
+          "label": "Đội tàu kéo",
+          "mood": "angry",
+          "prop": "pointer"
+        },
+        "runner": {
+          "preset": "bo_dia_ly",
+          "label": "Thủy triều rút",
+          "mood": "sweat_panic",
+          "prop": "globe"
+        },
+        "bannerText": "ĐUA VỚI THỦY TRIỀU GIẢI CỨU KÊNH SUEZ!"
+      }
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
+      "startFrame": 2444,
+      "durationFrames": 577,
+      "stage": "atlas_studio",
+      "shot": "comic_triptych",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Trong bụng gần bốn trăm con tàu chờ đợi hai đầu kênh có đủ thứ hàng hóa quen thuộc. Từ đồ nội thất, cà phê rang xay cho tới linh kiện quan trọng của nhà máy ô tô. Chỉ một cơn gió mạnh ở Ai Cập thôi, lịch giao hàng khắp châu Âu bỗng loạn nhịp.",
+      "lines": [
+        {
+          "text": "Trong bụng gần bốn trăm con tàu chờ đợi hai đầu kênh có đủ thứ hàng hóa quen thuộc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ đồ nội thất, cà phê rang xay cho tới linh kiện quan trọng của nhà máy ô tô.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ một cơn gió mạnh ở Ai Cập thôi, lịch giao hàng khắp châu Âu bỗng loạn nhịp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "panels": [
+        {
+          "bgColor": "#1E3A8A",
+          "caption": "1. Cà phê & hàng tiêu dùng",
+          "sfxText": "Chờ!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "ban_hoc_dia",
+              "mood": "sad",
+              "action": "idle",
+              "prop": "bowl",
+              "scale": 1.24,
+              "seed": 1
+            }
+          ]
+        },
+        {
+          "bgColor": "#065F46",
+          "caption": "2. Linh kiện nhà máy",
+          "sfxText": "Hụt!",
+          "sfxColor": "#6EE7B7",
+          "actors": [
+            {
+              "preset": "bo_dia_ly",
+              "mood": "sweat_panic",
+              "action": "panic_wave",
+              "scale": 1.24,
+              "seed": 2
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "3. Lịch tàu đảo lộn",
+          "sfxText": "Trễ!",
+          "sfxColor": "#FCA5A5",
+          "actors": [
+            {
+              "preset": "thuyen_truong",
+              "mood": "angry",
+              "action": "talk",
+              "prop": "pointer",
+              "scale": 1.24,
+              "seed": 3
+            }
+          ]
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
+      "ctaButtons": true
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "VH-L02-S01",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+  "title": "Câu nói 10 chữ của Trần Thủ Độ khiến cả triều đình tỉnh ngủ",
+  "hookBanner": "ĐẦU THẦN CHƯA RƠI XUỐNG ĐẤT!",
+  "longHubId": "VH-L02",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1317,
+  "sliceSource": {
+    "longId": "VH-L02",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "sliceId": "VH-L02-S01",
+    "startBeat": "b02",
+    "endBeat": "b06",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Nếu phải chọn một nhân vật có dây thần kinh làm bằng thép của sử Việt, nhiều người gọi tên Trần Thủ Độ. Khi đế chế Mông Cổ vừa nuốt chửng nửa thế giới, ông chỉ nói đúng một câu khiến cả triều đình tỉnh ngủ. Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+      "ambience": "river",
+      "foley": [
+        "boom"
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 540,
+          "mood": "determined",
+          "action": "point_up",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.05,
+          "talk": true,
+          "seed": 1,
+          "label": "Thái sư Trần Thủ Độ"
+        }
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "shocked",
+        "prop": "fan",
+        "bubbleText": "Thần kinh thép thật sự!",
+        "delayFrames": 55
+      },
+      "id": "b02",
+      "startFrame": 0,
+      "durationFrames": 585,
+      "lines": [
+        {
+          "text": "Nếu phải chọn một nhân vật có dây thần kinh làm bằng thép của sử Việt, nhiều người gọi tên Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi đế chế Mông Cổ vừa nuốt chửng nửa thế giới, ông chỉ nói đúng một câu khiến cả triều đình tỉnh ngủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "hookBanner": "ĐẦU THẦN CHƯA RƠI XUỐNG ĐẤT!"
+    },
+    {
+      "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Hôm nay, mình kể một giai thoại nổi tiếng nhất về tính cách thẳng như kẻ chỉ của Trần Thủ Độ. Vợ ông là Linh Từ Quốc Mẫu từng xin ông cho một người quen làm chức câu đương. Ông không nói nhiều, chỉ bảo nếu ngươi làm chức đó nhờ ta thì phải chặt một ngón chân cho dễ phân biệt. Ông quen sợ xanh mặt, rút lui ngay lập tức.",
+      "ambience": "river",
+      "foley": [
+        "chuckle"
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 349,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "scale": 1.015,
+          "talk": true,
+          "seed": 2,
+          "label": "Thái sư"
+        },
+        {
+          "preset": "gia_no",
+          "x": 698,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none",
+          "facing": -1,
+          "scale": 0.94,
+          "talk": false,
+          "seed": 3,
+          "label": "Người xin chức"
+        }
+      ],
+      "id": "b06",
+      "startFrame": 585,
+      "durationFrames": 732,
+      "lines": [
+        {
+          "text": "Hôm nay, mình kể một giai thoại nổi tiếng nhất về tính cách thẳng như kẻ chỉ của Trần Thủ Độ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vợ ông là Linh Từ Quốc Mẫu từng xin ông cho một người quen làm chức câu đương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông không nói nhiều, chỉ bảo nếu ngươi làm chức đó nhờ ta thì phải chặt một ngón chân cho dễ phân biệt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông quen sợ xanh mặt, rút lui ngay lập tức.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
+      "ctaButtons": true
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "VG-L01-S02",
+  "channel": "vn-geo",
+  "format": "short",
+  "era": "modern_geo",
+  "shortTopic": "5 nút cổ chai địa lý thế giới",
+  "title": "Eo biển Hormuz: Làn tàu 3 km giữ 20% dầu lỏng toàn cầu",
+  "hookBanner": "KẸT HORMUZ 1 TUẦN = XĂNG DẦU DỰNG ĐỨNG!",
+  "longHubId": "VG-L01",
+  "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 3117,
+  "sliceSource": {
+    "longId": "VG-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "sliceId": "VG-L01-S02",
+    "startBeat": "b11",
+    "endBeat": "b16",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "id": "b11",
+      "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
+      "startFrame": 0,
+      "durationFrames": 586,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Nhìn từ vệ tinh xuống Trung Đông, bạn sẽ thấy một đoạn cong xanh kẹp giữa Iran và Oman. Đó là eo biển Hormuz, cánh cửa duy nhất nối vịnh Ba Tư rộng lớn ra đại dương mở. Hầu hết dầu mỏ xuất khẩu của vùng Vịnh đều phải xếp hàng đi qua đúng khe nước này.",
+      "lines": [
+        {
+          "text": "Nhìn từ vệ tinh xuống Trung Đông, bạn sẽ thấy một đoạn cong xanh kẹp giữa Iran và Oman.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là eo biển Hormuz, cánh cửa duy nhất nối vịnh Ba Tư rộng lớn ra đại dương mở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hầu hết dầu mỏ xuất khẩu của vùng Vịnh đều phải xếp hàng đi qua đúng khe nước này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/gg-s02-strait-of-hormuz-21-mile-chokepoint/hormuz_satellite.jpg",
+        "photoTitle": "Ảnh vệ tinh Eo biển Hormuz (Iran – Oman)",
+        "sourceLabel": "Wikimedia Commons / NASA",
+        "stampText": "VAN DẦU MỎ",
+        "noteText": "Lối ra duy nhất của vịnh Ba Tư ra đại dương mở.",
+        "host": {
+          "preset": "bo_dia_ly",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "hookBanner": "KẸT HORMUZ 1 TUẦN = XĂNG DẦU DỰNG ĐỨNG!"
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
+      "startFrame": 586,
+      "durationFrames": 557,
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Chỗ hẹp nhất của Hormuz rộng khoảng ba mươi ba cây số, nghe qua tưởng rộng lắm. Nhưng đáy biển nhiều chỗ nông và đá ngầm, nên tàu siêu trọng chẳng thể chạy tự do. Mỗi chiều chỉ có đúng một làn tàu rộng chừng ba cây số, cách nhau vùng đệm an toàn.",
+      "lines": [
+        {
+          "text": "Chỗ hẹp nhất của Hormuz rộng khoảng ba mươi ba cây số, nghe qua tưởng rộng lắm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng đáy biển nhiều chỗ nông và đá ngầm, nên tàu siêu trọng chẳng thể chạy tự do.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mỗi chiều chỉ có đúng một làn tàu rộng chừng ba cây số, cách nhau vùng đệm an toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "chalkboard": {
+        "title": "Thông Số Kỹ Thuật Của Hormuz",
+        "subtitle": "NGUỒN: EIA (CƠ QUAN THÔNG TIN NĂNG LƯỢNG HOA KỲ)",
+        "bullets": [
+          "Bề rộng chỗ hẹp nhất: khoảng 33 km",
+          "Làn tàu vào / ra: chỉ rộng khoảng 3 km mỗi chiều",
+          "Vùng đệm an toàn ở giữa: khoảng 3 km"
+        ],
+        "host": {
+          "preset": "thuyen_truong",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
+      "startFrame": 1143,
+      "durationFrames": 567,
+      "stage": "atlas_studio",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Theo Cơ quan Năng lượng Hoa Kỳ, mỗi ngày có hơn hai mươi triệu thùng dầu đi qua đây. Con số đó bằng khoảng một phần năm lượng dầu lỏng tiêu thụ của cả hành tinh này. Chưa hết, phần lớn khí thiên nhiên hóa lỏng từ Qatar cũng chui qua đúng cổ chai đó.",
+      "lines": [
+        {
+          "text": "Theo Cơ quan Năng lượng Hoa Kỳ, mỗi ngày có hơn hai mươi triệu thùng dầu đi qua đây.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Con số đó bằng khoảng một phần năm lượng dầu lỏng tiêu thụ của cả hành tinh này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chưa hết, phần lớn khí thiên nhiên hóa lỏng từ Qatar cũng chui qua đúng cổ chai đó.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "river_wind",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "archiveDesk": {
+        "imageSrc": "art/gg-s02-strait-of-hormuz-21-mile-chokepoint/supertanker.jpg",
+        "photoTitle": "Siêu tàu chở dầu thô VLCC trên biển mở",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "~20% DẦU THẾ GIỚI",
+        "noteText": "Hơn 20 triệu thùng dầu lỏng & khí LNG qua Hormuz mỗi ngày (EIA).",
+        "host": {
+          "preset": "bo_dia_ly",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "globe",
+          "talk": true
+        }
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "modern_geo",
+        "mood": "sweat_panic",
+        "prop": "globe",
+        "bubbleText": "Hơn 20 triệu thùng!",
+        "delayFrames": 60
+      }
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
+      "startFrame": 1710,
+      "durationFrames": 294,
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "narration": "Thử hình dung eo biển này bỗng ngừng tàu chỉ đúng một tuần thôi. Giá xăng dầu sẽ dựng đứng trước khi bạn kịp đổ đầy bình xe.",
+      "lines": [
+        {
+          "text": "Thử hình dung eo biển này bỗng ngừng tàu chỉ đúng một tuần thôi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giá xăng dầu sẽ dựng đứng trước khi bạn kịp đổ đầy bình xe.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "scale": 1.05,
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 2
+        }
+      ],
+      "ambience": "none",
+      "foley": [
+        "boom"
+      ],
+      "burstColors": {
+        "bg": "#450A0A",
+        "ray": "#7F1D1D"
+      },
+      "musicCut": true
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
+      "startFrame": 2004,
+      "durationFrames": 586,
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Một bên là hai làn nước mỗi bên chỉ rộng ba cây số, ngắn hơn cả đường đi học. Một bên là năng lượng cho nhà máy, giao thông và đời sống của hàng tỷ con người. Đặt lên bàn cân địa lý, độ chênh lệch này khiến bất cứ ai nhìn vào cũng toát mồ hôi.",
+      "lines": [
+        {
+          "text": "Một bên là hai làn nước mỗi bên chỉ rộng ba cây số, ngắn hơn cả đường đi học.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên là năng lượng cho nhà máy, giao thông và đời sống của hàng tỷ con người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đặt lên bàn cân địa lý, độ chênh lệch này khiến bất cứ ai nhìn vào cũng toát mồ hôi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "scaleMetaphor": {
+        "title": "Cán Cân Năng Lượng Toàn Cầu",
+        "leftLabel": "Làn tàu 3 km",
+        "rightLabel": "Kinh tế thế giới",
+        "tilt": 0.85
+      }
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
+      "startFrame": 2590,
+      "durationFrames": 527,
+      "stage": "atlas_studio",
+      "shot": "comic_triptych",
+      "transition": "cut",
+      "bgmMood": "playful",
+      "narration": "Cơ chế dây chuyền của nó diễn ra nhanh chóng mặt chỉ trong ba bước siêu gọn. Bước một, những siêu tàu chở dầu phải đứng im ngoài vịnh chờ lệnh thông luồng. Bước hai, dầu thô tăng giá sốc. Bước ba, vé bay và cước ship đồng loạt leo thang.",
+      "lines": [
+        {
+          "text": "Cơ chế dây chuyền của nó diễn ra nhanh chóng mặt chỉ trong ba bước siêu gọn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bước một, những siêu tàu chở dầu phải đứng im ngoài vịnh chờ lệnh thông luồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bước hai, dầu thô tăng giá sốc. Bước ba, vé bay và cước ship đồng loạt leo thang.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.38
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "panels": [
+        {
+          "bgColor": "#0C4A6E",
+          "caption": "1. Tàu dừng ngoài vịnh",
+          "sfxText": "Két!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "thuyen_truong",
+              "mood": "shocked",
+              "action": "panic_wave",
+              "scale": 1.26,
+              "seed": 1
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "2. Dầu thô tăng vọt",
+          "sfxText": "Vút!",
+          "sfxColor": "#FCA5A5",
+          "actors": [
+            {
+              "preset": "bo_dia_ly",
+              "mood": "sweat_panic",
+              "action": "jump",
+              "prop": "pointer",
+              "scale": 1.26,
+              "seed": 2
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E293B",
+          "caption": "3. Chi phí cả thế giới tăng",
+          "sfxText": "Đắt!",
+          "sfxColor": "#F87171",
+          "actors": [
+            {
+              "preset": "ban_hoc_dia",
+              "mood": "sad",
+              "action": "shrug",
+              "prop": "book",
+              "scale": 1.26,
+              "seed": 3
+            }
+          ]
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
+      "ctaButtons": true
+    }
+  ]
+}

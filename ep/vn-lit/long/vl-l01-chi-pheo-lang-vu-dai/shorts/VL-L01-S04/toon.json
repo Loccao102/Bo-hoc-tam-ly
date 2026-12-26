@@ -1,0 +1,455 @@
+{
+  "id": "VL-L01-S04",
+  "channel": "vn-lit",
+  "format": "short",
+  "era": "vu_dai_1940",
+  "shortTopic": "Chí Phèo",
+  "title": "Nghệ thuật mềm nắn rắn buông: Bá Kiến biến Chí thành con dao đòi nợ",
+  "hookBanner": "5 ĐỒNG BẠC & CHIÊU MỀM NẮN RẮN BUÔNG",
+  "longHubId": "VL-L01",
+  "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 2282,
+  "sliceSource": {
+    "longId": "VL-L01",
+    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "sliceId": "VL-L01-S04",
+    "startBeat": "b21",
+    "endBeat": "b26",
+    "startSec": 215.5731,
+    "endSec": 287.6677,
+    "audioMode": "sliced_from_long"
+  },
+  "beats": [
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\"",
+      "startFrame": 0,
+      "durationFrames": 332,
+      "stage": "vu_dai_village",
+      "shot": "ots_right",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Giữa trưa vắng, Chí lảo đảo xông vào sân nhà Bá Kiến réo thẳng tên ông mà chửi. Hắn rút mảnh chai rạch lên má mình, máu chảy đầm đìa trước mặt gia nhân hoảng hốt. Đám vợ con cuống cuồng định đánh đuổi, nhưng cụ Bá lập tức khoát tay ngăn lại.",
+      "lines": [
+        {
+          "text": "Giữa trưa vắng, Chí lảo đảo xông vào sân nhà Bá Kiến réo thẳng tên ông mà chửi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Hắn rút mảnh chai rạch lên má mình, máu chảy đầm đìa trước mặt gia nhân hoảng hốt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Đám vợ con cuống cuồng định đánh đuổi, nhưng cụ Bá lập tức khoát tay ngăn lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "ba_kien",
+          "x": 911,
+          "mood": "smug",
+          "seed": 5
+        },
+        {
+          "preset": "chi_pheo",
+          "x": 394,
+          "scale": 1.05,
+          "mood": "angry",
+          "action": "panic_wave",
+          "prop": "wine_jug",
+          "talk": true,
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "ambience": "crickets_village",
+      "foley": [
+        "boom"
+      ],
+      "hookBanner": "5 ĐỒNG BẠC & CHIÊU MỀM NẮN RẮN BUÔNG"
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\"",
+      "startFrame": 332,
+      "durationFrames": 348,
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Cụ Bá bước ra cười tươi, quát vợ im miệng rồi ngọt ngào gọi Chí là anh Chí. Ông nhận vơ họ hàng xa, kéo vào mời rượu và dúi tận tay Chí một đồng bạc uống rượu. Chỉ bằng vài lời nịnh khéo, con thú đang nổi điên bỗng sững người tắt hẳn cơn giận.",
+      "lines": [
+        {
+          "text": "Cụ Bá bước ra cười tươi, quát vợ im miệng rồi ngọt ngào gọi Chí là anh Chí.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Ông nhận vơ họ hàng xa, kéo vào mời rượu và dúi tận tay Chí một đồng bạc uống rượu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chỉ bằng vài lời nịnh khéo, con thú đang nổi điên bỗng sững người tắt hẳn cơn giận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [
+        {
+          "preset": "ba_kien",
+          "x": 382,
+          "scale": 1.05,
+          "mood": "smug",
+          "action": "talk",
+          "prop": "fan",
+          "talk": true,
+          "showLabel": true,
+          "seed": 5
+        },
+        {
+          "preset": "chi_pheo",
+          "x": 698,
+          "scale": 1.05,
+          "facing": -1,
+          "mood": "shocked",
+          "action": "idle",
+          "prop": "wine_jug",
+          "showLabel": true,
+          "seed": 1
+        }
+      ],
+      "ambience": "crickets_village",
+      "foley": [
+        "pop"
+      ],
+      "cameoPeek": {
+        "side": "right",
+        "era": "vu_dai_1940",
+        "mood": "smug",
+        "prop": "book",
+        "bubbleText": "Cao tay quá!",
+        "delayFrames": 50
+      }
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\"",
+      "startFrame": 680,
+      "durationFrames": 370,
+      "stage": "vu_dai_village",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Đây chính là nghệ thuật cai trị thâm độc bậc nhất làng Vũ Đại: mềm nắn, rắn buông. Người hiền lành yếu thế thì cụ đè xuống vắt kiệt. Thằng liều không sợ chết thì cụ nịnh và mua chuộc. Tất cả chỉ để biến nạn nhân thành con dao đánh thuê mà tay mình vẫn sạch bong.",
+      "lines": [
+        {
+          "text": "Đây chính là nghệ thuật cai trị thâm độc bậc nhất làng Vũ Đại: mềm nắn, rắn buông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Người hiền lành yếu thế thì cụ đè xuống vắt kiệt. Thằng liều không sợ chết thì cụ nịnh và mua chuộc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Tất cả chỉ để biến nạn nhân thành con dao đánh thuê mà tay mình vẫn sạch bong.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "chalkboard": {
+        "title": "Bí Kíp Thao Túng Của Bá Kiến",
+        "subtitle": "HAI MẶT CỦA TRIẾT LÝ CƯỜNG HÀO",
+        "bullets": [
+          "Mềm thì nắn: Ép dân hiền không dám ngẩng đầu",
+          "Rắn thì buông: Nịnh thằng liều, tránh bẩn tay mình",
+          "Nuôi con dao: Quăng tiền, rượu giữ Chí mãi làm tay sai",
+          "Phòng thân: Dùng không được thì cho thằng khác thịt"
+        ],
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\"",
+      "startFrame": 1050,
+      "durationFrames": 380,
+      "stage": "vu_dai_village",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "narration": "Phi vụ đầu tiên diễn ra quá trơn tru: đi đòi món nợ năm mươi đồng của Đội Tảo. Đội Tảo là địa chủ đối thủ, cựu lính Pháp ngang tàng chẳng chịu nhún nhường ai. Bá Kiến chỉ khích vài câu, Chí lao sang làm ầm lên. Thế là đối thủ sợ xanh mặt trả tiền ngay!",
+      "lines": [
+        {
+          "text": "Phi vụ đầu tiên diễn ra quá trơn tru: đi đòi món nợ năm mươi đồng của Đội Tảo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Đội Tảo là địa chủ đối thủ, cựu lính Pháp ngang tàng chẳng chịu nhún nhường ai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Bá Kiến chỉ khích vài câu, Chí lao sang làm ầm lên. Thế là đối thủ sợ xanh mặt trả tiền ngay!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.44
+        }
+      ],
+      "actors": [],
+      "ambience": "crickets_village",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "chase": {
+        "chaser": {
+          "preset": "chi_pheo",
+          "label": "Chí Phèo",
+          "mood": "angry",
+          "prop": "wine_jug"
+        },
+        "runner": {
+          "preset": "ba_kien",
+          "label": "Đội Tảo",
+          "mood": "sweat_panic",
+          "prop": "fan"
+        },
+        "bannerText": "ĐÒI NỢ THUÊ · PHE ĐỘI TẢO THẤT THỦ!"
+      }
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\"",
+      "startFrame": 1430,
+      "durationFrames": 374,
+      "stage": "vu_dai_village",
+      "shot": "relation_graph",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "narration": "Nhìn sơ đồ quyền lực này là thấy ngay sự hoàn hảo đến lạnh người của cái bẫy. Bá Kiến và con trai là Lý Cường ngồi trên đỉnh, yên ổn giữ ghế lý trưởng chính quyền xã. Mọi việc bẩn đẩy hết cho Chí làm, còn dân làng sợ hãi lại vô tình khóa chặt đường về của anh.",
+      "lines": [
+        {
+          "text": "Nhìn sơ đồ quyền lực này là thấy ngay sự hoàn hảo đến lạnh người của cái bẫy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Bá Kiến và con trai là Lý Cường ngồi trên đỉnh, yên ổn giữ ghế lý trưởng chính quyền xã.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Mọi việc bẩn đẩy hết cho Chí làm, còn dân làng sợ hãi lại vô tình khóa chặt đường về của anh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "relationGraph": {
+        "title": "Vòng Tròn Thao Túng Tại Làng Vũ Đại",
+        "nodes": [
+          {
+            "id": "bk",
+            "label": "Bá Kiến & Lý Cường",
+            "role": "Cường hào · Lý trưởng",
+            "x": 0.22,
+            "y": 0.28,
+            "color": "#FEE2E2",
+            "preset": "ba_kien"
+          },
+          {
+            "id": "dt",
+            "label": "Đội Tảo",
+            "role": "Phe đối thủ",
+            "x": 0.78,
+            "y": 0.28,
+            "color": "#DBEAFE",
+            "preset": "ba_kien"
+          },
+          {
+            "id": "cp",
+            "label": "Chí Phèo",
+            "role": "Nạn nhân → Con dao",
+            "x": 0.5,
+            "y": 0.68,
+            "color": "#FEF3C7",
+            "preset": "chi_pheo"
+          },
+          {
+            "id": "dl",
+            "label": "Dân làng",
+            "role": "Nỗi sợ & Định kiến",
+            "x": 0.16,
+            "y": 0.74,
+            "color": "#E2E8F0",
+            "preset": "dan_lang"
+          }
+        ],
+        "edges": [
+          {
+            "from": "bk",
+            "to": "cp",
+            "label": "Dúi tiền & xúi giục"
+          },
+          {
+            "from": "cp",
+            "to": "dt",
+            "label": "Đòi nợ dằn mặt",
+            "color": "#991B1B"
+          },
+          {
+            "from": "cp",
+            "to": "dl",
+            "label": "Phá phách",
+            "color": "#991B1B"
+          },
+          {
+            "from": "dl",
+            "to": "cp",
+            "label": "Cô lập",
+            "dashed": true,
+            "color": "#475569"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\"",
+      "startFrame": 1804,
+      "durationFrames": 361,
+      "stage": "vu_dai_village",
+      "shot": "animated_chart_host",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Biểu đồ ước lượng theo nguyên tác này cho thấy sự lệch pha đến rợn người. Bá Kiến chi phối gần như toàn bộ cuộc chơi, còn Lý Cường đứng bảo kê ngay sau lưng cha. Chí Phèo tưởng mình oai nhất xóm, nhưng thật ra lại là kẻ yếu thế và cô độc nhất đáy tháp.",
+      "lines": [
+        {
+          "text": "Biểu đồ ước lượng theo nguyên tác này cho thấy sự lệch pha đến rợn người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.26
+        },
+        {
+          "text": "Bá Kiến chi phối gần như toàn bộ cuộc chơi, còn Lý Cường đứng bảo kê ngay sau lưng cha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.28
+        },
+        {
+          "text": "Chí Phèo tưởng mình oai nhất xóm, nhưng thật ra lại là kẻ yếu thế và cô độc nhất đáy tháp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "actors": [],
+      "ambience": "study_room",
+      "foley": [
+        "chalk_write"
+      ],
+      "chartHost": {
+        "title": "Ai Mới Thật Sự Nắm Quyền Làng Vũ Đại?",
+        "subtitle": "ƯỚC LƯỢNG VỊ THẾ TRONG NGUYÊN TÁC",
+        "bars": [
+          {
+            "label": "Bá Kiến (cường hào đầu sỏ)",
+            "value": 95,
+            "display": "95%",
+            "highlight": true
+          },
+          {
+            "label": "Lý Cường (lý trưởng xã)",
+            "value": 78,
+            "display": "78%"
+          },
+          {
+            "label": "Đội Tảo (địa chủ đối thủ)",
+            "value": 62,
+            "display": "62%"
+          },
+          {
+            "label": "Dân làng nghèo",
+            "value": 15,
+            "display": "15%"
+          },
+          {
+            "label": "Chí Phèo (con dao bị cô lập)",
+            "value": 6,
+            "display": "6%",
+            "color": "#64748B"
+          }
+        ],
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 2165,
+      "durationFrames": 117,
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "lines": [
+        {
+          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "card": {
+        "type": "memorial",
+        "kicker": "XEM TIẾP TRỌN BỘ",
+        "title": "Chí Phèo",
+        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
+    }
+  ]
+}

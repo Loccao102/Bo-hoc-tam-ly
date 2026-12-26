@@ -1,0 +1,208 @@
+{
+  "id": "VH-L02-S05",
+  "channel": "vn-history",
+  "format": "short",
+  "era": "tran_dynasty",
+  "shortTopic": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+  "title": "Tháng 5/1285: Chuỗi phản công thần tốc đánh tan 50 vạn quân Nguyên",
+  "hookBanner": "COMBO 4 TRẬN THẮNG LIÊN TIẾP!",
+  "longHubId": "VH-L02",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "english_terms": [],
+  "fps": 30,
+  "totalFrames": 1852,
+  "sliceSource": {
+    "longId": "VH-L02",
+    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "sliceId": "VH-L02-S05",
+    "startBeat": "b32",
+    "endBeat": "b34",
+    "startSec": null,
+    "endSec": null,
+    "audioMode": "dry_run_pending"
+  },
+  "beats": [
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Chiến thuật nhà Trần cực kỳ thực dụng. Hễ giặc kéo vào Thăng Long thì ta chủ động rút ra biển, giữ nguyên lực lượng chiến đấu. Thoát Hoan chiếm được kinh thành nhưng rơi vào đúng cái bẫy năm xưa. Thành vắng tanh, trời hè oi bức, dịch bệnh lan nhanh và lương thực cạn kiệt từng ngày.",
+      "ambience": "river",
+      "foley": [
+        "whoosh"
+      ],
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "x": 382,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "spear",
+          "facing": 1,
+          "scale": 0.987,
+          "talk": true,
+          "seed": 16,
+          "label": "Thoát Hoan (kẹt ở Thăng Long)"
+        },
+        {
+          "preset": "tran_quoc_toan",
+          "x": 709,
+          "mood": "smug",
+          "action": "idle",
+          "prop": "sword",
+          "facing": -1,
+          "scale": 0.959,
+          "talk": false,
+          "seed": 17,
+          "label": "Quân Trần chờ ngoài biển"
+        }
+      ],
+      "id": "b32",
+      "startFrame": 0,
+      "durationFrames": 604,
+      "lines": [
+        {
+          "text": "Chiến thuật nhà Trần cực kỳ thực dụng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hễ giặc kéo vào Thăng Long thì ta chủ động rút ra biển, giữ nguyên lực lượng chiến đấu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thoát Hoan chiếm được kinh thành nhưng rơi vào đúng cái bẫy năm xưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thành vắng tanh, trời hè oi bức, dịch bệnh lan nhanh và lương thực cạn kiệt từng ngày.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "hookBanner": "COMBO 4 TRẬN THẮNG LIÊN TIẾP!"
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "cut",
+      "bgmMood": "playful",
+      "narration": "Rồi tháng năm năm một nghìn hai trăm tám mươi lăm, mùa phản công bùng nổ như pháo hoa liên hoàn. Hàm Tử đánh tan mũi quân Nguyên phía Nam. Chương Dương đoạt lại bến sông sát kinh thành. Tây Kết chém rơi đầu tướng Toa Đô ngay giữa bãi lau. Chưa đầy một tháng, toàn bộ đế chế xâm lược sụp đổ dây chuyền.",
+      "foley": [
+        "war_drum"
+      ],
+      "actors": [],
+      "timeline": {
+        "title": "CHUỖI PHẢN CÔNG THẦN TỐC THÁNG 5–6 NĂM 1285",
+        "nodes": [
+          {
+            "year": "Tháng 5",
+            "label": "Hàm Tử",
+            "detail": "Trần Nhật Duật đánh tan cánh quân phía Nam"
+          },
+          {
+            "year": "Tháng 5",
+            "label": "Chương Dương",
+            "detail": "Trần Quang Khải đoạt lại cửa ngõ Thăng Long",
+            "isHighlight": true
+          },
+          {
+            "year": "Tháng 6",
+            "label": "Tây Kết",
+            "detail": "Toa Đô tử trận, mũi Nam bị xóa sổ"
+          },
+          {
+            "year": "Tháng 6",
+            "label": "Vạn Kiếp",
+            "detail": "Thoát Hoan thoát thân chạy về phương Bắc"
+          }
+        ]
+      },
+      "cameoPeek": {
+        "side": "right",
+        "era": "tran_dynasty",
+        "mood": "amazed",
+        "prop": "flag",
+        "bubbleText": "Combo 4 trận thắng liên tiếp!",
+        "delayFrames": 50
+      },
+      "id": "b33",
+      "startFrame": 604,
+      "durationFrames": 663,
+      "lines": [
+        {
+          "text": "Rồi tháng năm năm một nghìn hai trăm tám mươi lăm, mùa phản công bùng nổ như pháo hoa liên hoàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàm Tử đánh tan mũi quân Nguyên phía Nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chương Dương đoạt lại bến sông sát kinh thành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tây Kết chém rơi đầu tướng Toa Đô ngay giữa bãi lau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chưa đầy một tháng, toàn bộ đế chế xâm lược sụp đổ dây chuyền.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
+      "stage": "binh_than_dock",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Tình tiết Thoát Hoan phải chui vào ống đồng cho quân kéo chạy qua biên giới được sách An Nam Chí Lược và nhiều tài liệu ghi lại đầy châm biếm. Dù chi tiết ấy mang màu sắc giai thoại, sự thật không thể chối cãi là đạo quân năm mươi vạn đã tháo chạy nhục nhã.",
+      "foley": [
+        "chuckle"
+      ],
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "x": 540,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.05,
+          "talk": true,
+          "seed": 18,
+          "label": "Thoát Hoan rút chạy"
+        }
+      ],
+      "id": "b34",
+      "startFrame": 1267,
+      "durationFrames": 585,
+      "lines": [
+        {
+          "text": "Tình tiết Thoát Hoan phải chui vào ống đồng cho quân kéo chạy qua biên giới được sách An Nam Chí Lược và nhiều tài liệu ghi lại đầy châm biếm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dù chi tiết ấy mang màu sắc giai thoại, sự thật không thể chối cãi là đạo quân năm mươi vạn đã tháo chạy nhục nhã.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
+      "ctaButtons": true
+    }
+  ]
+}
