@@ -13,6 +13,7 @@ import {
 } from "remotion";
 import { BullHost } from "./components/BullHost";
 import { FontStyles, ScribbleDefs } from "./components/PaperElements";
+import { LikeSubscribeCtaV6 } from "./v5/LikeSubscribeCtaV6";
 import { FONT_FAMILY, PALETTE, THEMES } from "./theme";
 import { ActiveEpisodeBundle, AlignedBeat, BullMood, BullPose, BullProp } from "./types";
 import { LongformVideoV3 } from "./v3/StudioV3Videos";
@@ -259,19 +260,43 @@ const LegacyLongformVideo: React.FC<{ bundle: LongformBundle; noMusic?: boolean 
 
 export const LongformVideo: React.FC<{ bundle: LongformBundle; noMusic?: boolean }> = (props) => {
   const b = props.bundle as ActiveEpisodeBundle;
+  const brand = (b.meta?.brand || "Bò Học Tâm Lý").trim();
+  const lang: "vi" | "en" = brand.toLowerCase().includes("mindbull") ? "en" : "vi";
+  const cta = <LikeSubscribeCtaV6 channelName={brand} lang={lang} surface="light" compact={false} />;
+
   const hasDirectorFraming =
     Boolean(b.artStyle && b.artStyle !== "paper_zine") ||
     b.beats.some((bt) => Boolean(bt.layout && bt.layout !== "boxed_card"));
   if (hasDirectorFraming) {
-    return <PaperZineLongform16x9 bundle={b} noMusic={props.noMusic} />;
+    return (
+      <AbsoluteFill>
+        <PaperZineLongform16x9 bundle={b} noMusic={props.noMusic} />
+        {cta}
+      </AbsoluteFill>
+    );
   }
   if (b.schemaVersion === "3.0") {
     const usesLegacyV3Cards = b.beats.some((bt) => String(bt.scene || "").endsWith("V3"));
     if (usesLegacyV3Cards) {
-      return <LongformVideoV3 bundle={b} noMusic={props.noMusic} />;
+      return (
+        <AbsoluteFill>
+          <LongformVideoV3 bundle={b} noMusic={props.noMusic} />
+          {cta}
+        </AbsoluteFill>
+      );
     }
-    return <PaperZineLongform16x9 bundle={b} noMusic={props.noMusic} />;
+    return (
+      <AbsoluteFill>
+        <PaperZineLongform16x9 bundle={b} noMusic={props.noMusic} />
+        {cta}
+      </AbsoluteFill>
+    );
   }
-  return <LegacyLongformVideo {...props} />;
+  return (
+    <AbsoluteFill>
+      <LegacyLongformVideo {...props} />
+      {cta}
+    </AbsoluteFill>
+  );
 };
 

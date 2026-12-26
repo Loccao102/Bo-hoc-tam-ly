@@ -8,9 +8,23 @@
   "fps": 30,
   "totalFrames": 2040,
   "english_terms": [
-    "Barcelona", "Barca", "Hansi Flick", "Real Madrid", "El Clasico", "Bernabeu",
-    "Kylian Mbappe", "Cubarsi", "Inigo Martinez", "Raphinha", "La Liga",
-    "high line", "offside trap", "pressing", "compactness", "xG", "Opta"
+    "Barcelona",
+    "Barca",
+    "Hansi Flick",
+    "Real Madrid",
+    "El Clasico",
+    "Bernabeu",
+    "Kylian Mbappe",
+    "Cubarsi",
+    "Inigo Martinez",
+    "Raphinha",
+    "La Liga",
+    "high line",
+    "offside trap",
+    "pressing",
+    "compactness",
+    "xG",
+    "Opta"
   ],
   "beats": [
     {
@@ -22,7 +36,12 @@
       "headline": "Hàng Thủ Barca Dâng Cao Tới Tận Vạch Giữa Sân",
       "statCallout": "12 LẦN VIỆT VỊ / 1 TRẬN",
       "narration": "Hàng thủ Barcelona dưới thời Hansi Flick đứng cao tới tận vạch giữa sân. Trông như tự sát, nhưng lại khiến Real Madrid dính mười hai lần việt vị chỉ trong một trận El Clasico.",
-      "highlight_words": ["Barcelona", "Hansi Flick", "Real Madrid", "El Clasico"],
+      "highlight_words": [
+        "Barcelona",
+        "Hansi Flick",
+        "Real Madrid",
+        "El Clasico"
+      ],
       "asset_path": "art/vs-s03/camp_nou.jpg",
       "cutout_path": "art/vs-s03/hansi_flick_cutout.png",
       "source_credit": "Wikimedia Commons · Hansi Flick & Camp Nou",
@@ -33,9 +52,18 @@
         "newsHeadline": "Đứng cao cách cầu môn 40m: Canh bạc biến hàng công Real Madrid thành khán giả",
         "ticker": "TIN NÓNG SA BÀN 90'  ◆  EL CLASICO 4-0 BERNABEU  ◆  REAL MADRID DÍNH 12 VIỆT VỊ  ◆  MBAPPE 8 LẦN SẬP BẪY  ◆  ",
         "facts": [
-          { "label": "EL CLASICO", "value": "12 OFFSIDE" },
-          { "label": "RIÊNG MBAPPE", "value": "8 LẦN" },
-          { "label": "TỶ SỐ", "value": "BARCA 4-0" }
+          {
+            "label": "EL CLASICO",
+            "value": "12 OFFSIDE"
+          },
+          {
+            "label": "RIÊNG MBAPPE",
+            "value": "8 LẦN"
+          },
+          {
+            "label": "TỶ SỐ",
+            "value": "BARCA 4-0"
+          }
         ]
       }
     },
@@ -48,7 +76,11 @@
       "headline": "Đêm Bernabeu Khiến Hàng Công Real Madrid Tê Liệt",
       "statCallout": "MBAPPE · 8 LẦN VIỆT VỊ",
       "narration": "Bí mật nằm ở cách vận hành bẫy việt vị high line cực kỳ kỷ luật. Riêng Kylian Mbappe trận đó bị thổi việt vị tới tám lần.",
-      "highlight_words": ["high line", "Kylian Mbappe", "tám lần"],
+      "highlight_words": [
+        "high line",
+        "Kylian Mbappe",
+        "tám lần"
+      ],
       "visualProps": {
         "masthead": "THE ATHLETIC × SA BÀN 90' · HỒ SƠ BERNABEU",
         "date": "26/10/2024 · LA LIGA",
@@ -67,7 +99,11 @@
       "headline": "Đường Thẳng Tắp Cách Khung Thành Bốn Mươi Mét",
       "statCallout": "COMPACTNESS 25M",
       "narration": "Bốn hậu vệ Barca như Cubarsi và Inigo Martinez giữ một đường thẳng tắp cách khung thành bốn mươi mét. Họ thu hẹp toàn bộ cự ly đội hình xuống chỉ còn hai mươi lăm mét.",
-      "highlight_words": ["Cubarsi", "Inigo Martinez", "bốn mươi mét"],
+      "highlight_words": [
+        "Cubarsi",
+        "Inigo Martinez",
+        "bốn mươi mét"
+      ],
       "visualProps": {
         "matchTitle": "KHỐI COMPACTNESS 25M · HIGH LINE 40M",
         "formation": "4-2-3-1 HIGH LINE",
@@ -75,29 +111,159 @@
         "awayXg": 0.92,
         "possessionHome": 59,
         "statNote": "CỰ LY 10 CẦU THỦ CHỈ 25 MÉT",
-        "telestratorNumbers": [2, 5],
+        "telestratorNumbers": [
+          2,
+          5
+        ],
         "ballPath": [
-          { "t": 0.0, "x": 62, "y": 50, "loft": 0.1 },
-          { "t": 0.5, "x": 56, "y": 46, "loft": 0.2 },
-          { "t": 1.0, "x": 38, "y": 32, "loft": 0.6 }
+          {
+            "t": 0.0,
+            "x": 62,
+            "y": 50,
+            "loft": 0.1
+          },
+          {
+            "t": 0.5,
+            "x": 56,
+            "y": 46,
+            "loft": 0.2
+          },
+          {
+            "t": 1.0,
+            "x": 38,
+            "y": 32,
+            "loft": 0.6
+          }
         ],
         "players": [
-          { "number": 13, "label": "GK", "team": "home", "x": 20, "y": 50, "endX": 23, "endY": 50 },
-          { "number": 23, "label": "RB", "team": "home", "x": 45, "y": 18, "endX": 47, "endY": 18 },
-          { "number": 2, "label": "CUBARSI", "team": "home", "x": 45, "y": 39, "endX": 47, "endY": 39 },
-          { "number": 5, "label": "INIGO", "team": "home", "x": 45, "y": 61, "endX": 47, "endY": 61 },
-          { "number": 3, "label": "LB", "team": "home", "x": 45, "y": 82, "endX": 47, "endY": 82 },
-          { "number": 8, "label": "PEDRI", "team": "home", "x": 57, "y": 38, "endX": 59, "endY": 40 },
-          { "number": 17, "label": "CASADO", "team": "home", "x": 57, "y": 60, "endX": 59, "endY": 58 },
-          { "number": 19, "label": "LW", "team": "home", "x": 68, "y": 22 },
-          { "number": 9, "label": "ST", "team": "home", "x": 70, "y": 50 },
-          { "number": 11, "label": "RAPHINHA", "team": "home", "x": 68, "y": 78 },
-          { "number": 9, "label": "MBAPPE", "team": "away", "x": 44, "y": 35, "endX": 38, "endY": 32 },
-          { "number": 7, "label": "VINI", "team": "away", "x": 44, "y": 70, "endX": 40, "endY": 68 }
+          {
+            "number": 13,
+            "label": "GK",
+            "team": "home",
+            "x": 20,
+            "y": 50,
+            "endX": 23,
+            "endY": 50
+          },
+          {
+            "number": 23,
+            "label": "RB",
+            "team": "home",
+            "x": 45,
+            "y": 18,
+            "endX": 47,
+            "endY": 18
+          },
+          {
+            "number": 2,
+            "label": "CUBARSI",
+            "team": "home",
+            "x": 45,
+            "y": 39,
+            "endX": 47,
+            "endY": 39
+          },
+          {
+            "number": 5,
+            "label": "INIGO",
+            "team": "home",
+            "x": 45,
+            "y": 61,
+            "endX": 47,
+            "endY": 61
+          },
+          {
+            "number": 3,
+            "label": "LB",
+            "team": "home",
+            "x": 45,
+            "y": 82,
+            "endX": 47,
+            "endY": 82
+          },
+          {
+            "number": 8,
+            "label": "PEDRI",
+            "team": "home",
+            "x": 57,
+            "y": 38,
+            "endX": 59,
+            "endY": 40
+          },
+          {
+            "number": 17,
+            "label": "CASADO",
+            "team": "home",
+            "x": 57,
+            "y": 60,
+            "endX": 59,
+            "endY": 58
+          },
+          {
+            "number": 19,
+            "label": "LW",
+            "team": "home",
+            "x": 68,
+            "y": 22
+          },
+          {
+            "number": 9,
+            "label": "ST",
+            "team": "home",
+            "x": 70,
+            "y": 50
+          },
+          {
+            "number": 11,
+            "label": "RAPHINHA",
+            "team": "home",
+            "x": 68,
+            "y": 78
+          },
+          {
+            "number": 9,
+            "label": "MBAPPE",
+            "team": "away",
+            "x": 44,
+            "y": 35,
+            "endX": 38,
+            "endY": 32
+          },
+          {
+            "number": 7,
+            "label": "VINI",
+            "team": "away",
+            "x": 44,
+            "y": 70,
+            "endX": 40,
+            "endY": 68
+          }
         ],
         "arrows": [
-          { "from": [45, 20], "to": [45, 80], "dashed": false, "label": "ĐƯỜNG THẲNG 40M" },
-          { "from": [68, 50], "to": [47, 50], "dashed": true, "label": "ÉP CỰ LY 25M" }
+          {
+            "from": [
+              45,
+              20
+            ],
+            "to": [
+              45,
+              80
+            ],
+            "dashed": false,
+            "label": "ĐƯỜNG THẲNG 40M"
+          },
+          {
+            "from": [
+              68,
+              50
+            ],
+            "to": [
+              47,
+              50
+            ],
+            "dashed": true,
+            "label": "ÉP CỰ LY 25M"
+          }
         ]
       }
     },
@@ -110,7 +276,10 @@
       "headline": "Bẫy Chỉ Hoạt Động Khi Tuyến Giữa Bóp Nghẹt Người Chuyền",
       "statCallout": "ÁP SÁT MỌI ĐƯỜNG PHẤT",
       "narration": "Điều kiện sống còn không chỉ nằm ở bốn hậu vệ, mà nằm ở áp lực lên người chuyền bóng. Khi tiền vệ đối thủ cúi đầu định phất bóng dài, tuyến giữa Barca lập tức áp sát.",
-      "highlight_words": ["người chuyền bóng", "tuyến giữa Barca"],
+      "highlight_words": [
+        "người chuyền bóng",
+        "tuyến giữa Barca"
+      ],
       "visualProps": {
         "matchTitle": "NHỊP TRIGGER: ÁP SÁT NGƯỜI CẦM BÓNG",
         "formation": "PRESS TRIGGER",
@@ -118,25 +287,218 @@
         "awayXg": 0.85,
         "possessionHome": 60,
         "statNote": "LÀM CHẬM BÓNG 0.5 GIÂY",
-        "telestratorNumbers": [8, 17],
+        "telestratorNumbers": [
+          8,
+          17
+        ],
         "ballPath": [
-          { "t": 0.0, "x": 64, "y": 52, "loft": 0.1 },
-          { "t": 0.65, "x": 61, "y": 48, "loft": 0.1 },
-          { "t": 1.0, "x": 40, "y": 30, "loft": 0.7 }
+          {
+            "t": 0.0,
+            "x": 64,
+            "y": 52,
+            "loft": 0.1
+          },
+          {
+            "t": 0.65,
+            "x": 61,
+            "y": 48,
+            "loft": 0.1
+          },
+          {
+            "t": 1.0,
+            "x": 40,
+            "y": 30,
+            "loft": 0.7
+          }
         ],
         "players": [
-          { "number": 23, "label": "RB", "team": "home", "keyframes": [{"t":0,"x":45,"y":18},{"t":0.6,"x":45,"y":18},{"t":1,"x":49,"y":18}] },
-          { "number": 2, "label": "CUBARSI", "team": "home", "keyframes": [{"t":0,"x":45,"y":39},{"t":0.6,"x":45,"y":39},{"t":1,"x":49,"y":39}] },
-          { "number": 5, "label": "INIGO", "team": "home", "keyframes": [{"t":0,"x":45,"y":61},{"t":0.6,"x":45,"y":61},{"t":1,"x":49,"y":61}] },
-          { "number": 3, "label": "LB", "team": "home", "keyframes": [{"t":0,"x":45,"y":82},{"t":0.6,"x":45,"y":82},{"t":1,"x":49,"y":82}] },
-          { "number": 8, "label": "PEDRI", "team": "home", "keyframes": [{"t":0,"x":57,"y":38},{"t":0.5,"x":61,"y":46},{"t":1,"x":62,"y":48}] },
-          { "number": 17, "label": "CASADO", "team": "home", "keyframes": [{"t":0,"x":57,"y":62},{"t":0.5,"x":61,"y":54},{"t":1,"x":62,"y":53}] },
-          { "number": 8, "label": "PASSER", "team": "away", "x": 64, "y": 50 },
-          { "number": 9, "label": "MBAPPE", "team": "away", "keyframes": [{"t":0,"x":45,"y":33},{"t":0.6,"x":42,"y":31},{"t":1,"x":39,"y":30}] }
+          {
+            "number": 23,
+            "label": "RB",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 45,
+                "y": 18
+              },
+              {
+                "t": 0.6,
+                "x": 45,
+                "y": 18
+              },
+              {
+                "t": 1,
+                "x": 49,
+                "y": 18
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "label": "CUBARSI",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 45,
+                "y": 39
+              },
+              {
+                "t": 0.6,
+                "x": 45,
+                "y": 39
+              },
+              {
+                "t": 1,
+                "x": 49,
+                "y": 39
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "label": "INIGO",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 45,
+                "y": 61
+              },
+              {
+                "t": 0.6,
+                "x": 45,
+                "y": 61
+              },
+              {
+                "t": 1,
+                "x": 49,
+                "y": 61
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "label": "LB",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 45,
+                "y": 82
+              },
+              {
+                "t": 0.6,
+                "x": 45,
+                "y": 82
+              },
+              {
+                "t": 1,
+                "x": 49,
+                "y": 82
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "label": "PEDRI",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 57,
+                "y": 38
+              },
+              {
+                "t": 0.5,
+                "x": 61,
+                "y": 46
+              },
+              {
+                "t": 1,
+                "x": 62,
+                "y": 48
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "label": "CASADO",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 57,
+                "y": 62
+              },
+              {
+                "t": 0.5,
+                "x": 61,
+                "y": 54
+              },
+              {
+                "t": 1,
+                "x": 62,
+                "y": 53
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "label": "PASSER",
+            "team": "away",
+            "x": 64,
+            "y": 50
+          },
+          {
+            "number": 9,
+            "label": "MBAPPE",
+            "team": "away",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 45,
+                "y": 33
+              },
+              {
+                "t": 0.6,
+                "x": 42,
+                "y": 31
+              },
+              {
+                "t": 1,
+                "x": 39,
+                "y": 30
+              }
+            ]
+          }
         ],
         "arrows": [
-          { "from": [57, 38], "to": [63, 49], "dashed": false, "label": "CHẶN GÓC PHẤT" },
-          { "from": [45, 39], "to": [49, 39], "dashed": true, "label": "ĐỒNG LOẠT BƯỚC LÊN" }
+          {
+            "from": [
+              57,
+              38
+            ],
+            "to": [
+              63,
+              49
+            ],
+            "dashed": false,
+            "label": "CHẶN GÓC PHẤT"
+          },
+          {
+            "from": [
+              45,
+              39
+            ],
+            "to": [
+              49,
+              39
+            ],
+            "dashed": true,
+            "label": "ĐỒNG LOẠT BƯỚC LÊN"
+          }
         ]
       }
     },
@@ -149,7 +511,11 @@
       "headline": "Nửa Nhịp Chậm Khiến Tiền Đạo Tự Đâm Đầu Vào Bẫy",
       "statCallout": "CHÊNH 0.5 GIÂY = VIỆT VỊ",
       "narration": "Đường chuyền bị chậm lại đúng nửa nhịp. Chính nửa giây chênh lệch đó giúp hàng thủ Barca đồng loạt bước lên một bước chân. Toàn bộ tiền đạo đối phương lập tức sập bẫy trước khi bóng rời chân.",
-      "highlight_words": ["nửa nhịp", "nửa giây", "sập bẫy"],
+      "highlight_words": [
+        "nửa nhịp",
+        "nửa giây",
+        "sập bẫy"
+      ],
       "asset_path": "art/vs-s03/camp_nou.jpg",
       "cutout_path": "art/vs-s03/kylian_mbappe_cutout.png",
       "source_credit": "Wikimedia Commons · Kylian Mbappé & Camp Nou",
@@ -171,14 +537,31 @@
       "headline": "Gấp Đôi Mức Trung Bình Năm Giải Hàng Đầu Châu Âu",
       "statCallout": ">6.0 VIỆT VỊ / TRẬN",
       "narration": "Kết quả mùa hai nghìn không trăm hai mươi bốn hai mươi lăm, Barca bẫy việt vị trung bình hơn sáu lần mỗi trận. Con số này gấp đôi mức trung bình năm giải hàng đầu châu Âu.",
-      "highlight_words": ["Barca", "sáu lần", "năm giải hàng đầu châu Âu"],
+      "highlight_words": [
+        "Barca",
+        "sáu lần",
+        "năm giải hàng đầu châu Âu"
+      ],
       "visualProps": {
         "title": "TRUNG BÌNH BẪY VIỆT VỊ MỖI TRẬN (OPTA 2024–25)",
         "subtitle": "BARCELONA VS MẶT BẰNG TOP 5 GIẢI CHÂU ÂU",
         "bars": [
-          { "label": "Barcelona (Hansi Flick)", "value": 6.4, "displayValue": "6.4 / trận", "highlight": true },
-          { "label": "Nhóm đầu La Liga & PL", "value": 3.5, "displayValue": "3.5 / trận" },
-          { "label": "Trung bình Top 5 châu Âu", "value": 2.9, "displayValue": "2.9 / trận" }
+          {
+            "label": "Barcelona (Hansi Flick)",
+            "value": 6.4,
+            "displayValue": "6.4 / trận",
+            "highlight": true
+          },
+          {
+            "label": "Nhóm đầu La Liga & PL",
+            "value": 3.5,
+            "displayValue": "3.5 / trận"
+          },
+          {
+            "label": "Trung bình Top 5 châu Âu",
+            "value": 2.9,
+            "displayValue": "2.9 / trận"
+          }
         ]
       }
     },
@@ -190,8 +573,11 @@
       "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
       "headline": "Đội Bóng Nào Đủ Sức Phá Giải Bẫy Việt Vị Của Hansi Flick?",
       "statCallout": "62% VS 38%",
-      "narration": "Theo bạn, đội bóng nào có thể phá giải được bẫy việt vị của Hansi Flick? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
-      "highlight_words": ["bẫy việt vị", "Hansi Flick"],
+      "narration": "Theo bạn, đội bóng nào có thể phá giải được bẫy việt vị của Hansi Flick? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé. Nếu thấy hay, bạn hãy like và subscribe kênh Sa Bàn Chín Mươi Phút để đón xem tập tiếp theo nhé.",
+      "highlight_words": [
+        "bẫy việt vị",
+        "Hansi Flick"
+      ],
       "asset_path": "art/vs-s03/camp_nou.jpg",
       "source_credit": "Wikimedia Commons · Camp Nou",
       "visualProps": {

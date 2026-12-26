@@ -1,0 +1,961 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.0638,
+    "end": 0.9036,
+    "pause_after": 0.4787,
+    "text": "Xin chào bạn."
+  },
+  {
+    "beat_idx": 0,
+    "start": 1.3823,
+    "end": 10.3926,
+    "pause_after": 0.4787,
+    "text": "Đêm nay, hãy đặt điện thoại sang một bên, kéo nhẹ tấm chăn lên ngang ngực, thả lỏng đôi vai và hít vào một hơi thật chậm rồi thở ra nhẹ nhàng."
+  },
+  {
+    "beat_idx": 0,
+    "start": 10.8713,
+    "end": 21.682,
+    "pause_after": 0.4787,
+    "text": "Trong mười lăm phút sắp tới, chúng ta sẽ không nói về những trận đánh ồn ào, không bàn tới mưu lược chốn cung đình, cũng không nhắc đến những con số khô khan trong sách giáo khoa."
+  },
+  {
+    "beat_idx": 0,
+    "start": 22.1607,
+    "end": 26.4944,
+    "pause_after": 0.2128,
+    "text": "Đêm nay, hãy cùng Bò Học Lịch Sử ngược dòng thời gian đúng sáu trăm năm,"
+  },
+  {
+    "beat_idx": 0,
+    "start": 26.7071,
+    "end": 35.9391,
+    "pause_after": 0.4787,
+    "text": "bước thật khẽ vào một buổi chiều cuối thu rất đỗi bình thường tại kinh thành Thăng Long thế kỷ mười lăm, dưới những năm tháng thanh bình đầu thời Lê sơ."
+  },
+  {
+    "beat_idx": 0,
+    "start": 36.4178,
+    "end": 47.5383,
+    "pause_after": 0.4787,
+    "text": "Ở nơi ấy, không có tiếng còi xe dồn dập ngoài phố lớn, không có ánh sáng xanh từ màn hình điện thoại, cũng không có những thông báo công việc làm gián đoạn suy nghĩ của bạn."
+  },
+  {
+    "beat_idx": 0,
+    "start": 48.017,
+    "end": 59.8257,
+    "pause_after": 0.3191,
+    "text": "Chỉ có tiếng gió thu mát lành đi qua những hàng mái ngói phủ rêu, mùi khói bếp rơm thơm dịu, và nhịp sống chậm rãi, đều đặn đến kỳ lạ của hàng vạn người dân thường xưa cũ."
+  },
+  {
+    "beat_idx": 1,
+    "start": 60.1449,
+    "end": 68.3981,
+    "pause_after": 0.4787,
+    "text": "Khoảng bốn rưỡi đến năm giờ chiều, mặt trời bắt đầu hạ thấp phía sau những rặng tre xanh thẫm bên kia bãi bồi sông Hồng."
+  },
+  {
+    "beat_idx": 1,
+    "start": 68.8768,
+    "end": 80.2878,
+    "pause_after": 0.4787,
+    "text": "Người dân kinh thành thời ấy quen gọi con sông lớn này là sông Nhị Hà, mạch nước phù sa nuôi sống toàn bộ vùng đồng bằng và kết nối kinh đô với khắp các trấn xa gần."
+  },
+  {
+    "beat_idx": 1,
+    "start": 80.7665,
+    "end": 92.4283,
+    "pause_after": 0.4787,
+    "text": "Suốt từ sáng sớm tinh mơ, bến sông đã tấp nập kẻ bán người mua, nhưng khi nắng chiều chuyển sang sắc vàng mật ong, mọi thanh âm ồn ã dần lắng xuống như một bản nhạc bắt đầu hạ nhịp."
+  },
+  {
+    "beat_idx": 1,
+    "start": 92.907,
+    "end": 99.49,
+    "pause_after": 0.4787,
+    "text": "Hàng trăm chiếc thuyền gỗ nhỏ mũi cong, mui đan bằng cót tre uốn vòm, từ tốn cặp sát vào bờ cát ẩm."
+  },
+  {
+    "beat_idx": 1,
+    "start": 99.9687,
+    "end": 105.4347,
+    "pause_after": 0.2128,
+    "text": "Chiếc thì chở đầy chum vại và bát đĩa gốm men ngọc từ làng Bát Tràng bên kia sông,"
+  },
+  {
+    "beat_idx": 1,
+    "start": 105.6474,
+    "end": 113.5776,
+    "pause_after": 0.4787,
+    "text": "chiếc thì chở thóc gạo mới gặt từ vùng Sơn Nam hạ, chiếc lại chở nước mắm, muối trắng và cá khô từ cửa biển ngược dòng lên."
+  },
+  {
+    "beat_idx": 1,
+    "start": 114.0563,
+    "end": 125.1847,
+    "pause_after": 1.2766,
+    "text": "Tiếng mái chèo khua nước đều đều, chậm rãi, hòa quyện cùng mùi phù sa ngai ngái và làn gió thu mát rượi thổi nhẹ từ mặt nước rộng mênh mông vào sâu trong từng con ngõ nhỏ."
+  },
+  {
+    "beat_idx": 2,
+    "start": 126.4613,
+    "end": 133.5236,
+    "pause_after": 0.4787,
+    "text": "Đối với rất nhiều gia đình thương hồ thế kỷ mười lăm, con thuyền gỗ dài vài trượng chính là ngôi nhà thực thụ của họ."
+  },
+  {
+    "beat_idx": 2,
+    "start": 134.0023,
+    "end": 140.9193,
+    "pause_after": 0.2128,
+    "text": "Khi những bao hàng cuối cùng được bốc dỡ xong lên bờ đất, người đàn ông quấn gọn dây thừng gai buộc chặt vào cọc tre,"
+  },
+  {
+    "beat_idx": 2,
+    "start": 141.132,
+    "end": 145.9999,
+    "pause_after": 0.4787,
+    "text": "kiểm tra lại mái chèo và tấm ván lát sàn đã mòn bóng theo năm tháng."
+  },
+  {
+    "beat_idx": 2,
+    "start": 146.4786,
+    "end": 152.6587,
+    "pause_after": 0.4787,
+    "text": "Phía cuối khoang thuyền, người vợ nhóm một bếp lò đất nung nhỏ, đặt lên đó chiếc nồi đồng cỡ vừa."
+  },
+  {
+    "beat_idx": 2,
+    "start": 153.1374,
+    "end": 160.5685,
+    "pause_after": 0.4787,
+    "text": "Những làn khói trắng mỏng manh bay là là trên mặt sông, quyện vào màn sương chiều vừa mới dâng lên từ mặt nước."
+  },
+  {
+    "beat_idx": 2,
+    "start": 161.0472,
+    "end": 172.9748,
+    "pause_after": 0.4787,
+    "text": "Lũ trẻ nhỏ ngồi bó gối ở đầu mũi thuyền, ngắm nhìn những đàn cò trắng bay thành hàng dài về phía cánh đồng xa, lắng nghe tiếng sóng vỗ nhè nhẹ vào mạn gỗ cọc cạch thật êm tai."
+  },
+  {
+    "beat_idx": 2,
+    "start": 173.4535,
+    "end": 185.5545,
+    "pause_after": 1.2766,
+    "text": "Mặt sông lúc này không còn đỏ đục như buổi trưa nắng gắt, mà chuyển dần sang màu tím thẫm rồi ánh lên vài vệt sáng bạc khi ánh trăng non đầu tháng bắt đầu lấp ló phía chân trời đông."
+  },
+  {
+    "beat_idx": 3,
+    "start": 186.8311,
+    "end": 194.1077,
+    "pause_after": 0.2128,
+    "text": "Rời bến sông bước qua cửa ô đi sâu vào khu dân cư, nơi người xưa vẫn gọi bằng cái tên thân thương là Kẻ Chợ,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 194.3204,
+    "end": 199.4237,
+    "pause_after": 0.4787,
+    "text": "bạn sẽ thấy một bức tranh hoàn toàn khác với những đại lộ rộng lớn bê tông ngày nay."
+  },
+  {
+    "beat_idx": 3,
+    "start": 199.9024,
+    "end": 207.3973,
+    "pause_after": 0.2128,
+    "text": "Các con phố ở Thăng Long thế kỷ mười lăm khá nhỏ và quanh co, mặt đường lát gạch nung cũ hoặc nện đất sét phẳng lì,"
+  },
+  {
+    "beat_idx": 3,
+    "start": 207.6101,
+    "end": 214.4562,
+    "pause_after": 0.4787,
+    "text": "hai bên là những dãy nhà mái tranh xen lẫn mái ngói âm dương thấp thoáng dưới tán cây đa, cây muỗm cổ thụ."
+  },
+  {
+    "beat_idx": 3,
+    "start": 214.9349,
+    "end": 221.2818,
+    "pause_after": 0.4787,
+    "text": "Mỗi phường thủ công tụ họp những người thợ cùng quê, làm chung một nghề truyền thống suốt bao đời."
+  },
+  {
+    "beat_idx": 3,
+    "start": 221.7605,
+    "end": 227.5501,
+    "pause_after": 0.4787,
+    "text": "Khi bóng nắng đã rút khỏi hiên nhà, các sạp hàng bằng tre nứa được thu gọn lại từng chút một."
+  },
+  {
+    "beat_idx": 3,
+    "start": 228.0288,
+    "end": 234.168,
+    "pause_after": 0.4787,
+    "text": "Người bán thuốc bắc gói cẩn thận những thang thảo mộc có mùi quế hồi thoang thoảng vào lớp giấy bản."
+  },
+  {
+    "beat_idx": 3,
+    "start": 234.6467,
+    "end": 241.3027,
+    "pause_after": 0.4787,
+    "text": "Người thợ rèn dập tắt lò than hồng bằng một gáo nước mát, để lại tiếng xèo khẽ khàng cùng mùi hơi nước ấm."
+  },
+  {
+    "beat_idx": 3,
+    "start": 241.7814,
+    "end": 249.447,
+    "pause_after": 1.2766,
+    "text": "Khắp phố phường chỉ còn nghe thấy tiếng chổi tre quét nhẹ trên nền sân gạch và tiếng cười nói nhỏ nhẹ chào nhau cuối ngày."
+  },
+  {
+    "beat_idx": 4,
+    "start": 250.7236,
+    "end": 258.1561,
+    "pause_after": 0.2128,
+    "text": "Ở mạn gần hồ Tây, nơi nổi tiếng với nghề làm giấy dó tinh xảo cung tiến triều đình và phục vụ sĩ tử khắp nước,"
+  },
+  {
+    "beat_idx": 4,
+    "start": 258.3688,
+    "end": 263.9035,
+    "pause_after": 0.4787,
+    "text": "tiếng chày gỗ giã vỏ cây dó nhịp nhàng suốt từ sáng sớm nay đã hoàn toàn dừng lại."
+  },
+  {
+    "beat_idx": 4,
+    "start": 264.3822,
+    "end": 272.3141,
+    "pause_after": 0.2128,
+    "text": "Những người phụ nữ nhẹ tay bóc từng tờ giấy trắng ngà, mỏng nhẹ và dai mịn đang phơi dọc theo các bức tường gạch và phên nứa,"
+  },
+  {
+    "beat_idx": 4,
+    "start": 272.5269,
+    "end": 278.0556,
+    "pause_after": 0.4787,
+    "text": "xếp thành từng xấp ngay ngắn đem cất vào gian nhà khô ráo để tránh sương đêm làm ẩm."
+  },
+  {
+    "beat_idx": 4,
+    "start": 278.5344,
+    "end": 285.8384,
+    "pause_after": 0.4787,
+    "text": "Mùi vỏ cây dó thoang thoảng hòa cùng mùi nhựa cây mò tạo nên một hương thơm mộc mạc rất riêng của vùng đất ven hồ."
+  },
+  {
+    "beat_idx": 4,
+    "start": 286.3171,
+    "end": 293.9285,
+    "pause_after": 0.4787,
+    "text": "Cách đó không xa, ở phường dệt lụa, những khung cửi bằng gỗ lim bóng loáng cũng thôi phát ra tiếng lách cách quen thuộc."
+  },
+  {
+    "beat_idx": 4,
+    "start": 294.4072,
+    "end": 300.6315,
+    "pause_after": 0.4787,
+    "text": "Những cuộn tơ tằm óng mượt màu vàng nhạt và trắng sữa được phủ lên một tấm vải thô sạch sẽ."
+  },
+  {
+    "beat_idx": 4,
+    "start": 301.1102,
+    "end": 307.714,
+    "pause_after": 0.2128,
+    "text": "Bàn tay khéo léo của người thợ dệt sau một ngày miệt mài đưa thoi nay được rửa sạch bằng nước giếng mát,"
+  },
+  {
+    "beat_idx": 4,
+    "start": 307.9268,
+    "end": 312.9143,
+    "pause_after": 1.2766,
+    "text": "mang lại cảm giác thư thái nhẹ nhõm khi công việc trong ngày đã khép lại trọn vẹn."
+  },
+  {
+    "beat_idx": 5,
+    "start": 314.1909,
+    "end": 321.605,
+    "pause_after": 0.4787,
+    "text": "Theo những con ngõ nhỏ quanh co lát gạch nghiêng, người dân từ các phiên chợ và xưởng thợ chậm rãi trở về nhà."
+  },
+  {
+    "beat_idx": 5,
+    "start": 322.0837,
+    "end": 333.896,
+    "pause_after": 0.4787,
+    "text": "Không ai bước vội vã, bởi vào thời kỳ chưa có đồng hồ đeo tay hay lịch hẹn từng phút, nhịp sống của con người thuận theo đúng sự dịch chuyển tự nhiên của mặt trời và ánh sáng bầu trời."
+  },
+  {
+    "beat_idx": 5,
+    "start": 334.3747,
+    "end": 345.8959,
+    "pause_after": 0.4787,
+    "text": "Dọc hai bên tường rào đất và hàng rào dâm bụt, tiếng ve cuối mùa đã tắt hẳn, chỉ còn vài chú dế mèn bắt đầu cất tiếng rả rích rất khẽ từ những khóm cỏ ẩm sương."
+  },
+  {
+    "beat_idx": 5,
+    "start": 346.3746,
+    "end": 358.1497,
+    "pause_after": 0.4787,
+    "text": "Bên giếng nước chung đầu ngõ, vài người hàng xóm tranh thủ múc những gầu nước trong vắt cuối cùng trong ngày để rửa mặt, rửa chân tay cho sạch lớp bụi đường trước khi bước vào sân nhà."
+  },
+  {
+    "beat_idx": 5,
+    "start": 358.6284,
+    "end": 370.1913,
+    "pause_after": 1.2766,
+    "text": "Tiếng gầu múc nước chạm nhẹ xuống mặt giếng sâu tạo ra âm thanh vang vọng êm dịu, như một nghi thức nhỏ giúp gột rửa mọi mệt nhọc của ban ngày trước khi đón màn đêm xuống."
+  },
+  {
+    "beat_idx": 6,
+    "start": 371.4679,
+    "end": 379.2517,
+    "pause_after": 0.4787,
+    "text": "Khi tia nắng cuối cùng khuất sau những ngọn cây, làn khói bếp mảnh mai bắt đầu bay lên từ hàng nghìn mái nhà khắp kinh thành."
+  },
+  {
+    "beat_idx": 6,
+    "start": 379.7304,
+    "end": 386.7167,
+    "pause_after": 0.2128,
+    "text": "Mùi khói rơm rạ lẫn với mùi củi nhãn, củi xoan khô tạo nên một thứ hương thơm ấm áp đến lạ thường,"
+  },
+  {
+    "beat_idx": 6,
+    "start": 386.9295,
+    "end": 393.6557,
+    "pause_after": 0.4787,
+    "text": "len lỏi qua từng kẽ liếp và báo hiệu giờ sum họp thân thuộc nhất trong ngày của mỗi gia đình Đại Việt."
+  },
+  {
+    "beat_idx": 6,
+    "start": 394.1345,
+    "end": 400.7885,
+    "pause_after": 0.4787,
+    "text": "Bữa cơm chiều của một nhà dân bình thường thế kỷ mười lăm vô cùng mộc mạc nhưng đầy đủ hương vị tự nhiên."
+  },
+  {
+    "beat_idx": 6,
+    "start": 401.2672,
+    "end": 409.174,
+    "pause_after": 0.4787,
+    "text": "Ở giữa mâm gỗ là một niêu đất nung còn nóng hổi nấu cơm gạo tẻ mới gặt, hạt cơm trắng ngần, dẻo thơm mùi đồng nội."
+  },
+  {
+    "beat_idx": 6,
+    "start": 409.6528,
+    "end": 415.4409,
+    "pause_after": 0.2128,
+    "text": "Bên cạnh là đĩa rau muống hoặc rau cải luộc xanh mướt, một bát tương bần vàng ươm sóng sánh,"
+  },
+  {
+    "beat_idx": 6,
+    "start": 415.6536,
+    "end": 422.728,
+    "pause_after": 0.4787,
+    "text": "một đĩa cà pháo muối giòn và vài khúc cá trắm hoặc cá rô đồng kho mặn với riềng, sả và nước hàng sánh nâu."
+  },
+  {
+    "beat_idx": 6,
+    "start": 423.2067,
+    "end": 429.5267,
+    "pause_after": 0.4787,
+    "text": "Không có tủ lạnh, không có gia vị công nghiệp, mọi nguyên liệu đều tươi ngon mua từ phiên chợ sáng sớm."
+  },
+  {
+    "beat_idx": 6,
+    "start": 430.0054,
+    "end": 441.0694,
+    "pause_after": 1.2766,
+    "text": "Cả gia đình quây quần trên chiếc chiếu cói trải giữa phản gỗ mát lành, ăn chậm rãi, hỏi thăm nhau vài câu chuyện giản dị về thời tiết, mùa màng và người thân phương xa."
+  },
+  {
+    "beat_idx": 7,
+    "start": 442.346,
+    "end": 452.5073,
+    "pause_after": 0.4787,
+    "text": "Có lẽ điều khiến con người hiện đại khó hình dung nhất về một đêm sáu trăm năm trước, chính là độ sâu thực sự của bóng tối và sự nguyên sơ của sự tĩnh lặng."
+  },
+  {
+    "beat_idx": 7,
+    "start": 452.9861,
+    "end": 459.4252,
+    "pause_after": 0.4787,
+    "text": "Ngày nay, ngay cả lúc nửa đêm, thành phố vẫn rực rỡ ánh đèn đường cao áp và biển hiệu sáng trưng."
+  },
+  {
+    "beat_idx": 7,
+    "start": 459.9039,
+    "end": 467.963,
+    "pause_after": 0.4787,
+    "text": "Nhưng ở Thăng Long thế kỷ mười lăm, khi mặt trời lặn hẳn, bóng đêm bao trùm toàn bộ kinh thành một cách dịu dàng và trọn vẹn."
+  },
+  {
+    "beat_idx": 7,
+    "start": 468.4417,
+    "end": 475.2533,
+    "pause_after": 0.2128,
+    "text": "Trong mỗi gian nhà gỗ ba gian, nguồn sáng duy nhất đến từ một chiếc đĩa gốm nhỏ đựng dầu lạc hoặc dầu vừng,"
+  },
+  {
+    "beat_idx": 7,
+    "start": 475.4661,
+    "end": 482.4071,
+    "pause_after": 0.4787,
+    "text": "đặt trên cây đèn gỗ cao ngang tầm mắt, với một sợi bấc bông cháy leo lét ngọn lửa màu vàng cam ấm áp."
+  },
+  {
+    "beat_idx": 7,
+    "start": 482.8859,
+    "end": 489.773,
+    "pause_after": 0.2128,
+    "text": "Thứ ánh sáng dịu nhẹ ấy không hề gây chói mắt, cũng không đánh thức hệ thần kinh tỉnh táo như đèn trắng hiện đại;"
+  },
+  {
+    "beat_idx": 7,
+    "start": 489.9857,
+    "end": 499.4167,
+    "pause_after": 0.4787,
+    "text": "nó chỉ vừa đủ soi rõ gương mặt hiền hòa của người thân quanh chiếc bàn trà, khiến mọi cử chỉ và lời nói tự nhiên trở nên khoan thai, trầm lắng hơn."
+  },
+  {
+    "beat_idx": 7,
+    "start": 499.8954,
+    "end": 511.5017,
+    "pause_after": 1.2766,
+    "text": "Bước ra khoảng sân gạch nhỏ ngước nhìn lên cao, bầu trời đêm hiện ra đen thẫm và dày đặc hàng vạn vì sao sáng lấp lánh, dải Ngân Hà vắt ngang rõ mồn một qua những tán cây cổ thụ."
+  },
+  {
+    "beat_idx": 8,
+    "start": 512.7783,
+    "end": 524.5416,
+    "pause_after": 0.4787,
+    "text": "Bạn có bao giờ tự hỏi, khi chưa có đồng hồ cơ hay điện thoại, làm sao người dân Thăng Long biết lúc nào là canh một, lúc nào là canh hai hay nửa đêm canh ba không?"
+  },
+  {
+    "beat_idx": 8,
+    "start": 525.0203,
+    "end": 536.1496,
+    "pause_after": 0.4787,
+    "text": "Tại các lầu canh lớn trong kinh thành và trong Hoàng thành, triều đình đặt những chiếc đồng hồ nước gọi là lậu hồ, làm bằng đồng đúc gồm nhiều tầng bình xếp nối tiếp nhau."
+  },
+  {
+    "beat_idx": 8,
+    "start": 536.6283,
+    "end": 542.6352,
+    "pause_after": 0.4787,
+    "text": "Nước trong bình trên cùng chảy nhỏ từng giọt đều đặn xuống bình dưới qua một lỗ nhỏ tinh xảo."
+  },
+  {
+    "beat_idx": 8,
+    "start": 543.1139,
+    "end": 554.6856,
+    "pause_after": 0.4787,
+    "text": "Bên trong bình hứng có một chiếc phao gỗ gắn thanh thước khắc vạch tỉ mỉ chia đêm thành năm canh rõ ràng, từ giờ Tuất khoảng bảy giờ tối cho tới hết giờ Dần khoảng năm giờ sáng hôm sau."
+  },
+  {
+    "beat_idx": 8,
+    "start": 555.1644,
+    "end": 566.2445,
+    "pause_after": 0.4787,
+    "text": "Khi mực nước dâng lên chạm đúng một khắc, người lính trực canh sẽ nhìn thấy vạch khắc hiện ra dưới ánh đèn dầu và chuẩn bị gióng lên hồi trống báo giờ cho cả kinh thành cùng nghe."
+  },
+  {
+    "beat_idx": 8,
+    "start": 566.7232,
+    "end": 576.2202,
+    "pause_after": 1.2766,
+    "text": "Thật kỳ diệu khi nghĩ rằng, cả một thành phố hàng vạn con người thời ấy cùng lắng nghe nhịp chảy của thời gian từ những giọt nước rơi tí tách vô cùng tĩnh lặng."
+  },
+  {
+    "beat_idx": 9,
+    "start": 577.4968,
+    "end": 585.6761,
+    "pause_after": 0.2128,
+    "text": "Vào khoảng bảy đến chín giờ tối, tức là giờ Tuất, khi mâm cơm chiều đã dọn sạch và ấm nước chè tươi đã vơi một nửa,"
+  },
+  {
+    "beat_idx": 9,
+    "start": 585.8888,
+    "end": 591.741,
+    "pause_after": 0.4787,
+    "text": "từ lầu trống trung tâm kinh thành bắt đầu vang lên những hồi trống canh một trầm đục và ngân dài."
+  },
+  {
+    "beat_idx": 9,
+    "start": 592.2197,
+    "end": 600.8931,
+    "pause_after": 0.4787,
+    "text": "Từng tiếng thùng thùng chậm rãi lan tỏa qua những mái ngói san sát, vọng qua mặt hồ Hoàn Kiếm và tan dần ra phía bờ sông Hồng."
+  },
+  {
+    "beat_idx": 9,
+    "start": 601.3718,
+    "end": 612.5114,
+    "pause_after": 0.4787,
+    "text": "Ngay sau hồi trống ấy, các phường trưởng cùng trai tráng cắt cử trực đêm ra đầu mỗi ngõ phố, đẩy khép lại hai cánh cổng gỗ lim dày nặng rồi gài chặt thanh then ngang bằng gỗ cứng."
+  },
+  {
+    "beat_idx": 9,
+    "start": 612.9901,
+    "end": 620.7627,
+    "pause_after": 0.2128,
+    "text": "Theo quy định nghiêm minh của luật pháp thời Lê sơ, sau tiếng trống canh một, người dân bình thường không còn đi lại ngoài đường phố,"
+  },
+  {
+    "beat_idx": 9,
+    "start": 620.9754,
+    "end": 627.9972,
+    "pause_after": 0.4787,
+    "text": "trừ những trường hợp thật sự khẩn cấp như đi mời thầy thuốc chữa bệnh, đón bà đỡ sinh nở hay báo tin hỏa hoạn."
+  },
+  {
+    "beat_idx": 9,
+    "start": 628.476,
+    "end": 633.6213,
+    "pause_after": 0.2128,
+    "text": "Quy định ấy không chỉ giữ cho kinh thành tuyệt đối bình yên, tránh trộm cắp và hỏa hoạn,"
+  },
+  {
+    "beat_idx": 9,
+    "start": 633.834,
+    "end": 640.157,
+    "pause_after": 1.2766,
+    "text": "mà còn vẽ ra một ranh giới vô cùng dịu dàng giữa ban ngày lao động và ban đêm nghỉ ngơi trọn vẹn."
+  },
+  {
+    "beat_idx": 10,
+    "start": 641.4336,
+    "end": 652.1531,
+    "pause_after": 0.4787,
+    "text": "Khi những cánh cửa gỗ của từng ngôi nhà đã cài then êm ái, ngoài những con đường gạch vắng lặng chỉ còn lại bước chân đều đặn của các toán tuần đinh đi dọc theo các dãy phố."
+  },
+  {
+    "beat_idx": 10,
+    "start": 652.6318,
+    "end": 657.2231,
+    "pause_after": 0.2128,
+    "text": "Họ khoác trên vai chiếc áo tơi lá cọ dày dặn để chống sương thu lạnh,"
+  },
+  {
+    "beat_idx": 10,
+    "start": 657.4359,
+    "end": 667.6596,
+    "pause_after": 0.4787,
+    "text": "một tay xách chiếc đèn lồng khung tre dán giấy dó phết dầu trẩu để gió không thổi tắt ngọn nến bên trong, tay kia cầm chiếc mõ tre già đã lên nước bóng mịn."
+  },
+  {
+    "beat_idx": 10,
+    "start": 668.1383,
+    "end": 674.8536,
+    "pause_after": 0.4787,
+    "text": "Đi qua mỗi ngã ba nhỏ, người tuần đinh lại gõ nhẹ lên thân mõ vài tiếng cốc cốc rất đều, gọn và ấm tiếng."
+  },
+  {
+    "beat_idx": 10,
+    "start": 675.3323,
+    "end": 686.2655,
+    "pause_after": 0.2128,
+    "text": "Đó không phải là âm thanh gây giật mình, mà là một lời nhắn gửi thầm lặng đầy tin cậy gửi tới mọi mái nhà sau cánh cửa khép kín rằng ngoài kia mọi thứ đều ổn thỏa,"
+  },
+  {
+    "beat_idx": 10,
+    "start": 686.4783,
+    "end": 690.9104,
+    "pause_after": 0.4787,
+    "text": "không có lửa cháy, không có kẻ gian, cả kinh thành vẫn đang bình an."
+  },
+  {
+    "beat_idx": 10,
+    "start": 691.3891,
+    "end": 702.7226,
+    "pause_after": 1.2766,
+    "text": "Đối với những người đang nằm trong chăn bông ấm áp, tiếng mõ xa dần rồi mất hút cuối ngõ giống như một nhịp ru quen thuộc giúp tâm trí dễ dàng thả lỏng và chìm vào giấc ngủ sâu."
+  },
+  {
+    "beat_idx": 11,
+    "start": 703.9991,
+    "end": 711.6807,
+    "pause_after": 0.2128,
+    "text": "Dẫu phần lớn phố phường đã chìm vào bóng tối, ở một vài khu vực yên tĩnh gần Hoàng thành hoặc quanh khu vực Quốc Tử Giám,"
+  },
+  {
+    "beat_idx": 11,
+    "start": 711.8935,
+    "end": 717.6973,
+    "pause_after": 0.4787,
+    "text": "vẫn còn lác đác vài ô cửa sổ bằng gỗ song thưa hắt ra thứ ánh sáng vàng rất dịu."
+  },
+  {
+    "beat_idx": 11,
+    "start": 718.1761,
+    "end": 730.5986,
+    "pause_after": 0.4787,
+    "text": "Bên trong gian thư phòng nhỏ, một vị nho sĩ lớn tuổi hoặc người học trò trẻ đang ngồi ngay ngắn bên án thư gỗ, miệt mài ôn lại những trang sử sách chuẩn bị cho kỳ thi Hội năm sau."
+  },
+  {
+    "beat_idx": 11,
+    "start": 731.0773,
+    "end": 737.5571,
+    "pause_after": 0.2128,
+    "text": "Trên mặt bàn gỗ nâu trầm là chiếc nghiên mực bằng đá xanh mát lạnh, thỏi mực tàu còn thoảng hương xạ nhẹ,"
+  },
+  {
+    "beat_idx": 11,
+    "start": 737.7699,
+    "end": 744.1809,
+    "pause_after": 0.4787,
+    "text": "cây bút lông đặt gọn trên giá sứ và những tập sách in ván khắc trên loại giấy dó mềm mịn."
+  },
+  {
+    "beat_idx": 11,
+    "start": 744.6596,
+    "end": 752.0655,
+    "pause_after": 0.4787,
+    "text": "Không có tiếng gõ bàn phím lạch cạch, mỗi lần người đọc khẽ lật sang trang mới chỉ phát ra một tiếng sột soạt mỏng manh."
+  },
+  {
+    "beat_idx": 11,
+    "start": 752.5443,
+    "end": 759.9082,
+    "pause_after": 0.4787,
+    "text": "Bên cạnh án thư là chiếc ấm đất nhỏ đựng trà ướp hương sen đã nguội bớt, tỏa ra vị thanh tao nhẹ nhàng."
+  },
+  {
+    "beat_idx": 11,
+    "start": 760.3869,
+    "end": 770.1314,
+    "pause_after": 1.2766,
+    "text": "Trong bầu không khí tĩnh lặng đến mức nghe rõ cả tiếng gió khẽ chạm rèm trúc, mỗi dòng chữ cổ như thấm chậm vào tâm trí, bình thản và sâu lắng."
+  },
+  {
+    "beat_idx": 12,
+    "start": 771.408,
+    "end": 780.1974,
+    "pause_after": 0.4787,
+    "text": "Cách khu phố thủ công một quãng đường ngắn về phía tây nam, khuôn viên Văn Miếu Quốc Tử Giám lúc này hoàn toàn chìm trong sự thanh tịnh trang nghiêm."
+  },
+  {
+    "beat_idx": 12,
+    "start": 780.6762,
+    "end": 787.3417,
+    "pause_after": 0.4787,
+    "text": "Hàng muỗm cổ thụ và những cây đại già tỏa bóng rộng phủ kín khoảng sân lát gạch Bát Tràng mát lạnh."
+  },
+  {
+    "beat_idx": 12,
+    "start": 787.8204,
+    "end": 793.7034,
+    "pause_after": 0.2128,
+    "text": "Giữa sân, mặt nước hình vuông của Giếng Thiên Quang phẳng lặng như một tấm gương soi khổng lồ,"
+  },
+  {
+    "beat_idx": 12,
+    "start": 793.9162,
+    "end": 800.0077,
+    "pause_after": 0.4787,
+    "text": "in trọn vẹn vầng trăng sáng mờ cùng từng đường cong mềm mại của mái ngói Khuê Văn và Khu nhà thái học."
+  },
+  {
+    "beat_idx": 12,
+    "start": 800.4864,
+    "end": 809.7723,
+    "pause_after": 0.4787,
+    "text": "Thỉnh thoảng, một cơn gió thu lành lạnh lướt nhẹ qua những góc mái đao cong vút, làm lay động khẽ những chiếc chuông gió bằng đồng nhỏ xíu treo nơi hiên gỗ."
+  },
+  {
+    "beat_idx": 12,
+    "start": 810.2511,
+    "end": 816.6847,
+    "pause_after": 0.4787,
+    "text": "Chỉ một tiếng ngân trong trẻo, mảnh như sợi tơ vang lên rồi tan ngay vào khoảng không bao la đầy sương đêm."
+  },
+  {
+    "beat_idx": 12,
+    "start": 817.1634,
+    "end": 829.1486,
+    "pause_after": 1.2766,
+    "text": "Đứng giữa không gian ấy, người ta có cảm giác thời gian không còn trôi vội vã theo từng giờ từng phút, mà chậm rãi lắng đọng lại như mặt nước giếng cổ suốt hàng trăm năm không đổi."
+  },
+  {
+    "beat_idx": 13,
+    "start": 830.4252,
+    "end": 835.5571,
+    "pause_after": 0.2128,
+    "text": "Tiến về phía trung tâm kinh đô, sau những bức tường gạch cao dày của Hoàng thành Thăng Long,"
+  },
+  {
+    "beat_idx": 13,
+    "start": 835.7699,
+    "end": 842.5167,
+    "pause_after": 0.4787,
+    "text": "mọi nghi lễ trang trọng và những buổi thiết triều bàn việc quốc gia đại sự ban ngày nay đều đã khép lại."
+  },
+  {
+    "beat_idx": 13,
+    "start": 842.9954,
+    "end": 853.6311,
+    "pause_after": 0.4787,
+    "text": "Những khoảng sân chầu rộng lớn bằng đá xanh nằm im lìm dưới ánh trăng nhạt, chỉ có vài ngọn đèn lồng lớn treo trước cửa Đoan Môn tỏa xuống một quầng sáng vàng ấm áp."
+  },
+  {
+    "beat_idx": 13,
+    "start": 854.1098,
+    "end": 859.3365,
+    "pause_after": 0.4787,
+    "text": "Trên các bậc thềm rồng đá uy nghiêm, sương đêm đọng lại thành lớp mỏng mát lạnh."
+  },
+  {
+    "beat_idx": 13,
+    "start": 859.8152,
+    "end": 867.6796,
+    "pause_after": 0.4787,
+    "text": "Những người lính cấm vệ đứng gác ở cổng thành giữ tư thế im lặng, lắng nghe tiếng gió vi vu đi qua hàng liễu bên hào nước cổ."
+  },
+  {
+    "beat_idx": 13,
+    "start": 868.1583,
+    "end": 877.3968,
+    "pause_after": 0.4787,
+    "text": "Xa hơn một chút về phía hậu cung, những khu vườn thượng uyển rộng lớn nồng nàn mùi hoa ngâu, hoa sói và hương lá bưởi sau cơn gió lạnh."
+  },
+  {
+    "beat_idx": 13,
+    "start": 877.8755,
+    "end": 889.317,
+    "pause_after": 1.2766,
+    "text": "Ngay cả nơi quyền lực tối cao nhất của cả nước Đại Việt cũng tuân theo quy luật dịu dàng của màn đêm, tạm gác lại mọi lo toan triều chính để nhường chỗ cho sự tĩnh mịch trọn vẹn."
+  },
+  {
+    "beat_idx": 14,
+    "start": 890.5936,
+    "end": 897.6617,
+    "pause_after": 0.2128,
+    "text": "Khi đồng hồ nước lậu hồ nhỏ giọt chạm đúng vạch canh ba, tức là vào khoảng mười một giờ đêm cho tới một giờ sáng,"
+  },
+  {
+    "beat_idx": 14,
+    "start": 897.8745,
+    "end": 902.6366,
+    "pause_after": 0.4787,
+    "text": "tiết trời cuối thu miền Bắc bắt đầu chuyển sang cái se lạnh ngọt dịu của đầu đông."
+  },
+  {
+    "beat_idx": 14,
+    "start": 903.1153,
+    "end": 909.558,
+    "pause_after": 0.4787,
+    "text": "Một làn mưa bụi thật mỏng từ trên bầu trời sẫm màu bắt đầu giăng nhẹ xuống khắp kinh thành Thăng Long."
+  },
+  {
+    "beat_idx": 14,
+    "start": 910.0367,
+    "end": 917.0595,
+    "pause_after": 0.2128,
+    "text": "Không phải là cơn mưa rào mùa hạ ồn ào kèm sấm chớp, mà chỉ là hàng triệu hạt nước li ti mềm như sương,"
+  },
+  {
+    "beat_idx": 14,
+    "start": 917.2722,
+    "end": 923.7976,
+    "pause_after": 0.4787,
+    "text": "chạm thật khẽ lên những tàu lá chuối sau vườn, thấm chậm vào lớp rêu xanh mịn trên các mái ngói cổ."
+  },
+  {
+    "beat_idx": 14,
+    "start": 924.2763,
+    "end": 930.6362,
+    "pause_after": 0.4787,
+    "text": "Âm thanh ấy đều đặn, êm ái và dịu nhẹ như chính tiếng mưa đang vỗ về bên tai bạn lúc này."
+  },
+  {
+    "beat_idx": 14,
+    "start": 931.1149,
+    "end": 938.8791,
+    "pause_after": 0.4787,
+    "text": "Trong từng ngôi nhà nhỏ ấm cúng, ngọn đèn dầu cuối cùng cũng đã được thổi tắt, để lại một làn khói mảnh thoảng mùi dầu lạc."
+  },
+  {
+    "beat_idx": 14,
+    "start": 939.3579,
+    "end": 946.9896,
+    "pause_after": 0.4787,
+    "text": "Người dân kéo tấm chăn bông gạo dày và mềm lên ngang vai, thả lỏng toàn bộ cơ thể trên chiếc chiếu cói quen thuộc."
+  },
+  {
+    "beat_idx": 14,
+    "start": 947.4683,
+    "end": 956.5591,
+    "pause_after": 1.2766,
+    "text": "Mọi nỗi bận tâm về đồng áng, giá gạo, chuyến đò hay thuế khóa ngày mai đều được đặt gọn lại phía sau cánh cửa gỗ đã khép kín."
+  },
+  {
+    "beat_idx": 15,
+    "start": 957.8357,
+    "end": 964.0422,
+    "pause_after": 0.2128,
+    "text": "Sang đến canh tư, khoảng thời gian yên ắng và sâu lắng nhất trong suốt một vòng quay hai mươi bốn giờ,"
+  },
+  {
+    "beat_idx": 15,
+    "start": 964.255,
+    "end": 970.2341,
+    "pause_after": 0.4787,
+    "text": "màn sương trắng dày đặc hơn bắt đầu phủ kín mặt nước hồ Tây mênh mông ở phía tây bắc kinh thành."
+  },
+  {
+    "beat_idx": 15,
+    "start": 970.7129,
+    "end": 975.5136,
+    "pause_after": 0.2128,
+    "text": "Từ những ngôi cổ tự lâu đời ven hồ như chùa Trấn Quốc hay chùa Quán Thánh,"
+  },
+  {
+    "beat_idx": 15,
+    "start": 975.7264,
+    "end": 984.7478,
+    "pause_after": 0.4787,
+    "text": "vào lúc các vị sư thầy thức dậy chuẩn bị cho thời khóa tụng kinh sớm, một vài tiếng chuông đồng lớn bắt đầu được thỉnh lên thật chậm rãi."
+  },
+  {
+    "beat_idx": 15,
+    "start": 985.2265,
+    "end": 997.3785,
+    "pause_after": 0.4787,
+    "text": "Âm thanh trầm ấm của chuông đồng không đi thẳng một cách sắc lạnh, mà lan tròn trên mặt nước hồ tĩnh lặng, xuyên qua màn sương ẩm và vọng nhẹ vào những dãy phố còn đang say giấc ngủ."
+  },
+  {
+    "beat_idx": 15,
+    "start": 997.8572,
+    "end": 1005.1174,
+    "pause_after": 0.4787,
+    "text": "Mỗi tiếng chuông ngân dài rồi tan dần vào không gian như một lời chúc bình an gửi đến mọi sinh linh trong kinh thành."
+  },
+  {
+    "beat_idx": 15,
+    "start": 1005.5962,
+    "end": 1013.824,
+    "pause_after": 0.2128,
+    "text": "Nếu lúc ấy có ai đó tình cờ trở mình tỉnh giấc giữa đêm khuya, chỉ cần nghe thấy tiếng chuông xa xăm hòa cùng tiếng mưa bụi bên ngoài hiên nhà,"
+  },
+  {
+    "beat_idx": 15,
+    "start": 1014.0368,
+    "end": 1019.2263,
+    "pause_after": 1.2766,
+    "text": "họ lại cảm thấy lòng mình dịu hẳn xuống và dễ dàng ngủ tiếp một giấc thật sâu."
+  },
+  {
+    "beat_idx": 16,
+    "start": 1020.5029,
+    "end": 1028.2455,
+    "pause_after": 0.2128,
+    "text": "Mãi cho tới gần cuối canh năm, khi chân trời phía đông bên kia sông Hồng mới chỉ ửng lên một vệt sáng xanh xám thật nhạt,"
+  },
+  {
+    "beat_idx": 16,
+    "start": 1028.4583,
+    "end": 1035.8982,
+    "pause_after": 0.4787,
+    "text": "tiếng gà gáy đầu tiên mới cất lên ngân dài từ những khu vườn ven đô, rồi truyền nối nhau từ phường này sang phường khác."
+  },
+  {
+    "beat_idx": 16,
+    "start": 1036.3769,
+    "end": 1041.7744,
+    "pause_after": 0.4787,
+    "text": "Trên mặt sông Nhị Hà, màn sương trắng vẫn còn là là trôi sát mặt nước mát lạnh."
+  },
+  {
+    "beat_idx": 16,
+    "start": 1042.2531,
+    "end": 1049.4709,
+    "pause_after": 0.4787,
+    "text": "Tiếng trống thu không báo hết giờ giới nghiêm vang lên nhẹ nhàng, và những cánh cổng gỗ ở đầu các con ngõ được từ từ mở ra."
+  },
+  {
+    "beat_idx": 16,
+    "start": 1049.9496,
+    "end": 1058.3819,
+    "pause_after": 0.4787,
+    "text": "Vài người gánh nước sớm bắt đầu bước khẽ ra khỏi ngõ với đôi thùng gỗ đung đưa nhịp nhàng theo tiếng đòn gánh kẽo kẹt êm tai."
+  },
+  {
+    "beat_idx": 16,
+    "start": 1058.8606,
+    "end": 1071.3099,
+    "pause_after": 0.4787,
+    "text": "Trong những gian bếp nhỏ, những que củi khô lại được châm lửa từ lớp tro nóng ủ qua đêm, tí tách ánh hồng để đun một ấm nước chè xanh tươi nóng hổi cho buổi sớm mai se lạnh."
+  },
+  {
+    "beat_idx": 16,
+    "start": 1071.7886,
+    "end": 1083.0939,
+    "pause_after": 1.2766,
+    "text": "Một ngày mới nữa của kinh thành Thăng Long sáu trăm năm trước lại bắt đầu như thế, không ồn ào gấp gáp, mà chậm rãi, tuần hoàn và bền bỉ nối tiếp qua bao thế hệ người Việt."
+  },
+  {
+    "beat_idx": 17,
+    "start": 1084.3705,
+    "end": 1090.4804,
+    "pause_after": 0.4787,
+    "text": "Lịch sử không chỉ nằm ở những trang biên niên sử đầy khói lửa hay những biến cố long trời lở đất."
+  },
+  {
+    "beat_idx": 17,
+    "start": 1090.9591,
+    "end": 1096.9412,
+    "pause_after": 0.2128,
+    "text": "Lịch sử còn nằm ở chính hàng triệu buổi chiều ấm mùi khói bếp, những bát cơm gạo mới giản dị,"
+  },
+  {
+    "beat_idx": 17,
+    "start": 1097.1539,
+    "end": 1103.1091,
+    "pause_after": 0.4787,
+    "text": "và hàng vạn đêm thu thật tĩnh lặng, bình yên như đêm Thăng Long mà chúng ta vừa đi qua cùng nhau."
+  },
+  {
+    "beat_idx": 17,
+    "start": 1103.5879,
+    "end": 1108.6026,
+    "pause_after": 0.2128,
+    "text": "Dẫu sáu trăm năm đã trôi qua, thành phố hôm nay đã đổi thay rất nhiều,"
+  },
+  {
+    "beat_idx": 17,
+    "start": 1108.8153,
+    "end": 1117.228,
+    "pause_after": 0.4787,
+    "text": "nhưng ước mong về một buổi tối ấm áp và một giấc ngủ sâu không âu lo của con người thì vẫn luôn vẹn nguyên như thuở xưa."
+  },
+  {
+    "beat_idx": 17,
+    "start": 1117.7067,
+    "end": 1122.7809,
+    "pause_after": 0.4787,
+    "text": "Cảm ơn bạn đã dành thời gian lắng nghe đến những phút cuối cùng trong đêm nay."
+  },
+  {
+    "beat_idx": 17,
+    "start": 1123.2596,
+    "end": 1132.8623,
+    "pause_after": 0.2128,
+    "text": "Nếu những câu chuyện kể chậm như thế này giúp tâm trí bạn dịu lại và dễ đi vào giấc ngủ hơn, bạn hãy bấm thích và đăng ký kênh Bò Học Lịch Sử,"
+  },
+  {
+    "beat_idx": 17,
+    "start": 1133.0751,
+    "end": 1138.7556,
+    "pause_after": 0.4787,
+    "text": "bật chuông nhỏ để đón nghe thêm nhiều hành trình đêm khuya bình yên khác của lịch sử Việt Nam nhé."
+  },
+  {
+    "beat_idx": 17,
+    "start": 1139.2344,
+    "end": 1151.1079,
+    "pause_after": 0.4468,
+    "text": "Còn bây giờ, hãy thả lỏng hoàn toàn bàn tay, thả lỏng đôi mắt, lắng nghe tiếng mưa đêm dịu nhẹ thêm một chút nữa, và chúc bạn có một giấc ngủ thật sâu, thật êm và thật ngon giấc."
+  }
+]

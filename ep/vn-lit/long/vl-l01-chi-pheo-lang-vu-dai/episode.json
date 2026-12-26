@@ -1,1194 +1,1453 @@
 {
-  "id": "VL-L01",
-  "episodeId": "VL-L01",
   "channel": "vn-lit",
-  "format": "long",
-  "title": "Chí Phèo (Nam Cao): Toàn Cảnh Làng Vũ Đại & Sự Thật Ai Mới Là Kẻ Tạo Ra Con Quỷ Dữ?",
-  "subtitle": "BÒ HỌC VĂN · HỒ SƠ ĐỌC LẠI TUỔI 22+ (NAM CAO, 1941)",
+  "episodeId": "VL-L01",
+  "title": "Chí Phèo (Nam Cao): Ai Mới Thật Sự Là Kẻ Tạo Ra Con Quỷ Dữ Làng Vũ Đại?",
+  "subtitle": "Đọc lại kiệt tác 1941 bằng hoạt họa Zine Master Fusion 0-Quota · Nối tiếp sang Lão Hạc",
   "fps": 30,
-  "totalFrames": 25725,
-  "audioFile": "audio/vl-l01-chi-pheo-lang-vu-dai.wav",
-  "english_terms": [],
+  "totalFrames": 24405,
   "beats": [
     {
       "id": "b01",
-      "chapter": "Mở màn — Quote-Quiz 3 Giây & Câu Hỏi Lớn Của Làng Vũ Đại",
-      "startFrame": 0,
-      "durationFrames": 360,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "ĐỐ BẠN TRONG 3 GIÂY · VĂN HỌC",
-      "headline": "Tao muốn làm người lương thiện... Nhưng ai cho tao lương thiện?",
-      "statCallout": "— ???",
-      "narration": "Tao muốn làm người lương thiện... Nhưng ai cho tao lương thiện? Trong ba giây, đố bạn nhớ câu hỏi xé lòng này của nhân vật nào?",
-      "say": "Tao muốn làm người lương thiện... Nhưng ai cho tao lương thiện? Trong ba giây, đố bạn nhớ câu hỏi xé lòng này của nhân vật nào?",
+      "visual_module": "DoodleComic",
+      "chapter": "MỞ MÀN · CÂU HỎI XÉ LÒNG",
+      "kicker": "BÒ HỌC VĂN · 3 GIÂY ĐỐ NHANH",
+      "headline": "“Tao Muốn Làm Người Lương Thiện... Ai Cho Tao Lương Thiện?”",
       "highlight_words": [
         "lương",
         "thiện",
-        "ai",
-        "cho",
         "ba",
-        "giây"
+        "giây",
+        "nhân",
+        "vật"
       ],
       "visualProps": {
-        "sceneType": "literary_quote",
-        "quote": "Tao muốn làm người lương thiện... / Nhưng ai cho tao lương thiện?",
-        "quoteLines": [
-          "Tao muốn làm người lương thiện...",
-          "Nhưng ai cho tao lương thiện?"
-        ],
-        "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
-        "sealText": "VĂN HỌC",
-        "eraTag": "HỒ SƠ VĂN HỌC · TẬP DÀI",
-        "backdropSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/tonkin_road_archival.jpg",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "VĂN HỌC VIỆT · 1941",
+        "lineBoil": true,
+        "panels": [
+          {
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "sad",
+                "pose": "stand",
+                "x": 280,
+                "y": 585,
+                "scale": 1.04
+              }
+            ],
+            "props": [
+              {
+                "id": "wine_jar",
+                "x": 420,
+                "y": 555,
+                "scale": 0.85
+              }
+            ],
+            "speech": "Tao muốn làm người lương thiện...",
+            "speaker": "???",
+            "speechPos": "top_center",
+            "caption": "Câu thoại ám ảnh nhất văn học Việt"
+          },
+          {
+            "backdrop": "open_zine",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "angry",
+                "pose": "point",
+                "fx": "exclamation",
+                "x": 270,
+                "y": 585,
+                "scale": 1.06
+              }
+            ],
+            "speech": "Nhưng ai cho tao lương thiện?!",
+            "speaker": "Đoán trong 3 giây!",
+            "speechPos": "top_center",
+            "caption": "Bạn có nhớ nhân vật nào không?"
+          }
         ]
       },
-      "sfx_cue": "gong_reveal",
-      "pauseAfter": 0.8,
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/tonkin_road_archival.jpg",
-      "source_credit": "Tư liệu làng quê Bắc Bộ thập niên 1930–1940"
+      "startFrame": 0,
+      "durationFrames": 357,
+      "narration": "Tao muốn làm người lương thiện, Nhưng ai cho tao lương thiện? Trong ba giây, bạn có nhớ đây là câu hỏi xé lòng của nhân vật nào trong văn học Việt Nam không?"
     },
     {
       "id": "b02",
-      "chapter": "Mở màn — Quote-Quiz 3 Giây & Câu Hỏi Lớn Của Làng Vũ Đại",
-      "startFrame": 360,
-      "durationFrames": 615,
-      "visual_module": "NewspaperZoom",
-      "kicker": "LẬT MỞ HỒ SƠ · CHÍ PHÈO (1941)",
-      "headline": "Gạch Bỏ Định Kiến Văn Mẫu Cấp Ba Về Chí Phèo",
-      "statCallout": "NAM CAO · 1941",
-      "narration": "Đó là Chí Phèo, trong kiệt tác cùng tên của nhà văn Nam Cao. Hồi cấp ba đi học, tụi mình hay bị kẹt trong mấy câu văn mẫu thuộc lòng. Nên nhiều bạn chỉ nhớ mang máng Chí là gã say rượu rạch mặt ăn vạ, tối ngày chửi bới khắp làng.",
-      "say": "Đó là Chí Phèo, trong kiệt tác cùng tên của nhà văn Nam Cao. Hồi cấp ba đi học, tụi mình hay bị kẹt trong mấy câu văn mẫu thuộc lòng. Nên nhiều bạn chỉ nhớ mang máng Chí là gã say rượu rạch mặt ăn vạ, tối ngày chửi bới khắp làng.",
+      "visual_module": "KenBurnsPhoto",
+      "chapter": "MỞ MÀN · CÂU HỎI LỚN",
+      "kicker": "NAM CAO · 1941",
+      "headline": "Đọc Lại Chí Phèo — Bỏ Sách Ôn Thi Sang Một Bên",
+      "cow_mood": "explaining",
+      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/chi_pheo_1957_cover.jpg",
+      "source_credit": "Ấn bản cổ Chí Phèo — Nhà văn Nam Cao",
       "highlight_words": [
-        "Chí Phèo",
-        "Nam Cao",
-        "văn mẫu",
-        "rạch mặt"
+        "Chí",
+        "Phèo",
+        "Nam",
+        "Cao",
+        "quái",
+        "vật"
       ],
       "visualProps": {
-        "masthead": "TẬP TRUYỆN ĐÔI LỨA XỨNG ĐÔI · NXB ĐỜI MỚI (1941)",
-        "date": "HÀ NỘI · 1941",
-        "docType": "HỒ SƠ ĐỌC LẠI TUỔI 22+",
-        "headline": "Chí Phèo không chỉ là bài văn mẫu ôn thi đại học",
-        "excerptBefore": "Cất sách văn mẫu sang một bên để nhìn thẳng vào nguyên tác:",
-        "highlightedText": "Chí Phèo là hồ sơ xã hội sắc lạnh về một con người bị hệ thống nghiền nát.",
-        "excerptAfter": "Tên bản thảo gốc Nam Cao đặt là Cái lò gạch cũ, năm 1946 mới chính thức mang tên Chí Phèo."
+        "storyTakeaway": "Chí Phèo không sinh ra là quái vật — ai mới là kẻ đã đúc ra con quỷ dữ làng Vũ Đại?",
+        "portraitFrame": true
       },
-      "sfx_cue": "boom_subtle",
-      "cow_mood": "skeptical"
+      "startFrame": 357,
+      "durationFrames": 1386,
+      "narration": "Đó là Chí Phèo, nhân vật bất hủ trong kiệt tác cùng tên của nhà văn Nam Cao năm một nghìn chín trăm bốn mươi mốt. Hồi còn đi học, nhiều người trong chúng ta chỉ nhớ Chí Phèo qua vài dòng văn mẫu thuộc lòng. Một gã say rượu rạch mặt ăn vạ, tối ngày chửi bới khắp làng. Thế nhưng, khi lớn lên đọc lại từng trang nguyên tác. Ta mới giật mình nhận ra một sự thật đau lòng hơn nhiều: Chí Phèo vốn không hề sinh ra để làm quái vật. Vậy ai mới thật sự là kẻ đã tạo ra con quỷ dữ làng Vũ Đại? Hôm nay, cùng Bò cất sách ôn thi sang một bên, và bước lại vào cuộc đời của Chí Phèo nhé."
     },
     {
       "id": "b03",
-      "chapter": "Mở màn — Quote-Quiz 3 Giây & Câu Hỏi Lớn Của Làng Vũ Đại",
-      "startFrame": 975,
-      "durationFrames": 675,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "CÂU HỎI LỚN XUYÊN SUỐT TẬP",
-      "headline": "Ai Mới Thật Sự Tạo Ra Con Quỷ Dữ Làng Vũ Đại?",
-      "statCallout": "3 TẦNG ĐỒNG PHẠM",
-      "narration": "Hôm nay, tụi mình cất sách ôn thi sang một bên, kể lại trọn vẹn câu chuyện Chí Phèo bằng góc nhìn người trẻ trưởng thành nhé. Để lần theo một câu hỏi lạnh gáy: Chí Phèo vốn sinh ra là quái vật, hay chính bộ máy làng Vũ Đại đã đúc ra con quỷ dữ ấy?",
-      "say": "Hôm nay, tụi mình cất sách ôn thi sang một bên, kể lại trọn vẹn câu chuyện Chí Phèo bằng góc nhìn người trẻ trưởng thành nhé. Để lần theo một câu hỏi lạnh gáy: Chí Phèo vốn sinh ra là quái vật, hay chính bộ máy làng Vũ Đại đã đúc ra con quỷ dữ ấy?",
-      "highlight_words": [
-        "làng Vũ Đại",
-        "quái vật",
-        "quỷ dữ"
-      ],
+      "visual_module": "ChapterCard",
+      "chapter": "HỒI 1 · LÀNG VŨ ĐẠI TRƯỚC 1945",
+      "kicker": "HỒI THỨ NHẤT",
+      "headline": "Làng Vũ Đại Trước Năm 1945: Bộ Máy Quyền Lực Sau Lũy Tre",
       "visualProps": {
-        "depthText": "VŨ ĐẠI",
-        "storyTakeaway": "Chí Phèo không tự biến thành quỷ dữ — cả một hệ thống đã đúc ra hắn",
-        "center": [
-          105.92,
-          20.58
-        ]
+        "actLabel": "HỒI THỨ NHẤT · BỐI CẢNH",
+        "title": "Làng Vũ Đại Trước Năm 1945",
+        "summary": "Đằng sau lũy tre yên bình là một chiếc lồng quyền lực chật hẹp và ngột ngạt."
       },
-      "cow_mood": "detective",
-      "pauseAfter": 0.5,
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/village_gate_archival.jpg",
-      "source_credit": "Cổng làng cổ Bắc Bộ · Tư liệu Đông Dương"
+      "startFrame": 1743,
+      "durationFrames": 378,
+      "narration": "Hồi thứ nhất mở cánh cổng làng Vũ Đại trước năm một nghìn chín trăm bốn mươi lăm. Nơi đằng sau lũy tre yên bình là một bộ máy quyền lực chật hẹp và ngột ngạt."
     },
     {
       "id": "b04",
-      "chapter": "Chương 1 — Làng Vũ Đại Trước Năm 1945: Bản Đồ Quyền Lực Thu Nhỏ",
-      "startFrame": 1650,
-      "durationFrames": 750,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "CHƯƠNG 1 · BỐI CẢNH NÔNG THÔN TRƯỚC 1945",
-      "headline": "Bước Vào Làng Vũ Đại & Dịch Nhanh Các Chức Danh Xưa",
-      "statCallout": "BẮC BỘ · TRƯỚC 1945",
-      "narration": "Trước khi gặp Chí Phèo, tụi mình cần hiểu thế giới anh ta sống đã. Đó là làng Vũ Đại, một làng quê miền Bắc trước năm một nghìn chín trăm bốn mươi lăm. Nhiều bạn đọc truyện xưa hay rối vì loạt chức danh như lý trưởng, cường hào, tuần đinh hay cụ Bá. Để mình dịch nhanh sang đời thực hôm nay nhé.",
-      "say": "Trước khi gặp Chí Phèo, tụi mình cần hiểu thế giới anh ta sống đã. Đó là làng Vũ Đại, một làng quê miền Bắc trước năm một nghìn chín trăm bốn mươi lăm. Nhiều bạn đọc truyện xưa hay rối vì loạt chức danh như lý trưởng, cường hào, tuần đinh hay cụ Bá. Để mình dịch nhanh sang đời thực hôm nay nhé.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 1 · LÀNG VŨ ĐẠI",
+      "kicker": "LÀNG VŨ ĐẠI · TRƯỚC 1945",
+      "headline": "Hai Thế Giới Cách Biệt Đằng Sau Cổng Làng Yên Bình",
+      "cow_mood": "explaining",
       "highlight_words": [
-        "làng Vũ Đại",
-        "lý trưởng",
-        "cường hào",
-        "tuần đinh"
+        "làng",
+        "Vũ",
+        "Đại",
+        "hai",
+        "thế",
+        "giới"
       ],
       "visualProps": {
-        "depthText": "1945",
-        "storyTakeaway": "Hiểu đúng chức danh xưa = nhìn thấu toàn bộ cơ chế quyền lực trong truyện",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "LÀNG VŨ ĐẠI · 1940s",
+        "panels": [
+          {
+            "backdrop": "village_bamboo",
+            "actors": [
+              {
+                "role": "peasant_young",
+                "mood": "calm",
+                "pose": "stand",
+                "x": 280,
+                "y": 585,
+                "scale": 1.0,
+                "appearance": {
+                  "hairStyle": "conical_hat",
+                  "robeColor": "#9C8468"
+                }
+              }
+            ],
+            "caption": "Bên ngoài: lũy tre làng quê yên bình"
+          },
+          {
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "landlord",
+                "mood": "smirk",
+                "pose": "point",
+                "x": 200,
+                "y": 585,
+                "scale": 1.02
+              },
+              {
+                "role": "peasant_young",
+                "mood": "sad",
+                "pose": "kneel",
+                "x": 390,
+                "y": 585,
+                "scale": 0.96,
+                "flipX": true
+              }
+            ],
+            "caption": "Bên trong: kẻ nắm luật & người cúi đầu"
+          }
         ]
       },
-      "cow_mood": "explaining",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/northern_village_dawn.jpg",
-      "source_credit": "Làng quê đồng bằng Bắc Bộ · Tư liệu lưu trữ"
+      "startFrame": 2121,
+      "durationFrames": 714,
+      "narration": "Muốn hiểu vì sao một con người có thể bị nghiền nát, trước hết ta cần nhìn vào thế giới mà anh ta sống. Làng Vũ Đại là hình bóng thu nhỏ của nông thôn miền Bắc trước năm một nghìn chín trăm bốn mươi lăm. Một nơi nhìn bên ngoài có vẻ yên bình, nhưng bên trong lại chia làm hai thế giới cách biệt hoàn toàn."
     },
     {
       "id": "b05",
-      "chapter": "Chương 1 — Làng Vũ Đại Trước Năm 1945: Bản Đồ Quyền Lực Thu Nhỏ",
-      "startFrame": 2400,
-      "durationFrames": 810,
-      "visual_module": "BarChart",
-      "kicker": "QUY ĐỔI CHỨC DANH XÃ HỘI XƯA",
-      "headline": "Lý Trưởng, Cường Hào & Cụ Bá Tương Đương Gì Hôm Nay?",
-      "statCallout": "QUYỀN LỰC CẤP LÀNG",
-      "narration": "Lý trưởng là người đứng đầu bộ máy hành chính cấp xã thời xưa, ngang chủ tịch xã bây giờ nhưng kiêm thu thuế và giữ sổ sách cả làng. Còn cường hào, tiêu biểu nhất là cụ Bá Kiến, chính là địa chủ giàu có nắm ruộng đất và cho vay nặng lãi. Cụ giật dây cả chính quyền xã, nói thẳng là ông trùm địa phương nắm sinh sát.",
-      "say": "Lý trưởng là người đứng đầu bộ máy hành chính cấp xã thời xưa, ngang chủ tịch xã bây giờ nhưng kiêm thu thuế và giữ sổ sách cả làng. Còn cường hào, tiêu biểu nhất là cụ Bá Kiến, chính là địa chủ giàu có nắm ruộng đất và cho vay nặng lãi. Cụ giật dây cả chính quyền xã, nói thẳng là ông trùm địa phương nắm sinh sát.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 1 · BẢN ĐỒ QUYỀN LỰC",
+      "kicker": "CẤU TRÚC LÀNG XÃ XƯA",
+      "headline": "Bá Kiến & Bộ Máy Cường Hào Nắm Trọn Đất Đai Lẫn Luật Lệ",
+      "cow_mood": "detective",
       "highlight_words": [
-        "Lý trưởng",
-        "chủ tịch xã",
-        "cường hào",
-        "Bá Kiến",
-        "ông trùm"
+        "cường",
+        "hào",
+        "Bá",
+        "Kiến",
+        "tuần",
+        "đinh"
       ],
       "visualProps": {
-        "title": "Bản Đồ Quyền Lực Thu Nhỏ Ở Làng Vũ Đại",
-        "subtitle": "QUY ĐỔI CHỨC DANH XƯA SANG HIỆN ĐẠI",
-        "unit": "%",
-        "bars": [
+        "eraBadge": "CẤU TRÚC LÀNG XÃ XƯA",
+        "panels": [
           {
-            "label": "Cường hào / Cụ Bá (Ông trùm đất & tiền)",
-            "value": 95,
-            "highlight": true
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "landlord",
+                "mood": "smirk",
+                "pose": "stand",
+                "heldItem": "fan",
+                "x": 195,
+                "y": 568,
+                "scale": 1.04
+              },
+              {
+                "role": "tuan_dinh",
+                "mood": "determined",
+                "pose": "stand",
+                "heldItem": "baton",
+                "x": 385,
+                "y": 568,
+                "scale": 0.96,
+                "flipX": true
+              }
+            ],
+            "speech": "Ruộng đất, sổ sách, lệ làng — đều ở trong tay nhà này!",
+            "speaker": "CƯỜNG HÀO LÀNG VŨ ĐẠI",
+            "speechPos": "top_center",
+            "caption": "Cường hào & Lý trưởng nắm trọn đất đai lẫn luật lệ"
           },
           {
-            "label": "Lý trưởng (Chủ tịch xã kiêm thu thuế)",
-            "value": 75
-          },
-          {
-            "label": "Tuần đinh (Dân phòng nghe lệnh nhà giàu)",
-            "value": 45
-          },
-          {
-            "label": "Nông dân nghèo (Không đất, không tiếng nói)",
-            "value": 10
+            "backdrop": "village_bamboo",
+            "actors": [
+              {
+                "role": "peasant_young",
+                "mood": "sad",
+                "pose": "kneel",
+                "x": 280,
+                "y": 572,
+                "scale": 0.98,
+                "fx": "sweatdrop"
+              }
+            ],
+            "speech": "Làm thuê quanh năm vẫn không một tấc đất cắm dùi...",
+            "speaker": "DÂN ĐEN LÀNG VŨ ĐẠI",
+            "speechPos": "top_center",
+            "caption": "Người nghèo ở đáy tháp — chẳng có tiếng nói bảo vệ mình"
           }
         ]
       },
-      "cow_mood": "calculating"
+      "startFrame": 2835,
+      "durationFrames": 934,
+      "narration": "Ở tầng trên là nhóm cường hào địa chủ nắm trọn ruộng đất, tiền cho vay nặng lãi và giật dây cả bộ máy hành chính làng xã. Đứng đầu là cụ Bá Kiến, người từng làm lý trưởng nhiều năm. Nói cách dễ hiểu hôm nay thì chẳng khác nào một ông trùm địa phương nắm cả kinh tế lẫn luật lệ. Dưới trướng cụ là đám tuần đinh, vốn là lực lượng canh gác giữ trật tự trong làng nhưng thực chất chỉ nghe lệnh nhà giàu."
     },
     {
       "id": "b06",
-      "chapter": "Chương 1 — Làng Vũ Đại Trước Năm 1945: Bản Đồ Quyền Lực Thu Nhỏ",
-      "startFrame": 3210,
-      "durationFrames": 855,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "PHÂN CỰC CỰC ĐOAN TRONG LÀNG XÃ",
-      "headline": "Tuần Đinh Là Ai? Và Cái Lồng Chia Đôi Của Làng Vũ Đại",
-      "statCallout": "2 NỬA ĐỐI LẬP",
-      "narration": "Dưới trướng họ là tuần đinh, tức trai tráng canh gác giữ trật tự, na ná dân phòng thôn xã xưa nhưng chỉ nghe lệnh nhà giàu. Làng Vũ Đại bên ngoài yên bình lũy tre, nhưng bên trong lại giống một cái lồng chật hẹp chia hai cực. Một bên là nhóm cường hào nắm đất, nắm luật; bên kia là dân nghèo không tấc đất cắm dùi, chỉ biết cúi đầu làm thuê.",
-      "say": "Dưới trướng họ là tuần đinh, tức trai tráng canh gác giữ trật tự, na ná dân phòng thôn xã xưa nhưng chỉ nghe lệnh nhà giàu. Làng Vũ Đại bên ngoài yên bình lũy tre, nhưng bên trong lại giống một cái lồng chật hẹp chia hai cực. Một bên là nhóm cường hào nắm đất, nắm luật; bên kia là dân nghèo không tấc đất cắm dùi, chỉ biết cúi đầu làm thuê.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 1 · CUỘC CHIẾN NGẦM",
+      "kicker": "BÁ KIẾN VS ĐỘI TẢO",
+      "headline": "Đấu Đá Ngầm Giành Ghế & Nhu Cầu Một Công Cụ Đòi Nợ Thuê",
+      "cow_mood": "calculating",
       "highlight_words": [
-        "tuần đinh",
-        "dân phòng",
-        "cái lồng",
-        "làm thuê"
+        "đấu",
+        "đá",
+        "Bá",
+        "Kiến",
+        "Đội",
+        "Tảo",
+        "công",
+        "cụ"
       ],
       "visualProps": {
-        "depthText": "PHÂN CỰC",
-        "storyTakeaway": "Tuần đinh = dân phòng thôn xã xưa nhưng thường chỉ nghe lệnh kẻ có tiền",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "PHE PHÁI LÀNG VŨ ĐẠI",
+        "panels": [
+          {
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "landlord",
+                "mood": "smirk",
+                "pose": "point",
+                "heldItem": "fan",
+                "x": 190,
+                "y": 568,
+                "scale": 1.0,
+                "fx": "lightbulb"
+              },
+              {
+                "role": "doi_tao",
+                "mood": "angry",
+                "pose": "arms_up",
+                "x": 385,
+                "y": 568,
+                "scale": 1.0,
+                "flipX": true,
+                "fx": "anger_puff"
+              }
+            ],
+            "speech": "Dằn mặt đối thủ mà tay mình vẫn sạch!",
+            "speaker": "Toan tính cường hào",
+            "speechPos": "top_center",
+            "caption": "Những kẻ cầm quyền luôn cần một con dao mượn"
+          }
         ]
       },
-      "cow_mood": "detective",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/farmers_vietnam.jpg",
-      "source_credit": "Nông dân Bắc Bộ đầu thế kỷ 20 · Wikimedia Commons"
+      "startFrame": 3769,
+      "durationFrames": 997,
+      "narration": "Còn ở tầng dưới là những người nông dân không một tấc đất cắm dùi, cả đời chỉ biết cúi đầu làm thuê, đóng sưu nộp thuế. Đáng nói hơn, ngay giữa đám địa chủ trong làng cũng ngầm đấu đá nhau rất khốc liệt để giành ghế và giành quyền thu thuế. Điển hình như phe Bá Kiến đối đầu phe Đội Tảo. Để dằn mặt đối thủ mà tay mình vẫn sạch, những kẻ cầm quyền ấy luôn cần một thứ: những gã liều mạng sẵn sàng làm công cụ đòi nợ thuê."
     },
     {
       "id": "b07",
-      "chapter": "Chương 1 — Làng Vũ Đại Trước Năm 1945: Bản Đồ Quyền Lực Thu Nhỏ",
-      "startFrame": 4065,
-      "durationFrames": 345,
-      "visual_module": "NewspaperZoom",
-      "kicker": "SÓNG NGẦM GIỮA CÁC PHE ĐỊA CHỦ",
-      "headline": "Cuộc Chiến Giành Ghế Giữa Phe Bá Kiến Và Phe Đội Tảo",
-      "statCallout": "BÁ KIẾN VS ĐỘI TẢO",
-      "narration": "Đáng sợ hơn, đám ông trùm trong làng còn đấu đá ngầm giành ghế và giành quyền thu thuế, như phe Bá Kiến kình địch phe Đội Tảo.",
-      "say": "Đáng sợ hơn, đám ông trùm trong làng còn đấu đá ngầm giành ghế và giành quyền thu thuế, như phe Bá Kiến kình địch phe Đội Tảo.",
-      "highlight_words": [
-        "đấu đá",
-        "Bá Kiến",
-        "Đội Tảo"
-      ],
+      "visual_module": "ChapterCard",
+      "chapter": "HỒI 2 · TỪ LÒ GẠCH CŨ ĐẾN TUỔI 20",
+      "kicker": "HỒI THỨ HAI",
+      "headline": "Từ Đứa Trẻ Bị Bỏ Rơi Ở Lò Gạch Cũ Đến Anh Canh Điền Hiền Như Đất",
       "visualProps": {
-        "masthead": "HỒ SƠ HÀO LÝ LÀNG VŨ ĐẠI · NGUYÊN TÁC NAM CAO",
-        "date": "PHÂN TÍCH CƠ CHẾ XÃ HỘI",
-        "docType": "ĐẤU ĐÁ PHE CÁNH",
-        "headline": "Vì sao trong một làng nhỏ lại có nhiều phe địa chủ kình địch?",
-        "excerptBefore": "Cả làng Vũ Đại có chưa đầy hai nghìn dân nhưng lại bị chia năm xẻ bảy bởi đám hào lý:",
-        "highlightedText": "Phe cụ Bá Kiến luôn kình địch ngầm với phe Đội Tảo để độc chiếm ghế Lý trưởng và quyền thu thuế.",
-        "excerptAfter": "Kẻ nào nắm được công cụ liều mạng trong tay, kẻ đó thắng mà không bẩn áo."
+        "actLabel": "HỒI THỨ HAI · XUẤT THÂN",
+        "title": "Từ Lò Gạch Cũ Đến Tuổi Hai Mươi Lương Thiện",
+        "summary": "Trước khi mang tiếng quỷ dữ, Chí Phèo từng là một chàng trai nghèo giàu lòng tự trọng."
       },
-      "cow_mood": "skeptical"
+      "startFrame": 4766,
+      "durationFrames": 346,
+      "narration": "Hồi thứ hai quay về điểm xuất phát của Chí Phèo: từ đứa trẻ bị bỏ rơi ở cái lò gạch cũ đến anh canh điền năm hai mươi tuổi hiền như đất."
     },
     {
       "id": "b08",
-      "chapter": "Chương 1 — Làng Vũ Đại Trước Năm 1945: Bản Đồ Quyền Lực Thu Nhỏ",
-      "startFrame": 4410,
-      "durationFrames": 480,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "MẮT XÍCH QUAN TRỌNG NHẤT",
-      "headline": "Tại Sao Ông Trùm Luôn Cần Một Kẻ Liều Mạng Làm Công Cụ?",
-      "statCallout": "TAY SẠCH · DAO SẮC",
-      "narration": "Muốn dằn mặt đối thủ mà tay vẫn sạch, họ rất cần những kẻ liều mạng làm công cụ đi đòi nợ thuê. Nhớ kỹ chi tiết này nhé, vì đó chính là chìa khóa giải mã đời Chí Phèo.",
-      "say": "Muốn dằn mặt đối thủ mà tay vẫn sạch, họ rất cần những kẻ liều mạng làm công cụ đi đòi nợ thuê. Nhớ kỹ chi tiết này nhé, vì đó chính là chìa khóa giải mã đời Chí Phèo.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 2 · CÁI LÒ GẠCH CŨ",
+      "kicker": "ĐIỂM XUẤT PHÁT",
+      "headline": "Không Cha, Không Mẹ, Không Cả Một Ngày Sinh",
+      "cow_mood": "solemn",
       "highlight_words": [
-        "công cụ",
-        "đòi nợ thuê",
-        "chìa khóa"
+        "không",
+        "cha",
+        "không",
+        "mẹ",
+        "lò",
+        "gạch"
       ],
       "visualProps": {
-        "depthText": "CÔNG CỤ",
-        "storyTakeaway": "Để dằn mặt đối thủ mà tay vẫn sạch, ông trùm cần kẻ không còn gì để mất",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "CÁI LÒ GẠCH CŨ",
+        "panels": [
+          {
+            "backdrop": "brick_kiln",
+            "actors": [
+              {
+                "role": "anh_ong_luon",
+                "mood": "shocked",
+                "pose": "stand",
+                "heldItem": "eel_trap",
+                "x": 345,
+                "y": 570,
+                "scale": 0.98,
+                "flipX": true,
+                "fx": "exclamation"
+              }
+            ],
+            "speech": "Trời ơi, ai bỏ đứa bé ngoài này?!",
+            "speaker": "Buổi sáng rìa làng",
+            "speechPos": "top_right",
+            "caption": "Trần truồng trong chiếc váy đụp ngoài lò gạch cũ"
+          }
         ]
       },
-      "cow_mood": "detective",
-      "pauseAfter": 0.5,
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/village_gate_archival.jpg",
-      "source_credit": "Kiến trúc làng quê Bắc Bộ xưa · Tư liệu"
+      "startFrame": 5112,
+      "durationFrames": 556,
+      "narration": "Chí Phèo bước vào cuộc đời này mà không có bất kỳ thứ gì: không cha, không mẹ, không cả một ngày sinh. Một buổi sáng, người ta thấy đứa bé sơ sinh nằm trần truồng trong chiếc váy đụp cũ, bị bỏ rơi ngoài cái lò gạch vắng người ở rìa làng."
     },
     {
       "id": "b09",
-      "chapter": "Chương 2 — Từ Cái Lò Gạch Cũ Đến Anh Canh Điền Năm Hai Mươi Tuổi",
-      "startFrame": 4890,
-      "durationFrames": 465,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "CHƯƠNG 2 · ĐIỂM XUẤT PHÁT",
-      "headline": "Đứa Trẻ Bị Bỏ Rơi Trần Truồng Ở Cái Lò Gạch Cũ",
-      "statCallout": "KHÔNG CHA · KHÔNG MẸ",
-      "narration": "Giờ tụi mình quay về điểm xuất phát. Chí Phèo không cha, không mẹ, không ngày sinh. Đứa trẻ ấy bị bỏ rơi trần truồng trong chiếc váy đụp ở cái lò gạch cũ vắng người ngoài rìa làng.",
-      "say": "Giờ tụi mình quay về điểm xuất phát. Chí Phèo không cha, không mẹ, không ngày sinh. Đứa trẻ ấy bị bỏ rơi trần truồng trong chiếc váy đụp ở cái lò gạch cũ vắng người ngoài rìa làng.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 2 · TUỔI THƠ CHUYỀN TAY",
+      "kicker": "LỚN LÊN NHỜ CƠM THỪA",
+      "headline": "Tuổi Thơ Chuyền Hết Nhà Này Sang Nhà Khác Ở Làng Vũ Đại",
       "highlight_words": [
-        "lò gạch cũ",
-        "bỏ rơi",
-        "váy đụp"
+        "bà",
+        "góa",
+        "phó",
+        "cối",
+        "cơm",
+        "thừa"
       ],
       "visualProps": {
-        "depthText": "LÒ GẠCH CŨ",
-        "storyTakeaway": "Khởi đầu không cha mẹ, không tên tuổi — bị bỏ rơi ngay ngoài rìa xã hội",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "TUỔI THƠ CHÔNG CHÊNH",
+        "panels": [
+          {
+            "backdrop": "village_bamboo",
+            "actors": [
+              {
+                "role": "ba_goa_mu",
+                "mood": "calm",
+                "pose": "stand",
+                "heldItem": "cane",
+                "x": 265,
+                "y": 570,
+                "scale": 1.0
+              }
+            ],
+            "speech": "Bà nuôi cháu qua ngày bằng vài đồng bán hàng rong...",
+            "speaker": "NGƯỜI ĐÀN BÀ GÓA MÙ",
+            "speechPos": "top_center",
+            "caption": "Qua tay người đàn bà góa mù chống gậy dò đường..."
+          },
+          {
+            "backdrop": "village_bamboo",
+            "actors": [
+              {
+                "role": "bac_pho_coi",
+                "mood": "calm",
+                "pose": "stand",
+                "heldItem": "mallet",
+                "x": 280,
+                "y": 570,
+                "scale": 0.98
+              }
+            ],
+            "speech": "Lớn lên đi ở hết nhà này sang nhà khác trong làng.",
+            "speaker": "BÁC PHÓ CỐI",
+            "speechPos": "top_center",
+            "caption": "...rồi bác phó cối không con — chuyền tay khắp làng"
+          }
         ]
       },
-      "cow_mood": "solemn",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/brick_kiln_twilight.jpg",
-      "source_credit": "Hình ảnh lò gạch đất nung nông thôn Bắc Bộ"
+      "startFrame": 5668,
+      "durationFrames": 756,
+      "narration": "Một anh đi thả ống lươn nhặt cậu bé về, rồi từ đó tuổi thơ của Chí cứ chuyền tay hết người này đến người khác. Từ bà góa mù, sang bác phó cối không con, rồi lớn lên nhờ cơm thừa canh cặn của cả làng Vũ Đại. Nghe một tuổi thơ chông chênh như thế, có lẽ nhiều người sẽ nghĩ lớn lên cậu bé ấy hẳn sớm hư hỏng."
     },
     {
       "id": "b10",
-      "chapter": "Chương 2 — Từ Cái Lò Gạch Cũ Đến Anh Canh Điền Năm Hai Mươi Tuổi",
-      "startFrame": 5355,
-      "durationFrames": 540,
-      "visual_module": "LineChart",
-      "kicker": "TUỔI THƠ CHUYỀN TAY",
-      "headline": "Lớn Lên Nhờ Cơm Thừa Của Cả Làng Vũ Đại",
-      "statCallout": "KHÔNG ĐIỂM TỰA",
-      "narration": "Anh đi thả ống lươn nhặt về, rồi cứ thế chuyền tay từ bà góa mù sang bác phó cối không con, lớn lên nhờ cơm thừa cả làng. Nghe tuổi thơ chông chênh thế, tưởng lớn lên cậu bé sẽ hư hỏng ngay đúng không?",
-      "say": "Anh đi thả ống lươn nhặt về, rồi cứ thế chuyền tay từ bà góa mù sang bác phó cối không con, lớn lên nhờ cơm thừa cả làng. Nghe tuổi thơ chông chênh thế, tưởng lớn lên cậu bé sẽ hư hỏng ngay đúng không?",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 2 · TUỔI HAI MƯƠI",
+      "kicker": "ANH CANH ĐIỀN HIỀN NHƯ ĐẤT",
+      "headline": "Năm Hai Mươi Tuổi: Khỏe Mạnh, Chăm Chỉ Và Hiền Lành",
+      "cow_mood": "amazed",
       "highlight_words": [
-        "ống lươn",
-        "bà góa mù",
-        "phó cối",
-        "cơm thừa"
+        "hai",
+        "mươi",
+        "hiền",
+        "canh",
+        "điền"
       ],
       "visualProps": {
-        "title": "Hành Trình Lớn Lên Không Mái Ấm Của Chí Phèo",
-        "subtitle": "SỰ ỔN ĐỊNH GIA ĐÌNH & ĐIỂM TỰA XÃ HỘI",
-        "unit": "%",
-        "points": [
+        "eraBadge": "20 TUỔI · LƯƠNG THIỆN",
+        "panels": [
           {
-            "label": "Lò gạch cũ",
-            "value": 5,
-            "callout": "Bị bỏ rơi",
-            "isDanger": true
-          },
-          {
-            "label": "Bà góa mù",
-            "value": 20
-          },
-          {
-            "label": "Bác phó cối",
-            "value": 30
-          },
-          {
-            "label": "20 tuổi",
-            "value": 85,
-            "callout": "Vẫn lương thiện!"
+            "backdrop": "village_bamboo",
+            "actors": [
+              {
+                "role": "peasant_young",
+                "mood": "calm",
+                "pose": "wave",
+                "fx": "sparkles",
+                "x": 280,
+                "y": 585,
+                "scale": 1.06
+              }
+            ],
+            "speech": "Chỉ mong cày thuê sống một đời tử tế!",
+            "speaker": "Anh canh điền nhà Lý Kiến",
+            "speechPos": "top_center",
+            "caption": "Khỏe mạnh, hiền như đất — không hề hư hỏng"
           }
         ]
       },
-      "cow_mood": "explaining"
+      "startFrame": 6424,
+      "durationFrames": 619,
+      "narration": "Nhưng Nam Cao lại viết một sự thật khiến người đọc phải chững lại. Năm hai mươi tuổi, Chí Phèo là một anh thanh niên khỏe mạnh, chăm chỉ và hiền lành như đất. Anh đi làm canh điền cho nhà Lý Kiến, tức là cày thuê cuốc mướn trên ruộng nhà địa chủ vì không có đất riêng."
     },
     {
       "id": "b11",
-      "chapter": "Chương 2 — Từ Cái Lò Gạch Cũ Đến Anh Canh Điền Năm Hai Mươi Tuổi",
-      "startFrame": 5895,
-      "durationFrames": 705,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "NĂM HAI MƯƠI TUỔI · DỊCH TỪ CANH ĐIỀN",
-      "headline": "Anh Canh Điền Hiền Như Đất Nhà Lý Kiến",
-      "statCallout": "20 TUỔI · HIỀN NHƯ ĐẤT",
-      "narration": "Không hề các bạn ạ! Đọc kỹ nguyên tác của Nam Cao mới thấy xót: năm hai mươi tuổi, Chí Phèo là anh thanh niên khỏe mạnh, hiền như đất. Anh đi làm canh điền cho nhà Lý Kiến — mà canh điền nghĩa là người nông dân không có ruộng riêng, phải ở đợ cày thuê cuốc mướn cho địa chủ.",
-      "say": "Không hề các bạn ạ! Đọc kỹ nguyên tác của Nam Cao mới thấy xót: năm hai mươi tuổi, Chí Phèo là anh thanh niên khỏe mạnh, hiền như đất. Anh đi làm canh điền cho nhà Lý Kiến — mà canh điền nghĩa là người nông dân không có ruộng riêng, phải ở đợ cày thuê cuốc mướn cho địa chủ.",
+      "visual_module": "NewspaperZoom",
+      "chapter": "HỒI 2 · GIẤC MƠ GIẢN DỊ",
+      "kicker": "NGUYÊN TÁC NAM CAO",
+      "headline": "Giấc Mơ Tuổi Hai Mươi Nghe Mà Thương",
       "highlight_words": [
-        "hai mươi tuổi",
-        "hiền như đất",
-        "canh điền",
-        "cày thuê"
+        "ước",
+        "mơ",
+        "cuốc",
+        "mướn",
+        "dệt",
+        "vải",
+        "tử",
+        "tế"
       ],
       "visualProps": {
-        "depthText": "CANH ĐIỀN",
-        "storyTakeaway": "Canh điền = nông dân không ruộng riêng, phải ở đợ cày thuê cho nhà địa chủ",
-        "center": [
-          105.92,
-          20.58
-        ]
+        "masthead": "TRUYỆN NGẮN CHÍ PHÈO · NAM CAO (1941)",
+        "date": "ƯỚC MƠ TUỔI 20",
+        "docType": "TRÍCH NGUYÊN TÁC",
+        "excerptBefore": "Hắn ao ước một gia đình nho nhỏ:",
+        "highlightedText": "Chồng cuốc mướn cày thuê, vợ dệt vải, bỏ con lợn nuôi để làm vốn, khá giả thì mua dăm ba sào ruộng.",
+        "excerptAfter": "Không tham vọng lớn lao, không hại ai — chỉ mong sống một đời tử tế."
       },
-      "cow_mood": "amazed",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/farmers_vietnam.jpg",
-      "source_credit": "Người nông dân cày ruộng Bắc Bộ · Tư liệu Đông Dương"
+      "startFrame": 7043,
+      "durationFrames": 798,
+      "narration": "Ở tuổi hai mươi, cái tuổi mà ai cũng từng ấp ủ những ước mơ trong trẻo đầu đời, ước mơ của Chí Phèo giản dị đến mức nghe mà thương. Anh chỉ mong có một gia đình nhỏ: chồng cuốc mướn cày thuê, vợ dệt vải, bỏ lợn nuôi làm vốn, khá giả thì mua dăm ba sào ruộng. Không tham vọng lớn lao, không hại đến ai, chỉ mong sống một đời tử tế."
     },
     {
       "id": "b12",
-      "chapter": "Chương 2 — Từ Cái Lò Gạch Cũ Đến Anh Canh Điền Năm Hai Mươi Tuổi",
-      "startFrame": 6600,
-      "durationFrames": 675,
-      "visual_module": "NewspaperZoom",
-      "kicker": "GIẤC MƠ BÌNH DỊ TUỔI 20",
-      "headline": "Chồng Cuốc Mướn Cày Thuê, Vợ Dệt Vải",
-      "statCallout": "ƯỚC MƠ LƯƠNG THIỆN",
-      "narration": "Ở tuổi hai mươi — đúng lúc tụi mình đang ấp ủ những ước mơ đầu đời — Chí Phèo chỉ mong một mái nhà bình dị. Chồng cuốc mướn cày thuê, vợ dệt vải, nuôi thêm con lợn làm vốn, khá giả thì mua vài sào ruộng. Không hại ai, chỉ muốn sống một đời tử tế.",
-      "say": "Ở tuổi hai mươi — đúng lúc tụi mình đang ấp ủ những ước mơ đầu đời — Chí Phèo chỉ mong một mái nhà bình dị. Chồng cuốc mướn cày thuê, vợ dệt vải, nuôi thêm con lợn làm vốn, khá giả thì mua vài sào ruộng. Không hại ai, chỉ muốn sống một đời tử tế.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 2 · LÒNG TỰ TRỌNG",
+      "kicker": "CHI TIẾT ĐẮT GIÁ",
+      "headline": "Biết Thấy Nhục Trước Điều Sai Trái — Sao Gọi Là Lưu Manh Bẩm Sinh?",
+      "cow_mood": "solemn",
       "highlight_words": [
-        "cuốc mướn",
-        "dệt vải",
-        "tử tế"
+        "phẩm",
+        "giá",
+        "bà",
+        "Ba",
+        "nhục",
+        "nhã"
       ],
       "visualProps": {
-        "masthead": "NGUYÊN TÁC CHÍ PHÈO · NAM CAO (1941)",
-        "date": "TRÍCH ĐOẠN KINH ĐIỂN",
-        "docType": "GIẤC MƠ TUỔI 20",
-        "headline": "Ước mơ bình dị đến xót lòng của anh canh điền Chí Phèo",
-        "excerptBefore": "Hắn ao ước một ngày kia có một gia đình nho nhỏ:",
-        "highlightedText": "Chồng cuốc mướn cày thuê, vợ dệt vải. Bỏ một con lợn nuôi để làm vốn liếng.",
-        "excerptAfter": "Khá giả thì mua dăm ba sào ruộng làm — một giấc mơ hoàn toàn trong sạch và bình thường."
+        "eraBadge": "TRONG PHÒNG RIÊNG NHÀ BÁ KIẾN",
+        "panels": [
+          {
+            "backdrop": "mansion_bedroom",
+            "actors": [
+              {
+                "role": "ba_ba",
+                "mood": "smirk",
+                "pose": "point",
+                "heldItem": "fan",
+                "x": 152,
+                "y": 484,
+                "scale": 0.96
+              },
+              {
+                "role": "peasant_young",
+                "mood": "ashamed",
+                "pose": "kneel",
+                "x": 368,
+                "y": 574,
+                "scale": 0.96,
+                "fx": "sweatdrop"
+              }
+            ],
+            "speech": "Chỉ thấy nhục nhã, chứ không hề thích thú...",
+            "speaker": "PHẨM GIÁ NGƯỜI NGHÈO",
+            "speechPos": "top_right",
+            "caption": "Gọi vào phòng riêng bóp chân — anh canh điền chỉ thấy tủi nhục"
+          }
+        ]
       },
-      "cow_mood": "solemn"
+      "startFrame": 7841,
+      "durationFrames": 850,
+      "narration": "Nam Cao còn cài vào một chi tiết rất nhỏ nhưng cực kỳ đắt giá để chứng minh phẩm giá của Chí. Khi bị bà Ba, người vợ trẻ của Bá Kiến, gọi lên buồng bóp chân, Chí không hề nhân cơ hội lấy lòng nhà chủ. Ngược lại, anh chỉ thấy nhục nhã và ghê sợ. Một chàng trai nghèo mà vẫn biết thấy nhục trước điều sai trái, thì sao có thể gọi là lưu manh bẩm sinh được."
     },
     {
       "id": "b13",
-      "chapter": "Chương 2 — Từ Cái Lò Gạch Cũ Đến Anh Canh Điền Năm Hai Mươi Tuổi",
-      "startFrame": 7275,
-      "durationFrames": 765,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "CHI TIẾT ĐẮT GIÁ VỀ LÒNG TỰ TRỌNG",
-      "headline": "Thấy Nhục Khi Bị Bà Ba Gọi Bóp Chân — Không Thể Là Lưu Manh Bẩm Sinh",
-      "statCallout": "BIẾT THẤY NHỤC",
-      "narration": "Nam Cao còn cài chi tiết cực đắt chứng minh lòng tự trọng của Chí. Khi bị bà Ba, vợ ba trẻ của Bá Kiến, gọi lên buồng bóp chân, Chí không hề lợi dụng lấy lòng chủ, mà chỉ thấy nhục nhã và ghê tởm. Một chàng trai nghèo vẫn biết thấy nhục trước điều sai trái, sao gọi là lưu manh bẩm sinh được?",
-      "say": "Nam Cao còn cài chi tiết cực đắt chứng minh lòng tự trọng của Chí. Khi bị bà Ba, vợ ba trẻ của Bá Kiến, gọi lên buồng bóp chân, Chí không hề lợi dụng lấy lòng chủ, mà chỉ thấy nhục nhã và ghê tởm. Một chàng trai nghèo vẫn biết thấy nhục trước điều sai trái, sao gọi là lưu manh bẩm sinh được?",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 2 · ÁN TÙ OAN",
+      "kicker": "BIẾN CỐ ĐỔI ĐỜI",
+      "headline": "Cơn Ghen Vô Cớ Của Bá Kiến Đẩy Thẳng Anh Canh Điền Vào Tù",
+      "cow_mood": "shocked",
       "highlight_words": [
-        "tự trọng",
-        "bà Ba",
-        "nhục nhã",
-        "lưu manh"
+        "cơn",
+        "ghen",
+        "Bá",
+        "Kiến",
+        "nhà",
+        "tù"
       ],
       "visualProps": {
-        "depthText": "TỰ TRỌNG",
-        "storyTakeaway": "Biết thấy nhục trước điều sai trái = bằng chứng rõ nhất của bản chất lương thiện",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "KHÔNG BẢN ÁN",
+        "panels": [
+          {
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "landlord",
+                "mood": "angry",
+                "pose": "point",
+                "fx": "anger_puff",
+                "x": 190,
+                "y": 585,
+                "scale": 1.04
+              },
+              {
+                "role": "peasant_young",
+                "mood": "shocked",
+                "pose": "kneel",
+                "fx": "sweatdrop",
+                "x": 400,
+                "y": 585,
+                "scale": 0.98,
+                "flipX": true
+              }
+            ],
+            "speech": "Đẩy thẳng vào tù cho rảnh mắt!",
+            "speaker": "Cụ Bá Kiến",
+            "speechPos": "top_left",
+            "caption": "Dùng tiền & quan hệ tống giam không phiên tòa"
+          }
         ]
       },
-      "cow_mood": "explaining",
-      "pauseAfter": 0.5,
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/chi_pheo_1957_cover.jpg",
-      "source_credit": "Ấn bản Chí Phèo (1957) · Tư liệu văn học"
+      "startFrame": 8691,
+      "durationFrames": 609,
+      "narration": "Thế nhưng, chỉ vì cơn ghen vô cớ của Bá Kiến, toàn bộ giấc mơ tuổi hai mươi ấy sụp đổ chỉ sau một đêm. Không cần bằng chứng, chẳng có phiên tòa công bằng nào. Ông trùm làng Vũ Đại dùng tiền và quan hệ đẩy thẳng anh canh điền hiền lành vào nhà tù thực dân."
     },
     {
       "id": "b14",
-      "chapter": "Chương 2 — Từ Cái Lò Gạch Cũ Đến Anh Canh Điền Năm Hai Mươi Tuổi",
-      "startFrame": 8040,
-      "durationFrames": 540,
-      "visual_module": "NewspaperZoom",
-      "kicker": "CƠN GHEN KHÔNG BẰNG CHỨNG",
-      "headline": "Án Tù Oan Đẩy Thẳng Thanh Niên 20 Tuổi Xuống Vực Sâu",
-      "statCallout": "KHÔNG BẢN ÁN",
-      "narration": "Vậy mà chỉ vì cơn ghen vô cớ của ông chủ Bá Kiến, mọi thứ sụp đổ. Không bằng chứng, không phiên tòa công bằng, ông trùm làng dùng tiền và quan hệ đẩy thẳng anh canh điền hai mươi tuổi vào nhà tù thực dân.",
-      "say": "Vậy mà chỉ vì cơn ghen vô cớ của ông chủ Bá Kiến, mọi thứ sụp đổ. Không bằng chứng, không phiên tòa công bằng, ông trùm làng dùng tiền và quan hệ đẩy thẳng anh canh điền hai mươi tuổi vào nhà tù thực dân.",
-      "highlight_words": [
-        "cơn ghen",
-        "Bá Kiến",
-        "không bằng chứng",
-        "nhà tù thực dân"
-      ],
+      "visual_module": "ChapterCard",
+      "chapter": "HỒI 3 · CỖ MÁY ĐÚC QUỶ DỮ",
+      "kicker": "HỒI THỨ BA",
+      "headline": "Bảy Tám Năm Nhà Tù Thực Dân & Cái Bẫy Mềm Nắn Rắn Buông",
       "visualProps": {
-        "masthead": "HỒ SƠ PHÁP LÝ LÀNG VŨ ĐẠI · TRƯỚC 1945",
-        "date": "BẤT CÔNG CẤP LÀNG",
-        "docType": "ÁN TÙ KHÔNG XÉT XỬ",
-        "headline": "Quyền lực của ông trùm làng lớn hơn cả công lý",
-        "excerptBefore": "Chỉ vì cơn ghen tuông vô cớ của Lý Kiến (sau lên cụ Bá):",
-        "highlightedText": "Không một phiên tòa, không ai biết Chí phạm tội gì — anh canh điền bị tống thẳng vào tù.",
-        "excerptAfter": "Một người trẻ lương thiện không nơi nương tựa không có bất kỳ cơ chế nào để tự bảo vệ."
+        "actLabel": "HỒI THỨ BA · BIẾN DẠNG",
+        "title": "Cỗ Máy Đúc Ra Con Quỷ Dữ",
+        "summary": "Khi nhà tù thực dân xóa sạch nhân hình, còn Bá Kiến biến kẻ thù thành con dao trong tay áo."
       },
-      "cow_mood": "shocked"
+      "startFrame": 9300,
+      "durationFrames": 336,
+      "narration": "Hồi thứ ba phơi bày cỗ máy đã đúc ra con quỷ dữ: bảy tám năm nhà tù thực dân và nghệ thuật thao túng mềm nắn rắn buông của Bá Kiến."
     },
     {
       "id": "b15",
-      "chapter": "Chương 3 — Cỗ Máy Đúc Quỷ Dữ: Nhà Tù Thực Dân & Cái Bẫy Mềm Nắn Rắn Buông",
-      "startFrame": 8580,
-      "durationFrames": 780,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "CHƯƠNG 3 · GIẢI MÃ NHÀ TÙ THỰC DÂN",
-      "headline": "Bảy Tám Năm Trong Lò Luyện Biến Người Thành Quỷ",
-      "statCallout": "7–8 NĂM TÙ",
-      "narration": "Bảy tám năm sau, cánh cổng nhà tù thực dân mở ra. Mình nói rõ chỗ này nhé: nhà tù thời Pháp thuộc trước năm bốn lăm không phải nơi cải tạo giúp người ta làm lại đời. Với nhiều nông dân bị địa chủ đẩy vào mà chẳng có bản án minh bạch, nó là lò luyện biến người hiền thành kẻ lì lợm, đầy hận thù.",
-      "say": "Bảy tám năm sau, cánh cổng nhà tù thực dân mở ra. Mình nói rõ chỗ này nhé: nhà tù thời Pháp thuộc trước năm bốn lăm không phải nơi cải tạo giúp người ta làm lại đời. Với nhiều nông dân bị địa chủ đẩy vào mà chẳng có bản án minh bạch, nó là lò luyện biến người hiền thành kẻ lì lợm, đầy hận thù.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 3 · NHÀ TÙ THỰC DÂN",
+      "kicker": "7–8 NĂM BỊT MẮT",
+      "headline": "Lò Luyện Biến Người Hiền Thành Kẻ Lì Lợm Đầy Hận Thù",
+      "cow_mood": "solemn",
       "highlight_words": [
-        "nhà tù thực dân",
-        "bảy tám năm",
-        "lò luyện",
-        "hận thù"
+        "nhà",
+        "tù",
+        "thực",
+        "dân",
+        "hận",
+        "thù"
       ],
       "visualProps": {
-        "depthText": "7–8 NĂM",
-        "storyTakeaway": "Nhà tù thực dân trước 1945 không cải tạo con người — nó nghiền nát nhân tính",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "7–8 NĂM TRONG TÙ",
+        "panels": [
+          {
+            "backdrop": "colonial_prison",
+            "actors": [
+              {
+                "role": "peasant_young",
+                "mood": "sad",
+                "pose": "kneel",
+                "x": 280,
+                "y": 585,
+                "scale": 1.0
+              }
+            ],
+            "props": [
+              {
+                "id": "wooden_bars",
+                "x": 280,
+                "y": 355,
+                "scale": 1.02
+              }
+            ],
+            "caption": "Vào tù là chàng trai 20 tuổi hiền lành"
+          },
+          {
+            "backdrop": "colonial_prison",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "angry",
+                "pose": "arms_up",
+                "fx": "anger_puff",
+                "x": 280,
+                "y": 585,
+                "scale": 1.06
+              }
+            ],
+            "props": [
+              {
+                "id": "wooden_bars",
+                "x": 280,
+                "y": 355,
+                "scale": 1.02
+              }
+            ],
+            "caption": "Bước ra là con người đầy vết sẹo & thù hận"
+          }
         ]
       },
-      "cow_mood": "solemn",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/hoa_lo_prison.jpg",
-      "source_credit": "Nhà tù thực dân Đông Dương · Wikimedia Commons"
+      "startFrame": 9636,
+      "durationFrames": 787,
+      "narration": "Bảy tám năm sau, cánh cổng nhà tù mở ra. Cần hiểu rằng nhà tù thời thực dân trước năm một nghìn chín trăm bốn mươi lăm không phải nơi để cải tạo giúp người ta làm lại cuộc đời. Với những người nông dân vô tội bị đẩy vào oan ức. Đó là một lò luyện biến người hiền thành kẻ lì lợm, đầy hận thù và mất hết niềm tin vào công lý."
     },
     {
       "id": "b16",
-      "chapter": "Chương 3 — Cỗ Máy Đúc Quỷ Dữ: Nhà Tù Thực Dân & Cái Bẫy Mềm Nắn Rắn Buông",
-      "startFrame": 9360,
-      "durationFrames": 510,
-      "visual_module": "NewspaperZoom",
-      "kicker": "NGÀY TRỞ VỀ BIẾN DẠNG",
-      "headline": "Nhân Hình Bị Xóa Sạch — Nhân Tính Mòn Theo Tháng Năm",
-      "statCallout": "ĐẦU TRỌC · ĐẦY SẸO",
-      "narration": "Ngày Chí trở về làng Vũ Đại, chẳng ai nhận ra anh canh điền xưa nữa. Đầu trọc lốc, răng cạo trắng hớn, mặt đen cơng cơng đầy vết rạch, ngực phanh đầy hình xăm. Nhân hình bị xóa, nhân tính cũng mòn sạch.",
-      "say": "Ngày Chí trở về làng Vũ Đại, chẳng ai nhận ra anh canh điền xưa nữa. Đầu trọc lốc, răng cạo trắng hớn, mặt đen cơng cơng đầy vết rạch, ngực phanh đầy hình xăm. Nhân hình bị xóa, nhân tính cũng mòn sạch.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 3 · NGÀY TRỞ VỀ",
+      "kicker": "MẤT NHÂN HÌNH",
+      "headline": "Đầu Trọc Lốc, Răng Cạo Trắng Hớn, Mặt Chằng Chịt Vết Rạch",
       "highlight_words": [
-        "trọc lốc",
-        "vết rạch",
-        "nhân hình",
-        "nhân tính"
+        "trọc",
+        "lốc",
+        "vết",
+        "rạch",
+        "nhân",
+        "hình",
+        "nhân",
+        "tính"
       ],
       "visualProps": {
-        "masthead": "MÔ TẢ NGOẠI HÌNH · NGUYÊN TÁC NAM CAO",
-        "date": "SAU 7–8 NĂM RA TÙ",
-        "docType": "HỒ SƠ NHÂN DẠNG",
-        "headline": "Chân dung mới của Chí Phèo khi bước lại vào làng Vũ Đại",
-        "excerptBefore": "Cái đầu thì trọc lốc, cái răng cạo trắng hớn, cái mặt thì đen mà lại cơng cơng:",
-        "highlightedText": "Cái mặt không còn ra mặt người — chi chít vết rạch ngang dọc, ngực phanh đầy hình xăm trổ.",
-        "excerptAfter": "Ngoại hình quái dị là dấu vết hữu hình của cỗ máy giam cầm tàn nhẫn."
+        "eraBadge": "NGÀY TRỞ LẠI LÀNG",
+        "panels": [
+          {
+            "backdrop": "village_bamboo",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "angry",
+                "pose": "stand",
+                "x": 280,
+                "y": 585,
+                "scale": 1.08,
+                "heldItem": "wine"
+              }
+            ],
+            "props": [
+              {
+                "id": "wine_jar",
+                "x": 425,
+                "y": 555,
+                "scale": 0.95
+              }
+            ],
+            "caption": "Chẳng còn ai nhận ra anh canh điền năm xưa nữa"
+          }
+        ]
       },
-      "cow_mood": "shocked"
+      "startFrame": 10423,
+      "durationFrames": 672,
+      "narration": "Ngày Chí Phèo bước chân trở lại làng Vũ Đại, chẳng còn ai nhận ra anh canh điền năm xưa nữa. Đầu trọc lốc, răng cạo trắng hớn, mặt đen cơng cơng chằng chịt vết rạch, ngực phanh đầy những hình xăm trổ. Nhà tù không chỉ xóa mất khuôn mặt cũ của anh, mà còn nghiền nát luôn cả phần người bên trong."
     },
     {
       "id": "b17",
-      "chapter": "Chương 3 — Cỗ Máy Đúc Quỷ Dữ: Nhà Tù Thực Dân & Cái Bẫy Mềm Nắn Rắn Buông",
-      "startFrame": 9870,
-      "durationFrames": 465,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "TIẾNG CHỬI ĐẦU TRUYỆN",
-      "headline": "Chửi Cả Làng Vũ Đại — Nhưng Không Một Ai Thèm Đáp Lại",
-      "statCallout": "BỊ TƯỚC QUYỀN LÀM NGƯỜI",
-      "narration": "Hắn bước vào truyện bằng tiếng chửi kinh điển: chửi trời, chửi đời, chửi cả làng Vũ Đại. Nhưng đau nhất là không một ai thèm chửi lại, vì cả làng không còn coi hắn là con người nữa.",
-      "say": "Hắn bước vào truyện bằng tiếng chửi kinh điển: chửi trời, chửi đời, chửi cả làng Vũ Đại. Nhưng đau nhất là không một ai thèm chửi lại, vì cả làng không còn coi hắn là con người nữa.",
+      "visual_module": "NewspaperZoom",
+      "chapter": "HỒI 3 · TIẾNG CHỬI ĐẦU TRUYỆN",
+      "kicker": "SỰ IM LẶNG ĐÁNG SỢ",
+      "headline": "Chửi Cả Làng Vũ Đại Nhưng Không Một Ai Thèm Đáp Lại",
+      "cow_mood": "solemn",
       "highlight_words": [
-        "tiếng chửi",
-        "làng Vũ Đại",
-        "không ai đáp"
+        "tiếng",
+        "chửi",
+        "im",
+        "lặng",
+        "gạch",
+        "tên"
       ],
       "visualProps": {
-        "depthText": "IM LẶNG",
-        "storyTakeaway": "Không ai thèm chửi lại = nỗi cô độc tột cùng của kẻ bị gạch tên khỏi cộng đồng",
-        "center": [
-          105.92,
-          20.58
-        ]
+        "masthead": "CHÍ PHÈO · TIẾNG CHỬI KINH ĐIỂN",
+        "date": "BỊ LOẠI KHỎI CỘNG ĐỒNG",
+        "docType": "PHÂN TÍCH TÂM LÝ",
+        "excerptBefore": "Hắn chửi trời, chửi đời, chửi tất cả làng Vũ Đại...",
+        "highlightedText": "Nhưng đau nhất là không một ai thèm chửi lại — bởi cả làng đã ngầm gạch tên hắn khỏi hàng ngũ con người.",
+        "excerptAfter": "Tiếng chửi thực chất là tiếng kêu tuyệt vọng của kẻ muốn được thừa nhận tồn tại."
       },
-      "cow_mood": "solemn",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/tonkin_road_archival.jpg",
-      "source_credit": "Con đường làng quê Bắc Bộ vắng lặng · Tư liệu"
+      "startFrame": 11095,
+      "durationFrames": 777,
+      "narration": "Chí Phèo mở màn cho kiếp sống mới bằng tiếng chửi kinh điển của văn học Việt Nam: hắn chửi trời, chửi đời, chửi cả làng Vũ Đại. Nhưng điều đau nhất sau tiếng chửi ấy không phải sự hung hãn, mà là sự im lặng tuyệt đối. Không một ai buồn chửi lại hắn, bởi từ giây phút đó, cả làng đã ngầm gạch tên Chí Phèo ra khỏi hàng ngũ con người."
     },
     {
       "id": "b18",
-      "chapter": "Chương 3 — Cỗ Máy Đúc Quỷ Dữ: Nhà Tù Thực Dân & Cái Bẫy Mềm Nắn Rắn Buông",
-      "startFrame": 10335,
-      "durationFrames": 765,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "NGHỆ THUẬT THAO TÚNG CỦA BÁ KIẾN",
-      "headline": "Triết Lý Rợn Người: Mềm Nắn Rắn Buông",
-      "statCallout": "NẮM THẰNG CÓ TÓC",
-      "narration": "Rồi Chí cầm mảnh chai sang tận nhà Bá Kiến rạch mặt ăn vạ đòi nợ máu. Đoạn này Nam Cao bóc tách nghệ thuật thao túng của Bá Kiến sắc lạnh đến nổi da gà. Cụ Bá không hề hò hét gọi tuần đinh ra đánh, vì cụ thấm nhuần triết lý mềm nắn rắn buông, nắm thằng có tóc chứ ai nắm thằng trọc đầu.",
-      "say": "Rồi Chí cầm mảnh chai sang tận nhà Bá Kiến rạch mặt ăn vạ đòi nợ máu. Đoạn này Nam Cao bóc tách nghệ thuật thao túng của Bá Kiến sắc lạnh đến nổi da gà. Cụ Bá không hề hò hét gọi tuần đinh ra đánh, vì cụ thấm nhuần triết lý mềm nắn rắn buông, nắm thằng có tóc chứ ai nắm thằng trọc đầu.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 3 · RẠCH MẶT ĂN VẠ",
+      "kicker": "MỀM NẮN RẮN BUÔNG",
+      "headline": "Màn Đọ Tâm Lý Trước Cổng Nhà Bá Kiến",
+      "cow_mood": "detective",
       "highlight_words": [
-        "rạch mặt",
-        "thao túng",
-        "mềm nắn rắn buông"
+        "rạch",
+        "mặt",
+        "Bá",
+        "Kiến",
+        "mềm",
+        "nắn",
+        "rắn",
+        "buông"
       ],
       "visualProps": {
-        "depthText": "BÁ KIẾN",
-        "storyTakeaway": "Mềm nắn rắn buông: không đối đầu kẻ liều mạng mà biến hắn thành công cụ của mình",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "NGHỆ THUẬT THAO TÚNG",
+        "panels": [
+          {
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "angry",
+                "pose": "point",
+                "fx": "anger_puff",
+                "x": 190,
+                "y": 585,
+                "scale": 1.04,
+                "heldItem": "wine"
+              },
+              {
+                "role": "landlord",
+                "mood": "smirk",
+                "pose": "stand",
+                "fx": "lightbulb",
+                "x": 395,
+                "y": 585,
+                "scale": 1.02,
+                "flipX": true,
+                "heldItem": "fan"
+              }
+            ],
+            "props": [
+              {
+                "id": "bamboo_fan",
+                "x": 455,
+                "y": 460,
+                "scale": 0.88
+              }
+            ],
+            "speech": "Nắm người có tóc, ai nắm kẻ trọc đầu!",
+            "speaker": "Triết lý cụ Bá",
+            "speechPos": "top_right",
+            "caption": "Cụ Bá không gọi tuần đinh — mà cười xòa bước ra"
+          }
         ]
       },
-      "cow_mood": "detective",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/village_gate_archival.jpg",
-      "source_credit": "Cổng nhà địa chủ Bắc Bộ xưa · Tư liệu"
+      "startFrame": 11872,
+      "durationFrames": 766,
+      "narration": "Rồi Chí cầm vỏ chai sang tận cổng nhà Bá Kiến, rạch mặt ăn vạ để đòi lại món nợ máu năm xưa. Và đây chính là lúc Nam Cao cho thấy sự cao tay đáng sợ của Bá Kiến. Cụ Bá không hề hò hét gọi tuần đinh ra đánh đuổi, bởi cụ hiểu rõ nguyên tắc. Mềm nắn rắn buông, nắm người có tóc chứ ai đi nắm kẻ trọc đầu."
     },
     {
       "id": "b19",
-      "chapter": "Chương 3 — Cỗ Máy Đúc Quỷ Dữ: Nhà Tù Thực Dân & Cái Bẫy Mềm Nắn Rắn Buông",
-      "startFrame": 11100,
-      "durationFrames": 705,
-      "visual_module": "BarChart",
-      "kicker": "XỬ LÝ KHỦNG HOẢNG TRONG 5 PHÚT",
-      "headline": "3 Bước Xoay Kèo Bậc Thầy Của Ông Trùm Làng Vũ Đại",
-      "statCallout": "3 BƯỚC THU PHỤC",
-      "narration": "Xem cách ông trùm xử lý chỉ trong năm phút: thấy Chí nằm vạ bê bết máu, cụ lập tức mắng đám vợ con để vuốt ve cái tôi của hắn. Rồi cụ cười hề hề, vỗ vai gọi Chí bằng anh, nhận họ hàng xa. Sau đó cụ mời vào giết gà uống rượu và dúi đồng bạc tiêu vặt.",
-      "say": "Xem cách ông trùm xử lý chỉ trong năm phút: thấy Chí nằm vạ bê bết máu, cụ lập tức mắng đám vợ con để vuốt ve cái tôi của hắn. Rồi cụ cười hề hề, vỗ vai gọi Chí bằng anh, nhận họ hàng xa. Sau đó cụ mời vào giết gà uống rượu và dúi đồng bạc tiêu vặt.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 3 · 3 BƯỚC THAO TÚNG",
+      "kicker": "TÂM LÝ HỌC BÁ KIẾN",
+      "headline": "Ba Nước Cờ Lạnh Lùng Bẻ Lái Cơn Hận Chỉ Trong Năm Phút",
+      "cow_mood": "calculating",
       "highlight_words": [
-        "mắng vợ",
-        "gọi anh",
-        "rượu gà",
-        "đồng bạc"
+        "mắng",
+        "vợ",
+        "gọi",
+        "anh",
+        "giết",
+        "gà",
+        "đồng",
+        "bạc"
       ],
       "visualProps": {
-        "title": "3 Bước Thao Túng Chí Phèo Của Bá Kiến",
-        "subtitle": "PHÂN TÍCH TÂM LÝ QUYỀN LỰC",
-        "unit": "%",
-        "bars": [
+        "eraBadge": "NGHỆ THUẬT TRỊ DÂN CỦA BÁ KIẾN",
+        "panels": [
           {
-            "label": "Bước 1: Mắng vợ con — Vuốt ve cái tôi bị tổn thương",
-            "value": 40
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "landlord",
+                "mood": "angry",
+                "pose": "point",
+                "heldItem": "fan",
+                "x": 190,
+                "y": 570,
+                "scale": 0.96
+              },
+              {
+                "role": "elder_villager",
+                "mood": "shocked",
+                "pose": "stand",
+                "x": 395,
+                "y": 570,
+                "scale": 0.9,
+                "flipX": true
+              }
+            ],
+            "speech": "Các bà đi về hết đi! Đứng xúm lại làm gì?",
+            "speaker": "BƯỚC 1 · GIẢI TÁN",
+            "speechPos": "top_center",
+            "caption": "1. Đuổi đám đông để triệt tiêu sân khấu làm loạn"
           },
           {
-            "label": "Bước 2: Gọi 'anh', nhận họ hàng — Hạ cơn phẫn nộ",
-            "value": 75
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "landlord",
+                "mood": "smirk",
+                "pose": "wave",
+                "heldItem": "fan",
+                "x": 195,
+                "y": 570,
+                "scale": 0.96
+              },
+              {
+                "role": "outcast_scarred",
+                "mood": "shocked",
+                "pose": "stand",
+                "heldItem": "wine",
+                "x": 385,
+                "y": 570,
+                "scale": 0.96,
+                "flipX": true
+              }
+            ],
+            "speech": "Anh Chí ơi, chỗ anh em họ hàng cả, vào nhà uống nước!",
+            "speaker": "BƯỚC 2 · DỖ NGỌT",
+            "speechPos": "top_center",
+            "caption": "2. Nâng kẻ bị khinh lên ngang hàng để hạ hỏa"
           },
           {
-            "label": "Bước 3: Rượu gà + dúi tiền — Trói chặt bằng lợi ích",
-            "value": 100,
-            "highlight": true
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "landlord",
+                "mood": "smirk",
+                "pose": "stand",
+                "heldItem": "coin",
+                "x": 205,
+                "y": 570,
+                "scale": 0.96
+              },
+              {
+                "role": "outcast_scarred",
+                "mood": "calm",
+                "pose": "stand",
+                "x": 380,
+                "y": 570,
+                "scale": 0.96,
+                "flipX": true
+              }
+            ],
+            "speech": "Cầm lấy đồng bạc trắng này mà đi uống rượu...",
+            "speaker": "BƯỚC 3 · MUA ĐỨT",
+            "speechPos": "top_center",
+            "caption": "3. Bỏ một đồng bạc mua đứt cơn hận thù bảy năm"
           }
         ]
       },
-      "cow_mood": "calculating"
+      "startFrame": 12638,
+      "durationFrames": 777,
+      "narration": "Chỉ trong vài phút, Bá Kiến đã bẻ lái hoàn toàn cơn phẫn nộ của Chí bằng ba nước cờ lạnh lùng. Đầu tiên, cụ lớn tiếng quát mắng đám vợ con để vuốt ve cái tôi của kẻ đang nằm vạ. Tiếp theo, cụ cười xòa, vỗ vai gọi Chí bằng anh, nhận họ hàng xa. Cuối cùng, cụ mời vào nhà giết gà, uống rượu rồi dúi cho đồng bạc tiêu vặt."
     },
     {
       "id": "b20",
-      "chapter": "Chương 3 — Cỗ Máy Đúc Quỷ Dữ: Nhà Tù Thực Dân & Cái Bẫy Mềm Nắn Rắn Buông",
-      "startFrame": 11805,
-      "durationFrames": 795,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "TỪ KẺ THÙ THÀNH TAY SAI",
-      "headline": "Mảnh Vườn Ven Sông & Vụ Đòi Nợ Thuê Nhà Đội Tảo",
-      "statCallout": "ĐỐI THỦ → TAY SAI",
-      "narration": "Nước cờ ấy cao tay mà tàn nhẫn! Kẻ cả đời bị khinh rẻ, nay được ông trùm quyền lực nhất làng gọi anh và cho tiền uống rượu — cơn hận trong Chí bị bẻ lái gọn ơ. Sau đó, Bá Kiến cắt cho Chí mảnh vườn ven sông, biến kẻ thù thành gã tay sai đi đòi nợ thuê, như vụ sang dằn mặt Đội Tảo.",
-      "say": "Nước cờ ấy cao tay mà tàn nhẫn! Kẻ cả đời bị khinh rẻ, nay được ông trùm quyền lực nhất làng gọi anh và cho tiền uống rượu — cơn hận trong Chí bị bẻ lái gọn ơ. Sau đó, Bá Kiến cắt cho Chí mảnh vườn ven sông, biến kẻ thù thành gã tay sai đi đòi nợ thuê, như vụ sang dằn mặt Đội Tảo.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 3 · CON DAO TRONG TAY ÁO",
+      "kicker": "LƯU MANH HÓA",
+      "headline": "Biến Kẻ Thù Nguy Hiểm Nhất Thành Tay Sai Đòi Nợ Thuê",
+      "cow_mood": "skeptical",
       "highlight_words": [
-        "bẻ lái",
-        "mảnh vườn",
-        "tay sai",
-        "Đội Tảo"
+        "mảnh",
+        "vườn",
+        "đòi",
+        "nợ",
+        "Đội",
+        "Tảo",
+        "quỷ",
+        "dữ"
       ],
       "visualProps": {
-        "depthText": "TAY SAI",
-        "storyTakeaway": "Một mũi tên trúng hai đích: dẹp mầm họa Chí Phèo và có công cụ trị phe Đội Tảo",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "TAY SAI CỦA CỤ BÁ",
+        "panels": [
+          {
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "landlord",
+                "mood": "smirk",
+                "pose": "point",
+                "x": 195,
+                "y": 585,
+                "scale": 1.0,
+                "heldItem": "fan"
+              },
+              {
+                "role": "outcast_scarred",
+                "mood": "determined",
+                "pose": "stand",
+                "x": 395,
+                "y": 585,
+                "scale": 1.02,
+                "flipX": true,
+                "heldItem": "wine"
+              }
+            ],
+            "props": [
+              {
+                "id": "silver_coin",
+                "x": 295,
+                "y": 468,
+                "scale": 0.85
+              }
+            ],
+            "speech": "Cầm lấy đồng bạc, sang đòi nợ Đội Tảo cho tôi!",
+            "speaker": "Cụ Bá Kiến",
+            "speechPos": "top_left",
+            "caption": "Kẻ thù cũ hóa thành công cụ trong tay áo cụ Bá"
+          }
         ]
       },
-      "cow_mood": "skeptical",
-      "pauseAfter": 0.5,
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/northern_village_dawn.jpg",
-      "source_credit": "Ven sông quê Bắc Bộ · Tư liệu lưu trữ"
+      "startFrame": 13415,
+      "durationFrames": 1155,
+      "narration": "Với một người cả đời bị khinh rẻ như cỏ rác, nay bỗng được ông trùm quyền lực nhất làng vỗ vai gọi anh và cho tiền uống rượu. Cơn hận trong Chí tan biến lúc nào không hay. Ngay sau đó, Bá Kiến cắt cho Chí một mảnh vườn nhỏ ven sông. Biến kẻ thù nguy hiểm nhất thành con dao đòi nợ thuê trong tay áo mình, như lần sai Chí sang dằn mặt phe Đội Tảo. Từ đó, Chí Phèo trở thành con quỷ dữ của làng Vũ Đại, sống bám vào nỗi sợ của dân làng và đồng tiền của kẻ từng hủy hoại đời mình."
     },
     {
       "id": "b21",
-      "chapter": "Chương 3 — Cỗ Máy Đúc Quỷ Dữ: Nhà Tù Thực Dân & Cái Bẫy Mềm Nắn Rắn Buông",
-      "startFrame": 12600,
-      "durationFrames": 765,
-      "visual_module": "LineChart",
-      "kicker": "GIẢI MÃ LƯU MANH HÓA & SỐNG KÝ SINH",
-      "headline": "Con Dao Sắc Nằm Gọn Trong Tay Áo Cụ Bá",
-      "statCallout": "QUỸ ĐẠO BIẾN CHẤT",
-      "narration": "Đó chính là lưu manh hóa và sống ký sinh. Lưu manh hóa là đẩy người hiền vào đường cùng phải dùng bạo lực để tồn tại. Còn sống ký sinh là sống bám vào nỗi sợ của dân làng và đồng tiền kẻ cầm quyền. Chí thành quỷ dữ làng Vũ Đại, nhưng thực chất chỉ là con dao nằm gọn trong tay áo cụ Bá.",
-      "say": "Đó chính là lưu manh hóa và sống ký sinh. Lưu manh hóa là đẩy người hiền vào đường cùng phải dùng bạo lực để tồn tại. Còn sống ký sinh là sống bám vào nỗi sợ của dân làng và đồng tiền kẻ cầm quyền. Chí thành quỷ dữ làng Vũ Đại, nhưng thực chất chỉ là con dao nằm gọn trong tay áo cụ Bá.",
-      "highlight_words": [
-        "lưu manh hóa",
-        "sống ký sinh",
-        "con dao"
-      ],
+      "visual_module": "ChapterCard",
+      "chapter": "HỒI 4 · ĐÊM TRĂNG & BÁT CHÁO HÀNH",
+      "kicker": "HỒI THỨ TƯ",
+      "headline": "Đêm Trăng Vườn Chuối & Bát Cháo Hành Giải Độc Linh Hồn",
       "visualProps": {
-        "title": "Đường Cong Đánh Mất Nhân Tính Của Chí Phèo",
-        "subtitle": "TỪ ANH CANH ĐIỀN ĐẾN CON QUỶ DỮ LÀNG VŨ ĐẠI",
-        "unit": "%",
-        "points": [
-          {
-            "label": "20 tuổi",
-            "value": 90,
-            "callout": "Hiền như đất"
-          },
-          {
-            "label": "Ra tù",
-            "value": 35,
-            "callout": "Biến dạng",
-            "isDanger": true
-          },
-          {
-            "label": "Tay sai cụ Bá",
-            "value": 10,
-            "callout": "Quỷ dữ",
-            "isDanger": true
-          },
-          {
-            "label": "Cháo hành",
-            "value": 80,
-            "callout": "Thức tỉnh"
-          }
-        ]
+        "actLabel": "HỒI THỨ TƯ · THỨC TỈNH",
+        "title": "Bát Cháo Hành Của Thị Nở",
+        "summary": "Một bát cháo nóng giản dị đã đánh thức con người lương thiện ngủ quên gần hai mươi năm."
       },
-      "cow_mood": "calculating"
+      "startFrame": 14570,
+      "durationFrames": 367,
+      "narration": "Hồi thứ tư lắng lại ở đêm trăng vườn chuối và buổi sáng tỉnh rượu kỳ diệu. Nơi một bát cháo hành đơn sơ đã đánh thức con người ngủ quên gần hai mươi năm."
     },
     {
       "id": "b22",
-      "chapter": "Chương 4 — Đêm Trăng Vườn Chuối & Bát Cháo Hành Của Thị Nở",
-      "startFrame": 13365,
-      "durationFrames": 960,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "CHƯƠNG 4 · CÚ CHUYỂN NHỊP THIÊN TÀI",
-      "headline": "Đêm Trăng Vườn Chuối: Cuộc Gặp Của Hai Kẻ Ngoài Rìa",
-      "statCallout": "CHÍ PHÈO & THỊ NỞ",
-      "narration": "Nếu truyện dừng ở đây, Chí Phèo chỉ là một hồ sơ tội phạm đáng buồn. Nhưng thiên tài của Nam Cao nằm ở cú chuyển nhịp sau đó: đêm trăng vườn chuối và buổi sáng tỉnh rượu làm thay đổi tất cả. Đêm trăng say khướt ấy, Chí gặp Thị Nở — người đàn bà xấu xí, ngẩn ngơ và bị cả làng Vũ Đại né tránh chẳng khác gì hắn. Hai con người bị gạt ra ngoài rìa tình cờ tìm thấy nhau.",
-      "say": "Nếu truyện dừng ở đây, Chí Phèo chỉ là một hồ sơ tội phạm đáng buồn. Nhưng thiên tài của Nam Cao nằm ở cú chuyển nhịp sau đó: đêm trăng vườn chuối và buổi sáng tỉnh rượu làm thay đổi tất cả. Đêm trăng say khướt ấy, Chí gặp Thị Nở — người đàn bà xấu xí, ngẩn ngơ và bị cả làng Vũ Đại né tránh chẳng khác gì hắn. Hai con người bị gạt ra ngoài rìa tình cờ tìm thấy nhau.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 4 · ĐÊM TRĂNG VƯỜN CHUỐI",
+      "kicker": "HAI CON NGƯỜI NGOÀI RÌA",
+      "headline": "Cuộc Gặp Gỡ Tình Cờ Của Hai Mảnh Đời Bị Cả Làng Né Tránh",
       "highlight_words": [
-        "đêm trăng",
-        "Thị Nở",
-        "ngoài rìa"
+        "vườn",
+        "chuối",
+        "Thị",
+        "Nở",
+        "ngoài",
+        "rìa"
       ],
       "visualProps": {
-        "depthText": "ĐÊM TRĂNG",
-        "storyTakeaway": "Hai con người bị xã hội gạt ra ngoài rìa tình cờ chạm vào nhau",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "ĐÊM TRĂNG VƯỜN CHUỐI",
+        "panels": [
+          {
+            "backdrop": "banana_moon",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "calm",
+                "pose": "stand",
+                "x": 200,
+                "y": 585,
+                "scale": 1.0
+              },
+              {
+                "role": "thi_no",
+                "mood": "happy",
+                "pose": "wave",
+                "x": 395,
+                "y": 585,
+                "scale": 1.0,
+                "flipX": true
+              }
+            ],
+            "caption": "Hai người bị cả làng Vũ Đại gạt ra bên lề"
+          }
         ]
       },
-      "cow_mood": "solemn",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/northern_village_dawn.jpg",
-      "source_credit": "Cảnh đêm làng quê Bắc Bộ · Tư liệu"
+      "startFrame": 14937,
+      "durationFrames": 735,
+      "narration": "Nếu câu chuyện dừng lại ở đó, Chí Phèo sẽ chỉ là một hồ sơ buồn về một kẻ sa ngã. Nhưng thiên tài của Nam Cao nằm ở cú chuyển nhịp sau đó: cuộc gặp gỡ tình cờ trong đêm trăng vườn chuối giữa Chí Phèo và Thị Nở. Người đàn bà xấu xí, ngẩn ngơ và cũng bị cả làng gạt ra ngoài rìa chẳng khác gì hắn."
     },
     {
       "id": "b23",
-      "chapter": "Chương 4 — Đêm Trăng Vườn Chuối & Bát Cháo Hành Của Thị Nở",
-      "startFrame": 14325,
-      "durationFrames": 840,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "BUỔI SÁNG ĐẦU TIÊN TỈNH RƯỢU",
-      "headline": "Tiếng Chim Hót, Tiếng Mái Chèo & Tiếng Đời Thường Đánh Thức Phần Người",
-      "statCallout": "TỈNH RƯỢU HOÀN TOÀN",
-      "narration": "Nhưng khoảnh khắc làm mình thực sự lặng người lại là buổi sáng hôm sau. Lần đầu tiên kể từ ngày ra tù, Chí Phèo tỉnh rượu hoàn toàn. Hắn nằm nghe những âm thanh bình dị mà cơn say trước giờ bịt chặt tai hắn lại. Đó là tiếng chim hót ngoài vườn, tiếng anh thuyền chài gõ mái chèo đuổi cá, tiếng mấy bà đi chợ nói chuyện cái váy đụp.",
-      "say": "Nhưng khoảnh khắc làm mình thực sự lặng người lại là buổi sáng hôm sau. Lần đầu tiên kể từ ngày ra tù, Chí Phèo tỉnh rượu hoàn toàn. Hắn nằm nghe những âm thanh bình dị mà cơn say trước giờ bịt chặt tai hắn lại. Đó là tiếng chim hót ngoài vườn, tiếng anh thuyền chài gõ mái chèo đuổi cá, tiếng mấy bà đi chợ nói chuyện cái váy đụp.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 4 · BUỔI SÁNG TỈNH RƯỢU",
+      "kicker": "ÂM THANH ĐỜI THƯỜNG",
+      "headline": "Lần Đầu Tiên Sau Nhiều Năm Nghe Thấy Tiếng Chim Hót & Mái Chèo",
+      "cow_mood": "amazed",
       "highlight_words": [
-        "tỉnh rượu",
-        "chim hót",
-        "mái chèo",
-        "váy đụp"
+        "tỉnh",
+        "rượu",
+        "tiếng",
+        "chim",
+        "mái",
+        "chèo"
       ],
       "visualProps": {
-        "depthText": "TỈNH RƯỢU",
-        "storyTakeaway": "Những âm thanh bình dị mỗi ngày bỗng xé toang lớp vỏ quỷ dữ gần 20 năm",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "BUỔI SÁNG TỈNH RƯỢU",
+        "panels": [
+          {
+            "backdrop": "chi_pheo_hut",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "calm",
+                "pose": "stand",
+                "fx": "sparkles",
+                "x": 280,
+                "y": 585,
+                "scale": 1.04
+              }
+            ],
+            "speech": "Ngoài kia chim đang hót, người ta đang đi chợ...",
+            "speaker": "Trong túp lều ven sông",
+            "speechPos": "top_center",
+            "caption": "Những thanh âm bình dị kéo về ký ức năm 20 tuổi"
+          }
         ]
       },
-      "cow_mood": "amazed",
-      "pauseAfter": 0.5,
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/northern_village_dawn.jpg",
-      "source_credit": "Bình minh làng quê Bắc Bộ · Tư liệu"
+      "startFrame": 15672,
+      "durationFrames": 861,
+      "narration": "Khoảnh khắc đẹp mà xót xa nhất đến vào buổi sáng hôm sau. Sau trận cảm nặng, lần đầu tiên kể từ ngày ra tù, Chí Phèo tỉnh rượu hoàn toàn. Nằm trong túp lều tối, hắn bỗng nghe thấy những âm thanh bình dị mà suốt nhiều năm qua hơi men đã bịt kín tai hắn. Tiếng chim hót ngoài kia, tiếng anh thuyền chài gõ mái chèo đuổi cá, tiếng những người đàn bà đi chợ nói chuyện với nhau."
     },
     {
       "id": "b24",
-      "chapter": "Chương 4 — Đêm Trăng Vườn Chuối & Bát Cháo Hành Của Thị Nở",
-      "startFrame": 15165,
-      "durationFrames": 375,
-      "visual_module": "NewspaperZoom",
-      "kicker": "GIẤC MƠ TUỔI 20 SỐNG DẬY",
-      "headline": "Con Quỷ Dữ Bỗng Thấy Sợ Tuổi Già Và Sợ Cô Độc",
-      "statCallout": "SỢ CÔ ĐỘC",
-      "narration": "Những thanh âm đời thường ấy kéo tuột hắn về giấc mơ năm hai mươi tuổi. Hắn bỗng thấy buồn, thấy cô độc và sợ tuổi già, sợ chết một mình.",
-      "say": "Những thanh âm đời thường ấy kéo tuột hắn về giấc mơ năm hai mươi tuổi. Hắn bỗng thấy buồn, thấy cô độc và sợ tuổi già, sợ chết một mình.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI 4 · BÁT CHÁO HÀNH",
+      "kicker": "NỖI SỢ CÔ ĐỘC & ÁNH SÁNG",
+      "headline": "Thị Nở Bước Vào Cùng Bát Cháo Hành Nóng Hổi",
+      "cow_mood": "solemn",
       "highlight_words": [
-        "giấc mơ",
-        "cô độc",
-        "tuổi già"
+        "cô",
+        "độc",
+        "tuổi",
+        "già",
+        "cháo",
+        "hành",
+        "Thị",
+        "Nở"
       ],
       "visualProps": {
-        "masthead": "TÂM LÝ NHÂN VẬT · NGUYÊN TÁC NAM CAO",
-        "date": "BUỔI SÁNG THỨC TỈNH",
-        "docType": "ĐỘC THOẠI NỘI TÂM",
-        "headline": "Nỗi sợ rất con người lần đầu trỗi dậy trong lều Chí Phèo",
-        "excerptBefore": "Chí Phèo hình như đã trông thấy trước tuổi già của hắn, đói rét và ốm đau:",
-        "highlightedText": "Và cô độc, cái này còn đáng sợ hơn đói rét và ốm đau.",
-        "excerptAfter": "Đằng sau lớp mặt nạ rạch mặt ăn vạ, phần người chưa bao giờ chết hẳn."
+        "eraBadge": "BÁT CHÁO HÀNH",
+        "panels": [
+          {
+            "backdrop": "chi_pheo_hut",
+            "actors": [
+              {
+                "role": "thi_no",
+                "mood": "happy",
+                "pose": "stand",
+                "heldItem": "porridge",
+                "x": 195,
+                "y": 570,
+                "scale": 0.98,
+                "fx": "heart"
+              },
+              {
+                "role": "outcast_scarred",
+                "mood": "sad",
+                "pose": "stand",
+                "x": 385,
+                "y": 570,
+                "scale": 0.98,
+                "flipX": true
+              }
+            ],
+            "speech": "Ăn đi cho giải cảm, nóng lắm đấy!",
+            "speaker": "THỊ NỞ",
+            "speechPos": "top_left",
+            "caption": "Bát cháo hành nóng hổi sáng hôm sau trong túp lều tranh"
+          }
+        ]
       },
-      "cow_mood": "solemn"
+      "startFrame": 16533,
+      "durationFrames": 703,
+      "narration": "Những thanh âm đời thường ấy bỗng kéo tuột Chí Phèo quay về giấc mơ năm hai mươi tuổi. Hắn lần đầu biết thấy buồn, thấy cô độc và sợ hãi tuổi già, sợ một ngày nào đó chết lạnh lẽo một mình không ai hay. Đúng khoảnh khắc tâm hồn đóng băng ấy vừa hé mở, Thị Nở bước vào cùng bát cháo hành nóng hổi."
     },
     {
       "id": "b25",
-      "chapter": "Chương 4 — Đêm Trăng Vườn Chuối & Bát Cháo Hành Của Thị Nở",
-      "startFrame": 15540,
-      "durationFrames": 690,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "BÚT PHÁP TẢ THỰC KINH ĐIỂN",
-      "headline": "Bát Cháo Hành Thị Nở — Lần Đầu Được Cho Không Phải Cướp",
-      "statCallout": "BÁT CHÁO HÀNH",
-      "narration": "Đúng lúc tâm hồn con quỷ dữ ấy vừa hé cửa, Thị Nở bước vào cùng bát cháo hành bốc khói. Trong văn học Việt, hiếm chi tiết nào mộc mạc mà đâm thẳng vào tim như vậy. Nam Cao dùng bút pháp tả thực, tức không giảng đạo lý dài dòng mà chỉ soi cận cảnh cảm xúc thật.",
-      "say": "Đúng lúc tâm hồn con quỷ dữ ấy vừa hé cửa, Thị Nở bước vào cùng bát cháo hành bốc khói. Trong văn học Việt, hiếm chi tiết nào mộc mạc mà đâm thẳng vào tim như vậy. Nam Cao dùng bút pháp tả thực, tức không giảng đạo lý dài dòng mà chỉ soi cận cảnh cảm xúc thật.",
+      "visual_module": "NewspaperZoom",
+      "chapter": "HỒI 4 · LỜI TỎ TÌNH XÉ LÒNG",
+      "kicker": "NGUYÊN TÁC NAM CAO",
+      "headline": "Lần Thứ Nhất Trong Đời Được Một Người Đàn Bà Cho",
+      "cow_mood": "amazed",
       "highlight_words": [
-        "bát cháo hành",
-        "bút pháp tả thực",
-        "cảm xúc thật"
+        "ươn",
+        "ướt",
+        "được",
+        "cho",
+        "lương",
+        "thiện"
       ],
       "visualProps": {
-        "depthText": "CHÁO HÀNH",
-        "storyTakeaway": "Bút pháp tả thực: không giảng đạo lý — chỉ 1 bát cháo nóng đánh thức cả linh hồn",
-        "center": [
-          105.92,
-          20.58
-        ]
+        "masthead": "CHÍ PHÈO · KHOẢNH KHẮC ĐẮT GIÁ NHẤT",
+        "date": "LẦN ĐẦU ĐƯỢC CHO",
+        "docType": "TRÍCH NGUYÊN TÁC",
+        "excerptBefore": "Hắn thấy mắt mình hình như ươn ướt, bởi vì lần này là lần thứ nhất hắn được một người đàn bà cho...",
+        "highlightedText": "Hay là mình sang đây ở với tớ một nhà cho vui!",
+        "excerptAfter": "Hơi cháo hành giải cảm cho thân xác, và giải độc cho cả linh hồn gần hai mươi năm đóng băng."
       },
-      "cow_mood": "amazed",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/rice_congee.jpg",
-      "source_credit": "Hình ảnh bát cháo hành mộc mạc truyền thống"
+      "startFrame": 17236,
+      "durationFrames": 1270,
+      "narration": "Trong toàn bộ văn học Việt Nam, hiếm có chi tiết nào mộc mạc mà chạm sâu đến thế. Nam Cao viết rất khẽ: mắt hắn hình như ươn ướt, bởi vì lần này là lần thứ nhất trong đời hắn được một người đàn bà cho. Suốt hơn bốn mươi năm, muốn có miếng ăn Chí chỉ có thể cướp giật hoặc dọa nạt. Bát cháo hành nóng ấy không chỉ giải cảm cho thân xác, mà còn giải độc cho cả linh hồn hắn. Chí thèm lương thiện, muốn làm hòa với mọi người. Và buột miệng hỏi câu vừa vụng về vừa thương đến thắt lòng: Hay là mình sang đây ở với tớ một nhà cho vui."
     },
     {
       "id": "b26",
-      "chapter": "Chương 4 — Đêm Trăng Vườn Chuối & Bát Cháo Hành Của Thị Nở",
-      "startFrame": 16230,
-      "durationFrames": 660,
-      "visual_module": "NewspaperZoom",
-      "kicker": "GIỌT NƯỚC MẮT TUỔI 40",
-      "headline": "Mắt Hắn Hình Như Ươn Ướt — Lần Đầu Được Yêu Thương",
-      "statCallout": "GIẢI ĐỘC LINH HỒN",
-      "narration": "Mắt Chí hình như ươn ướt, vì suốt hơn bốn mươi năm đời người, đây là lần đầu hắn được một người đàn bà cho bằng tấm lòng, không phải cướp giật hay dọa nạt. Hơi cháo hành nóng giải cảm cho thân xác, và giải độc cho linh hồn đã đóng băng gần hai chục năm.",
-      "say": "Mắt Chí hình như ươn ướt, vì suốt hơn bốn mươi năm đời người, đây là lần đầu hắn được một người đàn bà cho bằng tấm lòng, không phải cướp giật hay dọa nạt. Hơi cháo hành nóng giải cảm cho thân xác, và giải độc cho linh hồn đã đóng băng gần hai chục năm.",
-      "highlight_words": [
-        "ươn ướt",
-        "tấm lòng",
-        "giải độc"
-      ],
+      "visual_module": "ChapterCard",
+      "chapter": "HỒI CUỐI · BỨC TƯỜNG ĐỊNH KIẾN",
+      "kicker": "HỒI CUỐI",
+      "headline": "Năm Ngày Hạnh Phúc Ngắn Ngủi & Vòng Lặp Cái Lò Gạch Cũ",
       "visualProps": {
-        "masthead": "CHI TIẾT ĐẮT GIÁ NHẤT · CHÍ PHÈO (1941)",
-        "date": "BÁT CHÁO HÀNH",
-        "docType": "TRÍCH ĐOẠN NGUYÊN TÁC",
-        "headline": "Vì sao một bát cháo đơn sơ lại làm con quỷ dữ bật khóc?",
-        "excerptBefore": "Hắn thấy mắt mình hình như ươn ướt:",
-        "highlightedText": "Bởi vì lần này là lần thứ nhất hắn được một người đàn bà cho. Xưa nay nào hắn có thấy ai tự nhiên cho cái gì.",
-        "excerptAfter": "Hơi cháo hành vừa giải cảm thân xác, vừa đánh thức khát vọng hoàn lương."
+        "actLabel": "HỒI CUỐI · BI KỊCH",
+        "title": "Bức Tường Định Kiến & Cái Lò Gạch Cũ",
+        "summary": "Xã hội ấy rất giỏi đúc ra quỷ dữ, nhưng khóa chặt mọi lối về khi con quỷ muốn làm người."
       },
-      "cow_mood": "solemn"
+      "startFrame": 18506,
+      "durationFrames": 346,
+      "narration": "Hồi cuối khép lại năm ngày hạnh phúc ngắn ngủi. Đối diện với bức tường định kiến của cả làng Vũ Đại và vòng lặp ám ảnh mang tên cái lò gạch cũ."
     },
     {
       "id": "b27",
-      "chapter": "Chương 4 — Đêm Trăng Vườn Chuối & Bát Cháo Hành Của Thị Nở",
-      "startFrame": 16890,
-      "durationFrames": 600,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "KHÁT VỌNG LÀM HÒA VỚI MỌI NGƯỜI",
-      "headline": "Hay Là Mình Sang Đây Ở Với Tớ Một Nhà Cho Vui",
-      "statCallout": "5 NGÀY HẠNH PHÚC",
-      "narration": "Hắn thèm lương thiện quay quắt, muốn làm hòa với mọi người, tin ngây thơ Thị Nở sẽ là chiếc cầu đưa mình về đời bình thường. Hắn buột miệng hỏi câu vừa vụng về vừa xé lòng: hay là mình sang đây ở với tớ một nhà cho vui.",
-      "say": "Hắn thèm lương thiện quay quắt, muốn làm hòa với mọi người, tin ngây thơ Thị Nở sẽ là chiếc cầu đưa mình về đời bình thường. Hắn buột miệng hỏi câu vừa vụng về vừa xé lòng: hay là mình sang đây ở với tớ một nhà cho vui.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI CUỐI · BÀ CÔ THỊ NỞ",
+      "kicker": "ĐỊNH KIẾN CẢ LÀNG",
+      "headline": "Bà Cô Thị Nở: Tiếng Nói Đại Diện Cho Bức Tường Định Kiến Làng Vũ Đại",
+      "cow_mood": "shocked",
       "highlight_words": [
-        "thèm lương thiện",
-        "làm hòa",
-        "một nhà"
+        "năm",
+        "ngày",
+        "bà",
+        "cô",
+        "định",
+        "kiến",
+        "khóa",
+        "chặt"
       ],
       "visualProps": {
-        "depthText": "HOÀN LƯƠNG",
-        "storyTakeaway": "Thị Nở trong mắt Chí là chiếc cầu duy nhất dẫn về xã hội những người bình thường",
-        "center": [
-          105.92,
-          20.58
+        "eraBadge": "SAU 5 NGÀY HẠNH PHÚC",
+        "panels": [
+          {
+            "backdrop": "village_bamboo",
+            "actors": [
+              {
+                "role": "ba_co",
+                "mood": "angry",
+                "pose": "point",
+                "fx": "anger_puff",
+                "x": 195,
+                "y": 585,
+                "scale": 1.04
+              },
+              {
+                "role": "thi_no",
+                "mood": "sad",
+                "pose": "stand",
+                "fx": "sweatdrop",
+                "x": 395,
+                "y": 585,
+                "scale": 0.98,
+                "flipX": true
+              }
+            ],
+            "speech": "Ai lại đi lấy thằng chỉ biết rạch mặt ăn vạ!",
+            "speaker": "Bà cô Thị Nở",
+            "speechPos": "top_left",
+            "caption": "Cánh cửa hoàn lương bị đóng sập lạnh ngắt"
+          }
         ]
       },
-      "cow_mood": "solemn",
-      "pauseAfter": 0.5,
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/rice_congee.jpg",
-      "source_credit": "Khoảnh khắc bình dị hiếm hoi trong đời Chí Phèo"
+      "startFrame": 18852,
+      "durationFrames": 1218,
+      "narration": "Nhưng ánh sáng vừa nhen nhóm ấy đã bị dập tắt chỉ sau đúng năm ngày. Khi Thị Nở về hỏi ý kiến bà cô, câu trả lời lạnh ngắt vang lên: đàn ông chết hết cả rồi sao. Mà lại đi đâm đầu lấy một thằng không cha, chỉ có một nghề là rạch mặt ăn vạ. Thực ra, bà cô Thị Nở không chỉ là một cá nhân cay nghiệt; bà chính là tiếng nói đại diện cho bức tường định kiến của cả làng Vũ Đại. Xã hội ấy rất giỏi biến người hiền thành quỷ dữ, nhưng lại khóa chặt mọi cánh cửa khi con quỷ ấy muốn quay đầu làm người."
     },
     {
       "id": "b28",
-      "chapter": "Chương 5 — Bà Cô Thị Nở, Câu Hỏi Ai Cho Tao Lương Thiện & Vòng Lặp Lò Gạch Cũ",
-      "startFrame": 17490,
-      "durationFrames": 570,
-      "visual_module": "NewspaperZoom",
-      "kicker": "CHƯƠNG 5 · CÁNH CỬA ĐÓNG SẦM",
-      "headline": "Lời Từ Chối Lạnh Ngắt Của Bà Cô Thị Nở Sau 5 Ngày Ngắn Ngủi",
-      "statCallout": "KHÓA CỬA ĐƯỜNG VỀ",
-      "narration": "Nhưng cánh cửa vừa hé ấy bị đóng sầm lại chỉ sau đúng năm ngày ngắn ngủi. Khi Thị Nở hỏi ý bà cô, câu trả lời lạnh ngắt vang lên: đàn ông chết hết rồi sao mà đi lấy thằng không cha, chỉ biết rạch mặt ăn vạ!",
-      "say": "Nhưng cánh cửa vừa hé ấy bị đóng sầm lại chỉ sau đúng năm ngày ngắn ngủi. Khi Thị Nở hỏi ý bà cô, câu trả lời lạnh ngắt vang lên: đàn ông chết hết rồi sao mà đi lấy thằng không cha, chỉ biết rạch mặt ăn vạ!",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI CUỐI · BƯỚC CHÂN THỨC TỈNH",
+      "kicker": "CÀNG UỐNG CÀNG TỈNH",
+      "headline": "Bước Chân Người Vừa Thức Tỉnh Rẽ Thẳng Đến Cổng Nhà Bá Kiến",
+      "cow_mood": "solemn",
       "highlight_words": [
-        "năm ngày",
-        "bà cô",
-        "đóng sầm"
+        "thoang",
+        "thoảng",
+        "càng",
+        "uống",
+        "càng",
+        "tỉnh",
+        "Bá",
+        "Kiến"
       ],
       "visualProps": {
-        "masthead": "BI KỊCH ĐỊNH KIẾN · LÀNG VŨ ĐẠI",
-        "date": "SAU 5 NGÀY HẠNH PHÚC",
-        "docType": "LỜI TỪ CHỐI PHŨ PHÀNG",
-        "headline": "Cánh cửa hoàn lương sập xuống ngay trước mặt Chí Phèo",
-        "excerptBefore": "Bà cô Thị Nở xỉa xói, cấm tuyệt cháu mình không được dây vào Chí:",
-        "highlightedText": "Đàn ông chết hết cả rồi hay sao mà lại đâm đầu đi lấy một thằng chỉ có một nghề là rạch mặt ăn vạ!",
-        "excerptAfter": "Đó không phải lời của riêng một bà già — mà là bản án của cả cộng đồng."
+        "eraBadge": "NGÃ RẼ ĐỊNH MỆNH",
+        "panels": [
+          {
+            "backdrop": "banana_moon",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "sad",
+                "pose": "kneel",
+                "x": 250,
+                "y": 585,
+                "scale": 1.02,
+                "heldItem": "dagger"
+              }
+            ],
+            "props": [
+              {
+                "id": "wine_jar",
+                "x": 405,
+                "y": 555,
+                "scale": 0.92
+              }
+            ],
+            "caption": "Hơi cháo hành vẫn còn thoang thoảng trong căn lều tối"
+          },
+          {
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "determined",
+                "pose": "point",
+                "x": 270,
+                "y": 585,
+                "scale": 1.04,
+                "heldItem": "dagger"
+              }
+            ],
+            "props": [
+              {
+                "id": "sword_blade",
+                "x": 385,
+                "y": 460,
+                "scale": 0.95
+              }
+            ],
+            "caption": "Gọi đúng tên kẻ đã cướp tuổi trẻ & khuôn mặt mình"
+          }
+        ]
       },
-      "cow_mood": "shocked"
+      "startFrame": 20070,
+      "durationFrames": 997,
+      "narration": "Thị Nở trút hết lời bà cô lên Chí rồi bỏ về. Chí ngồi chết lặng, trong không khí dường như vẫn còn thoang thoảng mùi cháo hành. Hắn rót rượu uống để quên đi, nhưng đau đớn thay, càng uống lại càng tỉnh, càng tỉnh lại càng đau. Rồi hắn xách dao ra đi. Chi tiết thiên tài nhất của Nam Cao nằm ở bước chân ấy: ban đầu Chí định sang nhà Thị Nở. Nhưng bước chân của một người vừa tỉnh thức lại tự động rẽ thẳng đến cổng nhà Bá Kiến."
     },
     {
       "id": "b29",
-      "chapter": "Chương 5 — Bà Cô Thị Nở, Câu Hỏi Ai Cho Tao Lương Thiện & Vòng Lặp Lò Gạch Cũ",
-      "startFrame": 18060,
-      "durationFrames": 960,
-      "visual_module": "BarChart",
-      "kicker": "BỨC TƯỜNG ĐỊNH KIẾN CỘNG ĐỒNG",
-      "headline": "Bà Cô Là Chiếc Loa Phóng Thanh Của Cả Làng Vũ Đại",
-      "statCallout": "3 TẦNG KHÓA CỬA",
-      "narration": "Hồi đi học mình từng ghét bà cô Thị Nở lắm. Nhưng lớn lên đọc lại mới thấy lạnh gáy: bà cô là chiếc loa phóng thanh đại diện cho định kiến của cả làng Vũ Đại. Xã hội ấy rất giỏi biến người hiền thành quỷ dữ, nhưng khóa chặt mọi lối về nếu con quỷ ấy muốn quay đầu. Cả làng quen dán nhãn sợ hãi lên mặt hắn, chẳng ai tin gã say đầy sẹo kia vừa khóc trước bát cháo hành.",
-      "say": "Hồi đi học mình từng ghét bà cô Thị Nở lắm. Nhưng lớn lên đọc lại mới thấy lạnh gáy: bà cô là chiếc loa phóng thanh đại diện cho định kiến của cả làng Vũ Đại. Xã hội ấy rất giỏi biến người hiền thành quỷ dữ, nhưng khóa chặt mọi lối về nếu con quỷ ấy muốn quay đầu. Cả làng quen dán nhãn sợ hãi lên mặt hắn, chẳng ai tin gã say đầy sẹo kia vừa khóc trước bát cháo hành.",
+      "visual_module": "DoodleComic",
+      "chapter": "HỒI CUỐI · CÁI LÒ GẠCH CŨ",
+      "kicker": "VÒNG LẶP ÁM ẢNH",
+      "headline": "“Ai Cho Tao Lương Thiện?” & Bóng Cái Lò Gạch Cũ Bỏ Không",
+      "cow_mood": "solemn",
       "highlight_words": [
-        "định kiến",
-        "làng Vũ Đại",
-        "khóa chặt",
-        "dán nhãn"
+        "lương",
+        "thiện",
+        "vết",
+        "mảnh",
+        "chai",
+        "lò",
+        "gạch"
       ],
       "visualProps": {
-        "title": "3 Tầng Áp Bức Khóa Chặt Đường Làm Lại Của Chí Phèo",
-        "subtitle": "PHÂN TÍCH XÃ HỘI HỌC TÁC PHẨM",
-        "unit": "%",
-        "bars": [
+        "eraBadge": "CÁI KẾT BẤT HỦ",
+        "panels": [
           {
-            "label": "Cường hào Bá Kiến (Đẩy tù & thao túng)",
-            "value": 95,
-            "highlight": true
+            "backdrop": "landlord_house",
+            "actors": [
+              {
+                "role": "outcast_scarred",
+                "mood": "sad",
+                "pose": "point",
+                "x": 195,
+                "y": 585,
+                "scale": 1.04,
+                "heldItem": "dagger"
+              },
+              {
+                "role": "landlord",
+                "mood": "shocked",
+                "pose": "arms_up",
+                "fx": "exclamation",
+                "x": 400,
+                "y": 585,
+                "scale": 1.0,
+                "flipX": true
+              }
+            ],
+            "props": [
+              {
+                "id": "sword_blade",
+                "x": 300,
+                "y": 450,
+                "scale": 0.92
+              },
+              {
+                "id": "silver_coin",
+                "x": 325,
+                "y": 555,
+                "scale": 0.72
+              }
+            ],
+            "speech": "Tao muốn làm người lương thiện! Ai cho tao lương thiện?",
+            "speaker": "Chí Phèo",
+            "speechPos": "top_center",
+            "caption": "Gạt phăng đồng năm hào — đòi lại quyền làm người"
           },
           {
-            "label": "Nhà tù thực dân (Xóa nhân hình, đúc hận thù)",
-            "value": 90
-          },
-          {
-            "label": "Định kiến cộng đồng (Khóa cửa đường quay về)",
-            "value": 100,
-            "highlight": true
+            "backdrop": "brick_kiln",
+            "actors": [
+              {
+                "role": "thi_no",
+                "mood": "sad",
+                "pose": "stand",
+                "x": 375,
+                "y": 585,
+                "scale": 0.98,
+                "flipX": true
+              }
+            ],
+            "caption": "Thoáng hiện ra cái lò gạch cũ bỏ không..."
           }
         ]
       },
-      "cow_mood": "detective"
+      "startFrame": 21067,
+      "durationFrames": 1375,
+      "narration": "Hắn gạt phăng đồng năm hào cụ Bá định ném ra bịt miệng. Rồi gào lên câu hỏi chấn động suốt hơn tám mươi năm: Tao muốn làm người lương thiện! Không được! Ai cho tao lương thiện? Làm thế nào cho mất được những vết mảnh chai trên mặt này? Lưỡi dao kết liễu Bá Kiến, rồi Chí tự kết thúc cuộc đời mình. Nghe tin, Thị Nở nhìn nhanh xuống bụng. Và trong đầu thoáng hiện ra hình ảnh một cái lò gạch cũ bỏ không, xa nhà cửa và vắng người lại qua. Bá Kiến chết đi thì vẫn còn Lý Cường lên thay; khi bộ máy áp bức và định kiến chưa đổi. Cái lò gạch cũ vẫn sẵn sàng đúc ra những Chí Phèo tiếp theo."
     },
     {
       "id": "b30",
-      "chapter": "Chương 5 — Bà Cô Thị Nở, Câu Hỏi Ai Cho Tao Lương Thiện & Vòng Lặp Lò Gạch Cũ",
-      "startFrame": 19020,
-      "durationFrames": 765,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "CÀNG UỐNG CÀNG TỈNH",
-      "headline": "Vừa Kịp Nhìn Thấy Ánh Sáng Rồi Bị Đẩy Ngược Xuống Vực Sâu",
-      "statCallout": "HƠI CHÁO HÀNH",
-      "narration": "Thị Nở trút hết lời bà cô lên Chí rồi bỏ đi. Chí ngồi chết lặng, thoang thoảng vẫn nghe hơi cháo hành quanh đây. Hắn uống rượu hòng quên đi, nhưng càng uống càng tỉnh, càng tỉnh càng đau. Bi kịch lớn nhất đời người không phải sống trong bóng tối, mà là vừa thấy ánh sáng rồi bị đẩy ngược xuống vực sâu.",
-      "say": "Thị Nở trút hết lời bà cô lên Chí rồi bỏ đi. Chí ngồi chết lặng, thoang thoảng vẫn nghe hơi cháo hành quanh đây. Hắn uống rượu hòng quên đi, nhưng càng uống càng tỉnh, càng tỉnh càng đau. Bi kịch lớn nhất đời người không phải sống trong bóng tối, mà là vừa thấy ánh sáng rồi bị đẩy ngược xuống vực sâu.",
-      "highlight_words": [
-        "hơi cháo hành",
-        "càng uống càng tỉnh",
-        "vực sâu"
-      ],
-      "visualProps": {
-        "depthText": "TUYỆT VỌNG",
-        "storyTakeaway": "Càng uống càng tỉnh — khi phần người đã thức, rượu không thể ru ngủ được nữa",
-        "center": [
-          105.92,
-          20.58
-        ]
-      },
-      "cow_mood": "solemn",
-      "pauseAfter": 0.5,
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/tonkin_road_archival.jpg",
-      "source_credit": "Con đường tối làng quê Bắc Bộ · Tư liệu"
-    },
-    {
-      "id": "b31",
-      "chapter": "Chương 5 — Bà Cô Thị Nở, Câu Hỏi Ai Cho Tao Lương Thiện & Vòng Lặp Lò Gạch Cũ",
-      "startFrame": 19785,
-      "durationFrames": 765,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "BƯỚC CHÂN THỨC TỈNH CUỐI ĐỜI",
-      "headline": "Định Sang Nhà Thị Nở — Nhưng Chân Lại Rẽ Thẳng Đến Nhà Bá Kiến",
-      "statCallout": "GỌI ĐÚNG TÊN THỦ PHẠM",
-      "narration": "Chí ôm mặt khóc rưng rức, rồi xách dao ra đi. Chi tiết đắt giá nhất nằm ở bước chân hắn: ban đầu định sang đâm chết bà cô Thị Nở. Nhưng bước chân người vừa thức tỉnh lại tự động rẽ thẳng đến cổng nhà Bá Kiến! Giây phút tỉnh táo cuối đời, Chí gọi đúng tên kẻ đã cướp tuổi trẻ và khuôn mặt mình.",
-      "say": "Chí ôm mặt khóc rưng rức, rồi xách dao ra đi. Chi tiết đắt giá nhất nằm ở bước chân hắn: ban đầu định sang đâm chết bà cô Thị Nở. Nhưng bước chân người vừa thức tỉnh lại tự động rẽ thẳng đến cổng nhà Bá Kiến! Giây phút tỉnh táo cuối đời, Chí gọi đúng tên kẻ đã cướp tuổi trẻ và khuôn mặt mình.",
-      "highlight_words": [
-        "xách dao",
-        "bước chân",
-        "nhà Bá Kiến",
-        "tỉnh táo"
-      ],
-      "visualProps": {
-        "depthText": "NGÃ RẼ",
-        "storyTakeaway": "Giây phút tỉnh táo cuối cùng, Chí nhận ra đúng kẻ thủ ác cướp đời mình là Bá Kiến",
-        "center": [
-          105.92,
-          20.58
-        ]
-      },
-      "cow_mood": "shocked",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/village_gate_archival.jpg",
-      "source_credit": "Cổng nhà địa chủ làng quê Bắc Bộ · Tư liệu"
-    },
-    {
-      "id": "b32",
-      "chapter": "Chương 5 — Bà Cô Thị Nở, Câu Hỏi Ai Cho Tao Lương Thiện & Vòng Lặp Lò Gạch Cũ",
-      "startFrame": 20550,
-      "durationFrames": 600,
-      "visual_module": "NewspaperZoom",
-      "kicker": "CAO TRÀO BẤT HỦ VĂN HỌC VIỆT",
-      "headline": "Tao Muốn Làm Người Lương Thiện — Ai Cho Tao Lương Thiện?",
-      "statCallout": "BẢN CÁO TRẠNG 1941",
-      "narration": "Hắn gạt phăng đồng năm hào cụ Bá định ném ra bịt miệng, rồi gào lên câu hỏi chấn động suốt hơn tám mươi năm: Tao muốn làm người lương thiện! Không được! Ai cho tao lương thiện? Làm thế nào cho mất những vết mảnh chai trên mặt này?",
-      "say": "Hắn gạt phăng đồng năm hào cụ Bá định ném ra bịt miệng, rồi gào lên câu hỏi chấn động suốt hơn tám mươi năm: Tao muốn làm người lương thiện! Không được! Ai cho tao lương thiện? Làm thế nào cho mất những vết mảnh chai trên mặt này?",
-      "highlight_words": [
-        "năm hào",
-        "lương thiện",
-        "ai cho tao",
-        "mảnh chai"
-      ],
-      "visualProps": {
-        "masthead": "CAO TRÀO NGUYÊN TÁC · CHÍ PHÈO (NAM CAO)",
-        "date": "BẢN CÁO TRẠNG XÃ HỘI",
-        "docType": "LỜI THOẠI BẤT HỦ",
-        "headline": "Câu hỏi xé lòng vang vọng suốt hơn 80 năm văn học Việt",
-        "excerptBefore": "Tao không đến đây xin năm hào! Tao muốn làm người lương thiện!",
-        "highlightedText": "Không được! Ai cho tao lương thiện? Làm thế nào cho mất được những vết mảnh chai trên mặt này?",
-        "excerptAfter": "Đỉnh cao bi kịch không phải cái chết thể xác, mà là bị cướp mất quyền làm người."
-      },
-      "cow_mood": "shocked",
-      "pauseAfter": 0.8
-    },
-    {
-      "id": "b33",
-      "chapter": "Chương 5 — Bà Cô Thị Nở, Câu Hỏi Ai Cho Tao Lương Thiện & Vòng Lặp Lò Gạch Cũ",
-      "startFrame": 21150,
-      "durationFrames": 1110,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "KẾT CỤC ÁM ẢNH NHẤT VĂN HỌC VIỆT",
-      "headline": "Cái Lò Gạch Cũ Bỏ Không — Vòng Lặp Xã Hội Chưa Khép Lại",
-      "statCallout": "VÒNG LẶP LÒ GẠCH CŨ",
-      "narration": "Lưỡi dao kết liễu Bá Kiến, rồi Chí tự kết thúc đời mình. Cả làng ùa tới xôn xao, mừng thầm trừ được hai cái gai. Riêng Thị Nở nghe tin, nhìn nhanh xuống bụng mình — thoáng hiện ra cái lò gạch cũ bỏ không, xa nhà cửa và vắng người lại qua. Không một lời giáo điều, nhưng cái kết ấy rùng mình tột độ: Bá Kiến chết còn Lý Cường lên thay. Khi bộ máy áp bức và định kiến chưa đổi, cái lò gạch cũ vẫn sẵn sàng đúc ra những Chí Phèo tiếp theo.",
-      "say": "Lưỡi dao kết liễu Bá Kiến, rồi Chí tự kết thúc đời mình. Cả làng ùa tới xôn xao, mừng thầm trừ được hai cái gai. Riêng Thị Nở nghe tin, nhìn nhanh xuống bụng mình — thoáng hiện ra cái lò gạch cũ bỏ không, xa nhà cửa và vắng người lại qua. Không một lời giáo điều, nhưng cái kết ấy rùng mình tột độ: Bá Kiến chết còn Lý Cường lên thay. Khi bộ máy áp bức và định kiến chưa đổi, cái lò gạch cũ vẫn sẵn sàng đúc ra những Chí Phèo tiếp theo.",
-      "highlight_words": [
-        "Lý Cường",
-        "lò gạch cũ",
-        "vòng lặp"
-      ],
-      "visualProps": {
-        "depthText": "VÒNG LẶP",
-        "storyTakeaway": "Bá Kiến chết còn Lý Cường — bộ máy cũ còn thì cái lò gạch cũ vẫn đúc ra Chí Phèo mới",
-        "center": [
-          105.92,
-          20.58
-        ]
-      },
-      "cow_mood": "solemn",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/brick_kiln_twilight.jpg",
-      "source_credit": "Cái lò gạch cũ bỏ không ngoài rìa làng · Tư liệu"
-    },
-    {
-      "id": "b34",
-      "chapter": "Chương 6 — Đọc Lại Nam Cao Hôm Nay & Câu Hỏi Gửi Thế Hệ Tụi Mình",
-      "startFrame": 22260,
-      "durationFrames": 870,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "CHƯƠNG 6 · CHUYỆN ĐỜI TÁC PHẨM",
-      "headline": "Ba Lần Đổi Tên: Cái Lò Gạch Cũ → Đôi Lứa Xứng Đôi → Chí Phèo",
-      "statCallout": "NAM CAO (1915–1951)",
-      "narration": "Khép lại trang cuối, có một chuyện đời nhà văn làm mình càng nể Nam Cao. Khi viết xong, ông đặt tên truyện là Cái lò gạch cũ để nhấn mạnh vòng lặp xã hội. Nhưng năm một nghìn chín trăm bốn mươi mốt, nhà xuất bản Đời Mới tự đổi thành Đôi lứa xứng đôi cho dễ bán sách. Mãi đến năm bốn sáu, truyện mới mang tên Chí Phèo sống mãi tới hôm nay.",
-      "say": "Khép lại trang cuối, có một chuyện đời nhà văn làm mình càng nể Nam Cao. Khi viết xong, ông đặt tên truyện là Cái lò gạch cũ để nhấn mạnh vòng lặp xã hội. Nhưng năm một nghìn chín trăm bốn mươi mốt, nhà xuất bản Đời Mới tự đổi thành Đôi lứa xứng đôi cho dễ bán sách. Mãi đến năm bốn sáu, truyện mới mang tên Chí Phèo sống mãi tới hôm nay.",
-      "highlight_words": [
-        "Nam Cao",
-        "Cái lò gạch cũ",
-        "Đôi lứa xứng đôi",
-        "Chí Phèo"
-      ],
-      "visualProps": {
-        "depthText": "NAM CAO",
-        "storyTakeaway": "Tên gốc Cái lò gạch cũ phản ánh trọn vẹn tư tưởng vòng lặp xã hội của Nam Cao",
-        "center": [
-          105.92,
-          20.58
-        ]
-      },
+      "visual_module": "DoodleComic",
+      "chapter": "KẾT LUẬN & HẸN TẬP SAU: LÃO HẠC",
+      "kicker": "BÒ HỌC VĂN · TẬP TIẾP THEO",
+      "headline": "Từ Bi Kịch Chí Phèo Đến Phẩm Giá Lão Hạc (1943)",
       "cow_mood": "explaining",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/nam_cao_portrait.jpg",
-      "cutout_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/nam_cao_portrait_cutout.png",
-      "source_credit": "Chân dung nhà văn Nam Cao · Wikimedia Commons"
-    },
-    {
-      "id": "b35",
-      "chapter": "Chương 6 — Đọc Lại Nam Cao Hôm Nay & Câu Hỏi Gửi Thế Hệ Tụi Mình",
-      "startFrame": 23130,
-      "durationFrames": 870,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "CHẠM THẲNG ĐỜI SỐNG HÔM NAY",
-      "headline": "Hơn 80 Năm Sau, Vì Sao Đọc Lại Vẫn Thấy Nghẹt Thở?",
-      "statCallout": "ĐỊNH KIẾN & CƠ HỘI LÀM LẠI",
-      "narration": "Hơn tám mươi năm trôi qua, chức lý trưởng hay nhà tù thực dân đã lùi vào quá khứ, sao thế hệ trẻ tụi mình đọc lại vẫn thấy nghẹt thở? Vì câu hỏi của Nam Cao chưa từng cũ. Khi một con người bị cuộc đời dồn ép và bị đám đông dán nhãn định kiến, liệu xung quanh có đủ bao dung trao cho họ một bát cháo hành và cơ hội làm lại không?",
-      "say": "Hơn tám mươi năm trôi qua, chức lý trưởng hay nhà tù thực dân đã lùi vào quá khứ, sao thế hệ trẻ tụi mình đọc lại vẫn thấy nghẹt thở? Vì câu hỏi của Nam Cao chưa từng cũ. Khi một con người bị cuộc đời dồn ép và bị đám đông dán nhãn định kiến, liệu xung quanh có đủ bao dung trao cho họ một bát cháo hành và cơ hội làm lại không?",
       "highlight_words": [
-        "tám mươi năm",
-        "dán nhãn",
-        "bao dung",
-        "làm lại"
+        "lạnh",
+        "lùng",
+        "Lão",
+        "Hạc",
+        "phẩm",
+        "giá",
+        "Bò",
+        "Học",
+        "Văn"
       ],
       "visualProps": {
-        "depthText": "HÔM NAY",
-        "storyTakeaway": "Tác phẩm sống hơn 80 năm vì nỗi sợ bị dán nhãn và khát vọng được làm lại vẫn còn nguyên",
-        "center": [
-          105.92,
-          20.58
-        ]
-      },
-      "cow_mood": "solemn",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/chi_pheo_1957_cover.jpg",
-      "source_credit": "Ấn bản Chí Phèo · Di sản văn học Việt Nam"
-    },
-    {
-      "id": "b36",
-      "chapter": "Chương 6 — Đọc Lại Nam Cao Hôm Nay & Câu Hỏi Gửi Thế Hệ Tụi Mình",
-      "startFrame": 24000,
-      "durationFrames": 675,
-      "visual_module": "CostBreakdown",
-      "kicker": "LỜI GIẢI CHO CÂU HỎI MỞ ĐẦU",
-      "headline": "Ai Mới Là Kẻ Tạo Ra Con Quỷ Dữ Làng Vũ Đại?",
-      "statCallout": "3 TÁC NHÂN ĐỒNG PHẠM",
-      "narration": "Quay lại câu hỏi đầu tập: ai mới thật sự tạo ra con quỷ dữ làng Vũ Đại? Không phải một cá nhân đơn lẻ. Đó là cú bắt tay đáng sợ giữa sự tàn nhẫn của kẻ cầm quyền như Bá Kiến, nhà tù thực dân biến chất và bức tường định kiến của cả cộng đồng.",
-      "say": "Quay lại câu hỏi đầu tập: ai mới thật sự tạo ra con quỷ dữ làng Vũ Đại? Không phải một cá nhân đơn lẻ. Đó là cú bắt tay đáng sợ giữa sự tàn nhẫn của kẻ cầm quyền như Bá Kiến, nhà tù thực dân biến chất và bức tường định kiến của cả cộng đồng.",
-      "highlight_words": [
-        "Bá Kiến",
-        "nhà tù thực dân",
-        "định kiến"
-      ],
-      "visualProps": {
-        "title": "Giải Phẫu 3 Tác Nhân Đúc Ra Con Quỷ Dữ",
-        "subtitle": "CẤU TRÚC BI KỊCH LÀNG VŨ ĐẠI (100%)",
-        "currency": "%",
-        "retailPrice": 100,
-        "slices": [
+        "eraBadge": "HẸN TẬP SAU · LÃO HẠC",
+        "panels": [
           {
-            "label": "Quyền lực cường hào (Bá Kiến)",
-            "amount": 40,
-            "color": "#881337"
+            "backdrop": "scholar_desk",
+            "props": [
+              {
+                "id": "book_open",
+                "x": 280,
+                "y": 445,
+                "scale": 1.15
+              }
+            ],
+            "caption": "Đừng đóng sập cơ hội làm lại của bất kỳ ai"
           },
           {
-            "label": "Nhà tù thực dân (Xóa nhân hình & nhân tính)",
-            "amount": 30,
-            "color": "#172554"
-          },
-          {
-            "label": "Định kiến cộng đồng (Khóa cửa đường về)",
-            "amount": 30,
-            "color": "#B45309"
+            "backdrop": "village_bamboo",
+            "actors": [
+              {
+                "role": "lao_hac",
+                "mood": "sad",
+                "pose": "stand",
+                "x": 280,
+                "y": 585,
+                "scale": 1.04
+              }
+            ],
+            "speech": "Thà chết chứ nhất quyết giữ mảnh vườn cho con...",
+            "speaker": "Nam Cao · 1943",
+            "speechPos": "top_center",
+            "caption": "Bấm đăng ký Bò Học Văn để xem tiếp Lão Hạc nhé!"
           }
         ]
       },
-      "cow_mood": "calculating"
-    },
-    {
-      "id": "b37",
-      "chapter": "Chương 6 — Đọc Lại Nam Cao Hôm Nay & Câu Hỏi Gửi Thế Hệ Tụi Mình",
-      "startFrame": 24675,
-      "durationFrames": 510,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "HỆ SINH THÁI BÒ HỌC VĂN",
-      "headline": "Xem Thêm Short 60s & 2 Tập Vệ Tinh Về Bá Kiến Và Thị Nở",
-      "statCallout": "VL-S01 · VL-S14 · VL-S15",
-      "narration": "Cảm ơn các bạn đã đi trọn hành trình làng Vũ Đại cùng Bò Học Văn. Đừng quên xem thêm bản ngắn sáu mươi giây cùng hai tập vệ tinh về Bá Kiến và bát cháo hành Thị Nở ngay trên kênh nhé.",
-      "say": "Cảm ơn các bạn đã đi trọn hành trình làng Vũ Đại cùng Bò Học Văn. Đừng quên xem thêm bản ngắn sáu mươi giây cùng hai tập vệ tinh về Bá Kiến và bát cháo hành Thị Nở ngay trên kênh nhé.",
-      "highlight_words": [
-        "Bò Học Văn",
-        "Bá Kiến",
-        "Thị Nở"
-      ],
-      "visualProps": {
-        "depthText": "BÒ HỌC VĂN",
-        "storyTakeaway": "Xem thêm VL-S01 (60s), VL-S14 (Bá Kiến) & VL-S15 (Bát cháo hành Thị Nở)",
-        "center": [
-          105.92,
-          20.58
-        ]
-      },
-      "cow_mood": "explaining",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/nam_cao_portrait.jpg",
-      "source_credit": "Hệ sinh thái Hub-and-Spoke · Bò Học Văn"
-    },
-    {
-      "id": "b38",
-      "chapter": "Chương 6 — Đọc Lại Nam Cao Hôm Nay & Câu Hỏi Gửi Thế Hệ Tụi Mình",
-      "startFrame": 25185,
-      "durationFrames": 540,
-      "visual_module": "KenBurnsPhoto",
-      "kicker": "THẢO LUẬN CÙNG BÒ HỌC VĂN",
-      "headline": "Chi Tiết Nào Trong Chí Phèo Chạm Tim Bạn Nhất?",
-      "statCallout": "THẢ TIM · ĐĂNG KÝ · BÌNH LUẬN",
-      "narration": "Chi tiết nào trong Chí Phèo chạm tim bạn nhất: giấc mơ tuổi hai mươi, màn thao túng của Bá Kiến, hay bát cháo hành Thị Nở? Nhớ thả tim, đăng ký kênh Bò Học Văn và bình luận chia sẻ cảm nhận bên dưới nhé!",
-      "say": "Chi tiết nào trong Chí Phèo chạm tim bạn nhất: giấc mơ tuổi hai mươi, màn thao túng của Bá Kiến, hay bát cháo hành Thị Nở? Nhớ thả tim, đăng ký kênh Bò Học Văn và bình luận chia sẻ cảm nhận bên dưới nhé!",
-      "highlight_words": [
-        "chạm tim",
-        "thả tim",
-        "đăng ký",
-        "bình luận"
-      ],
-      "visualProps": {
-        "depthText": "CHÍ PHÈO",
-        "storyTakeaway": "Thả tim, đăng ký Bò Học Văn và bình luận chi tiết bạn nhớ nhất nhé!",
-        "center": [
-          105.92,
-          20.58
-        ]
-      },
-      "cow_mood": "solemn",
-      "asset_path": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/rice_congee.jpg",
-      "source_credit": "Bò Học Văn (@BoHocVan) · Hẹn gặp ở hồ sơ sau"
+      "startFrame": 22442,
+      "durationFrames": 1963,
+      "narration": "Hơn tám mươi năm đã trôi qua, chức lý trưởng hay nhà tù thực dân đã lùi vào quá khứ, nhưng đọc lại Chí Phèo hôm nay ta vẫn thấy nhói lòng. Bởi câu chuyện của Nam Cao nhắc chúng ta một điều chưa bao giờ cũ: đôi khi điều đáng sợ nhất không phải sai lầm của một con người. Mà là sự lạnh lùng của đám đông khi đóng sập cơ hội làm lại của họ. Và nếu Chí Phèo là bi kịch của người nông dân bị đẩy tới mức hóa thành quỷ dữ, thì chỉ hai năm sau. Cũng chính ngòi bút Nam Cao lại viết về một ông lão chọn cách giữ trọn phẩm giá đến phút cuối cùng. Thà ăn bả chó tự sát chứ nhất quyết không bán mảnh vườn của con. Tập sau, cùng Bò bước vào căn nhà nghèo của Lão Hạc nhé. Còn hôm nay, khoảnh khắc nào trong Chí Phèo khiến bạn day dứt nhất? Hãy bấm thích, đăng ký kênh Bò Học Văn và chia sẻ suy nghĩ của bạn dưới phần bình luận nhé. Nếu thấy hay, bạn hãy like và subscribe kênh Bò Học Văn để đón xem tập tiếp theo nhé."
     }
   ]
 }

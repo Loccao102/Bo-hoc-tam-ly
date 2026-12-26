@@ -25,6 +25,7 @@ export interface ParallaxArchive25DProps {
   stylePreset?: "parchment" | "lacquer_history" | "dark_intel" | "ocean_vn" | "lab_light" | "noir_biz";
   fallbackCenter?: [number, number];
   fallbackIsoCodes?: string[];
+  portraitFrame?: boolean;
   compact?: boolean;
 }
 
@@ -52,6 +53,7 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
   stylePreset = "parchment",
   fallbackCenter,
   fallbackIsoCodes,
+  portraitFrame = false,
   compact = false,
 }) => {
   const frame = useCurrentFrame();
@@ -90,6 +92,8 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
   const isLightLab = stylePreset === "lab_light";
   const isHistory = stylePreset === "lacquer_history" || stylePreset === "dark_intel";
   const primaryPhoto = bgUrl || fgUrl!;
+  const useMuseumPortrait = portraitFrame && !compact && !fgUrl;
+  const portraitScale = interpolate(frame, [0, 260], [1.0, 1.045], { extrapolateRight: "clamp" });
 
   return (
     <div
@@ -102,7 +106,7 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
         fontFamily: V5_FONTS.sans,
       }}
     >
-      {/* Layer 1: Full-Bleed Real Photo / Archival Painting */}
+      {/* Layer 1: Full-Bleed Real Photo / Archival Painting (or Dark Museum Bleed for Portrait Relics) */}
       <Img
         src={primaryPhoto}
         style={{
@@ -111,8 +115,10 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
           width: "100%",
           height: "100%",
           objectFit: "cover",
-          transform: `scale(${bgScale}) translateX(${bgPanX}px)`,
-          filter: fgUrl
+          transform: useMuseumPortrait ? "scale(1.18)" : `scale(${bgScale}) translateX(${bgPanX}px)`,
+          filter: useMuseumPortrait
+            ? "sepia(0.24) brightness(0.22) saturate(0.65) blur(26px)"
+            : fgUrl
             ? isLightLab
               ? "brightness(0.68) contrast(1.06) blur(3.5px)"
               : isHistory
@@ -123,6 +129,49 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
             : "contrast(1.06) saturate(1.02) brightness(0.94)",
         }}
       />
+
+      {/* Museum Gallery Framed Portrait Relic (ZERO head-chopping or horizontal stretch for vertical archival photos!) */}
+      {useMuseumPortrait && (
+        <div
+          style={{
+            position: "absolute",
+            top: 218,
+            bottom: 224,
+            left: 0,
+            right: 0,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            zIndex: 2,
+            pointerEvents: "none",
+          }}
+        >
+          <div
+            style={{
+              height: "100%",
+              padding: 10,
+              borderRadius: 10,
+              backgroundColor: "rgba(20, 14, 10, 0.92)",
+              border: "2px solid rgba(212, 168, 83, 0.62)",
+              boxShadow: "0 28px 70px rgba(0, 0, 0, 0.82), 0 0 0 1px rgba(255, 240, 200, 0.14) inset",
+              overflow: "hidden",
+              transform: `scale(${portraitScale})`,
+            }}
+          >
+            <Img
+              src={primaryPhoto}
+              style={{
+                height: "100%",
+                width: "auto",
+                display: "block",
+                objectFit: "contain",
+                borderRadius: 4,
+                filter: isHistory ? "contrast(1.06) saturate(0.98)" : "contrast(1.04)",
+              }}
+            />
+          </div>
+        </div>
+      )}
 
       {/* Soft Studio Rim Backlight Behind Subject Cutout */}
       {fgUrl && (
@@ -140,7 +189,7 @@ export const ParallaxArchive25D: React.FC<ParallaxArchive25DProps> = ({
       )}
 
       {/* Layer 2: Giant 2.5D Magazine Typography Behind Subject Cutout */}
-      {depthText && (
+      {depthText && (compact || Boolean(fgUrl)) && (
         <div
           style={{
             position: "absolute",

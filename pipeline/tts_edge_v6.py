@@ -114,7 +114,7 @@ async def synth_beat_edge(text: str, voice: str, rate: str, out_mp3: Path) -> li
     return words
 
 
-async def synthesize_episode(slug: str, voice_override: str | None = None) -> int:
+async def synthesize_episode(slug: str, voice_override: str | None = None, rate_override: str | None = None) -> int:
     ep_dir = resolve_episode_dir(slug)
     slug = ep_dir.name
     ep_json = ep_dir / "episode.json"
@@ -124,7 +124,7 @@ async def synthesize_episode(slug: str, voice_override: str | None = None) -> in
 
     prof = CHANNEL_EDGE_PROFILES.get(channel, CHANNEL_EDGE_PROFILES["global-geo"])
     voice = voice_override or prof["voice"]
-    rate = prof["rate"]
+    rate = rate_override or prof["rate"]
     eq_mode = prof["eq"]
     pitch_ratio = float(prof["pitch_ratio"])
 
@@ -144,7 +144,9 @@ async def synthesize_episode(slug: str, voice_override: str | None = None) -> in
 
         for idx, b in enumerate(beats):
             txt = str(b.get("sayTts") or b.get("say") or b.get("narration") or b.get("headline") or "").strip()
-            pause_s = float(b.get("pauseAfter", 0.16 if idx < len(beats) - 1 else 0.28))
+            is_sleep = bool(rate and rate.startswith("-"))
+            default_pause = (1.35 if idx < len(beats) - 1 else 0.8) if is_sleep else (0.16 if idx < len(beats) - 1 else 0.28)
+            pause_s = float(b.get("pauseAfter", default_pause))
             mp3_p = td_path / f"b{idx:02d}.mp3"
             wav_p = td_path / f"b{idx:02d}.wav"
 
@@ -200,8 +202,9 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Edge Neural TTS v6 with Cinema EQ & Word Timings")
     ap.add_argument("slug")
     ap.add_argument("--voice", default=None)
+    ap.add_argument("--rate", default=None)
     args = ap.parse_args()
-    return asyncio.run(synthesize_episode(args.slug, args.voice))
+    return asyncio.run(synthesize_episode(args.slug, args.voice, args.rate))
 
 
 if __name__ == "__main__":

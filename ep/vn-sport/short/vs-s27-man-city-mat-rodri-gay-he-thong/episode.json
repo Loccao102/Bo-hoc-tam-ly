@@ -8,9 +8,22 @@
   "fps": 30,
   "totalFrames": 2100,
   "english_terms": [
-    "Man City", "Manchester City", "Rodri", "Pep Guardiola", "Kevin De Bruyne",
-    "Premier League", "Etihad", "Opta", "pressing", "Rest-Defense",
-    "Low Block", "half-space", "John Stones", "Arsenal", "Aston Villa", "Wolves"
+    "Man City",
+    "Manchester City",
+    "Rodri",
+    "Pep Guardiola",
+    "Kevin De Bruyne",
+    "Premier League",
+    "Etihad",
+    "Opta",
+    "pressing",
+    "Rest-Defense",
+    "Low Block",
+    "half-space",
+    "John Stones",
+    "Arsenal",
+    "Aston Villa",
+    "Wolves"
   ],
   "beats": [
     {
@@ -22,7 +35,11 @@
       "headline": "Mất Một Số 6 — Nhà Vô Địch Rơi Tỷ Lệ Thắng Hơn 12%",
       "statCallout": "TỬ HUYỆT RODRI",
       "narration": "Một cầu thủ chấn thương mà tỷ lệ thắng của nhà vô địch rơi thẳng hơn mười hai phần trăm. Điều gì khiến Rodri trở thành mắt xích không thể thay thế tại Man City?",
-      "highlight_words": ["Rodri", "mắt xích không thể thay thế", "Man City"],
+      "highlight_words": [
+        "Rodri",
+        "mắt xích không thể thay thế",
+        "Man City"
+      ],
       "asset_path": "art/vs-s27/etihad_stadium.jpg",
       "cutout_path": "art/vs-s27/rodri_cutout.png",
       "source_credit": "Wikimedia Commons · Rodri & Etihad Stadium",
@@ -33,9 +50,18 @@
         "newsHeadline": "Dữ liệu Opta vạch trần cú sốc: có Rodri thắng ~74%, vắng Rodri rơi thẳng xuống ~59%",
         "ticker": "TIN NÓNG SA BÀN 90'  ◆  CÓ RODRI: 2.37 ĐIỂM / TRẬN  ◆  VẮNG RODRI: 1.90 ĐIỂM / TRẬN  ◆  3 VAI TRÒ SỐ 6 ĐỘC NHẤT  ◆  ",
         "facts": [
-          { "label": "CÓ RODRI", "value": "74% THẮNG" },
-          { "label": "VẮNG RODRI", "value": "59% THẮNG" },
-          { "label": "CHUYỀN CHUẨN", "value": "92%+" }
+          {
+            "label": "CÓ RODRI",
+            "value": "74% THẮNG"
+          },
+          {
+            "label": "VẮNG RODRI",
+            "value": "59% THẮNG"
+          },
+          {
+            "label": "CHUYỀN CHUẨN",
+            "value": "92%+"
+          }
         ]
       }
     },
@@ -48,13 +74,27 @@
       "headline": "Sự Chênh Lệch Khổng Lồ Khi Có Và Vắng Rodri",
       "statCallout": "74% VS 59% TỶ LỆ THẮNG",
       "narration": "Số liệu Opta cho thấy sự chênh lệch khổng lồ. Có Rodri, Man City thắng hơn bảy mươi tư phần trăm số trận. Vắng anh, tỷ lệ thắng tụt xuống quanh năm mươi chín phần trăm và số bàn thua tăng vọt.",
-      "highlight_words": ["Opta", "Rodri", "Man City"],
+      "highlight_words": [
+        "Opta",
+        "Rodri",
+        "Man City"
+      ],
       "visualProps": {
         "title": "TỶ LỆ THẮNG PREMIER LEAGUE CỦA MAN CITY (OPTA)",
         "subtitle": "SO SÁNH TRỰC DIỆN KHI CÓ VS KHÔNG CÓ RODRI",
         "bars": [
-          { "label": "Có Rodri trong đội hình", "value": 74, "displayValue": "~74% (2.37 PPG)", "highlight": true },
-          { "label": "Vắng Rodri trong đội hình", "value": 59, "displayValue": "~59% (1.90 PPG)", "isDanger": true }
+          {
+            "label": "Có Rodri trong đội hình",
+            "value": 74,
+            "displayValue": "~74% (2.37 PPG)",
+            "highlight": true
+          },
+          {
+            "label": "Vắng Rodri trong đội hình",
+            "value": 59,
+            "displayValue": "~59% (1.90 PPG)",
+            "isDanger": true
+          }
         ]
       }
     },
@@ -67,7 +107,11 @@
       "headline": "Chuyền Chính Xác Trên 92% Dưới Áp Lực Cao",
       "statCallout": "3 CHỨC NĂNG ĐỘC NHẤT",
       "narration": "Bí mật nằm ở ba chức năng độc nhất mà chỉ mình Rodri gánh được cùng lúc. Anh đạt độ chính xác chuyền bóng trên chín mươi hai phần trăm dưới áp lực cao.",
-      "highlight_words": ["ba chức năng độc nhất", "Rodri", "chín mươi hai phần trăm"],
+      "highlight_words": [
+        "ba chức năng độc nhất",
+        "Rodri",
+        "chín mươi hai phần trăm"
+      ],
       "asset_path": "art/vs-s27/etihad_stadium.jpg",
       "cutout_path": "art/vs-s27/rodri_cutout.png",
       "source_credit": "Wikimedia Commons · Rodri & Etihad Stadium",
@@ -77,17 +121,45 @@
         "clubSeason": "MANCHESTER CITY · BALLON D'OR",
         "rating": "9.5",
         "axes": [
-          { "label": "Thoát pressing", "value": 96 },
-          { "label": "Chuyền xuyên tuyến", "value": 95 },
-          { "label": "Che chắn Rest-Def", "value": 97 },
-          { "label": "Sút xa Zone 14", "value": 89 },
-          { "label": "Thu hồi bóng", "value": 94 },
-          { "label": "Điều tiết nhịp", "value": 98 }
+          {
+            "label": "Thoát pressing",
+            "value": 96
+          },
+          {
+            "label": "Chuyền xuyên tuyến",
+            "value": 95
+          },
+          {
+            "label": "Che chắn Rest-Def",
+            "value": 97
+          },
+          {
+            "label": "Sút xa Zone 14",
+            "value": 89
+          },
+          {
+            "label": "Thu hồi bóng",
+            "value": 94
+          },
+          {
+            "label": "Điều tiết nhịp",
+            "value": 98
+          }
         ],
         "kpis": [
-          { "label": "CHUYỀN CHUẨN", "value": "92%+", "accent": true },
-          { "label": "BÀN THUA / TRẬN", "value": "0.8 GA" },
-          { "label": "ĐIỂM / TRẬN", "value": "2.37 PPG" }
+          {
+            "label": "CHUYỀN CHUẨN",
+            "value": "92%+",
+            "accent": true
+          },
+          {
+            "label": "BÀN THUA / TRẬN",
+            "value": "0.8 GA"
+          },
+          {
+            "label": "ĐIỂM / TRẬN",
+            "value": "2.37 PPG"
+          }
         ]
       }
     },
@@ -100,7 +172,11 @@
       "headline": "Xoay Hông Một Chạm & Bịt Kín Hai Nửa Khoảng Trống",
       "statCallout": "360° PRESS RESISTANCE",
       "narration": "Thứ nhất, anh xoay hông thoát pressing một chạm để mở hướng tấn công. Thứ hai, khi John Stones dâng cao, một mình Rodri kéo Rest-Defense bịt kín hai nửa khoảng trống trước ba trung vệ.",
-      "highlight_words": ["pressing", "John Stones", "Rest-Defense"],
+      "highlight_words": [
+        "pressing",
+        "John Stones",
+        "Rest-Defense"
+      ],
       "visualProps": {
         "matchTitle": "RODRI CHE CHẮN REST-DEFENSE TRƯỚC 3 TRUNG VỆ",
         "formation": "3-1-6 SHIELD",
@@ -108,25 +184,130 @@
         "awayXg": 0.55,
         "possessionHome": 67,
         "statNote": "1 NGƯỜI KHÓA 2 HALF-SPACE",
-        "telestratorNumbers": [16, 5],
+        "telestratorNumbers": [
+          16,
+          5
+        ],
         "ballPath": [
-          { "t": 0.0, "x": 26, "y": 50, "loft": 0.1 },
-          { "t": 0.4, "x": 44, "y": 50, "loft": 0.15 },
-          { "t": 1.0, "x": 66, "y": 32, "loft": 0.25 }
+          {
+            "t": 0.0,
+            "x": 26,
+            "y": 50,
+            "loft": 0.1
+          },
+          {
+            "t": 0.4,
+            "x": 44,
+            "y": 50,
+            "loft": 0.15
+          },
+          {
+            "t": 1.0,
+            "x": 66,
+            "y": 32,
+            "loft": 0.25
+          }
         ],
         "players": [
-          { "number": 2, "label": "RCB", "team": "home", "x": 26, "y": 24 },
-          { "number": 3, "label": "CB", "team": "home", "x": 24, "y": 50 },
-          { "number": 6, "label": "LCB", "team": "home", "x": 26, "y": 76 },
-          { "number": 16, "label": "RODRI", "team": "home", "keyframes": [{"t":0,"x":44,"y":50},{"t":0.5,"x":45,"y":38},{"t":1,"x":45,"y":62}] },
-          { "number": 5, "label": "STONES", "team": "home", "x": 58, "y": 62, "endX": 64, "endY": 60 },
-          { "number": 17, "label": "KDB", "team": "home", "x": 66, "y": 32 },
-          { "number": 9, "label": "ST", "team": "away", "x": 54, "y": 46 },
-          { "number": 10, "label": "CAM", "team": "away", "x": 50, "y": 58 }
+          {
+            "number": 2,
+            "label": "RCB",
+            "team": "home",
+            "x": 26,
+            "y": 24
+          },
+          {
+            "number": 3,
+            "label": "CB",
+            "team": "home",
+            "x": 24,
+            "y": 50
+          },
+          {
+            "number": 6,
+            "label": "LCB",
+            "team": "home",
+            "x": 26,
+            "y": 76
+          },
+          {
+            "number": 16,
+            "label": "RODRI",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 44,
+                "y": 50
+              },
+              {
+                "t": 0.5,
+                "x": 45,
+                "y": 38
+              },
+              {
+                "t": 1,
+                "x": 45,
+                "y": 62
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "label": "STONES",
+            "team": "home",
+            "x": 58,
+            "y": 62,
+            "endX": 64,
+            "endY": 60
+          },
+          {
+            "number": 17,
+            "label": "KDB",
+            "team": "home",
+            "x": 66,
+            "y": 32
+          },
+          {
+            "number": 9,
+            "label": "ST",
+            "team": "away",
+            "x": 54,
+            "y": 46
+          },
+          {
+            "number": 10,
+            "label": "CAM",
+            "team": "away",
+            "x": 50,
+            "y": 58
+          }
         ],
         "arrows": [
-          { "from": [44, 50], "to": [66, 32], "dashed": false, "label": "XOAY HÔNG MỞ BÓNG" },
-          { "from": [44, 34], "to": [44, 66], "dashed": true, "label": "QUÉT 2 HALF-SPACE" }
+          {
+            "from": [
+              44,
+              50
+            ],
+            "to": [
+              66,
+              32
+            ],
+            "dashed": false,
+            "label": "XOAY HÔNG MỞ BÓNG"
+          },
+          {
+            "from": [
+              44,
+              34
+            ],
+            "to": [
+              44,
+              66
+            ],
+            "dashed": true,
+            "label": "QUÉT 2 HALF-SPACE"
+          }
         ]
       }
     },
@@ -139,7 +320,11 @@
       "headline": "Mất Rodri — Trung Lộ Biến Thành Đường Cao Tốc Phản Công",
       "statCallout": "LỖ HỔNG ZONE 14",
       "narration": "Thứ ba, anh chuyền xuyên tuyến phá khối Low Block và sút xa kết liễu từ tuyến hai. Khi mất Rodri, khoảng trống trước hàng thủ lập tức biến thành đường cao tốc cho đối thủ phản công.",
-      "highlight_words": ["Low Block", "Rodri", "đường cao tốc"],
+      "highlight_words": [
+        "Low Block",
+        "Rodri",
+        "đường cao tốc"
+      ],
       "visualProps": {
         "matchTitle": "KHI VẮNG RODRI: PHẢN CÔNG XUYÊN TRUNG LỘ",
         "formation": "NO #6 ANCHOR",
@@ -147,24 +332,136 @@
         "awayXg": 1.98,
         "possessionHome": 58,
         "statNote": "THỦNG LƯỚI TĂNG TỪ 0.8 → 1.1+ / TRẬN",
-        "telestratorNumbers": [10, 9],
+        "telestratorNumbers": [
+          10,
+          9
+        ],
         "ballPath": [
-          { "t": 0.0, "x": 64, "y": 50, "loft": 0.1 },
-          { "t": 0.45, "x": 42, "y": 48, "loft": 0.2 },
-          { "t": 1.0, "x": 16, "y": 50, "loft": 0.3 }
+          {
+            "t": 0.0,
+            "x": 64,
+            "y": 50,
+            "loft": 0.1
+          },
+          {
+            "t": 0.45,
+            "x": 42,
+            "y": 48,
+            "loft": 0.2
+          },
+          {
+            "t": 1.0,
+            "x": 16,
+            "y": 50,
+            "loft": 0.3
+          }
         ],
         "players": [
-          { "number": 1, "label": "GK", "team": "home", "x": 8, "y": 50 },
-          { "number": 3, "label": "CB", "team": "home", "x": 22, "y": 38 },
-          { "number": 6, "label": "CB", "team": "home", "x": 22, "y": 62 },
-          { "number": 8, "label": "CM", "team": "home", "x": 54, "y": 30 },
-          { "number": 17, "label": "KDB", "team": "home", "x": 60, "y": 68 },
-          { "number": 10, "label": "OPP10", "team": "away", "keyframes": [{"t":0,"x":64,"y":50},{"t":0.5,"x":44,"y":48},{"t":1,"x":36,"y":48}] },
-          { "number": 9, "label": "OPP9", "team": "away", "keyframes": [{"t":0,"x":38,"y":52},{"t":0.5,"x":26,"y":50},{"t":1,"x":15,"y":50}] }
+          {
+            "number": 1,
+            "label": "GK",
+            "team": "home",
+            "x": 8,
+            "y": 50
+          },
+          {
+            "number": 3,
+            "label": "CB",
+            "team": "home",
+            "x": 22,
+            "y": 38
+          },
+          {
+            "number": 6,
+            "label": "CB",
+            "team": "home",
+            "x": 22,
+            "y": 62
+          },
+          {
+            "number": 8,
+            "label": "CM",
+            "team": "home",
+            "x": 54,
+            "y": 30
+          },
+          {
+            "number": 17,
+            "label": "KDB",
+            "team": "home",
+            "x": 60,
+            "y": 68
+          },
+          {
+            "number": 10,
+            "label": "OPP10",
+            "team": "away",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 64,
+                "y": 50
+              },
+              {
+                "t": 0.5,
+                "x": 44,
+                "y": 48
+              },
+              {
+                "t": 1,
+                "x": 36,
+                "y": 48
+              }
+            ]
+          },
+          {
+            "number": 9,
+            "label": "OPP9",
+            "team": "away",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 38,
+                "y": 52
+              },
+              {
+                "t": 0.5,
+                "x": 26,
+                "y": 50
+              },
+              {
+                "t": 1,
+                "x": 15,
+                "y": 50
+              }
+            ]
+          }
         ],
         "arrows": [
-          { "from": [64, 50], "to": [40, 48], "dashed": false, "label": "KHÔNG CÓ NGƯỜI CHẶN" },
-          { "from": [40, 48], "to": [16, 50], "dashed": true, "label": "ĐỐI MẶT THỦ MÔN" }
+          {
+            "from": [
+              64,
+              50
+            ],
+            "to": [
+              40,
+              48
+            ],
+            "dashed": false,
+            "label": "KHÔNG CÓ NGƯỜI CHẶN"
+          },
+          {
+            "from": [
+              40,
+              48
+            ],
+            "to": [
+              16,
+              50
+            ],
+            "dashed": true,
+            "label": "ĐỐI MẶT THỦ MÔN"
+          }
         ]
       }
     },
@@ -177,15 +474,35 @@
       "headline": "Thua Trắng Cả Ba Trận Khi Rodri Vắng Mặt",
       "statCallout": "WOLVES · ARSENAL · VILLA",
       "narration": "Ngay mùa hai nghìn không trăm hai mươi ba hai mươi tư, Rodri vắng mặt ba trận vì thẻ phạt. Kết quả là Man City thua trắng cả ba trước Wolves, Arsenal và Aston Villa.",
-      "highlight_words": ["Rodri", "Wolves", "Arsenal", "Aston Villa"],
+      "highlight_words": [
+        "Rodri",
+        "Wolves",
+        "Arsenal",
+        "Aston Villa"
+      ],
       "visualProps": {
         "title": "ĐIỂM TRUNG BÌNH / TRẬN CỦA MAN CITY (OPTA)",
         "subtitle": "NHỊP ĐỘ 38 VÒNG: CÓ RODRI VS VẮNG RODRI",
         "points": [
-          { "label": "21/22 (Có)", "value": 2.45 },
-          { "label": "22/23 (Có)", "value": 2.34, "callout": "ĂN BA" },
-          { "label": "23/24 (Có)", "value": 2.39, "callout": "VÔ ĐỊCH" },
-          { "label": "Khi vắng #16", "value": 1.90, "callout": "TỤT ĐÁY" }
+          {
+            "label": "21/22 (Có)",
+            "value": 2.45
+          },
+          {
+            "label": "22/23 (Có)",
+            "value": 2.34,
+            "callout": "ĂN BA"
+          },
+          {
+            "label": "23/24 (Có)",
+            "value": 2.39,
+            "callout": "VÔ ĐỊCH"
+          },
+          {
+            "label": "Khi vắng #16",
+            "value": 1.9,
+            "callout": "TỤT ĐÁY"
+          }
         ]
       }
     },
@@ -197,8 +514,11 @@
       "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
       "headline": "Số 6 Hiện Đại Có Quan Trọng Hơn Tiền Đạo 30 Bàn?",
       "statCallout": "78% VS 22%",
-      "narration": "Theo bạn, một số sáu hiện đại như Rodri có quan trọng hơn cả tiền đạo ghi ba mươi bàn? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé.",
-      "highlight_words": ["số sáu hiện đại", "Rodri"],
+      "narration": "Theo bạn, một số sáu hiện đại như Rodri có quan trọng hơn cả tiền đạo ghi ba mươi bàn? Hãy thả tim, bấm đăng ký kênh và bình luận góc nhìn của bạn bên dưới nhé. Nếu thấy hay, bạn hãy like và subscribe kênh Sa Bàn Chín Mươi Phút để đón xem tập tiếp theo nhé.",
+      "highlight_words": [
+        "số sáu hiện đại",
+        "Rodri"
+      ],
       "asset_path": "art/vs-s27/etihad_stadium.jpg",
       "source_credit": "Wikimedia Commons · Etihad Stadium",
       "visualProps": {

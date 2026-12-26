@@ -31,6 +31,7 @@ import { BoHocDiaLyV5 } from "../v5/channels/BoHocDiaLyV5";
 import { BoHocLichSuV5 } from "../v5/channels/BoHocLichSuV5";
 import { BoHocVanV5 } from "../v5/channels/BoHocVanV5";
 import { ChronosAndCrownV5 } from "../v5/channels/ChronosAndCrownV5";
+import { LikeSubscribeCtaV6 } from "../v5/LikeSubscribeCtaV6";
 import { AtlasAndAshVideo } from "./channels/AtlasAndAshVideo";
 import { BoBocGiaVideo } from "./channels/BoBocGiaVideo";
 import { BoHocLichSuVideo } from "./channels/BoHocLichSuVideo";
@@ -713,37 +714,91 @@ export const UniversalShowrunnerVideo: React.FC<UniversalShowrunnerVideoProps> =
   mode,
   noMusic = false,
 }) => {
-  /* Route to bespoke broadcast-grade channel compositions */
+  const { width, height } = useVideoConfig();
+  const isLongMode = mode ? mode === "long16x9" : width > height;
+  const chTheme = getChannelTheme(bundle.channel);
+  const ctaSurface: "light" | "dark" =
+    bundle.channel === "vn-teardown" || bundle.channel === "vn-lit" ? "light" : "dark";
+  const ctaOverlay = (
+    <LikeSubscribeCtaV6
+      channelName={chTheme.name}
+      lang={chTheme.lang}
+      surface={ctaSurface}
+      compact={!isLongMode}
+    />
+  );
+
+  /* Route to bespoke broadcast-grade channel compositions + Universal Like & Subscribe CTA */
   if (bundle.channel === "global-biz") {
-    return <LedgerAndLoreVideo bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return (
+      <AbsoluteFill>
+        <LedgerAndLoreVideo bundle={bundle} mode={mode} noMusic={noMusic} />
+        {ctaOverlay}
+      </AbsoluteFill>
+    );
   }
   if (bundle.channel === "global-geo") {
-    return <AtlasAndAshV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return (
+      <AbsoluteFill>
+        <AtlasAndAshV5 bundle={bundle} mode={mode} noMusic={noMusic} />
+        {ctaOverlay}
+      </AbsoluteFill>
+    );
   }
   if (bundle.channel === "vn-geo") {
-    return <BoHocDiaLyV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return (
+      <AbsoluteFill>
+        <BoHocDiaLyV5 bundle={bundle} mode={mode} noMusic={noMusic} />
+        {ctaOverlay}
+      </AbsoluteFill>
+    );
   }
   if (bundle.channel === "vn-sport") {
-    return <SaBan90Video bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return (
+      <AbsoluteFill>
+        <SaBan90Video bundle={bundle} mode={mode} noMusic={noMusic} />
+        {ctaOverlay}
+      </AbsoluteFill>
+    );
   }
   if (bundle.channel === "vn-history") {
-    return <BoHocLichSuV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return (
+      <AbsoluteFill>
+        <BoHocLichSuV5 bundle={bundle} mode={mode} noMusic={noMusic} />
+        {ctaOverlay}
+      </AbsoluteFill>
+    );
   }
   if (bundle.channel === "global-history") {
-    return <ChronosAndCrownV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return (
+      <AbsoluteFill>
+        <ChronosAndCrownV5 bundle={bundle} mode={mode} noMusic={noMusic} />
+        {ctaOverlay}
+      </AbsoluteFill>
+    );
   }
   if (bundle.channel === "vn-teardown") {
-    return <BoBocGiaVideo bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return (
+      <AbsoluteFill>
+        <BoBocGiaVideo bundle={bundle} mode={mode} noMusic={noMusic} />
+        {ctaOverlay}
+      </AbsoluteFill>
+    );
   }
   if (bundle.channel === "vn-lit") {
-    return <BoHocVanV5 bundle={bundle} mode={mode} noMusic={noMusic} />;
+    return (
+      <AbsoluteFill>
+        <BoHocVanV5 bundle={bundle} mode={mode} noMusic={noMusic} />
+        {ctaOverlay}
+      </AbsoluteFill>
+    );
   }
 
   const frame = useCurrentFrame();
-  const { width, height, durationInFrames } = useVideoConfig();
+  const { durationInFrames } = useVideoConfig();
 
-  const isLong = mode ? mode === "long16x9" : width > height;
-  const theme = getChannelTheme(bundle.channel);
+  const isLong = isLongMode;
+  const theme = chTheme;
   const progressPct = Math.min(100, Math.max(0, (frame / Math.max(1, durationInFrames)) * 100));
 
   const audioSrc = noMusic ? bundle.audioNoMusicFile : bundle.audioFile;

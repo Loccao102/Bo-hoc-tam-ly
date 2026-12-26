@@ -28,7 +28,13 @@ export type VisualModuleType =
   | "ExplodedLayer"
   | "CostBreakdown"
   | "NewspaperZoom"
-  | "SplitCompare";
+  | "SplitCompare"
+  | "ChapterCard"
+  | "ChronicleTimeline"
+  | "PowerDiagram"
+  | "ComicPanel"
+  | "DoodleComic"
+  | "GeoCrossSection";
 
 export type CowMood =
   | "strategist"

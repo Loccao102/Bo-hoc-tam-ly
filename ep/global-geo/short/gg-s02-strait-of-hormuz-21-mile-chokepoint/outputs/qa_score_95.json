@@ -1,0 +1,43 @@
+{
+  "episode_id": "GG-S02",
+  "slug": "gg-s02-strait-of-hormuz-21-mile-chokepoint",
+  "pre_score": 55,
+  "pre_max": 55,
+  "pre_issues": [],
+  "pre_meta": {
+    "breakdown": {
+      "schema_isolation": 10,
+      "hook_quality": 15,
+      "cta_like_sub": 10,
+      "tts_cleanliness": 10,
+      "visual_assets": 10
+    },
+    "word_count": 180,
+    "beat_count": 10
+  },
+  "post_score": 45,
+  "post_max": 45,
+  "total_score": 100,
+  "passed": true,
+  "post_issues": [],
+  "metrics": {
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 84.67,
+    "size_mb": 73.74,
+    "lufs": -14.4,
+    "true_peak_db": -3.9,
+    "lra": 1.5,
+    "contact_sheet": "ep/global-geo/short/gg-s02-strait-of-hormuz-21-mile-chokepoint/outputs/qa_contact_sheet.jpg"
+  },
+  "breakdown": {
+    "schema_isolation": 10,
+    "hook_quality": 15,
+    "cta_like_sub": 10,
+    "tts_cleanliness": 10,
+    "visual_assets": 10,
+    "video_cover": 15,
+    "audio_lufs": 15,
+    "visual_frames": 15
+  }
+}

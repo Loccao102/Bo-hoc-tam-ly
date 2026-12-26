@@ -1,0 +1,72 @@
+[
+  {
+    "beat_idx": 0,
+    "text": "Twenty percent of the world's petroleum squeezes through two shipping lanes each barely two miles wide.",
+    "start": 0.1,
+    "end": 7.341,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 1,
+    "text": "Welcome to the Strait of Hormuz , the razor-thin water gate separating Iran from Oman and the United Arab Emirates.",
+    "start": 7.791,
+    "end": 16.2161,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 2,
+    "text": "At its tightest bottleneck, this entire strait measures only twenty-one nautical miles from shore to shore.",
+    "start": 16.6661,
+    "end": 23.9623,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 3,
+    "text": "Shallow reefs force inbound and outbound supertankers into twin two-mile-wide corridors separated by a two-mile buffer.",
+    "start": 24.4123,
+    "end": 33.4084,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 4,
+    "text": "Every single day, roughly twenty-one million barrels of oil and a fifth of the world's liquefied natural gas transit right here.",
+    "start": 33.8584,
+    "end": 42.6648,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 5,
+    "text": "More than eighty percent of that crude sails east to power China, India, Japan, and South Korea.",
+    "start": 43.1148,
+    "end": 49.8668,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 6,
+    "text": "Saudi Arabia and the Emirates built overland pipelines to bypass Hormuz , yet spare pipeline capacity covers barely a fifth of that flow.",
+    "start": 50.3168,
+    "end": 60.6878,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 7,
+    "text": "Towering cliffs on Oman's Musandam Peninsula put tankers within easy reach of shore missiles and naval mines.",
+    "start": 61.1378,
+    "end": 69.8126,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 8,
+    "text": "One narrow stretch of water still holds veto power over the global economy.",
+    "start": 70.2626,
+    "end": 75.9559,
+    "pause_after": 0.45
+  },
+  {
+    "beat_idx": 9,
+    "text": "Drop a like, subscribe to Atlas and Ash, and tell us in the comments which chokepoint could break global trade next.",
+    "start": 76.4059,
+    "end": 84.2079,
+    "pause_after": 0.45
+  }
+]

@@ -1,0 +1,821 @@
+[
+  {
+    "beat_idx": 0,
+    "start": 0.0571,
+    "end": 2.4403,
+    "pause_after": 0.1905,
+    "text": "Tao muốn làm người lương thiện, Nhưng ai cho tao lương thiện?"
+  },
+  {
+    "beat_idx": 0,
+    "start": 2.6308,
+    "end": 6.8785,
+    "pause_after": 0.2095,
+    "text": "Trong ba giây, bạn có nhớ đây là câu hỏi xé lòng của nhân vật nào trong văn học Việt Nam không?"
+  },
+  {
+    "beat_idx": 1,
+    "start": 7.088,
+    "end": 11.9281,
+    "pause_after": 0.1905,
+    "text": "Đó là Chí Phèo, nhân vật bất hủ trong kiệt tác cùng tên của nhà văn Nam Cao năm một nghìn chín trăm bốn mươi mốt."
+  },
+  {
+    "beat_idx": 1,
+    "start": 12.1186,
+    "end": 16.1839,
+    "pause_after": 0.1905,
+    "text": "Hồi còn đi học, nhiều người trong chúng ta chỉ nhớ Chí Phèo qua vài dòng văn mẫu thuộc lòng."
+  },
+  {
+    "beat_idx": 1,
+    "start": 16.3744,
+    "end": 19.2782,
+    "pause_after": 0.1905,
+    "text": "Một gã say rượu rạch mặt ăn vạ, tối ngày chửi bới khắp làng."
+  },
+  {
+    "beat_idx": 1,
+    "start": 19.4687,
+    "end": 21.791,
+    "pause_after": 0.1905,
+    "text": "Thế nhưng, khi lớn lên đọc lại từng trang nguyên tác."
+  },
+  {
+    "beat_idx": 1,
+    "start": 21.9814,
+    "end": 26.4693,
+    "pause_after": 0.1905,
+    "text": "Ta mới giật mình nhận ra một sự thật đau lòng hơn nhiều: Chí Phèo vốn không hề sinh ra để làm quái vật."
+  },
+  {
+    "beat_idx": 1,
+    "start": 26.6598,
+    "end": 29.6046,
+    "pause_after": 0.1905,
+    "text": "Vậy ai mới thật sự là kẻ đã tạo ra con quỷ dữ làng Vũ Đại?"
+  },
+  {
+    "beat_idx": 1,
+    "start": 29.795,
+    "end": 33.877,
+    "pause_after": 0.2667,
+    "text": "Hôm nay, cùng Bò cất sách ôn thi sang một bên, và bước lại vào cuộc đời của Chí Phèo nhé."
+  },
+  {
+    "beat_idx": 2,
+    "start": 34.1436,
+    "end": 37.3668,
+    "pause_after": 0.1905,
+    "text": "Hồi thứ nhất mở cánh cổng làng Vũ Đại trước năm một nghìn chín trăm bốn mươi lăm."
+  },
+  {
+    "beat_idx": 2,
+    "start": 37.5572,
+    "end": 40.8758,
+    "pause_after": 0.2667,
+    "text": "Nơi đằng sau lũy tre yên bình là một bộ máy quyền lực chật hẹp và ngột ngạt."
+  },
+  {
+    "beat_idx": 3,
+    "start": 41.1425,
+    "end": 45.6097,
+    "pause_after": 0.1905,
+    "text": "Muốn hiểu vì sao một con người có thể bị nghiền nát, trước hết ta cần nhìn vào thế giới mà anh ta sống."
+  },
+  {
+    "beat_idx": 3,
+    "start": 45.8002,
+    "end": 49.6213,
+    "pause_after": 0.1905,
+    "text": "Làng Vũ Đại là hình bóng thu nhỏ của nông thôn miền Bắc trước năm một nghìn chín trăm bốn mươi lăm."
+  },
+  {
+    "beat_idx": 3,
+    "start": 49.8118,
+    "end": 53.994,
+    "pause_after": 0.2667,
+    "text": "Một nơi nhìn bên ngoài có vẻ yên bình, nhưng bên trong lại chia làm hai thế giới cách biệt hoàn toàn."
+  },
+  {
+    "beat_idx": 4,
+    "start": 54.2607,
+    "end": 59.9009,
+    "pause_after": 0.1905,
+    "text": "Ở tầng trên là nhóm cường hào địa chủ nắm trọn ruộng đất, tiền cho vay nặng lãi và giật dây cả bộ máy hành chính làng xã."
+  },
+  {
+    "beat_idx": 4,
+    "start": 60.0913,
+    "end": 62.7063,
+    "pause_after": 0.1905,
+    "text": "Đứng đầu là cụ Bá Kiến, người từng làm lý trưởng nhiều năm."
+  },
+  {
+    "beat_idx": 4,
+    "start": 62.8968,
+    "end": 67.1062,
+    "pause_after": 0.1905,
+    "text": "Nói cách dễ hiểu hôm nay thì chẳng khác nào một ông trùm địa phương nắm cả kinh tế lẫn luật lệ."
+  },
+  {
+    "beat_idx": 4,
+    "start": 67.2967,
+    "end": 72.5064,
+    "pause_after": 0.2667,
+    "text": "Dưới trướng cụ là đám tuần đinh, vốn là lực lượng canh gác giữ trật tự trong làng nhưng thực chất chỉ nghe lệnh nhà giàu."
+  },
+  {
+    "beat_idx": 5,
+    "start": 72.773,
+    "end": 78.1524,
+    "pause_after": 0.1905,
+    "text": "Còn ở tầng dưới là những người nông dân không một tấc đất cắm dùi, cả đời chỉ biết cúi đầu làm thuê, đóng sưu nộp thuế."
+  },
+  {
+    "beat_idx": 5,
+    "start": 78.3429,
+    "end": 83.623,
+    "pause_after": 0.1905,
+    "text": "Đáng nói hơn, ngay giữa đám địa chủ trong làng cũng ngầm đấu đá nhau rất khốc liệt để giành ghế và giành quyền thu thuế."
+  },
+  {
+    "beat_idx": 5,
+    "start": 83.8135,
+    "end": 85.9539,
+    "pause_after": 0.1905,
+    "text": "Điển hình như phe Bá Kiến đối đầu phe Đội Tảo."
+  },
+  {
+    "beat_idx": 5,
+    "start": 86.1444,
+    "end": 92.6289,
+    "pause_after": 0.2667,
+    "text": "Để dằn mặt đối thủ mà tay mình vẫn sạch, những kẻ cầm quyền ấy luôn cần một thứ: những gã liều mạng sẵn sàng làm công cụ đòi nợ thuê."
+  },
+  {
+    "beat_idx": 6,
+    "start": 92.8955,
+    "end": 94.9934,
+    "pause_after": 0.0762,
+    "text": "Hồi thứ hai quay về điểm xuất phát của Chí Phèo:"
+  },
+  {
+    "beat_idx": 6,
+    "start": 95.0696,
+    "end": 98.8875,
+    "pause_after": 0.2667,
+    "text": "từ đứa trẻ bị bỏ rơi ở cái lò gạch cũ đến anh canh điền năm hai mươi tuổi hiền như đất."
+  },
+  {
+    "beat_idx": 7,
+    "start": 99.1542,
+    "end": 103.6531,
+    "pause_after": 0.1905,
+    "text": "Chí Phèo bước vào cuộc đời này mà không có bất kỳ thứ gì: không cha, không mẹ, không cả một ngày sinh."
+  },
+  {
+    "beat_idx": 7,
+    "start": 103.8436,
+    "end": 109.809,
+    "pause_after": 0.2667,
+    "text": "Một buổi sáng, người ta thấy đứa bé sơ sinh nằm trần truồng trong chiếc váy đụp cũ, bị bỏ rơi ngoài cái lò gạch vắng người ở rìa làng."
+  },
+  {
+    "beat_idx": 8,
+    "start": 110.0756,
+    "end": 114.8351,
+    "pause_after": 0.1905,
+    "text": "Một anh đi thả ống lươn nhặt cậu bé về, rồi từ đó tuổi thơ của Chí cứ chuyền tay hết người này đến người khác."
+  },
+  {
+    "beat_idx": 8,
+    "start": 115.0256,
+    "end": 119.8044,
+    "pause_after": 0.1905,
+    "text": "Từ bà góa mù, sang bác phó cối không con, rồi lớn lên nhờ cơm thừa canh cặn của cả làng Vũ Đại."
+  },
+  {
+    "beat_idx": 8,
+    "start": 119.9949,
+    "end": 124.4219,
+    "pause_after": 0.2667,
+    "text": "Nghe một tuổi thơ chông chênh như thế, có lẽ nhiều người sẽ nghĩ lớn lên cậu bé ấy hẳn sớm hư hỏng."
+  },
+  {
+    "beat_idx": 9,
+    "start": 124.6886,
+    "end": 127.2479,
+    "pause_after": 0.1905,
+    "text": "Nhưng Nam Cao lại viết một sự thật khiến người đọc phải chững lại."
+  },
+  {
+    "beat_idx": 9,
+    "start": 127.4384,
+    "end": 131.3467,
+    "pause_after": 0.1905,
+    "text": "Năm hai mươi tuổi, Chí Phèo là một anh thanh niên khỏe mạnh, chăm chỉ và hiền lành như đất."
+  },
+  {
+    "beat_idx": 9,
+    "start": 131.5371,
+    "end": 136.7269,
+    "pause_after": 0.2667,
+    "text": "Anh đi làm canh điền cho nhà Lý Kiến, tức là cày thuê cuốc mướn trên ruộng nhà địa chủ vì không có đất riêng."
+  },
+  {
+    "beat_idx": 10,
+    "start": 136.9935,
+    "end": 143.1966,
+    "pause_after": 0.1905,
+    "text": "Ở tuổi hai mươi, cái tuổi mà ai cũng từng ấp ủ những ước mơ trong trẻo đầu đời, ước mơ của Chí Phèo giản dị đến mức nghe mà thương."
+  },
+  {
+    "beat_idx": 10,
+    "start": 143.387,
+    "end": 149.4828,
+    "pause_after": 0.1905,
+    "text": "Anh chỉ mong có một gia đình nhỏ: chồng cuốc mướn cày thuê, vợ dệt vải, bỏ lợn nuôi làm vốn, khá giả thì mua dăm ba sào ruộng."
+  },
+  {
+    "beat_idx": 10,
+    "start": 149.6732,
+    "end": 152.9088,
+    "pause_after": 0.2667,
+    "text": "Không tham vọng lớn lao, không hại đến ai, chỉ mong sống một đời tử tế."
+  },
+  {
+    "beat_idx": 11,
+    "start": 153.1754,
+    "end": 157.3815,
+    "pause_after": 0.1905,
+    "text": "Nam Cao còn cài vào một chi tiết rất nhỏ nhưng cực kỳ đắt giá để chứng minh phẩm giá của Chí."
+  },
+  {
+    "beat_idx": 11,
+    "start": 157.572,
+    "end": 162.4523,
+    "pause_after": 0.1905,
+    "text": "Khi bị bà Ba, người vợ trẻ của Bá Kiến, gọi lên buồng bóp chân, Chí không hề nhân cơ hội lấy lòng nhà chủ."
+  },
+  {
+    "beat_idx": 11,
+    "start": 162.6428,
+    "end": 164.6696,
+    "pause_after": 0.1905,
+    "text": "Ngược lại, anh chỉ thấy nhục nhã và ghê sợ."
+  },
+  {
+    "beat_idx": 11,
+    "start": 164.8601,
+    "end": 169.4453,
+    "pause_after": 0.2667,
+    "text": "Một chàng trai nghèo mà vẫn biết thấy nhục trước điều sai trái, thì sao có thể gọi là lưu manh bẩm sinh được."
+  },
+  {
+    "beat_idx": 12,
+    "start": 169.712,
+    "end": 174.7139,
+    "pause_after": 0.1905,
+    "text": "Thế nhưng, chỉ vì cơn ghen vô cớ của Bá Kiến, toàn bộ giấc mơ tuổi hai mươi ấy sụp đổ chỉ sau một đêm."
+  },
+  {
+    "beat_idx": 12,
+    "start": 174.9044,
+    "end": 177.2558,
+    "pause_after": 0.1905,
+    "text": "Không cần bằng chứng, chẳng có phiên tòa công bằng nào."
+  },
+  {
+    "beat_idx": 12,
+    "start": 177.4463,
+    "end": 181.8011,
+    "pause_after": 0.2667,
+    "text": "Ông trùm làng Vũ Đại dùng tiền và quan hệ đẩy thẳng anh canh điền hiền lành vào nhà tù thực dân."
+  },
+  {
+    "beat_idx": 13,
+    "start": 182.0678,
+    "end": 188.6353,
+    "pause_after": 0.2667,
+    "text": "Hồi thứ ba phơi bày cỗ máy đã đúc ra con quỷ dữ: bảy tám năm nhà tù thực dân và nghệ thuật thao túng mềm nắn rắn buông của Bá Kiến."
+  },
+  {
+    "beat_idx": 14,
+    "start": 188.902,
+    "end": 191.1028,
+    "pause_after": 0.1905,
+    "text": "Bảy tám năm sau, cánh cổng nhà tù mở ra."
+  },
+  {
+    "beat_idx": 14,
+    "start": 191.2932,
+    "end": 196.8369,
+    "pause_after": 0.1905,
+    "text": "Cần hiểu rằng nhà tù thời thực dân trước năm một nghìn chín trăm bốn mươi lăm không phải nơi để cải tạo giúp người ta làm lại cuộc đời."
+  },
+  {
+    "beat_idx": 14,
+    "start": 197.0273,
+    "end": 199.0678,
+    "pause_after": 0.1905,
+    "text": "Với những người nông dân vô tội bị đẩy vào oan ức."
+  },
+  {
+    "beat_idx": 14,
+    "start": 199.2583,
+    "end": 203.4324,
+    "pause_after": 0.2667,
+    "text": "Đó là một lò luyện biến người hiền thành kẻ lì lợm, đầy hận thù và mất hết niềm tin vào công lý."
+  },
+  {
+    "beat_idx": 15,
+    "start": 203.699,
+    "end": 207.6323,
+    "pause_after": 0.1905,
+    "text": "Ngày Chí Phèo bước chân trở lại làng Vũ Đại, chẳng còn ai nhận ra anh canh điền năm xưa nữa."
+  },
+  {
+    "beat_idx": 15,
+    "start": 207.8228,
+    "end": 213.2381,
+    "pause_after": 0.1905,
+    "text": "Đầu trọc lốc, răng cạo trắng hớn, mặt đen cơng cơng chằng chịt vết rạch, ngực phanh đầy những hình xăm trổ."
+  },
+  {
+    "beat_idx": 15,
+    "start": 213.4286,
+    "end": 217.7425,
+    "pause_after": 0.2667,
+    "text": "Nhà tù không chỉ xóa mất khuôn mặt cũ của anh, mà còn nghiền nát luôn cả phần người bên trong."
+  },
+  {
+    "beat_idx": 16,
+    "start": 218.0091,
+    "end": 224.0358,
+    "pause_after": 0.1905,
+    "text": "Chí Phèo mở màn cho kiếp sống mới bằng tiếng chửi kinh điển của văn học Việt Nam: hắn chửi trời, chửi đời, chửi cả làng Vũ Đại."
+  },
+  {
+    "beat_idx": 16,
+    "start": 224.2263,
+    "end": 228.2671,
+    "pause_after": 0.1905,
+    "text": "Nhưng điều đau nhất sau tiếng chửi ấy không phải sự hung hãn, mà là sự im lặng tuyệt đối."
+  },
+  {
+    "beat_idx": 16,
+    "start": 228.4576,
+    "end": 233.5585,
+    "pause_after": 0.2667,
+    "text": "Không một ai buồn chửi lại hắn, bởi từ giây phút đó, cả làng đã ngầm gạch tên Chí Phèo ra khỏi hàng ngũ con người."
+  },
+  {
+    "beat_idx": 17,
+    "start": 233.8251,
+    "end": 238.4614,
+    "pause_after": 0.1905,
+    "text": "Rồi Chí cầm vỏ chai sang tận cổng nhà Bá Kiến, rạch mặt ăn vạ để đòi lại món nợ máu năm xưa."
+  },
+  {
+    "beat_idx": 17,
+    "start": 238.6519,
+    "end": 241.9458,
+    "pause_after": 0.1905,
+    "text": "Và đây chính là lúc Nam Cao cho thấy sự cao tay đáng sợ của Bá Kiến."
+  },
+  {
+    "beat_idx": 17,
+    "start": 242.1363,
+    "end": 245.5931,
+    "pause_after": 0.1905,
+    "text": "Cụ Bá không hề hò hét gọi tuần đinh ra đánh đuổi, bởi cụ hiểu rõ nguyên tắc."
+  },
+  {
+    "beat_idx": 17,
+    "start": 245.7836,
+    "end": 248.7326,
+    "pause_after": 0.2667,
+    "text": "Mềm nắn rắn buông, nắm người có tóc chứ ai đi nắm kẻ trọc đầu."
+  },
+  {
+    "beat_idx": 18,
+    "start": 248.9992,
+    "end": 253.3024,
+    "pause_after": 0.1905,
+    "text": "Chỉ trong vài phút, Bá Kiến đã bẻ lái hoàn toàn cơn phẫn nộ của Chí bằng ba nước cờ lạnh lùng."
+  },
+  {
+    "beat_idx": 18,
+    "start": 253.4929,
+    "end": 257.2714,
+    "pause_after": 0.1905,
+    "text": "Đầu tiên, cụ lớn tiếng quát mắng đám vợ con để vuốt ve cái tôi của kẻ đang nằm vạ."
+  },
+  {
+    "beat_idx": 18,
+    "start": 257.4619,
+    "end": 260.8372,
+    "pause_after": 0.1905,
+    "text": "Tiếp theo, cụ cười xòa, vỗ vai gọi Chí bằng anh, nhận họ hàng xa."
+  },
+  {
+    "beat_idx": 18,
+    "start": 261.0277,
+    "end": 264.3437,
+    "pause_after": 0.2667,
+    "text": "Cuối cùng, cụ mời vào nhà giết gà, uống rượu rồi dúi cho đồng bạc tiêu vặt."
+  },
+  {
+    "beat_idx": 19,
+    "start": 264.6104,
+    "end": 270.2482,
+    "pause_after": 0.1905,
+    "text": "Với một người cả đời bị khinh rẻ như cỏ rác, nay bỗng được ông trùm quyền lực nhất làng vỗ vai gọi anh và cho tiền uống rượu."
+  },
+  {
+    "beat_idx": 19,
+    "start": 270.4387,
+    "end": 272.2992,
+    "pause_after": 0.1905,
+    "text": "Cơn hận trong Chí tan biến lúc nào không hay."
+  },
+  {
+    "beat_idx": 19,
+    "start": 272.4897,
+    "end": 275.3158,
+    "pause_after": 0.1905,
+    "text": "Ngay sau đó, Bá Kiến cắt cho Chí một mảnh vườn nhỏ ven sông."
+  },
+  {
+    "beat_idx": 19,
+    "start": 275.5063,
+    "end": 280.9019,
+    "pause_after": 0.1905,
+    "text": "Biến kẻ thù nguy hiểm nhất thành con dao đòi nợ thuê trong tay áo mình, như lần sai Chí sang dằn mặt phe Đội Tảo."
+  },
+  {
+    "beat_idx": 19,
+    "start": 281.0924,
+    "end": 287.8058,
+    "pause_after": 0.2667,
+    "text": "Từ đó, Chí Phèo trở thành con quỷ dữ của làng Vũ Đại, sống bám vào nỗi sợ của dân làng và đồng tiền của kẻ từng hủy hoại đời mình."
+  },
+  {
+    "beat_idx": 20,
+    "start": 288.0725,
+    "end": 291.4323,
+    "pause_after": 0.1905,
+    "text": "Hồi thứ tư lắng lại ở đêm trăng vườn chuối và buổi sáng tỉnh rượu kỳ diệu."
+  },
+  {
+    "beat_idx": 20,
+    "start": 291.6228,
+    "end": 294.7918,
+    "pause_after": 0.2667,
+    "text": "Nơi một bát cháo hành đơn sơ đã đánh thức con người ngủ quên gần hai mươi năm."
+  },
+  {
+    "beat_idx": 21,
+    "start": 295.0585,
+    "end": 299.1676,
+    "pause_after": 0.1905,
+    "text": "Nếu câu chuyện dừng lại ở đó, Chí Phèo sẽ chỉ là một hồ sơ buồn về một kẻ sa ngã."
+  },
+  {
+    "beat_idx": 21,
+    "start": 299.3581,
+    "end": 305.127,
+    "pause_after": 0.1905,
+    "text": "Nhưng thiên tài của Nam Cao nằm ở cú chuyển nhịp sau đó: cuộc gặp gỡ tình cờ trong đêm trăng vườn chuối giữa Chí Phèo và Thị Nở."
+  },
+  {
+    "beat_idx": 21,
+    "start": 305.3175,
+    "end": 309.1388,
+    "pause_after": 0.2667,
+    "text": "Người đàn bà xấu xí, ngẩn ngơ và cũng bị cả làng gạt ra ngoài rìa chẳng khác gì hắn."
+  },
+  {
+    "beat_idx": 22,
+    "start": 309.4054,
+    "end": 311.9947,
+    "pause_after": 0.1905,
+    "text": "Khoảnh khắc đẹp mà xót xa nhất đến vào buổi sáng hôm sau."
+  },
+  {
+    "beat_idx": 22,
+    "start": 312.1851,
+    "end": 315.957,
+    "pause_after": 0.1905,
+    "text": "Sau trận cảm nặng, lần đầu tiên kể từ ngày ra tù, Chí Phèo tỉnh rượu hoàn toàn."
+  },
+  {
+    "beat_idx": 22,
+    "start": 316.1474,
+    "end": 321.153,
+    "pause_after": 0.1905,
+    "text": "Nằm trong túp lều tối, hắn bỗng nghe thấy những âm thanh bình dị mà suốt nhiều năm qua hơi men đã bịt kín tai hắn."
+  },
+  {
+    "beat_idx": 22,
+    "start": 321.3434,
+    "end": 326.5893,
+    "pause_after": 0.2667,
+    "text": "Tiếng chim hót ngoài kia, tiếng anh thuyền chài gõ mái chèo đuổi cá, tiếng những người đàn bà đi chợ nói chuyện với nhau."
+  },
+  {
+    "beat_idx": 23,
+    "start": 326.856,
+    "end": 330.3434,
+    "pause_after": 0.1905,
+    "text": "Những thanh âm đời thường ấy bỗng kéo tuột Chí Phèo quay về giấc mơ năm hai mươi tuổi."
+  },
+  {
+    "beat_idx": 23,
+    "start": 330.5339,
+    "end": 335.8372,
+    "pause_after": 0.1905,
+    "text": "Hắn lần đầu biết thấy buồn, thấy cô độc và sợ hãi tuổi già, sợ một ngày nào đó chết lạnh lẽo một mình không ai hay."
+  },
+  {
+    "beat_idx": 23,
+    "start": 336.0277,
+    "end": 339.9349,
+    "pause_after": 0.2667,
+    "text": "Đúng khoảnh khắc tâm hồn đóng băng ấy vừa hé mở, Thị Nở bước vào cùng bát cháo hành nóng hổi."
+  },
+  {
+    "beat_idx": 24,
+    "start": 340.2015,
+    "end": 343.9719,
+    "pause_after": 0.1905,
+    "text": "Trong toàn bộ văn học Việt Nam, hiếm có chi tiết nào mộc mạc mà chạm sâu đến thế."
+  },
+  {
+    "beat_idx": 24,
+    "start": 344.1624,
+    "end": 349.7767,
+    "pause_after": 0.1905,
+    "text": "Nam Cao viết rất khẽ: mắt hắn hình như ươn ướt, bởi vì lần này là lần thứ nhất trong đời hắn được một người đàn bà cho."
+  },
+  {
+    "beat_idx": 24,
+    "start": 349.9671,
+    "end": 353.5152,
+    "pause_after": 0.1905,
+    "text": "Suốt hơn bốn mươi năm, muốn có miếng ăn Chí chỉ có thể cướp giật hoặc dọa nạt."
+  },
+  {
+    "beat_idx": 24,
+    "start": 353.7057,
+    "end": 357.7918,
+    "pause_after": 0.1905,
+    "text": "Bát cháo hành nóng ấy không chỉ giải cảm cho thân xác, mà còn giải độc cho cả linh hồn hắn."
+  },
+  {
+    "beat_idx": 24,
+    "start": 357.9823,
+    "end": 360.0823,
+    "pause_after": 0.1905,
+    "text": "Chí thèm lương thiện, muốn làm hòa với mọi người."
+  },
+  {
+    "beat_idx": 24,
+    "start": 360.2728,
+    "end": 365.1096,
+    "pause_after": 0.2667,
+    "text": "Và buột miệng hỏi câu vừa vụng về vừa thương đến thắt lòng: Hay là mình sang đây ở với tớ một nhà cho vui."
+  },
+  {
+    "beat_idx": 25,
+    "start": 365.3763,
+    "end": 367.3176,
+    "pause_after": 0.1905,
+    "text": "Hồi cuối khép lại năm ngày hạnh phúc ngắn ngủi."
+  },
+  {
+    "beat_idx": 25,
+    "start": 367.5081,
+    "end": 371.7606,
+    "pause_after": 0.2667,
+    "text": "Đối diện với bức tường định kiến của cả làng Vũ Đại và vòng lặp ám ảnh mang tên cái lò gạch cũ."
+  },
+  {
+    "beat_idx": 26,
+    "start": 372.0272,
+    "end": 375.1171,
+    "pause_after": 0.1905,
+    "text": "Nhưng ánh sáng vừa nhen nhóm ấy đã bị dập tắt chỉ sau đúng năm ngày."
+  },
+  {
+    "beat_idx": 26,
+    "start": 375.3076,
+    "end": 379.8312,
+    "pause_after": 0.1905,
+    "text": "Khi Thị Nở về hỏi ý kiến bà cô, câu trả lời lạnh ngắt vang lên: đàn ông chết hết cả rồi sao."
+  },
+  {
+    "beat_idx": 26,
+    "start": 380.0217,
+    "end": 383.5371,
+    "pause_after": 0.1905,
+    "text": "Mà lại đi đâm đầu lấy một thằng không cha, chỉ có một nghề là rạch mặt ăn vạ."
+  },
+  {
+    "beat_idx": 26,
+    "start": 383.7276,
+    "end": 389.5401,
+    "pause_after": 0.1905,
+    "text": "Thực ra, bà cô Thị Nở không chỉ là một cá nhân cay nghiệt; bà chính là tiếng nói đại diện cho bức tường định kiến của cả làng Vũ Đại."
+  },
+  {
+    "beat_idx": 26,
+    "start": 389.7306,
+    "end": 395.2523,
+    "pause_after": 0.2667,
+    "text": "Xã hội ấy rất giỏi biến người hiền thành quỷ dữ, nhưng lại khóa chặt mọi cánh cửa khi con quỷ ấy muốn quay đầu làm người."
+  },
+  {
+    "beat_idx": 27,
+    "start": 395.519,
+    "end": 397.6841,
+    "pause_after": 0.1905,
+    "text": "Thị Nở trút hết lời bà cô lên Chí rồi bỏ về."
+  },
+  {
+    "beat_idx": 27,
+    "start": 397.8746,
+    "end": 401.1813,
+    "pause_after": 0.1905,
+    "text": "Chí ngồi chết lặng, trong không khí dường như vẫn còn thoang thoảng mùi cháo hành."
+  },
+  {
+    "beat_idx": 27,
+    "start": 401.3718,
+    "end": 405.6725,
+    "pause_after": 0.1905,
+    "text": "Hắn rót rượu uống để quên đi, nhưng đau đớn thay, càng uống lại càng tỉnh, càng tỉnh lại càng đau."
+  },
+  {
+    "beat_idx": 27,
+    "start": 405.863,
+    "end": 407.0882,
+    "pause_after": 0.1905,
+    "text": "Rồi hắn xách dao ra đi."
+  },
+  {
+    "beat_idx": 27,
+    "start": 407.2787,
+    "end": 411.4335,
+    "pause_after": 0.1905,
+    "text": "Chi tiết thiên tài nhất của Nam Cao nằm ở bước chân ấy: ban đầu Chí định sang nhà Thị Nở."
+  },
+  {
+    "beat_idx": 27,
+    "start": 411.624,
+    "end": 415.0942,
+    "pause_after": 0.2667,
+    "text": "Nhưng bước chân của một người vừa tỉnh thức lại tự động rẽ thẳng đến cổng nhà Bá Kiến."
+  },
+  {
+    "beat_idx": 28,
+    "start": 415.3609,
+    "end": 417.7285,
+    "pause_after": 0.1905,
+    "text": "Hắn gạt phăng đồng năm hào cụ Bá định ném ra bịt miệng."
+  },
+  {
+    "beat_idx": 28,
+    "start": 417.919,
+    "end": 421.5956,
+    "pause_after": 0.1905,
+    "text": "Rồi gào lên câu hỏi chấn động suốt hơn tám mươi năm: Tao muốn làm người lương thiện!"
+  },
+  {
+    "beat_idx": 28,
+    "start": 421.7861,
+    "end": 422.1537,
+    "pause_after": 0.1905,
+    "text": "Không được!"
+  },
+  {
+    "beat_idx": 28,
+    "start": 422.3442,
+    "end": 423.2097,
+    "pause_after": 0.1905,
+    "text": "Ai cho tao lương thiện?"
+  },
+  {
+    "beat_idx": 28,
+    "start": 423.4002,
+    "end": 425.8549,
+    "pause_after": 0.1905,
+    "text": "Làm thế nào cho mất được những vết mảnh chai trên mặt này?"
+  },
+  {
+    "beat_idx": 28,
+    "start": 426.0453,
+    "end": 428.9882,
+    "pause_after": 0.1905,
+    "text": "Lưỡi dao kết liễu Bá Kiến, rồi Chí tự kết thúc cuộc đời mình."
+  },
+  {
+    "beat_idx": 28,
+    "start": 429.1787,
+    "end": 430.7816,
+    "pause_after": 0.1905,
+    "text": "Nghe tin, Thị Nở nhìn nhanh xuống bụng."
+  },
+  {
+    "beat_idx": 28,
+    "start": 430.9721,
+    "end": 435.3081,
+    "pause_after": 0.1905,
+    "text": "Và trong đầu thoáng hiện ra hình ảnh một cái lò gạch cũ bỏ không, xa nhà cửa và vắng người lại qua."
+  },
+  {
+    "beat_idx": 28,
+    "start": 435.4986,
+    "end": 439.5983,
+    "pause_after": 0.1905,
+    "text": "Bá Kiến chết đi thì vẫn còn Lý Cường lên thay; khi bộ máy áp bức và định kiến chưa đổi."
+  },
+  {
+    "beat_idx": 28,
+    "start": 439.7888,
+    "end": 442.617,
+    "pause_after": 0.2667,
+    "text": "Cái lò gạch cũ vẫn sẵn sàng đúc ra những Chí Phèo tiếp theo."
+  },
+  {
+    "beat_idx": 29,
+    "start": 442.8837,
+    "end": 446.9062,
+    "pause_after": 0.0762,
+    "text": "Hơn tám mươi năm đã trôi qua, chức lý trưởng hay nhà tù thực dân đã lùi vào quá khứ,"
+  },
+  {
+    "beat_idx": 29,
+    "start": 446.9824,
+    "end": 449.2861,
+    "pause_after": 0.1905,
+    "text": "nhưng đọc lại Chí Phèo hôm nay ta vẫn thấy nhói lòng."
+  },
+  {
+    "beat_idx": 29,
+    "start": 449.4766,
+    "end": 455.0457,
+    "pause_after": 0.1905,
+    "text": "Bởi câu chuyện của Nam Cao nhắc chúng ta một điều chưa bao giờ cũ: đôi khi điều đáng sợ nhất không phải sai lầm của một con người."
+  },
+  {
+    "beat_idx": 29,
+    "start": 455.2362,
+    "end": 458.3881,
+    "pause_after": 0.1905,
+    "text": "Mà là sự lạnh lùng của đám đông khi đóng sập cơ hội làm lại của họ."
+  },
+  {
+    "beat_idx": 29,
+    "start": 458.5786,
+    "end": 463.2296,
+    "pause_after": 0.1905,
+    "text": "Và nếu Chí Phèo là bi kịch của người nông dân bị đẩy tới mức hóa thành quỷ dữ, thì chỉ hai năm sau."
+  },
+  {
+    "beat_idx": 29,
+    "start": 463.4201,
+    "end": 467.6902,
+    "pause_after": 0.1905,
+    "text": "Cũng chính ngòi bút Nam Cao lại viết về một ông lão chọn cách giữ trọn phẩm giá đến phút cuối cùng."
+  },
+  {
+    "beat_idx": 29,
+    "start": 467.8807,
+    "end": 470.8017,
+    "pause_after": 0.1905,
+    "text": "Thà ăn bả chó tự sát chứ nhất quyết không bán mảnh vườn của con."
+  },
+  {
+    "beat_idx": 29,
+    "start": 470.9922,
+    "end": 473.4461,
+    "pause_after": 0.1905,
+    "text": "Tập sau, cùng Bò bước vào căn nhà nghèo của Lão Hạc nhé."
+  },
+  {
+    "beat_idx": 29,
+    "start": 473.6366,
+    "end": 476.2681,
+    "pause_after": 0.1905,
+    "text": "Còn hôm nay, khoảnh khắc nào trong Chí Phèo khiến bạn day dứt nhất?"
+  },
+  {
+    "beat_idx": 29,
+    "start": 476.4586,
+    "end": 480.571,
+    "pause_after": 0.4,
+    "text": "Hãy bấm thích, đăng ký kênh Bò Học Văn và chia sẻ suy nghĩ của bạn dưới phần bình luận nhé."
+  }
+]

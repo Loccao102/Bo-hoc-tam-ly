@@ -13,6 +13,7 @@ import { ActiveEpisodeBundle, AlignedBeat, CaptionChunk } from "../types";
 import { BaoMascot } from "./BaoMascot";
 import { BAO_FONT, BAO_PALETTE, BAO_SAFE_ZONES, cleanDisplayText, LocCaoFontStyles } from "./baoTheme";
 import { LocCaoSceneRenderer } from "./LocCaoMotionScenes";
+import { LikeSubscribeCtaV6 } from "../v5/LikeSubscribeCtaV6";
 
 /**
  * Animated architectural drafting grid + subtle depth parallax + twist spotlight backdrop.
@@ -522,6 +523,8 @@ export const LocCaoVideo: React.FC<LocCaoVideoProps> = ({ bundle, noMusic = fals
         totalSec={bundle.totalSec || Math.max(1, bundle.totalFrames / fps)}
         mouthVal={mouthVal}
       />
+
+      <LikeSubscribeCtaV6 channelName={hudBrand} lang="vi" surface="dark" compact={true} />
     </AbsoluteFill>
   );
 };

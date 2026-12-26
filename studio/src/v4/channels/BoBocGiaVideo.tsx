@@ -17,6 +17,18 @@ import { ParallaxArchive25D } from "../../v5/engines/history/ParallaxArchive25D"
 import { AnimatedBarChartV5 } from "../../v5/engines/editorial/AnimatedBarChartV5";
 import { NewspaperZoomV5 } from "../../v5/engines/editorial/NewspaperZoomV5";
 import {
+  UniversalExplodedStageV6,
+  UniversalMarkupDuelV6,
+  UniversalSupplyChainV6,
+  UniversalReceiptRollV6,
+} from "../../v5/engines/teardown/UniversalTeardownV6";
+import {
+  CinemaPhotoHookV11,
+  SplitTruthWipeV11,
+  OdometerShockV11,
+  CheatCodeCardV11,
+} from "../../v5/engines/teardown/TeardownCinemaV11";
+import {
   COW_MOOD_MAP,
   CowMood,
   ShowrunnerBeat,
@@ -1584,9 +1596,75 @@ const renderCartoonModule = (bundle: ShowrunnerBundle, beat: ExtendedBeat, compa
   if (sceneType === "cup_split_outro") {
     return <CartoonCupSplitOutro bundle={bundle} beat={beat} compact={compact} />;
   }
+  if (sceneType === "markup_duel") {
+    return (
+      <UniversalMarkupDuelV6
+        title={vp.title || beat.headline}
+        leftLabel={vp.leftLabel}
+        leftSub={vp.leftSub}
+        leftPrice={vp.leftPrice}
+        rightLabel={vp.rightLabel}
+        rightSub={vp.rightSub}
+        rightPrice={vp.rightPrice}
+        stampText={vp.stampText}
+        bottomTakeaway={vp.bottomTakeaway || beat.keypoints?.[0]}
+        compact={compact}
+      />
+    );
+  }
+  if (sceneType === "supply_chain") {
+    return (
+      <UniversalSupplyChainV6
+        title={vp.title || beat.headline}
+        nodes={vp.nodes}
+        compact={compact}
+      />
+    );
+  }
+  if (sceneType === "receipt_roll") {
+    return (
+      <UniversalReceiptRollV6
+        shopName={vp.shopName}
+        itemName={vp.itemName || beat.headline}
+        rows={vp.rows}
+        stampText={vp.stampText}
+        compact={compact}
+      />
+    );
+  }
+  if (sceneType === "universal_exploded") {
+    return (
+      <UniversalExplodedStageV6
+        productName={vp.productName || beat.headline}
+        productCategory={vp.productCategory || "smartphone"}
+        accentColor={vp.accentColor}
+        cutoutSrc={beat.cutout_path || vp.cutoutSrc}
+        retailPrice={vp.retailPrice}
+        bomTotal={vp.bomTotal}
+        bomPct={vp.bomPct}
+        layers={vp.layers}
+        compact={compact}
+      />
+    );
+  }
 
   switch (beat.visual_module) {
     case "ExplodedLayer":
+      if (vp.productCategory) {
+        return (
+          <UniversalExplodedStageV6
+            productName={vp.productName || beat.headline}
+            productCategory={vp.productCategory}
+            accentColor={vp.accentColor}
+            cutoutSrc={beat.cutout_path || vp.cutoutSrc}
+            retailPrice={vp.retailPrice}
+            bomTotal={vp.bomTotal}
+            bomPct={vp.bomPct}
+            layers={vp.layers}
+            compact={compact}
+          />
+        );
+      }
       return (
         <CartoonExplodedCup
           productName={vp.productName}
@@ -1596,6 +1674,17 @@ const renderCartoonModule = (bundle: ShowrunnerBundle, beat: ExtendedBeat, compa
         />
       );
     case "CostBreakdown":
+      if (Array.isArray(vp.rows)) {
+        return (
+          <UniversalReceiptRollV6
+            shopName={vp.shopName}
+            itemName={vp.itemName || beat.headline}
+            rows={vp.rows}
+            stampText={vp.stampText}
+            compact={compact}
+          />
+        );
+      }
       return <CartoonReceiptV9 vp={vp} compact={compact} />;
     case "LineChart":
       return (
@@ -1696,6 +1785,97 @@ const BoBocGiaBeatStage: React.FC<{ bundle: ShowrunnerBundle; beat: ExtendedBeat
   const { fps } = useVideoConfig();
   const enter = spring({ frame, fps, config: { damping: 16, stiffness: 110 } });
   const keypoints = beat.keypoints || [];
+  const vp = (beat.visualProps || {}) as Record<string, any>;
+  const sceneType = typeof vp.sceneType === "string" ? vp.sceneType : "";
+
+  /* Full-Bleed Cinema v11 Scenes (Edge-to-Edge Real Photography + High-Impact Motion + Live BullHost!) */
+  if (
+    sceneType === "cinema_photo" ||
+    sceneType === "split_truth" ||
+    sceneType === "odometer_shock" ||
+    sceneType === "cheat_code"
+  ) {
+    return (
+      <AbsoluteFill>
+        {sceneType === "cinema_photo" && (
+          <CinemaPhotoHookV11
+            src={beat.asset_path || vp.src}
+            eyebrow={vp.eyebrow || beat.kicker}
+            headline={beat.headline}
+            strikePrice={vp.strikePrice}
+            revealPrice={vp.revealPrice}
+            revealSub={vp.revealSub}
+            calloutBadge={vp.calloutBadge}
+            compact={!isLong}
+          />
+        )}
+        {sceneType === "split_truth" && (
+          <SplitTruthWipeV11
+            topSrc={vp.topSrc || beat.asset_path}
+            bottomSrc={vp.bottomSrc}
+            topTag={vp.topTag}
+            topTitle={vp.topTitle}
+            topPrice={vp.topPrice}
+            bottomTag={vp.bottomTag}
+            bottomTitle={vp.bottomTitle}
+            bottomPrice={vp.bottomPrice}
+            compact={!isLong}
+          />
+        )}
+        {sceneType === "odometer_shock" && (
+          <OdometerShockV11
+            bgSrc={beat.asset_path || vp.bgSrc}
+            kicker={vp.kicker || beat.kicker}
+            headline={beat.headline}
+            fromValue={vp.fromValue}
+            toValue={vp.toValue}
+            suffix={vp.suffix}
+            shockTag={vp.shockTag}
+            subline={vp.subline}
+            compact={!isLong}
+          />
+        )}
+        {sceneType === "cheat_code" && (
+          <CheatCodeCardV11
+            bgSrc={beat.asset_path || vp.bgSrc}
+            badge={vp.badge || beat.kicker}
+            title={beat.headline}
+            tips={vp.tips}
+            compact={!isLong}
+          />
+        )}
+
+        {/* Live Expressive BullHost Cameo Reacting on Dark Cinema Beats */}
+        {beat.cow_mood && (
+          <div style={{ position: "absolute", right: isLong ? 46 : 24, bottom: isLong ? 28 : 268, zIndex: 28 }}>
+            <OnStageBull bundle={bundle} beat={beat} cowMood={beat.cow_mood} scale={isLong ? 0.56 : 0.62} />
+          </div>
+        )}
+
+        {/* Crisp High-Contrast Dark-Surface Kinetic Subtitles */}
+        <div
+          style={{
+            position: "absolute",
+            left: isLong ? 120 : 34,
+            right: isLong ? 220 : 34,
+            bottom: isLong ? 34 : 158,
+            zIndex: 30,
+          }}
+        >
+          <KineticCaptionV5
+            text={beat.narration || beat.headline}
+            wordTimings={beat.wordTimings}
+            highlightWords={beat.highlight_words || []}
+            durationFrames={beat.durationFrames}
+            accentColor="#FBBF24"
+            textColor="#FFFFFF"
+            compact={!isLong}
+            lightSurface={false}
+          />
+        </div>
+      </AbsoluteFill>
+    );
+  }
 
   if (isLong) {
     return (
@@ -1771,27 +1951,25 @@ const BoBocGiaBeatStage: React.FC<{ bundle: ShowrunnerBundle; beat: ExtendedBeat
   return (
     <AbsoluteFill
       style={{
-        padding: "108px 32px 172px 32px",
+        padding: "104px 34px 168px 34px",
         display: "flex",
         flexDirection: "column",
-        gap: 16,
+        gap: 18,
       }}
     >
-      {/* Punchy Cartoon-Zine Header (Big, Crisp, 1-Glance Mobile Legibility) */}
-      <div style={{ opacity: enter, padding: "0 2px" }}>
+      {/* Modern 2026 Editorial Header (Clean, Crisp, Zero Clunky Borders) */}
+      <div style={{ opacity: enter, padding: "0 4px" }}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, marginBottom: 10 }}>
           <span
             style={{
-              padding: "6px 16px",
-              borderRadius: 10,
-              backgroundColor: ZINE.amber,
-              border: `3px solid ${ZINE.ink}`,
-              boxShadow: "3px 3px 0 #1E1D1B",
-              color: ZINE.ink,
-              fontSize: 21,
-              fontFamily: FONT_MONO,
-              fontWeight: 900,
-              letterSpacing: 0.6,
+              padding: "6px 14px",
+              borderRadius: 999,
+              backgroundColor: "rgba(15, 23, 42, 0.06)",
+              color: "#475569",
+              fontSize: 17,
+              fontWeight: 800,
+              letterSpacing: 1.1,
+              textTransform: "uppercase",
             }}
           >
             {(beat.kicker || "BÒ BÓC GIÁ").split("·")[0].trim()}
@@ -1799,15 +1977,14 @@ const BoBocGiaBeatStage: React.FC<{ bundle: ShowrunnerBundle; beat: ExtendedBeat
           {beat.statCallout && (
             <span
               style={{
-                padding: "6px 16px",
-                borderRadius: 10,
-                backgroundColor: ZINE.coral,
-                border: `3px solid ${ZINE.ink}`,
-                boxShadow: "3px 3px 0 #1E1D1B",
-                color: "#FFFFFF",
-                fontSize: 21,
-                fontFamily: FONT_MONO,
+                padding: "6px 15px",
+                borderRadius: 999,
+                backgroundColor: "#FFF1F2",
+                border: "1.5px solid rgba(225, 29, 72, 0.22)",
+                color: "#E11D48",
+                fontSize: 18,
                 fontWeight: 900,
+                fontVariantNumeric: "tabular-nums",
               }}
             >
               {beat.statCallout}
@@ -1817,18 +1994,18 @@ const BoBocGiaBeatStage: React.FC<{ bundle: ShowrunnerBundle; beat: ExtendedBeat
         <div
           style={{
             fontFamily: FONT_SANS,
-            fontSize: 52,
+            fontSize: 50,
             fontWeight: 900,
-            color: ZINE.ink,
+            color: "#0F172A",
             lineHeight: 1.12,
-            letterSpacing: -0.6,
+            letterSpacing: -1.1,
           }}
         >
           {beat.headline}
         </div>
       </div>
 
-      {/* Main Illustrated Cartoon Stage */}
+      {/* Main Modern Stage */}
       <div style={{ flex: 1, minHeight: 780, opacity: enter }}>
         {renderCartoonModule(bundle, beat, true)}
       </div>
@@ -1855,39 +2032,24 @@ export const BoBocGiaVideo: React.FC<BoBocGiaVideoProps> = ({ bundle, mode, noMu
   return (
     <AbsoluteFill
       style={{
-        backgroundColor: ZINE.paper,
-        backgroundImage: `radial-gradient(${ZINE.paperDot} 2px, transparent 2px)`,
-        backgroundSize: "34px 34px",
+        backgroundColor: "#F3F4F6",
+        backgroundImage: "radial-gradient(circle at 18% 12%, #FFFFFF 0%, #F4F3EE 52%, #EAECEF 100%)",
         fontFamily: FONT_SANS,
-        color: ZINE.ink,
+        color: "#0F172A",
         overflow: "hidden",
       }}
     >
       <FontStyles />
 
-      {/* Warm Paper-Cut Decorative Corner Shapes (Signature Bò Brand DNA!) */}
-      <svg
-        width={width}
-        height={height}
-        style={{ position: "absolute", inset: 0, pointerEvents: "none" }}
-      >
-        <path d={`M 0 0 L ${isLong ? 340 : 280} 0 Q ${isLong ? 200 : 180} 160 0 ${isLong ? 240 : 260} Z`} fill="#F7DC9E" opacity={0.55} />
-        <path
-          d={`M ${width} ${height - 280} Q ${width - 210} ${height - 130} ${width - 340} ${height} L ${width} ${height} Z`}
-          fill="#FAD7D7"
-          opacity={0.55}
-        />
-      </svg>
-
-      {/* Top Comic Brand Bar */}
+      {/* Sleek Modern Editorial Top Bar */}
       <div
         style={{
           position: "absolute",
           top: isLong ? 22 : 34,
-          left: isLong ? 54 : 32,
-          right: isLong ? 54 : 32,
+          left: isLong ? 54 : 34,
+          right: isLong ? 54 : 34,
           zIndex: 35,
-          height: 56,
+          height: 52,
           display: "flex",
           alignItems: "center",
           justifyContent: "space-between",
@@ -1898,27 +2060,27 @@ export const BoBocGiaVideo: React.FC<BoBocGiaVideoProps> = ({ bundle, mode, noMu
             display: "flex",
             alignItems: "center",
             gap: 10,
-            padding: "7px 18px",
-            borderRadius: 12,
-            backgroundColor: ZINE.card,
-            border: `3.5px solid ${ZINE.ink}`,
-            boxShadow: "4px 4px 0 #1E1D1B",
+            padding: "8px 18px",
+            borderRadius: 999,
+            backgroundColor: "rgba(255, 255, 255, 0.92)",
+            border: "1.5px solid rgba(15, 23, 42, 0.08)",
+            boxShadow: "0 6px 18px rgba(15, 23, 42, 0.06)",
           }}
         >
-          <span style={{ width: 12, height: 12, borderRadius: "50%", backgroundColor: ZINE.coral, border: `2px solid ${ZINE.ink}` }} />
-          <span style={{ fontSize: 22, fontWeight: 900, letterSpacing: 0.6, color: ZINE.ink }}>BÒ BÓC GIÁ</span>
+          <span style={{ width: 10, height: 10, borderRadius: "50%", backgroundColor: "#E11D48" }} />
+          <span style={{ fontSize: 19, fontWeight: 900, letterSpacing: 0.8, color: "#0F172A" }}>BÒ BÓC GIÁ</span>
         </div>
         <div
           style={{
-            padding: "7px 16px",
-            borderRadius: 12,
-            backgroundColor: ZINE.card,
-            border: `3.5px solid ${ZINE.ink}`,
-            boxShadow: "4px 4px 0 #1E1D1B",
-            fontSize: 20,
-            fontFamily: FONT_MONO,
-            fontWeight: 900,
-            color: ZINE.ink,
+            padding: "8px 16px",
+            borderRadius: 999,
+            backgroundColor: "rgba(255, 255, 255, 0.92)",
+            border: "1.5px solid rgba(15, 23, 42, 0.08)",
+            boxShadow: "0 6px 18px rgba(15, 23, 42, 0.06)",
+            fontSize: 17,
+            fontWeight: 800,
+            fontVariantNumeric: "tabular-nums",
+            color: "#475569",
           }}
         >
           {String(currentBeatIdx + 1).padStart(2, "0")}/{String(Math.max(1, bundle.beats.length)).padStart(2, "0")} · {formatTimecode(frame, fps)}

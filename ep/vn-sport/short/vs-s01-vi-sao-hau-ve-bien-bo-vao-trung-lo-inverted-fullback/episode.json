@@ -9,12 +9,37 @@
   "totalFrames": 3150,
   "audioFile": "audio/vs-s01-vi-sao-hau-ve-bien-bo-vao-trung-lo-inverted-fullback.wav",
   "english_terms": [
-    "Inverted Fullback", "Overlapping Fullback", "Box Midfield", "Rest-Defense",
-    "Premier League", "Champions League", "Man City", "Manchester City",
-    "Bayern Munich", "Pep Guardiola", "Philipp Lahm", "Rodri",
-    "John Stones", "Joao Cancelo", "João Cancelo", "De Bruyne",
-    "Gundogan", "Haaland", "Bernardo", "Grealish", "Opta", "FBref", "UEFA",
-    "half-space", "pressing", "winger", "Cafu", "Marcelo", "Robertson", "xG", "xGA"
+    "Inverted Fullback",
+    "Overlapping Fullback",
+    "Box Midfield",
+    "Rest-Defense",
+    "Premier League",
+    "Champions League",
+    "Man City",
+    "Manchester City",
+    "Bayern Munich",
+    "Pep Guardiola",
+    "Philipp Lahm",
+    "Rodri",
+    "John Stones",
+    "Joao Cancelo",
+    "João Cancelo",
+    "De Bruyne",
+    "Gundogan",
+    "Haaland",
+    "Bernardo",
+    "Grealish",
+    "Opta",
+    "FBref",
+    "UEFA",
+    "half-space",
+    "pressing",
+    "winger",
+    "Cafu",
+    "Marcelo",
+    "Robertson",
+    "xG",
+    "xGA"
   ],
   "beats": [
     {
@@ -26,7 +51,12 @@
       "headline": "Pep Guardiola Xé Bỏ Giáo Trình Bóng Đá Suốt 50 Năm",
       "statCallout": "INVERTED FULLBACK",
       "narration": "Cả thế giới suốt năm mươi năm dạy hậu vệ biên phải bám sát vạch vôi để tạt bóng. Riêng Pep Guardiola kéo ngược họ bó thẳng vào giữa sân, và thay đổi bộ mặt Premier League mãi mãi.",
-      "highlight_words": ["Pep Guardiola", "hậu vệ biên", "giữa sân", "Premier League"],
+      "highlight_words": [
+        "Pep Guardiola",
+        "hậu vệ biên",
+        "giữa sân",
+        "Premier League"
+      ],
       "asset_path": "art/vs-s01/etihad_stadium.jpg",
       "cutout_path": "art/vs-s01/pep_guardiola_cutout.png",
       "source_credit": "Wikimedia Commons · Pep Guardiola touchline",
@@ -37,9 +67,18 @@
         "newsHeadline": "Kéo hậu vệ biên vào trung lộ: Nước cờ phá vỡ mọi giáo trình cổ điển",
         "ticker": "TIN NÓNG SA BÀN 90'  ◆  INVERTED FULLBACK THỐNG TRỊ PREMIER LEAGUE  ◆  DRAMA CANCELO  ◆  JOHN STONES HYBRID #6  ◆  ",
         "facts": [
-          { "label": "KHỞI NGUỒN", "value": "BAYERN 2014" },
-          { "label": "ĐỈNH CAO", "value": "ĂN BA 2023" },
-          { "label": "KIỂM SOÁT", "value": "64.7%" }
+          {
+            "label": "KHỞI NGUỒN",
+            "value": "BAYERN 2014"
+          },
+          {
+            "label": "ĐỈNH CAO",
+            "value": "ĂN BA 2023"
+          },
+          {
+            "label": "KIỂM SOÁT",
+            "value": "64.7%"
+          }
         ]
       }
     },
@@ -52,7 +91,11 @@
       "headline": "Bóng Lăn Một Nhịp — Đội Hình Lập Tức Biến Hình",
       "statCallout": "4-3-3 THÀNH 3-2-5",
       "narration": "Trên giấy, Man City đá sơ đồ bốn ba ba. Nhưng vừa cầm bóng, John Stones lập tức bó lên ngang hàng Rodri. Họ tạo thành ba trung vệ và hai tiền vệ trụ.",
-      "highlight_words": ["Man City", "John Stones", "Rodri"],
+      "highlight_words": [
+        "Man City",
+        "John Stones",
+        "Rodri"
+      ],
       "visualProps": {
         "matchTitle": "NHỊP TRIỂN KHAI 4-3-3 → 3-2-5 BUILD-UP",
         "formation": "4-3-3 → 3-2-5",
@@ -60,32 +103,273 @@
         "awayXg": 0.62,
         "possessionHome": 65,
         "statNote": "BÓNG LĂN QUA 5 TRẠM TỊNH TIẾN",
-        "telestratorNumbers": [5, 16],
+        "telestratorNumbers": [
+          5,
+          16
+        ],
         "ballPath": [
-          { "t": 0.0, "x": 10, "y": 50, "loft": 0.1 },
-          { "t": 0.28, "x": 25, "y": 50, "loft": 0.3 },
-          { "t": 0.56, "x": 45, "y": 58, "loft": 0.3 },
-          { "t": 0.80, "x": 46, "y": 40, "loft": 0.2 },
-          { "t": 1.0, "x": 66, "y": 33, "loft": 0.4 }
+          {
+            "t": 0.0,
+            "x": 10,
+            "y": 50,
+            "loft": 0.1
+          },
+          {
+            "t": 0.28,
+            "x": 25,
+            "y": 50,
+            "loft": 0.3
+          },
+          {
+            "t": 0.56,
+            "x": 45,
+            "y": 58,
+            "loft": 0.3
+          },
+          {
+            "t": 0.8,
+            "x": 46,
+            "y": 40,
+            "loft": 0.2
+          },
+          {
+            "t": 1.0,
+            "x": 66,
+            "y": 33,
+            "loft": 0.4
+          }
         ],
         "players": [
-          { "number": 31, "label": "GK", "team": "home", "x": 8, "y": 50 },
-          { "number": 2, "label": "RCB", "team": "home", "keyframes": [{"t":0,"x":24,"y":14},{"t":0.5,"x":27,"y":22},{"t":1,"x":28,"y":24}] },
-          { "number": 3, "label": "CB", "team": "home", "keyframes": [{"t":0,"x":22,"y":40},{"t":0.5,"x":24,"y":48},{"t":1,"x":25,"y":50}] },
-          { "number": 6, "label": "LCB", "team": "home", "keyframes": [{"t":0,"x":24,"y":68},{"t":0.5,"x":27,"y":75},{"t":1,"x":28,"y":78}] },
-          { "number": 5, "label": "STONES", "team": "home", "keyframes": [{"t":0,"x":28,"y":84},{"t":0.45,"x":44,"y":62},{"t":1,"x":46,"y":58}] },
-          { "number": 16, "label": "RODRI", "team": "home", "keyframes": [{"t":0,"x":42,"y":46},{"t":0.5,"x":45,"y":42},{"t":1,"x":46,"y":40}] },
-          { "number": 17, "label": "KDB", "team": "home", "keyframes": [{"t":0,"x":56,"y":30},{"t":0.6,"x":64,"y":32},{"t":1,"x":66,"y":33}] },
-          { "number": 8, "label": "GUNDO", "team": "home", "keyframes": [{"t":0,"x":56,"y":68},{"t":0.6,"x":65,"y":66},{"t":1,"x":67,"y":66}] },
-          { "number": 20, "label": "RW", "team": "home", "x": 74, "y": 12, "endX": 80, "endY": 12 },
-          { "number": 10, "label": "LW", "team": "home", "x": 74, "y": 88, "endX": 80, "endY": 88 },
-          { "number": 9, "label": "HAALAND", "team": "home", "x": 76, "y": 50, "endX": 82, "endY": 50 },
-          { "number": 10, "team": "away", "x": 65, "y": 42, "endX": 62, "endY": 44 },
-          { "number": 14, "team": "away", "x": 65, "y": 58, "endX": 62, "endY": 56 }
+          {
+            "number": 31,
+            "label": "GK",
+            "team": "home",
+            "x": 8,
+            "y": 50
+          },
+          {
+            "number": 2,
+            "label": "RCB",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 24,
+                "y": 14
+              },
+              {
+                "t": 0.5,
+                "x": 27,
+                "y": 22
+              },
+              {
+                "t": 1,
+                "x": 28,
+                "y": 24
+              }
+            ]
+          },
+          {
+            "number": 3,
+            "label": "CB",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 22,
+                "y": 40
+              },
+              {
+                "t": 0.5,
+                "x": 24,
+                "y": 48
+              },
+              {
+                "t": 1,
+                "x": 25,
+                "y": 50
+              }
+            ]
+          },
+          {
+            "number": 6,
+            "label": "LCB",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 24,
+                "y": 68
+              },
+              {
+                "t": 0.5,
+                "x": 27,
+                "y": 75
+              },
+              {
+                "t": 1,
+                "x": 28,
+                "y": 78
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "label": "STONES",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 28,
+                "y": 84
+              },
+              {
+                "t": 0.45,
+                "x": 44,
+                "y": 62
+              },
+              {
+                "t": 1,
+                "x": 46,
+                "y": 58
+              }
+            ]
+          },
+          {
+            "number": 16,
+            "label": "RODRI",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 42,
+                "y": 46
+              },
+              {
+                "t": 0.5,
+                "x": 45,
+                "y": 42
+              },
+              {
+                "t": 1,
+                "x": 46,
+                "y": 40
+              }
+            ]
+          },
+          {
+            "number": 17,
+            "label": "KDB",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 56,
+                "y": 30
+              },
+              {
+                "t": 0.6,
+                "x": 64,
+                "y": 32
+              },
+              {
+                "t": 1,
+                "x": 66,
+                "y": 33
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "label": "GUNDO",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 56,
+                "y": 68
+              },
+              {
+                "t": 0.6,
+                "x": 65,
+                "y": 66
+              },
+              {
+                "t": 1,
+                "x": 67,
+                "y": 66
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "label": "RW",
+            "team": "home",
+            "x": 74,
+            "y": 12,
+            "endX": 80,
+            "endY": 12
+          },
+          {
+            "number": 10,
+            "label": "LW",
+            "team": "home",
+            "x": 74,
+            "y": 88,
+            "endX": 80,
+            "endY": 88
+          },
+          {
+            "number": 9,
+            "label": "HAALAND",
+            "team": "home",
+            "x": 76,
+            "y": 50,
+            "endX": 82,
+            "endY": 50
+          },
+          {
+            "number": 10,
+            "team": "away",
+            "x": 65,
+            "y": 42,
+            "endX": 62,
+            "endY": 44
+          },
+          {
+            "number": 14,
+            "team": "away",
+            "x": 65,
+            "y": 58,
+            "endX": 62,
+            "endY": 56
+          }
         ],
         "arrows": [
-          { "from": [28, 84], "to": [46, 58], "dashed": false, "label": "BÓ TRUNG LỘ" },
-          { "from": [46, 40], "to": [66, 33], "dashed": true, "label": "HALF-SPACE" }
+          {
+            "from": [
+              28,
+              84
+            ],
+            "to": [
+              46,
+              58
+            ],
+            "dashed": false,
+            "label": "BÓ TRUNG LỘ"
+          },
+          {
+            "from": [
+              46,
+              40
+            ],
+            "to": [
+              66,
+              33
+            ],
+            "dashed": true,
+            "label": "HALF-SPACE"
+          }
         ]
       }
     },
@@ -98,13 +382,22 @@
       "headline": "Philipp Lahm Là Viên Gạch Đầu Tiên Tại Bayern Munich",
       "statCallout": "BAYERN 2013–14",
       "narration": "Ít người nhớ ý tưởng điên rồ này khởi nguồn từ Philipp Lahm thời Pep dẫn dắt Bayern Munich. Sau đó, ông nâng cấp nó lên hoàn hảo tại Anh.",
-      "highlight_words": ["Philipp Lahm", "Bayern Munich"],
+      "highlight_words": [
+        "Philipp Lahm",
+        "Bayern Munich"
+      ],
       "asset_path": "art/vs-s01/philipp_lahm.jpg",
       "source_credit": "Wikimedia Commons · Philipp Lahm",
       "visualProps": {
         "caption": "Philipp Lahm — hậu vệ cánh đầu tiên được Pep Guardiola kéo vào đá tiền vệ trung tâm.",
         "annotations": [
-          { "type": "underline", "x": 50, "y": 72, "r": 210, "color": "#A3E635" }
+          {
+            "type": "underline",
+            "x": 50,
+            "y": 72,
+            "r": 210,
+            "color": "#A3E635"
+          }
         ]
       }
     },
@@ -117,7 +410,13 @@
       "headline": "Khối Hình Hộp Bốn Người Đánh Bại Mọi Tuyến Giữa",
       "statCallout": "4 ĐÁNH 3 → MỞ BIÊN 1v1",
       "narration": "Bốn tiền vệ Rodri, John Stones, De Bruyne và Gundogan ghép thành khối hình hộp Box Midfield. Đối thủ bó vào giữa liền hở cánh cho winger một đấu một. Còn dạt ra biên sẽ ăn đường chọc khe vào half-space.",
-      "highlight_words": ["Rodri", "De Bruyne", "Box Midfield", "winger", "half-space"],
+      "highlight_words": [
+        "Rodri",
+        "De Bruyne",
+        "Box Midfield",
+        "winger",
+        "half-space"
+      ],
       "visualProps": {
         "matchTitle": "BOX MIDFIELD · ÁP ĐẢO 4v3 & MỞ CÁNH 1v1",
         "formation": "3-2-2-3 BOX",
@@ -125,31 +424,191 @@
         "awayXg": 0.45,
         "possessionHome": 68,
         "statNote": "HÌNH HỘP BỐN TIỀN VỆ",
-        "boxLinkNumbers": [16, 17, 8, 5],
-        "telestratorNumbers": [17, 20],
+        "boxLinkNumbers": [
+          16,
+          17,
+          8,
+          5
+        ],
+        "telestratorNumbers": [
+          17,
+          20
+        ],
         "ballPath": [
-          { "t": 0.0, "x": 45, "y": 38, "loft": 0.1 },
-          { "t": 0.33, "x": 45, "y": 62, "loft": 0.2 },
-          { "t": 0.65, "x": 66, "y": 32, "loft": 0.2 },
-          { "t": 1.0, "x": 83, "y": 14, "loft": 0.9 }
+          {
+            "t": 0.0,
+            "x": 45,
+            "y": 38,
+            "loft": 0.1
+          },
+          {
+            "t": 0.33,
+            "x": 45,
+            "y": 62,
+            "loft": 0.2
+          },
+          {
+            "t": 0.65,
+            "x": 66,
+            "y": 32,
+            "loft": 0.2
+          },
+          {
+            "t": 1.0,
+            "x": 83,
+            "y": 14,
+            "loft": 0.9
+          }
         ],
         "players": [
-          { "number": 2, "team": "home", "x": 26, "y": 24 },
-          { "number": 3, "team": "home", "x": 24, "y": 50 },
-          { "number": 6, "team": "home", "x": 26, "y": 76 },
-          { "number": 16, "label": "RODRI", "team": "home", "x": 45, "y": 38 },
-          { "number": 5, "label": "STONES", "team": "home", "x": 45, "y": 62 },
-          { "number": 17, "label": "KDB", "team": "home", "keyframes": [{"t":0,"x":64,"y":34},{"t":0.55,"x":68,"y":31},{"t":1,"x":75,"y":28}] },
-          { "number": 8, "label": "GUNDO", "team": "home", "keyframes": [{"t":0,"x":64,"y":66},{"t":0.55,"x":68,"y":66},{"t":1,"x":74,"y":64}] },
-          { "number": 20, "label": "BERNARDO", "team": "home", "keyframes": [{"t":0,"x":74,"y":14},{"t":0.6,"x":80,"y":14},{"t":1,"x":84,"y":14}] },
-          { "number": 10, "label": "GREALISH", "team": "home", "x": 76, "y": 86, "endX": 83, "endY": 84 },
-          { "number": 9, "label": "HAALAND", "team": "home", "x": 80, "y": 50, "endX": 87, "endY": 48 },
-          { "number": 4, "team": "away", "x": 58, "y": 50 },
-          { "number": 18, "team": "away", "x": 56, "y": 32 },
-          { "number": 21, "team": "away", "x": 56, "y": 68 }
+          {
+            "number": 2,
+            "team": "home",
+            "x": 26,
+            "y": 24
+          },
+          {
+            "number": 3,
+            "team": "home",
+            "x": 24,
+            "y": 50
+          },
+          {
+            "number": 6,
+            "team": "home",
+            "x": 26,
+            "y": 76
+          },
+          {
+            "number": 16,
+            "label": "RODRI",
+            "team": "home",
+            "x": 45,
+            "y": 38
+          },
+          {
+            "number": 5,
+            "label": "STONES",
+            "team": "home",
+            "x": 45,
+            "y": 62
+          },
+          {
+            "number": 17,
+            "label": "KDB",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 64,
+                "y": 34
+              },
+              {
+                "t": 0.55,
+                "x": 68,
+                "y": 31
+              },
+              {
+                "t": 1,
+                "x": 75,
+                "y": 28
+              }
+            ]
+          },
+          {
+            "number": 8,
+            "label": "GUNDO",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 64,
+                "y": 66
+              },
+              {
+                "t": 0.55,
+                "x": 68,
+                "y": 66
+              },
+              {
+                "t": 1,
+                "x": 74,
+                "y": 64
+              }
+            ]
+          },
+          {
+            "number": 20,
+            "label": "BERNARDO",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 74,
+                "y": 14
+              },
+              {
+                "t": 0.6,
+                "x": 80,
+                "y": 14
+              },
+              {
+                "t": 1,
+                "x": 84,
+                "y": 14
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "label": "GREALISH",
+            "team": "home",
+            "x": 76,
+            "y": 86,
+            "endX": 83,
+            "endY": 84
+          },
+          {
+            "number": 9,
+            "label": "HAALAND",
+            "team": "home",
+            "x": 80,
+            "y": 50,
+            "endX": 87,
+            "endY": 48
+          },
+          {
+            "number": 4,
+            "team": "away",
+            "x": 58,
+            "y": 50
+          },
+          {
+            "number": 18,
+            "team": "away",
+            "x": 56,
+            "y": 32
+          },
+          {
+            "number": 21,
+            "team": "away",
+            "x": 56,
+            "y": 68
+          }
         ],
         "arrows": [
-          { "from": [68, 31], "to": [84, 14], "dashed": true, "label": "CHUYỀN MỞ 1v1" }
+          {
+            "from": [
+              68,
+              31
+            ],
+            "to": [
+              84,
+              14
+            ],
+            "dashed": true,
+            "label": "CHUYỀN MỞ 1v1"
+          }
         ]
       }
     },
@@ -162,7 +621,12 @@
       "headline": "Loại Bỏ Cancelo Để Tạo Ra Cú Lột Xác Lịch Sử",
       "statCallout": "XUNG ĐỘT ETIHAD STADIUM",
       "narration": "Ít ai nhớ hệ thống này suýt vỡ vụn vì drama phòng thay đồ đầu năm hai nghìn không trăm hai mươi ba. Khi Joao Cancelo đòi ra đi, Pep lập tức đẩy anh sang Bayern Munich. Ông tung canh bạc kéo trung vệ John Stones lên giữa sân.",
-      "highlight_words": ["drama", "Joao Cancelo", "Bayern Munich", "John Stones"],
+      "highlight_words": [
+        "drama",
+        "Joao Cancelo",
+        "Bayern Munich",
+        "John Stones"
+      ],
       "asset_path": "art/vs-s01/etihad_stadium.jpg",
       "cutout_path": "art/vs-s01/joao_cancelo_cutout.png",
       "source_credit": "Wikimedia Commons · João Cancelo",
@@ -184,7 +648,11 @@
       "headline": "John Stones — Trung Vệ Chơi Bóng Như Nhạc Trưởng",
       "statCallout": "93.4% CHUYỀN CHUẨN",
       "narration": "Nhìn hồ sơ Opta của John Stones mùa ăn ba mới thấy sự dị biệt. Trung vệ cao một mét tám tám nhưng chuyền chính xác chín mươi ba phẩy bốn phần trăm và thoát pressing như tiền vệ.",
-      "highlight_words": ["Opta", "John Stones", "pressing"],
+      "highlight_words": [
+        "Opta",
+        "John Stones",
+        "pressing"
+      ],
       "asset_path": "art/vs-s01/etihad_stadium.jpg",
       "cutout_path": "art/vs-s01/john_stones_cutout.png",
       "source_credit": "Wikimedia Commons · John Stones",
@@ -194,17 +662,45 @@
         "clubSeason": "MANCHESTER CITY · TREBLE 2022–23",
         "rating": "9.1",
         "axes": [
-          { "label": "Chuyền tịnh tiến", "value": 92 },
-          { "label": "Chuyền chuẩn", "value": 94 },
-          { "label": "Thoát pressing", "value": 91 },
-          { "label": "Đọc vị trí", "value": 96 },
-          { "label": "Thu hồi bóng", "value": 88 },
-          { "label": "Không chiến", "value": 85 }
+          {
+            "label": "Chuyền tịnh tiến",
+            "value": 92
+          },
+          {
+            "label": "Chuyền chuẩn",
+            "value": 94
+          },
+          {
+            "label": "Thoát pressing",
+            "value": 91
+          },
+          {
+            "label": "Đọc vị trí",
+            "value": 96
+          },
+          {
+            "label": "Thu hồi bóng",
+            "value": 88
+          },
+          {
+            "label": "Không chiến",
+            "value": 85
+          }
         ],
         "kpis": [
-          { "label": "CHUYỀN CHUẨN", "value": "93.4%", "accent": true },
-          { "label": "xGA CẢ MÙA", "value": "32.1" },
-          { "label": "BÀN THUA / MÙA", "value": "33" }
+          {
+            "label": "CHUYỀN CHUẨN",
+            "value": "93.4%",
+            "accent": true
+          },
+          {
+            "label": "xGA CẢ MÙA",
+            "value": "32.1"
+          },
+          {
+            "label": "BÀN THUA / MÙA",
+            "value": "33"
+          }
         ]
       }
     },
@@ -217,7 +713,12 @@
       "headline": "Tấm Khiên Năm Người Bóp Nghẹt Phản Công Trong Năm Giây",
       "statCallout": "CHỈ NHẬN 32.1 xGA",
       "narration": "Thiên tài thực sự nằm ở Rest-Defense. Ngay lúc mất bóng, ba trung vệ cùng Rodri và Stones tạo tấm khiên năm người khóa chặt trung lộ trong năm giây.",
-      "highlight_words": ["Rest-Defense", "Rodri", "Stones", "5 giây"],
+      "highlight_words": [
+        "Rest-Defense",
+        "Rodri",
+        "Stones",
+        "5 giây"
+      ],
       "visualProps": {
         "matchTitle": "KHỐI 3+2 REST-DEFENSE KHÓA PHẢN CÔNG",
         "formation": "3+2 SHIELD",
@@ -225,24 +726,140 @@
         "awayXg": 0.84,
         "possessionHome": 64,
         "statNote": "32.1 xGA — THẤP NHẤT GIẢI",
-        "telestratorNumbers": [16, 5, 3],
+        "telestratorNumbers": [
+          16,
+          5,
+          3
+        ],
         "ballPath": [
-          { "t": 0.0, "x": 64, "y": 50, "loft": 0.1 },
-          { "t": 0.45, "x": 54, "y": 50, "loft": 0.2 },
-          { "t": 0.75, "x": 50, "y": 44, "loft": 0.2 },
-          { "t": 1.0, "x": 60, "y": 32, "loft": 0.3 }
+          {
+            "t": 0.0,
+            "x": 64,
+            "y": 50,
+            "loft": 0.1
+          },
+          {
+            "t": 0.45,
+            "x": 54,
+            "y": 50,
+            "loft": 0.2
+          },
+          {
+            "t": 0.75,
+            "x": 50,
+            "y": 44,
+            "loft": 0.2
+          },
+          {
+            "t": 1.0,
+            "x": 60,
+            "y": 32,
+            "loft": 0.3
+          }
         ],
         "players": [
-          { "number": 2, "label": "CB", "team": "home", "x": 32, "y": 28, "endX": 38, "endY": 32 },
-          { "number": 3, "label": "CB", "team": "home", "x": 30, "y": 50, "endX": 36, "endY": 50 },
-          { "number": 6, "label": "CB", "team": "home", "x": 32, "y": 72, "endX": 38, "endY": 68 },
-          { "number": 16, "label": "RODRI", "team": "home", "keyframes": [{"t":0,"x":48,"y":40},{"t":0.5,"x":52,"y":44},{"t":1,"x":55,"y":46}] },
-          { "number": 5, "label": "STONES", "team": "home", "keyframes": [{"t":0,"x":48,"y":60},{"t":0.5,"x":52,"y":54},{"t":1,"x":55,"y":52}] },
-          { "number": 10, "label": "COUNTER", "team": "away", "x": 64, "y": 50, "endX": 54, "endY": 50 },
-          { "number": 9, "team": "away", "x": 46, "y": 48, "endX": 43, "endY": 48 }
+          {
+            "number": 2,
+            "label": "CB",
+            "team": "home",
+            "x": 32,
+            "y": 28,
+            "endX": 38,
+            "endY": 32
+          },
+          {
+            "number": 3,
+            "label": "CB",
+            "team": "home",
+            "x": 30,
+            "y": 50,
+            "endX": 36,
+            "endY": 50
+          },
+          {
+            "number": 6,
+            "label": "CB",
+            "team": "home",
+            "x": 32,
+            "y": 72,
+            "endX": 38,
+            "endY": 68
+          },
+          {
+            "number": 16,
+            "label": "RODRI",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 48,
+                "y": 40
+              },
+              {
+                "t": 0.5,
+                "x": 52,
+                "y": 44
+              },
+              {
+                "t": 1,
+                "x": 55,
+                "y": 46
+              }
+            ]
+          },
+          {
+            "number": 5,
+            "label": "STONES",
+            "team": "home",
+            "keyframes": [
+              {
+                "t": 0,
+                "x": 48,
+                "y": 60
+              },
+              {
+                "t": 0.5,
+                "x": 52,
+                "y": 54
+              },
+              {
+                "t": 1,
+                "x": 55,
+                "y": 52
+              }
+            ]
+          },
+          {
+            "number": 10,
+            "label": "COUNTER",
+            "team": "away",
+            "x": 64,
+            "y": 50,
+            "endX": 54,
+            "endY": 50
+          },
+          {
+            "number": 9,
+            "team": "away",
+            "x": 46,
+            "y": 48,
+            "endX": 43,
+            "endY": 48
+          }
         ],
         "arrows": [
-          { "from": [52, 44], "to": [58, 49], "dashed": false, "label": "VÂY ÉP NGAY" }
+          {
+            "from": [
+              52,
+              44
+            ],
+            "to": [
+              58,
+              49
+            ],
+            "dashed": false,
+            "label": "VÂY ÉP NGAY"
+          }
         ]
       }
     },
@@ -255,7 +872,11 @@
       "headline": "Chín Mươi Tư Bàn Thắng Và Cú Ăn Ba Lịch Sử",
       "statCallout": "78.6 xG · 94 BÀN",
       "narration": "Nhờ cỗ máy đó, Man City đạt bảy mươi tám phẩy sáu xG và chín mươi tư bàn thắng. Họ giành trọn cú ăn ba Champions League cùng hai cúp quốc nội.",
-      "highlight_words": ["Man City", "78.6 xG", "Champions League"],
+      "highlight_words": [
+        "Man City",
+        "78.6 xG",
+        "Champions League"
+      ],
       "asset_path": "art/vs-s01/etihad_stadium.jpg",
       "cutout_path": "art/vs-s01/rodri_cutout.png",
       "source_credit": "Wikimedia Commons · Rodri & Etihad Stadium",
@@ -272,8 +893,12 @@
       "kicker": "TRANH LUẬN CỘNG ĐỒNG · SA BÀN 90'",
       "headline": "Tiến Hóa Đỉnh Cao Hay Giết Chết Sự Lãng Mạn Đá Biên?",
       "statCallout": "64% VS 36%",
-      "narration": "Tranh cãi vẫn chia đôi người hâm mộ. Một bên mê cờ vua chiến thuật của Pep, bên kia nhớ Cafu hay Robertson chồng biên. Còn bạn chọn phe nào? Thả tim, bấm đăng ký kênh và bình luận cho Sa Bàn Chín Mươi nhé.",
-      "highlight_words": ["Pep", "Cafu", "Robertson"],
+      "narration": "Tranh cãi vẫn chia đôi người hâm mộ. Một bên mê cờ vua chiến thuật của Pep, bên kia nhớ Cafu hay Robertson chồng biên. Còn bạn chọn phe nào? Thả tim, bấm đăng ký kênh và bình luận cho Sa Bàn Chín Mươi nhé. Nếu thấy hay, bạn hãy like và subscribe kênh Sa Bàn Chín Mươi Phút để đón xem tập tiếp theo nhé.",
+      "highlight_words": [
+        "Pep",
+        "Cafu",
+        "Robertson"
+      ],
       "asset_path": "art/vs-s01/etihad_stadium.jpg",
       "source_credit": "Wikimedia Commons · Etihad Stadium",
       "visualProps": {

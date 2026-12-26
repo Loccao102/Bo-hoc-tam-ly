@@ -7,6 +7,7 @@ import {
   ScribbleDefs,
 } from "./components/PaperElements";
 import { DynamicBackdrop, DynamicHud, resolveSurfacePalette, SurfaceContext } from "./components/DynamicBackdrop";
+import { LikeSubscribeCtaV6 } from "./v5/LikeSubscribeCtaV6";
 import { ComicStrip } from "./scenes/ComicStrip";
 import { ConceptDiagram } from "./scenes/ConceptDiagram";
 import { CycleLoop } from "./scenes/CycleLoop";
@@ -255,6 +256,13 @@ const LegacyEpisodeVideo: React.FC<{
           theme={bundle.theme}
           chalkMode={isChalk}
           captionFontSize={currentBeat?.sceneProps?.longformVisual ? 46 : undefined}
+        />
+
+        <LikeSubscribeCtaV6
+          channelName={bundle.meta.brand || "Bò Học Tâm Lý"}
+          lang={(bundle.meta.brand || "").toLowerCase().includes("mindbull") ? "en" : "vi"}
+          surface={isChalk ? "dark" : "light"}
+          compact={true}
         />
       </AbsoluteFill>
     </SurfaceContext.Provider>

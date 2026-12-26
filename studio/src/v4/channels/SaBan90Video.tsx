@@ -15,6 +15,7 @@ import { slide } from "@remotion/transitions/slide";
 import { V5_FONTS } from "../../v5/fontsV5";
 import { KineticCaptionV5 } from "../../v5/KineticCaptionV5";
 import { EditorialHeaderV6 } from "../../v5/EditorialHeaderV6";
+import { LikeSubscribeCtaV6 } from "../../v5/LikeSubscribeCtaV6";
 import { ParallaxArchive25D } from "../../v5/engines/history/ParallaxArchive25D";
 import { ShowrunnerBeat, ShowrunnerBundle } from "../channelThemes";
 import {
@@ -284,7 +285,8 @@ interface PitchArrowData {
 function evalChoreography(
   p: PitchPlayerData,
   tNorm: number,
-  fallbackProgress: number
+  fallbackProgress: number,
+  frame: number = 0
 ): [number, number] {
   if (p.keyframes && p.keyframes.length >= 2) {
     const kfs = [...p.keyframes].sort((a, b) => a.t - b.t);
@@ -301,9 +303,16 @@ function evalChoreography(
       }
     }
   }
+  const hasExplicitMove = p.endX !== undefined || p.endY !== undefined;
   const ex = p.endX ?? p.x;
   const ey = p.endY ?? p.y;
-  return [interpolate(fallbackProgress, [0, 1], [p.x, ex]), interpolate(fallbackProgress, [0, 1], [p.y, ey])];
+  const baseX = interpolate(fallbackProgress, [0, 1], [p.x, ex]);
+  const baseY = interpolate(fallbackProgress, [0, 1], [p.y, ey]);
+  if (hasExplicitMove) return [baseX, baseY];
+  // Subtle athletic breathing/shifting so tactical tokens never look frozen
+  const driftX = Math.sin(frame * 0.055 + p.number * 1.3) * 0.85;
+  const driftY = Math.cos(frame * 0.048 + p.number * 0.9) * 0.85;
+  return [baseX + driftX, baseY + driftY];
 }
 
 function evalBallPosition(
@@ -454,7 +463,18 @@ const BroadcastTacticalPitch: React.FC<{
     extrapolateRight: "clamp",
   });
 
-  const ballPath: BallKeyframe[] | undefined = Array.isArray(vp.ballPath) ? vp.ballPath : undefined;
+  const ballPath: BallKeyframe[] | undefined =
+    Array.isArray(vp.ballPath) && vp.ballPath.length >= 2
+      ? vp.ballPath
+      : arrows.length > 0
+      ? [
+          { t: 0.06, x: arrows[0].from[0], y: arrows[0].from[1], loft: 0.2 },
+          { t: 0.45, x: arrows[0].to[0], y: arrows[0].to[1], loft: 0.55 },
+          ...(arrows[1]
+            ? [{ t: 0.86, x: arrows[1].to[0], y: arrows[1].to[1], loft: 0.7 }]
+            : []),
+        ]
+      : undefined;
   const ballPos = evalBallPosition(ballPath, tNorm);
   const boxLinkNumbers: number[] = Array.isArray(vp.boxLinkNumbers) ? vp.boxLinkNumbers : [];
   const telestratorRingPct: number[] = Array.isArray(vp.telestratorNumbers) ? vp.telestratorNumbers : [];
@@ -882,7 +902,7 @@ const BroadcastTacticalPitch: React.FC<{
                 .map((num) => {
                   const pl = players.find((q) => q.team === "home" && q.number === num);
                   if (!pl) return null;
-                  const [cx, cy] = evalChoreography(pl, tNorm, moveProgress);
+                  const [cx, cy] = evalChoreography(pl, tNorm, moveProgress, frame);
                   return toPx(cx, cy);
                 })
                 .filter((v): v is [number, number] => Boolean(v));
@@ -897,7 +917,7 @@ const BroadcastTacticalPitch: React.FC<{
 
             {/* 11v11 Animated Multi-Phase Player Tokens */}
             {players.map((p, idx) => {
-              const [curX, curY] = evalChoreography(p, tNorm, moveProgress);
+              const [curX, curY] = evalChoreography(p, tNorm, moveProgress, frame);
               const [px, py] = toPx(curX, curY);
               const isHome = p.team === "home";
               const isMover = !p.isGhost && (Boolean(p.keyframes) || p.endX !== undefined || p.endY !== undefined);
@@ -2327,6 +2347,13 @@ export const SaBan90Video: React.FC<SaBan90VideoProps> = ({
           }}
         />
       </div>
+
+      <LikeSubscribeCtaV6
+        channelName="Sa Bàn 90 Phút"
+        lang="vi"
+        surface="dark"
+        compact={!isLong}
+      />
 
       {audioSrc ? <Audio src={staticFile(audioSrc)} /> : null}
     </AbsoluteFill>

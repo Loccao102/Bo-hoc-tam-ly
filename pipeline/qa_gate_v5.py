@@ -19,19 +19,19 @@ from typing import Any
 CHANNEL_RULES: dict[str, dict[str, Any]] = {
     "global-geo": {
         "uses_mascot": False,
-        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "KenBurnsPhoto"},
+        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "GeoCrossSection", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "KenBurnsPhoto", "ChapterCard"},
     },
     "vn-geo": {
         "uses_mascot": True,
-        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "KenBurnsPhoto"},
+        "allowed": {"GeoMapV5", "MapLibre3DFlyover", "GeoCrossSection", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "BarChart", "KenBurnsPhoto", "ChapterCard"},
     },
     "vn-history": {
         "uses_mascot": True,
-        "allowed": {"TacticalBattleV5", "GeoMapV5", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "KenBurnsPhoto"},
+        "allowed": {"TacticalBattleV5", "GeoMapV5", "VietnamMap", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "KenBurnsPhoto", "ChapterCard", "ChronicleTimeline", "PowerDiagram", "ComicPanel", "DoodleComic"},
     },
     "global-history": {
         "uses_mascot": False,
-        "allowed": {"TacticalBattleV5", "GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "KenBurnsPhoto"},
+        "allowed": {"TacticalBattleV5", "GeoMapV5", "MapLibre3DFlyover", "TacticalMap", "ParallaxArchive25D", "NewspaperZoom", "LineChart", "BarChart", "KenBurnsPhoto", "ChapterCard", "ChronicleTimeline", "PowerDiagram"},
     },
     "global-biz": {
         "uses_mascot": False,
@@ -54,11 +54,11 @@ CHANNEL_RULES: dict[str, dict[str, Any]] = {
     },
     "vn-teardown": {
         "uses_mascot": True,
-        "allowed": {"ExplodedLayer", "CostBreakdown", "BarChart", "LineChart", "NewspaperZoom", "ParallaxArchive25D", "KenBurnsPhoto"},
+        "allowed": {"ExplodedLayer", "CostBreakdown", "BarChart", "LineChart", "NewspaperZoom", "ParallaxArchive25D", "KenBurnsPhoto", "ChapterCard"},
     },
     "vn-lit": {
         "uses_mascot": True,
-        "allowed": {"ParallaxArchive25D", "NewspaperZoom", "KenBurnsPhoto", "CostBreakdown", "BarChart", "LineChart"},
+        "allowed": {"ParallaxArchive25D", "NewspaperZoom", "KenBurnsPhoto", "CostBreakdown", "BarChart", "LineChart", "ChapterCard", "ChronicleTimeline", "PowerDiagram", "ComicPanel", "DoodleComic"},
     },
 }
 
@@ -114,6 +114,15 @@ def validate_episode(ep_path: Path) -> list[str]:
                 errors.append(
                     f"[{bid}] '{mod}' has no asset_path/src AND no visualProps.center fallback (would render blank frame)."
                 )
+
+    if beats:
+        last_txt = str(beats[-1].get("narration") or beats[-1].get("say") or "")
+        if last_txt and not ("like" in last_txt.lower() and ("subscribe" in last_txt.lower() or "đăng ký" in last_txt.lower())):
+            print(
+                f"[WARN] [{beats[-1].get('id', 'last')}] Final beat narration lacks explicit 'like & subscribe' CTA. "
+                "Run `python pipeline/ensure_like_subscribe_cta.py` before TTS.",
+                file=sys.stderr,
+            )
 
     return errors
 

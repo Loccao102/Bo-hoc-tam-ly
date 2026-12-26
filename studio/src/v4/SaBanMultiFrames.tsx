@@ -90,35 +90,36 @@ export const BroadcastBreakingNews: React.FC<{
         />
       )}
 
-      {/* Radial Spotlight Behind 2.5D Cutout Subject */}
-      {fgUrl && (
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            background: "radial-gradient(circle at 50% 48%, rgba(163, 230, 53, 0.16) 0%, rgba(10,12,16,0.5) 68%)",
-            pointerEvents: "none",
-            zIndex: 1,
-          }}
-        />
-      )}
+      {/* Deep Contrast Top Scrim so Depth Text & Cutout NEVER clash */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          background: fgUrl
+            ? "linear-gradient(180deg, rgba(4,10,14,0.88) 0%, rgba(4,10,14,0.42) 34%, rgba(4,10,14,0.35) 56%, rgba(4,8,12,0.94) 84%, rgba(4,6,10,0.98) 100%)"
+            : "linear-gradient(180deg, rgba(4,10,14,0.72) 0%, rgba(4,10,14,0.18) 32%, rgba(4,10,14,0.30) 56%, rgba(4,8,12,0.94) 84%, rgba(4,6,10,0.98) 100%)",
+          pointerEvents: "none",
+          zIndex: 1,
+        }}
+      />
 
-      {/* Optional 2.5D Giant Depth Headline Behind Subject Cutout */}
+      {/* Optional 2.5D Giant Depth Headline Clearly Above Subject Cutout */}
       {depthText && (
         <div
           style={{
             position: "absolute",
-            top: isLong ? "8%" : "5%",
-            left: 0,
-            right: 0,
+            top: isLong ? "5%" : "6%",
+            left: 24,
+            right: 24,
             textAlign: "center",
             fontFamily: V5_FONTS.serifEditorial,
-            fontSize: isLong ? 122 : 120,
-            fontWeight: 800,
+            fontSize: isLong ? 108 : 104,
+            fontWeight: 900,
             fontStyle: "italic",
-            lineHeight: 0.9,
-            color: "#FFFFFF",
-            textShadow: "0 10px 34px rgba(0,0,0,0.96), 0 2px 8px rgba(0,0,0,0.95)",
+            lineHeight: 0.94,
+            color: "#F8FAFC",
+            WebkitTextStroke: "2px rgba(4, 10, 14, 0.72)",
+            textShadow: "0 10px 30px rgba(0,0,0,0.98), 0 2px 10px rgba(0,0,0,0.95)",
             zIndex: 2,
           }}
         >
@@ -126,47 +127,40 @@ export const BroadcastBreakingNews: React.FC<{
         </div>
       )}
 
-      {/* Foreground Subject Cutout (Pep / Star Manager) */}
+      {/* Foreground Subject Cutout (Positioned Below Depth Text for Clean Readability) */}
       {fgUrl && (
         <Img
           src={fgUrl}
           style={{
             position: "absolute",
             left: "50%",
-            bottom: 130,
-            width: isLong ? "64%" : "96%",
-            height: isLong ? "78%" : "68%",
+            bottom: isLong ? 120 : 185,
+            width: isLong ? "58%" : "88%",
+            height: isLong ? "72%" : "58%",
             objectFit: "contain",
             transform: `translateX(-50%) scale(${fgScale})`,
-            filter: "contrast(1.06) brightness(1.07) drop-shadow(0 0 3px rgba(255,255,255,0.45)) drop-shadow(0 24px 44px rgba(0,0,0,0.92))",
+            filter: "contrast(1.06) brightness(1.05) drop-shadow(0 0 2px rgba(255,255,255,0.55)) drop-shadow(0 24px 44px rgba(0,0,0,0.94))",
             zIndex: 3,
           }}
         />
       )}
 
-      {/* Dramatic Sky Sports Scrim */}
+      {/* Lower-Third High-Contrast Broadcast Desk Card */}
       <div
         style={{
           position: "absolute",
-          inset: 0,
-          background:
-            "linear-gradient(180deg, rgba(8,8,10,0.82) 0%, rgba(8,8,10,0.12) 28%, rgba(8,8,10,0.18) 52%, rgba(8,8,10,0.94) 84%, rgba(6,6,8,0.98) 100%)",
-          zIndex: 4,
-          pointerEvents: "none",
-        }}
-      />
-
-      {/* Lower-Third Authentic News Broadcast Desk (Floating Clean Over Photo — No Outer Card!) */}
-      <div
-        style={{
-          position: "absolute",
-          left: isLong ? 42 : 34,
-          right: isLong ? 42 : 34,
+          left: isLong ? 42 : 28,
+          right: isLong ? 42 : 28,
           bottom: 54,
           zIndex: 6,
           display: "flex",
           flexDirection: "column",
-          gap: 14,
+          gap: 12,
+          padding: isLong ? "18px 24px" : "18px 22px",
+          borderRadius: 14,
+          backgroundColor: "rgba(6, 12, 18, 0.88)",
+          border: "1px solid rgba(255, 255, 255, 0.16)",
+          boxShadow: "0 18px 44px rgba(0, 0, 0, 0.78)",
           opacity: slam,
           transform: `translateY(${interpolate(slam, [0, 1], [16, 0])}px)`,
         }}
@@ -184,12 +178,13 @@ export const BroadcastBreakingNews: React.FC<{
               fontSize: isLong ? 16 : 20,
               fontWeight: 900,
               letterSpacing: 1.4,
+              borderRadius: 4,
             }}
           >
             <span style={{ width: 9, height: 9, borderRadius: "50%", backgroundColor: "#FFFFFF", opacity: pulse }} />
             {badge}
           </div>
-          <span style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 15 : 18, fontWeight: 800, color: "#FCA5A5", letterSpacing: 1.0 }}>
+          <span style={{ fontFamily: V5_FONTS.mono, fontSize: isLong ? 15 : 18, fontWeight: 800, color: "#FEF08A", letterSpacing: 1.0 }}>
             {desk}
           </span>
         </div>

@@ -8,6 +8,8 @@ import { V5_FONTS } from "../fontsV5";
 import { EditorialHeaderV6 } from "../EditorialHeaderV6";
 import { KineticCaptionV5 } from "../KineticCaptionV5";
 import { ParallaxArchive25D } from "../engines/history/ParallaxArchive25D";
+import { ComicPanelV6 } from "../engines/history/ComicPanelV6";
+import { DoodleComicStage } from "../engines/comic/DoodleComicStage";
 import { NewspaperZoomV5 } from "../engines/editorial/NewspaperZoomV5";
 import { AnimatedBarChartV5 } from "../engines/editorial/AnimatedBarChartV5";
 import { computeV5MouthOpen } from "../engines/editorial/lipSyncV5";
@@ -414,6 +416,105 @@ const renderLiteraryModule = (beat: ShowrunnerBeat, beatIndex: number, compact: 
           compact={compact}
         />
       );
+    case "DoodleComic":
+      return (
+        <DoodleComicStage
+          panels={vp.panels || []}
+          durationFrames={beat.durationFrames}
+          channelTheme="lit"
+          eraBadge={vp.eraBadge || beat.kicker}
+          headline={vp.hideHeadline ? undefined : (vp.headline || beat.headline)}
+          lineBoil={vp.lineBoil !== false}
+          compact={compact}
+        />
+      );
+    case "ComicPanel":
+      return (
+        <ComicPanelV6
+          src={beat.asset_path || (typeof vp.src === "string" ? vp.src : undefined)}
+          durationFrames={beat.durationFrames}
+          layout={vp.layout || "3panel_horizontal"}
+          panels={vp.panels}
+          eraBadge={vp.eraBadge || beat.kicker}
+          headline={vp.hideHeadline ? undefined : (vp.headline || beat.headline)}
+          styleLabel={vp.styleLabel}
+          panelQuote={vp.panelQuote}
+          panelQuoteSpeaker={vp.panelQuoteSpeaker}
+          panelQuoteRange={vp.panelQuoteRange}
+          paperStyle={vp.paperStyle || "dotgrid"}
+          paperBg={vp.paperBg}
+          lineBoil={vp.lineBoil !== false}
+          compact={compact}
+        />
+      );
+    case "ChapterCard":
+      return (
+        <div
+          style={{
+            width: "100%",
+            height: "100%",
+            backgroundColor: "#F7F3E8",
+            backgroundImage: "radial-gradient(rgba(23, 37, 84, 0.14) 1.35px, transparent 1.35px)",
+            backgroundSize: "26px 26px",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            padding: compact ? "140px 56px 260px 56px" : "90px 180px 150px 180px",
+            textAlign: "center",
+          }}
+        >
+          <div
+            style={{
+              padding: "7px 20px",
+              borderRadius: 8,
+              backgroundColor: LIT.burgundy,
+              border: "2.5px solid #1F1A17",
+              boxShadow: "4px 4px 0 #1F1A17",
+              fontFamily: V5_FONTS.mono,
+              fontSize: compact ? 18 : 16,
+              fontWeight: 900,
+              letterSpacing: 2,
+              color: "#FAF6EE",
+              textTransform: "uppercase",
+              marginBottom: 24,
+            }}
+          >
+            {vp.actLabel || beat.kicker || "BÒ HỌC VĂN"}
+          </div>
+          <div
+            style={{
+              fontFamily: LIT_SERIF,
+              fontSize: compact ? 48 : 58,
+              fontWeight: 800,
+              lineHeight: 1.24,
+              color: LIT.navy,
+              maxWidth: 1320,
+            }}
+          >
+            {vp.title || beat.headline}
+          </div>
+          {vp.summary && (
+            <div
+              style={{
+                marginTop: 22,
+                padding: "12px 24px",
+                borderRadius: 10,
+                backgroundColor: "rgba(255, 252, 245, 0.94)",
+                border: "2.5px solid #1F1A17",
+                boxShadow: "4px 4px 0 #1F1A17",
+                fontFamily: V5_FONTS.sans,
+                fontSize: compact ? 24 : 23,
+                fontWeight: 700,
+                color: "#2C2621",
+                maxWidth: 960,
+              }}
+            >
+              {vp.summary}
+            </div>
+          )}
+        </div>
+      );
     case "BarChart":
       return (
         <AnimatedBarChartV5
@@ -470,6 +571,7 @@ const renderLiteraryModule = (beat: ShowrunnerBeat, beatIndex: number, compact: 
           stylePreset="parchment"
           fallbackCenter={vp.center || [105.84, 21.03]}
           fallbackIsoCodes={vp.highlightIsoCodes || ["704"]}
+          portraitFrame={Boolean(vp.portraitFrame)}
           compact={compact}
         />
       );
@@ -560,8 +662,11 @@ const LiteraryBeatScene: React.FC<{
   const { fps } = useVideoConfig();
   const vp = (beat.visualProps || {}) as Record<string, any>;
   const isQuoteIntro = isLiteraryQuoteBeat(beat, beatIndex);
-  const isLightBeat = isQuoteIntro || beat.visual_module === "BarChart" || beat.visual_module === "LineChart" || beat.visual_module === "CostBreakdown";
-  const storyTakeaway = !isQuoteIntro && typeof vp.storyTakeaway === "string" ? vp.storyTakeaway.trim() : "";
+  const isComic = beat.visual_module === "DoodleComic" || beat.visual_module === "ComicPanel";
+  const isChapter = beat.visual_module === "ChapterCard";
+  const hideTopHeader = isQuoteIntro || isComic || isChapter;
+  const isLightBeat = isQuoteIntro || isComic || isChapter || beat.visual_module === "BarChart" || beat.visual_module === "LineChart" || beat.visual_module === "CostBreakdown";
+  const storyTakeaway = !hideTopHeader && typeof vp.storyTakeaway === "string" ? vp.storyTakeaway.trim() : "";
   const takeawayAnim = spring({ frame: Math.max(0, frame - 8), fps, config: { damping: 18, stiffness: 95 } });
   const showBull = isQuoteIntro ? false : Boolean(beat.cow_mood);
 
@@ -596,7 +701,7 @@ const LiteraryBeatScene: React.FC<{
         </>
       )}
 
-      {!isQuoteIntro && (
+      {!hideTopHeader && (
         <EditorialHeaderV6
           brand="BÒ HỌC VĂN"
           kicker={beat.kicker}

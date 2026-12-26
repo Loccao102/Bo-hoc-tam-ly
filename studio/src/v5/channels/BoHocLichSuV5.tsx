@@ -10,6 +10,8 @@ import { EditorialHeaderV6 } from "../EditorialHeaderV6";
 import { KineticCaptionV5 } from "../KineticCaptionV5";
 import { TacticalBattleV5 } from "../engines/history/TacticalBattleV5";
 import { ParallaxArchive25D } from "../engines/history/ParallaxArchive25D";
+import { ComicPanelV6 } from "../engines/history/ComicPanelV6";
+import { DoodleComicStage } from "../engines/comic/DoodleComicStage";
 import { NewspaperZoomV5 } from "../engines/editorial/NewspaperZoomV5";
 import { SplitCompareV5 } from "../engines/editorial/SplitCompareV5";
 import { AnimatedBarChartV5 } from "../engines/editorial/AnimatedBarChartV5";
@@ -823,6 +825,478 @@ const HistoricalLineChartV5: React.FC<{
   );
 };
 
+const ChapterCardV5: React.FC<{
+  beat: ShowrunnerBeat;
+  vp: Record<string, any>;
+  compact: boolean;
+}> = ({ beat, vp, compact }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 24, stiffness: 62 } });
+  const zoomScale = interpolate(frame, [0, Math.max(120, durationInFrames)], [1.04, 1.11], { extrapolateRight: "clamp" });
+
+  const chapterLabel = String(vp.chapterLabel || beat.kicker || "HỒI I").trim();
+  const eraRange = String(vp.eraRange || vp.eraBadge || beat.statCallout || "").trim();
+  const title = String(vp.title || beat.headline || "").trim();
+  const subtitle = String(vp.subtitle || "").trim();
+  const activeIdx = Number(vp.activeChapter ?? 0);
+  const chapters: string[] = Array.isArray(vp.chapters) && vp.chapters.length > 0
+    ? vp.chapters.map((c) => String(c))
+    : ["I · Biên Ải", "II · Lam Sơn", "III · Triều Đường", "IV · Lệ Chi Viên", "V · Minh Oan"];
+  const bgSrc =
+    (typeof vp.backdropSrc === "string" && vp.backdropSrc) ||
+    beat.asset_path ||
+    (typeof vp.src === "string" ? vp.src : "");
+
+  return (
+    <div
+      style={{
+        width: "100%",
+        height: "100%",
+        position: "relative",
+        overflow: "hidden",
+        backgroundColor: "#100B07",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: compact ? "120px 44px 310px 44px" : "80px 140px 215px 140px",
+        textAlign: "center",
+        fontFamily: V5_FONTS.sans,
+      }}
+    >
+      {bgSrc && (
+        <Img
+          src={bgSrc.startsWith("http") ? bgSrc : staticFile(bgSrc.replace(/^\//, ""))}
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            opacity: 0.22,
+            filter: "sepia(0.55) contrast(1.12) brightness(0.65)",
+            transform: `scale(${zoomScale})`,
+          }}
+        />
+      )}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          background:
+            "radial-gradient(ellipse at 50% 45%, rgba(216,166,66,0.12) 0%, rgba(16,11,7,0.88) 62%, rgba(10,6,3,0.98) 100%)",
+          pointerEvents: "none",
+        }}
+      />
+
+      <div style={{ position: "relative", zIndex: 4, maxWidth: compact ? 920 : 1380, opacity: enter, transform: `translateY(${interpolate(enter, [0, 1], [16, 0])}px)` }}>
+        <div
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 14,
+            padding: "8px 22px",
+            borderRadius: 999,
+            border: "1.5px solid rgba(243, 195, 90, 0.52)",
+            backgroundColor: "rgba(216, 166, 66, 0.12)",
+            fontFamily: V5_FONTS.mono,
+            fontSize: compact ? 18 : 19,
+            fontWeight: 800,
+            letterSpacing: 2.6,
+            color: "#F3C35A",
+            textTransform: "uppercase",
+          }}
+        >
+          <span>◆</span>
+          <span>{chapterLabel}</span>
+          {eraRange && (
+            <>
+              <span style={{ opacity: 0.5 }}>·</span>
+              <span style={{ color: HIST.cream }}>{eraRange}</span>
+            </>
+          )}
+          <span>◆</span>
+        </div>
+
+        <div
+          style={{
+            marginTop: compact ? 26 : 24,
+            fontFamily: QUOTE_SERIF_FONT,
+            fontSize: compact ? 54 : 68,
+            fontWeight: 800,
+            lineHeight: 1.18,
+            color: HIST.cream,
+            letterSpacing: -0.5,
+            textShadow: "0 10px 36px rgba(0,0,0,0.92)",
+          }}
+        >
+          {title}
+        </div>
+
+        <div style={{ margin: "24px auto 18px auto", display: "flex", alignItems: "center", justifyContent: "center", gap: 14 }}>
+          <div style={{ width: 96, height: 1.5, background: "linear-gradient(90deg, transparent, #D8A642)" }} />
+          <div style={{ width: 8, height: 8, backgroundColor: "#F3C35A", transform: "rotate(45deg)" }} />
+          <div style={{ width: 96, height: 1.5, background: "linear-gradient(90deg, #D8A642, transparent)" }} />
+        </div>
+
+        {subtitle && (
+          <div
+            style={{
+              fontFamily: V5_FONTS.sans,
+              fontSize: compact ? 24 : 26,
+              fontWeight: 600,
+              color: HIST.creamMuted,
+              lineHeight: 1.45,
+              maxWidth: compact ? 840 : 1080,
+              margin: "0 auto",
+            }}
+          >
+            {subtitle}
+          </div>
+        )}
+
+        {/* 5-Chapter Chronological Progress Strip */}
+        <div
+          style={{
+            marginTop: compact ? 34 : 36,
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+            flexWrap: compact ? "wrap" : "nowrap",
+            gap: 10,
+          }}
+        >
+          {chapters.map((ch, i) => {
+            const isActive = i === activeIdx;
+            const isPast = i < activeIdx;
+            return (
+              <div
+                key={i}
+                style={{
+                  padding: "7px 14px",
+                  borderRadius: 8,
+                  border: `1.5px solid ${isActive ? "#F3C35A" : isPast ? "rgba(216,166,66,0.4)" : "rgba(214,197,163,0.18)"}`,
+                  backgroundColor: isActive ? "rgba(243, 195, 90, 0.2)" : "rgba(20, 14, 9, 0.72)",
+                  fontFamily: V5_FONTS.mono,
+                  fontSize: compact ? 13 : 14,
+                  fontWeight: isActive ? 900 : 700,
+                  color: isActive ? "#FDE68A" : isPast ? "#D8A642" : "rgba(214,197,163,0.5)",
+                }}
+              >
+                {ch}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+interface TimelineEventItem {
+  date: string;
+  title: string;
+  detail?: string;
+  isDanger?: boolean;
+  highlight?: boolean;
+}
+
+const ChronicleTimelineV5: React.FC<{
+  title?: string;
+  subtitle?: string;
+  events?: TimelineEventItem[];
+  compact: boolean;
+}> = ({
+  title = "TRỤC THỜI GIAN CHÍNH SỬ",
+  subtitle = "DIỄN BIẾN THEO NIÊN ĐẠI",
+  events = [],
+  compact,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const list = events.length > 0 ? events.slice(0, 6) : [{ date: "1442", title: "Biến cố" }];
+  const lineGrow = interpolate(frame, [4, 42], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+
+  return (
+    <div
+      style={{
+        width: "100%",
+        height: "100%",
+        backgroundColor: "#140F0A",
+        color: HIST.cream,
+        padding: compact ? "300px 44px 310px 44px" : "215px 86px 190px 86px",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "center",
+        gap: compact ? 22 : 28,
+        fontFamily: V5_FONTS.sans,
+      }}
+    >
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", borderBottom: "2px solid rgba(216,166,66,0.34)", paddingBottom: 14 }}>
+        <div>
+          <div style={{ fontFamily: V5_FONTS.mono, fontSize: 15, fontWeight: 800, letterSpacing: 2, color: "#F3C35A", textTransform: "uppercase" }}>
+            {subtitle}
+          </div>
+          <div style={{ fontFamily: QUOTE_SERIF_FONT, fontSize: compact ? 32 : 38, fontWeight: 800, color: HIST.cream, marginTop: 4 }}>
+            {title}
+          </div>
+        </div>
+        <div style={{ fontFamily: V5_FONTS.mono, fontSize: 15, fontWeight: 800, color: "#FCA5A5" }}>
+          {list.length} MỐC THỜI GIAN
+        </div>
+      </div>
+
+      {/* Horizontal Chronicle Rail (16:9) or Compact 2-Column Rail (9:16) */}
+      <div style={{ position: "relative", paddingTop: 14 }}>
+        {!compact && (
+          <div
+            style={{
+              position: "absolute",
+              top: 34,
+              left: 40,
+              right: 40,
+              height: 4,
+              backgroundColor: "rgba(214,197,163,0.18)",
+              borderRadius: 2,
+            }}
+          >
+            <div style={{ width: `${lineGrow * 100}%`, height: "100%", background: "linear-gradient(90deg, #D8A642, #DC2626)", borderRadius: 2 }} />
+          </div>
+        )}
+
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: compact ? "1fr 1fr" : `repeat(${list.length}, minmax(0, 1fr))`,
+            gap: compact ? 14 : 18,
+            position: "relative",
+            zIndex: 2,
+          }}
+        >
+          {list.map((ev, i) => {
+            const s = spring({ frame: Math.max(0, frame - 6 - i * 6), fps, config: { damping: 18, stiffness: 86 } });
+            const accentCol = ev.isDanger ? HIST.crimson : ev.highlight ? "#FCD34D" : "#D8A642";
+            return (
+              <div
+                key={i}
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  gap: 10,
+                  opacity: s,
+                  transform: `translateY(${interpolate(s, [0, 1], [16, 0])}px)`,
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                  <div
+                    style={{
+                      width: 24,
+                      height: 24,
+                      borderRadius: "50%",
+                      backgroundColor: "#140F0A",
+                      border: `4px solid ${accentCol}`,
+                      boxShadow: `0 0 14px ${accentCol}66`,
+                    }}
+                  />
+                  <span
+                    style={{
+                      padding: "4px 12px",
+                      borderRadius: 6,
+                      backgroundColor: ev.isDanger ? "rgba(220,38,38,0.22)" : "rgba(216,166,66,0.18)",
+                      border: `1px solid ${accentCol}`,
+                      fontFamily: V5_FONTS.mono,
+                      fontSize: compact ? 15 : 16,
+                      fontWeight: 900,
+                      color: ev.isDanger ? "#FCA5A5" : "#FDE68A",
+                    }}
+                  >
+                    {ev.date || (ev as any).year}
+                  </span>
+                </div>
+
+                <div
+                  style={{
+                    width: "100%",
+                    flex: 1,
+                    padding: compact ? "14px 14px" : "18px 18px",
+                    borderRadius: 12,
+                    backgroundColor: "rgba(255, 248, 232, 0.04)",
+                    border: `1.5px solid ${ev.isDanger ? "rgba(220,38,38,0.45)" : "rgba(216,166,66,0.26)"}`,
+                    borderTop: `4px solid ${accentCol}`,
+                  }}
+                >
+                  <div style={{ fontSize: compact ? 20 : 21, fontWeight: 800, color: HIST.cream, lineHeight: 1.28 }}>
+                    {ev.title}
+                  </div>
+                  {ev.detail && (
+                    <div style={{ marginTop: 8, fontSize: compact ? 16 : 16.5, fontWeight: 500, color: HIST.creamMuted, lineHeight: 1.42 }}>
+                      {ev.detail}
+                    </div>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+interface FactionItem {
+  name: string;
+  role: string;
+  members: string[];
+  tone?: "gold" | "crimson" | "jade";
+}
+
+const PowerDiagramV5: React.FC<{
+  title?: string;
+  subtitle?: string;
+  centerTitle?: string;
+  centerSub?: string;
+  factions?: FactionItem[];
+  tensionNote?: string;
+  compact: boolean;
+}> = ({
+  title = "CỤC DIỆN QUYỀN LỰC TRIỀU ĐÌNH",
+  subtitle = "PHÂN TÍCH THẾ CỤC LỊCH SỬ",
+  centerTitle = "NGAI VÀNG",
+  centerSub = "",
+  factions = [],
+  tensionNote = "",
+  compact,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 20, stiffness: 80 } });
+  const cols = factions.length > 0 ? factions.slice(0, 3) : [];
+
+  const toneStyle = (t?: string) => {
+    if (t === "crimson") return { border: "#DC2626", bg: "rgba(220,38,38,0.12)", tag: "#FCA5A5" };
+    if (t === "jade") return { border: "#10B981", bg: "rgba(16,185,129,0.12)", tag: "#6EE7B7" };
+    return { border: "#D8A642", bg: "rgba(216,166,66,0.12)", tag: "#FDE68A" };
+  };
+
+  return (
+    <div
+      style={{
+        width: "100%",
+        height: "100%",
+        backgroundColor: "#15100B",
+        color: HIST.cream,
+        padding: compact ? "290px 44px 310px 44px" : "210px 96px 190px 96px",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "center",
+        gap: compact ? 18 : 22,
+        fontFamily: V5_FONTS.sans,
+      }}
+    >
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, borderBottom: "2px solid rgba(216,166,66,0.34)", paddingBottom: 12 }}>
+        <div>
+          <div style={{ fontFamily: V5_FONTS.mono, fontSize: 15, fontWeight: 800, letterSpacing: 2, color: "#F3C35A" }}>
+            {subtitle}
+          </div>
+          <div style={{ fontFamily: QUOTE_SERIF_FONT, fontSize: compact ? 30 : 36, fontWeight: 800, color: HIST.cream, marginTop: 4 }}>
+            {title}
+          </div>
+        </div>
+        <div
+          style={{
+            padding: "10px 20px",
+            borderRadius: 10,
+            backgroundColor: "rgba(216,166,66,0.16)",
+            border: "2px solid #D8A642",
+            textAlign: "right",
+            flexShrink: 0,
+          }}
+        >
+          <div style={{ fontFamily: V5_FONTS.mono, fontSize: 16, fontWeight: 900, color: "#FDE68A" }}>{centerTitle}</div>
+          {centerSub && <div style={{ fontSize: 14, fontWeight: 700, color: HIST.creamMuted, marginTop: 2 }}>{centerSub}</div>}
+        </div>
+      </div>
+
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: compact ? "1fr" : `repeat(${Math.max(1, cols.length)}, minmax(0, 1fr))`,
+          gap: compact ? 14 : 24,
+        }}
+      >
+        {cols.map((fac, idx) => {
+          const st = toneStyle(fac.tone);
+          const s = spring({ frame: Math.max(0, frame - 6 - idx * 7), fps, config: { damping: 18, stiffness: 88 } });
+          return (
+            <div
+              key={idx}
+              style={{
+                padding: compact ? "18px 20px" : "24px 26px",
+                borderRadius: 14,
+                backgroundColor: st.bg,
+                border: `2px solid ${st.border}`,
+                display: "flex",
+                flexDirection: "column",
+                gap: 12,
+                opacity: s,
+                transform: `translateY(${interpolate(s, [0, 1], [14, 0])}px)`,
+              }}
+            >
+              <div>
+                <div style={{ fontFamily: V5_FONTS.mono, fontSize: 14, fontWeight: 900, letterSpacing: 1.5, color: st.tag, textTransform: "uppercase" }}>
+                  {fac.role}
+                </div>
+                <div style={{ fontFamily: QUOTE_SERIF_FONT, fontSize: compact ? 26 : 28, fontWeight: 800, color: HIST.cream, marginTop: 4 }}>
+                  {fac.name}
+                </div>
+              </div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                {(fac.members || []).map((m, mi) => (
+                  <div
+                    key={mi}
+                    style={{
+                      padding: "8px 12px",
+                      borderRadius: 8,
+                      backgroundColor: "rgba(15, 10, 7, 0.68)",
+                      borderLeft: `3.5px solid ${st.border}`,
+                      fontSize: compact ? 18 : 19,
+                      fontWeight: 600,
+                      color: HIST.cream,
+                      lineHeight: 1.35,
+                    }}
+                  >
+                    {m}
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      {tensionNote && (
+        <div
+          style={{
+            padding: "12px 20px",
+            borderRadius: 10,
+            backgroundColor: "rgba(220, 38, 38, 0.16)",
+            border: "1.5px solid rgba(220, 38, 38, 0.55)",
+            textAlign: "center",
+            fontSize: compact ? 18 : 20,
+            fontWeight: 800,
+            color: "#FECACA",
+            opacity: enter,
+          }}
+        >
+          ⚡ {tensionNote}
+        </div>
+      )}
+    </div>
+  );
+};
+
 const renderHistoryV5Module = (beat: ShowrunnerBeat, beatIndex: number, compact: boolean) => {
   const vp = (beat.visualProps || {}) as Record<string, any>;
   if (isHistoricalQuoteBeat(beat, beatIndex)) {
@@ -833,6 +1307,60 @@ const renderHistoryV5Module = (beat: ShowrunnerBeat, beatIndex: number, compact:
   }
 
   switch (beat.visual_module) {
+    case "ChapterCard":
+      return <ChapterCardV5 beat={beat} vp={vp} compact={compact} />;
+    case "DoodleComic":
+      return (
+        <DoodleComicStage
+          panels={vp.panels || []}
+          durationFrames={beat.durationFrames}
+          channelTheme="history"
+          eraBadge={vp.eraBadge || beat.kicker}
+          headline={vp.hideHeadline ? undefined : (vp.headline || beat.headline)}
+          lineBoil={vp.lineBoil !== false}
+          compact={compact}
+        />
+      );
+    case "ComicPanel":
+      return (
+        <ComicPanelV6
+          src={beat.asset_path || (typeof vp.src === "string" ? vp.src : undefined)}
+          durationFrames={beat.durationFrames}
+          layout={vp.layout || "3panel_horizontal"}
+          panels={vp.panels}
+          eraBadge={vp.eraBadge || beat.kicker}
+          headline={vp.hideHeadline ? undefined : (vp.headline || beat.headline)}
+          styleLabel={vp.styleLabel}
+          panelQuote={vp.panelQuote}
+          panelQuoteSpeaker={vp.panelQuoteSpeaker}
+          panelQuoteRange={vp.panelQuoteRange}
+          paperStyle={vp.paperStyle || "dotgrid"}
+          paperBg={vp.paperBg}
+          lineBoil={vp.lineBoil !== false}
+          compact={compact}
+        />
+      );
+    case "ChronicleTimeline":
+      return (
+        <ChronicleTimelineV5
+          title={vp.title || beat.headline}
+          subtitle={vp.subtitle || beat.kicker}
+          events={vp.events}
+          compact={compact}
+        />
+      );
+    case "PowerDiagram":
+      return (
+        <PowerDiagramV5
+          title={vp.title || beat.headline}
+          subtitle={vp.subtitle || beat.kicker}
+          centerTitle={vp.centerTitle}
+          centerSub={vp.centerSub}
+          factions={vp.factions}
+          tensionNote={vp.tensionNote}
+          compact={compact}
+        />
+      );
     case "TacticalBattleV5":
     case "VietnamMap":
     case "TacticalMap":
@@ -926,10 +1454,11 @@ const renderHistoryV5Module = (beat: ShowrunnerBeat, beatIndex: number, compact:
           annotations={vp.annotations}
           headline={beat.headline}
           caption={vp.caption}
-          credit={beat.source_credit || vp.credit}
+          credit={vp.storyTakeaway ? undefined : (beat.source_credit || vp.credit)}
           stylePreset="lacquer_history"
           fallbackCenter={vp.center || [106.7, 20.9]}
           fallbackIsoCodes={vp.highlightIsoCodes || ["704"]}
+          portraitFrame={Boolean(vp.portraitFrame)}
           compact={compact}
         />
       );
@@ -941,7 +1470,8 @@ const BoSuGiaMedallion: React.FC<{
   bundle: ShowrunnerBundle;
   beat: ShowrunnerBeat;
   isLong: boolean;
-}> = ({ bundle, beat, isLong }) => {
+  paperZine?: boolean;
+}> = ({ bundle, beat, isLong, paperZine = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const mapping = beat.cow_mood ? COW_MOOD_MAP[beat.cow_mood] : COW_MOOD_MAP.explaining;
@@ -963,15 +1493,19 @@ const BoSuGiaMedallion: React.FC<{
         alignItems: "center",
       }}
     >
-      {/* Warm Cream Parchment Medallion with Double Antique Gold Rim so Bull Pops Against Any Dark Scene! */}
+      {/* Warm Cream Parchment Medallion with Double Antique Gold or Hand-Inked Paper-Zine Rim */}
       <div
         style={{
           width: size,
           height: size,
           borderRadius: "50%",
-          background: "radial-gradient(circle at 50% 42%, #FFF9EC 0%, #EFE2C6 100%)",
-          border: "5px solid #D8A642",
-          boxShadow: "0 0 0 3px #15100B, 0 14px 28px rgba(0,0,0,0.78)",
+          background: paperZine
+            ? "radial-gradient(circle at 50% 42%, #FFFDF7 0%, #F4ECDC 100%)"
+            : "radial-gradient(circle at 50% 42%, #FFF9EC 0%, #EFE2C6 100%)",
+          border: paperZine ? "4px solid #1F1A17" : "5px solid #D8A642",
+          boxShadow: paperZine
+            ? "5px 5px 0 #1F1A17"
+            : "0 0 0 3px #15100B, 0 14px 28px rgba(0,0,0,0.78)",
           overflow: "hidden",
           position: "relative",
           display: "flex",
@@ -993,21 +1527,21 @@ const BoSuGiaMedallion: React.FC<{
         </div>
       </div>
 
-      {/* Crisp Imperial Gold Brand Tag */}
+      {/* Brand Tag */}
       <div
         style={{
           marginTop: -18,
           zIndex: 2,
           padding: "4px 16px",
           borderRadius: 999,
-          backgroundColor: "#15100B",
-          border: "2.5px solid #D8A642",
+          backgroundColor: paperZine ? "#1F1A17" : "#15100B",
+          border: paperZine ? "2.5px solid #FAF2E1" : "2.5px solid #D8A642",
           fontFamily: V5_FONTS.mono,
           fontSize: isLong ? 14 : 16,
           fontWeight: 900,
           letterSpacing: 1.2,
-          color: "#FCD34D",
-          boxShadow: "0 4px 12px rgba(0,0,0,0.7)",
+          color: paperZine ? "#FAF2E1" : "#FCD34D",
+          boxShadow: paperZine ? "3px 3px 0 rgba(31,26,23,0.45)" : "0 4px 12px rgba(0,0,0,0.7)",
         }}
       >
         BÒ SỬ GIA
@@ -1031,24 +1565,29 @@ const HistoryBeatScene: React.FC<{
   const { fps } = useVideoConfig();
   const vp = (beat.visualProps || {}) as Record<string, any>;
   const isQuoteIntro = isHistoricalQuoteBeat(beat, beatIndex);
-  const storyTakeaway = !isQuoteIntro && typeof vp.storyTakeaway === "string" ? vp.storyTakeaway.trim() : "";
+  const isComic = beat.visual_module === "ComicPanel" || beat.visual_module === "DoodleComic";
+  const hideTopHeader = isQuoteIntro || beat.visual_module === "ChapterCard" || isComic;
+  const eraBadge = typeof vp.eraBadge === "string" ? vp.eraBadge.trim() : "";
+  const storyTakeaway = !hideTopHeader && typeof vp.storyTakeaway === "string" ? vp.storyTakeaway.trim() : "";
   const takeawayAnim = spring({ frame: Math.max(0, frame - 8), fps, config: { damping: 18, stiffness: 95 } });
   const showBull = isQuoteIntro ? vp.showMascot === true && Boolean(beat.cow_mood) : Boolean(beat.cow_mood);
 
   return (
-    <AbsoluteFill style={{ backgroundColor: HIST.lacquer, overflow: "hidden" }}>
+    <AbsoluteFill style={{ backgroundColor: isComic ? "#F6EFE2" : HIST.lacquer, overflow: "hidden" }}>
       <AbsoluteFill>{renderHistoryV5Module(beat, beatIndex, !isLong)}</AbsoluteFill>
 
-      {/* Deep Imperial Chiaroscuro Scrim */}
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          background: "radial-gradient(ellipse at 50% 48%, transparent 50%, rgba(8, 5, 3, 0.55) 100%)",
-          pointerEvents: "none",
-        }}
-      />
-      {!isQuoteIntro && (
+      {/* Deep Imperial Chiaroscuro Scrim (Skipped on bright Paper-Zine Comic pages!) */}
+      {!isComic && (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: "radial-gradient(ellipse at 50% 48%, transparent 50%, rgba(8, 5, 3, 0.55) 100%)",
+            pointerEvents: "none",
+          }}
+        />
+      )}
+      {!hideTopHeader && (
         <div
           style={{
             position: "absolute",
@@ -1061,39 +1600,43 @@ const HistoryBeatScene: React.FC<{
           }}
         />
       )}
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          right: 0,
-          bottom: 0,
-          height: isLong ? 220 : isQuoteIntro ? 360 : 420,
-          background: "linear-gradient(180deg, transparent 0%, rgba(10,6,3,0.82) 48%, rgba(8,4,2,0.97) 100%)",
-          pointerEvents: "none",
-        }}
-      />
+      {!isComic && (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            bottom: 0,
+            height: isLong ? 220 : isQuoteIntro ? 360 : 420,
+            background: "linear-gradient(180deg, transparent 0%, rgba(10,6,3,0.82) 48%, rgba(8,4,2,0.97) 100%)",
+            pointerEvents: "none",
+          }}
+        />
+      )}
 
-      {/* Engraved Antique Gold Chronicle Frame Hairline */}
-      <div
-        style={{
-          position: "absolute",
-          inset: isLong ? 20 : 20,
-          border: "1px solid rgba(216, 166, 66, 0.28)",
-          pointerEvents: "none",
-          zIndex: 15,
-        }}
-      >
-        {[
-          { top: -1, left: -1, borderTop: "3px solid #D8A642", borderLeft: "3px solid #D8A642" },
-          { top: -1, right: -1, borderTop: "3px solid #D8A642", borderRight: "3px solid #D8A642" },
-          { bottom: -1, left: -1, borderBottom: "3px solid #D8A642", borderLeft: "3px solid #D8A642" },
-          { bottom: -1, right: -1, borderBottom: "3px solid #D8A642", borderRight: "3px solid #D8A642" },
-        ].map((corner, ci) => (
-          <div key={ci} style={{ position: "absolute", width: 26, height: 26, ...corner }} />
-        ))}
-      </div>
+      {/* Engraved Antique Gold Chronicle Frame Hairline (Skipped on Paper-Zine Comic pages!) */}
+      {!isComic && (
+        <div
+          style={{
+            position: "absolute",
+            inset: isLong ? 20 : 20,
+            border: "1px solid rgba(216, 166, 66, 0.28)",
+            pointerEvents: "none",
+            zIndex: 15,
+          }}
+        >
+          {[
+            { top: -1, left: -1, borderTop: "3px solid #D8A642", borderLeft: "3px solid #D8A642" },
+            { top: -1, right: -1, borderTop: "3px solid #D8A642", borderRight: "3px solid #D8A642" },
+            { bottom: -1, left: -1, borderBottom: "3px solid #D8A642", borderLeft: "3px solid #D8A642" },
+            { bottom: -1, right: -1, borderBottom: "3px solid #D8A642", borderRight: "3px solid #D8A642" },
+          ].map((corner, ci) => (
+            <div key={ci} style={{ position: "absolute", width: 26, height: 26, ...corner }} />
+          ))}
+        </div>
+      )}
 
-      {!isQuoteIntro && (
+      {!hideTopHeader && (
         <EditorialHeaderV6
           brand="BÒ HỌC LỊCH SỬ"
           kicker={beat.kicker}
@@ -1102,6 +1645,28 @@ const HistoryBeatScene: React.FC<{
           variant="imperial"
           isLong={isLong}
         />
+      )}
+
+      {isLong && eraBadge && !hideTopHeader && (
+        <div
+          style={{
+            position: "absolute",
+            top: 28,
+            left: 48,
+            zIndex: 22,
+            padding: "6px 14px",
+            borderRadius: 6,
+            backgroundColor: "rgba(16, 11, 7, 0.86)",
+            border: "1px solid rgba(216, 166, 66, 0.45)",
+            fontFamily: V5_FONTS.mono,
+            fontSize: 13.5,
+            fontWeight: 800,
+            letterSpacing: 1.6,
+            color: "#F3C35A",
+          }}
+        >
+          {eraBadge}
+        </div>
       )}
 
       {/* Mute-Readable Story Takeaway Pill (Shows Key Historical Point Even With Sound OFF!) */}
@@ -1134,6 +1699,20 @@ const HistoryBeatScene: React.FC<{
           >
             {storyTakeaway}
           </div>
+          {isLong && (beat.source_credit || vp.credit) && (
+            <div
+              style={{
+                fontFamily: V5_FONTS.mono,
+                fontSize: 13.5,
+                fontWeight: 700,
+                color: "rgba(244, 237, 222, 0.62)",
+                marginTop: 4,
+                letterSpacing: 0.4,
+              }}
+            >
+              {beat.source_credit || vp.credit}
+            </div>
+          )}
         </div>
       )}
 
@@ -1152,14 +1731,15 @@ const HistoryBeatScene: React.FC<{
           wordTimings={beat.wordTimings}
           highlightWords={beat.highlight_words}
           durationFrames={beat.durationFrames}
-          accentColor="#FCD34D"
-          textColor={HIST.cream}
+          accentColor={isComic ? "#A3221A" : "#FCD34D"}
+          textColor={isComic ? "#1F1A17" : HIST.cream}
+          lightSurface={isComic}
           compact={!isLong}
         />
       </div>
 
       {/* Signature Bò Sử Gia Medallion Badge */}
-      {showBull && <BoSuGiaMedallion bundle={bundle} beat={beat} isLong={isLong} />}
+      {showBull && <BoSuGiaMedallion bundle={bundle} beat={beat} isLong={isLong} paperZine={isComic} />}
     </AbsoluteFill>
   );
 };

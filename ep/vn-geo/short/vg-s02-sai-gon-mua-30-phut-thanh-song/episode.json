@@ -1,302 +1,239 @@
 {
-  "id": "VG-S02",
-  "episodeId": "VG-S02",
   "channel": "vn-geo",
-  "format": "short",
-  "title": "Vì sao Sài Gòn mưa 30 phút là thành sông? Địa hình 0,5m và cú lún 4cm/năm",
-  "subtitle": "BẢN ĐỒ ĐỊA LÝ ĐÔ THỊ · BÒ HỌC ĐỊA LÝ",
+  "episodeId": "VG-S02",
+  "title": "Vì Sao Sài Gòn Mưa 30 Phút Là Thành Sông?",
+  "subtitle": "Địa hình 0,5m & Cú lún nền đất 4cm/năm",
   "fps": 30,
-  "totalFrames": 2040,
-  "audioFile": "audio/vg-s02-sai-gon-mua-30-phut-thanh-song.wav",
-  "english_terms": [
-    "InSAR",
-    "JICA"
-  ],
   "beats": [
     {
       "id": "b01",
-      "startFrame": 0,
-      "durationFrames": 225,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "BÁO ĐỘNG ĐỊA HÌNH · TP.HCM",
-      "headline": "Mưa Ba Mươi Phút Thành Sông Vì Cả Thành Phố Đang Lún",
-      "statCallout": "LÚN ~4 CM / NĂM",
-      "narration": "Sài Gòn cứ mưa ba mươi phút là thành sông. Thủ phạm không chỉ là cống thoát nước, mà vì nền đất đang lún bốn xăng ti mét mỗi năm.",
+      "durationFrames": 240,
+      "visual_module": "GeoCrossSection",
+      "kicker": "NGHỊCH LÝ ĐỊA HÌNH",
+      "headline": "Mưa 30 Phút Hóa Sông: Nhìn Xuống Dưới Chân!",
+      "statCallout": "LÚN ~4 CM/NĂM",
+      "cow_mood": "shocked",
+      "narration": "Vì sao Sài Gòn cứ mưa ba mươi phút là đường phố hóa thành sông? Nếu bạn nghĩ tất cả chỉ tại cống thoát nước nhỏ, thì nhìn xuống ngay dưới chân mình đi.",
       "highlight_words": [
         "ba mươi phút",
-        "thành sông",
-        "bốn xăng ti mét"
+        "dưới chân"
       ],
-      "asset_path": "art/vg-s02/saigon_river_skyline.jpg",
-      "source_credit": "Wikimedia Commons · Ho Chi Minh City & Saigon River skyline",
       "visualProps": {
-        "center": [
-          106.7,
-          10.78
+        "preset": "flood_subsidence",
+        "title": "MẶT CẮT NGẬP & LÚN NỀN TP.HCM",
+        "subtitle": "MÔ HÌNH ĐỊA CHẤT 2D · QUAN TRẮC INSAR",
+        "leftElevationLabel": "MẶT ĐƯỜNG +0,5M",
+        "rightElevationLabel": "TRIỀU CƯỜNG +1,7M",
+        "sinkRateLabel": "LÚN 2–5 CM/NĂM",
+        "undergroundLabel": "ĐẤT PHÙ SA YẾU + BÊ TÔNG HÓA",
+        "waterLabel": "SÔNG SÀI GÒN · ĐỈNH TRIỀU",
+        "metrics": [
+          {
+            "label": "CAO ĐỘ NỀN",
+            "value": "0,5–1,0M",
+            "tone": "amber"
+          },
+          {
+            "label": "ĐỈNH TRIỀU",
+            "value": ">1,7M",
+            "tone": "sky"
+          },
+          {
+            "label": "LÚN NỀN ĐẤT",
+            "value": "2–5 CM/NĂM",
+            "tone": "danger"
+          }
         ],
-        "highlightIsoCodes": [
-          "704"
-        ],
-        "caption": "Siêu đô thị bên dòng sông Sài Gòn nằm trên nền đất phù sa trẻ đang sụt lún nhanh."
+        "sourceNote": "Dữ liệu JICA & World Bank"
       }
     },
     {
       "id": "b02",
-      "startFrame": 225,
-      "durationFrames": 220,
+      "durationFrames": 240,
       "visual_module": "GeoMapV5",
-      "kicker": "BẢN ĐỒ CAO ĐỘ · NAM BỘ",
-      "headline": "Khu Nam Và Tây Nam Chỉ Cao Nửa Mét So Với Mặt Biển",
-      "statCallout": "CAO ĐỘ 0,5M – 1,0M",
-      "narration": "Trên bản đồ địa hình, phần lớn khu Nam và Tây Nam thành phố chỉ cao nửa mét đến một mét so với mặt biển.",
-      "highlight_words": [
-        "khu Nam",
-        "không phẩy năm",
-        "mặt biển"
-      ],
+      "kicker": "BẢN ĐỒ CAO ĐỘ",
+      "headline": "Khu Nam & Tây Nam Chỉ Cao Hơn Biển 0,5m",
+      "statCallout": "0,5M – 1,0M",
       "cow_mood": "explaining",
+      "narration": "Trên bản đồ cao độ, phần lớn khu Nam và Tây Nam thành phố chỉ cao hơn mặt biển đúng không phẩy năm đến một mét. Tức là gần như ngang mặt nước.",
+      "highlight_words": [
+        "không phẩy năm",
+        "ngang mặt nước"
+      ],
       "visualProps": {
-        "projection": "vietnam",
-        "fromCenter": [
-          106.66,
-          10.88
-        ],
+        "projection": "mercator",
         "center": [
-          106.64,
-          10.78
+          106.7,
+          10.74
         ],
-        "fromScale": 14000,
-        "scale": 19500,
-        "highlightIsoCodes": [
-          "704"
-        ],
+        "scale": 52000,
         "showVietnamIslands": true,
+        "regionTitle": "VÙNG TRŨNG NAM & TÂY NAM TP.HCM",
         "pins": [
           {
-            "label": "Khu Bắc – Củ Chi",
-            "lon": 106.48,
-            "lat": 11.06,
-            "tag": "VÙNG ĐẤT CAO"
+            "label": "Quận 7 / Nhà Bè",
+            "lon": 106.722,
+            "lat": 10.708,
+            "tag": "0,5–1,0m",
+            "color": "#EF4444"
           },
           {
-            "label": "Khu Nam – Nhà Bè",
-            "lon": 106.76,
-            "lat": 10.58,
-            "tag": "CHỈ 0,5M – 1,0M",
-            "isDanger": true
+            "label": "Bình Chánh",
+            "lon": 106.605,
+            "lat": 10.742,
+            "tag": "Vùng trũng",
+            "color": "#F59E0B"
+          },
+          {
+            "label": "Trung tâm Q.1",
+            "lon": 106.7,
+            "lat": 10.777,
+            "tag": "Nền cao hơn",
+            "color": "#38BDF8"
           }
         ],
         "routes": [
           {
             "from": [
-              106.48,
-              11.06
-            ],
-            "via": [
-              106.62,
-              10.82
+              106.82,
+              10.55
             ],
             "to": [
-              106.76,
-              10.58
+              106.71,
+              10.77
             ],
-            "label": "Địa hình dốc xuống Nam",
-            "color": "#F59E0B",
-            "movingIcon": "arrow"
+            "label": "Triều đẩy ngược",
+            "color": "#38BDF8"
           }
         ],
         "reliefMap": {
           "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b02_relief.jpg",
           "bounds": [
-            101.25,
-            5.61599,
-            112.5,
-            16.63619
+            104.0625,
+            8.40717,
+            109.6875,
+            13.9234
           ],
-          "zoom": 7
+          "zoom": 8
         }
       }
     },
     {
       "id": "b03",
-      "startFrame": 445,
-      "durationFrames": 225,
-      "visual_module": "MapLibre3DFlyover",
-      "kicker": "GỌNG KÌM MƯA + TRIỀU CƯỜNG",
-      "headline": "Triều Cường Sông Sài Gòn Vượt 1,7 Mét Chặn Đứng Nước Mưa",
-      "statCallout": "ĐỈNH TRIỀU >1,7M",
-      "narration": "Trong khi đó, triều cường sông Sài Gòn có thể vượt một phẩy bảy mét. Mưa lớn đúng lúc triều lên khiến nước mất đường thoát.",
+      "durationFrames": 285,
+      "visual_module": "GeoCrossSection",
+      "kicker": "CÚ CHẶN CỬA THOÁT NƯỚC",
+      "headline": "Mặt Sông Cao Hơn Mặt Đường Hơn 1 Mét",
+      "statCallout": "1,7M > 0,5M",
+      "cow_mood": "calculating",
+      "narration": "Trong khi đó, mỗi đợt triều cường trên sông Sài Gòn lại dâng vượt một phẩy bảy mét. Mặt sông cao hơn mặt đường hơn một mét, nên mưa xuống đúng lúc triều lên thì nước chẳng còn đường nào để chảy ra ngoài.",
       "highlight_words": [
-        "triều cường",
         "một phẩy bảy mét",
-        "mất hết đường thoát"
+        "cao hơn mặt đường"
       ],
       "visualProps": {
-        "regionTitle": "HẠ LƯU SÔNG SÀI GÒN – SOÀI RẠP",
-        "subtitle": "TRIỀU CƯỜNG 1,7M ĐẨY NGƯỢC VÀO NỘI ĐÔ",
-        "fromCenter": [
-          106.92,
-          10.38
-        ],
-        "center": [
-          106.74,
-          10.68
-        ],
-        "fromZoom": 8.4,
-        "zoom": 9.6,
-        "fromScale": 13500,
-        "scale": 19000,
-        "pitch": 56,
-        "bearing": -14,
-        "highlightIsoCodes": [
-          "704"
-        ],
-        "showVietnamIslands": true,
-        "pins": [
+        "preset": "flood_subsidence",
+        "title": "HIỆU ỨNG NƯỚC DỒN NGƯỢC KHI TRIỀU LÊN",
+        "subtitle": "CHÊNH LỆCH CAO ĐỘ THỰC TẾ",
+        "leftElevationLabel": "PHỐ TRŨNG +0,5M",
+        "rightElevationLabel": "ĐỈNH TRIỀU +1,7M",
+        "sinkRateLabel": "CHÊNH LỆCH +1,2M",
+        "undergroundLabel": "CỐNG BỊ CHẶN CỬA XẢ RA SÔNG",
+        "waterLabel": "SÓNG TRIỀU ĐẨY NGƯỢC VÀO CỐNG",
+        "metrics": [
           {
-            "label": "Cửa Soài Rạp",
-            "lon": 106.88,
-            "lat": 10.38,
-            "tag": "TRIỀU BIỂN ĐẨY VÀO"
+            "label": "MẶT ĐƯỜNG",
+            "value": "+0,5M",
+            "tone": "amber"
           },
           {
-            "label": "Bờ sông Sài Gòn",
-            "lon": 106.71,
-            "lat": 10.82,
-            "tag": "MẶT ĐƯỜNG 0,5M",
-            "isDanger": true
-          }
-        ],
-        "routes": [
+            "label": "MỰC SÔNG",
+            "value": "+1,7M",
+            "tone": "sky"
+          },
           {
-            "from": [
-              106.88,
-              10.38
-            ],
-            "via": [
-              106.78,
-              10.6
-            ],
-            "to": [
-              106.71,
-              10.82
-            ],
-            "label": "Sóng triều >1,7m",
-            "color": "#38BDF8",
-            "movingIcon": "arrow"
+            "label": "CHÊNH LỆCH",
+            "value": "+1,2M",
+            "tone": "danger"
           }
         ],
-        "reliefMap": {
-          "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b03_relief.jpg",
-          "bounds": [
-            101.25,
-            5.61599,
-            112.5,
-            16.63619
-          ],
-          "zoom": 7
-        }
+        "sourceNote": "Báo cáo thích ứng ngập đô thị World Bank"
       }
     },
     {
       "id": "b04",
-      "startFrame": 670,
       "durationFrames": 240,
       "visual_module": "NewspaperZoom",
-      "kicker": "DỮ LIỆU VỆ TINH InSAR",
-      "headline": "Khảo Sát JICA: Nền Đất Phù Sa Đang Lún 2 Đến 5 Cm Mỗi Năm",
-      "statCallout": "TÍCH LŨY ~1M TỪ 1990",
-      "narration": "Khảo sát vệ tinh cho thấy nền đất phù sa yếu đang lún hai đến năm xăng ti mét mỗi năm. Có nơi tụt bảy xăng ti mét.",
+      "kicker": "DỮ LIỆU VỆ TINH INSAR",
+      "headline": "Báo Cáo JICA: Cả Thành Phố Đang Lún 2–5cm/Năm",
+      "statCallout": "~1 MÉT TỪ 1990",
+      "cow_mood": "detective",
+      "narration": "Đáng lo hơn, theo dữ liệu vệ tinh của cơ quan hợp tác quốc tế Nhật Bản, cả thành phố đang âm thầm lún xuống từ hai đến năm xăng ti mét mỗi năm.",
       "highlight_words": [
         "vệ tinh",
-        "hai đến năm xăng ti mét",
-        "bảy xăng ti mét"
-      ],
-      "keypoints": [
-        "Quan trắc vệ tinh InSAR do JICA & Sở TNMT TP.HCM công bố",
-        "Tổng độ lún tích lũy từ năm 1990 ước tính khoảng 1 mét"
+        "hai đến năm xăng ti mét"
       ],
       "visualProps": {
-        "masthead": "BÁO CÁO QUAN TRẮC VỆ TINH JICA · InSAR",
-        "date": "QUAN TRẮC ĐỊA CHẤT TP.HCM",
-        "docType": "HỒ SƠ KHOA HỌC",
-        "headline": "Nền đất phù sa trẻ sụt lún nhanh gấp nhiều lần nước biển dâng",
-        "excerptBefore": "Kết quả đo giao thoa radar vệ tinh trên toàn địa bàn TP.HCM ghi nhận ",
-        "highlightedText": "tốc độ sụt lún trung bình 2–5 cm/năm, cục bộ tới 7–8 cm/năm",
-        "excerptAfter": " tại các vùng nền đất yếu ở Bình Tân, Bình Chánh, Quận 7, Quận 8 và Nhà Bè."
+        "masthead": "BÁO CÁO QUAN TRẮC VỆ TINH JICA · INSAR",
+        "date": "SỞ TNMT TP.HCM & JICA",
+        "docType": "HỒ SƠ ĐỊA CHẤT ĐÔ THỊ",
+        "headline": "Nền đất TP.HCM sụt lún liên tục từ năm 1990",
+        "excerptBefore": "Kết quả đo radar vệ tinh nhiều năm cho thấy nền đất phù sa khu vực TP.HCM đang ",
+        "highlightedText": "lún trung bình 2–5 cm/năm, tích lũy ước tính gần 1 mét kể từ 1990",
+        "excerptAfter": ", làm gia tăng nghiêm trọng diện tích ngập khi mưa lớn gặp triều cường."
       }
     },
     {
       "id": "b05",
-      "startFrame": 910,
       "durationFrames": 225,
       "visual_module": "GeoMapV5",
-      "kicker": "ĐIỂM NÓNG SỤT LÚN · TP.HCM",
-      "headline": "Vành Đai Tây Nam Chịu Tốc Độ Tụt Nền Cao Nhất",
-      "statCallout": "CỤC BỘ 7–8 CM / NĂM",
-      "narration": "Những điểm lún mạnh nhất nằm dọc vành đai Tây và Nam như Bình Tân, Bình Chánh, Quận tám và Nhà Bè, nơi bùn sét trẻ rất dày.",
+      "kicker": "ĐIỂM NÓNG SỤT LÚN",
+      "headline": "Bình Tân, Quận 8, Nhà Bè Lún Tới 7cm/Năm",
+      "statCallout": "7–8 CM/NĂM",
+      "cow_mood": "solemn",
+      "narration": "Riêng những vùng đất phù sa yếu như Bình Tân, Quận Tám hay Nhà Bè, tốc độ lún cục bộ vọt lên tới bảy xăng ti mét mỗi năm.",
       "highlight_words": [
-        "vành đai",
         "Bình Tân",
-        "Nhà Bè"
+        "bảy xăng ti mét"
       ],
       "visualProps": {
-        "projection": "vietnam",
-        "fromCenter": [
-          106.72,
-          10.74
-        ],
+        "projection": "mercator",
         "center": [
-          106.64,
+          106.68,
           10.72
         ],
-        "fromScale": 18000,
-        "scale": 25000,
-        "highlightIsoCodes": [
-          "704"
-        ],
+        "scale": 58000,
         "showVietnamIslands": true,
+        "regionTitle": "CÁC ĐIỂM NÓNG LÚN NỀN MẠNH NHẤT",
         "pins": [
           {
-            "label": "Bình Tân – Bình Chánh",
-            "lon": 106.52,
-            "lat": 10.82,
-            "tag": "LÚN 7 CM/NĂM",
-            "isDanger": true
+            "label": "Bình Tân",
+            "lon": 106.603,
+            "lat": 10.765,
+            "tag": "Lún mạnh",
+            "color": "#EF4444"
           },
           {
-            "label": "Nhà Bè – Quận 7",
-            "lon": 106.78,
-            "lat": 10.56,
-            "tag": "VÙNG TRŨNG VEN SÔNG",
-            "isDanger": true
-          }
-        ],
-        "routes": [
+            "label": "Quận 8",
+            "lon": 106.662,
+            "lat": 10.74,
+            "tag": "Đất yếu",
+            "color": "#EF4444"
+          },
           {
-            "from": [
-              106.52,
-              10.82
-            ],
-            "via": [
-              106.65,
-              10.71
-            ],
-            "to": [
-              106.78,
-              10.56
-            ],
-            "label": "Vành đai lún mạnh Tây – Nam",
-            "color": "#EF4444",
-            "dashed": true
+            "label": "Nhà Bè",
+            "lon": 106.738,
+            "lat": 10.665,
+            "tag": "7–8 cm/năm",
+            "color": "#F59E0B"
           }
         ],
         "reliefMap": {
           "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b05_relief.jpg",
           "bounds": [
-            102.65625,
-            7.01367,
-            111.09375,
+            104.0625,
+            8.40717,
+            109.6875,
             13.9234
           ],
           "zoom": 8
@@ -305,184 +242,122 @@
     },
     {
       "id": "b06",
-      "startFrame": 1135,
-      "durationFrames": 225,
+      "durationFrames": 240,
       "visual_module": "BarChart",
-      "kicker": "SO SÁNH TỐC ĐỘ · MM / NĂM",
-      "headline": "Đất Sài Gòn Lún Nhanh Gấp Mười Lần Nước Biển Dâng",
-      "statCallout": "40 MM vs 4 MM / NĂM",
-      "narration": "Nước biển toàn cầu chỉ dâng bốn mi li mét mỗi năm. Nhưng nhiều khu vực Sài Gòn đang tụt xuống nhanh gấp mười lần.",
+      "kicker": "SO SÁNH GÂY SỐC",
+      "headline": "Đất Lún Nhanh Gấp 10–20 Lần Nước Biển Dâng",
+      "statCallout": "GẤP 10–20 LẦN",
+      "cow_mood": "amazed",
+      "narration": "Nước biển toàn cầu chỉ dâng khoảng ba đến bốn mi li mét mỗi năm. Nhưng nền đất Sài Gòn đang tụt nhanh gấp mười đến hai mươi lần tốc độ nước biển dâng.",
       "highlight_words": [
-        "bốn mi li mét",
-        "tụt xuống",
-        "gấp mười lần"
-      ],
-      "cow_mood": "calculating",
-      "keypoints": [
-        "Nguồn: World Bank & JICA quan trắc InSAR",
-        "Lún nền đất mới là yếu tố đẩy nhanh ngập úng trong ngắn hạn"
+        "ba đến bốn mi li mét",
+        "gấp mười đến hai mươi lần"
       ],
       "visualProps": {
-        "title": "Tốc Độ Lún Nền TP.HCM So Với Nước Biển Dâng",
-        "subtitle": "DỮ LIỆU QUAN TRẮC JICA & WORLD BANK",
+        "title": "TỐC ĐỘ NƯỚC BIỂN DÂNG VS LÚN NỀN TP.HCM",
+        "subtitle": "Đơn vị: milimét mỗi năm (mm/năm)",
         "unit": "mm/năm",
         "bars": [
           {
             "label": "Nước biển dâng toàn cầu",
             "value": 4,
-            "displayValue": "4 mm",
-            "note": "Trung bình toàn cầu"
+            "color": "#38BDF8"
           },
           {
-            "label": "Điểm lún điển hình TP.HCM",
+            "label": "Lún trung bình TP.HCM",
             "value": 40,
-            "displayValue": "40 mm",
-            "highlight": true,
-            "note": "Gấp 10 lần nước biển dâng"
+            "color": "#F59E0B"
           },
           {
-            "label": "Điểm lún cục bộ nặng nhất",
+            "label": "Điểm nóng Bình Tân / Nhà Bè",
             "value": 70,
-            "displayValue": "70 mm",
-            "isDanger": true,
-            "note": "Bình Tân · Bình Chánh · Nhà Bè"
+            "color": "#EF4444"
           }
         ]
       }
     },
     {
       "id": "b07",
-      "startFrame": 1360,
-      "durationFrames": 220,
-      "visual_module": "GeoMapV5",
-      "kicker": "NGUYÊN NHÂN KÉP · ĐÔ THỊ HÓA",
-      "headline": "Hút Nước Ngầm Và Bê Tông Hóa Tạo Thành Lòng Chảo Giữ Nước",
-      "statCallout": "MẤT HỒ ĐIỀU TIẾT",
-      "narration": "Nhiều thập kỷ hút nước ngầm cộng bê tông hóa đã nén sụp tầng đất yếu, biến mặt đường thành lòng chảo giữ nước.",
+      "durationFrames": 240,
+      "visual_module": "GeoCrossSection",
+      "kicker": "THỦ PHẠM CON NGƯỜI",
+      "headline": "Hút Nước Ngầm + Bê Tông Biến Phố Thành Lòng Chảo",
+      "statCallout": "NÉN ĐẤT SÉT BÙN",
+      "cow_mood": "skeptical",
+      "narration": "Hàng chục năm hút nước ngầm quá mức, cộng thêm hàng triệu tấn bê tông đè lên nền đất sét bùn, đang tự tay biến nhiều khu dân cư thành chiếc lòng chảo khổng lồ.",
       "highlight_words": [
         "hút nước ngầm",
-        "bê tông hóa",
-        "lòng chảo"
+        "lòng chảo khổng lồ"
       ],
       "visualProps": {
-        "projection": "vietnam",
-        "fromCenter": [
-          106.64,
-          10.72
-        ],
-        "center": [
-          106.7,
-          10.77
-        ],
-        "fromScale": 22000,
-        "scale": 16500,
-        "highlightIsoCodes": [
-          "704"
-        ],
-        "showVietnamIslands": true,
-        "pins": [
+        "preset": "flood_subsidence",
+        "title": "CƠ CHẾ NÉN LÚN DO KHAI THÁC NƯỚC NGẦM",
+        "subtitle": "TẢI TRỌNG ĐÔ THỊ + MẤT HỒ ĐIỀU TIẾT",
+        "leftElevationLabel": "BÊ TÔNG PHỦ KÍN",
+        "rightElevationLabel": "TRIỀU CƯỜNG ĐẨY VÀO",
+        "sinkRateLabel": "TỤT TẦNG CHỨA NƯỚC",
+        "undergroundLabel": "TẦNG ĐẤT SÉT XẸP XUỐNG NHƯ MIẾNG BỌT BIỂN",
+        "waterLabel": "KHÔNG CÒN ĐẤT THẤM NƯỚC",
+        "metrics": [
           {
-            "label": "Trung tâm bê tông hóa",
-            "lon": 106.7,
-            "lat": 10.77,
-            "tag": "MẤT THẤM NƯỚC",
-            "isDanger": true
+            "label": "NGUYÊN NHÂN 1",
+            "value": "HÚT NƯỚC NGẦM",
+            "tone": "danger"
           },
           {
-            "label": "Lưu vực sông Sài Gòn",
-            "lon": 106.76,
-            "lat": 10.72,
-            "tag": "ÁP LỰC THOÁT NƯỚC"
+            "label": "NGUYÊN NHÂN 2",
+            "value": "BÊ TÔNG HÓA",
+            "tone": "amber"
+          },
+          {
+            "label": "HỆ QUẢ",
+            "value": "LÒNG CHẢO NGẬP",
+            "tone": "sky"
           }
         ],
-        "reliefMap": {
-          "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b07_relief.jpg",
-          "bounds": [
-            102.65625,
-            7.01367,
-            111.09375,
-            15.28419
-          ],
-          "zoom": 8
-        }
+        "sourceNote": "Phân tích địa kỹ thuật khu vực ĐBSCL & TP.HCM"
       }
     },
     {
       "id": "b08",
-      "startFrame": 1580,
-      "durationFrames": 210,
-      "visual_module": "ParallaxArchive25D",
-      "kicker": "LÁ CHẮN SINH THÁI · CẦN GIỜ",
-      "headline": "Rừng Ngập Mặn Và Không Gian Chứa Nước Giúp Hấp Thụ Triều Cường",
-      "statCallout": "KHU DỰ TRỮ CẦN GIỜ",
-      "narration": "Rừng ngập mặn Cần Giờ cùng vùng trũng sinh thái chính là lá chắn tự nhiên giúp giảm áp lực nước dâng cho đô thị.",
-      "highlight_words": [
-        "Rừng ngập mặn Cần Giờ",
-        "lá chắn tự nhiên",
-        "nước dâng"
-      ],
-      "asset_path": "art/vg-s02/can_gio_mangrove.jpg",
-      "source_credit": "Wikimedia Commons · Can Gio Mangrove Biosphere Reserve",
-      "visualProps": {
-        "center": [
-          106.92,
-          10.42
-        ],
-        "highlightIsoCodes": [
-          "704"
-        ],
-        "caption": "Hệ sinh thái rừng ngập mặn Cần Giờ giữ vai trò vùng đệm thủy văn quan trọng phía Nam thành phố."
-      }
-    },
-    {
-      "id": "b09",
-      "startFrame": 1790,
-      "durationFrames": 250,
+      "durationFrames": 240,
       "visual_module": "GeoMapV5",
-      "kicker": "BÒ HỌC ĐỊA LÝ · BẠN CHỌN GIẢI PHÁP NÀO?",
-      "headline": "Cấm Hút Nước Ngầm Hay Xây Đê Ngăn Triều Trước?",
-      "statCallout": "ĐÔ THỊ 10 TRIỆU DÂN",
-      "narration": "Để cứu Sài Gòn khỏi ngập, nên cấm hút nước ngầm hay xây đê ngăn triều trước? Hãy thả tim, đăng ký kênh và bình luận góc nhìn của bạn nhé.",
+      "kicker": "CÂU HỎI CHỌN PHE",
+      "headline": "Cấm Hút Nước Ngầm Hay Xây Kín Đê Ngăn Triều Trước?",
+      "statCallout": "BÌNH LUẬN NGAY!",
+      "cow_mood": "strategist",
+      "narration": "Theo bạn, để cứu Sài Gòn hết ngập, nên cấm triệt để hút nước ngầm hay xây kín hệ thống đê ngăn triều trước? Bình luận góc nhìn của bạn, hãy like và subscribe Bò Học Địa Lý nhé.",
       "highlight_words": [
-        "cấm hút nước ngầm",
-        "đê ngăn triều",
-        "thả tim",
-        "đăng ký kênh"
+        "cấm triệt để hút nước ngầm",
+        "đê ngăn triều"
       ],
-      "cow_mood": "amazed",
       "visualProps": {
-        "projection": "vietnam",
-        "fromCenter": [
-          106.7,
-          10.78
-        ],
+        "projection": "mercator",
         "center": [
-          107.6,
-          11.2
+          108.5,
+          12.2
         ],
-        "fromScale": 7500,
         "scale": 3400,
-        "highlightIsoCodes": [
-          "704"
-        ],
         "showVietnamIslands": true,
+        "regionTitle": "NAM BỘ & BIỂN ĐÔNG — BÀI TOÁN 20 NĂM TỚI",
         "pins": [
           {
             "label": "TP. Hồ Chí Minh",
             "lon": 106.7,
             "lat": 10.78,
-            "tag": "ĐÔ THỊ 10 TRIỆU DÂN"
+            "tag": "Đô thị 10 triệu dân",
+            "color": "#EF4444"
           }
         ],
         "reliefMap": {
-          "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b09_relief.jpg",
+          "src": "maps/vg-s02-sai-gon-mua-30-phut-thanh-song/b08_relief.jpg",
           "bounds": [
             90.0,
-            -5.61599,
-            123.75,
-            27.05913
+            -11.1784,
+            135.0,
+            31.95216
           ],
-          "zoom": 6
+          "zoom": 5
         }
       }
     }

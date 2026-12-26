@@ -14,6 +14,7 @@ Systemic v7 Upgrades:
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 import glob
 import json
 import os
@@ -132,6 +133,10 @@ _BUILTIN_EN_TERMS: list[str] = [
     "Hong Kong",
     "Hybrid",
     "Treble",
+    "subscribe",
+    "like",
+    "YouTube",
+    "TikTok",
 ]
 
 _RE_EXISTING_EN = re.compile(r"(<en>.*?</en>)", re.IGNORECASE | re.DOTALL)
@@ -254,14 +259,24 @@ def split_natural_sentences(text: str, max_chars: int = 135) -> list[tuple[str, 
     return out
 
 
-def build_segments(episode: dict, is_solemn: bool = False) -> list[tuple[int, str, float]]:
+def build_segments(
+    episode: dict,
+    is_solemn: bool = False,
+    sleep_pauses: bool = False,
+    max_chars: int = 135,
+) -> list[tuple[int, str, float]]:
     """Build [(beat_idx, text_chunk, pause_after_sec)] with natural sentence-level cadence."""
     beats = episode["beats"]
     segments: list[tuple[int, str, float]] = []
 
-    clause_pause = 0.12 if is_solemn else 0.08
-    sent_pause = 0.28 if is_solemn else 0.20
-    default_beat_pause = 0.40 if is_solemn else 0.28
+    if sleep_pauses:
+        clause_pause = 0.20
+        sent_pause = 0.45
+        default_beat_pause = 1.20
+    else:
+        clause_pause = 0.12 if is_solemn else 0.08
+        sent_pause = 0.28 if is_solemn else 0.20
+        default_beat_pause = 0.40 if is_solemn else 0.28
 
     i = 0
     while i < len(beats):
@@ -309,7 +324,7 @@ def build_segments(episode: dict, is_solemn: bool = False) -> list[tuple[int, st
             delim = tokens[idx_t + 1] if idx_t + 1 < len(tokens) else None
             if not txt_part:
                 continue
-            sub_chunks = split_natural_sentences(txt_part, max_chars=135)
+            sub_chunks = split_natural_sentences(txt_part, max_chars=max_chars)
             for sc_idx, (sc_txt, kind) in enumerate(sub_chunks):
                 is_final_of_part = sc_idx == len(sub_chunks) - 1
                 if is_final_of_part:
@@ -419,6 +434,44 @@ def asr_roundtrip_check(wav_path: str) -> str | None:
     return " ".join(texts)
 
 
+def _worker_synth_chunk_group(payload: dict) -> list[tuple[int, np.ndarray, float]]:
+    """Synthesize a slice of segments inside a dedicated VieNeu worker process."""
+    from vieneu import Vieneu
+
+    precision = payload["precision"]
+    voice_arg = payload["voice_arg"]
+    ref_path = payload["ref_path"]
+    channel = payload["channel"]
+    use_temp = payload["use_temp"]
+    items = payload["items"]  # list[(orig_idx, tts_txt)]
+    sr = 48000
+
+    tts = Vieneu(precision=precision)
+    if voice_arg:
+        voice_name = tts.get_preset_voice(voice_arg) if hasattr(tts, "get_preset_voice") else voice_arg
+    elif channel == "loccao" and ref_path is None:
+        voice_name = tts.get_preset_voice("Hải Đăng")
+    else:
+        resolved_ref = ref_path or DEFAULT_REF
+        if resolved_ref and os.path.isfile(resolved_ref):
+            voice_name = "LocCao" if channel == "loccao" else "BoHocTamLy"
+            tts.add_voice(voice_name, resolved_ref, denoise=False)
+        else:
+            voice_name = tts.get_preset_voice("Hải Đăng")
+
+    results: list[tuple[int, np.ndarray, float]] = []
+    for orig_idx, tts_txt in items:
+        if not tts_txt:
+            results.append((orig_idx, np.zeros(0, dtype=np.float64), 0.0))
+            continue
+        t0 = time.time()
+        audio = tts.infer(text=tts_txt, voice=voice_name, temperature=use_temp, silence_p=0.08)
+        dt = time.time() - t0
+        arr = trim_edges(audio, sr)
+        results.append((orig_idx, arr, dt))
+    return results
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("slug", help="Episode folder slug")
@@ -430,6 +483,10 @@ def main() -> None:
     ap.add_argument("--pitch", type=float, default=None, help="Subtle pitch multiplier (e.g. 1.035 = +3.5%% brighter; default: 1.035 for loccao, 0.975 for --cinema-eq, 1.0 otherwise)")
     ap.add_argument("--precision", default="fp32", choices=("fp32", "int8"))
     ap.add_argument("--cinema-eq", action="store_true", help="Apply documentary baritone EQ + -14 LUFS mastering")
+    ap.add_argument("--sleep-pauses", action="store_true", help="Use calmer bedtime sentence/chapter pauses")
+    ap.add_argument("--max-chars", type=int, default=135, help="Max characters per natural TTS chunk (default 135; 175-190 faster for sleep)")
+    ap.add_argument("--workers", type=int, default=1, help="Parallel VieNeu worker processes (e.g. 2 on multi-core CPU for ~1.8x faster longform TTS)")
+    ap.add_argument("--skip-asr", action="store_true", help="Skip Sherpa-ONNX roundtrip QA to save time on long episodes")
     ap.add_argument("--audit-only", action="store_true")
     args = ap.parse_args()
 
@@ -443,7 +500,7 @@ def main() -> None:
     extra_en = [str(x) for x in (episode.get("english_terms") or [])]
 
     default_speed = 1.10 if channel == "loccao" else 1.0
-    speed = max(0.85, min(1.35, float(args.speed if args.speed is not None else default_speed)))
+    speed = max(0.82, min(1.35, float(args.speed if args.speed is not None else default_speed)))
     if args.pitch is not None:
         pitch = max(0.90, min(1.12, float(args.pitch)))
     elif args.cinema_eq:
@@ -453,66 +510,117 @@ def main() -> None:
     else:
         pitch = 1.0
 
-    segments = build_segments(episode, is_solemn=is_solemn)
-    print(f"[{args.slug}] Prepared {len(segments)} natural sentence/clause segments (speed={speed:.2f}x, pitch={pitch:.3f}):")
-    for idx, (bi, txt, pa) in enumerate(segments, 1):
-        print(f"  {idx:02d} (beat {bi+1:02d}, pause={pa:.2f}s): {prepare_english_tags(txt, extra_en)}")
+    segments = build_segments(
+        episode,
+        is_solemn=is_solemn,
+        sleep_pauses=args.sleep_pauses,
+        max_chars=max(90, min(220, int(args.max_chars))),
+    )
+    print(f"[{args.slug}] Prepared {len(segments)} natural sentence/clause segments (speed={speed:.2f}x, pitch={pitch:.3f}, precision={args.precision}, workers={args.workers}):")
     if args.audit_only:
+        for idx, (bi, txt, pa) in enumerate(segments, 1):
+            print(f"  {idx:02d} (beat {bi+1:02d}, pause={pa:.2f}s): {prepare_english_tags(txt, extra_en)}")
         return
 
-    from vieneu import Vieneu
-
-    t0 = time.time()
-    tts = Vieneu(precision=args.precision)
-    print(f"Loaded VieNeu-TTS v3 Turbo ({args.precision}) in {time.time() - t0:.2f}s")
-
-    use_temp = args.temperature if args.temperature is not None else (0.52 if channel in {"vn-sport", "vn-teardown", "loccao"} else 0.48)
-    if args.voice:
-        voice_name = tts.get_preset_voice(args.voice) if hasattr(tts, "get_preset_voice") else args.voice
-        print(f"Using preset voice: {args.voice} (temp={use_temp})")
-    elif channel == "loccao" and args.ref is None:
-        voice_name = tts.get_preset_voice("Hải Đăng")
-        print(f"Using locked Loc Cao preset voice: Hải Đăng (temp={use_temp})")
-    else:
-        resolved_ref = args.ref or DEFAULT_REF
-        if resolved_ref and os.path.isfile(resolved_ref):
-            voice_name = "LocCao" if channel == "loccao" else "BoHocTamLy"
-            tts.add_voice(voice_name, resolved_ref, denoise=False)
-            print(f"Cloned voice '{voice_name}' from {resolved_ref} (temp={use_temp})")
-        else:
-            voice_name = tts.get_preset_voice("Hải Đăng")
-            print(f"Fallback preset voice: Hải Đăng (temp={use_temp})")
-
     sr = 48000
+    use_temp = args.temperature if args.temperature is not None else (0.52 if channel in {"vn-sport", "vn-teardown", "loccao"} else 0.48)
     rendered: list[tuple[np.ndarray, float]] = []
     seg_meta: list[dict] = []
     cursor = 0.06
     t_gen = 0.0
     speech_dur = 0.0
+    n_workers = max(1, min(4, int(args.workers)))
 
-    for idx, (bi, txt, pause_s) in enumerate(segments, 1):
-        if not txt:
-            rendered.append((np.zeros(0, dtype=np.float64), pause_s))
-            cursor += pause_s
-            continue
-        tts_txt = prepare_english_tags(txt, extra_en)
-        tg0 = time.time()
-        audio = tts.infer(text=tts_txt, voice=voice_name, temperature=use_temp, silence_p=0.08)
-        dt = time.time() - tg0
-        t_gen += dt
-        arr = trim_edges(audio, sr)
-        dur = len(arr) / sr
-        speech_dur += dur
-        print(f"  [{idx:02d}/{len(segments):02d}] {dur:5.2f}s (gen {dt:4.2f}s, pause {pause_s:.2f}s) | {tts_txt[:74]}")
-        seg_meta.append({
-            "beat_idx": bi,
-            "start": round(cursor, 4),
-            "end": round(cursor + dur, 4),
-            "pause_after": pause_s,
-            "text": txt,
-        })
-        rendered.append((arr, pause_s))
-        cursor += dur + pause_s
+    if n_workers > 1 and len(segments) >= 8:
+        # Round-robin shard across worker processes for balanced load
+        t_par0 = time.time()
+        shards: list[list[tuple[int, str]]] = [[] for _ in range(n_workers)]
+        for i, (_, txt, _) in enumerate(segments):
+            tts_txt = prepare_english_tags(txt, extra_en) if txt else ""
+            shards[i % n_workers].append((i, tts_txt))
+        payloads = [
+            {
+                "precision": args.precision,
+                "voice_arg": args.voice,
+                "ref_path": args.ref,
+                "channel": channel,
+                "use_temp": use_temp,
+                "items": sh,
+            }
+            for sh in shards
+            if sh
+        ]
+        print(f"Launching {len(payloads)} parallel VieNeu-TTS ({args.precision}) workers for {len(segments)} segments...", flush=True)
+        arr_by_idx: dict[int, tuple[np.ndarray, float]] = {}
+        with ProcessPoolExecutor(max_workers=len(payloads)) as ex:
+            for worker_res in ex.map(_worker_synth_chunk_group, payloads):
+                for orig_idx, arr, dt in worker_res:
+                    arr_by_idx[orig_idx] = (arr, dt)
+        t_gen = time.time() - t_par0
+        for idx, (bi, txt, pause_s) in enumerate(segments):
+            arr, dt = arr_by_idx[idx]
+            if not txt:
+                rendered.append((np.zeros(0, dtype=np.float64), pause_s))
+                cursor += pause_s
+                continue
+            dur = len(arr) / sr
+            speech_dur += dur
+            seg_meta.append({
+                "beat_idx": bi,
+                "start": round(cursor, 4),
+                "end": round(cursor + dur, 4),
+                "pause_after": pause_s,
+                "text": txt,
+            })
+            rendered.append((arr, pause_s))
+            cursor += dur + pause_s
+        print(f"Parallel TTS complete: {speech_dur:.1f}s speech synthesized in {t_gen:.1f}s wall-clock (RTF={t_gen/max(1.0,speech_dur):.2f}x)", flush=True)
+    else:
+        from vieneu import Vieneu
+
+        t0 = time.time()
+        tts = Vieneu(precision=args.precision)
+        print(f"Loaded VieNeu-TTS v3 Turbo ({args.precision}) in {time.time() - t0:.2f}s")
+
+        if args.voice:
+            voice_name = tts.get_preset_voice(args.voice) if hasattr(tts, "get_preset_voice") else args.voice
+            print(f"Using preset voice: {args.voice} (temp={use_temp})")
+        elif channel == "loccao" and args.ref is None:
+            voice_name = tts.get_preset_voice("Hải Đăng")
+            print(f"Using locked Loc Cao preset voice: Hải Đăng (temp={use_temp})")
+        else:
+            resolved_ref = args.ref or DEFAULT_REF
+            if resolved_ref and os.path.isfile(resolved_ref):
+                voice_name = "LocCao" if channel == "loccao" else "BoHocTamLy"
+                tts.add_voice(voice_name, resolved_ref, denoise=False)
+                print(f"Cloned voice '{voice_name}' from {resolved_ref} (temp={use_temp})")
+            else:
+                voice_name = tts.get_preset_voice("Hải Đăng")
+                print(f"Fallback preset voice: Hải Đăng (temp={use_temp})")
+
+        for idx, (bi, txt, pause_s) in enumerate(segments, 1):
+            if not txt:
+                rendered.append((np.zeros(0, dtype=np.float64), pause_s))
+                cursor += pause_s
+                continue
+            tts_txt = prepare_english_tags(txt, extra_en)
+            tg0 = time.time()
+            audio = tts.infer(text=tts_txt, voice=voice_name, temperature=use_temp, silence_p=0.08)
+            dt = time.time() - tg0
+            t_gen += dt
+            arr = trim_edges(audio, sr)
+            dur = len(arr) / sr
+            speech_dur += dur
+            print(f"  [{idx:02d}/{len(segments):02d}] {dur:5.2f}s (gen {dt:4.2f}s, pause {pause_s:.2f}s) | {tts_txt[:74]}", flush=True)
+            seg_meta.append({
+                "beat_idx": bi,
+                "start": round(cursor, 4),
+                "end": round(cursor + dur, 4),
+                "pause_after": pause_s,
+                "text": txt,
+            })
+            rendered.append((arr, pause_s))
+            cursor += dur + pause_s
 
     full = join_with_crossfade(rendered, sr)
     out_name = args.out or f"voice_{args.slug}.wav"
@@ -572,9 +680,10 @@ def main() -> None:
         final_dur = wf.getnframes() / float(wf.getframerate() or 48000)
     print(f"Saved {out_path} | total={final_dur:.2f}s (speed={speed:.2f}x, pitch={pitch:.3f}) | gen={t_gen:.2f}s")
 
-    tr = asr_roundtrip_check(out_path)
-    if tr:
-        print(f"\nASR Roundtrip QA ({args.slug}):\n  {tr}\n")
+    if not args.skip_asr:
+        tr = asr_roundtrip_check(out_path)
+        if tr:
+            print(f"\nASR Roundtrip QA ({args.slug}):\n  {tr}\n")
 
 
 if __name__ == "__main__":
