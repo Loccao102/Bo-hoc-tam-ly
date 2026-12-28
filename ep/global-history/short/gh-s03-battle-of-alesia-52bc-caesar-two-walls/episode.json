@@ -288,15 +288,15 @@
               "keyframes": [
                 {
                   "t": 0.0,
-                  "x": 500,
-                  "y": 500,
+                  "x": 650,
+                  "y": 605,
                   "rot": 0
                 },
                 {
                   "t": 1.0,
-                  "x": 450,
-                  "y": 430,
-                  "rot": -20
+                  "x": 615,
+                  "y": 545,
+                  "rot": -14
                 }
               ]
             },
@@ -305,21 +305,21 @@
               "faction": "ally",
               "unitType": "infantry",
               "strength": "21 KM FACING OUT",
-              "width": 290,
+              "width": 270,
               "keyframes": [
                 {
                   "t": 0.0,
-                  "x": 500,
-                  "y": 295,
+                  "x": 695,
+                  "y": 320,
                   "rot": 0,
-                  "curve": 45
+                  "curve": 40
                 },
                 {
                   "t": 1.0,
-                  "x": 500,
-                  "y": 315,
+                  "x": 695,
+                  "y": 340,
                   "rot": 0,
-                  "curve": 55
+                  "curve": 50
                 }
               ]
             },
@@ -328,19 +328,19 @@
               "faction": "enemy",
               "unitType": "cavalry",
               "strength": "250,000 OUTSIDE",
-              "width": 230,
+              "width": 210,
               "keyframes": [
                 {
                   "t": 0.0,
-                  "x": 260,
-                  "y": 210,
-                  "rot": 22
+                  "x": 240,
+                  "y": 130,
+                  "rot": 14
                 },
                 {
                   "t": 1.0,
-                  "x": 360,
-                  "y": 280,
-                  "rot": 22
+                  "x": 275,
+                  "y": 170,
+                  "rot": 14
                 }
               ]
             }
@@ -348,25 +348,25 @@
           "arrows": [
             {
               "from": [
-                275,
-                225
+                355,
+                245
               ],
               "to": [
-                375,
-                305
+                520,
+                320
               ],
-              "label": "OUTSIDE ASSAULT",
+              "label": "RELIEF ATTACK",
               "color": "#EF4444",
               "delayFrames": 12
             },
             {
               "from": [
-                490,
-                485
+                625,
+                555
               ],
               "to": [
-                415,
-                390
+                575,
+                430
               ],
               "label": "BREAKOUT",
               "color": "#EF4444",
@@ -375,8 +375,8 @@
           ],
           "clashes": [
             {
-              "x": 385,
-              "y": 335,
+              "x": 340,
+              "y": 420,
               "label": "NW WEAK SECTOR",
               "delayFrames": 30
             }

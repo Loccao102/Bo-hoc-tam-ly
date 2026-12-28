@@ -1,4 +1,4 @@
-# Media Factory — Multi-Machine Distributed Video Studio (v9.1)
+# Media Factory — Multi-Machine Distributed Video Studio (v9.2)
 
 Hệ thống sản xuất video khép kín, phân tán đa máy cho **9 kênh đang hoạt động**:
 - **Nhóm cốt lõi (Paper Zine v3 / Dark Editorial):** *Bò Học Tâm Lý* (`bhtl`), *MindBull* (`mindbull`), *Loc Cao · Mùa 3* (`loccao`).
@@ -22,7 +22,7 @@ Xem danh mục đầy đủ **152 video đã xuất & kiểm định (`0` lỗi 
 | `pipeline/render_v5.py` | **Showrunner v4/v5:** Render `vn-sport`, `global-history`, `global-geo`, `vn-history`, `vn-geo` với camera góc vàng 2D không lặp (`BoHocLichSuV5.tsx`), tiêu đề sạch, `publish_meta.json`, High-CTR cover, trộn SFX/BGM `-14 LUFS`, tự dọn WAV staging. |
 | `pipeline/run_episode.py` & `pipeline/import_episode_dsl.py` | **Media Factory v3:** Tự định tuyến Sleep/Toon hoặc render Paper Zine v3 (BHTL/MindBull 16:9 Long + 3 Shorts ăn theo, Loc Cao 9:16 Shorts). |
 | `studio/src/v5/UnifiedBoOutroCard.tsx` & `LikeSubscribeCtaV6.tsx` | **Hệ thống Outro / CTA đồng bộ không che nhân vật:** Split-stage (Toon 16:9), upper-sky (Toon 9:16), Candlelight card (Sleep 16:9/9:16), và footer dock gọn `bottom: 30px` (Showrunner 9:16 nằm dưới phụ đề & trên thanh tiến trình). |
-| `studio/src/toon/` | Bộ nhân vật Chubby Ink 360°, `ToonWorldStages.tsx` (120+ bối cảnh parallax 3 lớp), `ToonUniqueCompositions.tsx` (64+ bố cục không lặp), `VlL01LoGachKetSuong` (`episodes/VlL01CustomScenes.tsx`). |
+| `studio/src/toon/` | Bộ nhân vật Chubby Ink 360°, `ToonWorldStages.tsx` (**177+** bối cảnh parallax 3 lớp: 55 Văn + 65 Sử + 57 Địa Lý), `ToonUniqueCompositions.tsx` (66+ bố cục không lặp gồm cả `arch_nautical_brass_frame` & `arch_dual_contact_strip`), `VlL01LoGachKetSuong` (`episodes/VlL01CustomScenes.tsx`). |
 | `apps/dashboard/`, `supabase/`, `worker/` | Next.js Dashboard + Supabase backlog/queue + multi-machine daemon. |
 
 ---
@@ -61,14 +61,12 @@ python pipeline/run_episode.py content/episodes/<channel>/<file>.md --mode full_
 
 ---
 
-## 4. Kết quả Kiểm định & Điểm cần lưu ý khi QA (v9.1)
+## 4. Kết quả Kiểm định & Trạng thái QA (v9.2)
 
 - **152/152 MP4** hợp lệ (`ffprobe` đủ video + audio, `0` lỗi stream), **`0/152` tên file chứa mã nội bộ**, **`11/11` tập Sleep dài `>= 15.0 phút`**.
-- **Zero-Repeat 100% cho toàn bộ 9 tập Long của Bò Học Lịch Sử (`7`) & Bò Học Văn (`2`) — `372/372` beats không trùng lặp**, đã vượt `pipeline/qa_zero_repeat.py` và soi contact sheet từng beat (`vl-l01`, `vh-l05`, `vh-l03`, `vh-l01`). Lỗi nhãn `VH-L05 b24` cũ đã được sửa và xuất lại hoàn chỉnh thành `"Ngô Quyền"`.
-- Danh sách chi tiết từng video và ghi chú nhỏ từng tập xem tại [docs/QA_CATALOG.md](docs/QA_CATALOG.md).
-- Các điểm cần theo dõi ở các đợt sản xuất kế tiếp (nhóm kênh quốc tế):
-  - Một số sa bàn chiến thuật `global-history` (`gh-s01`, `gh-s03`) có nhãn khối quân hơi sát nhau trên khung dọc 9:16.
-  - File MP4 `gg-s03` (đã render trước bản vá JSON) còn nhãn pin `Next: GG-S04`; JSON gốc đã sạch cho lần render kế tiếp.
+- **Zero-Repeat 100% cho `13/13` tập Long (`495/495` beats không trùng lặp):** `vn-history` (`7`), `vn-lit` (`2`), `vn-geo` (`2`), `bhtl-sleep-01` (`1`), `gh-sleep-01` (`1`) — tất cả đã vượt [pipeline/qa_zero_repeat.py](pipeline/qa_zero_repeat.py) và soi trực tiếp bằng contact sheet / still QA.
+- **Đã xóa sạch toàn bộ lỗi QA đã ghi nhận trước đây trong MP4 render lại:** `VH-L05 b24` (`"Ngô Quyền"`), `vg-l01` cờ outro (`"BÒ HỌC"`), `gg-s03` (sạch pin `Next: GG-S04`), `gh-s01` `b04` (lề phải rộng rãi), `gh-s03` `b04` (tách rõ toàn bộ nhãn mũi tên & khối quân), `gh-sleep-01` (gỡ ảnh cầu hiện đại & bản đồ xanh neon).
+- Danh sách chi tiết từng video xem tại [docs/QA_CATALOG.md](docs/QA_CATALOG.md).
 
 ---
 

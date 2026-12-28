@@ -73,7 +73,12 @@ def _validate_toon_long(bundle: dict[str, Any]) -> list[str]:
             )
             blocking_keys.append((bid, bsig))
 
-        dolly = str((b.get("camera") or {}).get("dolly") or "none").strip()
+        cam = b.get("camera")
+        dolly = (
+            str(cam.get("dolly") or "none").strip()
+            if isinstance(cam, dict)
+            else str(cam or "none").strip()
+        )
         if dolly != "none" and prev_dolly == dolly:
             errors.append(f"[{bid}] Adjacent duplicate camera.dolly='{dolly}' (same as {prev_bid}).")
         prev_dolly = dolly
@@ -149,7 +154,7 @@ def validate_zero_repeat(bundle: dict[str, Any], ep_dir: Path | None = None) -> 
     slug = ep_dir.name.lower() if ep_dir else ""
     is_sleep = "sleep" in ep_id or "sleep" in slug
     is_toon = any(
-        isinstance(b, dict) and (b.get("stage") or b.get("shot") or b.get("worldStage") or b.get("sceneVariant"))
+        isinstance(b, dict) and (b.get("stage") or b.get("worldStage") or b.get("sceneVariant"))
         for b in (bundle.get("beats") or [])[:5]
     )
     if is_sleep:

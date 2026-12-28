@@ -123,7 +123,13 @@
         }
       ],
       "durationFrames": 621,
-      "startFrame": 0
+      "startFrame": 0,
+      "worldStage": "geo_suez_hook_radar_room",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "stage": "atlas_studio",
@@ -182,7 +188,13 @@
         }
       ],
       "durationFrames": 660,
-      "startFrame": 621
+      "startFrame": 621,
+      "worldStage": "geo_atlas_studio_intro_desk",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b01",
@@ -210,6 +222,12 @@
         "kicker": "BÒ HỌC ĐỊA LÝ · HỒ SƠ HÀNG HẢI TOÀN CẦU",
         "title": "Chương 1: Ngồi Nhìn Bản Đồ Là Thấy Tiền Chảy Đi Đâu",
         "subtitle": "5 nút cổ chai định đoạt thế giới"
+      },
+      "worldStage": "geo_ch1_global_ocean_dusk",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -263,6 +281,12 @@
         "prop": "pointer",
         "bubbleText": "Hẹp xíu vậy sao?",
         "delayFrames": 54
+      },
+      "worldStage": "geo_world_shipping_lane_sun",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -308,6 +332,12 @@
         },
         "headline": "TIN ĐỊA LÝ: Hơn 80% hàng hóa toàn cầu đi bằng đường biển!",
         "ticker": "NGUỒN: UNCTAD • MỘT KHE NƯỚC NHỎ • CẢ THẾ GIỚI RUNG CHUYỂN"
+      },
+      "worldStage": "geo_unctad_port_command",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -357,6 +387,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_chokepoint_definition_hall",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -429,6 +465,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_five_straits_dashboard",
+      "sceneVariant": "edu_horizontal_bar_race",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -487,6 +529,12 @@
           "talk": true,
           "seed": 3
         }
+      },
+      "worldStage": "geo_detour_cape_storm_split",
+      "sceneVariant": "cin_split_vs_clash",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -538,6 +586,12 @@
         },
         "bubbleText": "Sao giá ship quốc tế nhảy vọt vậy ta?",
         "bubbleStyle": "thought"
+      },
+      "worldStage": "geo_vietnam_morning_cafe_window",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -603,6 +657,12 @@
           "action": "walk",
           "prop": "pointer"
         }
+      },
+      "worldStage": "geo_silk_road_to_mega_container",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -659,7 +719,13 @@
       "ambience": "river_wind",
       "foley": [
         "whoosh"
-      ]
+      ],
+      "worldStage": "geo_voyage_harbor_embark",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b10",
@@ -687,6 +753,12 @@
         "kicker": "NÚT CỔ CHAI SỐ 1 · VỊNH BA TƯ",
         "title": "Chương 2: Eo Biển Hormuz",
         "subtitle": "Làn tàu rộng khoảng 3 km · ~20% dầu lỏng toàn cầu"
+      },
+      "worldStage": "geo_ch2_hormuz_crimson_gate",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -735,6 +807,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_hormuz_satellite_curve",
+      "sceneVariant": "arch_fullbleed_kenburns_loupe",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -784,6 +862,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_hormuz_3km_shipping_channel",
+      "sceneVariant": "edu_three_pillars_temple",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -840,6 +924,12 @@
         "prop": "globe",
         "bubbleText": "Hơn 20 triệu thùng!",
         "delayFrames": 60
+      },
+      "worldStage": "geo_persian_gulf_supertanker",
+      "sceneVariant": "arch_museum_pedestal_dolly",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -873,7 +963,8 @@
           "action": "talk",
           "prop": "pointer",
           "talk": true,
-          "seed": 2
+          "seed": 2,
+          "label": "Bò Địa Lý"
         }
       ],
       "ambience": "none",
@@ -884,7 +975,13 @@
         "bg": "#450A0A",
         "ray": "#7F1D1D"
       },
-      "musicCut": true
+      "musicCut": true,
+      "worldStage": "geo_hormuz_oil_shock_night",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b15",
@@ -923,6 +1020,12 @@
         "leftLabel": "Làn tàu 3 km",
         "rightLabel": "Kinh tế thế giới",
         "tilt": 0.85
+      },
+      "worldStage": "geo_hormuz_narrow_scale_yard",
+      "sceneVariant": "edu_balance_scale_tilt",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1005,7 +1108,13 @@
             }
           ]
         }
-      ]
+      ],
+      "worldStage": "geo_hormuz_chain_reaction_strip",
+      "sceneVariant": "cin_comic_3strip_a",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b17",
@@ -1056,7 +1165,13 @@
       "ambience": "river_wind",
       "foley": [
         "whoosh"
-      ]
+      ],
+      "worldStage": "geo_desert_oil_pipeline_camp",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b18",
@@ -1084,6 +1199,12 @@
         "kicker": "NÚT CỔ CHAI SỐ 2 · AI CẬP",
         "title": "Chương 3: Kênh Đào Suez",
         "subtitle": "193 km đường tắt · Sự cố Ever Given năm 2021"
+      },
+      "worldStage": "geo_ch3_suez_midnight_dike",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1132,6 +1253,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_suez_1869_aerial_canal",
+      "sceneVariant": "arch_unfolding_woodblock_folio",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1190,6 +1317,12 @@
           "talk": true,
           "seed": 2
         }
+      },
+      "worldStage": "geo_suez_vs_cape_good_hope",
+      "sceneVariant": "cin_split_before_after",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1246,6 +1379,12 @@
         "prop": "book",
         "bubbleText": "Kẹt xe trên biển!",
         "delayFrames": 52
+      },
+      "worldStage": "geo_ever_given_sandbank_trap",
+      "sceneVariant": "arch_vintage_press_frontpage",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -1287,6 +1426,12 @@
         },
         "headline": "THIỆT HẠI: ~9,6 tỷ USD hàng hóa kẹt lại mỗi ngày!",
         "ticker": "EVER GIVEN 2021 • ~400 TRIỆU USD MỖI GIỜ • GẦN 400 TÀU CHỜ THÔNG LUỒNG"
+      },
+      "worldStage": "geo_suez_9_6_billion_freeze",
+      "sceneVariant": "edu_myth_vs_truth_stamp",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1335,6 +1480,12 @@
           "prop": "globe"
         },
         "bannerText": "ĐUA VỚI THỦY TRIỀU GIẢI CỨU KÊNH SUEZ!"
+      },
+      "worldStage": "geo_tugboat_dredger_race_tide",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1417,7 +1568,13 @@
             }
           ]
         }
-      ]
+      ],
+      "worldStage": "geo_400_anchored_vessels_queue",
+      "sceneVariant": "cin_comic_3strip_b",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b25",
@@ -1517,6 +1674,12 @@
             "color": "#475569"
           }
         ]
+      },
+      "worldStage": "geo_supply_chain_domino_hall",
+      "sceneVariant": "edu_domino_chain_cascade",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -1562,7 +1725,13 @@
       "ambience": "study_room",
       "foley": [
         "whoosh"
-      ]
+      ],
+      "worldStage": "geo_system_fragility_lesson",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b27",
@@ -1590,6 +1759,12 @@
         "kicker": "NÚT CỔ CHAI SỐ 3 · CỬA BIỂN ĐỎ",
         "title": "Chương 4: Eo Biển Bab el-Mandeb",
         "subtitle": "Kẹp giữa Yemen, Djibouti và Eritrea"
+      },
+      "worldStage": "geo_ch4_bab_el_mandeb_tears",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1638,6 +1813,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_red_sea_southern_gate",
+      "sceneVariant": "arch_split_photo_vs_toon",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1690,7 +1871,13 @@
       "ambience": "river_wind",
       "foley": [
         "whoosh"
-      ]
+      ],
+      "worldStage": "geo_twin_locks_corridor_dock",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b30",
@@ -1743,6 +1930,12 @@
         "prop": "pointer",
         "bubbleText": "Gió mạnh quá!",
         "delayFrames": 58
+      },
+      "worldStage": "geo_captain_spyglass_red_sea",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1811,6 +2004,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_cape_reroute_cost_chart",
+      "sceneVariant": "edu_vertical_dynasty_ladder",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1861,6 +2060,12 @@
         },
         "headline": "Phiên Tòa Địa Lý: Chọn Đường Tắt Hay An Toàn?",
         "verdictBadge": "TIẾN THOÁI LƯỠNG NAN!"
+      },
+      "worldStage": "geo_geo_tribunal_red_sea_court",
+      "sceneVariant": "cin_court_judgment_dais",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1917,7 +2122,13 @@
       "foley": [
         "whoosh"
       ],
-      "flashbackYear": "TÊN GỌI CỔ ĐẠI"
+      "flashbackYear": "TÊN GỌI CỔ ĐẠI",
+      "worldStage": "geo_gate_of_tears_monsoon_past",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b34",
@@ -1949,19 +2160,26 @@
       "actors": [
         {
           "preset": "bo_dia_ly",
-          "x": 960,
+          "x": 1120,
           "scale": 2.24,
           "mood": "smug",
-          "action": "talk",
-          "prop": "pointer",
+          "action": "point_up",
+          "prop": "globe",
           "talk": true,
-          "seed": 7
+          "seed": 7,
+          "label": "Bò Địa Lý"
         }
       ],
       "ambience": "study_room",
       "foley": [
         "whoosh"
-      ]
+      ],
+      "worldStage": "geo_twin_chokepoint_map_wall",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b35",
@@ -1989,6 +2207,12 @@
         "kicker": "NÚT CỔ CHAI SỐ 4 · THỔ NHĨ KỲ",
         "title": "Chương 5: Bosphorus & Biển Đen",
         "subtitle": "Chỗ hẹp nhất chỉ ~700 m · Nối Âu – Á"
+      },
+      "worldStage": "geo_ch5_bosphorus_black_sea_gate",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2037,6 +2261,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_istanbul_two_continents",
+      "sceneVariant": "arch_overhead_candle_table",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2086,6 +2316,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_bosphorus_700m_winding_bend",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2125,6 +2361,12 @@
         "leftLabel": "Eo hẹp ~700 m",
         "rightLabel": "Ngũ cốc Biển Đen",
         "tilt": 0.8
+      },
+      "worldStage": "geo_black_sea_wheat_granary",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2174,6 +2416,12 @@
         "prop": "globe",
         "bubbleText": "Kẹt hơn ngã tư!",
         "delayFrames": 55
+      },
+      "worldStage": "geo_bosphorus_vessel_convoy",
+      "sceneVariant": "cin_army_horizon_march",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2231,7 +2479,13 @@
       "foley": [
         "whoosh"
       ],
-      "flashbackYear": "1453"
+      "flashbackYear": "1453",
+      "worldStage": "geo_constantinople_key_empires",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b41",
@@ -2282,6 +2536,12 @@
         },
         "bubbleText": "Giá bánh mì cũng dính tới eo biển!",
         "bubbleStyle": "dream"
+      },
+      "worldStage": "geo_bread_price_night_reflection",
+      "sceneVariant": "cin_silhouette_ridge",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2333,7 +2593,13 @@
       "ambience": "study_room",
       "foley": [
         "whoosh"
-      ]
+      ],
+      "worldStage": "geo_four_chokepoints_recap_deck",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b43",
@@ -2361,6 +2627,12 @@
         "kicker": "NÚT CỔ CHAI SỐ 5 · ĐÔNG NAM Á & VIỆT NAM",
         "title": "Chương 6: Malacca & Biển Đông",
         "subtitle": "Cái Mép – Thị Vải · Hải Phòng · Hoàng Sa & Trường Sa"
+      },
+      "worldStage": "geo_ch6_malacca_vietnam_dawn",
+      "sceneVariant": "chap_torch_lantern_illumination",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2461,6 +2733,12 @@
         "side": "left",
         "talk": true,
         "seed": 2
+      },
+      "worldStage": "geo_malacca_sumatra_corridor",
+      "sceneVariant": "cin_map_expedition_a",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2509,6 +2787,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_malacca_90000_ships_lane",
+      "sceneVariant": "arch_lantern_projector_beam",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2567,6 +2851,12 @@
           "talk": false,
           "seed": 3
         }
+      },
+      "worldStage": "geo_singapore_vs_phu_quoc_hub",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2615,6 +2905,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_singapore_container_transship",
+      "sceneVariant": "arch_pinned_evidence_string",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2715,6 +3011,12 @@
         "prop": "flag",
         "bubbleText": "Mặt tiền vàng luôn!",
         "delayFrames": 62
+      },
+      "worldStage": "geo_vietnam_s_coastline_3260km",
+      "sceneVariant": "cin_map_expedition_b",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2763,6 +3065,12 @@
           "prop": "flag",
           "talk": true
         }
+      },
+      "worldStage": "geo_east_sea_truong_sa_horizon",
+      "sceneVariant": "arch_map_photo_callout",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2851,6 +3159,12 @@
         "side": "left",
         "talk": true,
         "seed": 4
+      },
+      "worldStage": "geo_cai_mep_deepwater_bay",
+      "sceneVariant": "cin_boat_prow_glide",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2899,6 +3213,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "geo_cai_mep_direct_ocean_cranes",
+      "sceneVariant": "arch_nautical_brass_frame",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2987,6 +3307,12 @@
         "side": "left",
         "talk": true,
         "seed": 5
+      },
+      "worldStage": "geo_hai_phong_lach_huyen_gulf",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -3043,6 +3369,12 @@
         "prop": "globe",
         "bubbleText": "Hai cửa ngõ quá đỉnh!",
         "delayFrames": 58
+      },
+      "worldStage": "geo_hai_phong_japan_korea_route",
+      "sceneVariant": "arch_dual_contact_strip",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -3154,6 +3486,12 @@
             "color": "#15803D"
           }
         ]
+      },
+      "worldStage": "geo_global_web_five_nodes_night",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -3214,14 +3552,21 @@
           "action": "nod",
           "prop": "flag",
           "showLabel": true,
-          "seed": 2
+          "seed": 2,
+          "flagText": "BÒ HỌC"
         }
       ],
       "ambience": "river_wind",
       "foley": [
         "gong"
       ],
-      "ctaButtons": true
+      "ctaButtons": true,
+      "worldStage": "geo_outro_vietnam_horizon_gold",
+      "sceneVariant": "cin_outro_split_finale",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     }
   ]
 }

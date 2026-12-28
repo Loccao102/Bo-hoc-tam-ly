@@ -1,6 +1,6 @@
 # Media Factory v9 — QA Catalog (9 Active Channels)
 
-> **Cập nhật:** 2026-12-29 (v9.1 Zero-Repeat) · **Tổng số video đã xuất & kiểm định `ffprobe`:** **152 MP4s** · **Lỗi stream:** `0` · **Rò rỉ mã nội bộ trên tên file:** `0/152` · **Sleep Mode `< 15 phút`:** `0/11` · **Zero-Repeat Long (`vn-history` + `vn-lit`):** `9/9` (`372/372` beats không trùng lặp)
+> **Cập nhật:** 2026-12-29 (v9.2 Zero-Repeat) · **Tổng số video đã xuất & kiểm định `ffprobe`:** **152 MP4s** · **Lỗi stream:** `0` · **Rò rỉ mã nội bộ trên tên file:** `0/152` · **Sleep Mode `< 15 phút`:** `0/11` · **Zero-Repeat Long:** `13/13` (`495/495` beats không trùng lặp) · **Lỗi QA tồn đọng (đã render):** `0`
 
 *(Hai kênh `vn-teardown` / Bò Bóc Giá và `global-biz` / Ledger & Lore đã được loại bỏ theo yêu cầu sản phẩm.)*
 
@@ -32,11 +32,15 @@
   - **ToonEngine Zero-Repeat (`studio/src/toon/`):** `ToonWorldStages.tsx` (**120+ bối cảnh độc bản**: 55 văn học `lit_*` + 65 lịch sử `hist_*` với parallax 3 lớp, ánh sáng & thời tiết riêng), `ToonUniqueCompositions.tsx` (**64+ kiểu bố cục hoạt họa riêng biệt**: `chap_*`, `arch_*`, `edu_*` thay thế hoàn toàn khung TV cổ điển bằng bảng cáo thị/thước đo/tháp lực lượng đúng thời kỳ, `cin_*` và diễn xuất 3 hồi tiến triển trong từng beat), cùng cảnh kết riêng `VlL01LoGachKetSuong` cho *Chí Phèo* (`b50` lò gạch cũ bỏ không trong sương chiều, tách hẳn khỏi cảnh mở đầu).
   - **Showrunner v5 & Sleep Mode Golden-Angle Motion:** Thay chu kỳ chuyển động lặp `idx % 4` bằng quỹ đạo góc vàng 2D (`2.399963 rad`) + đảo cực zoom cho từng beat (`BoHocLichSuV5.tsx`, `render_sleep_v1.py`); tạo mới **13 bức tranh màu nước đêm 16:9** (`2` bức cho `vl-sleep-01` -> `21/21` unique; `11` bức + 1 bức đêm sông chưa dùng cho `vh-sleep-02` -> `31/31` unique; `vh-sleep-01` giữ `18/18` unique; `vh-l01` `30/30` unique asset + `layoutVariant`).
   - **Đã soi trực tiếp bằng bảng tiếp xúc từng beat (`contact sheet`) trên `vl-l01` (55/55), `vh-l05` (54/54), `vh-l03` (54/54) và `vh-l01` (30/30):** `0` khung trống, `0` đè tiêu đề/phụ đề, `0` lặp hoạt ảnh; lỗi nhãn nhân vật `VH-L05 b24` cũ đã được sửa và render lại hoàn chỉnh thành `"Ngô Quyền"` trong MP4 mới.
-- **Lưu ý nhỏ còn lại ở các kênh khác (không thuộc nhóm Long Sử/Văn):**
-  - `global-geo` / `gg-s03`: khung cuối trên bản đồ còn nhãn tuyến `"Next: GG-S04"` đã nướng trong MP4. Đã làm sạch 16 nhãn mã nội bộ trong `ep/global-geo/short/*.json` và `ep/mindbull/short/*.json`.
-  - `global-history` / `gh-s01` (`b04` Cannae) & `gh-s03` (`b04` Alesia): nhãn khối quân trên sa bàn hơi chạm viền sát nhau trên khung dọc 9:16 (`GAUL & SPANISH BAIT` / `NW WEAK SECTOR`).
-  - `mindbull` / `mb-s01`: khoảng trắng giữa cụm chữ highlight đậm ở phụ đề hơi sát nhưng vẫn đọc rõ.
-  - `vn-geo` / `VG-L01`: cảnh kết nhân vật phụ cầm cờ dùng text mặc định cũ. Đã đổi mặc định trong `studio/src/toon/ChubbyStickRig.tsx` thành `"BÒ HỌC"`.
+- **Mở rộng Zero-Repeat v9.2 (+4 tập Long -> `13/13`, `495/495` beats) & Xóa sạch toàn bộ lỗi QA đã ghi nhận:**
+  - **`pipeline/qa_zero_repeat.py`:** Sửa định tuyến Paper Zine (loại trừ trường `shot` đơn lẻ khỏi kiểm tra Toon, bảo vệ `isinstance(cam, dict)`).
+  - **`vn-geo` (`vg-l01` `57/57` & `vg-sleep-01` `23/23`):** Thêm **57 bối cảnh địa lý độc bản (`geo_*`)** vào `ToonWorldStages.tsx` + 2 bố cục ảnh hàng hải mới (`arch_nautical_brass_frame`, `arch_dual_contact_strip`) trong `ToonUniqueCompositions.tsx` + cờ outro `"BÒ HỌC"` rõ nét. Tạo mới **12 bức tranh màu nước đêm 16:9** cho `vg-sleep-01` (+1 bức đêm sẵn có `h21_coastal_estuary.jpg`).
+  - **`bhtl-sleep-01` (`23/23`) & `gh-sleep-01` (`20/20`):** Tạo mới `b23_pre_dawn_curtain.jpg` và `r14c_ostia_lighthouse_night.jpg`, kết hợp tranh đêm chưa dùng (`mb-sleep-02`, `vh-sleep-01`, `vh-sleep-02`). Sau khi soi 20 plate gốc của `gh-sleep-01`, đã thay luôn 2 ảnh lạc tông thời La Mã (`g03` bản đồ xanh neon -> `theodosian_walls.jpg`, `g14` cầu dây văng hiện đại -> `k01_kamogawa_twilight.jpg` *(tranh đêm sông nước phong cách Á Đông làm fallback tạm cho đến khi quota ảnh mở lại nếu cần kiến trúc đá La Mã)*).
+  - **Sửa dứt điểm toàn bộ lỗi QA cũ trong MP4 render lại:**
+    - `gg-s03`: Đã render lại sạch hoàn toàn nhãn `Next: GG-S04` (xác nhận trực tiếp trên still `b09`).
+    - `gh-s01` (`b04` Cannae): Đã kéo gọn `AFRICAN FLANK (L)/(R)` vào lề trong, không còn chạm mép phải 9:16.
+    - `gh-s03` (`b04` Alesia): Đã tách hẳn `GALLIC RELIEF HOST`, `RELIEF ATTACK`, `ROMAN OUTER WALL`, `NW WEAK SECTOR`, `BREAKOUT` và `ALESIA GARRISON` (không còn va chạm nhãn).
+  - **Lưu ý cực nhỏ còn lại (không ảnh hưởng trải nghiệm):** `mindbull` (`mb-s01`, đã lưu trữ) khoảng trắng chữ highlight hơi sát nhưng vẫn đọc rõ; `gh-sleep-01` `g14` dùng tranh đêm `k01_kamogawa_twilight.jpg` làm fallback tạm thay ảnh cầu hiện đại.
 
 ## 3. Danh mục Chi tiết Toàn bộ 152 Video
 
@@ -112,8 +116,8 @@
 
 | Loại | Tên file | Khung | Thời lượng | Dung lượng |
 |---|---|---|---:|---:|
-| Long 16:9 | `5 Nút Cổ Chai Địa Lý Quyết Định Vận Mệnh Thế Giới Trong 14 Phút.mp4` | 1920×1080 | 9:23 | 176.4 MB |
-| Long 16:9 | `Chuyến Tàu Đêm Dọc Chiều Dài Đất Nước - Địa Lý Việt Nam Qua Ô Cửa Kính.mp4` | 1920×1080 | 15:16 | 167.4 MB |
+| Long 16:9 | `5 Nút Cổ Chai Địa Lý Quyết Định Vận Mệnh Thế Giới Trong 14 Phút.mp4` | 1920×1080 | 9:23 | 319.5 MB |
+| Long 16:9 | `Chuyến Tàu Đêm Dọc Chiều Dài Đất Nước - Địa Lý Việt Nam Qua Ô Cửa Kính.mp4` | 1920×1080 | 15:16 | 169.6 MB |
 | Short ăn theo | `Eo biển Bab el-Mandeb - Cổng Nước Mắt khóa hành lang Biển Đỏ.mp4` | 1080×1920 | 0:58 | 14.4 MB |
 | Short ăn theo | `Eo biển Bosphorus - Khe nước 700 m quyết định giá lúa mì.mp4` | 1080×1920 | 0:56 | 14.6 MB |
 | Short ăn theo | `Eo biển Hormuz - Làn tàu 3 km giữ 20% dầu lỏng toàn cầu.mp4` | 1080×1920 | 1:09 | 17.5 MB |
@@ -150,7 +154,7 @@
 | Loại | Tên file | Khung | Thời lượng | Dung lượng |
 |---|---|---|---:|---:|
 | Long 16:9 | `5 cái bẫy tâm lý khiến bạn tự phá hỏng mục tiêu cuối năm.mp4` | 1920×1080 | 4:33 | 140.0 MB |
-| Long 16:9 | `Tại Sao Não Bộ Cứ Suy Nghĩ Không Ngừng Lúc 2 Giờ Sáng - Tâm Lý Học Về Sự Buông Lỏng.mp4` | 1920×1080 | 16:19 | 125.7 MB |
+| Long 16:9 | `Tại Sao Não Bộ Cứ Suy Nghĩ Không Ngừng Lúc 2 Giờ Sáng - Tâm Lý Học Về Sự Buông Lỏng.mp4` | 1920×1080 | 16:19 | 143.0 MB |
 | Short ăn theo | `Hiệu ứng khởi đầu mới - Vì sao thứ Hai và đầu năm dễ tạo động lực nhưng nhanh xẹp.mp4` | 1080×1920 | 0:56 | 31.2 MB |
 | Short ăn theo | `Ảo tưởng lập kế hoạch - Tại sao việc bạn tính 2 tiếng luôn thành 6 tiếng.mp4` | 1080×1920 | 0:55 | 31.1 MB |
 | Short ăn theo | `Bộ Não Sáng Mai Sẽ Sáng Suốt Hơn Đêm Nay Gấp Nhiều Lần.mp4` | 1080×1920 | 0:45 | 5.9 MB |
@@ -205,7 +209,7 @@
 
 | Loại | Tên file | Khung | Thời lượng | Dung lượng |
 |---|---|---|---:|---:|
-| Long 16:9 | `An Ordinary Night in Ancient Rome (120 AD) - Boring History For Deep Sleep.mp4` | 1920×1080 | 15:12 | 131.8 MB |
+| Long 16:9 | `An Ordinary Night in Ancient Rome (120 AD) - Boring History For Deep Sleep.mp4` | 1920×1080 | 15:12 | 146.2 MB |
 | Long 16:9 | `A Quiet Rainy Night in Edo-Period Kyoto (1780) - Boring History For Deep Sleep.mp4` | 1920×1080 | 15:38 | 181.9 MB |
 | Short ăn theo | `A Quiet Bridge Between Ancient Rome & Your Bedroom.mp4` | 1080×1920 | 0:39 | 7.3 MB |
 | Short ăn theo | `Continuous Cool Mountain Water Through Midnight.mp4` | 1080×1920 | 0:48 | 7.5 MB |
@@ -215,7 +219,7 @@
 | Short ăn theo | `Willows Dripping Softly Into Shallow Town Canals.mp4` | 1080×1920 | 0:36 | 6.1 MB |
 | Short độc lập | `Battle of Cannae (216 BC) - Hannibal's Perfect Double Envelopment.mp4` | 1080×1920 | 1:08 | 46.7 MB |
 | Short độc lập | `Battle of Thermopylae (480 BC) - Why It Wasn't Just 300 Spartans.mp4` | 1080×1920 | 1:11 | 41.5 MB |
-| Short độc lập | `Battle of Alesia (52 BC) - How Caesar Built Two Walls to Win.mp4` | 1080×1920 | 1:08 | 42.2 MB |
+| Short độc lập | `Battle of Alesia (52 BC) - How Caesar Built Two Walls to Win.mp4` | 1080×1920 | 1:09 | 42.1 MB |
 | Short độc lập | `Battle of Myeongnyang (1597) - 13 Ships vs 133 Japanese Warships.mp4` | 1080×1920 | 1:14 | 33.1 MB |
 | Short độc lập | `Constantinople (1453) - How Mehmed II Dragged 70 Warships Over a Hill.mp4` | 1080×1920 | 1:06 | 50.9 MB |
 
@@ -233,6 +237,6 @@
 | Short ăn theo | `Ten Thousand Years of Patience Reflected in Calm Water.mp4` | 1080×1920 | 0:47 | 6.6 MB |
 | Short độc lập | `Bir Tawil - The Land No Country Claims.mp4` | 1080×1920 | 1:29 | 58.3 MB |
 | Short độc lập | `Strait of Hormuz - The 2-Mile Lane Holding 20% of Global Oil.mp4` | 1080×1920 | 1:26 | 70.9 MB |
-| Short độc lập | `Why Nobody Can Invade Switzerland (The Alpine Fortress Plan).mp4` | 1080×1920 | 1:13 | 65.7 MB |
+| Short độc lập | `Why Nobody Can Invade Switzerland (The Alpine Fortress Plan).mp4` | 1080×1920 | 1:13 | 65.6 MB |
 | Short độc lập | `The Malacca Dilemma - China's 1.7-Mile Geopolitical Nightmare.mp4` | 1080×1920 | 1:08 | 62.4 MB |
 | Short độc lập | `Suez Canal - How One Sideways Ship Froze $9.6 Billion a Day.mp4` | 1080×1920 | 1:09 | 45.4 MB |

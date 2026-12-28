@@ -304,6 +304,35 @@ export const ToonUniqueComposition: React.FC<UniqueSceneProps> = ({
         </AbsoluteFill>
       );
     }
+    if (variant === "arch_dual_contact_strip") {
+      return (
+        <AbsoluteFill style={{ backgroundColor: "#141A21", padding: "110px 96px 140px", justifyContent: "center", alignItems: "center" }}>
+          <div style={{ display: "flex", gap: 36, width: "100%", height: "100%", alignItems: "center" }}>
+            <div style={{ flex: 1.4, height: "86%", border: "6px solid #38BDF8", borderRadius: 16, overflow: "hidden", boxShadow: "0 22px 48px rgba(0,0,0,0.6)" }}>
+              <Img src={imgUrl} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom}) translateX(${interpolate(prog, [0, 1], [-18, 18])}px)` }} />
+            </div>
+            <div style={{ flex: 0.75, backgroundColor: "#0F172A", border: "4px solid #F59E0B", borderRadius: 16, padding: "28px 30px", color: "#F8FAFC" }}>
+              <div style={{ fontSize: 18, fontWeight: 900, color: "#38BDF8", letterSpacing: 2 }}>{ad.sourceLabel}</div>
+              <div style={{ fontFamily: "Noto Serif, serif", fontSize: 36, fontWeight: 900, marginTop: 12, lineHeight: 1.2 }}>{ad.photoTitle}</div>
+              <div style={{ fontSize: 22, color: "#CBD5E1", marginTop: 16, lineHeight: 1.45, fontWeight: 600 }}>{ad.noteText}</div>
+            </div>
+          </div>
+        </AbsoluteFill>
+      );
+    }
+    if (variant === "arch_nautical_brass_frame") {
+      return (
+        <AbsoluteFill style={{ backgroundColor: "#0C1821", justifyContent: "center", alignItems: "center" }}>
+          <div style={{ position: "relative", width: isLong ? 1280 : 900, height: isLong ? 620 : 600, marginTop: 26, border: "10px solid #D97706", borderRadius: 28, overflow: "hidden", boxShadow: "0 0 0 6px #1A1411, 0 28px 60px rgba(0,0,0,0.72)" }}>
+            <Img src={imgUrl} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom * 1.03}) translateY(${interpolate(prog, [0, 1], [14, -14])}px)` }} />
+            <div style={{ position: "absolute", left: 26, bottom: 24, right: 26, backgroundColor: "rgba(12,24,33,0.82)", border: "2px solid #38BDF8", borderRadius: 12, padding: "14px 22px", color: "#F8FAFC" }}>
+              <div style={{ fontFamily: "Noto Serif, serif", fontSize: 30, fontWeight: 900, color: "#FDE047" }}>{ad.photoTitle}</div>
+              <div style={{ fontSize: 20, color: "#E2E8F0", marginTop: 4, fontWeight: 700 }}>{ad.noteText}</div>
+            </div>
+          </div>
+        </AbsoluteFill>
+      );
+    }
     if (variant === "arch_lantern_projector_beam") {
       return (
         <AbsoluteFill style={{ backgroundColor: "#0B0B0D", justifyContent: "center", alignItems: "center" }}>

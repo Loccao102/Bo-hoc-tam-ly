@@ -203,62 +203,62 @@
               "faction": "ally",
               "unitType": "infantry",
               "strength": "20,000",
-              "width": 240,
+              "width": 210,
               "keyframes": [
                 {
                   "t": 0.0,
                   "x": 540,
-                  "y": 540,
+                  "y": 495,
                   "rot": 0,
-                  "curve": -45
+                  "curve": -40
                 },
                 {
                   "t": 1.0,
                   "x": 540,
-                  "y": 585,
+                  "y": 545,
                   "rot": 0,
-                  "curve": 28
+                  "curve": 25
                 }
               ]
             },
             {
-              "label": "AFRICAN VETERANS (L)",
+              "label": "AFRICAN FLANK (L)",
               "faction": "ally",
               "unitType": "infantry",
               "strength": "10,000",
-              "width": 120,
+              "width": 115,
               "keyframes": [
                 {
                   "t": 0.0,
-                  "x": 330,
-                  "y": 565,
+                  "x": 280,
+                  "y": 625,
                   "rot": 0
                 },
                 {
                   "t": 1.0,
-                  "x": 335,
-                  "y": 510,
+                  "x": 295,
+                  "y": 565,
                   "rot": 0
                 }
               ]
             },
             {
-              "label": "AFRICAN VETERANS (R)",
+              "label": "AFRICAN FLANK (R)",
               "faction": "ally",
               "unitType": "infantry",
               "strength": "10,000",
-              "width": 120,
+              "width": 115,
               "keyframes": [
                 {
                   "t": 0.0,
-                  "x": 750,
-                  "y": 565,
+                  "x": 800,
+                  "y": 625,
                   "rot": 0
                 },
                 {
                   "t": 1.0,
-                  "x": 745,
-                  "y": 510,
+                  "x": 785,
+                  "y": 565,
                   "rot": 0
                 }
               ]
