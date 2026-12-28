@@ -412,6 +412,15 @@ const LocCaoBeatSequence: React.FC<{
   const prog = frame / Math.max(1, beat.durationFrames);
   const camParts: string[] = [];
 
+  // Retention v4: 0-0.5s crisp tech hook punch + mid-beat re-frame on beats > 4.8s
+  if (beatIndex === 0 && frame < 15) {
+    const punch = interpolate(frame, [0, 15], [1.08, 1.0], { extrapolateRight: "clamp" });
+    camParts.push(`scale(${punch.toFixed(4)})`);
+  } else if (beat.durationFrames > 144 && prog > 0.48) {
+    const reframe = interpolate(prog, [0.48, 0.56], [1.0, 1.036], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    camParts.push(`scale(${reframe.toFixed(4)})`);
+  }
+
   if (beat.camera === "push_in") {
     camParts.push(`scale(${1 + 0.026 * prog})`);
   } else if (beat.camera === "focus_close") {
@@ -425,6 +434,7 @@ const LocCaoBeatSequence: React.FC<{
   // Zero-fade on beat 0 frame 0 for instant hook & crisp first frame!
   let opacity = 1;
   let clipPath: string | undefined;
+  const showHookSweep = beatIndex === 0 && frame < 16;
 
   if (beatIndex > 0) {
     const tr = beat.trans || "zoom";
@@ -456,6 +466,22 @@ const LocCaoBeatSequence: React.FC<{
       }}
     >
       <LocCaoSceneRenderer beat={beat} mouthOpen={mouthOpen} isFirstBeat={beatIndex === 0} />
+      {showHookSweep && (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            top: `${interpolate(frame, [0, 16], [-6, 106])}%`,
+            height: 6,
+            background: "linear-gradient(90deg, transparent 0%, rgba(34,211,238,0.85) 35%, rgba(245,166,35,0.95) 65%, transparent 100%)",
+            boxShadow: "0 0 26px rgba(34,211,238,0.65)",
+            opacity: interpolate(frame, [0, 3, 13, 16], [0, 0.9, 0.7, 0]),
+            pointerEvents: "none",
+            zIndex: 35,
+          }}
+        />
+      )}
       {beat.stamp && (
         <LocCaoStamp label={beat.stamp} tone={beat.stampTone} delayFrames={stampDelay} />
       )}

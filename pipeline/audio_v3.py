@@ -442,15 +442,47 @@ def synth_sfx_track(duration: float, aligned_beats: list[dict[str, Any]], is_sle
         env = np.sin(np.pi * t / 0.32)
         return _hp(_lp(noise * env, 1900, sr), 700, sr) * 0.14
 
+    def hook_sub_impact() -> np.ndarray:
+        """Warm subtle sub-bass impact + crisp air transient at t=0.02s for instant scroll-stop."""
+        ln = int(0.38 * sr)
+        t = np.arange(ln) / sr
+        sub = np.sin(2 * np.pi * (92 * np.exp(-t * 9.5) + 38) * t) * np.exp(-t * 8.5)
+        air = _hp(_lp(rng.normal(0.0, 1.0, ln), 3600, sr), 1200, sr) * np.exp(-t * 32) * 0.16
+        return (sub * 0.42 + air)
+
+    def whoosh_fast() -> np.ndarray:
+        """Crisp band-passed transition whoosh on whip/wipe/zoom cuts."""
+        ln = int(0.22 * sr)
+        t = np.arange(ln) / sr
+        noise = rng.normal(0.0, 1.0, ln)
+        env = np.sin(np.pi * np.clip(t / 0.22, 0, 1)) ** 1.4
+        return _hp(_lp(noise * env, 2800, sr), 320, sr) * 0.17
+
+    def ding_reveal() -> np.ndarray:
+        """Gentle bright chime on takeaway / micro-action beats."""
+        ln = int(0.45 * sr)
+        t = np.arange(ln) / sr
+        tone = np.sin(2 * np.pi * 880 * t) * 0.14 + np.sin(2 * np.pi * 1318.5 * t) * 0.08
+        return tone * np.exp(-t * 7.5)
+
+    # Retention v4: subtle scroll-stop impact right at the start (skip for Sleep Mode!)
+    if not is_sleep and aligned_beats:
+        _add_stereo(sfx, hook_sub_impact(), 0.02, pan=0.0, gain=level * 0.78, sr=sr)
+
     for idx, b in enumerate(aligned_beats):
         if b.get("twistSilence"):
             continue
         t0 = float(b["startSec"])
         scene = b.get("scene", "")
+        tr = b.get("trans", "")
+        if idx > 0 and tr in ("whip", "wipe", "zoom"):
+            _add_stereo(sfx, whoosh_fast(), max(0.0, t0 - 0.06), pan=0.08 if idx % 2 else -0.08, gain=level * 0.72, sr=sr)
         if idx > 0 and (scene in ("ChapterCoverV3", "TwistMoment") or b.get("shot") == "chapter_cover"):
             _add_stereo(sfx, paper_flip(), t0, pan=0.0, gain=level, sr=sr)
         elif scene in ("PaperHighlightV3", "QuoteCard"):
             _add_stereo(sfx, highlighter(), t0 + 0.25, pan=0.1, gain=level, sr=sr)
+        elif scene in ("ConceptDiagram", "ActionChecklistMotion") and idx > 0:
+            _add_stereo(sfx, ding_reveal(), t0 + 0.12, pan=0.0, gain=level * 0.7, sr=sr)
         elif scene in ("MetricChartV3", "ExperimentStageV3", "DataStory", "StoryWorld", "SplitCompare") and idx > 0:
             _add_stereo(sfx, soft_pop(), t0 + 0.08, pan=-0.1, gain=level * 0.85, sr=sr)
         if b.get("stamp"):

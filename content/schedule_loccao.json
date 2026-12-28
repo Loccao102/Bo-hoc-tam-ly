@@ -774,6 +774,11 @@
           "video_id": "OVOlP7_bEik",
           "scheduled_at": "2026-12-25T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:35:25.174216+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "quota_wait": true,
+          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
         }
       }
     },
@@ -945,6 +950,101 @@
           "video_id": "FQGgnNtc_d4",
           "scheduled_at": "2026-12-30T11:30:00+07:00",
           "uploaded_at": "2026-12-15T04:04:19.955623+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-30T19:00:00+07:00",
+      "episode": "LC-56",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Tự động nối form khách hàng sang Google Sheets và Telegram bằng Webhook",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/ux52BywcBnc",
+          "video_id": "ux52BywcBnc",
+          "scheduled_at": "2026-12-30T19:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:29:04.832661+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-31T11:30:00+07:00",
+      "episode": "LC-57",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Dùng AI trích xuất hóa đơn và bảng biểu lộn xộn thành dữ liệu sạch",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/Yo-jMidrt8M",
+          "video_id": "Yo-jMidrt8M",
+          "scheduled_at": "2026-12-31T11:30:00+07:00",
+          "uploaded_at": "2026-12-28T09:29:31.636511+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-31T19:00:00+07:00",
+      "episode": "LC-60",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Công thức tính ROI thực tế trước khi bỏ tiền làm tự động hóa",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/twxx_tcoL68",
+          "video_id": "twxx_tcoL68",
+          "scheduled_at": "2026-12-31T19:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:29:47.125688+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-01T11:30:00+07:00",
+      "episode": "LC-78",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Đừng bao giờ dán khóa bí mật (API key) thẳng vào code hay commit Git: Hướng dẫn thực chiến cho kỹ sư 2027",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/KKiOVBaKGYs",
+          "video_id": "KKiOVBaKGYs",
+          "scheduled_at": "2027-01-01T11:30:00+07:00",
+          "uploaded_at": "2026-12-28T09:30:08.611944+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-01T19:00:00+07:00",
+      "episode": "LC-86",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách báo giá theo giá trị mang lại thay vì tính lẻ từng giờ công cho freelancer",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/3CKnMz5bm0g",
+          "video_id": "3CKnMz5bm0g",
+          "scheduled_at": "2027-01-01T19:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:30:35.949888+00:00"
         }
       }
     }

@@ -1,0 +1,23 @@
+{
+  "batch_id": "loccao-fb-batch-01",
+  "channel": "loccao",
+  "channel_name": "Loc Cao",
+  "updated_at": "2026-12-28T16:00:00+07:00",
+  "posts": [
+    {
+      "id": "LC-FB-01",
+      "type": "photo",
+      "title": "Nối Form khách hàng → Google Sheets → Telegram bằng 1 Webhook",
+      "topic": "Tự động hóa vận hành",
+      "suggested_slot": "2026-12-29T20:30:00+07:00",
+      "images": [
+        "ep/loccao/short/lc-56-tu-dong-noi-form-khach-hang-sang-sheets-telegram/exports/Tự động nối form khách hàng sang Google Sheets và Telegram bằng Webhook - thumb.png"
+      ],
+      "message": "Khách điền form xong mà nhân viên phải chép tay sang bảng tính rồi nhắn Telegram báo nhóm → kiểu gì mỗi tuần cũng sót ít nhất 1 đơn.\n\nQuy trình 3 bước làm đúng 1 lần, chạy tự động mãi mãi:\n1. Form gửi dữ liệu thẳng tới 1 địa chỉ Webhook\n2. Tự ghi 1 dòng mới vào Google Sheets kèm cột 'Trạng thái'\n3. Tự bắn tin Telegram gọn dưới 40 chữ cho người phụ trách gọi lại ngay\n\nPrompt tóm tắt tin Telegram (copy-paste):\n\"Dữ liệu form: [tên, số điện thoại, nhu cầu]. Viết tin Telegram dưới 40 chữ, nêu rõ việc cần làm tiếp theo. Không bịa thêm thông tin.\"\n\nMỗi tuần team bạn đang tốn bao lâu cho việc chép tay form/tin nhắn? Bình luận 'FORM' để mình gửi checklist dựng nhanh nhé.\n\n#LocCao #ThucChienAI #TuDongHoa #GoogleSheets",
+      "first_comment": null,
+      "linked_episode": "LC-56",
+      "status": "draft",
+      "publish_result": null
+    }
+  ]
+}

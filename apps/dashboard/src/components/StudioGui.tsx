@@ -31,7 +31,7 @@ import { PublishingHub } from "@/components/PublishingHub";
 import type { LocalEpisodeEnriched, LocalJob } from "@/lib/localRunner";
 import { ALL_CHANNELS, type ChannelId, type EpisodeStatus, type JobType } from "@/lib/types";
 
-const CORE_CHANNELS = ALL_CHANNELS.filter((c) => c.group === "core");
+const CORE_CHANNELS = ALL_CHANNELS.filter((c) => c.group === "core" && c.id !== "mindbull");
 const EXPANSION_CHANNELS = ALL_CHANNELS.filter((c) => c.group === "expansion");
 
 const STATUS_META: Record<

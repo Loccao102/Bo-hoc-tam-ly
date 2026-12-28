@@ -383,7 +383,7 @@ def get_youtube_service(channel: str, interactive_auth: bool = False):
     SECRETS_DIR.mkdir(parents=True, exist_ok=True)
     tpath = token_path(channel)
     creds = None
-    if tpath.is_file():
+    if tpath.is_file() and not interactive_auth:
         creds = Credentials.from_authorized_user_file(str(tpath), SCOPES)
 
     if not creds or not creds.valid:

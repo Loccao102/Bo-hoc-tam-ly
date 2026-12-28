@@ -1002,6 +1002,11 @@
           "video_id": "1392816726123559",
           "scheduled_at": "2026-12-26T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:38:51.377935+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "quota_wait": true,
+          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
         }
       }
     },
@@ -1533,6 +1538,519 @@
           "video_id": "1145677268232133",
           "scheduled_at": "2027-01-06T20:00:00+07:00",
           "uploaded_at": "2026-12-15T03:58:39.099829+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-07T12:00:00+07:00",
+      "episode": "BHTL-S97",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Gập laptop từ thứ Sáu mà Chủ nhật vẫn mệt rã rời? (Tâm lý tách rời công việc)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/FOTvQAZRyh4",
+          "video_id": "FOTvQAZRyh4",
+          "scheduled_at": "2027-01-07T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:23:02.030844+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/2453942015347862",
+          "video_id": "2453942015347862",
+          "scheduled_at": "2027-01-07T12:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:27:43.577699+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-07T20:00:00+07:00",
+      "episode": "BHTL-S98",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao tin nhắn công việc lúc 9 giờ tối rút cạn sức khỏe dù bạn chẳng trả lời ngay?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/PlUkKRbO5kg",
+          "video_id": "PlUkKRbO5kg",
+          "scheduled_at": "2027-01-07T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:23:17.252192+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1506089291585865",
+          "video_id": "1506089291585865",
+          "scheduled_at": "2027-01-07T20:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:27:59.916347+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-08T12:00:00+07:00",
+      "episode": "BHTL-S99",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Hiệu ứng Ben Franklin: Bí quyết ngược đời khiến đồng nghiệp & bạn mới quý bạn hơn",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/V3q9NrKNKnM",
+          "video_id": "V3q9NrKNKnM",
+          "scheduled_at": "2027-01-08T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:23:36.608084+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1829598131651406",
+          "video_id": "1829598131651406",
+          "scheduled_at": "2027-01-08T12:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:28:09.585487+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-08T20:00:00+07:00",
+      "episode": "BHTL-S100",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Trò chuyện 30 giây với người bán cà phê có làm bạn hạnh phúc hơn thật không?",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/giwFC9tRx1g",
+          "video_id": "giwFC9tRx1g",
+          "scheduled_at": "2027-01-08T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:23:53.816734+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1113966708326023",
+          "video_id": "1113966708326023",
+          "scheduled_at": "2027-01-08T20:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:28:20.740996+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-09T12:00:00+07:00",
+      "episode": "BHTL-S101",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao bạn mua đồ cho mình lại thấy tội lỗi dù tài khoản vẫn đủ? (Tightwad Effect)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/40M8vGemXh4",
+          "video_id": "40M8vGemXh4",
+          "scheduled_at": "2027-01-09T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:24:11.692453+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1497502445043704",
+          "video_id": "1497502445043704",
+          "scheduled_at": "2027-01-09T12:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:28:33.404846+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-09T20:00:00+07:00",
+      "episode": "BHTL-S102",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao bạn bè khoe lương mới là bạn tự dưng thấy nghèo hẳn? (Nghiên cứu QJE 2005)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/FCj_5JmAs2E",
+          "video_id": "FCj_5JmAs2E",
+          "scheduled_at": "2027-01-09T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:24:29.817368+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1078224108625951",
+          "video_id": "1078224108625951",
+          "scheduled_at": "2027-01-09T20:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:30:44.652761+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-10T12:00:00+07:00",
+      "episode": "BHTL-S103",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tối nay ăn gì mà nghĩ 40 phút không ra? Bí mật thí nghiệm 24 hũ mứt (Iyengar & Lepper 2000)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/Z8vqnETES9Y",
+          "video_id": "Z8vqnETES9Y",
+          "scheduled_at": "2027-01-10T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:24:53.622431+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1165648036175566",
+          "video_id": "1165648036175566",
+          "scheduled_at": "2027-01-10T12:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:30:57.473930+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-10T20:00:00+07:00",
+      "episode": "BHTL-S104",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao càng kỹ tính chọn đồ hoàn hảo, bạn lại càng dễ hối hận? (Schwartz 2002)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/kphwWFgm19U",
+          "video_id": "kphwWFgm19U",
+          "scheduled_at": "2027-01-10T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:25:13.256174+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1209325001437044",
+          "video_id": "1209325001437044",
+          "scheduled_at": "2027-01-10T20:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:31:10.573320+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-11T12:00:00+07:00",
+      "episode": "BHTL-S105",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tắt chuông úp máy trên bàn vẫn mất tập trung? Thí nghiệm Brain Drain (JACR 2017)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/sMlKl1vLUiI",
+          "video_id": "sMlKl1vLUiI",
+          "scheduled_at": "2027-01-11T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:25:28.362937+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1357999836433533",
+          "video_id": "1357999836433533",
+          "scheduled_at": "2027-01-11T12:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:31:24.057703+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-11T20:00:00+07:00",
+      "episode": "BHTL-S106",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao làm cả ngày không xong việc? Bẫy Cặn Chú Ý (Leroy 2009 & Gloria Mark)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/WZN_WnXnkDU",
+          "video_id": "WZN_WnXnkDU",
+          "scheduled_at": "2027-01-11T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:25:45.827376+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1405241481556036",
+          "video_id": "1405241481556036",
+          "scheduled_at": "2027-01-11T20:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:31:35.589311+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-12T12:00:00+07:00",
+      "episode": "BHTL-S107",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao trước ngày quan trọng bạn hay tự phá hỏng? (Self-Handicapping — Berglas & Jones 1978)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/oqkAo6J5mE8",
+          "video_id": "oqkAo6J5mE8",
+          "scheduled_at": "2027-01-12T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:25:59.728995+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/2757428848008618",
+          "video_id": "2757428848008618",
+          "scheduled_at": "2027-01-12T12:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:31:47.773762+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-12T20:00:00+07:00",
+      "episode": "BHTL-S108",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao khen 'bạn giỏi/thông minh quá' lại dễ làm người ta sợ thất bại? (Mueller & Dweck 1998)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/mjJy6Te_bS8",
+          "video_id": "mjJy6Te_bS8",
+          "scheduled_at": "2027-01-12T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:26:39.906421+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1042414848288708",
+          "video_id": "1042414848288708",
+          "scheduled_at": "2027-01-12T20:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:32:00.192994+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-13T12:00:00+07:00",
+      "episode": "BHTL-S109",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tại sao càng được khen càng sợ bị 'lộ'? (Hội chứng Kẻ giả mạo — Clance & Imes 1978)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/M7bzPwXnXF4",
+          "video_id": "M7bzPwXnXF4",
+          "scheduled_at": "2027-01-13T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:26:59.165960+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1690691535881915",
+          "video_id": "1690691535881915",
+          "scheduled_at": "2027-01-13T12:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:32:11.776482+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-13T20:00:00+07:00",
+      "episode": "BHTL-S110",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tự mắng mình có giúp bạn bớt lười hơn không? (Breines & Chen 2012, PSPB)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/SborVXhmnfM",
+          "video_id": "SborVXhmnfM",
+          "scheduled_at": "2027-01-13T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:27:16.721304+00:00"
+        },
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/29723388220647181",
+          "video_id": "29723388220647181",
+          "scheduled_at": "2027-01-13T20:00:00+07:00",
+          "uploaded_at": "2026-12-25T10:32:23.918032+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-14T12:00:00+07:00",
+      "episode": "BHTL-S111",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Bị 'Đã xem' mà không trả lời? Não bạn đau ngang bị va đập thật!",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/2766285393813486",
+          "video_id": "2766285393813486",
+          "scheduled_at": "2027-01-14T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:13:27.405420+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/nb8dAtlDTTI",
+          "video_id": "nb8dAtlDTTI",
+          "scheduled_at": "2027-01-14T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:27:36.676214+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-14T20:00:00+07:00",
+      "episode": "BHTL-S112",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Sếp nhắn đúng 4 chữ 'Em ơi rảnh không?' — Sao tim nhảy lên 120 nhịp?",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/28122510457447568",
+          "video_id": "28122510457447568",
+          "scheduled_at": "2027-01-14T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:13:40.288516+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/lLFrEE-8ueM",
+          "video_id": "lLFrEE-8ueM",
+          "scheduled_at": "2027-01-14T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:27:51.686447+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-15T12:00:00+07:00",
+      "episode": "BHTL-S113",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "12 giờ đêm chốt đơn sướng điên, mở hộp ra lại thấy... chẳng cần?",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/3037469236625181",
+          "video_id": "3037469236625181",
+          "scheduled_at": "2027-01-15T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:13:51.731576+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/8XbsFc1Dd-k",
+          "video_id": "8XbsFc1Dd-k",
+          "scheduled_at": "2027-01-15T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:28:04.928038+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-15T20:00:00+07:00",
+      "episode": "BHTL-S114",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Khoe khéo kiểu 'Áp lực quá lương 50 triệu': Sao còn bị ghét hơn khoe thẳng?",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/2355351008583264",
+          "video_id": "2355351008583264",
+          "scheduled_at": "2027-01-15T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:14:01.980579+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/433bIg--n08",
+          "video_id": "433bIg--n08",
+          "scheduled_at": "2027-01-15T20:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:28:21.914279+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-16T12:00:00+07:00",
+      "episode": "BHTL-S115",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Nhắn tin mặn như muối biển, gặp ngoài đời lại đơ cứng?",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1492904978915177",
+          "video_id": "1492904978915177",
+          "scheduled_at": "2027-01-16T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:14:12.309253+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/1NX64Kt27BQ",
+          "video_id": "1NX64Kt27BQ",
+          "scheduled_at": "2027-01-16T12:00:00+07:00",
+          "uploaded_at": "2026-12-28T09:28:40.529486+00:00"
         }
       }
     }

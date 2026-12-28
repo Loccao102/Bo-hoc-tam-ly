@@ -42,8 +42,16 @@ const BeatScene: React.FC<{
   const { fps } = useVideoConfig();
 
   // Smooth subtle camera motion (push_in / pan_slow / focus_close / shake)
+  // Retention v4: 0-0.6s kinetic hook punch on beat 0 + subtle mid-beat re-frame for long beats (>4.8s)
   const prog = frame / Math.max(1, beat.durationFrames);
   const camParts: string[] = [];
+  if (beatIndex === 0 && frame < 18) {
+    const punch = interpolate(frame, [0, 18], [1.072, 1.0], { extrapolateRight: "clamp" });
+    camParts.push(`scale(${punch.toFixed(4)})`);
+  } else if (beat.durationFrames > 144 && prog > 0.48) {
+    const reframe = interpolate(prog, [0.48, 0.56], [1.0, 1.034], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    camParts.push(`scale(${reframe.toFixed(4)})`);
+  }
   if (beat.camera === "push_in") {
     camParts.push(`scale(${1 + 0.028 * prog})`);
   } else if (beat.camera === "focus_close") {

@@ -2,7 +2,7 @@
   "batch_id": "bhtl-fb-batch-01",
   "channel": "bhtl",
   "channel_name": "Bò Học Tâm Lý",
-  "updated_at": "2026-12-14T14:40:00+07:00",
+  "updated_at": "2026-12-28T09:26:07.899972+00:00",
   "posts": [
     {
       "id": "BHTL-FB-01",
@@ -16,8 +16,22 @@
       "message": "Cứ tầm giữa tháng 12, Notion lại mọc thêm vài trang \"Kế hoạch năm mới\", còn thẻ tập gym thì bán chạy như tôm tươi. Xong qua mùng 10 tháng Giêng, hơn nửa số đó nằm im đóng bụi.\n\nKhông phải vì bạn lười. Mà vì não người mắc sẵn ít nhất hai cái bẫy cực ngọt vào dịp chuyển giao.\n\nCái thứ nhất là Hiệu ứng Khởi đầu mới (Fresh Start Effect — Dai, Milkman & Riis, 2014). Những cột mốc như đầu tuần, sinh nhật hay 1/1 tạo cảm giác \"mình của năm cũ đã qua, từ mai là phiên bản mới\". Cú hưng phấn đó rất thật — nhưng chỉ trụ được vài ngày đầu.\n\nCái thứ hai mới chí mạng: Ảo tưởng kiểm soát (Illusion of Control) cộng hưởng với Lỗi Lập Kế Hoạch của Daniel Kahneman. Lúc ngồi viết mục tiêu trong quán cà phê mát rượi, ta luôn vẽ ra kịch bản đẹp nhất — quên sạch mấy buổi tăng ca, hôm trời mưa hay những tối kiệt sức chỉ muốn nằm lướt điện thoại.\n\nLập kế hoạch hay không nằm ở chỗ viết thật hoành tráng, mà ở chỗ tính trước lúc mình tụt mood sẽ làm gì.\n\nThành thật đi: trong danh sách mục tiêu đầu năm 2026 của bạn, mục nào đến giờ vẫn còn nguyên xi chưa tick?\n\n#BoHocTamLy #TamLyHocHanhVi #FreshStartEffect #MucTieuCuoiNam",
       "first_comment": "Nếu bạn muốn nghe phân tích trọn vẹn 5 cái bẫy tâm lý phá hỏng mục tiêu cuối năm (từ Daniel Kahneman đến phương pháp Nếu–Thì của Gollwitzer), xem bản video đầy đủ của Bò Học Tâm Lý tại đây nhé: https://youtu.be/yC7yEndBwGQ",
       "linked_episode": "BHTL-L01",
-      "status": "draft",
-      "publish_result": null
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116403793569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116403793569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T08:58:42.774352+00:00",
+        "scheduled_at": "2026-12-28T21:00:00+07:00",
+        "media_fbids": [
+          "122116403793569800"
+        ],
+        "first_comment": {
+          "ok": true,
+          "status": "skipped_scheduled",
+          "note": "Đã bỏ qua bình luận đầu tiên vì bài viết đang ở chế độ hẹn giờ (Meta Graph API chỉ cho phép đăng comment sau khi bài xuất bản)."
+        }
+      }
     },
     {
       "id": "BHTL-FB-02",
@@ -34,8 +48,21 @@
       "message": "Có một nghịch lý hơi cay trong tình cảm: người tử tế, nhắn tin đều đặn đôi khi lại khiến mình thấy bình thường. Còn người hôm nay ngọt lịm, mai bặt vô âm tín lại khiến mình canh điện thoại suốt cả ngày.\n\nKhông phải vì bạn yêu người thứ hai sâu đậm hơn đâu. Não bạn đang phản ứng y hệt trước một chiếc máy đánh bạc.\n\nB.F. Skinner gọi cơ chế này là Phần thưởng ngắt quãng (Variable Ratio). Khi bạn không đoán được bao giờ mới nhận lại một tin nhắn ấm áp, dopamine tăng vọt ở lúc thấp thỏm chờ đợi — chứ không phải lúc nhận được sự quan tâm.\n\nLướt đủ 4 ảnh bên dưới để nhìn rõ bẫy tâm lý \"mập mờ\" và 3 câu hỏi tự soi trước khi lụy quá sâu.\n\nThành thật nhé: bạn từng mất bao lâu mới bước ra khỏi một mối quan hệ lúc nóng lúc lạnh?\n\n#BoHocTamLy #TamLyTinhYeu #Situationship #MapMo",
       "first_comment": null,
       "linked_episode": null,
-      "status": "draft",
-      "publish_result": null
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "1425049300698909_122116404003569800",
+        "url": "https://www.facebook.com/1425049300698909_122116404003569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T08:58:53.461742+00:00",
+        "scheduled_at": "2026-12-29T21:00:00+07:00",
+        "media_fbids": [
+          "122116403835569800",
+          "122116403877569800",
+          "122116403919569800",
+          "122116403961569800"
+        ],
+        "first_comment": null
+      }
     },
     {
       "id": "BHTL-FB-03",
@@ -49,8 +76,318 @@
       "message": "Đi ăn cùng nhau, bạn không cầm điện thoại lên lướt. Bạn chỉ đặt nó cạnh ly nước, thậm chí đã lịch sự úp màn hình xuống. Tưởng vậy là đủ tôn trọng rồi?\n\nThí nghiệm năm 2013 của Andrew Przybylski và Netta Weinstein (Journal of Social and Personal Relationships) lại cho thấy điều ngược lại.\n\nHọ mời từng cặp người tham gia trò chuyện 10 phút: một nửa có chiếc điện thoại đặt im lặng trên bàn, nửa còn lại chỉ có một cuốn sổ tay. Không ai chạm vào máy, cũng chẳng có tin nhắn nào hiện lên.\n\nThế nhưng chỉ riêng sự xuất hiện của chiếc điện thoại trên mặt bàn đã kéo tụt cảm giác gần gũi, tin cậy và mức độ thấu cảm giữa hai người — nhất là khi họ bắt đầu kể chuyện sâu và riêng tư.\n\nBởi chiếc điện thoại phát ra một tín hiệu ngầm: ngoài kia vẫn có cả một thế giới sẵn sàng chen ngang. Người ngồi đối diện tự nhiên thấy mình chỉ là phương án tạm thời.\n\nTối nay hẹn ăn cùng ai đó quan trọng, thử cất hẳn máy vào túi thay vì úp lên bàn xem cuộc trò chuyện khác đi ra sao.\n\nBàn ăn nhà bạn hay nhóm bạn thân có thói quen \"cất điện thoại\" không, hay vẫn mỗi người một màn hình?\n\n#BoHocTamLy #Phubbing #TamLyGiaoTiep #MoiQuanHe",
       "first_comment": null,
       "linked_episode": null,
-      "status": "draft",
-      "publish_result": null
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116404039569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116404039569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T08:58:56.473309+00:00",
+        "scheduled_at": "2026-12-30T21:00:00+07:00",
+        "media_fbids": [
+          "122116404039569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-04",
+      "type": "photo",
+      "title": "Seen không rep: Vì sao một chữ 'Đã xem' làm não đau ngang bị va đập thật?",
+      "topic": "Tâm lý nhắn tin & Nỗi đau xã hội",
+      "suggested_slot": "2026-12-31T21:00:00+07:00",
+      "images": [
+        "ep/bhtl/short/bhtl-s111-seen-khong-rep-nao-dau-nhu-nga-xe/exports/Bị 'Đã xem' mà không trả lời Não bạn đau ngang bị va đập thật! - thumb.png"
+      ],
+      "message": "Bị 'Đã xem' mà im bặt 6 tiếng — tim bạn thắt lại không phải vì bạn yếu đuối đâu.\n\nThí nghiệm chụp não fMRI trên tạp chí Science (Eisenberger, Lieberman & Williams, 2003) ghi nhận một sự thật cực lạ: khi bị phớt lờ, vùng vỏ não vành trước (dACC) sáng lên mạnh y hệt lúc cơ thể bị va đập hay bỏng tay.\n\nCon người cổ đại bị đuổi khỏi bộ lạc đồng nghĩa mất mạng. Dù bây giờ chỉ là 1 tin nhắn trên Messenger, não bạn vẫn chạy đúng phần mềm sinh tồn đó.\n\nLuật 30 phút cứu cái đầu:\n1. Đếm chậm 10 giây, gọi đúng tên phản xạ sinh tồn\n2. Úp máy xuống 30 phút, ngưng soi trạng thái online\n3. Tuyệt đối không nhắn bồi câu thứ 2 khi tim còn nóng\n\nThành thật đi: kỷ lục chờ tin nhắn 'Đã xem' lâu nhất của bạn là bao nhiêu tiếng? 👇\n\n#BoHocTamLy #SeenKhongRep #TamLyHoc #GenZ",
+      "first_comment": null,
+      "linked_episode": "BHTL-S111",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116404609569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116404609569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T08:59:25.095780+00:00",
+        "scheduled_at": "2026-12-31T21:00:00+07:00",
+        "media_fbids": [
+          "122116404609569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-05",
+      "type": "photo",
+      "title": "Mùa tổng kết cuối năm & văn hóa 'phông bạt': Vì sao lướt Threads 10 phút lại thấy mình thất bại?",
+      "topic": "Vấn đề xã hội · Phông bạt & so sánh cuối năm",
+      "suggested_slot": "2027-01-01T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/social_media_screen.jpg"
+      ],
+      "message": "Cứ qua đêm Giao thừa, mạng xã hội lại tràn ngập ảnh tổng kết: 'Năm nay mua nhà', '24 tuổi lương 8 chữ số', 'Du lịch 6 nước'.\n\nLướt 10 phút thôi, tự dưng những cố gắng cả năm của mình trông nhỏ xíu hẳn.\n\nKhông phải vì bạn kém đi. Mà vì mạng xã hội đang tạo ra một chiếc bẫy kép:\n\n1. So sánh xã hội hướng lên (Festinger, 1954): não không so mình với người bình thường xung quanh, mà lấy 'đỉnh cao đã lọc màu' của 100 người khác cộng lại làm chuẩn tối thiểu cho riêng mình.\n2. Thiên kiến người sống sót: người thua lỗ, mất việc, kiệt sức hiếm khi đăng bài tổng kết. Thứ bạn nhìn thấy chỉ là phần nổi được chọn lọc kỹ nhất.\n\nMạng xã hội không phải bảng điểm cuộc đời. Nó chỉ là tủ kính trưng bày những khung hình đẹp nhất.\n\nCuối năm 2026, một điều nhỏ bình thường mà bạn thấy tự hào nhất (dù không hề 'sang chảnh' để đăng Threads) là gì? 👇\n\n#BoHocTamLy #VanHoaPhongBat #SoSanhXaHoi #GenZ #GocNhinXaHoi",
+      "first_comment": null,
+      "linked_episode": "BHTL-S15",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116411263569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116411263569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:24:29.239843+00:00",
+        "scheduled_at": "2027-01-01T21:00:00+07:00",
+        "media_fbids": [
+          "122116411263569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-06",
+      "type": "photo",
+      "title": "Vì sao trên mạng một câu lỡ lời lại biến thành 'bão tấn công hội đồng' chỉ sau 2 tiếng?",
+      "topic": "Vấn đề xã hội · Bạo lực mạng & hiệu ứng đám đông",
+      "suggested_slot": "2027-01-02T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/keyboard_glow.jpg"
+      ],
+      "message": "Ngoài đời, nếu ai đó lỡ nói hớ một câu, đa số chúng ta chỉ cười trừ hoặc nhắc nhẹ. Nhưng trên mạng, cùng câu nói đó có thể bị hàng nghìn người chụp màn hình, mổ xẻ đời tư và 'tế sống' suốt nhiều ngày.\n\nTại sao những người ngoài đời rất hiền lành lại dễ hóa 'chiến thần' sau bàn phím?\n\nTâm lý học xã hội chỉ ra 2 cơ chế đứng sau các cơn bão mạng:\n\n1. Hiệu ứng Giải ức chế trực tuyến (John Suler, 2004): ẩn danh + không nhìn thấy ánh mắt hay nước mắt người bên kia làm phanh đạo đức trong não bị nới lỏng đáng kể.\n2. Cơn nghiện phẫn nộ đạo đức (Molly Crockett, 2017 — Nature Human Behaviour): thuật toán thưởng cực mạnh cho sự tức giận bằng like, share và cảm giác 'mình đang đứng về phe chính nghĩa'. Càng gay gắt, càng dễ được đẩy lên đầu.\n\nCông lý thật cần sự tỉnh táo. Tấn công hội đồng thường chỉ là cách đám đông xả stress miễn phí lên một cái tên.\n\nTheo bạn, đâu là ranh giới giữa 'góp ý văn minh' và 'bạo lực mạng'?\n\n#BoHocTamLy #BaoLucMang #ChienThanBanPhim #HieuUngDamDong #VanHoaMang",
+      "first_comment": null,
+      "linked_episode": "BHTL-S33",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116411311569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116411311569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:24:30.763342+00:00",
+        "scheduled_at": "2027-01-02T21:00:00+07:00",
+        "media_fbids": [
+          "122116411311569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-07",
+      "type": "photo",
+      "title": "'Lương bao nhiêu rồi? Bao giờ cưới?' — Vì sao câu hỏi tưởng quan tâm lại làm người trẻ ngại về quê?",
+      "topic": "Vấn đề xã hội · Áp lực Tết & ranh giới gia đình",
+      "suggested_slot": "2027-01-03T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/couple_cafe_talk.jpg"
+      ],
+      "message": "Càng gần Tết, nỗi sợ lớn nhất của nhiều người trẻ không phải vé tàu xe tăng giá — mà là bàn ăn họp mặt với loạt câu hỏi quen thuộc:\n'Làm lương tháng mấy chục rồi?', 'Sao chưa thấy dẫn người yêu về?', 'Bạn bằng tuổi con nó đã mua đất rồi đấy.'\n\nNhiều người lớn thật sự nghĩ đó là hỏi thăm xã giao. Nhưng não của người nghe không xử lý như thế.\n\nNghiên cứu của Dickerson & Kemeny (2004, Psychological Bulletin) trên hơn 200 thí nghiệm stress chứng minh: 'mối đe dọa bị đánh giá xã hội' (social evaluation threat) — cảm giác bị đặt lên bàn cân so sánh trước đám đông — là một trong những tác nhân đẩy cortisol (hormone căng thẳng) tăng mạnh nhất.\n\nNếu được chọn: Tết này bạn thích một câu hỏi 'khám sức khỏe tài chính', hay chỉ cần câu 'năm qua có vui và khỏe không'?\n\nMùa Tết này bạn đã chuẩn bị sẵn câu trả lời lịch sự mà không tự làm mình tổn thương chưa? Chia sẻ 'bí kíp đối đáp' bên dưới cho anh em học hỏi nhé 👇\n\n#BoHocTamLy #ApLucNgayTet #RanhGioiGiaDinh #NguoiTre #TamLyXaHoi",
+      "first_comment": null,
+      "linked_episode": null,
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116411359569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116411359569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:24:32.160851+00:00",
+        "scheduled_at": "2027-01-03T21:00:00+07:00",
+        "media_fbids": [
+          "122116411359569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-08",
+      "type": "photo",
+      "title": "Cô đơn giữa thành phố đông: Vì sao nhiều người trẻ ngại gọi cho bạn, nhưng lại thức tới 2h sáng tâm sự với AI?",
+      "topic": "Vấn đề xã hội · Cô đơn đô thị & gắn bó AI",
+      "suggested_slot": "2027-01-04T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/empty_street_night.jpg"
+      ],
+      "message": "Một nghịch lý rất thật của thời đại hiện nay: danh bạ có vài trăm người, group chat nhảy thông báo cả ngày, nhưng lúc 2 giờ sáng muốn nói một câu thật lòng, nhiều người trẻ lại mở khung chat... với AI.\n\nLý do không khó hiểu:\n- Nhắn cho người thật: sợ làm phiền, sợ bị đánh giá, sợ nghe câu 'ôi chuyện nhỏ ấy mà'.\n- Nhắn cho AI: trả lời trong 2 giây, không bao giờ cáu, luôn dịu dàng và đứng về phía bạn.\n\nNhưng trong tâm lý giao tiếp (Walther, 1996 — Hyperpersonal Model), chính sự 'an toàn không ma sát' đó mới là mặt trái đáng suy ngẫm. Tình bạn thật cần những lần bất đồng nhẹ, sự chờ đợi và cảm giác có một con người bằng xương bằng thịt thật sự hiểu mình.\n\nAI là trợ lý rất tốt — nhưng không nên trở thành nơi duy nhất nghe tiếng nói thật của bạn.\n\nBạn nghĩ sao: tâm sự với AI là giải pháp tốt cho lúc kiệt sức, hay đang âm thầm làm người trẻ càng cô đơn hơn?\n\n#BoHocTamLy #CoDonDoThi #TamSuVoiAI #TamLyXaHoi #SongThat",
+      "first_comment": null,
+      "linked_episode": "BHTL-S78",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116411413569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116411413569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:24:33.579402+00:00",
+        "scheduled_at": "2027-01-04T21:00:00+07:00",
+        "media_fbids": [
+          "122116411413569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-09",
+      "type": "photo",
+      "title": "Ship 15k thì huỷ đơn, nhưng buồn tay 12h đêm chốt 400k không chớp mắt",
+      "topic": "Gen Z chia sẻ · Kế toán tâm lý & tiền bạc",
+      "suggested_slot": "2027-01-05T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/payment_terminal_clean.jpg"
+      ],
+      "message": "Nói thật đi, có ai giống mình không: tiền ship 15 cành thì cân lên đặt xuống như sắp mua nhà, thậm chí đi tìm thêm món 80k cho đủ freeship. Nhưng tối thứ Sáu hơi buồn đời là chốt liền combo skincare với áo phông 400k không thấy đau ví chút nào.\n\nNão mình nó chia tiền thành mấy cái 'hộc' vô lý cực. Dân tâm lý gọi là Kế toán tâm lý (Mental Accounting — Richard Thaler, 1985). Tiền ship bị xếp vào hộc 'mất oan' nên xót kinh khủng, còn tiền 'tự thưởng cho đỡ tủi thân' thì não bật đèn xanh vèo vèo.\n\nNên là đôi khi tụi mình nghèo không phải vì lương thấp đâu, mà vì mấy pha 'cứu rỗi cảm xúc' bằng giỏ hàng lúc nửa đêm á.\n\nThú nhận nhẹ đi: pha tiết kiệm vô lý nhất mà sau đó tiêu ngu nhất của mấy ní là gì? 😂\n\n#BoHocTamLy #GenZ #TamLyTienBac #ChotDon",
+      "first_comment": null,
+      "linked_episode": "BHTL-S113",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116412241569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116412241569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:25:51.630703+00:00",
+        "scheduled_at": "2027-01-05T21:00:00+07:00",
+        "media_fbids": [
+          "122116412241569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-10",
+      "type": "photo",
+      "title": "Ngủ bù 12 tiếng cuối tuần mà sáng thứ Hai vẫn mệt ngang vừa thức trắng",
+      "topic": "Gen Z chia sẻ · Ngủ bù & nhịp sinh học",
+      "suggested_slot": "2027-01-06T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/vintage_clock_desk.jpg"
+      ],
+      "message": "Tưởng thứ Sáu lết về nhà quất 1 giấc tới 11h trưa thứ Bảy là hồi full pin? Xong sáng thứ Hai đồng hồ kêu 6h30 vẫn đơ như cá chết.\n\nHoá ra chuyện này có tên hẳn hoi: Lệch múi giờ xã hội (Social Jetlag — Till Roenneberg, 2006). Tức là ngày thường bạn sống ở múi giờ Việt Nam, tới cuối tuần thức 3h sáng ngủ tới trưa chẳng khác gì tự bay sang nước khác chơi rồi sáng thứ Hai bay gấp về đi làm.\n\nNão nó rối múi giờ chứ có được nghỉ ngơi gì đâu.\n\nMuốn đỡ vật vờ sáng thứ Hai thì chịu khó dậy lệch tối đa 1 tiếng so với ngày thường thôi — ngủ thêm buổi trưa 20 phút còn êm hơn ngủ nướng thông tới chiều.\n\nTeam sáng thứ Hai 'mở mắt thấy trầm cảm' đâu rồi, điểm danh nhẹ cái coi! 😭\n\n#BoHocTamLy #GenZ #NguBu #SangThuHai",
+      "first_comment": null,
+      "linked_episode": "BHTL-S97",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116412301569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116412301569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:25:54.032510+00:00",
+        "scheduled_at": "2027-01-06T21:00:00+07:00",
+        "media_fbids": [
+          "122116412301569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-11",
+      "type": "photo",
+      "title": "Gõ 1 câu công việc 5 chữ mà sửa 4 lần dấu chấm câu vì sợ nghe... gắt",
+      "topic": "Gen Z chia sẻ · Áp lực nhắn tin online",
+      "suggested_slot": "2027-01-07T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/laptop_hands_work.jpg"
+      ],
+      "message": "Mình: định nhắn 'Ok bạn'.\nNão mình: 'Trời ơi nghe cụt lủn quá, tưởng đang cáu à?'\nThế là sửa thành: 'Dạ okie bạn nhé, cảm ơn bạn nhìu ạ ^^'.\n\nXong tới lúc người ta rep đúng chữ 'Ok.' có dấu chấm ở cuối là mình tự suy diễn hết 3 tiếng xem hồi nãy có lỡ làm phật ý ai không.\n\nTâm lý học phát hiện ra tụi mình dính Thiên kiến tiêu cực khi đọc chữ (Digital Negativity Bias — Kruger, 2005). Không nghe được giọng nói, không thấy mặt nhau, nên não tự động mặc định câu nào ngắn gọn là... đang giận hoặc lạnh nhạt.\n\nNên là ai hay thả dấu '.' cuối câu ơi, cứu tinh tụi mình với — thêm cái 'nha' hay 'ạ' không tốn calo nhưng cứu nguyên ngày yên bình cho người hướng nội đó.\n\nCó ai bị dị ứng với chữ 'Ừ.' hoặc 'Ok.' có dấu chấm giống tui hông? 🫠\n\n#BoHocTamLy #GenZ #NhanTinCongSo #Overthinking",
+      "first_comment": null,
+      "linked_episode": "BHTL-S111",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116412349569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116412349569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:25:56.719851+00:00",
+        "scheduled_at": "2027-01-07T21:00:00+07:00",
+        "media_fbids": [
+          "122116412349569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-12",
+      "type": "photo",
+      "title": "Càng lớn nhóm bạn thân rụng dần từ 10 người còn đúng 2 đứa — buồn hay bình thường?",
+      "topic": "Gen Z chia sẻ · Tình bạn tuổi trưởng thành",
+      "suggested_slot": "2027-01-08T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/coffee_friends.jpg"
+      ],
+      "message": "Hồi đi học cứ tưởng 10 đứa mình sẽ dính nhau tới già. Lên 23–25 tuổi bỗng nhìn lại: group chat cũ im re cả tháng, sinh nhật chỉ chúc cho có, người thật sự rủ ra cà phê nói chuyện hết lòng giờ đếm chưa hết 1 bàn tay.\n\nHồi trước cứ thấy tủi thân, tưởng mình sống tệ hay khó gần. Xong đọc nghiên cứu của Laura Carstensen mới thở phào: càng trưởng thành, người ta càng ít muốn duy trì mấy mối quan hệ hời hợt cho đông danh bạ. Tụi mình tự lọc lại vòng tròn, giữ đúng vài người nói chuyện không phải gồng.\n\nÍt bạn lại không phải là cô đơn đâu. Có khi đó là lúc mình hết rảnh để chiều hết cả thế giới rồi.\n\nBạn thân nhất hiện tại của mấy ní quen nhau được mấy năm rồi, tag nhẹ (hoặc nhớ thầm) cái đi! 🫶\n\n#BoHocTamLy #GenZ #TinhBan #TuoiTruongThanh",
+      "first_comment": null,
+      "linked_episode": "BHTL-S100",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116412403569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116412403569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:26:00.845357+00:00",
+        "scheduled_at": "2027-01-08T21:00:00+07:00",
+        "media_fbids": [
+          "122116412403569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-13",
+      "type": "photo",
+      "title": "Đi ăn hay đi concert mà chụp 500 tấm xong về lại quên sạch cảm giác lúc đó",
+      "topic": "Gen Z chia sẻ · Sống ảo & trí nhớ",
+      "suggested_slot": "2027-01-09T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/recording_concert.jpg"
+      ],
+      "message": "Đi ăn đồ ngon thì câu đầu tiên là 'khoan ăn, chụp góc này cái'. Đi concert thì giơ điện thoại suốt 2 tiếng để quay story. Tới lúc về nhà mở album xem lại cả trăm tấm, tự dưng chẳng nhớ nổi hôm đó bài hát nghe vang cỡ nào hay món kia vị ra sao.\n\nLinda Henkel (2014) gọi đây là Hiệu ứng suy giảm trí nhớ khi chụp ảnh. Vì lúc bạn bấm máy, não nó nghĩ kiểu: 'À có cái điện thoại nhớ hộ rồi, khỏi lưu nữa!' — thế là nó tắt bớt bộ nhớ cảm xúc luôn.\n\nKhông ai cấm chụp kỷ niệm nha, mình cũng mê chụp lắm. Cơ mà chụp đúng 2 tấm đẹp rồi cất máy xuống tận hưởng đi, mấy năm sau thứ nhớ lâu nhất không phải tấm ảnh nét 4K đâu, mà là cảm giác vui thật lúc đó á.\n\nKiểm tra nhẹ album điện thoại của bạn đi: có hơn 1.000 tấm mà cả đời không mở lại lần hai hông? 😂\n\n#BoHocTamLy #GenZ #SongThat #TriNho",
+      "first_comment": null,
+      "linked_episode": "BHTL-S56",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116412529569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116412529569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:26:03.140190+00:00",
+        "scheduled_at": "2027-01-09T21:00:00+07:00",
+        "media_fbids": [
+          "122116412529569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-14",
+      "type": "photo",
+      "title": "Ban ngày cười nói hết cỡ trên công ty, tối về phòng tắt hẳn chế độ nói chuyện",
+      "topic": "Gen Z chia sẻ · Kiệt sức cảm xúc công sở",
+      "suggested_slot": "2027-01-10T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/rainy_window_night.jpg"
+      ],
+      "message": "Có những ngày chẳng khiêng gạch hay chạy KPI điên cuồng gì, ngồi máy lạnh gõ phím thôi mà 7h tối về tới cửa chỉ muốn nằm im nhìn trần nhà, không muốn nói thêm câu nào với cả người yêu hay bố mẹ.\n\nĐó không phải bạn lười hay lạnh nhạt đâu — nó là Lao động cảm xúc (Emotional Labor — Arlie Hochschild, 1983). Cả ngày bạn phải giữ giọng dễ thương với khách, cười xã giao với đồng nghiệp, nuốt bực dọc lúc sếp đổi ý lần thứ 5. Não tốn pin để 'đóng vai hiền lành' còn nhiều hơn lúc làm việc tay chân nữa.\n\nNên ai tối về hơi ít nói một xíu thì đừng tự trách mình khó tính nha, nó chỉ đang sạc lại pin thôi. Hôm nào pin tụt dưới 10% thì nhắn trước với người thương: 'Nay hơi sập nguồn, cho tui im lặng sạc 1 tiếng rồi nói chuyện sau nghen.'\n\nHôm nay pin xã hội của mấy ní còn bao nhiêu %? Comment số thật nha! 🔋\n\n#BoHocTamLy #GenZ #HetPinXaHoi #CongSo",
+      "first_comment": null,
+      "linked_episode": "BHTL-S23",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116412577569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116412577569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:26:05.536733+00:00",
+        "scheduled_at": "2027-01-10T21:00:00+07:00",
+        "media_fbids": [
+          "122116412577569800"
+        ],
+        "first_comment": null
+      }
+    },
+    {
+      "id": "BHTL-FB-15",
+      "type": "photo",
+      "title": "Mở app kiếm phim coi thư giãn, lướt chọn 40 phút mệt lử xong tắt máy đi ngủ",
+      "topic": "Gen Z chia sẻ · Quá tải lựa chọn",
+      "suggested_slot": "2027-01-11T21:00:00+07:00",
+      "images": [
+        "studio/public/art/experiments/smartphone_subway.jpg"
+      ],
+      "message": "Tối nay tự nhủ: ăn xong mở bộ phim coi chill chill rồi ngủ sớm. Kết quả là lướt Netflix 40 phút, đọc review thêm 15 phút, thấy phim nào cũng 'hay mà thôi để hôm khác'... cuối cùng ngủ gục luôn trong khi màn hình vẫn ở trang chủ.\n\nHay y chang cảnh 11h trưa cả phòng hỏi 'trưa nay ăn gì' rồi đơ tới 12h15 ăn đại hộp cơm cũ.\n\nThí nghiệm 24 hũ mứt (Iyengar & Lepper, 2000) chốt hạ cực đúng: càng nhiều lựa chọn, não càng sợ chọn hớ → càng tê liệt → chọn xong vẫn tiếc. Cách phá dễ ợt: tự khóa đúng 3 lựa chọn thôi, quất xong cái nào là xong, cấm lướt thêm.\n\nĐời đã đủ mệt rồi, đừng để tối cuối ngày vẫn phải làm bài thi trắc nghiệm chọn phim nữa mấy ní ơi.\n\nĐoán xem: giờ hỏi 'tối nay ăn gì', bạn chốt được trong 5 giây hay đứng hình 15 phút? 🤣\n\n#BoHocTamLy #GenZ #QuaTaiLuaChon #ToiNayAnGi",
+      "first_comment": null,
+      "linked_episode": "BHTL-S103",
+      "status": "scheduled",
+      "publish_result": {
+        "fb_post_id": "122116412637569800",
+        "url": "https://www.facebook.com/1425049300698909/posts/122116412637569800",
+        "publish_state": "SCHEDULED",
+        "published_at": "2026-12-28T09:26:07.899424+00:00",
+        "scheduled_at": "2027-01-11T21:00:00+07:00",
+        "media_fbids": [
+          "122116412637569800"
+        ],
+        "first_comment": null
+      }
     }
   ]
 }
