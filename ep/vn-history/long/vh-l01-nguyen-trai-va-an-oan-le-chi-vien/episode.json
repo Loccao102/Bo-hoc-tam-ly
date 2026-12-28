@@ -40,7 +40,8 @@
         "quoteAuthor": "— ??? · BẠN CÓ ĐOÁN RA TRONG 3 GIÂY?",
         "sealText": "SỬ VIỆT",
         "eraTag": "THỬ THÁCH SỬ VIỆT · 3 GIÂY",
-        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/dai_viet_su_ky_toan_thu.jpg"
+        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/dai_viet_su_ky_toan_thu.jpg",
+        "layoutVariant": "quote_imperial_seal"
       }
     },
     {
@@ -64,7 +65,8 @@
         "eraBadge": "MỞ MÀN · HỒ SƠ 1380–1464",
         "depthText": "Ức Trai",
         "storyTakeaway": "Tám mươi bốn năm bi tráng qua các trang chép nguyên bản của Đại Việt Sử Ký Toàn Thư",
-        "portraitFrame": true
+        "portraitFrame": true,
+        "layoutVariant": "portrait_gold_frame"
       }
     },
     {
@@ -96,7 +98,8 @@
           "IV · Lệ Chi Viên",
           "V · Minh Oan"
         ],
-        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/nhi_khe_village.jpg"
+        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/nhi_khe_village.jpg",
+        "layoutVariant": "chapter_ink_sweep"
       }
     },
     {
@@ -118,7 +121,8 @@
       "visualProps": {
         "sortYear": 1400,
         "eraBadge": "1400 · KHOA THI CANH THÌN",
-        "storyTakeaway": "Hai mươi tuổi đỗ Thái học sinh triều Hồ, đứng đầu Ngự sử đài giám sát bách quan"
+        "storyTakeaway": "Hai mươi tuổi đỗ Thái học sinh triều Hồ, đứng đầu Ngự sử đài giám sát bách quan",
+        "layoutVariant": "photo_left_pan"
       }
     },
     {
@@ -205,7 +209,8 @@
             40.9799
           ],
           "zoom": 5
-        }
+        },
+        "layoutVariant": "map_north_invasion"
       }
     },
     {
@@ -228,7 +233,8 @@
       "visualProps": {
         "eraBadge": "1407 · ẢI NAM QUAN",
         "storyTakeaway": "Lời dặn của người cha nơi biên ải: biến chữ hiếu gia đình thành chí lớn cứu nước.",
-        "sortYear": 1407.5
+        "sortYear": 1407.5,
+        "layoutVariant": "archive_vertical_scroll"
       }
     },
     {
@@ -258,7 +264,8 @@
         "headline": "Âm mưu xóa sạch ký ức văn hiến Đại Việt",
         "excerptBefore": "Phàm các sách vở sử ký của An Nam từ xưa đến nay đều bị thu nộp và thiêu hủy, ",
         "highlightedText": "đẩy hàng vạn dân phu vào rừng sâu tìm hương liệu, xuống biển sâu mò ngọc trai",
-        "excerptAfter": " cho bộ máy cai trị phương Bắc."
+        "excerptAfter": " cho bộ máy cai trị phương Bắc.",
+        "layoutVariant": "press_decree_zoom"
       }
     },
     {
@@ -280,7 +287,8 @@
       "visualProps": {
         "sortYear": 1418,
         "eraBadge": "02/1418 · NÚI RỪNG LAM SƠN",
-        "storyTakeaway": "Cuộc hội ngộ giữa minh chủ Lê Lợi và bậc mưu sĩ viết nên cương lĩnh Bình Ngô"
+        "storyTakeaway": "Cuộc hội ngộ giữa minh chủ Lê Lợi và bậc mưu sĩ viết nên cương lĩnh Bình Ngô",
+        "layoutVariant": "photo_slow_push"
       }
     },
     {
@@ -312,7 +320,8 @@
           "IV · Lệ Chi Viên",
           "V · Minh Oan"
         ],
-        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/ai_chi_lang_pass.jpg"
+        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/ai_chi_lang_pass.jpg",
+        "layoutVariant": "chapter_flame_rise"
       }
     },
     {
@@ -337,7 +346,8 @@
         "eraBadge": "1424 · CHUYỂN HƯỚNG NGHỆ AN",
         "depthText": "TÂM CÔNG",
         "storyTakeaway": "Từ vài nghìn nghĩa quân giữa rừng Thanh Hóa vươn ra làm chủ toàn bộ miền Trung",
-        "portraitFrame": true
+        "portraitFrame": true,
+        "layoutVariant": "archive_mist_parallax"
       }
     },
     {
@@ -367,7 +377,8 @@
         "headline": "Nghệ thuật thắng thành mà không cần đổ máu",
         "excerptBefore": "Nay các thành bị vây lâu ngày, viện binh tuyệt vọng, ",
         "highlightedText": "nếu biết mở cửa thành quy thuận thì toàn quân được bảo toàn tính mạng trở về cố hương",
-        "excerptAfter": " — lời thư làm rúng động hàng ngũ chỉ huy nhà Minh từ Nghệ An ra tới Đông Quan."
+        "excerptAfter": " — lời thư làm rúng động hàng ngũ chỉ huy nhà Minh từ Nghệ An ra tới Đông Quan.",
+        "layoutVariant": "press_letters_stack"
       }
     },
     {
@@ -468,7 +479,8 @@
             31.95216
           ],
           "zoom": 6
-        }
+        },
+        "layoutVariant": "tactical_chi_lang"
       }
     },
     {
@@ -490,7 +502,8 @@
       "visualProps": {
         "sortYear": 1427.2,
         "eraBadge": "12/1427 · HỘI THỀ ĐÔNG QUAN",
-        "storyTakeaway": "“Thần vũ không giết” — khép lại chiến tranh bằng hòa bình chứ không gieo mầm phục hận"
+        "storyTakeaway": "“Thần vũ không giết” — khép lại chiến tranh bằng hòa bình chứ không gieo mầm phục hận",
+        "layoutVariant": "photo_wide_horizon"
       }
     },
     {
@@ -513,7 +526,8 @@
         "sortYear": 1428,
         "eraBadge": "01/1428 · ĐÔNG KINH KHAI QUỐC",
         "depthText": "1428",
-        "storyTakeaway": "Vinh dự tột đỉnh: tước Quan phục hầu, đặc ân mang họ vua — trước ngưỡng rạn nứt quyền lực"
+        "storyTakeaway": "Vinh dự tột đỉnh: tước Quan phục hầu, đặc ân mang họ vua — trước ngưỡng rạn nứt quyền lực",
+        "layoutVariant": "archive_golden_spotlight"
       }
     },
     {
@@ -545,7 +559,8 @@
           "IV · Lệ Chi Viên",
           "V · Minh Oan"
         ],
-        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/hoang_thanh_thang_long.jpg"
+        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/hoang_thanh_thang_long.jpg",
+        "layoutVariant": "chapter_court_split"
       }
     },
     {
@@ -592,7 +607,8 @@
             ]
           }
         ],
-        "tensionNote": "Xung đột lợi ích sau ngày hòa bình đẩy bậc khai quốc văn thần vào thế cô độc"
+        "tensionNote": "Xung đột lợi ích sau ngày hòa bình đẩy bậc khai quốc văn thần vào thế cô độc",
+        "layoutVariant": "diagram_faction_balance"
       }
     },
     {
@@ -636,7 +652,8 @@
             "detail": "Tranh luận lễ nhạc với Lương Đăng, xin cáo quan về Côn Sơn",
             "date": "1437–1439"
           }
-        ]
+        ],
+        "layoutVariant": "timeline_court_steps"
       }
     },
     {
@@ -666,7 +683,8 @@
         "headline": "Lời can gián vang vọng giữa triều đình",
         "excerptBefore": "Thần vâng lệnh soạn lễ nhạc, nhưng ",
         "highlightedText": "hòa bình là gốc của nhạc, thanh âm là ngọn của nhạc — mong bệ hạ trước hết lo cho dân được no ấm bình yên",
-        "excerptAfter": " rồi mới bàn đến tiếng chuông tiếng khánh nơi điện rồng."
+        "excerptAfter": " rồi mới bàn đến tiếng chuông tiếng khánh nơi điện rồng.",
+        "layoutVariant": "press_memorial_scroll"
       }
     },
     {
@@ -688,7 +706,8 @@
       "visualProps": {
         "sortYear": 1439,
         "eraBadge": "1439 · ẨN CƯ CÔN SƠN",
-        "storyTakeaway": "Rời kinh thành về Côn Sơn tuổi sáu mươi — tìm bình yên giữa suối đá và rừng thông"
+        "storyTakeaway": "Rời kinh thành về Côn Sơn tuổi sáu mươi — tìm bình yên giữa suối đá và rừng thông",
+        "layoutVariant": "photo_forest_drift"
       }
     },
     {
@@ -732,7 +751,8 @@
             ]
           }
         ],
-        "tensionNote": "Lòng trung nghĩa che chở mẹ con bà Ngô Thị Ngọc Dao vô tình đặt Nguyễn Trãi vào tầm ngắm"
+        "tensionNote": "Lòng trung nghĩa che chở mẹ con bà Ngô Thị Ngọc Dao vô tình đặt Nguyễn Trãi vào tầm ngắm",
+        "layoutVariant": "diagram_palace_web"
       }
     },
     {
@@ -762,7 +782,8 @@
           "III · Triều Đường",
           "IV · Lệ Chi Viên",
           "V · Minh Oan"
-        ]
+        ],
+        "layoutVariant": "chapter_dusk_vignette"
       }
     },
     {
@@ -858,7 +879,8 @@
             29.53523
           ],
           "zoom": 7
-        }
+        },
+        "layoutVariant": "map_royal_procession"
       }
     },
     {
@@ -880,7 +902,8 @@
       "visualProps": {
         "sortYear": 1442.3,
         "eraBadge": "04/08/1442 · LỆ CHI VIÊN",
-        "storyTakeaway": "Giấu kín tin tang xuyên đêm cho tới khi lập xong ngôi mới ngày mùng 6 tháng 8"
+        "storyTakeaway": "Giấu kín tin tang xuyên đêm cho tới khi lập xong ngôi mới ngày mùng 6 tháng 8",
+        "layoutVariant": "photo_nocturne_zoom"
       }
     },
     {
@@ -933,7 +956,8 @@
             "detail": "Hành hình chỉ 10 ngày sau phát tang, không công khai đối chất.",
             "isDanger": true
           }
-        ]
+        ],
+        "layoutVariant": "timeline_16_days_red"
       }
     },
     {
@@ -950,13 +974,15 @@
         "Phạm Thị Mẫn",
         "Nguyễn Anh Vũ"
       ],
-      "asset_path": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/hoang_thanh_thang_long.jpg",
+      "asset_path": "art/vh-s16/thang_long_citadel.jpg",
       "source_credit": "Cửa thành cổ Thăng Long · Wikimedia Commons",
       "visualProps": {
         "sortYear": 1442.5,
         "eraBadge": "16/08/1442 · PHÁP TRƯỜNG ĐÔNG KINH",
         "depthText": "TAM TỘC",
-        "storyTakeaway": "Trong đổ nát tang thương, bà Phạm Thị Mẫn mang giọt máu duy nhất trốn thoát khỏi kinh thành"
+        "storyTakeaway": "Trong đổ nát tang thương, bà Phạm Thị Mẫn mang giọt máu duy nhất trốn thoát khỏi kinh thành",
+        "layoutVariant": "archive_escape_silhouette",
+        "backdropSrc": "art/vh-s16/thang_long_citadel.jpg"
       }
     },
     {
@@ -973,7 +999,7 @@
         "công lý",
         "hai mươi hai năm"
       ],
-      "asset_path": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/dai_viet_su_ky_toan_thu.jpg",
+      "asset_path": "art/vh-s16/nguyen_trai_hd.jpg",
       "visualProps": {
         "sortYear": 1442.6,
         "chapterLabel": "HỒI V",
@@ -988,8 +1014,9 @@
           "IV · Lệ Chi Viên",
           "V · Minh Oan"
         ],
-        "backdropSrc": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/den_nguyen_trai.jpg",
-        "src": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/dai_viet_su_ky_toan_thu.jpg"
+        "backdropSrc": "art/vh-s16/nguyen_trai_hd.jpg",
+        "src": "art/vh-l01-nguyen-trai-va-an-oan-le-chi-vien/dai_viet_su_ky_toan_thu.jpg",
+        "layoutVariant": "chapter_justice_dawn"
       }
     },
     {
@@ -1038,7 +1065,8 @@
             "color": "#38BDF8"
           }
         ],
-        "tensionNote": "Chính sử cho thấy đây là bi kịch đấu đá quyền lực chốn triều đường, không phải chuyện hoang đường."
+        "tensionNote": "Chính sử cho thấy đây là bi kịch đấu đá quyền lực chốn triều đường, không phải chuyện hoang đường.",
+        "layoutVariant": "diagram_myth_vs_record"
       }
     },
     {
@@ -1068,7 +1096,8 @@
         "headline": "Phục hồi danh dự cho bậc đại công thần khai quốc",
         "excerptBefore": "Trẫm xét công lao khai sáng của Nguyễn Trãi vô cùng to lớn, ",
         "highlightedText": "nay ban chiếu truy phong tước Tán Trù bá, cấp một trăm mẫu ruộng tế và tìm hậu duệ trao chức Tri huyện",
-        "excerptAfter": " để an ủi linh hồn người đã khuất và chấn chỉnh đạo công bằng muôn thuở."
+        "excerptAfter": " để an ủi linh hồn người đã khuất và chấn chỉnh đạo công bằng muôn thuở.",
+        "layoutVariant": "press_vindication_edict"
       }
     },
     {
@@ -1091,7 +1120,8 @@
         "sortYear": 1464.2,
         "eraBadge": "1464 · ỨC TRAI DI TẬP",
         "depthText": "SAO KHUÊ",
-        "storyTakeaway": "Quyền lực nhất thời giết được một thân xác, nhưng không bao giờ xóa nổi ánh sao Khuê tư tưởng"
+        "storyTakeaway": "Quyền lực nhất thời giết được một thân xác, nhưng không bao giờ xóa nổi ánh sao Khuê tư tưởng",
+        "layoutVariant": "archive_starlight_glow"
       }
     },
     {
@@ -1116,7 +1146,8 @@
       "visualProps": {
         "sortYear": 1980,
         "eraBadge": "1980 – NAY · DANH NHÂN THẾ GIỚI",
-        "storyTakeaway": "Bạn day dứt nhất ở Ải Nam Quan 1407, Đông Quan 1427 hay đêm Lệ Chi Viên 1442?"
+        "storyTakeaway": "Bạn day dứt nhất ở Ải Nam Quan 1407, Đông Quan 1427 hay đêm Lệ Chi Viên 1442?",
+        "layoutVariant": "photo_memorial_pullback"
       }
     }
   ]

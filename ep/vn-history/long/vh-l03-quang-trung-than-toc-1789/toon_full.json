@@ -124,7 +124,20 @@
         }
       ],
       "durationFrames": 552,
-      "startFrame": 0
+      "startFrame": 0,
+      "worldStage": "hist_nui_ban_stone_altar_hue",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "stage": "atlas_studio",
@@ -178,7 +191,13 @@
         }
       ],
       "durationFrames": 631,
-      "startFrame": 552
+      "startFrame": 552,
+      "worldStage": "hist_tam_diep_mountain_pass",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b03",
@@ -232,7 +251,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_night_torch_hammock_march",
+      "sceneVariant": "arch_fullbleed_kenburns_loupe",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b13",
@@ -288,7 +313,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_gianh_river_crossing",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b01",
@@ -321,7 +352,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_ha_hoi_midnight_palisade",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b02",
@@ -385,6 +422,19 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_ngoc_hoi_wet_straw_shields",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -440,7 +490,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_ngoc_hoi_fire_elephants",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b05",
@@ -537,7 +593,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_dong_da_banyan_mound",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b06",
@@ -585,7 +647,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_thang_long_spring_peach_blossom",
+      "sceneVariant": "arch_museum_pedestal_dolly",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b07",
@@ -634,6 +702,19 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_imperial_archive_pavilion",
+      "sceneVariant": "cin_silhouette_ridge",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -678,7 +759,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_stone_stele_turtle_courtyard",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b09",
@@ -778,7 +865,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_bronze_drum_sacred_chamber",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b10",
@@ -811,7 +904,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_war_council_sand_table",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b11",
@@ -859,7 +958,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_watchtower_beacon_fire",
+      "sceneVariant": "arch_unfolding_woodblock_folio",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b12",
@@ -942,6 +1047,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_bamboo_village_palisade",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -996,7 +1119,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_river_pontoon_bridge",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b15",
@@ -1056,6 +1185,24 @@
           "text": "Nguyễn Thiếp đáp chắc nịch: quân Thanh mỏi mệt, trong mười ngày sẽ phá tan.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
+        }
+      ],
+      "worldStage": "hist_royal_edict_courtyard",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
         }
       ]
     },
@@ -1124,6 +1271,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_ancestral_temple_incense",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -1188,7 +1353,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_mountain_waterfall_hermitage",
+      "sceneVariant": "edu_vertical_dynasty_ladder",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b18",
@@ -1236,7 +1407,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_coastal_estuary_watch",
+      "sceneVariant": "arch_split_photo_vs_toon",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b19",
@@ -1269,7 +1446,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_granary_supply_depot",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b20",
@@ -1338,6 +1521,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_armory_forge_sparks",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -1399,6 +1600,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_moonlit_camp_tents",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -1447,7 +1666,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_dawn_victory_banner_ridge",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b23",
@@ -1521,7 +1746,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_scholar_bamboo_pavilion",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b24",
@@ -1629,7 +1860,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_ancient_map_cartography_desk",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b25",
@@ -1720,7 +1957,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_lacquer_chronicle_gallery",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b26",
@@ -1759,7 +2002,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_village_communal_courtyard",
+      "sceneVariant": "edu_balance_scale_tilt",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b27",
@@ -1792,7 +2041,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_border_mountain_gate",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b28",
@@ -1845,6 +2100,19 @@
           "text": "Chẳng ai ngờ từ trong bóng tối, hàng ngàn bóng người áo vải đang áp sát từng bước êm ru.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
+        }
+      ],
+      "worldStage": "hist_sunset_memorial_altar",
+      "sceneVariant": "cin_boat_prow_glide",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
         }
       ]
     },
@@ -1919,6 +2187,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_candlelit_scroll_table",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -1986,6 +2272,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_imperial_canal_bridge",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2050,6 +2354,19 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_river_torch_armada",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2110,7 +2427,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_morning_mist_pine_valley",
+      "sceneVariant": "cin_court_judgment_dais",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b33",
@@ -2162,7 +2485,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_royal_treasury_vault",
+      "sceneVariant": "cin_split_vs_clash",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b34",
@@ -2214,6 +2543,19 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_high_sea_storm_front",
+      "sceneVariant": "cin_split_before_after",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -2247,7 +2589,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_harvest_victory_feast",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b36",
@@ -2313,6 +2661,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_deep_jungle_ambush",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2377,7 +2743,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_city_siege_ram_gate",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b38",
@@ -2452,6 +2824,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_monsoon_crossing_ford",
+      "sceneVariant": "cin_stealth_ambush_reveal",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2510,6 +2900,19 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_golden_palace_courtyard",
+      "sceneVariant": "cin_army_horizon_march",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2564,7 +2967,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_bach_dang_low_tide_stakes",
+      "sceneVariant": "arch_overhead_candle_table",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b41",
@@ -2618,7 +3027,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_bach_dang_high_tide_mist",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b42",
@@ -2725,7 +3140,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_nam_han_warship_deck",
+      "sceneVariant": "cin_outro_split_finale",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b43",
@@ -2784,6 +3205,24 @@
           "text": "Nhưng về mặt giữ nước, đây là một trong những chiến thắng chống ngoại xâm chớp nhoáng nhất lịch sử nhân loại.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
+        }
+      ],
+      "worldStage": "hist_ai_chau_training_camp",
+      "sceneVariant": "cin_comic_3strip_a",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
         }
       ]
     },
@@ -2865,7 +3304,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_co_loa_coronation_altar",
+      "sceneVariant": "edu_domino_chain_cascade",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b45",
@@ -2898,7 +3343,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_dai_la_citadel_gate",
+      "sceneVariant": "chap_torch_lantern_illumination",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b46",
@@ -2946,7 +3397,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_thang_long_throne_hall",
+      "sceneVariant": "arch_vintage_press_frontpage",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b47",
@@ -3016,6 +3473,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ],
+      "worldStage": "hist_dien_hong_elder_hall",
+      "sceneVariant": "cin_comic_3strip_b",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -3069,7 +3544,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_binh_than_royal_junk",
+      "sceneVariant": "arch_lantern_projector_beam",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b49",
@@ -3159,7 +3640,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_dong_bo_dau_night_wharf",
+      "sceneVariant": "cin_map_expedition_a",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b50",
@@ -3207,7 +3694,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_thang_long_empty_streets",
+      "sceneVariant": "arch_pinned_evidence_string",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b51",
@@ -3263,7 +3756,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
-      ]
+      ],
+      "worldStage": "hist_van_don_sea_ambush",
+      "sceneVariant": "cin_map_expedition_b",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b52",
@@ -3343,7 +3842,25 @@
           "pauseAfter": 0.6
         }
       ],
-      "ctaButtons": true
+      "ctaButtons": true,
+      "worldStage": "hist_tay_ket_river_camp",
+      "sceneVariant": "cin_outro_1",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
+      ]
     }
   ]
 }

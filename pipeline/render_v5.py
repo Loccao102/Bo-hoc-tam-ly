@@ -27,6 +27,7 @@ from typing import Any
 
 from ep_paths import resolve_episode_dir
 from title_sanitizer import clean_filename, clean_viewer_title
+from qa_zero_repeat import validate_zero_repeat
 
 ROOT = Path(__file__).resolve().parents[1]
 STUDIO_DIR = ROOT / "studio"
@@ -460,6 +461,13 @@ def main() -> int:
     subprocess.run([sys.executable, str(PIPELINE_DIR / "qa_gate_v5.py"), str(ep_json)], cwd=str(ROOT), check=True)
 
     raw = json.loads(ep_json.read_text(encoding="utf-8"))
+    if args.mode in ("long16x9", "dual"):
+        zr_errors = validate_zero_repeat(raw, ep_dir=ep_dir)
+        if zr_errors:
+            print(f"ZERO-REPEAT QA FAILED ({len(zr_errors)} issue(s)):", file=sys.stderr)
+            for ze in zr_errors[:25]:
+                print(f"  [REPEAT] {ze}", file=sys.stderr)
+            return 1
     # Auto-prefetch Esri shaded relief tiles for geo/battle map beats if missing
     _map_mods = {"GeoMapV5", "TacticalMap", "VietnamMap", "TacticalBattleV5", "MapLibre3DFlyover"}
     _needs_relief = False

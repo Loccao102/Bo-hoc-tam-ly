@@ -425,3 +425,67 @@ export const VlL01SoDoVuDai: React.FC<{
     </AbsoluteFill>
   );
 };
+
+/** Custom Scene 4 (Epilogue): Lò gạch cũ kết tập trong sương mù — Thị Nở nhìn về lò gạch TRỐNG KHÔNG (khác hẳn cảnh mở đầu có rổ em bé!) */
+export const VlL01LoGachKetSuong: React.FC<{
+  localFrame: number;
+  width: number;
+  height: number;
+}> = ({ localFrame, width, height }) => {
+  const isLong = width > height;
+  const floorY = isLong ? 810 : 1440;
+  const fogShift = (localFrame * 1.1) % 240;
+  const fadeKiln = interpolate(localFrame, [0, 90], [0.28, 0.86], { extrapolateRight: "clamp" });
+
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", inset: 0 }}>
+        <defs>
+          <linearGradient id="lg-ep-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#0F172A" />
+            <stop offset="52%" stopColor="#334155" />
+            <stop offset="100%" stopColor="#94A3B8" />
+          </linearGradient>
+        </defs>
+        <rect width={width} height={height} fill="url(#lg-ep-sky)" />
+        {/* Haunting distant empty kiln silhouette — NO infant basket, NO duplicate dawn banner */}
+        <g transform={`translate(${width * 0.66}, ${floorY - 6})`} opacity={fadeKiln}>
+          <path
+            d="M -165 0 L -142 -110 L -95 -245 L -58 -310 L -10 -296 L 26 -318 L 78 -282 L 122 -165 L 165 0 Z"
+            fill="#1E1B18"
+            stroke="#475569"
+            strokeWidth={4}
+          />
+          <path d="M -54 0 L -54 -84 A 54 54 0 0 1 54 -84 L 54 0 Z" fill="#0A0A0C" />
+        </g>
+
+        {/* Drifting thick dusk mist bands */}
+        {[0, 1, 2].map((i) => (
+          <path
+            key={i}
+            d={`M ${-240 + ((fogShift + i * 90) % 240)} ${floorY - 40 - i * 48} Q ${width * 0.35} ${floorY - 120 - i * 36} ${width * 0.72} ${floorY - 30 - i * 44} T ${width + 260} ${floorY - 50 - i * 30} L ${width + 260} ${floorY + 30} L -260 ${floorY + 30} Z`}
+            fill="#CBD5E1"
+            opacity={0.14 + i * 0.05}
+          />
+        ))}
+
+        <rect x={0} y={floorY - 4} width={width} height={height - floorY + 80} fill="#1E2022" stroke={INK} strokeWidth={6} />
+
+        {/* Thị Nở standing quietly in the left foreground looking toward the empty kiln */}
+        <ChubbyStickRig
+          config={resolveToonCast("thi_no")}
+          x={width * 0.28}
+          y={floorY + 8}
+          scale={isLong ? 1.56 : 1.48}
+          facing={1}
+          mood="sad"
+          action="idle"
+          prop="none"
+          viseme="X"
+          showLabel
+          seed={91}
+        />
+      </svg>
+    </AbsoluteFill>
+  );
+};

@@ -123,7 +123,20 @@
         }
       ],
       "durationFrames": 631,
-      "startFrame": 0
+      "startFrame": 0,
+      "worldStage": "hist_bach_dang_low_tide_stakes",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "stage": "atlas_studio",
@@ -177,7 +190,13 @@
         }
       ],
       "durationFrames": 651,
-      "startFrame": 631
+      "startFrame": 631,
+      "worldStage": "hist_bach_dang_high_tide_mist",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b03",
@@ -225,6 +244,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_nam_han_warship_deck",
+      "sceneVariant": "arch_fullbleed_kenburns_loupe",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -257,6 +282,12 @@
         "kicker": "NGÔ QUYỀN & BẠCH ĐẰNG 938 · KỶ NGUYÊN TỰ CHỦ",
         "title": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
         "subtitle": "Thế kỷ X · Giao Châu trước giờ bùng nổ"
+      },
+      "worldStage": "hist_ai_chau_training_camp",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -315,7 +346,20 @@
         "prop": "book",
         "bubbleText": "Thủy triều làm vũ khí?!",
         "delayFrames": 60
-      }
+      },
+      "worldStage": "hist_co_loa_coronation_altar",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b04",
@@ -365,6 +409,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_dai_la_citadel_gate",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -431,6 +481,12 @@
           "prop": "book",
           "talk": true
         }
+      },
+      "worldStage": "hist_thang_long_throne_hall",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -492,6 +548,12 @@
         "prop": "pointer",
         "side": "right",
         "talk": true
+      },
+      "worldStage": "hist_dien_hong_elder_hall",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -539,6 +601,12 @@
           "prop": "book",
           "talk": true
         }
+      },
+      "worldStage": "hist_binh_than_royal_junk",
+      "sceneVariant": "arch_museum_pedestal_dolly",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -596,6 +664,24 @@
       "ambience": "river_wind",
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "hist_dong_bo_dau_night_wharf",
+      "sceneVariant": "cin_silhouette_ridge",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -628,6 +714,12 @@
         "kicker": "BIẾN CỐ NĂM 937 · NỘI LOẠN & NGOẠI XÂM",
         "title": "Chương 2: Nhát Dao Phản Bội Của Kiều Công Tiễn",
         "subtitle": "Khi lòng tham mở toang cửa ngõ cho giặc"
+      },
+      "worldStage": "hist_thang_long_empty_streets",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -674,7 +766,20 @@
       "foley": [
         "whoosh"
       ],
-      "peepholeLabel": "ĐẠI LA · ĐÊM 937"
+      "peepholeLabel": "ĐẠI LA · ĐÊM 937",
+      "worldStage": "hist_van_don_sea_ambush",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
+      ]
     },
     {
       "id": "b11",
@@ -721,6 +826,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_tay_ket_river_camp",
+      "sceneVariant": "arch_unfolding_woodblock_folio",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -778,7 +889,25 @@
         "boom"
       ],
       "flashbackYear": "937",
-      "musicCut": true
+      "musicCut": true,
+      "worldStage": "hist_ham_tu_chuong_duong_fire",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b13",
@@ -880,6 +1009,12 @@
             "dashed": true
           }
         ]
+      },
+      "worldStage": "hist_truc_lam_yen_tu_pagoda",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -944,6 +1079,12 @@
         "prop": "fan",
         "bubbleText": "Hết đường chối!",
         "delayFrames": 65
+      },
+      "worldStage": "hist_lam_son_winter_cave",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -994,6 +1135,12 @@
         },
         "headline": "PHIÊN XỬ TỘI PHẢN QUỐC",
         "verdictBadge": "CÕNG RẮN CẮN GÀ NHÀ"
+      },
+      "worldStage": "hist_chi_linh_mountain_siege",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1038,6 +1185,12 @@
         },
         "headline": "TIN KHẨN: NAM HÁN CHUẨN BỊ XÂM LƯỢC",
         "ticker": "Lưu Nghiễm chớp thời cơ từ lời cầu cứu của Kiều Công Tiễn · Đại quân thủy chiến tập kết..."
+      },
+      "worldStage": "hist_nghe_an_citadel_march",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1070,6 +1223,12 @@
         "kicker": "CUỘC ĐUA VỚI THỜI GIAN · NĂM 938",
         "title": "Chương 3: Ái Châu Xuất Quân & Nước Cờ Thần Tốc",
         "subtitle": "Dẹp nội phản trước khi giặc kịp cập bến"
+      },
+      "worldStage": "hist_tot_dong_rain_mud_trap",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -1153,6 +1312,12 @@
         "prop": "pointer",
         "side": "left",
         "talk": true
+      },
+      "worldStage": "hist_chi_lang_limestone_gorge",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1202,6 +1367,12 @@
           "prop": "none"
         },
         "bannerText": "ÁI CHÂU THẦN TỐC TIẾN RA ĐẠI LA"
+      },
+      "worldStage": "hist_ma_yen_marsh_ambush",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1249,6 +1420,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_xuong_giang_fortress_wall",
+      "sceneVariant": "arch_split_photo_vs_toon",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1293,6 +1470,19 @@
       ],
       "foley": [
         "gong"
+      ],
+      "worldStage": "hist_dong_quan_oath_pavilion",
+      "sceneVariant": "cin_boat_prow_glide",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -1340,6 +1530,12 @@
         "prop": "pointer",
         "bubbleText": "Nước cờ quá nét!",
         "delayFrames": 55
+      },
+      "worldStage": "hist_binh_ngo_proclamation_platform",
+      "sceneVariant": "edu_balance_scale_tilt",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1398,6 +1594,24 @@
       "ambience": "river_wind",
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "hist_nui_ban_stone_altar_hue",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -1448,6 +1662,12 @@
         },
         "bubbleText": "Hắn kiêu ngạo, đi xa mệt mỏi, lại vừa mất nội ứng!",
         "bubbleStyle": "thought"
+      },
+      "worldStage": "hist_tam_diep_mountain_pass",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1480,6 +1700,12 @@
         "kicker": "KỲ TÍCH QUÂN SỰ & THỦY VĂN · BẠCH ĐẰNG 938",
         "title": "Chương 4: Bài Toán Thủy Triều & Bãi Cọc Gỗ Lim Bịt Sắt",
         "subtitle": "Khi khoa học tự nhiên trở thành vũ khí tối thượng"
+      },
+      "worldStage": "hist_night_torch_hammock_march",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -1527,6 +1753,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_gianh_river_crossing",
+      "sceneVariant": "arch_overhead_candle_table",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1586,6 +1818,12 @@
         "prop": "globe",
         "bubbleText": "Vật lý đỉnh cao!",
         "delayFrames": 70
+      },
+      "worldStage": "hist_ha_hoi_midnight_palisade",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1658,6 +1896,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_ngoc_hoi_wet_straw_shields",
+      "sceneVariant": "edu_domino_chain_cascade",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1706,6 +1950,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_ngoc_hoi_fire_elephants",
+      "sceneVariant": "arch_vintage_press_frontpage",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -1790,7 +2040,13 @@
             }
           ]
         }
-      ]
+      ],
+      "worldStage": "hist_dong_da_banyan_mound",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b31",
@@ -1831,6 +2087,12 @@
         "mood": "happy",
         "prop": "spear",
         "facing": 1
+      },
+      "worldStage": "hist_thang_long_spring_peach_blossom",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1888,6 +2150,24 @@
       "ambience": "river_wind",
       "foley": [
         "pop"
+      ],
+      "worldStage": "hist_imperial_archive_pavilion",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -1944,6 +2224,24 @@
       "ambience": "crickets_village",
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "hist_stone_stele_turtle_courtyard",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -1997,7 +2295,20 @@
         "prop": "book",
         "bubbleText": "Hồi hộp quá!",
         "delayFrames": 60
-      }
+      },
+      "worldStage": "hist_bronze_drum_sacred_chamber",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
+      ]
     },
     {
       "id": "b35",
@@ -2029,6 +2340,12 @@
         "kicker": "MÙA ĐÔNG NĂM 938 · QUYẾT CHIẾN CỬA SÔNG",
         "title": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
         "subtitle": "Hạm đội Nam Hán lọt trọn vào trận địa cọc ngầm"
+      },
+      "worldStage": "hist_war_council_sand_table",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2071,6 +2388,12 @@
         "mood": "smug",
         "prop": "flag",
         "facing": -1
+      },
+      "worldStage": "hist_watchtower_beacon_fire",
+      "sceneVariant": "cin_court_judgment_dais",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2127,6 +2450,12 @@
           "flagText": "HÁN",
           "seed": 39
         }
+      },
+      "worldStage": "hist_bamboo_village_palisade",
+      "sceneVariant": "cin_split_vs_clash",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2176,6 +2505,12 @@
           "prop": "flag"
         },
         "bannerText": "MỒI NHỬ HOÀN HẢO — QUA BÃI CỌC!"
+      },
+      "worldStage": "hist_river_pontoon_bridge",
+      "sceneVariant": "cin_split_before_after",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2226,6 +2561,12 @@
         },
         "bubbleText": "Đúng là quân yếu ớt! Đuổi sát vào lấy công nào!",
         "bubbleStyle": "dream"
+      },
+      "worldStage": "hist_royal_edict_courtyard",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2273,7 +2614,20 @@
         "boom"
       ],
       "peepholeLabel": "NƯỚC RÚT! PHẢN CÔNG!",
-      "musicCut": true
+      "musicCut": true,
+      "worldStage": "hist_ancestral_temple_incense",
+      "sceneVariant": "cin_stealth_ambush_reveal",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        }
+      ]
     },
     {
       "id": "b41",
@@ -2358,7 +2712,13 @@
             }
           ]
         }
-      ]
+      ],
+      "worldStage": "hist_mountain_waterfall_hermitage",
+      "sceneVariant": "cin_army_horizon_march",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b42",
@@ -2422,7 +2782,25 @@
         "prop": "sword",
         "bubbleText": "Trận địa quá khủng!",
         "delayFrames": 58
-      }
+      },
+      "worldStage": "hist_coastal_estuary_watch",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b43",
@@ -2469,7 +2847,20 @@
         "gong",
         "boom"
       ],
-      "musicCut": true
+      "musicCut": true,
+      "worldStage": "hist_granary_supply_depot",
+      "sceneVariant": "cin_outro_split_finale",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b44",
@@ -2513,6 +2904,12 @@
         },
         "headline": "NAM HÁN THẢM BẠI — LƯU NGHIỄM RÚT QUÂN",
         "ticker": "Bạch Đằng 938 toàn thắng · Chủ tướng Lưu Hoằng Thao tử trận · Biên ải hoàn toàn yên ổn..."
+      },
+      "worldStage": "hist_armory_forge_sparks",
+      "sceneVariant": "edu_red_pen_notebook_flowchart",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2545,6 +2942,12 @@
         "kicker": "MỞ RA KỶ NGUYÊN ĐỘC LẬP LÂU DÀI",
         "title": "Chương 6: Mùa Xuân Năm 939 & Di Sản Nghìn Năm",
         "subtitle": "Bạch Đằng 938 — Nền móng quốc thống Việt Nam"
+      },
+      "worldStage": "hist_moonlit_camp_tents",
+      "sceneVariant": "chap_torch_lantern_illumination",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2612,6 +3015,12 @@
           "prop": "book",
           "talk": true
         }
+      },
+      "worldStage": "hist_dawn_victory_banner_ridge",
+      "sceneVariant": "edu_vertical_dynasty_ladder",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2659,6 +3068,12 @@
           "prop": "book",
           "talk": true
         }
+      },
+      "worldStage": "hist_scholar_bamboo_pavilion",
+      "sceneVariant": "arch_lantern_projector_beam",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2718,6 +3133,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_ancient_map_cartography_desk",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2757,6 +3178,12 @@
         "leftLabel": "Trí tuệ & Thủy triều Bạch Đằng",
         "rightLabel": "Đại hạm đội Nam Hán",
         "tilt": -16
+      },
+      "worldStage": "hist_lacquer_chronicle_gallery",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2834,7 +3261,30 @@
         "prop": "flag",
         "bubbleText": "Độc lập rồi!",
         "delayFrames": 62
-      }
+      },
+      "worldStage": "hist_village_communal_courtyard",
+      "sceneVariant": "cin_comic_3strip_a",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        }
+      ]
     },
     {
       "id": "b51",
@@ -2884,6 +3334,12 @@
         },
         "headline": "VỊ TRÍ TRONG LỊCH SỬ DÂN TỘC",
         "verdictBadge": "TỔ TRUNG HƯNG"
+      },
+      "worldStage": "hist_border_mountain_gate",
+      "sceneVariant": "cin_comic_3strip_b",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2942,7 +3398,20 @@
         "pop",
         "gong"
       ],
-      "ctaButtons": true
+      "ctaButtons": true,
+      "worldStage": "hist_sunset_memorial_altar",
+      "sceneVariant": "cin_outro_1",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        }
+      ]
     }
   ]
 }

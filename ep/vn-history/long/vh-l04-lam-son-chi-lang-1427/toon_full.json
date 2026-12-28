@@ -128,7 +128,20 @@
         }
       ],
       "durationFrames": 483,
-      "startFrame": 0
+      "startFrame": 0,
+      "worldStage": "hist_lam_son_winter_cave",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "stage": "atlas_studio",
@@ -182,7 +195,13 @@
         }
       ],
       "durationFrames": 660,
-      "startFrame": 483
+      "startFrame": 483,
+      "worldStage": "hist_chi_linh_mountain_siege",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b01",
@@ -214,6 +233,12 @@
         "kicker": "LAM SƠN · CHI LĂNG 1427",
         "title": "Chương 1: Mất Nước & Hội Thề Lũng Nhai",
         "subtitle": "Lam Sơn · 1407–1418"
+      },
+      "worldStage": "hist_nghe_an_citadel_march",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -280,6 +305,24 @@
       },
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "hist_tot_dong_rain_mud_trap",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -350,6 +393,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_chi_lang_limestone_gorge",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -409,6 +458,24 @@
       "flashbackYear": "LAM SƠN · THỜI TRẺ",
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "hist_ma_yen_marsh_ambush",
+      "sceneVariant": "cin_silhouette_ridge",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -455,7 +522,20 @@
       "burstColors": {
         "bg": "#450A0A",
         "ray": "#7F1D1D"
-      }
+      },
+      "worldStage": "hist_xuong_giang_fortress_wall",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b06",
@@ -509,6 +589,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_dong_quan_oath_pavilion",
+      "sceneVariant": "edu_red_pen_notebook_flowchart",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -594,7 +680,13 @@
             }
           ]
         }
-      ]
+      ],
+      "worldStage": "hist_binh_ngo_proclamation_platform",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b08",
@@ -653,6 +745,24 @@
           "showLabel": true,
           "seed": 2
         }
+      ],
+      "worldStage": "hist_nui_ban_stone_altar_hue",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -685,6 +795,12 @@
         "kicker": "LAM SƠN · CHI LĂNG 1427",
         "title": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
         "subtitle": "Chí Linh · 1418–1423"
+      },
+      "worldStage": "hist_tam_diep_mountain_pass",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -743,7 +859,13 @@
       },
       "foley": [
         "whoosh"
-      ]
+      ],
+      "worldStage": "hist_night_torch_hammock_march",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b11",
@@ -773,7 +895,13 @@
         }
       ],
       "actors": [],
-      "peepholeLabel": "NÚI CHÍ LINH BỊ VÂY KÍN"
+      "peepholeLabel": "NÚI CHÍ LINH BỊ VÂY KÍN",
+      "worldStage": "hist_gianh_river_crossing",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b12",
@@ -837,6 +965,24 @@
       "flashbackYear": "MÙA THU NĂM MẬU TUẤT",
       "foley": [
         "gong"
+      ],
+      "worldStage": "hist_ha_hoi_midnight_palisade",
+      "sceneVariant": "cin_boat_prow_glide",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -888,6 +1034,12 @@
         },
         "bubbleText": "Anh Lai ơi, ta sẽ không để anh chết vô ích...",
         "bubbleStyle": "dream"
+      },
+      "worldStage": "hist_ngoc_hoi_wet_straw_shields",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -957,6 +1109,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_ngoc_hoi_fire_elephants",
+      "sceneVariant": "edu_vertical_dynasty_ladder",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1000,7 +1158,13 @@
       },
       "foley": [
         "gong"
-      ]
+      ],
+      "worldStage": "hist_dong_da_banyan_mound",
+      "sceneVariant": "edu_balance_scale_tilt",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b16",
@@ -1043,6 +1207,12 @@
         },
         "headline": "NÓNG: Nghĩa Quân Lam Sơn Bị Vây Vẫn Không Hàng!",
         "ticker": "ĂN CHUNG · Ở CHUNG · KHÔNG ĐẶC QUYỀN · CHIA ĐỀU TỪNG NẮM MUỐI"
+      },
+      "worldStage": "hist_thang_long_spring_peach_blossom",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1105,7 +1275,25 @@
         "prop": "book",
         "bubbleText": "Nhớ ơn Lê Lai!",
         "delayFrames": 52
-      }
+      },
+      "worldStage": "hist_imperial_archive_pavilion",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
+      ]
     },
     {
       "id": "b18",
@@ -1137,6 +1325,12 @@
         "kicker": "LAM SƠN · CHI LĂNG 1427",
         "title": "Chương 3: Bước Ngoặt Nghệ An",
         "subtitle": "Nghệ An · 1424–1426"
+      },
+      "worldStage": "hist_stone_stele_turtle_courtyard",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1184,6 +1378,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_bronze_drum_sacred_chamber",
+      "sceneVariant": "arch_fullbleed_kenburns_loupe",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1242,6 +1442,12 @@
           "talk": true,
           "seed": 4
         }
+      },
+      "worldStage": "hist_war_council_sand_table",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1302,7 +1508,20 @@
         "prop": "book",
         "bubbleText": "Vào Nghệ An!",
         "delayFrames": 50
-      }
+      },
+      "worldStage": "hist_watchtower_beacon_fire",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b22",
@@ -1369,6 +1588,29 @@
           "flagText": "BÌNH ĐỊNH VƯƠNG",
           "showLabel": true,
           "seed": 3
+        }
+      ],
+      "worldStage": "hist_bamboo_village_palisade",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
         }
       ]
     },
@@ -1468,6 +1710,12 @@
             "dashed": true
           }
         ]
+      },
+      "worldStage": "hist_river_pontoon_bridge",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1519,6 +1767,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_royal_edict_courtyard",
+      "sceneVariant": "arch_museum_pedestal_dolly",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1565,6 +1819,19 @@
       ],
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "hist_ancestral_temple_incense",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -1597,6 +1864,12 @@
         "kicker": "LAM SƠN · CHI LĂNG 1427",
         "title": "Chương 4: Bẫy Núi Chi Lăng",
         "subtitle": "Chi Lăng · Lạng Sơn · 1427"
+      },
+      "worldStage": "hist_mountain_waterfall_hermitage",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1649,6 +1922,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_coastal_estuary_watch",
+      "sceneVariant": "arch_unfolding_woodblock_folio",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1703,6 +1982,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_granary_supply_depot",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1759,6 +2044,12 @@
         "prop": "book",
         "bubbleText": "Đông quá trời!",
         "delayFrames": 48
+      },
+      "worldStage": "hist_armory_forge_sparks",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -1809,6 +2100,12 @@
         },
         "bubbleText": "Cứ để hắn tưởng ta yếu...",
         "bubbleStyle": "dream"
+      },
+      "worldStage": "hist_moonlit_camp_tents",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1855,6 +2152,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_dawn_victory_banner_ridge",
+      "sceneVariant": "arch_split_photo_vs_toon",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1958,6 +2261,12 @@
         "prop": "book",
         "bubbleText": "Trúng bẫy rồi!",
         "delayFrames": 56
+      },
+      "worldStage": "hist_scholar_bamboo_pavilion",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2000,6 +2309,12 @@
           "mood": "sweat_panic"
         },
         "bannerText": "MÃ YÊN · BẪY SẬP · QUÂN MINH TAN VỠ"
+      },
+      "worldStage": "hist_ancient_map_cartography_desk",
+      "sceneVariant": "cin_court_judgment_dais",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2054,6 +2369,19 @@
       },
       "foley": [
         "boom"
+      ],
+      "worldStage": "hist_lacquer_chronicle_gallery",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -2113,6 +2441,24 @@
           "showLabel": true,
           "seed": 2
         }
+      ],
+      "worldStage": "hist_village_communal_courtyard",
+      "sceneVariant": "cin_split_vs_clash",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -2145,6 +2491,12 @@
         "kicker": "LAM SƠN · CHI LĂNG 1427",
         "title": "Chương 5: Xương Giang & Hội Thề Đông Quan",
         "subtitle": "Xương Giang · Đông Quan · 1427"
+      },
+      "worldStage": "hist_border_mountain_gate",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2215,6 +2567,29 @@
           "showLabel": true,
           "seed": 3
         }
+      ],
+      "worldStage": "hist_sunset_memorial_altar",
+      "sceneVariant": "cin_split_before_after",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2284,6 +2659,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_candlelit_scroll_table",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2319,7 +2700,13 @@
         }
       ],
       "actors": [],
-      "peepholeLabel": "HOÀNG PHÚC NHÌN RA TỪ THÀNH XƯƠNG GIANG"
+      "peepholeLabel": "HOÀNG PHÚC NHÌN RA TỪ THÀNH XƯƠNG GIANG",
+      "worldStage": "hist_imperial_canal_bridge",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b40",
@@ -2362,7 +2749,13 @@
       },
       "foley": [
         "gong"
-      ]
+      ],
+      "worldStage": "hist_river_torch_armada",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b41",
@@ -2422,6 +2815,12 @@
         "prop": "book",
         "bubbleText": "Tha luôn á?",
         "delayFrames": 50
+      },
+      "worldStage": "hist_morning_mist_pine_valley",
+      "sceneVariant": "cin_stealth_ambush_reveal",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2474,6 +2873,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_royal_treasury_vault",
+      "sceneVariant": "arch_overhead_candle_table",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2555,6 +2960,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_high_sea_storm_front",
+      "sceneVariant": "edu_circular_sundial_clock",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2610,6 +3021,24 @@
           "showLabel": true,
           "seed": 2
         }
+      ],
+      "worldStage": "hist_harvest_victory_feast",
+      "sceneVariant": "cin_army_horizon_march",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2642,6 +3071,12 @@
         "kicker": "LAM SƠN · CHI LĂNG 1427",
         "title": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
         "subtitle": "Bình Ngô Đại Cáo · 1428"
+      },
+      "worldStage": "hist_deep_jungle_ambush",
+      "sceneVariant": "chap_torch_lantern_illumination",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2689,6 +3124,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_city_siege_ram_gate",
+      "sceneVariant": "arch_vintage_press_frontpage",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2740,6 +3181,19 @@
       ],
       "foley": [
         "gong"
+      ],
+      "worldStage": "hist_monsoon_crossing_ford",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2792,6 +3246,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_golden_palace_courtyard",
+      "sceneVariant": "arch_lantern_projector_beam",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2846,6 +3306,24 @@
           "showLabel": true,
           "seed": 2
         }
+      ],
+      "worldStage": "hist_bach_dang_low_tide_stakes",
+      "sceneVariant": "cin_outro_split_finale",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -2892,6 +3370,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_bach_dang_high_tide_mist",
+      "sceneVariant": "arch_pinned_evidence_string",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2946,6 +3430,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "hist_nam_han_warship_deck",
+      "sceneVariant": "edu_myth_vs_truth_stamp",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -3015,6 +3505,24 @@
       "ctaButtons": true,
       "foley": [
         "gong"
+      ],
+      "worldStage": "hist_ai_chau_training_camp",
+      "sceneVariant": "cin_outro_1",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     }
   ]

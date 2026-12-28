@@ -78,6 +78,7 @@ if str(PIPELINE_DIR) not in sys.path:
     sys.path.insert(0, str(PIPELINE_DIR))
 
 from title_sanitizer import clean_filename, clean_link_target, clean_viewer_title, has_internal_id
+from qa_zero_repeat import validate_zero_repeat
 
 
 def load_known_cast_presets() -> set[str]:
@@ -1285,7 +1286,14 @@ def main() -> None:
     if errors:
         print(f"\nQA FAILED with {len(errors)} error(s).", file=sys.stderr)
         sys.exit(1)
-    print("QA PASSED (0 errors).")
+    if str(bundle.get("format") or "") == "long":
+        zr_errors = validate_zero_repeat(bundle, ep_dir=ep_dir)
+        if zr_errors:
+            print(f"\nZERO-REPEAT QA WARNING/FAIL ({len(zr_errors)} issue(s)):", file=sys.stderr)
+            for ze in zr_errors[:25]:
+                print(f"  [REPEAT] {ze}", file=sys.stderr)
+            sys.exit(1)
+    print("QA PASSED (0 errors, 0 repeats).")
 
     if args.qa_only:
         return

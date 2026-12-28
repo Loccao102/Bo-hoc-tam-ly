@@ -1,6 +1,6 @@
 # Media Factory v9 — QA Catalog (9 Active Channels)
 
-> **Cập nhật:** 2026-12-28 · **Tổng số video đã xuất & kiểm định `ffprobe`:** **152 MP4s** · **Lỗi stream:** `0` · **Rò rỉ mã nội bộ trên tên file:** `0/152` · **Sleep Mode `< 15 phút`:** `0/11`
+> **Cập nhật:** 2026-12-29 (v9.1 Zero-Repeat) · **Tổng số video đã xuất & kiểm định `ffprobe`:** **152 MP4s** · **Lỗi stream:** `0` · **Rò rỉ mã nội bộ trên tên file:** `0/152` · **Sleep Mode `< 15 phút`:** `0/11` · **Zero-Repeat Long (`vn-history` + `vn-lit`):** `9/9` (`372/372` beats không trùng lặp)
 
 *(Hai kênh `vn-teardown` / Bò Bóc Giá và `global-biz` / Ledger & Lore đã được loại bỏ theo yêu cầu sản phẩm.)*
 
@@ -27,8 +27,12 @@
   - **Sleep Mode 16:9 / 9:16:** Candlelight card + icon vector (không còn lỗi ô vuông `▯`), overscan an toàn không cắt mép.
   - **Showrunner 9:16 (`vn-sport`, `global-history`, `global-geo`, `vn-history`, `vn-geo`):** Dải footer dock gọn ở `bottom: 30px`, hoàn toàn nằm dưới phụ đề và trên thanh tiến trình — không che tiêu đề, bản đồ, sa bàn hay poll.
   - **Paper Zine v3 (`bhtl`, `mindbull`) & Loc Cao (`loccao`):** Branded Outro riêng, mascot hoàn toàn thoáng.
-- **Lưu ý nhỏ đã phát hiện khi soi khung hình (đã sửa nguồn code/JSON cho các lần render tiếp theo):**
-  - `vn-history` / `VH-L05` (`b24`): video đã render hiện nhãn preset gốc `"Trần Quốc Toản"` ở ô thoại nhân vật trái thay vì `"Ngô Quyền"`. Đã sửa gốc trong `studio/src/toon/ToonEdutainmentShots.tsx` (`resolveToonCast` truyền `label`) và vá nhãn thiếu trong `vh-l02/l03/l05/toon_full.json`.
+- **Kiến trúc Zero-Repeat v9.1 cho toàn bộ 9 tập Long của `vn-history` (7 tập) & `vn-lit` (2 tập) — `372/372` beats không lặp hoạt ảnh/bối cảnh/ảnh nền:**
+  - **Cổng kiểm định cứng trước khi render (`pipeline/qa_zero_repeat.py`):** Tích hợp trực tiếp vào `render_toon.py` (Long), `render_v5.py` (Long/Dual) và `render_sleep_v1.py`. Tự động chặn render nếu phát hiện bất kỳ trùng lặp `sceneVariant`, `worldStage`, `imageSrc`, tổ hợp nhân vật (`cast`), `camera.dolly` kề nhau, hay `asset_path` trong cùng 1 video.
+  - **ToonEngine Zero-Repeat (`studio/src/toon/`):** `ToonWorldStages.tsx` (**120+ bối cảnh độc bản**: 55 văn học `lit_*` + 65 lịch sử `hist_*` với parallax 3 lớp, ánh sáng & thời tiết riêng), `ToonUniqueCompositions.tsx` (**64+ kiểu bố cục hoạt họa riêng biệt**: `chap_*`, `arch_*`, `edu_*` thay thế hoàn toàn khung TV cổ điển bằng bảng cáo thị/thước đo/tháp lực lượng đúng thời kỳ, `cin_*` và diễn xuất 3 hồi tiến triển trong từng beat), cùng cảnh kết riêng `VlL01LoGachKetSuong` cho *Chí Phèo* (`b50` lò gạch cũ bỏ không trong sương chiều, tách hẳn khỏi cảnh mở đầu).
+  - **Showrunner v5 & Sleep Mode Golden-Angle Motion:** Thay chu kỳ chuyển động lặp `idx % 4` bằng quỹ đạo góc vàng 2D (`2.399963 rad`) + đảo cực zoom cho từng beat (`BoHocLichSuV5.tsx`, `render_sleep_v1.py`); tạo mới **13 bức tranh màu nước đêm 16:9** (`2` bức cho `vl-sleep-01` -> `21/21` unique; `11` bức + 1 bức đêm sông chưa dùng cho `vh-sleep-02` -> `31/31` unique; `vh-sleep-01` giữ `18/18` unique; `vh-l01` `30/30` unique asset + `layoutVariant`).
+  - **Đã soi trực tiếp bằng bảng tiếp xúc từng beat (`contact sheet`) trên `vl-l01` (55/55), `vh-l05` (54/54), `vh-l03` (54/54) và `vh-l01` (30/30):** `0` khung trống, `0` đè tiêu đề/phụ đề, `0` lặp hoạt ảnh; lỗi nhãn nhân vật `VH-L05 b24` cũ đã được sửa và render lại hoàn chỉnh thành `"Ngô Quyền"` trong MP4 mới.
+- **Lưu ý nhỏ còn lại ở các kênh khác (không thuộc nhóm Long Sử/Văn):**
   - `global-geo` / `gg-s03`: khung cuối trên bản đồ còn nhãn tuyến `"Next: GG-S04"` đã nướng trong MP4. Đã làm sạch 16 nhãn mã nội bộ trong `ep/global-geo/short/*.json` và `ep/mindbull/short/*.json`.
   - `global-history` / `gh-s01` (`b04` Cannae) & `gh-s03` (`b04` Alesia): nhãn khối quân trên sa bàn hơi chạm viền sát nhau trên khung dọc 9:16 (`GAUL & SPANISH BAIT` / `NW WEAK SECTOR`).
   - `mindbull` / `mb-s01`: khoảng trắng giữa cụm chữ highlight đậm ở phụ đề hơi sát nhưng vẫn đọc rõ.
@@ -40,13 +44,13 @@
 
 | Loại | Tên file | Khung | Thời lượng | Dung lượng |
 |---|---|---|---:|---:|
-| Long 16:9 | `Nguyễn Trãi & Án Oan Lệ Chi Viên (1442) - Sự Thật Chính Sử Sau 22 Năm Chờ Ánh Sao Khuê.mp4` | 1920×1080 | 11:07 | 229.2 MB |
-| Long 16:9 | `Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút - Hào Khí Đông A.mp4` | 1920×1080 | 10:36 | 192.9 MB |
-| Long 16:9 | `Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút.mp4` | 1920×1080 | 9:07 | 205.7 MB |
-| Long 16:9 | `Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút.mp4` | 1920×1080 | 10:05 | 175.5 MB |
-| Long 16:9 | `Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút - Màn Bẫy Thủy Triều Chấm Dứt.mp4` | 1920×1080 | 9:15 | 173.8 MB |
+| Long 16:9 | `Nguyễn Trãi & Án Oan Lệ Chi Viên (1442) - Sự Thật Chính Sử Sau 22 Năm Chờ Ánh Sao Khuê.mp4` | 1920×1080 | 11:07 | 242.8 MB |
+| Long 16:9 | `Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút - Hào Khí Đông A.mp4` | 1920×1080 | 10:36 | 377.1 MB |
+| Long 16:9 | `Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút.mp4` | 1920×1080 | 9:07 | 316.4 MB |
+| Long 16:9 | `Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút.mp4` | 1920×1080 | 10:05 | 295.6 MB |
+| Long 16:9 | `Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút - Màn Bẫy Thủy Triều Chấm Dứt.mp4` | 1920×1080 | 9:15 | 264.4 MB |
 | Long 16:9 | `Một Đêm Bình Thường Ở Thăng Long 600 Năm Trước - Đời Sống Dân Thường Đại Việt.mp4` | 1920×1080 | 19:30 | 160.6 MB |
-| Long 16:9 | `Một Đêm Mưa Thu Nơi Phố Cảng Hội An Bốn Trăm Năm Trước - Sử Việt Đêm Khuya.mp4` | 1920×1080 | 17:08 | 204.7 MB |
+| Long 16:9 | `Một Đêm Mưa Thu Nơi Phố Cảng Hội An Bốn Trăm Năm Trước - Sử Việt Đêm Khuya.mp4` | 1920×1080 | 17:08 | 218.4 MB |
 | Short ăn theo | `Câu nói 10 chữ của Trần Thủ Độ khiến cả triều đình tỉnh ngủ.mp4` | 1080×1920 | 0:33 | 9.9 MB |
 | Short ăn theo | `Công và tội của Thái sư Trần Thủ Độ - Nhìn lịch sử không tô hồng.mp4` | 1080×1920 | 0:58 | 13.5 MB |
 | Short ăn theo | `Hội nghị Diên Hồng 1284 - Bài toán đồng thuận toàn dân đỉnh nhất sử Việt.mp4` | 1080×1920 | 0:44 | 16.5 MB |
@@ -90,8 +94,8 @@
 
 | Loại | Tên file | Khung | Thời lượng | Dung lượng |
 |---|---|---|---:|---:|
-| Long 16:9 | `Chí Phèo (Nam Cao) - Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi Ai Cho Tao Lương Thiện.mp4` | 1920×1080 | 10:07 | 180.3 MB |
-| Long 16:9 | `Một Đêm Mưa Phố Huyện - Đọc Chậm Hai Đứa Trẻ Của Thạch Lam.mp4` | 1920×1080 | 15:41 | 149.9 MB |
+| Long 16:9 | `Chí Phèo (Nam Cao) - Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi Ai Cho Tao Lương Thiện.mp4` | 1920×1080 | 10:07 | 355.1 MB |
+| Long 16:9 | `Một Đêm Mưa Phố Huyện - Đọc Chậm Hai Đứa Trẻ Của Thạch Lam.mp4` | 1920×1080 | 15:41 | 159.2 MB |
 | Short ăn theo | `Buổi sáng tỉnh rượu & bát cháo hành đầu tiên cứu lấy phần người.mp4` | 1080×1920 | 1:17 | 25.3 MB |
 | Short ăn theo | `Bức tường định kiến của bà cô Thị Nở & câu hỏi Ai cho tao lương thiện.mp4` | 1080×1920 | 1:19 | 21.3 MB |
 | Short ăn theo | `Chí Phèo không sinh ra là lưu manh - từ lò gạch cũ đến tuổi 20 hiền lành.mp4` | 1080×1920 | 1:04 | 16.5 MB |

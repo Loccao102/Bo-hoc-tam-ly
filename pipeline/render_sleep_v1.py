@@ -42,6 +42,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 from ep_paths import resolve_episode_dir
 from title_sanitizer import clean_filename, clean_viewer_title
+from qa_zero_repeat import validate_zero_repeat
 
 ROOT = Path(__file__).resolve().parents[1]
 PIPELINE_DIR = ROOT / "pipeline"
@@ -1137,18 +1138,23 @@ def _render_single_clip_job(job: dict[str, Any]) -> tuple[int, str, float]:
 
     fade_d = min(1.4, dur * 0.22)
     fade_out_st = max(0.1, dur - fade_d)
-    # Alternate calm directional drift (L->R, R->L, T->B, B->T) using integer crop (ZERO per-frame scale!)
-    # On 16:9 Outro split plates, use gentle vertical drift only so both halves stay cleanly framed.
-    mode = (2 + (idx % 2)) if bool(job.get("is_outro")) else (idx % 4)
+    # Unique per-beat 2D golden-angle overscan trajectory (never repeats the same camera drift inside 1 video!)
     dur_safe = max(1.0, dur)
-    if mode == 0:
-        crop_expr = f"crop=1920:1080:x='(iw-ow)*t/{dur_safe:.3f}':y='(ih-oh)/2'"
-    elif mode == 1:
-        crop_expr = f"crop=1920:1080:x='(iw-ow)*(1-t/{dur_safe:.3f})':y='(ih-oh)/2'"
-    elif mode == 2:
-        crop_expr = f"crop=1920:1080:x='(iw-ow)/2':y='(ih-oh)*t/{dur_safe:.3f}'"
+    if bool(job.get("is_outro")):
+        # On 16:9 Outro split plates, use gentle vertical drift only so both halves stay cleanly framed.
+        uy0, uy1 = (0.08, 0.92) if (idx % 2 == 0) else (0.92, 0.08)
+        crop_expr = f"crop=1920:1080:x='(iw-ow)/2':y='(ih-oh)*({uy0:.3f}+({uy1 - uy0:.3f})*t/{dur_safe:.3f})'"
     else:
-        crop_expr = f"crop=1920:1080:x='(iw-ow)/2':y='(ih-oh)*(1-t/{dur_safe:.3f})'"
+        angle = idx * 2.399963229728653  # Golden angle (rad): strictly unique drift vector per beat
+        dx = 0.5 * math.cos(angle)
+        dy = 0.5 * math.sin(angle)
+        ux0, ux1 = 0.5 - dx, 0.5 + dx
+        uy0, uy1 = 0.5 - dy, 0.5 + dy
+        crop_expr = (
+            f"crop=1920:1080:"
+            f"x='(iw-ow)*({ux0:.4f}+({ux1 - ux0:.4f})*t/{dur_safe:.3f})':"
+            f"y='(ih-oh)*({uy0:.4f}+({uy1 - uy0:.4f})*t/{dur_safe:.3f})'"
+        )
 
     vf = (
         f"{crop_expr},"
@@ -1192,6 +1198,13 @@ def render_single_sleep_episode(
     if not beats:
         print("[ERR] No beats found.")
         return 2
+
+    zr_errors = validate_zero_repeat(data, ep_dir=ep_dir)
+    if zr_errors:
+        print(f"[ERR] ZERO-REPEAT QA FAILED for {slug} ({len(zr_errors)} issue(s)):", file=sys.stderr)
+        for ze in zr_errors[:20]:
+            print(f"  [REPEAT] {ze}", file=sys.stderr)
+        return 1
 
     # 1. Generate or reuse calm sleep narration
     voice_wav = ep_dir / "audio" / "narration.wav"

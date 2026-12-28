@@ -1562,7 +1562,7 @@ const HistoryBeatScene: React.FC<{
   isLong,
 }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
   const vp = (beat.visualProps || {}) as Record<string, any>;
   const isQuoteIntro = isHistoricalQuoteBeat(beat, beatIndex);
   const isComic = beat.visual_module === "ComicPanel" || beat.visual_module === "DoodleComic";
@@ -1572,9 +1572,22 @@ const HistoryBeatScene: React.FC<{
   const takeawayAnim = spring({ frame: Math.max(0, frame - 8), fps, config: { damping: 18, stiffness: 95 } });
   const showBull = isQuoteIntro ? vp.showMascot === true && Boolean(beat.cow_mood) : Boolean(beat.cow_mood);
 
+  // Per-beat golden-angle camera travel + unique subtle framing variant so no two beats animate identically!
+  const prog = Math.min(1, frame / Math.max(1, durationInFrames));
+  const angle = (beatIndex + 1) * 2.399963229728653;
+  const panAmpX = isComic || isQuoteIntro ? 0 : Math.cos(angle) * 26;
+  const panAmpY = isComic || isQuoteIntro ? 0 : Math.sin(angle) * 14;
+  const zoomDir = beatIndex % 2 === 0 ? interpolate(prog, [0, 1], [1.02, 1.09]) : interpolate(prog, [0, 1], [1.09, 1.02]);
+  const motionStyle: React.CSSProperties = isComic
+    ? {}
+    : {
+        transform: `scale(${zoomDir.toFixed(4)}) translate(${((prog - 0.5) * panAmpX).toFixed(2)}px, ${((prog - 0.5) * panAmpY).toFixed(2)}px)`,
+        transformOrigin: "50% 50%",
+      };
+
   return (
     <AbsoluteFill style={{ backgroundColor: isComic ? "#F6EFE2" : HIST.lacquer, overflow: "hidden" }}>
-      <AbsoluteFill>{renderHistoryV5Module(beat, beatIndex, !isLong)}</AbsoluteFill>
+      <AbsoluteFill style={motionStyle}>{renderHistoryV5Module(beat, beatIndex, !isLong)}</AbsoluteFill>
 
       {/* Deep Imperial Chiaroscuro Scrim (Skipped on bright Paper-Zine Comic pages!) */}
       {!isComic && (

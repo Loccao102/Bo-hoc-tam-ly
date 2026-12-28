@@ -123,7 +123,20 @@
         }
       ],
       "durationFrames": 562,
-      "startFrame": 0
+      "startFrame": 0,
+      "worldStage": "hist_thang_long_throne_hall",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "stage": "atlas_studio",
@@ -177,7 +190,13 @@
         }
       ],
       "durationFrames": 700,
-      "startFrame": 562
+      "startFrame": 562,
+      "worldStage": "hist_dien_hong_elder_hall",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Mở đầu",
@@ -219,7 +238,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_binh_than_royal_junk",
+      "sceneVariant": "arch_fullbleed_kenburns_loupe",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Mở đầu",
@@ -274,7 +299,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_dong_bo_dau_night_wharf",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "chapter": "Mở đầu",
@@ -353,7 +384,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_thang_long_empty_streets",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
@@ -385,7 +422,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.65
         }
-      ]
+      ],
+      "worldStage": "hist_van_don_sea_ambush",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
@@ -401,7 +444,7 @@
       "actors": [
         {
           "preset": "tran_thu_do",
-          "x": 960,
+          "x": 990,
           "mood": "determined",
           "action": "point_up",
           "prop": "imperial_seal",
@@ -438,6 +481,19 @@
           "text": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
+        }
+      ],
+      "worldStage": "hist_tay_ket_river_camp",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
         }
       ]
     },
@@ -502,6 +558,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ],
+      "worldStage": "hist_ham_tu_chuong_duong_fire",
+      "sceneVariant": "cin_silhouette_ridge",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -552,7 +626,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_truc_lam_yen_tu_pagoda",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
@@ -593,7 +673,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_lam_son_winter_cave",
+      "sceneVariant": "arch_museum_pedestal_dolly",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời",
@@ -670,7 +756,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_chi_linh_mountain_siege",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
@@ -707,7 +799,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.65
         }
-      ]
+      ],
+      "worldStage": "hist_nghe_an_citadel_march",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
@@ -751,7 +849,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_tot_dong_rain_mud_trap",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
@@ -815,7 +919,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_chi_lang_limestone_gorge",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
@@ -860,6 +970,19 @@
           "text": "Áp lực đè nặng đến mức ngay cả bậc hoàng đế cũng bắt đầu dao động.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
+        }
+      ],
+      "worldStage": "hist_ma_yen_marsh_ambush",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
         }
       ]
     },
@@ -919,6 +1042,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ],
+      "worldStage": "hist_xuong_giang_fortress_wall",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -970,6 +1111,19 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ],
+      "worldStage": "hist_dong_quan_oath_pavilion",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -1016,7 +1170,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_binh_ngo_proclamation_platform",
+      "sceneVariant": "edu_balance_scale_tilt",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
@@ -1057,7 +1217,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_nui_ban_stone_altar_hue",
+      "sceneVariant": "arch_unfolding_woodblock_folio",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
@@ -1111,7 +1277,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_tam_diep_mountain_pass",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "chapter": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống",
@@ -1169,7 +1341,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_night_torch_hammock_march",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
@@ -1206,7 +1384,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.65
         }
-      ]
+      ],
+      "worldStage": "hist_gianh_river_crossing",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
@@ -1271,7 +1455,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_ha_hoi_midnight_palisade",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
@@ -1317,6 +1507,19 @@
           "text": "Ngoài kia sông Lục Đầu lặng sóng, nhưng trong khoang thuyền ngự, từng quyết định sinh tử đang được đặt lên bàn.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
+        }
+      ],
+      "worldStage": "hist_ngoc_hoi_wet_straw_shields",
+      "sceneVariant": "cin_boat_prow_glide",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
         }
       ]
     },
@@ -1409,7 +1612,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_ngoc_hoi_fire_elephants",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
@@ -1455,7 +1664,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_dong_da_banyan_mound",
+      "sceneVariant": "arch_split_photo_vs_toon",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
@@ -1501,7 +1716,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_thang_long_spring_peach_blossom",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
@@ -1547,7 +1768,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_imperial_archive_pavilion",
+      "sceneVariant": "arch_overhead_candle_table",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "chapter": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng",
@@ -1610,7 +1837,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_stone_stele_turtle_courtyard",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
@@ -1647,7 +1880,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.65
         }
-      ]
+      ],
+      "worldStage": "hist_bronze_drum_sacred_chamber",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
@@ -1732,7 +1971,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_war_council_sand_table",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
@@ -1795,6 +2040,24 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ],
+      "worldStage": "hist_watchtower_beacon_fire",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -1836,7 +2099,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_bamboo_village_palisade",
+      "sceneVariant": "arch_vintage_press_frontpage",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
@@ -1898,6 +2167,24 @@
           "text": "Thành vắng tanh, trời hè oi bức, dịch bệnh lan nhanh và lương thực cạn kiệt từng ngày.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
+        }
+      ],
+      "worldStage": "hist_river_pontoon_bridge",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
         }
       ]
     },
@@ -1975,7 +2262,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_royal_edict_courtyard",
+      "sceneVariant": "edu_vertical_dynasty_ladder",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
@@ -2014,6 +2307,19 @@
           "text": "Dù chi tiết ấy mang màu sắc giai thoại, sự thật không thể chối cãi là đạo quân năm mươi vạn đã tháo chạy nhục nhã.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
+        }
+      ],
+      "worldStage": "hist_ancestral_temple_incense",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
         }
       ]
     },
@@ -2061,7 +2367,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_mountain_waterfall_hermitage",
+      "sceneVariant": "arch_lantern_projector_beam",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu",
@@ -2115,7 +2427,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_coastal_estuary_watch",
+      "sceneVariant": "edu_domino_chain_cascade",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2152,7 +2470,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.65
         }
-      ]
+      ],
+      "worldStage": "hist_granary_supply_depot",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2196,7 +2520,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_armory_forge_sparks",
+      "sceneVariant": "edu_red_pen_notebook_flowchart",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2251,7 +2581,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_moonlit_camp_tents",
+      "sceneVariant": "cin_court_judgment_dais",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2324,7 +2660,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_dawn_victory_banner_ridge",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2370,7 +2712,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_scholar_bamboo_pavilion",
+      "sceneVariant": "arch_pinned_evidence_string",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2446,7 +2794,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_ancient_map_cartography_desk",
+      "sceneVariant": "cin_split_vs_clash",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2535,7 +2889,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_lacquer_chronicle_gallery",
+      "sceneVariant": "cin_split_before_after",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2581,7 +2941,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_village_communal_courtyard",
+      "sceneVariant": "arch_map_photo_callout",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng",
@@ -2629,7 +2995,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_border_mountain_gate",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
@@ -2661,7 +3033,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.65
         }
-      ]
+      ],
+      "worldStage": "hist_sunset_memorial_altar",
+      "sceneVariant": "chap_torch_lantern_illumination",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
@@ -2716,7 +3094,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_candlelit_scroll_table",
+      "sceneVariant": "cin_stealth_ambush_reveal",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
@@ -2754,7 +3138,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_imperial_canal_bridge",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
@@ -2812,7 +3202,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_river_torch_armada",
+      "sceneVariant": "cin_army_horizon_march",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
@@ -2920,7 +3316,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_morning_mist_pine_valley",
+      "sceneVariant": "edu_circular_sundial_clock",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
@@ -2979,7 +3381,13 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
-      ]
+      ],
+      "worldStage": "hist_royal_treasury_vault",
+      "sceneVariant": "edu_horizontal_bar_race",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "chapter": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay",
@@ -3019,6 +3427,19 @@
           "text": "Lịch sử không phải để học thuộc ngày tháng, mà để nhớ rằng mình từng đứng vững thế nào trước giông bão.",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
+        }
+      ],
+      "worldStage": "hist_high_sea_storm_front",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
         }
       ]
     },
@@ -3078,7 +3499,20 @@
           "pauseAfter": 0.6
         }
       ],
-      "ctaButtons": true
+      "ctaButtons": true,
+      "worldStage": "hist_harvest_victory_feast",
+      "sceneVariant": "cin_outro_split_finale",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
+      ]
     }
   ]
 }

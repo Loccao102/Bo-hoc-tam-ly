@@ -123,7 +123,20 @@
         }
       ],
       "durationFrames": 473,
-      "startFrame": 0
+      "startFrame": 0,
+      "worldStage": "lit_kiln_dawn_mist",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "stage": "atlas_studio",
@@ -192,7 +205,13 @@
         }
       ],
       "durationFrames": 808,
-      "startFrame": 473
+      "startFrame": 473,
+      "worldStage": "lit_widow_hut_bamboo",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b03",
@@ -240,6 +259,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_stone_mill_yard",
+      "sceneVariant": "arch_fullbleed_kenburns_loupe",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -290,6 +315,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_sunrise_paddy_plough",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -317,6 +348,12 @@
         "kicker": "CHÍ PHÈO · ĐỌC LẠI Ở TUỔI TRƯỞNG THÀNH",
         "title": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
         "subtitle": "Nam Cao · 1941"
+      },
+      "worldStage": "lit_baba_silk_veranda",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -359,7 +396,13 @@
         "bubbleText": "Trời lạnh quá!",
         "delayFrames": 54
       },
-      "customScene": "vl_l01_lo_gach_cu"
+      "customScene": "vl_l01_lo_gach_cu",
+      "worldStage": "lit_bakien_mahogany_hall",
+      "sceneVariant": "vl_l01_lo_gach_cu",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b05",
@@ -424,6 +467,12 @@
           "action": "walk",
           "prop": "pointer"
         }
+      },
+      "worldStage": "lit_village_banyan_drum",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -488,7 +537,25 @@
         "bubbleText": "Hiền quá trời!",
         "delayFrames": 52
       },
-      "flashbackYear": "TUỔI HAI MƯƠI"
+      "flashbackYear": "TUỔI HAI MƯƠI",
+      "worldStage": "lit_morning_sun_thatch_hut",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b07",
@@ -536,6 +603,12 @@
         },
         "bubbleText": "Chồng cuốc mướn cày thuê, vợ dệt vải nuôi nhau...",
         "bubbleStyle": "dream"
+      },
+      "worldStage": "lit_scorching_village_lane",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -583,6 +656,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_market_wine_stall",
+      "sceneVariant": "arch_museum_pedestal_dolly",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -610,6 +689,12 @@
         "kicker": "BIẾN CỐ ĐẦU ĐỜI · ĐẨY NGƯỜI VÀO NGỤC TỐI",
         "title": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân",
         "subtitle": "Bảy tám năm không một bản án"
+      },
+      "worldStage": "lit_burning_thatch_night",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -644,7 +729,13 @@
       "foley": [
         "boom"
       ],
-      "customScene": "vl_l01_nha_ba_kien"
+      "customScene": "vl_l01_nha_ba_kien",
+      "worldStage": "lit_bakien_stone_gate",
+      "sceneVariant": "vl_l01_nha_ba_kien",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      }
     },
     {
       "id": "b12",
@@ -689,7 +780,20 @@
       "foley": [
         "heartbeat"
       ],
-      "peepholeLabel": "ÁNH MẮT GHEN TUÔNG SAU RÈM TRE"
+      "peepholeLabel": "ÁNH MẮT GHEN TUÔNG SAU RÈM TRE",
+      "worldStage": "lit_doitao_brick_courtyard",
+      "sceneVariant": "cin_silhouette_ridge",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b13",
@@ -740,6 +844,24 @@
       "ambience": "crickets_village",
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "lit_tax_ledger_abacus_room",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -790,6 +912,12 @@
         },
         "headline": "Phiên Xử Không Bản Án Tại Làng Vũ Đại",
         "verdictBadge": "TÙ BẢY TÁM NĂM!"
+      },
+      "worldStage": "lit_moonlit_banana_river",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -838,6 +966,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_thino_kitchen_hearth",
+      "sceneVariant": "arch_unfolding_woodblock_folio",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -888,6 +1022,12 @@
         },
         "headline": "CHẤN ĐỘNG VŨ ĐẠI: Chí Phèo Trở Về Sau Bảy Tám Năm Biệt Tích!",
         "ticker": "KHÔNG PHIÊN TÒA • KHÔNG BẢN ÁN • BIẾN DẠNG NHÂN HÌNH LẪN NHÂN TÍNH"
+      },
+      "worldStage": "lit_colonial_prison_cell",
+      "sceneVariant": "edu_vertical_dynasty_ladder",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -945,6 +1085,12 @@
           "talk": true,
           "seed": 7
         }
+      },
+      "worldStage": "lit_market_gossip_baskets",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1026,7 +1172,13 @@
             }
           ]
         }
-      ]
+      ],
+      "worldStage": "lit_aunt_betel_doorway",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      }
     },
     {
       "id": "b19",
@@ -1083,7 +1235,20 @@
       "burstColors": {
         "bg": "#450A0A",
         "ray": "#7F1D1D"
-      }
+      },
+      "worldStage": "lit_empty_dusk_ferry",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
+      ]
     },
     {
       "id": "b20",
@@ -1110,6 +1275,12 @@
         "kicker": "MƯU THÂM CỦA KẺ CẦM ĐẦU LÀNG VŨ ĐẠI",
         "title": "Chương 3: Nghệ Thuật “Mềm Nắn Rắn Buông”",
         "subtitle": "Biến nạn nhân thành con dao đòi nợ"
+      },
+      "worldStage": "lit_midnight_alley_lantern",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1161,6 +1332,24 @@
       "ambience": "crickets_village",
       "foley": [
         "boom"
+      ],
+      "worldStage": "lit_bakien_spilled_tea_climax",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -1225,7 +1414,25 @@
         "prop": "book",
         "bubbleText": "Cao tay quá!",
         "delayFrames": 50
-      }
+      },
+      "worldStage": "lit_foggy_empty_kiln_epilogue",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
+      ]
     },
     {
       "id": "b23",
@@ -1275,6 +1482,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_namcao_writer_desk_1941",
+      "sceneVariant": "edu_circular_sundial_clock",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1324,6 +1537,12 @@
           "prop": "fan"
         },
         "bannerText": "ĐÒI NỢ THUÊ · PHE ĐỘI TẢO THẤT THỦ!"
+      },
+      "worldStage": "lit_woodblock_print_table",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1424,6 +1643,12 @@
             "color": "#475569"
           }
         ]
+      },
+      "worldStage": "lit_1941_newspaper_press",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1497,6 +1722,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_school_blackboard_1940",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -1544,6 +1775,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_bamboo_scroll_study",
+      "sceneVariant": "arch_split_photo_vs_toon",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -1582,6 +1819,12 @@
         "leftLabel": "Một đời nông dân",
         "rightLabel": "Quyền lực Bá Kiến",
         "tilt": 0.85
+      },
+      "worldStage": "lit_candle_library_night",
+      "sceneVariant": "edu_balance_scale_tilt",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1609,6 +1852,12 @@
         "kicker": "KHOẢNH KHẮC ẤM ÁP NHẤT KIỆT TÁC",
         "title": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
         "subtitle": "Khi phần người bất ngờ thức giấc"
+      },
+      "worldStage": "lit_village_well_banyan",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1656,6 +1905,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_lotus_pond_pavilion",
+      "sceneVariant": "arch_overhead_candle_table",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -1718,7 +1973,25 @@
         "prop": "book",
         "bubbleText": "Ấm lòng ghê!",
         "delayFrames": 50
-      }
+      },
+      "worldStage": "lit_rainy_veranda_eaves",
+      "sceneVariant": "cin_boat_prow_glide",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b32",
@@ -1765,6 +2038,12 @@
         },
         "bubbleText": "Trời ơi, mình sợ già, sợ ốm, sợ cô độc...",
         "bubbleStyle": "thought"
+      },
+      "worldStage": "lit_rice_field_dike_sunset",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -1813,6 +2092,12 @@
           "prop": "bowl",
           "talk": true
         }
+      },
+      "worldStage": "lit_bamboo_bridge_creek",
+      "sceneVariant": "arch_vintage_press_frontpage",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -1861,7 +2146,20 @@
       "burstColors": {
         "bg": "#92400E",
         "ray": "#FCD34D"
-      }
+      },
+      "worldStage": "lit_old_banyan_shrine",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b35",
@@ -1893,7 +2191,7 @@
       "actors": [
         {
           "preset": "chi_pheo",
-          "x": 960,
+          "x": 990,
           "scale": 1.62,
           "mood": "happy",
           "action": "idle",
@@ -1905,6 +2203,19 @@
       "ambience": "crickets_village",
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "lit_colonial_courthouse",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
       ]
     },
     {
@@ -1992,7 +2303,13 @@
             }
           ]
         }
-      ]
+      ],
+      "worldStage": "lit_peasant_debt_hut",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      }
     },
     {
       "id": "b37",
@@ -2048,7 +2365,25 @@
       "foley": [
         "whoosh"
       ],
-      "flashbackYear": "HAI BẢN NGÃ"
+      "flashbackYear": "HAI BẢN NGÃ",
+      "worldStage": "lit_moonlit_well_courtyard",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b38",
@@ -2075,6 +2410,12 @@
         "kicker": "BI KỊCH BỊ CỰ TUYỆT QUYỀN LÀM NGƯỜI",
         "title": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
         "subtitle": "Cánh cửa vừa mở đã bị đóng sầm"
+      },
+      "worldStage": "lit_autumn_bamboo_alley",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2122,6 +2463,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_dusty_district_road",
+      "sceneVariant": "arch_lantern_projector_beam",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2178,6 +2525,12 @@
           "talk": true,
           "seed": 8
         }
+      },
+      "worldStage": "lit_temple_bell_dusk",
+      "sceneVariant": "cin_court_judgment_dais",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2229,6 +2582,24 @@
       "ambience": "study_room",
       "foley": [
         "whoosh"
+      ],
+      "worldStage": "lit_red_seal_archive_room",
+      "sceneVariant": "cin_split_vs_clash",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -28
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
       ]
     },
     {
@@ -2280,7 +2651,20 @@
         "prop": "book",
         "bubbleText": "Đau quá trời...",
         "delayFrames": 48
-      }
+      },
+      "worldStage": "lit_quiet_tea_veranda",
+      "sceneVariant": "cin_split_before_after",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        }
+      ]
     },
     {
       "id": "b43",
@@ -2328,7 +2712,20 @@
       "burstColors": {
         "bg": "#1E1B4B",
         "ray": "#312E81"
-      }
+      },
+      "worldStage": "lit_night_watch_drum",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
+      ]
     },
     {
       "id": "b44",
@@ -2377,6 +2774,12 @@
           "prop": "fan"
         },
         "bannerText": "XÁCH DAO SANG ĐÚNG NHÀ BÁ KIẾN!"
+      },
+      "worldStage": "lit_rain_soaked_rice_barn",
+      "sceneVariant": "cin_stealth_ambush_reveal",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2411,7 +2814,13 @@
       "foley": [
         "chalk_write"
       ],
-      "customScene": "vl_l01_so_do_vu_dai"
+      "customScene": "vl_l01_so_do_vu_dai",
+      "worldStage": "lit_crimson_horizon_walk",
+      "sceneVariant": "vl_l01_so_do_vu_dai",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b46",
@@ -2462,6 +2871,12 @@
         },
         "headline": "“Tao muốn làm người lương thiện... Ai cho tao lương thiện?”",
         "verdictBadge": "KHÔNG LỐI THOÁT!"
+      },
+      "worldStage": "lit_indigo_starfield_contemplation",
+      "sceneVariant": "cin_army_horizon_march",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2489,6 +2904,12 @@
         "kicker": "KẾT CẤU VÒNG LẶP & GÓC NHÌN HIỆN ĐẠI",
         "title": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Tuổi 22+",
         "subtitle": "Cánh cửa nào cho những người muốn quay về?"
+      },
+      "worldStage": "lit_paper_notebook_desk",
+      "sceneVariant": "chap_torch_lantern_illumination",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2537,6 +2958,12 @@
           "prop": "pointer",
           "talk": true
         }
+      },
+      "worldStage": "lit_golden_harvest_edge",
+      "sceneVariant": "arch_pinned_evidence_string",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2571,7 +2998,13 @@
       "foley": [
         "whoosh"
       ],
-      "customScene": "vl_l01_lo_gach_cu"
+      "customScene": "vl_l01_lo_gach_ket_suong",
+      "worldStage": "lit_courtyard_shadow_wall",
+      "sceneVariant": "vl_l01_lo_gach_ket_suong",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      }
     },
     {
       "id": "b51",
@@ -2609,6 +3042,12 @@
         "leftLabel": "Cơ hội quay về",
         "rightLabel": "Định kiến tập thể",
         "tilt": 0.78
+      },
+      "worldStage": "lit_riverbank_reed_dawn",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
       }
     },
     {
@@ -2664,6 +3103,12 @@
         },
         "bubbleText": "Thời nay vẫn có những chiếc nhãn dán bít mất đường về...",
         "bubbleStyle": "thought"
+      },
+      "worldStage": "lit_warm_congee_dawn",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
       }
     },
     {
@@ -2730,6 +3175,12 @@
           "action": "walk",
           "prop": "book"
         }
+      },
+      "worldStage": "lit_faded_ink_library",
+      "sceneVariant": "edu_red_pen_notebook_flowchart",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
       }
     },
     {
@@ -2779,6 +3230,12 @@
           "prop": "book",
           "talk": true
         }
+      },
+      "worldStage": "lit_quiet_village_crossroad",
+      "sceneVariant": "edu_horizontal_bar_race",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
       }
     },
     {
@@ -2851,7 +3308,25 @@
       "foley": [
         "gong"
       ],
-      "ctaButtons": true
+      "ctaButtons": true,
+      "worldStage": "lit_golden_memorial_sunset",
+      "sceneVariant": "cin_outro_split_finale",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 28
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -28
+        }
+      ]
     }
   ]
 }

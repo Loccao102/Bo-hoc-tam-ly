@@ -42,7 +42,9 @@ import {
   TimelineNode,
   TimelineScrollShot,
 } from "./ToonEdutainmentShots";
-import { VlL01LoGachCu, VlL01NhaBaKien, VlL01SoDoVuDai } from "./episodes/VlL01CustomScenes";
+import { VlL01LoGachCu, VlL01LoGachKetSuong, VlL01NhaBaKien, VlL01SoDoVuDai } from "./episodes/VlL01CustomScenes";
+import { ToonWorldStage, hasWorldStage } from "./ToonWorldStages";
+import { ToonUniqueComposition, resolveProgressiveAction } from "./ToonUniqueCompositions";
 
 loadBeVietnam("normal", { weights: ["600", "700", "800", "900"], subsets: ["latin", "vietnamese"] });
 loadNotoSerif("normal", { weights: ["700", "900"], subsets: ["latin", "vietnamese"] });
@@ -135,7 +137,13 @@ export interface ToonBeatSpec {
   };
   scaleMetaphor?: { title: string; leftLabel: string; rightLabel: string; tilt?: number };
   tvNews?: { anchor: EdutainmentActorLite; headline: string; ticker: string };
-  customScene?: "vl_l01_lo_gach_cu" | "vl_l01_nha_ba_kien" | "vl_l01_so_do_vu_dai" | string;
+  customScene?: "vl_l01_lo_gach_cu" | "vl_l01_lo_gach_ket_suong" | "vl_l01_nha_ba_kien" | "vl_l01_so_do_vu_dai" | string;
+  /** V5 Zero-Repeat Unique World Stage & Scene Variant */
+  worldStage?: string;
+  sceneVariant?: string;
+  imageSrc?: string;
+  propHint?: string;
+  actorArcs?: Array<{ act2Action?: ToonAction; act3Action?: ToonAction; driftX?: number }>;
   /** V4 Era Wardrobe & Peeking Cow Cameo ("Bò xuyên không nhòm chuyện") */
   era?: ToonEraId;
   cameoPeek?: {
@@ -346,25 +354,44 @@ export const ToonEpisodePlayer: React.FC<{
   const captionChunk = words.slice(chunkIdx * perChunk, (chunkIdx + 1) * perChunk).join(" ");
 
   const renderBackdrop = () => {
+    if (beat.worldStage && hasWorldStage(beat.worldStage)) {
+      return (
+        <ToonWorldStage
+          stageId={beat.worldStage}
+          width={width}
+          height={height}
+          floorY={floorY}
+          localFrame={localFrame}
+          durationFrames={beat.durationFrames}
+        />
+      );
+    }
     if (beat.stage === "quote_night") return <QuoteQuizNightStage width={width} height={height} />;
     if (beat.stage === "sunset_memorial") return <SunsetMemorialStage width={width} height={height} floorY={floorY} />;
     return <CartoonStageBackdrop preset={beat.stage} width={width} height={height} floorY={floorY} />;
   };
 
-  const renderActorsStandard = () =>
-    beat.actors.map((act, i) => {
+  const renderActorsStandard = (opts?: { forceXScale?: number; forceScale?: number; forceY?: number; hideActors?: boolean; actPhase?: number }) => {
+    if (opts?.hideActors) return null;
+    const phase = opts?.actPhase ?? localProg;
+    return beat.actors.map((act, i) => {
       const enterP = spring({ frame: localFrame, fps, config: { damping: 14, stiffness: 100 } });
+      const arc = beat.actorArcs?.[i];
       let ax = act.x;
-      let aScale = act.scale ?? (isLong ? 1.25 : 1.56);
-      let ay = act.y ?? floorY + 4;
+      if (opts?.forceXScale) {
+        ax = width * 0.5 + (act.x - width * 0.5) * opts.forceXScale;
+      }
+      if (arc?.driftX) {
+        ax += interpolate(phase, [0, 1], [0, arc.driftX]);
+      }
+      let aScale = opts?.forceScale ?? act.scale ?? (isLong ? 1.25 : 1.56);
+      let ay = opts?.forceY ?? act.y ?? floorY + 4;
 
       if (isOutroCtaBeat) {
         if (isLong) {
-          // Remap actors neatly to the left half so the right split Outro Card never overlaps
           ax = 190 + Math.max(0, Math.min(1, act.x / 1920)) * 660;
           aScale = Math.min(aScale, 1.32);
         } else {
-          // Clamp vertical scale on 9:16 so character heads clear the upper Outro Card (bottom <= 850px)
           aScale = Math.min(aScale, 1.24);
           ay = Math.max(ay, 1465);
         }
@@ -376,6 +403,7 @@ export const ToonEpisodePlayer: React.FC<{
         ...(act.label ? { label: act.label } : {}),
         ...(act.flagText ? { flagText: act.flagText } : {}),
       });
+      const dynAction = resolveProgressiveAction(act.action, phase, i, arc);
       return (
         <ChubbyStickRig
           key={i}
@@ -385,7 +413,7 @@ export const ToonEpisodePlayer: React.FC<{
           scale={aScale}
           facing={isOutroCtaBeat && isLong ? 1 : act.facing ?? 1}
           mood={act.mood ?? "idle"}
-          action={act.action ?? "idle"}
+          action={dynAction}
           prop={act.prop ?? "none"}
           viseme={computeViseme(act.mood, act.talk, act.seed ?? i + 1)}
           showLabel={act.showLabel}
@@ -394,14 +422,52 @@ export const ToonEpisodePlayer: React.FC<{
         />
       );
     });
+  };
 
   const renderSceneByShot = () => {
+    // === V5 Zero-Repeat Unique Scene Compositions (override repetitive templates when sceneVariant is set!) ===
+    if (
+      beat.sceneVariant &&
+      (beat.sceneVariant.startsWith("chap_") ||
+        beat.sceneVariant.startsWith("arch_") ||
+        beat.sceneVariant.startsWith("edu_") ||
+        (beat.sceneVariant.startsWith("cin_") &&
+          new Set([
+            "cin_low_angle_heroic",
+            "cin_high_angle_isolated",
+            "cin_silhouette_ridge",
+            "cin_closeup_dramatic_face",
+            "cin_foreground_prop_macro",
+            "cin_boat_prow_glide",
+            "cin_solitary_departure_walk",
+            "cin_torchlight_whisper",
+          ]).has(beat.sceneVariant)))
+    ) {
+      return (
+        <ToonUniqueComposition
+          beat={beat}
+          channelId={bundle.channel}
+          theme={theme}
+          worldStageId={beat.worldStage || "hist_thang_long_throne_hall"}
+          variant={beat.sceneVariant}
+          localFrame={localFrame}
+          durationFrames={beat.durationFrames}
+          width={width}
+          height={height}
+          floorY={floorY}
+          computeViseme={computeViseme}
+          renderActors={renderActorsStandard}
+        />
+      );
+    }
+
     // === V3 OverSimplified Chapter Card & Custom Episode Scenes ===
     if (shot === "chapter_card" && beat.chapterCard) {
       return <ChapterCardShot {...beat.chapterCard} localFrame={localFrame} width={width} height={height} />;
     }
     if (shot === "custom_scene") {
       if (beat.customScene === "vl_l01_lo_gach_cu") return <VlL01LoGachCu localFrame={localFrame} width={width} height={height} />;
+      if (beat.customScene === "vl_l01_lo_gach_ket_suong") return <VlL01LoGachKetSuong localFrame={localFrame} width={width} height={height} />;
       if (beat.customScene === "vl_l01_nha_ba_kien") return <VlL01NhaBaKien localFrame={localFrame} width={width} height={height} computeViseme={computeViseme} showTitle={false} />;
       if (beat.customScene === "vl_l01_so_do_vu_dai") return <VlL01SoDoVuDai localFrame={localFrame} width={width} height={height} />;
     }
@@ -642,6 +708,9 @@ export const ToonEpisodePlayer: React.FC<{
   const renderCard = () => {
     const c = beat.card;
     if (!c || beat.map || skipCardShots.has(shot)) return null;
+    if (beat.sceneVariant && (beat.sceneVariant.startsWith("chap_") || beat.sceneVariant.startsWith("arch_") || beat.sceneVariant.startsWith("edu_"))) {
+      return null;
+    }
     const pop = spring({ frame: localFrame, fps, config: { damping: 12, stiffness: 120 } });
 
     if (c.type === "quote_quiz") {
@@ -711,6 +780,7 @@ export const ToonEpisodePlayer: React.FC<{
       "side_scroll_chase",
     ]).has(shot) ||
     beat.customScene === "vl_l01_lo_gach_cu" ||
+    beat.customScene === "vl_l01_lo_gach_ket_suong" ||
     beat.customScene === "vl_l01_nha_ba_kien";
 
   return (
