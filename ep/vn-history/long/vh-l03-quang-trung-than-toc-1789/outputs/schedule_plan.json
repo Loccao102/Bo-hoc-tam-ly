@@ -1,0 +1,168 @@
+{
+  "long_hub_id": "VH-L03",
+  "long_hub_title": "Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút",
+  "channel": "vn-history",
+  "rollout_strategy": "Day 1: Long 16:9 + Short #1; Days 2-7: 1 Short/day driving viewers to Long Hub",
+  "total_shorts": 7,
+  "total_days": 7,
+  "days": [
+    {
+      "day": 1,
+      "items": [
+        {
+          "day": 1,
+          "slot": "primary",
+          "type": "long",
+          "format": "16:9",
+          "composition": "ToonLong-16x9",
+          "id": "VH-L03",
+          "title": "Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+          "role": "Hub video dài (nguồn traffic chính từ toàn bộ Shorts)"
+        },
+        {
+          "day": 1,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L03-S01",
+          "slice_id": "VH-L03-S01",
+          "title": "29 vạn quân Thanh & cú lên ngôi thần tốc ở núi Bân",
+          "hook_banner": "VỪA LÊN NGÔI LÀ XUẤT QUÂN ĐÁNH 29 VẠN QUÂN!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S01\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S01\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 52.87,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L03"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "items": [
+        {
+          "day": 2,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L03-S02",
+          "slice_id": "VH-L03-S02",
+          "title": "Tuyển 10 vạn quân Nghệ An trong 10 ngày & chiến thuật võng cáng",
+          "hook_banner": "ĐI BỘ 24/7 KHÔNG NGHỈ: BÍ MẬT VÕNG CÁNG TÂY SƠN",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S02\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S02\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 43.8,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L03"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "items": [
+        {
+          "day": 3,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L03-S03",
+          "slice_id": "VH-L03-S03",
+          "title": "Ăn Tết sớm ngày 30 tháng Chạp: hẹn mồng 7 vào Thăng Long",
+          "hook_banner": "TẾT NAY TA ĂN SỚM, MỒNG 7 VÀO THĂNG LONG!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S03\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S03\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 46.03,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L03"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "items": [
+        {
+          "day": 4,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L03-S04",
+          "slice_id": "VH-L03-S04",
+          "title": "Đồn Hà Hồi đầu hàng không tốn một mũi tên đêm mồng 3 Tết",
+          "hook_banner": "KHÔNG TỐN 1 MŨI TÊN: LẤY GỌN ĐỒN HÀ HỒI!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S04\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S04\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 73.79,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L03"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "items": [
+        {
+          "day": 5,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L03-S05",
+          "slice_id": "VH-L03-S05",
+          "title": "Khiên rơm ướt & voi chiến phá tan pháo đài Ngọc Hồi",
+          "hook_banner": "VŨ KHÍ BÍ MẬT PHÁ PHÁO ĐÀI LỬA NGỌC HỒI!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S05\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S05\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 77.83,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L03"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "items": [
+        {
+          "day": 6,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L03-S06",
+          "slice_id": "VH-L03-S06",
+          "title": "Tôn Sĩ Nghị chạy thục mạng & cầu phao sông Nhị Hà gãy sập",
+          "hook_banner": "29 VẠN QUÂN THANH ĐẠI BẠI TRONG MỒNG 5 TẾT!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S06\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S06\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 62.95,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L03"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "items": [
+        {
+          "day": 7,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L03-S07",
+          "slice_id": "VH-L03-S07",
+          "title": "Cành đào Nhật Tân là sử thật hay giai thoại? Di sản Quang Trung",
+          "hook_banner": "CÀNH ĐÀO NHẬT TÂN: SỬ THẬT HAY TRUYỀN THUYẾT?",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S07\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\shorts\\VH-L03-S07\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 48.5,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L03"
+        }
+      ]
+    }
+  ]
+}

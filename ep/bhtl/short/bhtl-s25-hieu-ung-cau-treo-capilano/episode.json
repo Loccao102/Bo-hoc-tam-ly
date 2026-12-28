@@ -20,10 +20,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng \"Cầu treo Capilano\": Tại sao hẹn hò đi xem phim kinh dị hay chơi cảm giác mạnh lại dễ rung động hơn?",
-    "hudTitle": "BHTL-S25 · Hiệu Ứng Cầu Treo Capilano",
+    "hudTitle": "Hiệu Ứng Cầu Treo Capilano",
     "coverTitle": "TIM ĐẬP THÌNH THỊCH · LÀ YÊU THẬT HAY SỢ RỚT CẦU?",
     "coverHighlight": "HIỆU ỨNG CẦU TREO!",
-    "coverKicker": "TÂM LÝ TÌNH CẢM & HẸN HÒ · BHTL-S25",
+    "coverKicker": "TÂM LÝ TÌNH CẢM & HẸN HÒ",
     "coverSub": "Donald Dutton & Arthur Aron (1974, JPSP · 50% vs 12,5% gọi lại)",
     "coverPhoto": "art/experiments/capilano_bridge_hd.jpg",
     "coverMood": "shocked",
@@ -31,7 +31,7 @@
     "subtitle": "Não bạn rất hay nhận nhầm cơn sợ hãi thành tiếng sét ái tình!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ TÌNH CẢM & HẸN HÒ",
-    "episodeLabel": "BHTL-S25",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -57,7 +57,7 @@
       "say": "Có bao giờ bạn rủ crush đi uống cà phê ngồi nói chuyện đàng hoàng thì thấy nhạt hơn nước ốc, nhưng hôm sau thử rủ đi xem phim ma hoặc chơi tàu lượn siêu tốc xong, tự dưng về nhà lại nhớ người ta điên đảo chưa? Khoan vội tin là duyên trời se nhé — rất có thể tim bạn lúc đó đập thình thịch chỉ vì sợ rớt khỏi ghế, rồi bộ não lanh chanh tưởng nhầm thành tiếng sét ái tình thôi đấy!",
       "sayTts": "Có bao giờ bạn rủ <en>crush</en> đi uống cà phê ngồi nói chuyện đàng hoàng thì thấy nhạt hơn nước ốc, || nhưng hôm sau thử rủ đi xem phim ma hoặc chơi tàu lượn siêu tốc xong, tự dưng về nhà lại nhớ người ta điên đảo chưa? || Khoan vội tin là duyên trời se nhé — rất có thể tim bạn lúc đó đập thình thịch chỉ vì sợ rớt khỏi ghế, || rồi bộ não lanh chanh tưởng nhầm thành tiếng sét ái tình thôi đấy!",
       "headline": "MỚI HẸN HÒ ĐI XEM PHIM MA · SAO VỀ LẠI TƯƠNG TƯ NGƯỜI TA CẢ TUẦN?",
-      "kicker": "CÚ LỪA ADRENALINE · BHTL-S25",
+      "kicker": "CÚ LỪA ADRENALINE",
       "stamp": null,
       "stampTone": "red",
       "mood": "curious",

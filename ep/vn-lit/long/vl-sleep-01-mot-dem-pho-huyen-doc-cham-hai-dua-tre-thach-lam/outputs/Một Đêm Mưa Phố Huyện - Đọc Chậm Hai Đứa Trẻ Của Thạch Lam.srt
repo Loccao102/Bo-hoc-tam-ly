@@ -1,0 +1,555 @@
+1
+00:00:00,067 --> 00:00:00,694
+Xin chào bạn.
+
+2
+00:00:01,194 --> 00:00:07,324
+Đêm nay, hãy tắt bớt ánh đèn trắng trong phòng, tựa lưng thật êm và để tâm trí chậm lại cùng Bò Học Văn Đêm Khuya.
+
+3
+00:00:07,824 --> 00:00:13,439
+Chúng ta sẽ không phân tích văn học kiểu gạch đầu dòng khô cứng, cũng không vội vã tìm ý chính để đi thi.
+
+4
+00:00:13,939 --> 00:00:22,768
+Đêm nay, mời bạn bước thật khẽ vào một buổi chiều mùa hè cuối những năm một nghìn chín trăm ba mươi, nơi phố huyện nhỏ Cẩm Giàng trong truyện ngắn Hai Đứa Trẻ của nhà văn Thạch Lam.
+
+5
+00:00:23,268 --> 00:00:32,114
+Mọi thứ mở ra bằng một âm thanh vô cùng quen thuộc của làng quê Bắc Bộ xưa: tiếng trống thu không trên cái chòi của huyện nhỏ, từng tiếng một vang ra để gọi buổi chiều về.
+
+6
+00:00:32,614 --> 00:00:40,579
+Phương tây đỏ rực như lửa cháy, những đám mây ánh hồng như hòn than sắp tàn, dãy tre làng trước mặt đen lại và cắt hình rõ rệt trên nền trời bao la.
+
+7
+00:00:41,079 --> 00:00:50,467
+Một buổi chiều thật êm ả, gió nhẹ nhàng thổi qua mái ngói cũ, mang theo mùi đất ẩm và mùi rơm rạ thoang thoảng, đủ để lòng người tự nhiên lắng xuống sau một ngày dài mỏi mệt.
+
+8
+00:00:50,712 --> 00:00:57,710
+Thạch Lam có một biệt tài kỳ diệu: ông không kể những biến cố ồn ào, mà ghi lại những rung động mỏng manh nhất của giác quan con người.
+
+9
+00:00:58,210 --> 00:01:02,902
+Khi tiếng trống thu không vừa dứt, những thanh âm nhỏ bé của đồng quê bắt đầu cất lên thật đều đặn.
+
+10
+00:01:03,402 --> 00:01:08,289
+Ngoài cánh đồng xa, tiếng ếch nhái kêu ran hòa cùng làn gió nhẹ từ bờ tre thổi vào phố huyện.
+
+11
+00:01:08,789 --> 00:01:14,568
+Bên trong gian cửa hàng tạp hóa nhỏ tối om, tiếng muỗi bắt đầu vo ve rất khẽ quanh những cột gỗ cũ kỹ.
+
+12
+00:01:15,068 --> 00:01:24,016
+Chị Liên ngồi lặng lẽ bên mấy quả thuốc sơn đen, đôi mắt chị bóng tối ngập đầy dần, và cái buồn của buổi chiều quê thấm thía vào tâm hồn ngây thơ của chị lúc nào không hay.
+
+13
+00:01:24,516 --> 00:01:30,050
+Đó không phải là nỗi buồn đau đớn hay xé lòng, mà là một thứ cảm giác man mác, êm dịu và mơ hồ,
+
+14
+00:01:30,272 --> 00:01:36,823
+giống như cảm giác khi ta ngồi nhìn ánh nắng cuối ngày rút dần khỏi khung cửa sổ, lòng vừa hơi trống trải lại vừa thấy bình yên lạ thường.
+
+15
+00:01:38,156 --> 00:01:42,665
+Trước cửa hàng của hai chị em Liên và An là khoảng sân chợ huyện rộng nhưng đã vãn hẳn người.
+
+16
+00:01:43,165 --> 00:01:48,053
+Chợ họp giữa phố nay đã tàn, tiếng ồn ào bán mua suốt buổi sáng đã tan biến hết vào khoảng không.
+
+17
+00:01:48,553 --> 00:01:53,855
+Trên mặt đất nện chỉ còn rải rác vỏ thị, vỏ bưởi, vài lá nhãn khô và mấy cọng rơm rạ vương lại.
+
+18
+00:01:54,355 --> 00:02:03,888
+Từ mặt đất nóng cả ngày nay dịu lại dưới làn gió chiều, một mùi hương rất riêng bốc lên thoang thoảng: mùi cát bụi quen thuộc, mùi ẩm ướt của đất quê hòa cùng hương vỏ quả chín.
+
+19
+00:02:04,388 --> 00:02:10,121
+Liên hít nhẹ mùi hương ấy và thấy thân thuộc vô cùng, bởi đó chính là mùi riêng của đất, của quê hương này.
+
+20
+00:02:10,621 --> 00:02:17,278
+Vài đứa trẻ con nhà nghèo ven chợ cúi lom khom nhặt nhạnh những thanh nứa, thanh tre hay bất cứ thứ gì còn sót lại sau phiên chợ.
+
+21
+00:02:17,778 --> 00:02:24,196
+Liên nhìn chúng mà động lòng thương xót nhẹ nhàng, một lòng trắc ẩn rất trong trẻo và hiền hậu, không ồn ào phô trương.
+
+22
+00:02:25,529 --> 00:02:30,687
+Khi bóng tối bắt đầu phủ kín mặt đường, những bóng người quen thuộc của phố huyện đêm lại lần lượt xuất hiện.
+
+23
+00:02:31,187 --> 00:02:32,822
+Đầu tiên là mẹ con chị Tí.
+
+24
+00:02:33,322 --> 00:02:40,733
+Ban ngày chị đi mò cua bắt tép ngoài đồng lầy nắng gió, đến chập tối chị lại gánh ra đặt dưới gốc cây bàng cổ thụ một cái chõng tre đơn sơ.
+
+25
+00:02:41,233 --> 00:02:48,328
+Trên mặt chõng chỉ bày vài chiếc bát đàn cũ đựng nước chè tươi xanh biếc, một ít điếu thuốc lào, vài phong bánh khảo và mấy bao diêm.
+
+26
+00:02:48,828 --> 00:02:51,861
+Chị Tí khẽ châm ngọn đèn dầu nhỏ xíu đặt trên góc chõng.
+
+27
+00:02:52,361 --> 00:02:59,817
+Ánh lửa vàng cam le lói chỉ đủ soi rõ một khoảnh đất hẹp quanh gốc bàng, nhưng lại trở thành điểm tựa quen thuộc mỗi tối của cả dãy phố.
+
+28
+00:03:00,317 --> 00:03:03,392
+Liên cất tiếng hỏi khẽ: giờ mới dọn hàng ư chị Tí.
+
+29
+00:03:03,892 --> 00:03:08,815
+Chị Tí cười hiền lành đáp lại bằng giọng nhỏ nhẹ: ối chao, sớm với muộn mà có ăn thua gì.
+
+30
+00:03:09,315 --> 00:03:17,227
+Câu nói giản dị ấy vang lên giữa màn đêm yên ắng, vừa chứa đựng nỗi nhọc nhằn của kiếp người, lại vừa toát lên sự cam chịu hiền hòa đến nao lòng.
+
+31
+00:03:18,561 --> 00:03:24,814
+Một lát sau, từ phía đầu phố tối đen, một chấm lửa đỏ nhỏ xíu hiện ra, đung đưa nhịp nhàng theo bước chân chậm rãi.
+
+32
+00:03:25,314 --> 00:03:26,825
+Đó là gánh phở của bác Siêu.
+
+33
+00:03:27,325 --> 00:03:34,228
+Trong màn đêm đặc quánh của phố huyện, ánh than hồng hắt lên qua khe lò sắt kéo theo một vệt sáng ấm áp lung linh lướt qua mặt đường đất.
+
+34
+00:03:34,728 --> 00:03:40,359
+Bác Siêu đặt gánh phở xuống vệ đường, tiếng quang gánh chạm đất khẽ khàng, rồi làn khói trắng thơm mùi hồi,
+
+35
+00:03:40,581 --> 00:03:44,672
+mùi quế và nước dùng nóng hổi lan ra nhẹ nhàng trong không khí mát mẻ ban đêm.
+
+36
+00:03:45,172 --> 00:03:50,196
+Ở phố huyện nghèo này, phở là một thứ quà xa xỉ mà hai chị em Liên và An hiếm khi dám nghĩ tới,
+
+37
+00:03:50,419 --> 00:03:59,056
+nhưng chỉ cần nhìn thấy ánh lửa ấm áp của bác Siêu và ngửi thấy mùi thơm phảng phất trong gió, cả hai chị em cũng đã thấy lòng ấm lại giữa khoảng tối mênh mông của làng quê.
+
+38
+00:04:00,390 --> 00:04:05,551
+Trên manh chiếu cũ trải ngay trên nền đất ven đường, gia đình bác xẩm cũng đã ngồi yên vị từ lúc nào.
+
+39
+00:04:06,051 --> 00:04:11,677
+Trước mặt bác đặt một chiếc thau sắt trắng đã mòn vẹt, chờ đợi vài đồng xu lẻ của khách qua đường hiếm hoi.
+
+40
+00:04:12,177 --> 00:04:17,073
+Đứa con nhỏ bò lê chơi đùa bên cạnh những chiếc vỏ ốc, thỉnh thoảng cười khẽ một tiếng thật hồn nhiên.
+
+41
+00:04:17,573 --> 00:04:21,858
+Trong bóng tối yên tĩnh, bác xẩm thỉnh thoảng lại gảy lên vài tiếng đàn bầu trầm bổng.
+
+42
+00:04:22,358 --> 00:04:28,024
+Tiếng đàn ngân dài, mỏng manh rồi tan vào không gian mênh mông, hòa cùng tiếng gió lùa qua tán lá bàng xào xạc.
+
+43
+00:04:28,524 --> 00:04:37,287
+Không có ai vội vã, không có tiếng cãi vã hay xô đẩy; mọi con người nhỏ bé nơi phố huyện dường như đều nương tựa vào nhau trong sự tĩnh lặng hiền hòa của một đêm hè dài.
+
+44
+00:04:38,620 --> 00:04:43,601
+Từ cuối con ngõ nhỏ, một bóng người còng lưng đi lảo đảo bước lại gần cửa hàng tạp hóa của Liên.
+
+45
+00:04:44,101 --> 00:04:48,149
+Đó là bà cụ Thi, một người đàn bà già yếu có phần lẫn thẫn của phố huyện.
+
+46
+00:04:48,649 --> 00:04:54,570
+Bà cụ cười khẽ trong bóng tối, ngửa cổ uống cạn một cút rượu nhỏ bằng chén hạt mít rồi chép miệng khe khẽ.
+
+47
+00:04:55,070 --> 00:05:02,747
+Liên cẩn thận rót rượu cho bà cụ bằng đôi tay nhỏ nhắn, lặng lẽ nhìn bà đặt đồng xu xuống mặt bàn gỗ rồi quay bước đi dần vào bóng tối.
+
+48
+00:05:03,247 --> 00:05:07,370
+Tiếng cười nhỏ dần, nhỏ dần rồi tan hẳn vào khoảng không tối đen phía cuối đường.
+
+49
+00:05:07,870 --> 00:05:12,766
+Thạch Lam không hề tô vẽ bà cụ Thi thành một hình ảnh đáng sợ; dưới ngòi bút nhân hậu của ông,
+
+50
+00:05:12,988 --> 00:05:19,441
+đó chỉ là một mảnh đời cô độc và mong manh giữa cuộc sống lặng lẽ, khiến người nghe thấy thương cảm dịu dàng hơn là sợ hãi.
+
+51
+00:05:20,775 --> 00:05:29,073
+Sau khi đã kiểm lại mấy bánh xà phòng, vài thếp giấy bản và đóng bớt cánh cửa liếp gỗ, hai chị em Liên và An cùng ngồi xuống chiếc chõng tre đặt ngay trước hiên nhà.
+
+52
+00:05:29,573 --> 00:05:31,658
+Đêm đã xuống thật sâu và thật yên ả.
+
+53
+00:05:32,158 --> 00:05:36,953
+Bầu trời mùa hạ cao vợi hiện ra đen thẫm, hàng nghìn ngôi sao nhỏ li ti tranh nhau lấp lánh,
+
+54
+00:05:37,175 --> 00:05:44,357
+lẫn với vệt sáng mờ ảo của dải Ngân Hà chảy ngang qua đỉnh đầu và bóng con vịt bầu đi theo sau ông Thần Nông trong truyền thuyết dân gian.
+
+55
+00:05:44,857 --> 00:05:49,542
+An ngả đầu dựa nhẹ vào vai chị, đôi mắt nhỏ ngước nhìn lên bầu trời mênh mông đầy tò mò.
+
+56
+00:05:50,042 --> 00:05:55,049
+Những chú đom đóm lập lòe bay là là sát mặt đất rồi đậu khẽ lên cành lá bàng xanh sẫm.
+
+57
+00:05:55,549 --> 00:06:00,933
+Gió đêm thổi qua mang theo hơi mát dịu nhẹ, xua tan hoàn toàn cái oi ả còn sót lại của buổi trưa.
+
+58
+00:06:02,266 --> 00:06:11,656
+Ngồi trong bóng tối êm đềm của phố huyện, tâm trí non nớt của Liên khẽ trôi ngược về những năm tháng trước kia, khi thầy Liên chưa mất việc và cả gia đình còn sống ở Hà Nội.
+
+59
+00:06:12,156 --> 00:06:17,393
+Trong ký ức của cô bé, Hà Nội là một vùng sáng rực rỡ, lung linh và vui tươi biết bao nhiêu.
+
+60
+00:06:17,893 --> 00:06:26,242
+Liên nhớ những buổi tối mát trời được bố mẹ dẫn đi dạo quanh bờ hồ Hoàn Kiếm, nhớ những cốc nước giải khát mát lạnh xanh đỏ long lanh dưới ánh đèn điện sáng trưng.
+
+61
+00:06:26,742 --> 00:06:33,429
+Ký ức ấy không làm Liên trở nên cay đắng hay oán trách hiện tại; nó giống như một hộp nhạc nhỏ được cất giữ cẩn thận trong tim,
+
+62
+00:06:33,651 --> 00:06:39,832
+mỗi khi đêm xuống yên tĩnh lại vang lên vài giai điệu êm ái để sưởi ấm cho tâm hồn cô bé giữa phố huyện nhỏ bé này.
+
+63
+00:06:41,165 --> 00:06:47,082
+Trong suốt truyện ngắn Hai Đứa Trẻ, hình ảnh lặp đi lặp lại nhiều lần nhất chính là ngọn đèn dầu con của chị Tí.
+
+64
+00:06:47,582 --> 00:06:52,881
+Đó là một quầng sáng vô cùng nhỏ bé, yếu ớt, chỉ chiếu sáng một vùng đất nhỏ ngay dưới chân chõng hàng.
+
+65
+00:06:53,381 --> 00:07:00,074
+Đêm tối của phố huyện thì rộng lớn và sâu thẳm, bao bọc lấy mọi mái nhà, mọi con ngõ và cả cánh đồng bát ngát phía xa.
+
+66
+00:07:00,574 --> 00:07:06,285
+Thế nhưng, ngọn đèn dầu nhỏ bé ấy vẫn kiên nhẫn cháy đều từng phút một, không hề tắt đi trước làn gió đêm.
+
+67
+00:07:06,785 --> 00:07:13,302
+Cũng giống như bao con người bình dị trong cuộc đời này: dù ngày mai có ra sao, dù không gian xung quanh có mênh mông đến đâu,
+
+68
+00:07:13,524 --> 00:07:19,662
+chỉ cần còn một ngọn đèn nhỏ ấm áp được thắp lên mỗi tối, lòng người vẫn còn một điểm tựa thật bình yên để neo đậu.
+
+69
+00:07:20,995 --> 00:07:25,295
+Đêm càng về khuya, sương bắt đầu rơi nhẹ làm dịu mát cả mái tóc hai chị em.
+
+70
+00:07:25,795 --> 00:07:30,083
+Mí mắt của cậu bé An đã bắt đầu trĩu nặng xuống vì cơn buồn ngủ tự nhiên của trẻ nhỏ.
+
+71
+00:07:30,583 --> 00:07:36,910
+Thế nhưng, đêm nào cũng vậy, cả hai chị em vẫn cố thức thêm một chút, không hẳn vì để bán thêm cho ai vài xu hàng,
+
+72
+00:07:37,132 --> 00:07:42,064
+mà chỉ để chờ đợi một khoảnh khắc duy nhất trong ngày: chuyến tàu đêm từ Hà Nội chạy qua phố huyện.
+
+73
+00:07:42,564 --> 00:07:47,277
+An dụi nhẹ mắt, giọng ngái ngủ nhỏ nhẹ dặn chị: tàu đến chị đánh thức em dậy nhé.
+
+74
+00:07:47,777 --> 00:07:52,954
+Liên khẽ vuốt tóc em, dịu dàng đáp: ừ, em cứ ngủ đi, khi nào tàu đến chị gọi.
+
+75
+00:07:53,454 --> 00:08:01,733
+Sự dịu dàng giữa hai chị em nhỏ bé ấy mang lại một cảm giác ấm áp kỳ lạ, như một tấm chăn mềm đắp nhẹ lên tâm trí của người đang lắng nghe câu chuyện đêm nay.
+
+76
+00:08:03,067 --> 00:08:09,696
+Rồi cuối cùng, từ phía ga Cẩm Giàng cách đó không xa, người gác ghi cầm một ngọn đèn xanh lơ khẽ vẫy nhẹ trong bóng tối.
+
+77
+00:08:10,196 --> 00:08:17,325
+Một lát sau, một làn khói trắng mỏng bừng sáng lên đằng xa, kèm theo tiếng còi tàu kéo dài thật êm và trầm ấm vọng qua cánh đồng.
+
+78
+00:08:17,825 --> 00:08:20,553
+Liên lay nhẹ vai em: dậy đi An, tàu đến rồi.
+
+79
+00:08:21,053 --> 00:08:26,663
+Cậu bé An choàng tỉnh rất nhanh, đôi mắt sáng long lanh hướng thẳng về phía đường ray sắt đang rung lên nhè nhẹ.
+
+80
+00:08:27,163 --> 00:08:34,425
+Cả phố huyện nhỏ như khẽ nín thở trong vài giây, cùng hướng mắt về vệt sáng ấm áp đang tiến lại gần hơn sau những rặng tre đen thẫm.
+
+81
+00:08:35,759 --> 00:08:40,785
+Rồi đoàn tàu vụt đi qua trước mắt hai chị em như một dải ngân hà ấm áp rơi xuống mặt đất.
+
+82
+00:08:41,285 --> 00:08:47,187
+Các toa đèn sáng trưng, ánh sáng vàng ấm áp chiếu rọi xuống mặt đường sắt và cả khoảng sân tối của phố huyện.
+
+83
+00:08:47,687 --> 00:08:53,776
+Qua những ô cửa kính sáng loáng, Liên thoáng thấy bóng những hành khách sang trọng, những thanh đồng và kền sáng lấp lánh.
+
+84
+00:08:54,276 --> 00:09:00,214
+Tiếng bánh sắt lăn đều trên đường ray rầm rập rồi nhẹ dần, kéo theo làn gió mát rượi và mùi khói than thoang thoảng.
+
+85
+00:09:00,714 --> 00:09:10,258
+Đoàn tàu mang theo hơi thở của một thế giới rộng lớn, tươi sáng hơn ngoài kia, ghé ngang qua cuộc sống lặng lẽ của hai đứa trẻ trong đúng vài chục giây ngắn ngủi nhưng đẹp đẽ vô cùng.
+
+86
+00:09:11,591 --> 00:09:18,447
+Chỉ một thoáng sau, đoàn tàu đã đi qua hẳn, để lại những đốm than đỏ bay tung lên trên đường sắt rồi tắt lịm nhanh chóng.
+
+87
+00:09:18,947 --> 00:09:29,013
+Liên và An lặng lẽ nhìn theo cái chấm lửa xanh nhỏ xíu treo trên toa sau cùng, khuất dần, khuất dần sau những rặng tre xanh thẫm rồi biến mất hoàn toàn vào khoảng đêm sâu thẳm.
+
+88
+00:09:29,513 --> 00:09:34,670
+Đêm tối lại từ từ khép kín quanh phố huyện, êm ả và tĩnh mịch như chưa từng có gì đi qua.
+
+89
+00:09:35,170 --> 00:09:40,848
+Mẹ con chị Tí bắt đầu thu dọn chõng hàng nước, bác Siêu thổi tắt bớt than hồng chuẩn bị gánh phở về nhà.
+
+90
+00:09:41,348 --> 00:09:45,072
+Cả phố huyện nhỏ từ từ chìm vào giấc ngủ sâu, nhẹ nhõm và an yên.
+
+91
+00:09:46,405 --> 00:09:52,162
+Đọc lại Hai Đứa Trẻ vào một đêm muộn như hôm nay, ta mới thấy hết sự tinh tế hiếm có của nhà văn Thạch Lam.
+
+92
+00:09:52,662 --> 00:09:57,518
+Giữa một thế giới hiện đại lúc nào cũng hối hả, đầy tiếng ồn và áp lực phải thành công thật nhanh,
+
+93
+00:09:57,740 --> 00:10:02,942
+những trang văn không có cốt truyện kịch tính của ông lại trở thành một liều thuốc xoa dịu tuyệt vời cho tâm trí.
+
+94
+00:10:03,442 --> 00:10:08,283
+Ông dạy chúng ta biết dừng lại để nghe một tiếng trống chiều, ngửi một làn hương đất sau nắng,
+
+95
+00:10:08,505 --> 00:10:14,696
+trân trọng ánh sáng nhỏ bé của một ngọn đèn dầu, và giữ lại cho mình một khoảng trời đầy sao để mơ mộng trước khi nhắm mắt.
+
+96
+00:10:15,196 --> 00:10:22,101
+Đôi khi, hạnh phúc không nằm ở điều gì quá lớn lao, mà nằm ngay ở cảm giác bình yên khi ta biết buông bỏ mọi âu lo cuối ngày.
+
+97
+00:10:23,434 --> 00:10:29,164
+Khi chuyến tàu đêm đã đi qua từ lâu, cả phố huyện Cẩm Giàng rơi vào một sự yên tĩnh sâu thẳm hơn bao giờ hết.
+
+98
+00:10:29,664 --> 00:10:34,925
+Không còn tiếng người trò chuyện dưới gốc cây bàng, không còn tiếng dép lẹt xẹt đi qua nền đất chợ cũ.
+
+99
+00:10:35,425 --> 00:10:42,056
+Chỉ còn lại bản hợp xướng thật khẽ và thật đều của thiên nhiên vùng đồng bằng Bắc Bộ: tiếng dế mèn gáy nhè nhẹ sau bức tường rêu,
+
+100
+00:10:42,278 --> 00:10:48,120
+tiếng gió đêm thổi qua những tàu lá chuối sau vườn, và tiếng sương khuya nhỏ từng giọt mỏng manh xuống mái ngói cũ kỹ.
+
+101
+00:10:48,620 --> 00:10:54,441
+Trong căn nhà gỗ nhỏ đóng kín cửa, hơi ấm từ tấm chăn bông mỏng bao bọc lấy giấc mơ trong trẻo của hai chị em.
+
+102
+00:10:54,941 --> 00:11:03,553
+Mọi lo toan về bữa cơm ngày mai, về những phiên chợ vắng khách hay những ký ức xa xôi của phố phường Hà Nội đều tan chảy nhẹ nhàng vào khoảng không gian hiền hòa này.
+
+103
+00:11:04,053 --> 00:11:14,118
+Có lẽ đó cũng là điều đẹp nhất mà văn chương Thạch Lam tặng lại cho chúng ta hôm nay: một nơi trú ẩn thật mềm mại bằng ngôn từ, để bất cứ khi nào cuộc sống ngoài kia quá ồn ào hay mỏi mệt,
+
+104
+00:11:14,340 --> 00:11:21,511
+ta chỉ cần nhắm mắt lại, nghe lại tiếng trống thu không và ngửi thấy mùi đất quê dịu ngọt là lòng lại thấy an yên như được trở về nhà.
+
+105
+00:11:22,844 --> 00:11:29,551
+Nếu lắng nghe kỹ, bạn sẽ nhận ra phố huyện trong Hai Đứa Trẻ không chỉ tồn tại trên những trang sách năm một nghìn chín trăm ba mươi tám.
+
+106
+00:11:30,051 --> 00:11:34,330
+Nó còn nằm đâu đó rất sâu trong ký ức tuổi thơ của nhiều thế hệ người Việt chúng ta.
+
+107
+00:11:34,830 --> 00:11:41,644
+Đó là những tối mất điện mùa hè cả xóm mang chiếu ra hiên ngồi quạt giấy, ngước nhìn bầu trời đầy sao và nghe ông bà kể chuyện cổ tích.
+
+108
+00:11:42,144 --> 00:11:48,043
+Đó là tiếng rao hàng đêm xa xăm vọng lại từ đầu ngõ, là ánh đèn vàng ấm hắt ra từ ô cửa sổ nhà hàng xóm,
+
+109
+00:11:48,266 --> 00:11:52,589
+và là cảm giác an toàn tuyệt đối khi biết cả gia đình vẫn đang quây quần ngay bên cạnh mình.
+
+110
+00:11:53,089 --> 00:11:57,745
+Dẫu hôm nay ta đang sống giữa một thành phố rực rỡ ánh đèn và ngập tràn nhịp sống hiện đại,
+
+111
+00:11:57,968 --> 00:12:05,585
+cái góc nhỏ bình yên ấy trong tâm hồn vẫn chưa từng biến mất; nó chỉ đang chờ một đêm tĩnh lặng như đêm nay để khẽ mở cửa đón bạn về nghỉ ngơi.
+
+112
+00:12:06,919 --> 00:12:12,614
+Phía sau dãy nhà mái ngói thấp của phố huyện Cẩm Giàng là cả một cánh đồng lúa rộng mênh mông chìm trong bóng đêm.
+
+113
+00:12:13,114 --> 00:12:18,645
+Khi đêm đã bước sang khoảng nửa khuya, làn gió mát lành từ ngoài đồng bắt đầu thổi nhẹ vào từng khe cửa gỗ,
+
+114
+00:12:18,867 --> 00:12:22,741
+mang theo hương lúa đang thì con gái thoang thoảng hòa cùng mùi cỏ ướt đẫm sương đêm.
+
+115
+00:12:23,241 --> 00:12:32,337
+Ngoài lũy tre làng, những ngọn tre già khẽ nghiêng mình cọ vào nhau phát ra tiếng kẽo kẹt thật nhỏ, thật dịu, như một chiếc võng vô hình đang khẽ đung đưa giữa không gian rộng lớn.
+
+116
+00:12:32,837 --> 00:12:36,219
+Ở phố huyện nhỏ ấy, con người không hề tách rời khỏi thiên nhiên.
+
+117
+00:12:36,719 --> 00:12:46,018
+Mỗi thay đổi nhỏ nhất của tiết trời, từ hơi nóng rút đi khỏi nền đất cho tới làn sương mỏng rơi xuống tàu lá chuối, đều được lắng nghe và cảm nhận một cách chậm rãi, tinh tế.
+
+118
+00:12:46,518 --> 00:12:52,344
+Và chính sự kết nối hiền hòa ấy với đất trời làm cho màn đêm không còn cảm giác cô quạnh, mà trở nên ấm áp,
+
+119
+00:12:52,567 --> 00:12:57,876
+bao dung và dễ chịu đến lạ kỳ đối với bất kỳ ai đang lắng nghe câu chuyện này trong căn phòng yên tĩnh.
+
+120
+00:12:59,209 --> 00:13:08,218
+Nhiều người vẫn thường hỏi vì sao một truyện ngắn mang hơi hướng man mác buồn như Hai Đứa Trẻ lại có thể khiến người đọc cảm thấy bình yên và nhẹ lòng đến như vậy mỗi khi đọc lại vào
+
+121
+00:13:08,440 --> 00:13:09,067
+buổi tối.
+
+122
+00:13:09,567 --> 00:13:12,734
+Câu trả lời nằm ở chính tấm lòng nhân hậu của nhà văn Thạch Lam.
+
+123
+00:13:13,234 --> 00:13:18,851
+Ông không hề phán xét, không hề gào thét hay tạo ra những xung đột căng thẳng khiến người nghe phải nhíu mày lo âu.
+
+124
+00:13:19,351 --> 00:13:26,781
+Thay vào đó, ông đặt một bàn tay thật ấm lên vai từng nhân vật nhỏ bé trong phố huyện: từ mẹ con chị Tí cần mẫn bên gánh hàng nước,
+
+125
+00:13:27,003 --> 00:13:35,497
+bác Siêu kiên nhẫn bên gánh phở đêm, gia đình bác xẩm lặng lẽ trên manh chiếu cũ, cho tới hai chị em Liên và An ngồi tựa vai nhau dưới bầu trời đầy sao.
+
+126
+00:13:35,997 --> 00:13:41,841
+Khi ta biết rằng mọi vui buồn bình dị của con người đều được nhìn ngắm bằng ánh mắt dịu dàng và bao dung như thế,
+
+127
+00:13:42,063 --> 00:13:47,288
+những căng thẳng trong chính lòng ta suốt một ngày dài cũng tự nhiên mềm lại và tan ra lúc nào không hay.
+
+128
+00:13:48,621 --> 00:13:56,000
+Trước khi khép lại toàn bộ hành trình đêm nay cùng hai chị em Liên và An, bạn hãy thử giữ lại trong tâm trí mình một hình ảnh thật nhỏ và thật ấm.
+
+129
+00:13:56,500 --> 00:14:03,544
+Đó có thể là chấm sáng vàng dịu của ngọn đèn dầu dưới gốc cây bàng già, là vệt sáng ấm áp của đoàn tàu đêm lướt qua rặng tre xanh thẫm,
+
+130
+00:14:03,766 --> 00:14:10,182
+hay đơn giản chỉ là cảm giác an toàn khi cánh cửa gỗ đã gài then êm ái và ngoài kia tiếng mưa đêm vẫn rơi đều đặn.
+
+131
+00:14:10,682 --> 00:14:16,014
+Ngày mai rồi sẽ mang theo ánh nắng mới, những cuộc gặp gỡ mới và những câu chuyện mới đang chờ đón bạn.
+
+132
+00:14:16,514 --> 00:14:20,613
+Còn trong khoảnh khắc này, không còn điều gì cần phải bận lòng hay vội vã nữa.
+
+133
+00:14:21,113 --> 00:14:26,223
+Mọi âm thanh của phố huyện đều đã lắng xuống thật sâu, nhường chỗ trọn vẹn cho sự nghỉ ngơi thanh thản.
+
+134
+00:14:27,556 --> 00:14:37,531
+Liên nắm tay em An bước vào trong nhà, khép lại cánh cửa gỗ cũ, đầu cô bé dần chìm vào giấc ngủ yên tĩnh, cảm giác mơ hồ như đang trôi bồng bềnh trên mặt nước êm đềm của phố huyện đêm.
+
+135
+00:14:38,031 --> 00:14:41,712
+Câu chuyện đêm nay của chúng ta cũng xin được khép lại thật nhẹ nhàng tại đây.
+
+136
+00:14:42,212 --> 00:14:47,068
+Cảm ơn bạn đã dành thời gian lắng nghe cùng Bò Học Văn Đêm Khuya cho tới những phút cuối cùng này.
+
+137
+00:14:47,568 --> 00:14:53,690
+Nếu cách đọc chậm và kể lại những tác phẩm văn học kinh điển như thế này giúp bạn thư giãn và dễ đi vào giấc ngủ hơn,
+
+138
+00:14:53,913 --> 00:14:59,086
+bạn hãy bấm thích và đăng ký kênh Bò Học Văn để đón nghe thêm nhiều đêm văn chương bình yên khác nhé.
+
+139
+00:14:59,586 --> 00:15:06,184
+Bây giờ, hãy thả lỏng đôi mắt, thả lỏng hơi thở, lắng nghe tiếng mưa đêm êm đềm và chúc bạn ngủ thật sâu, thật ngon giấc.

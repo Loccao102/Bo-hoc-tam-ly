@@ -147,21 +147,52 @@ function parseFrontmatterQuick(mdPath: string): Record<string, string> {
 
 export function scanLocalScripts(): Record<string, { scriptPath: string; slug: string }> {
   const map: Record<string, { scriptPath: string; slug: string }> = {};
-  if (!fs.existsSync(CONTENT_EPISODES_DIR)) return map;
-  for (const ch of ALL_CHANNEL_IDS) {
-    const dir = path.join(CONTENT_EPISODES_DIR, ch);
-    if (!fs.existsSync(dir)) continue;
-    for (const fname of fs.readdirSync(dir)) {
-      if (!fname.endsWith(".md")) continue;
-      const full = path.join(dir, fname);
-      const fm = parseFrontmatterQuick(full);
-      const id = (fm.id || "").trim();
-      const slug = (fm.slug || fname.replace(/\.md$/, "")).trim();
-      if (id) {
-        map[id.toUpperCase()] = {
-          scriptPath: path.relative(REPO_ROOT, full).replace(/\\/g, "/"),
-          slug,
-        };
+  if (fs.existsSync(CONTENT_EPISODES_DIR)) {
+    for (const ch of ALL_CHANNEL_IDS) {
+      const dir = path.join(CONTENT_EPISODES_DIR, ch);
+      if (!fs.existsSync(dir)) continue;
+      for (const fname of fs.readdirSync(dir)) {
+        if (!fname.endsWith(".md")) continue;
+        const full = path.join(dir, fname);
+        const fm = parseFrontmatterQuick(full);
+        const id = (fm.id || "").trim();
+        const slug = (fm.slug || fname.replace(/\.md$/, "")).trim();
+        if (id) {
+          map[id.toUpperCase()] = {
+            scriptPath: path.relative(REPO_ROOT, full).replace(/\\/g, "/"),
+            slug,
+          };
+        }
+      }
+    }
+  }
+  // Also discover Sleep & ToonEngine JSON episodes under ep/<ch>/(long|short)/<slug>/
+  if (fs.existsSync(EPISODES_OUT_DIR)) {
+    for (const chEntry of fs.readdirSync(EPISODES_OUT_DIR, { withFileTypes: true })) {
+      if (!chEntry.isDirectory()) continue;
+      for (const fmt of ["long", "short"]) {
+        const fmtDir = path.join(EPISODES_OUT_DIR, chEntry.name, fmt);
+        if (!fs.existsSync(fmtDir)) continue;
+        for (const epEntry of fs.readdirSync(fmtDir, { withFileTypes: true })) {
+          if (!epEntry.isDirectory()) continue;
+          const epPath = path.join(fmtDir, epEntry.name);
+          const candJson = ["toon_full.json", "toon.json", "episode.json"]
+            .map((fn) => path.join(epPath, fn))
+            .find((p) => fs.existsSync(p));
+          if (!candJson) continue;
+          try {
+            const meta = JSON.parse(fs.readFileSync(candJson, "utf-8"));
+            const id = String(meta.episodeId || meta.id || "").trim().toUpperCase();
+            if (id && !map[id]) {
+              map[id] = {
+                scriptPath: path.relative(REPO_ROOT, candJson).replace(/\\/g, "/"),
+                slug: epEntry.name,
+              };
+            }
+          } catch {
+            // skip malformed json
+          }
+        }
       }
     }
   }

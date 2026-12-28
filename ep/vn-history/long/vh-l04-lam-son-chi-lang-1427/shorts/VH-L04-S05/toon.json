@@ -10,23 +10,23 @@
   "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2054,
+  "totalFrames": 1501,
   "sliceSource": {
     "longId": "VH-L04",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
     "sliceId": "VH-L04-S05",
     "startBeat": "b32",
     "endBeat": "b35",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 357.6247,
+    "endSec": 402.7258,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b32",
       "chapter": "Chương 4: Bẫy Núi Chi Lăng",
       "startFrame": 0,
-      "durationFrames": 591,
+      "durationFrames": 400,
       "stage": "atlas_studio",
       "shot": "comic_triptych",
       "transition": "pop_zoom",
@@ -129,8 +129,8 @@
     {
       "id": "b33",
       "chapter": "Chương 4: Bẫy Núi Chi Lăng",
-      "startFrame": 591,
-      "durationFrames": 473,
+      "startFrame": 400,
+      "durationFrames": 306,
       "stage": "atlas_studio",
       "shot": "side_scroll_chase",
       "transition": "whip_left",
@@ -171,8 +171,8 @@
     {
       "id": "b34",
       "chapter": "Chương 4: Bẫy Núi Chi Lăng",
-      "startFrame": 1064,
-      "durationFrames": 509,
+      "startFrame": 706,
+      "durationFrames": 343,
       "stage": "quote_night",
       "shot": "closeup_bust",
       "transition": "flash",
@@ -225,8 +225,8 @@
     {
       "id": "b35",
       "chapter": "Chương 4: Bẫy Núi Chi Lăng",
-      "startFrame": 1573,
-      "durationFrames": 481,
+      "startFrame": 1049,
+      "durationFrames": 307,
       "stage": "atlas_studio",
       "shot": "ots_left",
       "transition": "iris",
@@ -279,9 +279,48 @@
           "showLabel": true,
           "seed": 2
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1356,
+      "durationFrames": 145,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Lam Sơn & Chi Lăng 1427",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

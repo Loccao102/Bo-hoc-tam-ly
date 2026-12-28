@@ -1785,7 +1785,8 @@
               "action": "raise_flag",
               "prop": "sword",
               "scale": 1.15,
-              "seed": 32
+              "seed": 32,
+              "label": "Ngô Quyền"
             }
           ]
         }
@@ -2320,7 +2321,8 @@
               "prop": "flag",
               "flagText": "ĐẠI VIỆT",
               "scale": 1.15,
-              "seed": 41
+              "seed": 41,
+              "label": "Ngô Quyền"
             }
           ]
         },
@@ -2939,7 +2941,8 @@
       "foley": [
         "pop",
         "gong"
-      ]
+      ],
+      "ctaButtons": true
     }
   ]
 }

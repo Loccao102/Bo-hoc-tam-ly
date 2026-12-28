@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "\"Hết pin xã hội\" (Social Battery): Tại sao đi cà phê với đúng hội bạn thân mà về phòng vẫn sập nguồn?",
-    "hudTitle": "BHTL-S23 · Hết Pin Xã Hội",
+    "hudTitle": "Hết Pin Xã Hội",
     "coverTitle": "ĐI CHƠI VỚI BẠN THÂN RÕ VUI · SAO VỀ PHÒNG VẪN SẬP NGUỒN?",
     "coverHighlight": "HẾT PIN XÃ HỘI!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S23",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Leikas & Ilmarinen (2017, N = 48 · 2.328 lượt đo · Journal of Personality)",
     "coverPhoto": "art/experiments/coffee_friends.jpg",
     "coverMood": "exhausted",
@@ -26,7 +26,7 @@
     "subtitle": "Nghiên cứu 2.328 lượt đo chứng minh: Người hướng ngoại cũng sập nguồn đúng 3 giờ sau!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S23",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Ủa có ai bị giống tui không: đi cà phê, ăn nướng cười nghiêng ngả với đúng hội bạn thân ruột, nói chuyện mặn như \"hướng ngoại toàn phần\" luôn — nhưng vừa bước chân về tới phòng trọ, đóng sầm cửa lại một cái là người rũ ra như cọng bún, cục pin xã hội tụt thẳng về không phần trăm! Hội bạn nhắn rủ \"đi tăng hai không mày\" là chỉ muốn tàng hình khỏi Trái Đất. Đừng vội nghĩ mình giả tạo hay hết quý bạn bè nhé — khoa học gọi tên chính xác luôn rồi!",
       "sayTts": "Ủa có ai bị giống tui không: đi cà phê, ăn nướng cười nghiêng ngả với đúng hội bạn thân ruột, nói chuyện mặn như \"hướng ngoại toàn phần\" luôn — nhưng vừa bước chân về tới phòng trọ, đóng sầm cửa lại một cái là người rũ ra như cọng bún, cục pin xã hội tụt thẳng về không phần trăm! Hội bạn nhắn rủ \"đi tăng hai không mày\" là chỉ muốn tàng hình khỏi Trái Đất. Đừng vội nghĩ mình giả tạo hay hết quý bạn bè nhé — khoa học gọi tên chính xác luôn rồi!",
       "headline": "QUẨY HẾT MÌNH VỚI BẠN THÂN · VỀ TỚI PHÒNG CHỈ MUỐN TẮT NGUỒN?",
-      "kicker": "CẢNH QUEN CỦA HỘI SẬP PIN · BHTL-S23",
+      "kicker": "CẢNH QUEN CỦA HỘI SẬP PIN",
       "stamp": null,
       "stampTone": "red",
       "mood": "exhausted",

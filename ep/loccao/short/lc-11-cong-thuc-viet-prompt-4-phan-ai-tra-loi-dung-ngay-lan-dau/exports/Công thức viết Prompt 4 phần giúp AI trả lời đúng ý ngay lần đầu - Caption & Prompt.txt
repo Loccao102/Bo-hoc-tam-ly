@@ -1,0 +1,30 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-11) ===
+AI trả lời chung chung như sách giáo khoa? Lưu ngay công thức Prompt 4 phần này ⚡
+
+Tôi là Bao — vì sao gõ 1 dòng ngắn AI luôn trả lời nhạt và khung 4 phần dùng cho mọi tác vụ.
+
+Lưu ngay khung Prompt 4 phần B-N-Đ-C này dùng cho mọi công việc — bình luận chữ PROMPT để nhận bản mẫu copy-paste nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+Công thức viết Prompt 4 phần (B-N-Đ-C) giúp AI trả lời đúng ý ngay lần đầu tiên
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Lưu ngay khung Prompt 4 phần B-N-Đ-C này dùng cho mọi công việc — bình luận chữ PROMPT để nhận bản mẫu copy-paste nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: Nhật ký xây thật — mình đã cắt 70% thời gian làm video bằng pipeline tự động thế nào!
+
+=== PROMPT COPY-PASTE ===
+Công cụ: ChatGPT / Claude / Gemini (dùng cho mọi công cụ AI)
+Mẫu: Khung Prompt 4 phần B-N-Đ-C (Bối cảnh · Nhiệm vụ · Đầu ra · Cấm)
+
+[1. BỐI CẢNH]: Tôi là [vai trò], đang làm việc cho [đối tượng/khách hàng], mục tiêu là [mục tiêu cụ thể].
+[2. NHIỆM VỤ]: Hãy thực hiện [1 việc cụ thể] dựa trên dữ liệu sau: [Dán dữ liệu thật].
+[3. ĐẦU RA]: Trả về đúng định dạng [Bảng 3 cột / Email tối đa 5 dòng / 5 gạch đầu dòng], giọng văn [ngắn gọn, thực chiến].
+[4. CẤM]: Tuyệt đối không dùng lời mở đầu xã giao, không dùng từ sáo rỗng, không tự bịa số liệu ngoài dữ liệu đã cho.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Phần số 4 (CẤM) là bí quyết mạnh nhất — chỉ cần thêm 1 dòng cấm là chất lượng câu trả lời tăng gấp đôi.
+- Lưu khung 4 phần này vào ghi chú điện thoại để copy-paste mỗi ngày trong 10 giây.

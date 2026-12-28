@@ -10,15 +10,15 @@
   "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2292,
+  "totalFrames": 2295,
   "sliceSource": {
     "longId": "VL-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
     "sliceId": "VL-L01-S05",
     "startBeat": "b31",
     "endBeat": "b36",
-    "startSec": 326.1821,
-    "endSec": 398.6135,
+    "startSec": 327.8678,
+    "endSec": 399.3686,
     "audioMode": "sliced_from_long"
   },
   "beats": [
@@ -26,7 +26,7 @@
       "id": "b31",
       "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
       "startFrame": 0,
-      "durationFrames": 364,
+      "durationFrames": 365,
       "stage": "vu_dai_village",
       "shot": "wide_stage",
       "transition": "whip_left",
@@ -88,8 +88,8 @@
     {
       "id": "b32",
       "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
-      "startFrame": 364,
-      "durationFrames": 375,
+      "startFrame": 365,
+      "durationFrames": 352,
       "stage": "vu_dai_village",
       "shot": "thought_bubble",
       "transition": "pop_zoom",
@@ -135,8 +135,8 @@
     {
       "id": "b33",
       "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
-      "startFrame": 739,
-      "durationFrames": 361,
+      "startFrame": 717,
+      "durationFrames": 370,
       "stage": "vu_dai_village",
       "shot": "archive_desk",
       "transition": "whip_right",
@@ -183,8 +183,8 @@
     {
       "id": "b34",
       "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
-      "startFrame": 1100,
-      "durationFrames": 357,
+      "startFrame": 1087,
+      "durationFrames": 355,
       "stage": "vu_dai_village",
       "shot": "closeup_bust",
       "transition": "pop_zoom",
@@ -231,8 +231,8 @@
     {
       "id": "b35",
       "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
-      "startFrame": 1457,
-      "durationFrames": 374,
+      "startFrame": 1442,
+      "durationFrames": 362,
       "stage": "sunset_memorial",
       "shot": "spotlight_stage",
       "transition": "flash",
@@ -275,8 +275,8 @@
     {
       "id": "b36",
       "chapter": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành",
-      "startFrame": 1831,
-      "durationFrames": 344,
+      "startFrame": 1804,
+      "durationFrames": 343,
       "stage": "vu_dai_village",
       "shot": "comic_triptych",
       "transition": "whip_left",
@@ -361,16 +361,16 @@
     },
     {
       "id": "outro_link",
-      "startFrame": 2175,
-      "durationFrames": 117,
+      "startFrame": 2147,
+      "durationFrames": 148,
       "stage": "vu_dai_village",
       "shot": "spotlight_stage",
       "transition": "iris",
       "bgmMood": "warm",
-      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
       "lines": [
         {
-          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
@@ -389,12 +389,12 @@
         }
       ],
       "ctaButtons": true,
-      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "longLinkText": "Chí Phèo",
       "card": {
         "type": "memorial",
-        "kicker": "XEM TIẾP TRỌN BỘ",
-        "title": "Chí Phèo",
-        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Chí Phèo (Nam Cao): Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi \"Ai Cho Tao Lương Thiện?\"",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
       "foley": [
         "pop"

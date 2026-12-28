@@ -40,6 +40,8 @@ PIPELINE_DIR = Path(__file__).resolve().parent
 if str(PIPELINE_DIR) not in sys.path:
     sys.path.insert(0, str(PIPELINE_DIR))
 
+from title_sanitizer import clean_filename, clean_link_target, clean_viewer_title
+
 
 def _clamp_x(val: float, pad: float = 95.0) -> int:
     return int(round(max(pad, min(SHORT_W - pad, val))))
@@ -177,22 +179,22 @@ def _build_short_publish_meta(
     cta_line: str,
 ) -> dict:
     channel = str(long_bundle.get("channel") or "vn-lit")
-    topic = str(long_bundle.get("shortTopic") or long_bundle.get("title") or long_bundle.get("id")).strip()
+    topic = clean_viewer_title(str(long_bundle.get("shortTopic") or long_bundle.get("title") or ""), strip_style_tags=True)
     long_id = str(long_bundle.get("id") or "")
-    long_title = str(long_bundle.get("title") or topic)
-    title = str(sl["title"]).strip()
-    hook = str(sl["hookBanner"]).strip()
+    long_title = clean_viewer_title(str(long_bundle.get("title") or topic), strip_style_tags=True)
+    title = clean_viewer_title(str(sl["title"]).strip(), strip_style_tags=True)
+    hook = clean_viewer_title(str(sl["hookBanner"]).strip(), strip_style_tags=True)
     tags = _channel_hashtags(channel)
     topic_tag = "#" + "".join(ch for ch in topic.lower() if ch.isalnum())
 
     caption = (
         f"{hook}\n\n"
         f"{title}\n"
-        f"{cta_line} (Tập đầy đủ: {long_title})\n\n"
+        f"Xem trọn tập: {long_title}\n\n"
         f"{' '.join(tags + ([topic_tag] if len(topic_tag) > 2 else []))}"
     )
     pinned = (
-        f"{cta_line} Tập \"{long_title}\" đã có trên kênh — "
+        f"Xem trọn tập \"{long_title}\" ngay trên kênh — "
         f"bạn thấy chi tiết này thế nào? Bình luận bên dưới nhé!"
     )
     ep_id = (
@@ -278,9 +280,21 @@ def _build_schedule_plan(
     }
 
 
-def _render_short(slice_toon: Path, slice_dir: Path, concurrency: int, no_sfx: bool) -> None:
+def _render_short(
+    slice_toon: Path,
+    slice_dir: Path,
+    concurrency: int,
+    no_sfx: bool,
+    export_shorts_dir: Path | None = None,
+    clean_short_title: str = "",
+) -> Path | None:
     render_script = PIPELINE_DIR / "render_toon.py"
     has_wav = (slice_dir / "audio" / "narration_toon.wav").is_file()
+    out_mp4: Path | None = None
+    stem = clean_filename(clean_short_title or slice_dir.name)
+    if export_shorts_dir is not None:
+        export_shorts_dir.mkdir(parents=True, exist_ok=True)
+        out_mp4 = export_shorts_dir / f"{stem}.mp4"
     cmd = [
         sys.executable,
         str(render_script),
@@ -288,12 +302,54 @@ def _render_short(slice_toon: Path, slice_dir: Path, concurrency: int, no_sfx: b
         "--skip-tts",
         f"--concurrency={concurrency}",
     ]
+    if out_mp4 is not None:
+        cmd.extend(["--out", str(out_mp4)])
     if no_sfx:
         cmd.append("--no-sfx")
     if not has_wav:
         print(f"  [WARN] {slice_dir.name}: No sliced narration_toon.wav — rendering silent preview props.")
     print("Running:", " ".join(cmd))
     subprocess.run(cmd, check=True)
+    if export_shorts_dir is not None:
+        meta_src = slice_dir / "outputs" / "publish_meta.json"
+        if meta_src.is_file():
+            import shutil as _sh
+            _sh.copy2(meta_src, export_shorts_dir / f"{stem}.json")
+    return out_mp4
+
+
+def _discover_existing_slices(ep_dir: Path) -> list[dict]:
+    """Auto-discover companion slices from ep_dir/shorts/*/toon.json (ignores stale absolute paths)."""
+    discovered: list[dict] = []
+    shorts_root = ep_dir / "shorts"
+    if not shorts_root.is_dir():
+        return discovered
+    for idx, sd in enumerate(sorted(shorts_root.iterdir()), 1):
+        tj = sd / "toon.json"
+        if not sd.is_dir() or not tj.is_file():
+            continue
+        try:
+            b = json.loads(tj.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        src = b.get("sliceSource") or {}
+        sb = str(src.get("startBeat") or "").strip()
+        eb = str(src.get("endBeat") or "").strip()
+        if not sb or not eb:
+            beats = b.get("beats") or []
+            if not beats:
+                continue
+            sb = str(beats[0].get("id") or "")
+            eb = str(beats[-1].get("id") or "")
+        discovered.append({
+            "id": str(src.get("sliceId") or sd.name),
+            "title": clean_viewer_title(str(b.get("title") or sd.name), strip_style_tags=True),
+            "hookBanner": clean_viewer_title(str(b.get("hookBanner") or b.get("title") or sd.name), strip_style_tags=True),
+            "startBeat": sb,
+            "endBeat": eb,
+            "targetDay": idx,
+        })
+    return discovered
 
 
 def main() -> None:
@@ -314,14 +370,14 @@ def main() -> None:
     ep_dir = toon_path.parent
     long_bundle = json.loads(toon_path.read_text(encoding="utf-8"))
     raw_beats: list[dict] = long_bundle.get("beats") or []
-    short_slices: list[dict] = long_bundle.get("shortSlices") or []
+    short_slices: list[dict] = long_bundle.get("shortSlices") or _discover_existing_slices(ep_dir)
 
     if not raw_beats:
         print("ERROR: Long toon.json has empty beats[] array.", file=sys.stderr)
         sys.exit(1)
     if not short_slices:
-        print("ERROR: Long toon.json has no shortSlices[] array.", file=sys.stderr)
-        sys.exit(1)
+        print(f"[INFO] Long toon.json has no shortSlices[] and no pre-sliced shorts/ folders under {ep_dir}.")
+        return
 
     beat_idx_by_id = {str(b.get("id") or f"b{i+1:02d}"): i for i, b in enumerate(raw_beats)}
 
@@ -370,11 +426,9 @@ def main() -> None:
             errors.append(f"[{sid}] startBeat '{sb}' comes after endBeat '{eb}'.")
             continue
 
-        hook_banner = str(sl.get("hookBanner") or sl.get("title") or "").strip()
-        topic_name = str(long_bundle.get("shortTopic") or long_bundle.get("title") or "").strip()
-        default_cta = f"Xem tập full {topic_name} ở liên kết!" if topic_name else DEFAULT_LONG_LINK
-        raw_cta = str(sl.get("ctaLine") or default_cta).strip()
-        cta_line = raw_cta if ("liên kết" in raw_cta.lower() or "full" in raw_cta.lower()) else f"Xem tập full {topic_name} ở liên kết!"
+        hook_banner = clean_viewer_title(str(sl.get("hookBanner") or sl.get("title") or "").strip(), strip_style_tags=True)
+        topic_name = clean_viewer_title(str(long_bundle.get("title") or long_bundle.get("shortTopic") or "").strip(), strip_style_tags=True)
+        cta_line = clean_link_target(str(sl.get("ctaLine") or ""), fallback_title=topic_name) or topic_name
         target_day = int(sl["targetDay"]) if sl.get("targetDay") is not None else order
 
         slice_dir = shorts_root / sid
@@ -401,8 +455,10 @@ def main() -> None:
             frame_cursor += dur_f
             short_beats.append(nb)
 
-        # Append a dedicated spoken+visual outro beat ("Xem tập full ở liên kết!")
-        outro_text = f"Muốn biết trọn vẹn câu chuyện? Xem tập full {topic_name} ở liên kết bên dưới nha!"
+        # Append a dedicated spoken+visual outro beat (digit-free + 3-part CTA + anti-duplicate shot!)
+        outro_text = "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!"
+        prev_shot = str(short_beats[-1].get("shot") or "") if short_beats else ""
+        outro_shot = "wide_stage" if prev_shot == "spotlight_stage" else "spotlight_stage"
         host_preset = (
             "su_gia_host" if long_bundle.get("channel") == "vn-history"
             else "bo_dia_ly" if long_bundle.get("channel") == "vn-geo"
@@ -423,7 +479,7 @@ def main() -> None:
             "startFrame": frame_cursor,
             "durationFrames": outro_frames,
             "stage": outro_stage,
-            "shot": "spotlight_stage",
+            "shot": outro_shot,
             "transition": "iris",
             "bgmMood": "warm",
             "narration": outro_text,
@@ -445,9 +501,9 @@ def main() -> None:
             "longLinkText": cta_line,
             "card": {
                 "type": "memorial",
-                "kicker": "XEM TIẾP TRỌN BỘ",
-                "title": topic_name or "Tập đầy đủ trên kênh",
-                "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!",
+                "kicker": "CÙNG THẢO LUẬN",
+                "title": topic_name or "Trọn tập trên kênh",
+                "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!",
             },
             "foley": ["pop"],
         }
@@ -497,7 +553,7 @@ def main() -> None:
                         speed=1.09,
                         pitch=1.015,
                         temperature=0.54,
-                        precision="fp32",
+                        precision="int8",
                         voice_mode="storyteller",
                         no_cache=False,
                     )
@@ -611,7 +667,14 @@ def main() -> None:
         print(f"  [OK] {sid} (Day {target_day}) | {sb}..{eb} ({len(short_beats)} beats, ~{est_dur_sec:.1f}s, {audio_mode}) -> {slice_toon}")
 
         if args.render and not args.dry_run:
-            _render_short(slice_toon, slice_dir, concurrency=args.concurrency, no_sfx=args.no_sfx)
+            _render_short(
+                slice_toon,
+                slice_dir,
+                concurrency=args.concurrency,
+                no_sfx=args.no_sfx,
+                export_shorts_dir=ep_dir / "outputs" / "shorts",
+                clean_short_title=meta["title"],
+            )
 
     if errors:
         for e in errors:

@@ -10,23 +10,23 @@
   "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2470,
+  "totalFrames": 1726,
   "sliceSource": {
     "longId": "VG-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
     "sliceId": "VG-L01-S04",
     "startBeat": "b28",
     "endBeat": "b32",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 287.8006,
+    "endSec": 340.3426,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b28",
       "chapter": "Chương 4: Eo Biển Bab el-Mandeb — Cổng Nước Mắt Của Biển Đỏ",
       "startFrame": 0,
-      "durationFrames": 518,
+      "durationFrames": 358,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "iris",
@@ -74,8 +74,8 @@
     {
       "id": "b29",
       "chapter": "Chương 4: Eo Biển Bab el-Mandeb — Cổng Nước Mắt Của Biển Đỏ",
-      "startFrame": 518,
-      "durationFrames": 547,
+      "startFrame": 358,
+      "durationFrames": 351,
       "stage": "binh_than_dock",
       "shot": "ots_right",
       "transition": "whip_left",
@@ -126,8 +126,8 @@
     {
       "id": "b30",
       "chapter": "Chương 4: Eo Biển Bab el-Mandeb — Cổng Nước Mắt Của Biển Đỏ",
-      "startFrame": 1065,
-      "durationFrames": 419,
+      "startFrame": 709,
+      "durationFrames": 265,
       "stage": "atlas_studio",
       "shot": "peephole_pov",
       "transition": "pop_zoom",
@@ -179,8 +179,8 @@
     {
       "id": "b31",
       "chapter": "Chương 4: Eo Biển Bab el-Mandeb — Cổng Nước Mắt Của Biển Đỏ",
-      "startFrame": 1484,
-      "durationFrames": 547,
+      "startFrame": 974,
+      "durationFrames": 341,
       "stage": "atlas_studio",
       "shot": "animated_chart_host",
       "transition": "whip_right",
@@ -247,8 +247,8 @@
     {
       "id": "b32",
       "chapter": "Chương 4: Eo Biển Bab el-Mandeb — Cổng Nước Mắt Của Biển Đỏ",
-      "startFrame": 2031,
-      "durationFrames": 439,
+      "startFrame": 1315,
+      "durationFrames": 262,
       "stage": "quote_night",
       "shot": "court_tribunal",
       "transition": "cut",
@@ -292,9 +292,48 @@
         },
         "headline": "Phiên Tòa Địa Lý: Chọn Đường Tắt Hay An Toàn?",
         "verdictBadge": "TIẾN THOÁI LƯỠNG NAN!"
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1577,
+      "durationFrames": 149,
+      "stage": "atlas_studio",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "5 nút cổ chai địa lý thế giới",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "5 Nút Cổ Chai Địa Lý Quyết Định Vận Mệnh Thế Giới Trong 14 Phút (Hormuz, Suez, Malacca & Việt Nam)",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

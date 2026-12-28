@@ -93,25 +93,40 @@ def master_cinema_wav(in_path: Path, out_wav: Path, eq_mode: str, pitch_ratio: f
     )
 
 
-async def synth_beat_edge(text: str, voice: str, rate: str, out_mp3: Path) -> list[dict[str, Any]]:
+async def synth_beat_edge(text: str, voice: str, rate: str, out_mp3: Path, max_retries: int = 10) -> list[dict[str, Any]]:
     import edge_tts
 
-    comm = edge_tts.Communicate(text=text, voice=voice, rate=rate, boundary="WordBoundary")
-    words: list[dict[str, Any]] = []
-    with out_mp3.open("wb") as f:
-        async for chunk in comm.stream():
-            ctype = chunk.get("type")
-            if ctype == "audio":
-                f.write(chunk["data"])
-            elif ctype == "WordBoundary":
-                offset_s = float(chunk.get("offset", 0)) / 1e7
-                dur_s = float(chunk.get("duration", 0)) / 1e7
-                words.append({
-                    "word": str(chunk.get("text", "")),
-                    "startSec": round(offset_s, 4),
-                    "endSec": round(offset_s + max(0.06, dur_s), 4),
-                })
-    return words
+    last_err: Exception | None = None
+    for attempt in range(1, max_retries + 1):
+        try:
+            comm = edge_tts.Communicate(text=text, voice=voice, rate=rate, boundary="WordBoundary")
+            words: list[dict[str, Any]] = []
+            with out_mp3.open("wb") as f:
+                async for chunk in comm.stream():
+                    ctype = chunk.get("type")
+                    if ctype == "audio":
+                        f.write(chunk["data"])
+                    elif ctype == "WordBoundary":
+                        offset_s = float(chunk.get("offset", 0)) / 1e7
+                        dur_s = float(chunk.get("duration", 0)) / 1e7
+                        words.append({
+                            "word": str(chunk.get("text", "")),
+                            "startSec": round(offset_s, 4),
+                            "endSec": round(offset_s + max(0.06, dur_s), 4),
+                        })
+            if out_mp3.is_file() and out_mp3.stat().st_size > 1024:
+                await asyncio.sleep(0.45)
+                return words
+            raise RuntimeError("Empty audio received from edge_tts")
+        except Exception as exc:
+            last_err = exc
+            if out_mp3.is_file():
+                out_mp3.unlink(missing_ok=True)
+            if attempt < max_retries:
+                wait_s = min(18.0, 2.0 * attempt)
+                print(f"    [edge_tts retry {attempt}/{max_retries}] {exc.__class__.__name__} -> waiting {wait_s:.1f}s...", flush=True)
+                await asyncio.sleep(wait_s)
+    raise RuntimeError(f"edge_tts failed after {max_retries} attempts: {last_err}")
 
 
 async def synthesize_episode(slug: str, voice_override: str | None = None, rate_override: str | None = None) -> int:
@@ -132,6 +147,8 @@ async def synthesize_episode(slug: str, voice_override: str | None = None, rate_
     audio_dir.mkdir(parents=True, exist_ok=True)
     gen_dir = ep_dir / "generated"
     gen_dir.mkdir(parents=True, exist_ok=True)
+    cache_dir = gen_dir / "edge_cache"
+    cache_dir.mkdir(parents=True, exist_ok=True)
 
     beats = data.get("beats") or []
     seg_meta: list[dict[str, Any]] = []
@@ -147,10 +164,19 @@ async def synthesize_episode(slug: str, voice_override: str | None = None, rate_
             is_sleep = bool(rate and rate.startswith("-"))
             default_pause = (1.35 if idx < len(beats) - 1 else 0.8) if is_sleep else (0.16 if idx < len(beats) - 1 else 0.28)
             pause_s = float(b.get("pauseAfter", default_pause))
-            mp3_p = td_path / f"b{idx:02d}.mp3"
+            import hashlib
+            h = hashlib.sha256(f"{voice}|{rate}|{txt}".encode("utf-8")).hexdigest()[:12]
+            mp3_p = cache_dir / f"b{idx:02d}_{h}.mp3"
+            meta_p = cache_dir / f"b{idx:02d}_{h}.json"
             wav_p = td_path / f"b{idx:02d}.wav"
 
-            words = await synth_beat_edge(txt, voice, rate, mp3_p)
+            if mp3_p.is_file() and mp3_p.stat().st_size > 1024 and meta_p.is_file():
+                words = json.loads(meta_p.read_text(encoding="utf-8"))
+                cached_lbl = " [CACHE]"
+            else:
+                words = await synth_beat_edge(txt, voice, rate, mp3_p)
+                meta_p.write_text(json.dumps(words, ensure_ascii=False), encoding="utf-8")
+                cached_lbl = ""
             # Convert mp3 + exact silence tail to 48kHz mono wav
             subprocess.run(
                 [
@@ -181,7 +207,7 @@ async def synthesize_episode(slug: str, voice_override: str | None = None, rate_
             })
             concat_lines.append(f"file '{wav_p.as_posix()}'")
             cursor_sec += dur
-            print(f"  [{idx+1:02d}/{len(beats):02d}] {dur:5.2f}s ({len(word_timings)} words) | {txt[:66]}")
+            print(f"  [{idx+1:02d}/{len(beats):02d}]{cached_lbl} {dur:5.2f}s ({len(word_timings)} words) | {txt[:66]}")
 
         concat_list.write_text("\n".join(concat_lines) + "\n", encoding="utf-8")
         raw_joined = td_path / "joined.wav"

@@ -4,6 +4,7 @@ import { BullHost } from "../components/BullHost";
 import { FontStyles, PaperBackground, PaperNote, ScribbleDefs, TopHud } from "../components/PaperElements";
 import { FONT_FAMILY, PALETTE, THEMES } from "../theme";
 import { ActiveEpisodeBundle } from "../types";
+import { cleanViewerTitle } from "../v5/UnifiedBoOutroCard";
 
 /**
  * 4-second (120 frames @ 30fps) Paper Zine YouTube CTA Outro for Long-form Derived Shorts.
@@ -16,9 +17,11 @@ export const ShortYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ b
   const isEn = bundle.lang === "en" || bundle.channel === "mindbull";
   const isStandalone = bundle.format === "short";
   const brand = bundle.meta.brand || (isEn ? "MindBull" : "Bò Học Tâm Lý");
-  const hudTitle = bundle.meta.hudTitle || "";
-  const fullTitle = bundle.meta.title || "";
-  const epLabel = bundle.meta.episodeLabel || (isEn ? (isStandalone ? "SHORT EPISODE" : "FULL EPISODE") : (isStandalone ? "TẬP NGẮN" : "TẬP FULL"));
+  const hudTitle = cleanViewerTitle(bundle.meta.hudTitle);
+  const fullTitle = cleanViewerTitle(bundle.meta.title);
+  const epLabel =
+    cleanViewerTitle(bundle.meta.episodeLabel) ||
+    (isEn ? (isStandalone ? "SHORT EPISODE" : "FULL EPISODE") : isStandalone ? "TẬP NGẮN" : "TẬP FULL");
 
   const cardIn = spring({ frame, fps, config: { damping: 14, stiffness: 150 } });
   const bullIn = spring({ frame: Math.max(0, frame - 6), fps, config: { damping: 15, stiffness: 140 } });

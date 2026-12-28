@@ -26,6 +26,7 @@ from pathlib import Path
 from typing import Any
 
 from ep_paths import resolve_episode_dir
+from title_sanitizer import clean_filename, clean_viewer_title
 
 ROOT = Path(__file__).resolve().parents[1]
 STUDIO_DIR = ROOT / "studio"
@@ -50,7 +51,7 @@ def get_wav_duration(wav_path: Path) -> float:
 def normalize_bundle_v6(raw: dict[str, Any], slug: str) -> dict[str, Any]:
     channel = str(raw.get("channel") or "global-geo").strip().lower()
     ep_id = str(raw.get("episodeId") or raw.get("id") or slug.upper()).strip()
-    title = str(raw.get("title") or ep_id).strip()
+    title = clean_viewer_title(str(raw.get("title") or ep_id).strip()) or str(raw.get("title") or slug).strip()
     fps = int(raw.get("fps") or 30)
     beats: list[dict[str, Any]] = []
     cursor = 0
@@ -61,7 +62,7 @@ def normalize_bundle_v6(raw: dict[str, Any], slug: str) -> dict[str, Any]:
             "startFrame": int(b.get("startFrame", cursor)),
             "durationFrames": dur,
             "visual_module": str(b.get("visual_module") or "GeoMapV5"),
-            "headline": str(b.get("headline") or title),
+            "headline": clean_viewer_title(str(b.get("headline") or title)),
         }
         for opt_key in (
             "chapter",
@@ -78,7 +79,10 @@ def normalize_bundle_v6(raw: dict[str, Any], slug: str) -> dict[str, Any]:
             "visualProps",
         ):
             if b.get(opt_key) is not None:
-                beat_out[opt_key] = b[opt_key]
+                if opt_key in ("chapter", "kicker") and isinstance(b[opt_key], str):
+                    beat_out[opt_key] = clean_viewer_title(b[opt_key])
+                else:
+                    beat_out[opt_key] = b[opt_key]
         beats.append(beat_out)
         cursor = beat_out["startFrame"] + dur
 
@@ -86,7 +90,7 @@ def normalize_bundle_v6(raw: dict[str, Any], slug: str) -> dict[str, Any]:
         "channel": channel,
         "episodeId": ep_id,
         "title": title,
-        "subtitle": str(raw.get("subtitle") or ""),
+        "subtitle": clean_viewer_title(str(raw.get("subtitle") or "")),
         "fps": fps,
         "totalFrames": max(cursor, int(raw.get("totalFrames") or cursor or 90)),
         "beats": beats,
@@ -354,36 +358,55 @@ def render_target(
     out_dir: Path,
     concurrency: int,
     props_path: Path,
+    is_dual: bool = False,
 ) -> None:
     comp_id = "ShowrunnerLong16x9" if mode == "long16x9" else "ShowrunnerShort9x16"
     suffix = "16x9" if mode == "long16x9" else "9x16"
-    out_mp4 = out_dir / f"{slug}-{suffix}.mp4"
+    clean_base = clean_filename(clean_viewer_title(str(bundle.get("title") or slug)))
+    tag = " (9x16)" if (is_dual and mode == "short9x16") else ""
+    out_mp4 = out_dir / f"{clean_base}{tag}.mp4"
     npx = "npx.cmd" if sys.platform == "win32" else "npx"
 
     props_payload = {"bundle": bundle, "mode": mode, "noMusic": False}
     props_path.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")
 
-    subprocess.run(
-        [
-            npx,
-            "remotion",
-            "render",
-            "src/index.ts",
-            comp_id,
-            str(out_mp4),
-            f"--props={props_path}",
-            f"--concurrency={concurrency}",
-        ],
-        cwd=str(STUDIO_DIR),
-        check=True,
-    )
+    # Resilient concurrency attempts with generous timeout for Chrome font/tile loads
+    attempts = [min(max(1, concurrency), 4)]
+    if attempts[0] > 2:
+        attempts.append(2)
+    last_err: Exception | None = None
+    for idx, conc in enumerate(attempts):
+        if idx > 0:
+            print(f"[RETRY] Remotion render failed, retrying with --concurrency={conc}...", flush=True)
+        try:
+            subprocess.run(
+                [
+                    npx,
+                    "remotion",
+                    "render",
+                    "src/index.ts",
+                    comp_id,
+                    str(out_mp4),
+                    f"--props={props_path}",
+                    f"--concurrency={conc}",
+                    "--timeout=90000",
+                ],
+                cwd=str(STUDIO_DIR),
+                check=True,
+            )
+            last_err = None
+            break
+        except subprocess.CalledProcessError as exc:
+            last_err = exc
+    if last_err is not None:
+        raise last_err
 
-    # Auto-render High-CTR Cover for ALL 7 expansion channels (Geo/History v5 + Biz/Sport/Teardown v4)
+    # Auto-render High-CTR Cover for ALL active Showrunner channels (Geo/History v5 + Sport v4)
     if bundle["channel"] in GEO_HIST_CHANNELS:
         cover_comp = "GeoHistoryCover-16x9" if mode == "long16x9" else "GeoHistoryCover-9x16"
     else:
         cover_comp = "ShowrunnerCoverV4-16x9" if mode == "long16x9" else "ShowrunnerCoverV4-9x16"
-    cover_png = out_dir / f"{slug}-cover-{suffix}.png"
+    cover_png = out_dir / f"{clean_base}{tag} - thumb.png"
     subprocess.run(
         [
             npx,
@@ -393,10 +416,29 @@ def render_target(
             cover_comp,
             str(cover_png),
             f"--props={props_path}",
+            "--timeout=90000",
         ],
         cwd=str(STUDIO_DIR),
         check=True,
     )
+
+    # Write clean viewer-facing publish metadata
+    meta_out = {
+        "title": clean_viewer_title(str(bundle.get("title") or slug)),
+        "subtitle": clean_viewer_title(str(bundle.get("subtitle") or "")),
+        "channel": bundle.get("channel"),
+        "format": "long" if mode == "long16x9" else "short",
+        "videoFile": out_mp4.name,
+        "thumbFile": cover_png.name,
+    }
+    meta_path = out_dir / ("publish_meta_9x16.json" if (is_dual and mode == "short9x16") else "publish_meta.json")
+    meta_path.write_text(json.dumps(meta_out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # Remove legacy slug/ID-prefixed duplicates if present
+    for legacy in (out_dir / f"{slug}-{suffix}.mp4", out_dir / f"{slug}-cover-{suffix}.png"):
+        if legacy.is_file() and legacy.resolve() != out_mp4.resolve() and legacy.resolve() != cover_png.resolve():
+            legacy.unlink(missing_ok=True)
+            print(f"[CLEAN] Removed legacy file: {legacy.name}", flush=True)
 
 
 def main() -> int:
@@ -461,8 +503,12 @@ def main() -> int:
     props_path = ep_dir / "generated" / "remotion_props_v6.json"
 
     modes = ["long16x9", "short9x16"] if args.mode == "dual" else [args.mode]
-    for m in modes:
-        render_target(args.slug, bundle, m, out_dir, args.concurrency, props_path)
+    is_dual = args.mode == "dual"
+    try:
+        for m in modes:
+            render_target(args.slug, bundle, m, out_dir, args.concurrency, props_path, is_dual=is_dual)
+    finally:
+        pub_audio.unlink(missing_ok=True)
 
     print(f"RENDER V6 COMPLETE: {out_dir}")
     return 0

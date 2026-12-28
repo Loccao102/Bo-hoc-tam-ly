@@ -1344,7 +1344,8 @@
               "action": "idle",
               "prop": "none",
               "scale": 1.1,
-              "seed": 11
+              "seed": 11,
+              "label": "Trần Hưng Đạo"
             }
           ]
         },
@@ -1360,7 +1361,8 @@
               "action": "point_up",
               "prop": "none",
               "scale": 1.12,
-              "seed": 12
+              "seed": 12,
+              "label": "Trần Hưng Đạo"
             }
           ]
         },
@@ -1377,7 +1379,8 @@
               "prop": "flag",
               "flagText": "PHÁ CƯỜNG ĐỊCH",
               "scale": 1.08,
-              "seed": 13
+              "seed": 13,
+              "label": "Trần Hưng Đạo"
             }
           ]
         }
@@ -2502,7 +2505,8 @@
               "prop": "flag",
               "flagText": "TOÀN THẮNG",
               "scale": 1.08,
-              "seed": 23
+              "seed": 23,
+              "label": "Trần Hưng Đạo"
             }
           ]
         }
@@ -2598,7 +2602,8 @@
         "action": "raise_flag",
         "mood": "happy",
         "prop": "flag",
-        "facing": 1
+        "facing": 1,
+        "label": "Trần Hưng Đạo"
       },
       "id": "b45",
       "startFrame": 25886,
@@ -3072,7 +3077,8 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.6
         }
-      ]
+      ],
+      "ctaButtons": true
     }
   ]
 }

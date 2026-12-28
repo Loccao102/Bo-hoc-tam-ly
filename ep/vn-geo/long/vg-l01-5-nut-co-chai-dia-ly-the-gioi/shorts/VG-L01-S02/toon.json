@@ -10,23 +10,23 @@
   "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 3117,
+  "totalFrames": 2047,
   "sliceSource": {
     "longId": "VG-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
     "sliceId": "VG-L01-S02",
     "startBeat": "b11",
     "endBeat": "b16",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 126.0507,
+    "endSec": 189.2879,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b11",
       "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
       "startFrame": 0,
-      "durationFrames": 586,
+      "durationFrames": 354,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "iris",
@@ -74,8 +74,8 @@
     {
       "id": "b12",
       "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
-      "startFrame": 586,
-      "durationFrames": 557,
+      "startFrame": 354,
+      "durationFrames": 352,
       "stage": "atlas_studio",
       "shot": "chalkboard_sketch",
       "transition": "whip_left",
@@ -123,8 +123,8 @@
     {
       "id": "b13",
       "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
-      "startFrame": 1143,
-      "durationFrames": 567,
+      "startFrame": 706,
+      "durationFrames": 327,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "pop_zoom",
@@ -179,8 +179,8 @@
     {
       "id": "b14",
       "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
-      "startFrame": 1710,
-      "durationFrames": 294,
+      "startFrame": 1033,
+      "durationFrames": 171,
       "stage": "quote_night",
       "shot": "closeup_bust",
       "transition": "flash",
@@ -223,8 +223,8 @@
     {
       "id": "b15",
       "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
-      "startFrame": 2004,
-      "durationFrames": 586,
+      "startFrame": 1204,
+      "durationFrames": 347,
       "stage": "atlas_studio",
       "shot": "metaphor_scale",
       "transition": "whip_right",
@@ -262,8 +262,8 @@
     {
       "id": "b16",
       "chapter": "Chương 2: Eo Biển Hormuz — Van Khóa Năng Lượng Của Thế Giới",
-      "startFrame": 2590,
-      "durationFrames": 527,
+      "startFrame": 1551,
+      "durationFrames": 347,
       "stage": "atlas_studio",
       "shot": "comic_triptych",
       "transition": "cut",
@@ -339,9 +339,48 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1898,
+      "durationFrames": 149,
+      "stage": "atlas_studio",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "5 nút cổ chai địa lý thế giới",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "5 Nút Cổ Chai Địa Lý Quyết Định Vận Mệnh Thế Giới Trong 14 Phút (Hormuz, Suez, Malacca & Việt Nam)",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

@@ -207,7 +207,7 @@
           }
         ],
         "reliefMap": {
-          "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b02_relief.jpg",
+          "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b03_relief.jpg",
           "bounds": [
             78.75,
             0.0,
@@ -371,7 +371,17 @@
             "label": "Diệt sạch giặc",
             "active": false
           }
-        ]
+        ],
+        "reliefMap": {
+          "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b04_relief.jpg",
+          "bounds": [
+            45.0,
+            -40.9799,
+            157.5,
+            66.51326
+          ],
+          "zoom": 4
+        }
       },
       "startFrame": 675
     },
@@ -573,7 +583,17 @@
             "label": "Diệt sạch giặc",
             "active": false
           }
-        ]
+        ],
+        "reliefMap": {
+          "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b05_relief.jpg",
+          "bounds": [
+            45.0,
+            -40.9799,
+            157.5,
+            66.51326
+          ],
+          "zoom": 4
+        }
       },
       "startFrame": 915
     },
@@ -765,7 +785,7 @@
           }
         ],
         "reliefMap": {
-          "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b07_relief.jpg",
+          "src": "maps/vh-s05-tran-chi-lang-1427-bay-nui-da/b08_relief.jpg",
           "bounds": [
             78.75,
             0.0,

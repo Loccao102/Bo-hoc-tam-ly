@@ -72,10 +72,12 @@ FPS = 30
 TAIL_SEC = 0.85
 MAX_SENTENCE_CHARS = 142
 
-# Add pipeline dir to path so we can cleanly reuse tts_vieneu helpers
+# Add pipeline dir to path so we can cleanly reuse tts_vieneu & title_sanitizer helpers
 PIPELINE_DIR = Path(__file__).resolve().parent
 if str(PIPELINE_DIR) not in sys.path:
     sys.path.insert(0, str(PIPELINE_DIR))
+
+from title_sanitizer import clean_filename, clean_link_target, clean_viewer_title, has_internal_id
 
 
 def load_known_cast_presets() -> set[str]:
@@ -110,6 +112,10 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
 
     if not ep_id:
         errors.append("Missing required field: id")
+    for top_field in ("title", "shortTopic"):
+        fv = bundle.get(top_field)
+        if isinstance(fv, str) and has_internal_id(fv):
+            errors.append(f"Field '{top_field}' contains forbidden internal code: '{fv}'")
     if channel not in VALID_CHANNELS:
         errors.append(f"Invalid channel '{channel}'. Expected one of: {sorted(VALID_CHANNELS)}")
     if fmt not in VALID_FORMATS:
@@ -196,7 +202,7 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
 
         # Check cast presets
         actors = b.get("actors") or []
-        has_special_cast = any(isinstance(b.get(k), dict) for k in ("splitVs", "pipHost", "chapterCard", "chalkboard", "timeline", "relationGraph", "chartHost", "archiveDesk", "tribunal", "chase", "thought", "scaleMetaphor", "tvNews")) or isinstance(b.get("panels"), list) or bool(b.get("customScene"))
+        has_special_cast = any(isinstance(b.get(k), dict) for k in ("splitVs", "pipHost", "chapterCard", "chalkboard", "timeline", "relationGraph", "chartHost", "archiveDesk", "tribunal", "chase", "thought", "scaleMetaphor", "tvNews")) or isinstance(b.get("panels"), list) or bool(b.get("customScene")) or bool(b.get("crowdPreset")) or bool(b.get("peepholeLabel"))
         if not actors and not map_spec and not has_special_cast:
             warnings.append(f"[{bid}] Beat has neither actors[] nor map.")
         for ai, act in enumerate(actors):
@@ -310,6 +316,20 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
                             errors.append(f"[shortSlice:{sid or si}] targetDay must be >= 1, got {sl['targetDay']}.")
                     except (TypeError, ValueError):
                         errors.append(f"[shortSlice:{sid or si}] targetDay must be an integer, got {sl['targetDay']}.")
+
+    # Hard Zero-Internal-ID rule on every viewer-facing beat field
+    for bi, b in enumerate(beats):
+        bid = str(b.get("id") or f"b{bi+1:02d}")
+        for bf in ("longLinkText", "hookBanner", "chapter"):
+            bv = b.get(bf)
+            if isinstance(bv, str) and has_internal_id(bv):
+                errors.append(f"[{bid}] Field '{bf}' contains forbidden internal code: '{bv}'")
+        card = b.get("card")
+        if isinstance(card, dict):
+            for cf in ("kicker", "title", "body"):
+                cv = card.get(cf)
+                if isinstance(cv, str) and has_internal_id(cv):
+                    errors.append(f"[{bid}] card.{cf} contains forbidden internal code: '{cv}'")
 
     return errors, warnings
 
@@ -621,10 +641,10 @@ def write_publish_meta(
     aligned_beats: list[dict] | None = None,
 ) -> Path:
     """Generate default high-CTR title hook ('Toàn bộ chuyện A trong N phút') + hot variants + YouTube Chapters."""
-    topic = str(bundle.get("shortTopic") or bundle.get("title") or bundle.get("id")).strip()
+    topic = clean_viewer_title(str(bundle.get("shortTopic") or bundle.get("title") or ""), strip_style_tags=True)
     mins = max(1, int(round(dur_sec / 60.0)))
     channel = str(bundle.get("channel") or "vn-lit")
-    default_title = f"Toàn bộ chuyện {topic} trong {mins} phút"
+    default_title = clean_viewer_title(str(bundle.get("title") or topic), strip_style_tags=True) or f"Toàn bộ chuyện {topic} trong {mins} phút"
 
     if channel == "vn-history":
         hot_titles = [
@@ -1182,6 +1202,42 @@ def build_render_bundle(
 
 def run_remotion(cmd_args: list[str]) -> None:
     npx_bin = shutil.which("npx") or "npx"
+    is_render = bool(cmd_args and cmd_args[0] == "render")
+    if is_render and not any(a.startswith("--timeout=") for a in cmd_args):
+        cmd_args = list(cmd_args) + ["--timeout=90000"]
+    conc_arg_idx = next((i for i, a in enumerate(cmd_args) if a.startswith("--concurrency=")), -1)
+    if is_render and conc_arg_idx >= 0:
+        orig_c = int(cmd_args[conc_arg_idx].split("=", 1)[1])
+        is_long = "ToonLong-16x9" in cmd_args
+        if is_long:
+            orig_c = min(orig_c, 3)
+            attempts = [max(1, orig_c)]
+            if 2 < min(attempts):
+                attempts.append(2)
+        else:
+            orig_c = min(orig_c, 4)
+            attempts = [max(1, orig_c)]
+            for fallback in (3, 2):
+                if fallback < min(attempts):
+                    attempts.append(fallback)
+        last_err: subprocess.CalledProcessError | None = None
+        for idx, c in enumerate(attempts):
+            cur_args = list(cmd_args)
+            cur_args[conc_arg_idx] = f"--concurrency={c}"
+            full_cmd = [npx_bin, "remotion"] + cur_args
+            if idx > 0:
+                print(f"[retry] Remotion exited {last_err.returncode if last_err else '?'}, retrying with --concurrency={c}...", flush=True)
+            print("Running:", " ".join(full_cmd))
+            try:
+                subprocess.run(full_cmd, cwd=str(STUDIO_DIR), check=True)
+                return
+            except subprocess.CalledProcessError as exc:
+                last_err = exc
+                if exc.returncode not in (3221225477, -1073741819, 1) or idx == len(attempts) - 1:
+                    raise
+        if last_err:
+            raise last_err
+        return
     full_cmd = [npx_bin, "remotion"] + cmd_args
     print("Running:", " ".join(full_cmd))
     subprocess.run(full_cmd, cwd=str(STUDIO_DIR), check=True)
@@ -1202,6 +1258,7 @@ def main() -> None:
     ap.add_argument("--skip-tts", action="store_true", help="Reuse existing narration_toon.wav or render silent preview")
     ap.add_argument("--no-cache", action="store_true", help="Ignore per-beat SHA256 TTS cache and re-synthesize all beats")
     ap.add_argument("--no-sfx", action="store_true", help="Skip procedural beat SFX mixing")
+    ap.add_argument("--no-shorts", action="store_true", help="For Long episodes, skip auto-slicing & rendering companion 9:16 Shorts into outputs/shorts/")
     ap.add_argument("--still-frames", help="Comma-separated frame indices to render preview PNG stills instead of MP4")
     ap.add_argument("--out", help="Custom output MP4 path")
     args = ap.parse_args()
@@ -1265,14 +1322,67 @@ def main() -> None:
             print(f"Rendered still: {still_path}")
         return
 
-    out_mp4 = Path(args.out).resolve() if args.out else out_dir / f"{ep_dir.name}-toon-hai-dang.mp4"
+    clean_stem = clean_filename(str(render_bundle.get("title") or render_bundle.get("shortTopic") or ep_dir.name))
+    out_mp4 = Path(args.out).resolve() if args.out else out_dir / f"{clean_stem}.mp4"
+    print(f"[PROGRESS stage=render_video pct=50] Rendering {out_mp4.name}...", flush=True)
     run_remotion([
         "render", "src/index.ts", comp_id, str(out_mp4),
         f"--props={props_path}",
         f"--concurrency={args.concurrency}",
     ])
     size_mb = out_mp4.stat().st_size / (1024 * 1024) if out_mp4.exists() else 0.0
+
+    # Clean up staging WAV from studio/public/audio/ so Remotion bundle stays fast & light
+    audio_rel = str(render_bundle.get("audioSrc") or "")
+    if audio_rel.startswith("audio/"):
+        stage_wav = STUDIO_DIR / "public" / audio_rel
+        if stage_wav.is_file():
+            try:
+                stage_wav.unlink()
+            except Exception:
+                pass
+
+    # Auto-clean legacy slug-named duplicate MP4s once clean-titled MP4 is verified (>1 MB)
+    if out_mp4.is_file() and out_mp4.stat().st_size > 1_000_000:
+        for legacy_name in (
+            f"{ep_dir.name}-16x9.mp4",
+            f"{ep_dir.name}-9x16.mp4",
+            f"{ep_dir.name}-toon-hai-dang.mp4",
+        ):
+            leg = out_dir / legacy_name
+            if leg.is_file() and leg.resolve() != out_mp4.resolve():
+                try:
+                    leg.unlink()
+                    print(f"Removed legacy duplicate: {leg.name}")
+                except Exception:
+                    pass
+
+    # Export clean-titled thumbnail from a crisp early frame (zero internal IDs)
+    thumb_png = out_mp4.with_name(f"{out_mp4.stem} - thumb.png")
+    try:
+        subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-ss", "00:00:02", "-i", str(out_mp4), "-frames:v", "1", str(thumb_png)],
+            check=True,
+        )
+    except Exception:
+        pass
+
     print(f"\nDONE! Rendered {out_mp4} ({size_mb:.1f} MB)")
+
+    # Unified 1-Command Factory: Long Toon -> Auto Companion 9:16 Shorts in outputs/shorts/
+    if render_bundle.get("format") == "long" and not args.no_shorts:
+        print(f"[PROGRESS stage=shorts pct=78] Slicing & rendering companion 9:16 Shorts -> {out_dir / 'shorts'}...", flush=True)
+        slice_script = PIPELINE_DIR / "slice_long_to_shorts.py"
+        slice_cmd = [
+            sys.executable, str(slice_script), str(toon_path),
+            "--render", f"--concurrency={args.concurrency}",
+        ]
+        if args.no_sfx:
+            slice_cmd.append("--no-sfx")
+        try:
+            subprocess.run(slice_cmd, cwd=str(ROOT), check=True)
+        except Exception as exc:
+            print(f"[WARN] Companion Shorts batch finished with error: {exc}", file=sys.stderr)
 
 
 if __name__ == "__main__":

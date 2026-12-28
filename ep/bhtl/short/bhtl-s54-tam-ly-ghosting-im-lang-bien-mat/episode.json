@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Tâm lý \"Ghosting\": Vì sao đang mập mờ ngọt xớt lại bỗng im lặng bốc hơi không một câu tạm biệt?",
-    "hudTitle": "BHTL-S54 · Tâm Lý Ghosting",
+    "hudTitle": "Tâm Lý Ghosting",
     "coverTitle": "ĐANG MẬP MỜ NGỌT XỚT · SAO BỖNG BỐC HƠI KHÔNG MỘT LỜI?",
     "coverHighlight": "TÂM LÝ GHOSTING!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S54",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Gili Freedman et al. (2019, JSPR · 2 Nghiên cứu, N = 1.301)",
     "coverPhoto": "art/experiments/empty_street_night.jpg",
     "coverMood": "worried",
@@ -26,7 +26,7 @@
     "subtitle": "Không phải lúc nào họ cũng vô cảm — phần lớn vì họ quá sợ đối mặt!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S54",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Trên đời này có một kiểu kết thúc đau gấp mười lần câu \"mình không hợp nhau\": đó là hôm qua hai người vẫn đang mập mờ ngọt như mía lùi, nhắn tin chúc ngủ ngon tới tận một giờ sáng — vậy mà từ sáng nay trở đi, tin nhắn của bạn chỉ còn dòng chữ đã seen không rep, hoặc thậm chí chẳng thèm mở xem. Không cãi vã, không tạm biệt, người kia bốc hơi như chưa từng tồn tại! Tâm lý học gọi thẳng đó là Ghosting.",
       "sayTts": "Trên đời này có một kiểu kết thúc đau gấp mười lần câu \"mình không hợp nhau\": đó là hôm qua hai người vẫn đang mập mờ ngọt như mía lùi, nhắn tin chúc ngủ ngon tới tận một giờ sáng — vậy mà từ sáng nay trở đi, tin nhắn của bạn chỉ còn dòng chữ đã <en>seen</en> không <en>rep</en>, hoặc thậm chí chẳng thèm mở xem. Không cãi vã, không tạm biệt, người kia bốc hơi như chưa từng tồn tại! Tâm lý học gọi thẳng đó là <en>Ghosting</en>.",
       "headline": "HÔM QUA CÒN MẬP MỜ CHÚC NGỦ NGON · HÔM NAY SEEN KHÔNG REP RỒI BỐC HƠI?",
-      "kicker": "NỖI ĐAU KHÔNG LỜI GIẢI THÍCH · BHTL-S54",
+      "kicker": "NỖI ĐAU KHÔNG LỜI GIẢI THÍCH",
       "stamp": null,
       "stampTone": "red",
       "mood": "worried",

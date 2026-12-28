@@ -26,6 +26,7 @@ from pathlib import Path
 
 from audio_v3 import write_srt
 from qa_gate import run_qa
+from title_sanitizer import clean_filename, clean_viewer_title
 
 ROOT = Path(__file__).resolve().parents[1]
 STUDIO = ROOT / "studio"
@@ -98,20 +99,9 @@ def render_outro_piano_wav(dest: Path, dur_s: float = 4.0, is_sleep: bool = Fals
     write_wav_stereo(dest, bed, sr=SR)
 
 
-def safe_episode_filename(ep_id: str, title: str, max_len: int = 92) -> str:
-    """Create a clean Windows/Drive-safe readable Vietnamese filename from episode ID & title."""
-    t = (title or ep_id or "episode").strip()
-    t = t.replace(":", " -").replace("—", "-").replace("–", "-").replace("/", "-").replace("\\", "-")
-    t = re.sub(r'[*?"<>|]', "", t)
-    t = re.sub(r"\s+", " ", t).strip(" .-")
-    prefix = (ep_id or "").strip()
-    if prefix and not t.upper().startswith(prefix.upper()):
-        full = f"{prefix} - {t}"
-    else:
-        full = t
-    if len(full) > max_len:
-        full = full[:max_len].rsplit(" ", 1)[0].rstrip(" .-")
-    return full
+def safe_episode_filename(ep_id: str, title: str, max_len: int = 88) -> str:
+    """Create a clean Windows/Drive-safe filename from pure video title (zero internal ID prefix)."""
+    return clean_filename(clean_viewer_title(title or ep_id or "video"), max_len=max_len)
 
 
 def main() -> None:
@@ -128,6 +118,60 @@ def main() -> None:
     script = args.script.resolve()
     if not script.is_file():
         ap.error(f"Script not found: {script}")
+
+    # Smart unified router: Sleep Mode v2 OR ToonEngine v5 (Long -> Auto Companion Shorts!)
+    probe_dir: Path | None = None
+    probe_slug = ""
+    if script.suffix.lower() == ".json":
+        probe_dir = script.parent
+        probe_slug = probe_dir.name
+    else:
+        raw_head = script.read_text(encoding="utf-8", errors="ignore")
+        m_slug = re.search(r"^\s*slug:\s*['\"]?([^\r\n'\"]+)", raw_head, re.MULTILINE)
+        if m_slug:
+            probe_slug = m_slug.group(1).strip()
+        else:
+            m_md_slug = re.search(r"\*\*Slug:\*\*\s*`([^`]+)`", raw_head)
+            probe_slug = m_md_slug.group(1).strip() if m_md_slug else script.stem
+        try:
+            cand_dir = resolve_episode_dir(probe_slug)
+            if cand_dir.is_dir():
+                probe_dir = cand_dir
+        except Exception:
+            probe_dir = None
+
+    if probe_dir is not None and args.mode in ("full_pipeline", "short_only"):
+        # 1. Sleep Mode v2 Router (>15 min 16:9 + Auto 9:16 Companion Shorts)
+        ep_json_p = probe_dir / "episode.json"
+        ep_meta_id = ""
+        if ep_json_p.is_file():
+            try:
+                ep_meta_id = str(json.loads(ep_json_p.read_text(encoding="utf-8")).get("episodeId") or "")
+            except Exception:
+                ep_meta_id = ""
+        if "sleep" in probe_slug.lower() or "sleep" in ep_meta_id.lower():
+            emit_progress("sleep_router", 12, f"Routing Sleep Mode v2 -> {probe_slug}")
+            cmd = [sys.executable, ROOT / "pipeline" / "render_sleep_v1.py", probe_slug]
+            if args.skip_tts:
+                cmd.append("--skip-tts")
+            run(cmd, cwd=ROOT)
+            emit_progress("done", 100, "Sleep Long + Companion Shorts complete!")
+            return
+
+        # 2. ToonEngine v5 Router (Long -> Auto 5-7 Companion Shorts into outputs/shorts/)
+        toon_full = probe_dir / "toon_full.json"
+        toon_single = probe_dir / "toon.json"
+        chosen_toon = toon_full if toon_full.is_file() else (toon_single if toon_single.is_file() else None)
+        if chosen_toon is not None:
+            emit_progress("toon_router", 12, f"Routing ToonEngine v5 -> {chosen_toon.name}")
+            cmd = [sys.executable, ROOT / "pipeline" / "render_toon.py", chosen_toon, "--concurrency", str(args.concurrency)]
+            if args.skip_tts:
+                cmd.append("--skip-tts")
+            if args.mode == "short_only":
+                cmd.append("--no-shorts")
+            run(cmd, cwd=ROOT)
+            emit_progress("done", 100, "Toon episode + Companion Shorts complete!")
+            return
 
     if script.suffix.lower() == ".json":
         emit_progress("import_dsl", 8, f"Using prebuilt {script.name}")

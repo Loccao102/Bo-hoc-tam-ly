@@ -18,7 +18,12 @@
       "headline": "300 Spartans Alone? The Myth Erased 7,000 Greeks",
       "statCallout": "7,000 GREEKS · 15M PASS",
       "narration": "Three hundred Spartans stood alone at Thermopylae? That famous myth erases seven thousand Greek soldiers — and the lethal terrain trick that actually stalled an empire.",
-      "highlight_words": ["seven", "thousand", "myth", "terrain"],
+      "highlight_words": [
+        "seven",
+        "thousand",
+        "myth",
+        "terrain"
+      ],
       "asset_path": "art/gh-s02-battle-of-thermopylae-480bc-beyond-300/david_leonidas.jpg",
       "cutout_path": "art/gh-s02-battle-of-thermopylae-480bc-beyond-300/leonidas_bust_cutout.png",
       "source_credit": "Musée du Louvre · David (1814) & Sparta Museum Hoplite Bust (PD)",
@@ -36,31 +41,114 @@
       "headline": "Xerxes Marched an Empire Down the Coast",
       "statCallout": "100,000+ PERSIANS INVADE",
       "narration": "In 480 BC, Persian King Xerxes marched over one hundred thousand troops south into Greece, expecting an effortless conquest.",
-      "highlight_words": ["Xerxes", "hundred", "thousand", "Greece"],
+      "highlight_words": [
+        "Xerxes",
+        "hundred",
+        "thousand",
+        "Greece"
+      ],
       "visualProps": {
         "projection": "mercator",
-        "fromCenter": [25.5, 40.2],
-        "center": [22.6, 38.75],
+        "fromCenter": [
+          25.5,
+          40.2
+        ],
+        "center": [
+          22.6,
+          38.75
+        ],
         "fromScale": 1450,
         "scale": 3800,
-        "highlightIsoCodes": ["300"],
-        "dangerIsoCodes": ["792", "364"],
+        "highlightIsoCodes": [
+          "300"
+        ],
+        "dangerIsoCodes": [
+          "792",
+          "364"
+        ],
         "pins": [
-          { "lon": 22.536, "lat": 38.796, "label": "THERMOPYLAE PASS", "tag": "15M CHOKE", "isDanger": false },
-          { "lon": 23.727, "lat": 37.984, "label": "ATHENS", "tag": "EVACUATION", "isDanger": false }
+          {
+            "lon": 22.536,
+            "lat": 38.796,
+            "label": "THERMOPYLAE PASS",
+            "tag": "15M CHOKE",
+            "isDanger": false
+          },
+          {
+            "lon": 23.727,
+            "lat": 37.984,
+            "label": "ATHENS",
+            "tag": "EVACUATION",
+            "isDanger": false
+          }
         ],
         "routes": [
-          { "from": [26.4, 40.1], "via": [23.5, 40.5], "to": [22.58, 38.82], "label": "XERXES INVASION", "color": "#EF4444", "movingIcon": "army" },
-          { "from": [22.43, 37.07], "to": [22.52, 38.78], "label": "GREEK COALITION", "color": "#D4AF37", "movingIcon": "army" }
+          {
+            "from": [
+              26.4,
+              40.1
+            ],
+            "via": [
+              23.5,
+              40.5
+            ],
+            "to": [
+              22.58,
+              38.82
+            ],
+            "label": "XERXES INVASION",
+            "color": "#EF4444",
+            "movingIcon": "army"
+          },
+          {
+            "from": [
+              22.43,
+              37.07
+            ],
+            "to": [
+              22.52,
+              38.78
+            ],
+            "label": "GREEK COALITION",
+            "color": "#D4AF37",
+            "movingIcon": "army"
+          }
         ],
         "clashes": [
-          { "lon": 22.536, "lat": 38.796, "label": "HOT GATES", "delayFrames": 48 }
+          {
+            "lon": 22.536,
+            "lat": 38.796,
+            "label": "HOT GATES",
+            "delayFrames": 48
+          }
         ],
         "phases": [
-          { "timeTag": "DAY 0", "label": "Persian March", "active": true },
-          { "timeTag": "DAY 1-2", "label": "Phalanx Wall", "active": false },
-          { "timeTag": "DAY 3", "label": "Goat Path", "active": false }
-        ]
+          {
+            "timeTag": "DAY 0",
+            "label": "Persian March",
+            "active": true
+          },
+          {
+            "timeTag": "DAY 1-2",
+            "label": "Phalanx Wall",
+            "active": false
+          },
+          {
+            "timeTag": "DAY 3",
+            "label": "Goat Path",
+            "active": false
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b02_relief.jpg",
+          "bounds": [
+            -22.5,
+            0.0,
+            67.5,
+            74.01954
+          ],
+          "zoom": 4
+        }
       }
     },
     {
@@ -72,7 +160,12 @@
       "headline": "A 15-Meter Funnel Deleted Persian Numbers",
       "statCallout": "SHEER CLIFFS VS THE SEA",
       "narration": "Instead, Spartan King Leonidas anchored his line inside the Hot Gates — a coastal choke point barely fifteen meters wide between sheer cliffs and the sea.",
-      "highlight_words": ["Leonidas", "fifteen", "meters", "cliffs"],
+      "highlight_words": [
+        "Leonidas",
+        "fifteen",
+        "meters",
+        "cliffs"
+      ],
       "visualProps": {
         "battlefield": {
           "terrainVariant": "chilang",
@@ -97,8 +190,18 @@
               "width": 230,
               "height": 54,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 240, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 420, "rot": 0 }
+                {
+                  "t": 0.0,
+                  "x": 500,
+                  "y": 240,
+                  "rot": 0
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 420,
+                  "rot": 0
+                }
               ]
             },
             {
@@ -109,23 +212,72 @@
               "width": 210,
               "height": 46,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 540, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 530, "rot": 0 }
+                {
+                  "t": 0.0,
+                  "x": 500,
+                  "y": 540,
+                  "rot": 0
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 530,
+                  "rot": 0
+                }
               ]
             }
           ],
           "arrows": [
-            { "from": [500, 290], "to": [500, 465], "label": "BOTTLENECK", "color": "#EF4444", "delayFrames": 14 }
+            {
+              "from": [
+                500,
+                290
+              ],
+              "to": [
+                500,
+                465
+              ],
+              "label": "BOTTLENECK",
+              "color": "#EF4444",
+              "delayFrames": 14
+            }
           ],
           "clashes": [
-            { "x": 500, "y": 485, "label": "PHALANX LOCK", "delayFrames": 30 }
+            {
+              "x": 500,
+              "y": 485,
+              "label": "PHALANX LOCK",
+              "delayFrames": 30
+            }
           ]
         },
         "phases": [
-          { "timeTag": "DAY 0", "label": "Persian March", "active": false },
-          { "timeTag": "DAY 1-2", "label": "Phalanx Wall", "active": true },
-          { "timeTag": "DAY 3", "label": "Goat Path", "active": false }
-        ]
+          {
+            "timeTag": "DAY 0",
+            "label": "Persian March",
+            "active": false
+          },
+          {
+            "timeTag": "DAY 1-2",
+            "label": "Phalanx Wall",
+            "active": true
+          },
+          {
+            "timeTag": "DAY 3",
+            "label": "Goat Path",
+            "active": false
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b03_relief.jpg",
+          "bounds": [
+            -22.5,
+            -21.94305,
+            90.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
       }
     },
     {
@@ -137,16 +289,40 @@
       "headline": "Who Actually Held the Hot Gates?",
       "statCallout": "SPARTANS WERE 4% OF THE LINE",
       "narration": "Inside that stone funnel, Persian cavalry and overwhelming numbers became useless. Rotating Greek phalanxes formed an overlapping wall of bronze shields and two-meter spears, slaughtering wave after wave of Persia's elite Immortals for two straight days.",
-      "highlight_words": ["funnel", "shields", "spears", "Immortals"],
+      "highlight_words": [
+        "funnel",
+        "shields",
+        "spears",
+        "Immortals"
+      ],
       "visualProps": {
         "title": "GREEK COALITION AT THERMOPYLAE (480 BC)",
         "subtitle": "HERODOTUS BOOK VII · APPROXIMATE CONTINGENTS",
         "unit": "TROOPS",
         "bars": [
-          { "label": "Peloponnesian Hoplites", "value": 3100, "displayValue": "~3,100" },
-          { "label": "Locrians & Phocians", "value": 2000, "displayValue": "~2,000" },
-          { "label": "Thespians & Thebans", "value": 1100, "displayValue": "1,100", "highlight": true },
-          { "label": "Spartan Spartiates", "value": 300, "displayValue": "300", "isDanger": true, "note": "Vanguard command" }
+          {
+            "label": "Peloponnesian Hoplites",
+            "value": 3100,
+            "displayValue": "~3,100"
+          },
+          {
+            "label": "Locrians & Phocians",
+            "value": 2000,
+            "displayValue": "~2,000"
+          },
+          {
+            "label": "Thespians & Thebans",
+            "value": 1100,
+            "displayValue": "1,100",
+            "highlight": true
+          },
+          {
+            "label": "Spartan Spartiates",
+            "value": 300,
+            "displayValue": "300",
+            "isDanger": true,
+            "note": "Vanguard command"
+          }
         ]
       },
       "keypoints": [
@@ -163,7 +339,11 @@
       "headline": "A Local Goat Track Broke the Stalemate",
       "statCallout": "EPHIALTES GUIDED THE IMMORTALS",
       "narration": "Then a local traitor named Ephialtes showed Xerxes a hidden goat track over Mount Kallidromo.",
-      "highlight_words": ["Ephialtes", "Xerxes", "Kallidromo"],
+      "highlight_words": [
+        "Ephialtes",
+        "Xerxes",
+        "Kallidromo"
+      ],
       "asset_path": "art/gh-s02-battle-of-thermopylae-480bc-beyond-300/thermopylae_pass.jpg",
       "source_credit": "Thermopylae Ancient Coastline · Wikimedia Commons (CC/PD)",
       "visualProps": {
@@ -180,7 +360,13 @@
       "headline": "1,400 Warriors Stayed to Buy Time",
       "statCallout": "300 SPARTANS + 700 THESPIANS + 400 THEBANS",
       "narration": "Outflanked, Leonidas dismissed most allies and stayed behind with his three hundred Spartans, seven hundred Thespians, and four hundred Thebans to buy Greece time to evacuate Athens.",
-      "highlight_words": ["three", "hundred", "seven", "hundred", "evacuate"],
+      "highlight_words": [
+        "three",
+        "hundred",
+        "seven",
+        "hundred",
+        "evacuate"
+      ],
       "visualProps": {
         "battlefield": {
           "terrainVariant": "chilang",
@@ -188,7 +374,13 @@
           "leftCliffLabel": "ANOPAIA FLANK",
           "rightCliffLabel": "MALIAN GULF",
           "swampLabel": "REARGUARD STAND",
-          "encirclement": { "cx": 500, "cy": 525, "rx": 165, "ry": 120, "label": "1,400 REARGUARD" },
+          "encirclement": {
+            "cx": 500,
+            "cy": 525,
+            "rx": 165,
+            "ry": 120,
+            "label": "1,400 REARGUARD"
+          },
           "forceTicker": {
             "allyName": "REARGUARD",
             "allyStart": 1400,
@@ -204,8 +396,18 @@
               "unitType": "infantry",
               "width": 200,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 290, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 425, "rot": 0 }
+                {
+                  "t": 0.0,
+                  "x": 500,
+                  "y": 290,
+                  "rot": 0
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 425,
+                  "rot": 0
+                }
               ]
             },
             {
@@ -215,8 +417,18 @@
               "strength": "1,400 MEN",
               "width": 170,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 530, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 530, "width": 120 }
+                {
+                  "t": 0.0,
+                  "x": 500,
+                  "y": 530,
+                  "rot": 0
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 530,
+                  "width": 120
+                }
               ]
             },
             {
@@ -225,23 +437,73 @@
               "unitType": "ambush",
               "width": 150,
               "keyframes": [
-                { "t": 0.0, "x": 270, "y": 750, "rot": -25 },
-                { "t": 1.0, "x": 500, "y": 645, "rot": 0 }
+                {
+                  "t": 0.0,
+                  "x": 270,
+                  "y": 750,
+                  "rot": -25
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 645,
+                  "rot": 0
+                }
               ]
             }
           ],
           "arrows": [
-            { "from": [265, 745], "to": [465, 650], "label": "GOAT TRACK", "color": "#EF4444", "dashed": true, "delayFrames": 14 }
+            {
+              "from": [
+                265,
+                745
+              ],
+              "to": [
+                465,
+                650
+              ],
+              "label": "GOAT TRACK",
+              "color": "#EF4444",
+              "dashed": true,
+              "delayFrames": 14
+            }
           ],
           "clashes": [
-            { "x": 500, "y": 525, "label": "LAST STAND", "delayFrames": 32 }
+            {
+              "x": 500,
+              "y": 525,
+              "label": "LAST STAND",
+              "delayFrames": 32
+            }
           ]
         },
         "phases": [
-          { "timeTag": "DAY 1-2", "label": "Phalanx Wall", "active": false },
-          { "timeTag": "DAY 3", "label": "Goat Path", "active": true },
-          { "timeTag": "AFTER", "label": "Salamis Win", "active": false }
-        ]
+          {
+            "timeTag": "DAY 1-2",
+            "label": "Phalanx Wall",
+            "active": false
+          },
+          {
+            "timeTag": "DAY 3",
+            "label": "Goat Path",
+            "active": true
+          },
+          {
+            "timeTag": "AFTER",
+            "label": "Salamis Win",
+            "active": false
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b06_relief.jpg",
+          "bounds": [
+            -22.5,
+            -21.94305,
+            90.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
       }
     },
     {
@@ -253,7 +515,11 @@
       "headline": "Why the Delay Saved Greece at Sea",
       "statCallout": "STRATEGIC TIME BOUGHT",
       "narration": "Thermopylae wasn't magic — it was geometry that bought Greece time to win at sea.",
-      "highlight_words": ["geometry", "time", "sea"],
+      "highlight_words": [
+        "geometry",
+        "time",
+        "sea"
+      ],
       "visualProps": {
         "masthead": "CHRONOS ARCHIVE · HERODOTUS VII",
         "date": "480 BC",
@@ -273,7 +539,11 @@
       "headline": "Geometry Beat Numbers at the Hot Gates",
       "statCallout": "WHAT BATTLE IS NEXT?",
       "narration": "Drop a like, subscribe to Chronos and Crown, and tell us in the comments which ancient battle you want decoded next.",
-      "highlight_words": ["like", "subscribe", "comments"],
+      "highlight_words": [
+        "like",
+        "subscribe",
+        "comments"
+      ],
       "asset_path": "art/gh-s02-battle-of-thermopylae-480bc-beyond-300/xerxes_relief.jpg",
       "source_credit": "Persepolis Relief · National Museum of Iran (PD)",
       "visualProps": {

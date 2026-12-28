@@ -45,7 +45,7 @@ export const ShowrunnerCoverV4: React.FC<ShowrunnerCoverV4Props> = ({
 
   const titleText = headlineOverride || firstBeat?.headline || bundle.title;
   const kickerText = kickerOverride || firstBeat?.kicker || theme.name.toUpperCase();
-  const badgeText = statBadge || firstBeat?.statCallout || bundle.episodeId;
+  const badgeText = statBadge || firstBeat?.statCallout || theme.name.toUpperCase();
 
   /* ------------------------------------------------------------------------ */
   /* 0. BÒ HỌC VĂN (vn-lit) — Aged Cream Literary Editorial Cover             */

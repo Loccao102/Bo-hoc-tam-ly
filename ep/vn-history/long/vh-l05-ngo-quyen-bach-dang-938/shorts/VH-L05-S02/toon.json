@@ -10,23 +10,23 @@
   "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 3079,
+  "totalFrames": 2070,
   "sliceSource": {
     "longId": "VH-L05",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
     "sliceId": "VH-L05-S02",
     "startBeat": "b10",
     "endBeat": "b15",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 109.2957,
+    "endSec": 173.1362,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b10",
       "chapter": "Chương 2: Nhát Dao Phản Bội Của Kiều Công Tiễn",
       "startFrame": 0,
-      "durationFrames": 525,
+      "durationFrames": 314,
       "stage": "quote_night",
       "shot": "peephole_pov",
       "transition": "iris",
@@ -72,8 +72,8 @@
     {
       "id": "b11",
       "chapter": "Chương 2: Nhát Dao Phản Bội Của Kiều Công Tiễn",
-      "startFrame": 525,
-      "durationFrames": 516,
+      "startFrame": 314,
+      "durationFrames": 325,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "whip_left",
@@ -119,8 +119,8 @@
     {
       "id": "b12",
       "chapter": "Chương 2: Nhát Dao Phản Bội Của Kiều Công Tiễn",
-      "startFrame": 1041,
-      "durationFrames": 481,
+      "startFrame": 639,
+      "durationFrames": 306,
       "stage": "quote_night",
       "shot": "flashback_sepia",
       "transition": "flash",
@@ -176,8 +176,8 @@
     {
       "id": "b13",
       "chapter": "Chương 2: Nhát Dao Phản Bội Của Kiều Công Tiễn",
-      "startFrame": 1522,
-      "durationFrames": 525,
+      "startFrame": 945,
+      "durationFrames": 331,
       "stage": "atlas_studio",
       "shot": "relation_graph",
       "transition": "pop_zoom",
@@ -278,8 +278,8 @@
     {
       "id": "b14",
       "chapter": "Chương 2: Nhát Dao Phản Bội Của Kiều Công Tiễn",
-      "startFrame": 2047,
-      "durationFrames": 516,
+      "startFrame": 1276,
+      "durationFrames": 326,
       "stage": "binh_than_dock",
       "shot": "split_vs",
       "transition": "whip_right",
@@ -342,8 +342,8 @@
     {
       "id": "b15",
       "chapter": "Chương 2: Nhát Dao Phản Bội Của Kiều Công Tiễn",
-      "startFrame": 2563,
-      "durationFrames": 516,
+      "startFrame": 1602,
+      "durationFrames": 315,
       "stage": "quote_night",
       "shot": "court_tribunal",
       "transition": "pop_zoom",
@@ -387,9 +387,48 @@
         },
         "headline": "PHIÊN XỬ TỘI PHẢN QUỐC",
         "verdictBadge": "CÕNG RẮN CẮN GÀ NHÀ"
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1917,
+      "durationFrames": 153,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Ngô Quyền & Bạch Đằng 938",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút: Màn Bẫy Thủy Triều Chấm Dứt 1.000 Năm Bắc Thuộc",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

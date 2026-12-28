@@ -2,10 +2,20 @@
   "id": "VG-S01",
   "channel": "vn-geo",
   "format": "short",
-  "title": "Eo biển Malacca: Nút thắt vàng & lợi thế Biển Đông của Việt Nam (Hoạt hình Chubby Ink)",
+  "title": "Eo biển Malacca: Nút thắt vàng & lợi thế Biển Đông của Việt Nam",
   "longHubId": "VG-L01",
   "sourceCredit": "Bản đồ: Natural Earth / world-atlas 50m · Số liệu: U.S. EIA",
-  "english_terms": ["Malacca", "Singapore", "Malaysia", "Indonesia", "Sumatra", "Phillips", "Sunda", "Lombok", "container"],
+  "english_terms": [
+    "Malacca",
+    "Singapore",
+    "Malaysia",
+    "Indonesia",
+    "Sumatra",
+    "Phillips",
+    "Sunda",
+    "Lombok",
+    "container"
+  ],
   "beats": [
     {
       "id": "b01",
@@ -17,7 +27,10 @@
       "sfx": "gong",
       "narration": "Một khe biển hẹp đúng hai phẩy tám cây số có thể làm cả châu Á đứng hình! Trong ba giây, đố bạn đó là eo biển nào?",
       "pauseAfter": 0.75,
-      "burstColors": { "bg": "#0C4A6E", "ray": "#38BDF8" },
+      "burstColors": {
+        "bg": "#0C4A6E",
+        "ray": "#38BDF8"
+      },
       "card": {
         "type": "quote_quiz",
         "kicker": "ĐỐ BẠN TRONG 3 GIÂY · ĐỊA LÝ THẾ GIỚI",
@@ -25,12 +38,33 @@
         "badge": "EO BIỂN NÀO ĐÂY?"
       },
       "actors": [
-        { "preset": "bo_dia_ly", "x": 540, "scale": 2.85, "mood": "thinking", "action": "point_up", "prop": "globe", "talk": true, "seed": 1 }
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "scale": 2.85,
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "globe",
+          "talk": true,
+          "seed": 1
+        }
       ],
       "fx": {
         "reactions": [
-          { "x": 250, "y": 840, "text": "?", "color": "#FACC15", "scale": 1.3 },
-          { "x": 830, "y": 820, "text": "?", "color": "#38BDF8", "scale": 1.25 }
+          {
+            "x": 250,
+            "y": 840,
+            "text": "?",
+            "color": "#FACC15",
+            "scale": 1.3
+          },
+          {
+            "x": 830,
+            "y": 820,
+            "text": "?",
+            "color": "#38BDF8",
+            "scale": 1.25
+          }
         ]
       }
     },
@@ -46,18 +80,59 @@
       "pauseAfter": 0.3,
       "map": {
         "region": "malacca",
-        "center": [103.8, 7.6],
+        "center": [
+          103.8,
+          7.6
+        ],
         "scale": 1100,
-        "highlightIsoCodes": ["704"],
-        "dangerIsoCodes": ["702"],
+        "highlightIsoCodes": [
+          "704"
+        ],
+        "dangerIsoCodes": [
+          "702"
+        ],
         "showVietnamIslands": true,
-        "route": [[95.0, 6.2], [101.2, 2.8], [103.8, 1.3], [110.8, 10.8], [114.2, 21.5]],
+        "route": [
+          [
+            95.0,
+            6.2
+          ],
+          [
+            101.2,
+            2.8
+          ],
+          [
+            103.8,
+            1.3
+          ],
+          [
+            110.8,
+            10.8
+          ],
+          [
+            114.2,
+            21.5
+          ]
+        ],
         "routeColor": "#DC2626",
         "titleBadge": "EO BIỂN MALACCA · NÚT THẮT CHÂU Á",
         "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
         "pins": [
-          { "label": "Malacca (2,8 km)", "lon": 102.2, "lat": 2.1, "isDanger": true, "dx": -146, "dy": -30 },
-          { "label": "Singapore", "lon": 103.82, "lat": 1.35, "dx": 14, "dy": 14 }
+          {
+            "label": "Malacca (2,8 km)",
+            "lon": 102.2,
+            "lat": 2.1,
+            "isDanger": true,
+            "dx": -146,
+            "dy": -30
+          },
+          {
+            "label": "Singapore",
+            "lon": 103.82,
+            "lat": 1.35,
+            "dx": 14,
+            "dy": 14
+          }
         ]
       },
       "pipHost": {
@@ -90,7 +165,14 @@
           "sfxText": "ĐÔNG!",
           "sfxColor": "#F59E0B",
           "actors": [
-            { "preset": "thuyen_truong", "dx": -0.2, "mood": "shocked", "action": "panic_wave", "facing": 1, "seed": 11 }
+            {
+              "preset": "thuyen_truong",
+              "dx": -0.2,
+              "mood": "shocked",
+              "action": "panic_wave",
+              "facing": 1,
+              "seed": 11
+            }
           ]
         },
         {
@@ -100,7 +182,16 @@
           "sfxText": "NÓNG!",
           "sfxColor": "#FACC15",
           "actors": [
-            { "preset": "bo_dia_ly", "dx": -0.2, "mood": "sweat_panic", "action": "point_up", "prop": "globe", "facing": 1, "talk": true, "seed": 12 }
+            {
+              "preset": "bo_dia_ly",
+              "dx": -0.2,
+              "mood": "sweat_panic",
+              "action": "point_up",
+              "prop": "globe",
+              "facing": 1,
+              "talk": true,
+              "seed": 12
+            }
           ]
         },
         {
@@ -110,7 +201,14 @@
           "sfxText": "ĐẮT!",
           "sfxColor": "#DC2626",
           "actors": [
-            { "preset": "ban_hoc_dia", "dx": -0.2, "mood": "shocked", "action": "shrug", "facing": 1, "seed": 13 }
+            {
+              "preset": "ban_hoc_dia",
+              "dx": -0.2,
+              "mood": "shocked",
+              "action": "shrug",
+              "facing": 1,
+              "seed": 13
+            }
           ]
         }
       ],
@@ -132,8 +230,20 @@
         "leftTitle": "Thuyền trưởng: “Tốn xăng quá!”",
         "rightTitle": "Bò Địa Lý: “+1.600 km!”",
         "badgeText": "SO!",
-        "leftActor": { "preset": "thuyen_truong", "mood": "angry", "action": "shrug", "talk": true, "seed": 6 },
-        "rightActor": { "preset": "bo_dia_ly", "mood": "smug", "action": "point_up", "prop": "pointer", "seed": 7 }
+        "leftActor": {
+          "preset": "thuyen_truong",
+          "mood": "angry",
+          "action": "shrug",
+          "talk": true,
+          "seed": 6
+        },
+        "rightActor": {
+          "preset": "bo_dia_ly",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "pointer",
+          "seed": 7
+        }
       },
       "actors": []
     },
@@ -149,18 +259,58 @@
       "pauseAfter": 0.3,
       "map": {
         "region": "vietnam",
-        "center": [108.8, 15.2],
+        "center": [
+          108.8,
+          15.2
+        ],
         "scale": 1620,
-        "highlightIsoCodes": ["704"],
+        "highlightIsoCodes": [
+          "704"
+        ],
         "showVietnamIslands": true,
-        "route": [[105.0, 4.5], [108.8, 8.8], [111.0, 13.0], [114.2, 21.8]],
+        "route": [
+          [
+            105.0,
+            4.5
+          ],
+          [
+            108.8,
+            8.8
+          ],
+          [
+            111.0,
+            13.0
+          ],
+          [
+            114.2,
+            21.8
+          ]
+        ],
         "routeColor": "#0284C7",
         "titleBadge": "MẶT TIỀN BIỂN ĐÔNG · VIỆT NAM",
         "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
         "pins": [
-          { "label": "Cái Mép", "lon": 107.02, "lat": 10.52, "dx": -98, "dy": -32 },
-          { "label": "Đà Nẵng", "lon": 108.22, "lat": 16.05, "dx": -98, "dy": -26 },
-          { "label": "Lạch Huyện", "lon": 106.88, "lat": 20.82, "dx": 14, "dy": -14 }
+          {
+            "label": "Cái Mép",
+            "lon": 107.02,
+            "lat": 10.52,
+            "dx": -98,
+            "dy": -32
+          },
+          {
+            "label": "Đà Nẵng",
+            "lon": 108.22,
+            "lat": 16.05,
+            "dx": -98,
+            "dy": -26
+          },
+          {
+            "label": "Lạch Huyện",
+            "lon": 106.88,
+            "lat": 20.82,
+            "dx": 14,
+            "dy": -14
+          }
         ]
       },
       "pipHost": {
@@ -192,8 +342,22 @@
         "highlight": "chạy thẳng sang Mỹ không cần quá cảnh!"
       },
       "actors": [
-        { "preset": "ban_hoc_dia", "x": 120, "mood": "idle", "seed": 10 },
-        { "preset": "bo_dia_ly", "x": 680, "mood": "happy", "action": "talk", "prop": "globe", "talk": true, "showLabel": true, "seed": 11 }
+        {
+          "preset": "ban_hoc_dia",
+          "x": 120,
+          "mood": "idle",
+          "seed": 10
+        },
+        {
+          "preset": "bo_dia_ly",
+          "x": 680,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "globe",
+          "talk": true,
+          "showLabel": true,
+          "seed": 11
+        }
       ]
     },
     {
@@ -213,7 +377,16 @@
         "body": "Địa lý ban cho mặt tiền vàng — giữ biển chính là giữ tương lai."
       },
       "actors": [
-        { "preset": "bo_dia_ly", "x": 540, "y": 1445, "scale": 1.62, "mood": "sad", "action": "bow", "showLabel": true, "seed": 12 }
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "y": 1445,
+          "scale": 1.62,
+          "mood": "sad",
+          "action": "bow",
+          "showLabel": true,
+          "seed": 12
+        }
       ]
     },
     {
@@ -232,11 +405,30 @@
         "body": "Theo bạn: Thái Lan xây cầu đất liền Kra có làm Malacca mất ngôi không?"
       },
       "actors": [
-        { "preset": "bo_dia_ly", "x": 355, "scale": 1.52, "mood": "happy", "action": "talk", "talk": true, "prop": "globe", "showLabel": true, "seed": 14 },
-        { "preset": "ban_hoc_dia", "x": 745, "scale": 1.48, "facing": -1, "mood": "happy", "action": "nod", "showLabel": true, "seed": 15 }
+        {
+          "preset": "bo_dia_ly",
+          "x": 355,
+          "scale": 1.52,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "prop": "globe",
+          "showLabel": true,
+          "seed": 14
+        },
+        {
+          "preset": "ban_hoc_dia",
+          "x": 745,
+          "scale": 1.48,
+          "facing": -1,
+          "mood": "happy",
+          "action": "nod",
+          "showLabel": true,
+          "seed": 15
+        }
       ],
       "ctaButtons": true,
-      "longLinkText": "Hồ sơ dài: 5 nút cổ chai định đoạt thế giới (VG-L01)"
+      "longLinkText": "TRỌN TẬP: 5 nút cổ chai định đoạt thế giới"
     }
   ]
 }

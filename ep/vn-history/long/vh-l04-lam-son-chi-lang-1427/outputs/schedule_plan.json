@@ -1,0 +1,168 @@
+{
+  "long_hub_id": "VH-L04",
+  "long_hub_title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+  "channel": "vn-history",
+  "rollout_strategy": "Day 1: Long 16:9 + Short #1; Days 2-7: 1 Short/day driving viewers to Long Hub",
+  "total_shorts": 7,
+  "total_days": 7,
+  "days": [
+    {
+      "day": 1,
+      "items": [
+        {
+          "day": 1,
+          "slot": "primary",
+          "type": "long",
+          "format": "16:9",
+          "composition": "ToonLong-16x9",
+          "id": "VH-L04",
+          "title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+          "role": "Hub video dài (nguồn traffic chính từ toàn bộ Shorts)"
+        },
+        {
+          "day": 1,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L04-S01",
+          "slice_id": "VH-L04-S01",
+          "title": "Nước mất, Lê Lợi từ chối làm quan & hội thề mười chín người",
+          "hook_banner": "19 NGƯỜI THỀ ĐÁNH CẢ ĐẾ CHẾ MINH?!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S01\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S01\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 62.74,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L04"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "items": [
+        {
+          "day": 2,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L04-S02",
+          "slice_id": "VH-L04-S02",
+          "title": "Núi Chí Linh đói khát & Lê Lai mặc áo vua cứu chúa",
+          "hook_banner": "LÊ LAI MẶC ÁO VUA ĐI CHẾT THAY CHÚA",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S02\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S02\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 63.26,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L04"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "items": [
+        {
+          "day": 3,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L04-S03",
+          "slice_id": "VH-L04-S03",
+          "title": "Nguyễn Trãi & tâm công: đánh vào lòng người",
+          "hook_banner": "TÂM CÔNG LÀ GÌ MÀ THẮNG CẢ THÀNH TRÌ?",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S03\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S03\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 66.81,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L04"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "items": [
+        {
+          "day": 4,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L04-S04",
+          "slice_id": "VH-L04-S04",
+          "title": "Chi Lăng: chiếc chai chết người cho viện binh nhà Minh",
+          "hook_banner": "CHI LĂNG: CÁI CHAI NHỐT 10 VẠN QUÂN",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S04\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S04\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 66.39,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L04"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "items": [
+        {
+          "day": 5,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L04-S05",
+          "slice_id": "VH-L04-S05",
+          "title": "Liễu Thăng sa lầy Mã Yên & viện binh tan vỡ",
+          "hook_banner": "LIỄU THĂNG BỊ CHÉM CHỈ SAU VÀI CANH GIỜ",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S05\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S05\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 49.93,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L04"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "items": [
+        {
+          "day": 6,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L04-S06",
+          "slice_id": "VH-L04-S06",
+          "title": "Xương Giang, Vương Thông & hội thề Đông Quan",
+          "hook_banner": "THẮNG RỒI VẪN CHO ĐỊCH ĐƯỜNG VỀ: VÌ SAO?",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S06\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S06\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 79.23,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L04"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "items": [
+        {
+          "day": 7,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L04-S07",
+          "slice_id": "VH-L04-S07",
+          "title": "Bình Ngô Đại Cáo & ba bài học cho tuổi trẻ",
+          "hook_banner": "BÌNH NGÔ ĐẠI CÁO: NỔI DA GÀ TỪNG CHỮ",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S07\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\shorts\\VH-L04-S07\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 65.75,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L04"
+        }
+      ]
+    }
+  ]
+}

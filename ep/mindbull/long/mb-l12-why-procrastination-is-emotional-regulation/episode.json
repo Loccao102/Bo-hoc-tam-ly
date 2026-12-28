@@ -24,7 +24,7 @@
     "subtitle": "Sirois & Pychyl · Hershfield fMRI · Steel (2007) · Zeigarnik (1927)",
     "brand": "MindBull",
     "series": "BEHAVIORAL NEUROSCIENCE",
-    "episodeLabel": "MB-L12",
+    "episodeLabel": "FULL EPISODE",
     "nextTeaser": ""
   },
   "chapters": [
@@ -484,7 +484,7 @@
       "coverTitle": "PROCRASTINATION IS NOT LAZINESS!",
       "coverHighlight": "MOOD REPAIR",
       "subtitle": "Sirois & Pychyl (2013) · Emotional Regulation",
-      "episodeLabel": "MB-S25",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/fmri_brain.jpg",
       "sliceFromChapter": "ch01",
       "beatIds": [
@@ -500,7 +500,7 @@
       "coverTitle": "JUST 2 TINY MINUTES · MOMENTUM TAKES OVER!",
       "coverHighlight": "ZEIGARNIK EFFECT",
       "subtitle": "Bluma Zeigarnik (1927) · Beat Procrastination",
-      "episodeLabel": "MB-S26",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/bluma_zeigarnik.jpg",
       "sliceFromChapter": "ch03",
       "beatIds": [

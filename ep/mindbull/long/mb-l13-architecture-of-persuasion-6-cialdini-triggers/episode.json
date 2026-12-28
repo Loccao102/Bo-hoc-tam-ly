@@ -24,7 +24,7 @@
     "subtitle": "Cialdini (1984) · Regan 1971 · Freedman 1966 · Worchel 1975",
     "brand": "MindBull",
     "series": "SOCIAL INFLUENCE PSYCHOLOGY",
-    "episodeLabel": "MB-L13",
+    "episodeLabel": "FULL EPISODE",
     "nextTeaser": ""
   },
   "chapters": [
@@ -522,7 +522,7 @@
       "coverTitle": "ONE FREE SODA · DOUBLED TICKET SALES!",
       "coverHighlight": "RECIPROCITY TRAP",
       "subtitle": "Dennis Regan (1971) · Cornell University",
-      "episodeLabel": "MB-S27",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/coca_cola_vintage.jpg",
       "sliceFromChapter": "ch01",
       "beatIds": [
@@ -538,7 +538,7 @@
       "coverTitle": "ONE TINY YES · 4.5× BIGGER COMPLIANCE!",
       "coverHighlight": "17% JUMPED TO 76%",
       "subtitle": "Freedman & Fraser (1966) · Stanford Study",
-      "episodeLabel": "MB-S28",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/drive_carefully_sign.jpg",
       "sliceFromChapter": "ch02",
       "beatIds": [

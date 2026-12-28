@@ -3,6 +3,7 @@ import { interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from
 import { FONT_FAMILY, PALETTE, STAMP_COLORS, THEMES } from "../theme";
 import { SurfaceContext } from "./DynamicBackdrop";
 import { CaptionChunk, EpisodeMeta, StampTone, ThemeId } from "../types";
+import { cleanViewerTitle } from "../v5/UnifiedBoOutroCard";
 
 export const FontStyles: React.FC = () => {
   return (
@@ -198,7 +199,7 @@ export const TopHud: React.FC<{
   meta: EpisodeMeta;
   chalkMode?: boolean;
 }> = ({ meta, chalkMode = false }) => {
-  const leftLabel = (meta.hudTitle || "").trim();
+  const leftLabel = cleanViewerTitle(meta.hudTitle);
   return (
     <div
       style={{

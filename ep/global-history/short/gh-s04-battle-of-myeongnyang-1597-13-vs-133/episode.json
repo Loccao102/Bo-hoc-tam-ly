@@ -18,7 +18,13 @@
       "headline": "13 Korean Warships Faced 133 — And Lost Zero",
       "statCallout": "OUTNUMBERED 10 TO 1 AT SEA",
       "narration": "Thirteen wooden warships sailed straight into one hundred thirty-three enemy vessels — and did not lose a single ship before sunset.",
-      "highlight_words": ["Thirteen", "one", "hundred", "thirty-three", "zero"],
+      "highlight_words": [
+        "Thirteen",
+        "one",
+        "hundred",
+        "thirty-three",
+        "zero"
+      ],
       "asset_path": "art/gh-s04-battle-of-myeongnyang-1597-13-vs-133/myeongnyang_strait.jpg",
       "cutout_path": "art/gh-s04-battle-of-myeongnyang-1597-13-vs-133/yi_sunsin_cutout.png",
       "source_credit": "Myeongnyang Strait & Admiral Yi Sun-sin Bust · Wikimedia Commons (CC/PD)",
@@ -36,27 +42,94 @@
       "headline": "Only 13 Panokseon Warships Remained Alive",
       "statCallout": "YI REINSTATED AFTER COURT INTRIGUE",
       "narration": "In October 1597, Korea's navy lay in ruins after court politics stripped Admiral Yi Sun-sin of command. Reinstated with only thirteen heavy panokseon warships, he faced an overwhelming Japanese armada.",
-      "highlight_words": ["Yi", "Sun-sin", "thirteen", "panokseon"],
+      "highlight_words": [
+        "Yi",
+        "Sun-sin",
+        "thirteen",
+        "panokseon"
+      ],
       "visualProps": {
         "projection": "mercator",
-        "fromCenter": [128.0, 35.1],
-        "center": [126.35, 34.60],
+        "fromCenter": [
+          128.0,
+          35.1
+        ],
+        "center": [
+          126.35,
+          34.6
+        ],
         "fromScale": 2200,
         "scale": 5200,
-        "highlightIsoCodes": ["410"],
-        "dangerIsoCodes": ["392"],
+        "highlightIsoCodes": [
+          "410"
+        ],
+        "dangerIsoCodes": [
+          "392"
+        ],
         "pins": [
-          { "lon": 126.306, "lat": 34.573, "label": "ULDOLMOK STRAIT", "tag": "300M CHOKE", "isDanger": false }
+          {
+            "lon": 126.306,
+            "lat": 34.573,
+            "label": "ULDOLMOK STRAIT",
+            "tag": "300M CHOKE",
+            "isDanger": false
+          }
         ],
         "routes": [
-          { "from": [127.6, 34.7], "to": [126.35, 34.55], "label": "JAPANESE ARMADA (133)", "color": "#EF4444", "movingIcon": "ship" },
-          { "from": [126.15, 34.62], "to": [126.30, 34.57], "label": "YI SUN-SIN (13)", "color": "#D4AF37", "movingIcon": "ship" }
+          {
+            "from": [
+              127.6,
+              34.7
+            ],
+            "to": [
+              126.35,
+              34.55
+            ],
+            "label": "JAPANESE ARMADA (133)",
+            "color": "#EF4444",
+            "movingIcon": "ship"
+          },
+          {
+            "from": [
+              126.15,
+              34.62
+            ],
+            "to": [
+              126.3,
+              34.57
+            ],
+            "label": "YI SUN-SIN (13)",
+            "color": "#D4AF37",
+            "movingIcon": "ship"
+          }
         ],
         "phases": [
-          { "timeTag": "PHASE 1", "label": "Lure to Strait", "active": true },
-          { "timeTag": "PHASE 2", "label": "10-Knot Tide", "active": false },
-          { "timeTag": "PHASE 3", "label": "Tidal Reversal", "active": false }
-        ]
+          {
+            "timeTag": "PHASE 1",
+            "label": "Lure to Strait",
+            "active": true
+          },
+          {
+            "timeTag": "PHASE 2",
+            "label": "10-Knot Tide",
+            "active": false
+          },
+          {
+            "timeTag": "PHASE 3",
+            "label": "Tidal Reversal",
+            "active": false
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s04-battle-of-myeongnyang-1597-13-vs-133/b02_relief.jpg",
+          "bounds": [
+            101.25,
+            11.1784,
+            157.5,
+            55.77657
+          ],
+          "zoom": 5
+        }
       }
     },
     {
@@ -68,7 +141,12 @@
       "headline": "A 300-Meter Channel Where the Sea Reverses",
       "statCallout": "10-KNOT CURRENT FLIPS DIRECTION",
       "narration": "Yi refused open water. Instead, he lured the enemy into the Uldolmok Strait — a rocky channel barely three hundred meters wide where ten-knot tidal currents rip through and violently reverse direction.",
-      "highlight_words": ["Uldolmok", "three", "hundred", "ten-knot"],
+      "highlight_words": [
+        "Uldolmok",
+        "three",
+        "hundred",
+        "ten-knot"
+      ],
       "asset_path": "art/gh-s04-battle-of-myeongnyang-1597-13-vs-133/panokseon_ship.jpg",
       "source_credit": "Joseon Panokseon Warship Reconstruction · Wikimedia Commons (CC)",
       "visualProps": {
@@ -85,7 +163,12 @@
       "headline": "Yi's Flagship Held the Throat Alone at Dawn",
       "statCallout": "STRAIT COMPRESSED 133 SHIPS INTO A FILE",
       "narration": "Anchoring at the choke point, Yi's flagship endured fire alone while incoming tides compressed the Japanese vanguard into a helpless traffic jam.",
-      "highlight_words": ["flagship", "tides", "traffic", "jam"],
+      "highlight_words": [
+        "flagship",
+        "tides",
+        "traffic",
+        "jam"
+      ],
       "visualProps": {
         "battlefield": {
           "terrainVariant": "chilang",
@@ -109,8 +192,18 @@
               "strength": "JAMMED IN NARROWS",
               "width": 230,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 240, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 420, "rot": 0 }
+                {
+                  "t": 0.0,
+                  "x": 500,
+                  "y": 240,
+                  "rot": 0
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 420,
+                  "rot": 0
+                }
               ]
             },
             {
@@ -120,23 +213,72 @@
               "strength": "13 PANOKSEON",
               "width": 210,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 545, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 530, "rot": 0 }
+                {
+                  "t": 0.0,
+                  "x": 500,
+                  "y": 545,
+                  "rot": 0
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 530,
+                  "rot": 0
+                }
               ]
             }
           ],
           "arrows": [
-            { "from": [500, 520], "to": [500, 445], "label": "HEAVY CANNONS", "color": "#F59E0B", "delayFrames": 14 }
+            {
+              "from": [
+                500,
+                520
+              ],
+              "to": [
+                500,
+                445
+              ],
+              "label": "HEAVY CANNONS",
+              "color": "#F59E0B",
+              "delayFrames": 14
+            }
           ],
           "clashes": [
-            { "x": 500, "y": 475, "label": "BROADSIDE", "delayFrames": 28 }
+            {
+              "x": 500,
+              "y": 475,
+              "label": "BROADSIDE",
+              "delayFrames": 28
+            }
           ]
         },
         "phases": [
-          { "timeTag": "PHASE 1", "label": "Lure to Strait", "active": false },
-          { "timeTag": "PHASE 2", "label": "10-Knot Tide", "active": true },
-          { "timeTag": "PHASE 3", "label": "Tidal Reversal", "active": false }
-        ]
+          {
+            "timeTag": "PHASE 1",
+            "label": "Lure to Strait",
+            "active": false
+          },
+          {
+            "timeTag": "PHASE 2",
+            "label": "10-Knot Tide",
+            "active": true
+          },
+          {
+            "timeTag": "PHASE 3",
+            "label": "Tidal Reversal",
+            "active": false
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s04-battle-of-myeongnyang-1597-13-vs-133/b04_relief.jpg",
+          "bounds": [
+            -22.5,
+            -21.94305,
+            90.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
       }
     },
     {
@@ -148,7 +290,12 @@
       "headline": "The Tide Flipped — Slamming Ships Together",
       "statCallout": "31+ ENEMY SHIPS SUNK · 0 KOREAN LOSSES",
       "narration": "Broadside Korean cannons shredded their lighter hulls — and then the ocean flipped. The reversing current slammed Japanese ships into one another, sinking over thirty vessels while Admiral Yi lost zero.",
-      "highlight_words": ["ocean", "flipped", "thirty", "zero"],
+      "highlight_words": [
+        "ocean",
+        "flipped",
+        "thirty",
+        "zero"
+      ],
       "visualProps": {
         "battlefield": {
           "terrainVariant": "chilang",
@@ -156,7 +303,13 @@
           "leftCliffLabel": "JINDO ISLAND",
           "rightCliffLabel": "HAENAM COAST",
           "swampLabel": "CURRENT REVERSED",
-          "encirclement": { "cx": 500, "cy": 410, "rx": 150, "ry": 115, "label": "JAPANESE COLLISION ZONE" },
+          "encirclement": {
+            "cx": 500,
+            "cy": 410,
+            "rx": 150,
+            "ry": 115,
+            "label": "JAPANESE COLLISION ZONE"
+          },
           "forceTicker": {
             "allyName": "JOSEON SHIPS",
             "allyStart": 13,
@@ -173,8 +326,18 @@
               "strength": "CRASHING HULLS",
               "width": 200,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 430, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 310, "rot": 28 }
+                {
+                  "t": 0.0,
+                  "x": 500,
+                  "y": 430,
+                  "rot": 0
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 310,
+                  "rot": 28
+                }
               ]
             },
             {
@@ -184,23 +347,72 @@
               "strength": "ZERO SHIPS LOST",
               "width": 195,
               "keyframes": [
-                { "t": 0.0, "x": 500, "y": 560, "rot": 0 },
-                { "t": 1.0, "x": 500, "y": 480, "rot": 0 }
+                {
+                  "t": 0.0,
+                  "x": 500,
+                  "y": 560,
+                  "rot": 0
+                },
+                {
+                  "t": 1.0,
+                  "x": 500,
+                  "y": 480,
+                  "rot": 0
+                }
               ]
             }
           ],
           "arrows": [
-            { "from": [500, 495], "to": [500, 260], "label": "10-KNOT REVERSAL", "color": "#F59E0B", "delayFrames": 12 }
+            {
+              "from": [
+                500,
+                495
+              ],
+              "to": [
+                500,
+                260
+              ],
+              "label": "10-KNOT REVERSAL",
+              "color": "#F59E0B",
+              "delayFrames": 12
+            }
           ],
           "clashes": [
-            { "x": 500, "y": 385, "label": "31+ SUNK", "delayFrames": 26 }
+            {
+              "x": 500,
+              "y": 385,
+              "label": "31+ SUNK",
+              "delayFrames": 26
+            }
           ]
         },
         "phases": [
-          { "timeTag": "PHASE 1", "label": "Lure to Strait", "active": false },
-          { "timeTag": "PHASE 2", "label": "10-Knot Tide", "active": false },
-          { "timeTag": "PHASE 3", "label": "Tidal Reversal", "active": true }
-        ]
+          {
+            "timeTag": "PHASE 1",
+            "label": "Lure to Strait",
+            "active": false
+          },
+          {
+            "timeTag": "PHASE 2",
+            "label": "10-Knot Tide",
+            "active": false
+          },
+          {
+            "timeTag": "PHASE 3",
+            "label": "Tidal Reversal",
+            "active": true
+          }
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s04-battle-of-myeongnyang-1597-13-vs-133/b05_relief.jpg",
+          "bounds": [
+            -22.5,
+            -21.94305,
+            90.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
       }
     },
     {
@@ -212,16 +424,38 @@
       "headline": "The Most Lopsided Naval Victory in History",
       "statCallout": "13 VS 133 COMBAT WARSHIPS",
       "narration": "Every gun, current, and hull angle was calculated to erase a ten-to-one gap.",
-      "highlight_words": ["calculated", "ten-to-one"],
+      "highlight_words": [
+        "calculated",
+        "ten-to-one"
+      ],
       "visualProps": {
         "title": "MYEONGNYANG FLEET & LOSSES (OCT 26, 1597)",
         "subtitle": "COMBAT WARSHIPS ENGAGED VS LOST",
         "unit": "SHIPS",
         "bars": [
-          { "label": "Japanese Combat Fleet", "value": 133, "displayValue": "133" },
-          { "label": "Japanese Ships Sunk / Disabled", "value": 31, "displayValue": "31+", "isDanger": true },
-          { "label": "Joseon Panokseon Fleet", "value": 13, "displayValue": "13", "highlight": true },
-          { "label": "Joseon Ships Lost", "value": 0, "displayValue": "0", "note": "Undefeated in 23 battles" }
+          {
+            "label": "Japanese Combat Fleet",
+            "value": 133,
+            "displayValue": "133"
+          },
+          {
+            "label": "Japanese Ships Sunk / Disabled",
+            "value": 31,
+            "displayValue": "31+",
+            "isDanger": true
+          },
+          {
+            "label": "Joseon Panokseon Fleet",
+            "value": 13,
+            "displayValue": "13",
+            "highlight": true
+          },
+          {
+            "label": "Joseon Ships Lost",
+            "value": 0,
+            "displayValue": "0",
+            "note": "Undefeated in 23 battles"
+          }
         ]
       }
     },
@@ -234,7 +468,11 @@
       "headline": "“By Heaven's Aid, We Smashed Over Thirty Ships”",
       "statCallout": "RECORDED THE NIGHT OF BATTLE",
       "narration": "That very night, Yi wrote simply in his diary of defending a kingdom with thirteen ships.",
-      "highlight_words": ["diary", "thirteen", "ships"],
+      "highlight_words": [
+        "diary",
+        "thirteen",
+        "ships"
+      ],
       "visualProps": {
         "masthead": "NANJUNG ILGI · WAR DIARY",
         "date": "OCTOBER 26, 1597",
@@ -254,7 +492,12 @@
       "headline": "One Commander Mastered the Tide and Saved Korea",
       "statCallout": "UNDEFEATED IN 23 BATTLES",
       "narration": "One commander mastered the tide and saved a kingdom. Drop a like, subscribe to Chronos and Crown, and comment below if Yi Sun-sin is history's greatest admiral.",
-      "highlight_words": ["tide", "like", "subscribe", "comment"],
+      "highlight_words": [
+        "tide",
+        "like",
+        "subscribe",
+        "comment"
+      ],
       "asset_path": "art/gh-s04-battle-of-myeongnyang-1597-13-vs-133/myeongnyang_battle.jpg",
       "source_credit": "Battle of Myeongnyang Monument · Wikimedia Commons (PD)",
       "visualProps": {

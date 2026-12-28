@@ -257,7 +257,7 @@ const CartoonProp: React.FC<{
   if (prop === "flag") {
     const wave = Math.sin(frame * 0.22) * 10;
     const wave2 = Math.cos(frame * 0.22) * 8;
-    const txt = flagText || "PHÁ CƯỜNG ĐỊCH BÁO HOÀNG ÂN";
+    const txt = flagText || "BÒ HỌC";
     const words = txt.split(/\s+/);
     const line1 = words.slice(0, 3).join(" ");
     const line2 = words.slice(3).join(" ");

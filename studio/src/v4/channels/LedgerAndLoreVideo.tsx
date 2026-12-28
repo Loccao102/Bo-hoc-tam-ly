@@ -50,7 +50,7 @@ const TICKER_ITEMS = [
 /* Animated Bloomberg-Style Top Financial Ticker Tape                         */
 /* -------------------------------------------------------------------------- */
 
-const FinancialTickerTape: React.FC<{ episodeId: string }> = ({ episodeId }) => {
+const FinancialTickerTape: React.FC = () => {
   const frame = useCurrentFrame();
   const scrollX = -(frame * 2.4) % 1400;
   const repeated = [...TICKER_ITEMS, ...TICKER_ITEMS, ...TICKER_ITEMS];
@@ -87,7 +87,7 @@ const FinancialTickerTape: React.FC<{ episodeId: string }> = ({ episodeId }) => 
           zIndex: 2,
         }}
       >
-        {episodeId} · LIVE
+        SPECIAL REPORT · LIVE
       </div>
       <div
         style={{
@@ -839,7 +839,7 @@ export const LedgerAndLoreVideo: React.FC<LedgerAndLoreVideoProps> = ({
       />
 
       {/* Top Financial Ticker Tape */}
-      <FinancialTickerTape episodeId={bundle.episodeId} />
+      <FinancialTickerTape />
 
       {/* Broadcast Masthead */}
       <div

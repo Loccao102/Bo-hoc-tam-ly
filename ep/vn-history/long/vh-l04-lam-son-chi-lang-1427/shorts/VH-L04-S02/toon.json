@@ -10,23 +10,23 @@
   "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2648,
+  "totalFrames": 1901,
   "sliceSource": {
     "longId": "VH-L04",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
     "sliceId": "VH-L04-S02",
     "startBeat": "b10",
     "endBeat": "b14",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 112.984,
+    "endSec": 171.4165,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b10",
       "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
       "startFrame": 0,
-      "durationFrames": 518,
+      "durationFrames": 353,
       "stage": "atlas_studio",
       "shot": "side_scroll_chase",
       "transition": "iris",
@@ -84,8 +84,8 @@
     {
       "id": "b11",
       "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
-      "startFrame": 518,
-      "durationFrames": 547,
+      "startFrame": 353,
+      "durationFrames": 351,
       "stage": "quote_night",
       "shot": "peephole_pov",
       "transition": "cut",
@@ -114,8 +114,8 @@
     {
       "id": "b12",
       "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
-      "startFrame": 1065,
-      "durationFrames": 491,
+      "startFrame": 704,
+      "durationFrames": 323,
       "stage": "quote_night",
       "shot": "flashback_sepia",
       "transition": "flash",
@@ -178,8 +178,8 @@
     {
       "id": "b13",
       "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
-      "startFrame": 1556,
-      "durationFrames": 583,
+      "startFrame": 1027,
+      "durationFrames": 396,
       "stage": "quote_night",
       "shot": "thought_bubble",
       "transition": "pop_zoom",
@@ -229,8 +229,8 @@
     {
       "id": "b14",
       "chapter": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa",
-      "startFrame": 2139,
-      "durationFrames": 509,
+      "startFrame": 1423,
+      "durationFrames": 333,
       "stage": "atlas_studio",
       "shot": "animated_chart_host",
       "transition": "whip_right",
@@ -293,9 +293,48 @@
           "prop": "pointer",
           "talk": true
         }
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1756,
+      "durationFrames": 145,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Lam Sơn & Chi Lăng 1427",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

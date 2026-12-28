@@ -10,23 +10,23 @@
   "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2902,
+  "totalFrames": 1941,
   "sliceSource": {
     "longId": "VG-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
     "sliceId": "VG-L01-S01",
     "startBeat": "b02",
     "endBeat": "b06",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 31.2651,
+    "endSec": 90.9828,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b02",
       "chapter": "Chương 1: Ngồi Nhìn Bản Đồ Là Thấy Tiền Chảy Đi Đâu",
       "startFrame": 0,
-      "durationFrames": 596,
+      "durationFrames": 343,
       "stage": "atlas_studio",
       "shot": "spotlight_stage",
       "transition": "iris",
@@ -79,8 +79,8 @@
     {
       "id": "b03",
       "chapter": "Chương 1: Ngồi Nhìn Bản Đồ Là Thấy Tiền Chảy Đi Đâu",
-      "startFrame": 596,
-      "durationFrames": 626,
+      "startFrame": 343,
+      "durationFrames": 379,
       "stage": "atlas_studio",
       "shot": "retro_tv_news",
       "transition": "whip_left",
@@ -124,8 +124,8 @@
     {
       "id": "b04",
       "chapter": "Chương 1: Ngồi Nhìn Bản Đồ Là Thấy Tiền Chảy Đi Đâu",
-      "startFrame": 1222,
-      "durationFrames": 586,
+      "startFrame": 722,
+      "durationFrames": 357,
       "stage": "atlas_studio",
       "shot": "chalkboard_sketch",
       "transition": "pop_zoom",
@@ -173,8 +173,8 @@
     {
       "id": "b05",
       "chapter": "Chương 1: Ngồi Nhìn Bản Đồ Là Thấy Tiền Chảy Đi Đâu",
-      "startFrame": 1808,
-      "durationFrames": 527,
+      "startFrame": 1079,
+      "durationFrames": 366,
       "stage": "atlas_studio",
       "shot": "animated_chart_host",
       "transition": "whip_right",
@@ -245,8 +245,8 @@
     {
       "id": "b06",
       "chapter": "Chương 1: Ngồi Nhìn Bản Đồ Là Thấy Tiền Chảy Đi Đâu",
-      "startFrame": 2335,
-      "durationFrames": 567,
+      "startFrame": 1445,
+      "durationFrames": 347,
       "stage": "atlas_studio",
       "shot": "split_vs",
       "transition": "cut",
@@ -298,9 +298,48 @@
           "talk": true,
           "seed": 3
         }
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1792,
+      "durationFrames": 149,
+      "stage": "atlas_studio",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "5 nút cổ chai địa lý thế giới",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "5 Nút Cổ Chai Địa Lý Quyết Định Vận Mệnh Thế Giới Trong 14 Phút (Hormuz, Suez, Malacca & Việt Nam)",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

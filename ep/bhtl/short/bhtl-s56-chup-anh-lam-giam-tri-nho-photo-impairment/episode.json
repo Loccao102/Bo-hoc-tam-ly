@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng \"chụp ảnh làm giảm trí nhớ\": Vì sao đi concert, du lịch chụp 500 tấm mà về nhà nhớ mờ căm?",
-    "hudTitle": "BHTL-S56 · Chụp Ảnh Giảm Trí Nhớ",
+    "hudTitle": "Chụp Ảnh Giảm Trí Nhớ",
     "coverTitle": "CHỤP 500 TẤM ĐẦY ICLOUD · SAO KÝ ỨC CHUYẾN ĐI LẠI MỜ CĂM?",
     "coverHighlight": "HIỆU ỨNG MẤT KÝ ỨC!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S56",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "TS. Linda Henkel (2014, Psychological Science · Thí nghiệm 1 N=27 & Thí nghiệm 2 N=46)",
     "coverPhoto": "art/experiments/recording_concert.jpg",
     "coverMood": "shocked",
@@ -26,7 +26,7 @@
     "subtitle": "Cứ bấm nút chụp là não tự hiểu: 'Camera nhớ giùm rồi, mình khỏi lưu nữa!'",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S56",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Thú thật nha: đi concert hay đi du lịch Đà Lạt về, thư viện ảnh trong máy bạn nặng trĩu năm trăm tấm với hai chục clip dài ngoằng để đủ ảnh đăng story sống ảo — nhưng về tới nhà máy báo đầy iCloud, còn hỏi cảm giác thật lúc đứng trước cảnh đẹp đó thì đầu bạn lại thấy lờ mờ kỳ lạ! Không phải trí nhớ bạn yếu đi đâu — chính chiếc camera vừa âm thầm \"xóa bớt\" ký ức của bạn đấy!",
       "sayTts": "Thú thật nha: đi <en>concert</en> hay đi du lịch Đà Lạt về, thư viện ảnh trong máy bạn nặng trĩu năm trăm tấm với hai chục clip dài ngoằng để đủ ảnh đăng <en>story</en> sống ảo — nhưng về tới nhà máy báo đầy <en>iCloud</en>, còn hỏi cảm giác thật lúc đứng trước cảnh đẹp đó thì đầu bạn lại thấy lờ mờ kỳ lạ! Không phải trí nhớ bạn yếu đi đâu — chính chiếc camera vừa âm thầm \"xóa bớt\" ký ức của bạn đấy!",
       "headline": "ĐI CONCERT, DU LỊCH CHỤP 500 TẤM · VỀ NHÀ ĐẦY ICLOUD NHƯNG KÝ ỨC MỜ CĂM?",
-      "kicker": "NGHỊCH LÝ SỐNG ẢO LƯU KỶ NIỆM · BHTL-S56",
+      "kicker": "NGHỊCH LÝ SỐNG ẢO LƯU KỶ NIỆM",
       "stamp": null,
       "stampTone": "red",
       "mood": "curious",

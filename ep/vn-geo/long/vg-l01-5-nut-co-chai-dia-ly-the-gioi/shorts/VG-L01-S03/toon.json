@@ -10,23 +10,23 @@
   "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 3021,
+  "totalFrames": 1954,
   "sliceSource": {
     "longId": "VG-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
     "sliceId": "VG-L01-S03",
     "startBeat": "b19",
     "endBeat": "b24",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 204.1386,
+    "endSec": 264.2812,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b19",
       "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
       "startFrame": 0,
-      "durationFrames": 567,
+      "durationFrames": 345,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "iris",
@@ -74,8 +74,8 @@
     {
       "id": "b20",
       "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
-      "startFrame": 567,
-      "durationFrames": 547,
+      "startFrame": 345,
+      "durationFrames": 329,
       "stage": "atlas_studio",
       "shot": "split_vs",
       "transition": "whip_left",
@@ -132,8 +132,8 @@
     {
       "id": "b21",
       "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
-      "startFrame": 1114,
-      "durationFrames": 567,
+      "startFrame": 674,
+      "durationFrames": 335,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "pop_zoom",
@@ -188,8 +188,8 @@
     {
       "id": "b22",
       "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
-      "startFrame": 1681,
-      "durationFrames": 304,
+      "startFrame": 1009,
+      "durationFrames": 188,
       "stage": "quote_night",
       "shot": "retro_tv_news",
       "transition": "flash",
@@ -229,8 +229,8 @@
     {
       "id": "b23",
       "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
-      "startFrame": 1985,
-      "durationFrames": 459,
+      "startFrame": 1197,
+      "durationFrames": 269,
       "stage": "binh_than_dock",
       "shot": "side_scroll_chase",
       "transition": "whip_right",
@@ -277,8 +277,8 @@
     {
       "id": "b24",
       "chapter": "Chương 3: Kênh Đào Suez — Cơn Ác Mộng 9,6 Tỷ Đô Mỗi Ngày",
-      "startFrame": 2444,
-      "durationFrames": 577,
+      "startFrame": 1466,
+      "durationFrames": 339,
       "stage": "atlas_studio",
       "shot": "comic_triptych",
       "transition": "cut",
@@ -354,9 +354,48 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1805,
+      "durationFrames": 149,
+      "stage": "atlas_studio",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "5 nút cổ chai địa lý thế giới",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "5 Nút Cổ Chai Địa Lý Quyết Định Vận Mệnh Thế Giới Trong 14 Phút (Hormuz, Suez, Malacca & Việt Nam)",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

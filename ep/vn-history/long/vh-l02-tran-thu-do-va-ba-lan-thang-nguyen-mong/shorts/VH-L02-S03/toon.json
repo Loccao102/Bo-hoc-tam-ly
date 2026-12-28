@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 1863,
+  "totalFrames": 1269,
   "sliceSource": {
     "longId": "VH-L02",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
     "sliceId": "VH-L02-S03",
     "startBeat": "b22",
     "endBeat": "b24",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 263.1122,
+    "endSec": 300.0257,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -50,7 +50,7 @@
       "peepholeLabel": "BẾN BÌNH THAN · 1282",
       "id": "b22",
       "startFrame": 0,
-      "durationFrames": 575,
+      "durationFrames": 349,
       "lines": [
         {
           "text": "Hôm nay, mình hé mắt nhìn vào Bến Bình Than năm một nghìn hai trăm tám mươi hai.",
@@ -133,8 +133,8 @@
         }
       ],
       "id": "b23",
-      "startFrame": 575,
-      "durationFrames": 772,
+      "startFrame": 349,
+      "durationFrames": 456,
       "lines": [
         {
           "text": "Và ngay ngoài cửa khoang thuyền diễn ra cảnh tượng bất hủ về chàng thiếu niên Hoài Văn Hầu Trần Quốc Toản.",
@@ -184,8 +184,8 @@
         }
       },
       "id": "b24",
-      "startFrame": 1347,
-      "durationFrames": 516,
+      "startFrame": 805,
+      "durationFrames": 306,
       "lines": [
         {
           "text": "Tượng đài Trần Quốc Toản hôm nay là biểu tượng của tuổi trẻ dấn thân.",
@@ -202,9 +202,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1111,
+      "durationFrames": 158,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

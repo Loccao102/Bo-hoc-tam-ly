@@ -4,7 +4,7 @@
   "title": "Strait of Hormuz: The 2-Mile Lane Holding 20% of Global Oil",
   "subtitle": "21 Nautical Miles Between Iran and Oman",
   "fps": 30,
-  "totalFrames": 2540,
+  "totalFrames": 2566,
   "beats": [
     {
       "id": "b01",
@@ -531,7 +531,7 @@
     {
       "id": "b10",
       "startFrame": 2292,
-      "durationFrames": 248,
+      "durationFrames": 274,
       "visual_module": "GeoMapV5",
       "headline": "Borders That Break the Map.",
       "kicker": "ATLAS & ASH · GEOPOLITICS",

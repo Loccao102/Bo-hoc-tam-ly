@@ -1,0 +1,32 @@
+{
+  "b02": {
+    "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b02_relief.jpg",
+    "bounds": [
+      -22.5,
+      0.0,
+      67.5,
+      74.01954
+    ],
+    "zoom": 4
+  },
+  "b03": {
+    "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b03_relief.jpg",
+    "bounds": [
+      -22.5,
+      -21.94305,
+      90.0,
+      66.51326
+    ],
+    "zoom": 4
+  },
+  "b06": {
+    "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b06_relief.jpg",
+    "bounds": [
+      -22.5,
+      -21.94305,
+      90.0,
+      66.51326
+    ],
+    "zoom": 4
+  }
+}

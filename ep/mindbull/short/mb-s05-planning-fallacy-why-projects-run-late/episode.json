@@ -17,7 +17,7 @@
     "titleYt": "The Planning Fallacy: Why Your Estimates Are Always Wrong",
     "titleTiktok": "Even your 'worst-case' deadline is probably too optimistic.",
     "pinComment": "What multiplier would make your personal time estimates honest — 1.5× or 2×?",
-    "nextEpisodeHook": "Related deep-dive: Why Procrastination Is Emotional Regulation (MB-L12)."
+    "nextEpisodeHook": "Related deep-dive: Why Procrastination Is Emotional Regulation."
   },
   "promptKit": {},
   "audioStyle": "sleep",
@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "The Planning Fallacy: Why Your Estimates Are Always Wrong",
-    "hudTitle": "MB-S05 · The Planning Fallacy",
+    "hudTitle": "The Planning Fallacy",
     "coverTitle": "EVEN YOUR WORST-CASE GUESS IS TOO SHORT",
     "coverHighlight": "33.9 VS 55.5 DAYS",
-    "coverKicker": "DECISION NEUROSCIENCE · MB-S05",
+    "coverKicker": "DECISION NEUROSCIENCE",
     "coverSub": "Kahneman & Tversky (1979) · Buehler, Griffin & Ross (1994)",
     "coverPhoto": "art/experiments/sydney_opera_1966.jpg",
     "coverMood": "skeptical",
@@ -37,7 +37,7 @@
     "subtitle": "Kahneman & Tversky (1979) · Buehler, Griffin & Ross (1994)",
     "brand": "MindBull",
     "series": "DECISION NEUROSCIENCE",
-    "episodeLabel": "MB-S05",
+    "episodeLabel": "SHORT",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "The Sydney Opera House was promised in four years for seven million dollars. It opened ten years late and fourteen times over budget. Your to-do list runs the exact same bug.",
       "sayTts": "The Sydney Opera House was promised in four years for seven million dollars. It opened ten years late and fourteen times over budget. Your to-do list runs the exact same bug.",
       "headline": "SYDNEY OPERA HOUSE: 4 YRS PROMISED · 14 YRS ACTUAL",
-      "kicker": "DECISION SCIENCE · MB-S05",
+      "kicker": "DECISION SCIENCE",
       "stamp": null,
       "stampTone": "teal",
       "mood": "skeptical",
@@ -274,7 +274,7 @@
           },
           {
             "label": "Protect tomorrow's calm",
-            "sub": "Pairs cleanly with MB-L12.",
+            "sub": "Explore the full deep-dive on our channel.",
             "tone": "teal"
           }
         ],
@@ -297,7 +297,7 @@
       "say": "Be honest: are you a 1.5x or a 2x procrastinator? Tell us below, hit like, and subscribe to MindBull for daily brain science.",
       "sayTts": "Be honest: are you a 1.5x or a 2x procrastinator? Tell us below, hit like, and subscribe to MindBull for daily brain science.",
       "headline": "DO YOU NEED A 1.5× OR 2× BUFFER?",
-      "kicker": "MINDBULL · MB-S05",
+      "kicker": "MINDBULL",
       "stamp": null,
       "stampTone": "teal",
       "mood": "confident",

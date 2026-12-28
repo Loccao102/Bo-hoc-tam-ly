@@ -17,7 +17,7 @@
     "titleYt": "The Decoy Effect: Why Menus Invent an Option Nobody Buys",
     "titleTiktok": "Zero people picked it — yet it flipped 68% to 84% spending more.",
     "pinComment": "Where do you spot decoy pricing most — cinema popcorn, coffee cups, or SaaS plans?",
-    "nextEpisodeHook": "Full breakdown: The 6 Cialdini Triggers Behind Everyday Compliance (MB-L13)."
+    "nextEpisodeHook": "Full breakdown: The 6 Cialdini Triggers Behind Everyday Compliance."
   },
   "promptKit": {},
   "audioStyle": "sleep",
@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "The Decoy Effect: Why Menus Invent an Option Nobody Buys",
-    "hudTitle": "MB-S09 · The Decoy Effect",
+    "hudTitle": "The Decoy Effect",
     "coverTitle": "A USELESS OPTION MADE 84% PAY DOUBLE",
     "coverHighlight": "DECOY EFFECT",
-    "coverKicker": "PERSUASION ARCHITECTURE · MB-S09",
+    "coverKicker": "PERSUASION ARCHITECTURE",
     "coverSub": "Huber, Payne & Puto (1982) · Dan Ariely (MIT Economist Study)",
     "coverPhoto": "art/experiments/mit_dome.jpg",
     "coverMood": "skeptical",
@@ -37,7 +37,7 @@
     "subtitle": "Huber, Payne & Puto (1982) · Dan Ariely (MIT Economist Study)",
     "brand": "MindBull",
     "series": "PERSUASION ARCHITECTURE",
-    "episodeLabel": "MB-S09",
+    "episodeLabel": "SHORT",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "Ever stare at a medium popcorn priced twenty cents below the large and feel clever grabbing the large? Congratulations — you just fell for a phantom price.",
       "sayTts": "Ever stare at a medium popcorn priced twenty cents below the large and feel clever grabbing the large? Congratulations — you just fell for a phantom price.",
       "headline": "THAT 'OBVIOUS BARGAIN' WAS PLANTED ON PURPOSE",
-      "kicker": "PERSUASION ARCHITECTURE · MB-S09",
+      "kicker": "PERSUASION ARCHITECTURE",
       "stamp": null,
       "stampTone": "teal",
       "mood": "skeptical",
@@ -267,7 +267,7 @@
             "tone": "gold"
           },
           {
-            "label": "Watch MB-L13 next",
+            "label": "Watch full episode next",
             "sub": "All 6 persuasion triggers unpacked.",
             "tone": "teal"
           }
@@ -291,7 +291,7 @@
       "say": "Popcorn, coffee, or software subscriptions — where do you spot decoys most? Drop a comment, like, and subscribe to MindBull.",
       "sayTts": "Popcorn, coffee, or software subscriptions — where do you spot decoys most? Drop a comment, like, and subscribe to MindBull.",
       "headline": "WHERE DO YOU SPOT DECOY PRICING MOST?",
-      "kicker": "MINDBULL · MB-S09",
+      "kicker": "MINDBULL",
       "stamp": null,
       "stampTone": "teal",
       "mood": "confident",

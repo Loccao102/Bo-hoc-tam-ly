@@ -1,0 +1,290 @@
+{
+  "channel": "vn-history",
+  "episodeId": "VH-SLEEP-02",
+  "title": "Một Đêm Mưa Thu Nơi Phố Cảng Hội An Bốn Trăm Năm Trước — Sử Việt Đêm Khuya (Nghe Để Ngủ)",
+  "thumbHook": "MỘT ĐÊM HỘI AN BỐN TRĂM NĂM TRƯỚC",
+  "subtitle": "Bò Học Lịch Sử · Đêm Khuya · Đèn lồng giấy ấm + Tiếng mưa đêm",
+  "fps": 15,
+  "tailRainSec": 65.0,
+  "beats": [
+    {
+      "id": "h01",
+      "kicker": "MỞ MÀN · TRỞ VỀ PHỐ CẢNG BỐN TRĂM NĂM TRƯỚC",
+      "chapter": "Đặt Điện Thoại Xuống Và Nghe Tiếng Mưa Phố Cổ",
+      "headline": "Một Buổi Chiều Thu Dịu Nhẹ Bên Dòng Sông Thu Bồn",
+      "asset_path": "art/vh-sleep-01/s01_thang_long_twilight.jpg",
+      "source_credit": "Phố cổ ven sông lúc chiều thu lên đèn · Bò Học Lịch Sử Đêm Khuya",
+      "narration": "Xin chào bạn. Đêm nay, hãy khép lại mọi tin nhắn, công việc và những toan tính dở dang của ban ngày. Kéo nhẹ tấm chăn ấm lên ngang ngực, thả mềm hai bờ vai xuống chiếc gối quen thuộc và thở ra một hơi thật chậm, thật nhẹ. Trong hơn mười sáu phút sắp tới, Bò Học Lịch Sử sẽ đưa bạn ngược dòng thời gian khoảng bốn trăm năm, bước thật khẽ vào một đêm mưa thu yên ả tại thương cảng Hội An cổ xưa thế kỷ mười bảy — nơi những con phố nhỏ ven sông Thu Bồn vừa kết thúc một ngày buôn bán tấp nập, để nhường lại toàn bộ không gian cho tiếng mưa lách tách trên mái ngói âm dương, mùi gỗ trầm thoang thoảng và ánh đèn lồng giấy vàng ấm hắt xuống mặt nước lặng thinh."
+    },
+    {
+      "id": "h02",
+      "kicker": "CHƯƠNG 01 · BẾN SÔNG THU BỒN KHI NẮNG TẮT",
+      "chapter": "Những Cánh Buồm Gấp Gọn Trong Ánh Hoàng Hôn",
+      "headline": "Thương Cảng Nhộn Nhịp Bỗng Hạ Nhịp Thật Chậm",
+      "asset_path": "art/vh-sleep-01/s02_ben_song_nhi_ha.jpg",
+      "source_credit": "Bến sông thương cảng lúc mặt trời hạ thấp",
+      "narration": "Vào khoảng cuối buổi chiều mùa thu, khi mặt trời khuất dần sau dãy núi xa về phía tây, những chiếc thuyền buôn lớn nhỏ dọc bờ sông Thu Bồn bắt đầu hạ buồm và thả neo êm ái. Suốt cả ban ngày, nơi đây rộn ràng tiếng người giao nhận gốm sứ, lụa tơ tằm, hồ tiêu, quế vỏ và trầm hương từ khắp miền ngược xuôi đổ về. Thế nhưng hễ bóng tối dịu dàng phủ xuống mặt nước, cả bến cảng dường như đồng loạt thở phào nhẹ nhõm. Tiếng mái chèo khua nước thưa dần rồi dừng hẳn, thay bằng tiếng sóng nhỏ vỗ đều đều vào mạn thuyền gỗ bóng màu muối biển."
+    },
+    {
+      "id": "h03",
+      "kicker": "CHƯƠNG 02 · NHỮNG CHIẾC ĐÈN LỒNG ĐẦU TIÊN THẮP SÁNG",
+      "chapter": "Sắc Vàng Hổ Phách Dưới Mái Hiên Gạch Rêu",
+      "headline": "Con Phố Nhỏ Khoác Lên Tấm Áo Ánh Sáng Ấm Áp",
+      "asset_path": "art/vh-sleep-01/s04_pho_phuong_ke_cho.jpg",
+      "source_credit": "Dãy phố cổ lên đèn khi sương chiều buông xuống",
+      "narration": "Dọc theo những con đường lát gạch hẹp chạy song song bờ sông, chủ từng nếp nhà gỗ cổ bắt đầu bước ra hiên châm lửa vào những chiếc đèn lồng khung tre bọc lụa hoặc giấy dó. Ánh đèn từ dầu lạc và nến sáp ong không hề chói lòa như đèn điện ngày nay; nó tỏa ra một quầng sáng hổ phách dịu dàng, ấm áp và hơi run rẩy nhẹ mỗi khi gió thu lướt qua mái hiên. Những vệt sáng vàng rọi xuống mặt đường vừa ẩm ướt mưa bụi tạo nên những dải màu mềm mại như tranh thủy mặc, khiến ai nhìn vào cũng thấy lòng mình chậm lại vài nhịp."
+    },
+    {
+      "id": "h04",
+      "kicker": "CHƯƠNG 03 · NHỮNG CÔ CHỦ QUÁN TƠ LỤA THU DỌN CUỐI NGÀY",
+      "chapter": "Gấp Gọn Từng Tấm Lụa Óng Ả Trước Hơi Ẩm Đêm",
+      "headline": "Hương Dâu Tằm Và Vải Mới Trong Gian Nhà Gỗ",
+      "asset_path": "art/vh-sleep-01/s05_phuong_giay_do_lua.jpg",
+      "source_credit": "Gian hàng tơ lụa truyền thống thu dọn lúc chập tối",
+      "narration": "Bên trong các nếp nhà hình ống sâu hun hút, những súc lụa tơ tằm màu vàng mỡ gà, trắng ngà và xanh chàm do người thợ Quảng Nam khéo léo dệt nên được cuộn lại ngay ngắn, bọc kỹ trong lớp giấy chống ẩm rồi đặt lên kệ gỗ cao ráo. Cánh cửa bàn khoa bằng gỗ mít dày lần lượt được lắp khít lại từng tấm một theo nhịp cạch khẽ quen thuộc. Sau một ngày dài trò chuyện và tính toán cùng khách thương phương xa, gian nhà phố cổ giờ đây khép lại trọn vẹn sự ồn ã ngoài kia, chỉ giữ lại hơi ấm yên tĩnh bên trong."
+    },
+    {
+      "id": "h05",
+      "kicker": "CHƯƠNG 04 · CHIẾC CẦU GỖ MÁI NGÓI TRONG MƯA PHÙN",
+      "chapter": "Nhịp Cầu Cổ Nối Hai Bờ Kênh Nhỏ",
+      "headline": "Tiếng Nước Róc Rách Chảy Chậm Dưới Chân Mố Đá",
+      "asset_path": "art/vh-sleep-01/s03_thuyen_buong_neo.jpg",
+      "source_credit": "Nhịp cầu mái ngói cổ soi bóng mặt kênh đêm",
+      "narration": "Ngang qua con lạch nhỏ chia đôi phố cổ là chiếc cầu gỗ uốn cong có mái ngói che mưa mát rượi, do thương nhân và cư dân xưa chung tay dựng nên để đi lại thuận tiện suốt bốn mùa. Vào buổi tối cuối thu khi mưa phùn giăng mỏng như sương, chẳng còn mấy bước chân qua lại trên mặt ván gỗ đã bóng mịn vì năm tháng. Chỉ còn dòng nước mưa mát lạnh chảy đều qua chân cầu bằng đá vững chãi, mang theo vài chiếc lá rụng nhẹ nhàng trôi dần ra sông lớn."
+    },
+    {
+      "id": "h06",
+      "kicker": "CHƯƠNG 05 · BỮA CƠM CHIỀU GIẢN DỊ TRONG GIAN BẾP SAU",
+      "chapter": "Khói Bếp Thơm Mùi Gạo Mới & Nước Canh Nóng",
+      "headline": "Sự Sum Vầy Êm Đềm Sau Một Ngày Mưu Sinh",
+      "asset_path": "art/vh-sleep-01/s07_bua_com_chieu.jpg",
+      "source_credit": "Bữa cơm chiều gia đình bên ánh đèn dầu ấm áp",
+      "narration": "Đi sâu qua sân trong có giếng đá rêu xanh tới gian bếp phía sau nhà, bạn sẽ bắt gặp cảnh tượng ấm lòng nhất trong mỗi gia đình thương cảng xưa. Chiếc mâm gỗ tròn đặt giữa nền gạch mát, bày biện giản dị bát cơm gạo mới còn bốc hơi nghi ngút, đĩa cá bống kho tiêu đậm vị, bát canh rau vườn thanh ngọt và vài trái ớt xanh vườn nhà. Ngoài hiên mưa bắt đầu nặng hạt hơn đôi chút, càng khiến bữa cơm sum vầy dưới ánh đèn dầu nhỏ trở nên ấm cúng và an yên gấp bội phần."
+    },
+    {
+      "id": "h07",
+      "kicker": "CHƯƠNG 06 · HƯƠNG TRẦM VÀ QUẾ RỪNG XỨ QUẢNG",
+      "chapter": "Mùi Thơm Mộc Mạc Lắng Đọng Trong Góc Nhà",
+      "headline": "Hương Gỗ Cổ Làm Dịu Đi Mọi Mệt Mỏi",
+      "asset_path": "art/vh-sleep-01/s12_thu_phong_nho_si.jpg",
+      "source_credit": "Gian thư phòng thoang thoảng hương trầm buổi tối",
+      "narration": "Trên chiếc bàn gỗ sẫm màu cạnh gian giữa, chủ nhà thắp nhẹ một nén trầm hương nhỏ tỏa khói mỏng như sợi tơ bạc bay lên chạm vào xà nhà bằng gỗ lim cổ thụ. Phố cảng Hội An xưa nổi tiếng là cửa ngõ xuất khẩu quế Trà My và trầm hương quý từ dải rừng phía tây, nên mùi gỗ thơm dịu dàng dường như thấm sâu vào cả từng thớ cột và bức vách đất. Hòa cùng mùi đất ướt sau cơn mưa thu, thứ hương thơm trầm lắng ấy nhẹ nhàng xoa dịu đôi mắt mệt mỏi và dẫn dắt hơi thở bạn trở nên sâu êm hơn."
+    },
+    {
+      "id": "h08",
+      "kicker": "CHƯƠNG 07 · GIẾNG TRỜI ĐÁ RÊU VÀ TIẾNG MƯA RƠI",
+      "chapter": "Khoảng Sân Nhỏ Đón Trọn Bầu Trời Đêm",
+      "headline": "Giai Điệu Đều Đặn Của Từng Giọt Nước Mưa",
+      "asset_path": "art/vh-sleep-01/s06_ngo_gach_gieng_nuoc.jpg",
+      "source_credit": "Giếng đá cổ và sân trong phủ rêu xanh dưới mưa thu",
+      "narration": "Mỗi nếp nhà cổ nơi đây đều khéo léo dành ra một khoảng sân nhỏ mở thẳng lên trời gọi là giếng trời, để đón ánh sáng dịu ban ngày và hứng từng cơn gió mát từ sông thổi vào. Khi đêm mưa về, những giọt nước từ vành ngói âm dương trượt nối tiếp nhau rơi đều xuống mặt đá xanh rêu phong và chậu cây cảnh bên góc sân. Âm thanh tí tách, róc rách ấy chẳng hề gấp gáp; nó cứ ngân vang êm ái như một chiếc đồng hồ nước tự nhiên đo đếm nhịp nghỉ ngơi của cả gia đình."
+    },
+    {
+      "id": "h09",
+      "kicker": "CHƯƠNG 08 · NHỮNG CHIẾC THUYỀN BUÔN NEO ĐẬU GIỮA SƯƠNG",
+      "chapter": "Ánh Lửa Nhỏ Trên Khoang Thuyền Phương Xa",
+      "headline": "Những Người Thủy Thủ Lắng Nghe Nhịp Sóng Ngủ Yên",
+      "asset_path": "art/vg-sleep-01/g05_hue_perfume_river.jpg",
+      "source_credit": "Chiếc thuyền buông neo lặng lẽ dưới ánh đèn dầu trên sông",
+      "narration": "Ngoài kia trên dòng Thu Bồn thẫm màu sương đêm, những người thủy thủ từ phương xa vừa vượt qua bao dặm biển khơi nay đã hoàn toàn yên tâm neo đậu trong vùng nước lặng kín gió. Trên khoang lái mái tre đan kín, một ngọn đèn dầu bé xíu vẫn hắt sáng dịu nhẹ qua tấm rèm vải thô. Những sợi dây thừng bện chặt khẽ cọ vào cọc gỗ khi nước triều dâng nhẹ từng phân một. Đối với người quen sống giữa đại dương mênh mông, một đêm mưa yên ả trong lòng phố cảng thế này chính là giấc ngủ ngon lành nhất."
+    },
+    {
+      "id": "h10",
+      "kicker": "CHƯƠNG 09 · TRANG SỔ GHI CHÉP CỦA NGƯỜI THƯ LẠI",
+      "chapter": "Khép Lại Các Chuyến Hàng Của Một Ngày Thu",
+      "headline": "Tiếng Nét Bút Lông Dừng Lại Trên Giấy Dó",
+      "asset_path": "art/vh-sleep-01/s12_thu_phong_nho_si.jpg",
+      "source_credit": "Trang sổ thương mại xưa dưới ánh đèn dầu tĩnh lặng",
+      "narration": "Trong gian phòng nhỏ tầng trên, người thư lại chấm nhẹ đầu bút lông vào chén nước sạch rồi đậy nắp chiếc nghiên đá cẩn thận. Những dòng chữ ghi chép lượng tơ lụa, chén đĩa gốm sứ và từng chuyến thuyền vào ra hôm nay đã hoàn tất ngay ngắn trên mặt giấy dó mềm. Không còn đơn hàng nào cần đối chiếu thêm khi đồng hồ nước đã trôi về canh khuya. Chàng khẽ thổi nhỏ ngọn bấc đèn dầu, lắng nghe tiếng mưa gõ đều ngoài khung cửa gỗ và mỉm cười chuẩn bị khép lại một ngày yên lành."
+    },
+    {
+      "id": "h11",
+      "kicker": "CHƯƠNG 10 · CỔNG PHƯỜNG ĐÓNG KHÉP LÚC CANH MỘT",
+      "chapter": "Cả Phố Cổ Bước Vào Giấc Ngủ An Lành",
+      "headline": "Khi Mọi Thanh Âm Buôn Bán Đã Nhường Chỗ Cho Đêm",
+      "asset_path": "art/vh-sleep-01/s10_cong_phuong_canh_mot.jpg",
+      "source_credit": "Cánh cổng gỗ khép kín giữa đêm yên ả phố xưa",
+      "narration": "Tới canh một, hầu hết mọi cửa hàng dọc các tuyến phố ven sông đều đã đóng kín then cài. Những tấm ván cửa gỗ dày giữ trọn hơi ấm khô ráo bên trong trong khi ngoài trời mưa thu vẫn rả rích phủ màn sương bạc qua từng con ngõ nhỏ. Đâu đó chỉ còn vọng lại tiếng bước chân thật khẽ của người đi muộn vội vã trở về nhà, rồi nhanh chóng biến mất sau khúc cua tường gạch phủ rêu, trả lại sự tĩnh mịch trọn vẹn cho từng mái ngói."
+    },
+    {
+      "id": "h12",
+      "kicker": "CHƯƠNG 11 · TIẾNG MÕ TRE CANH ĐÊM ĐỀU ĐẶN",
+      "chapter": "Âm Thanh Bình Yên Báo Hiệu Phố Phường Vẫn An Toàn",
+      "headline": "Nhịp Cốc Trầm Ấm Vang Nhẹ Qua Màn Sương Ẩm",
+      "asset_path": "art/vh-sleep-01/s11_tuan_dinh_mo_tre.jpg",
+      "source_credit": "Tuần đinh khoác áo tơi cầm đèn lồng đi tuần đêm",
+      "narration": "Giữa đêm khuya thanh vắng, bác tuần đinh khoác tấm áo tơi lá dày dặn, tay xách chiếc đèn lồng che kín gió, chầm chậm đi dọc các con hẻm lát gạch kiểm tra từng ổ khóa và đảm bảo không còn tàn lửa nào sót lại ngoài hiên. Cứ đi qua một góc phố, bác lại khẽ gõ vài nhịp mõ tre vang nhẹ trầm ấm — cốc, cốc, cốc — như lời nhắn nhủ hiền hòa gửi vào từng nếp nhà rằng mọi thứ đều đang bình an, mọi người cứ yên tâm ngủ thật sâu cho tới sáng."
+    },
+    {
+      "id": "h13",
+      "kicker": "CHƯƠNG 12 · CHIẾC ĐỒNG HỒ NƯỚC TRONG ĐÊM DÀI",
+      "chapter": "Thời Gian Trôi Êm Như Từng Giọt Nước",
+      "headline": "Không Còn Đồng Hồ Báo Thức Hay Hạn Chót Vội Vã",
+      "asset_path": "art/vh-sleep-01/s09_dong_ho_nuoc_lau_ho.jpg",
+      "source_credit": "Đồng hồ nước cổ đếm từng khắc đêm yên bình",
+      "narration": "Bốn trăm năm trước, con người không phải thức dậy liên tục vì ánh sáng xanh hay chuông báo từ chiếc điện thoại cạnh gối. Thời gian ban đêm trôi qua nhẹ nhàng như từng giọt nước nhỏ đều trong chiếc đồng hồ bằng đồng đặt trên lầu canh cũ. Không có ai vội đếm từng phút trôi qua. Chỉ có canh một, canh hai, rồi canh ba nối tiếp nhau thật hiền hòa — giống như nhịp thở của bạn lúc này, cứ tự do buông lỏng mà chẳng cần đo đếm."
+    },
+    {
+      "id": "h14",
+      "kicker": "CHƯƠNG 13 · ÁNH TRĂNG MỜ SAU LỚP MÂY MÙA THU",
+      "chapter": "Bầu Trời Đêm Dịu Nhẹ Trên Dòng Sông Rộng",
+      "headline": "Khi Mưa Nhỏ Dần Thành Màn Sương Mỏng",
+      "asset_path": "art/vh-sleep-01/s08_den_dau_troi_sao.jpg",
+      "source_credit": "Ánh đèn dầu và bầu trời sao mờ sau cơn mưa thu",
+      "narration": "Về quá nửa đêm, cơn mưa thu ngoài phố cổ bắt đầu dịu nhẹ hẳn lại, chỉ còn lác đác vài hạt bụi nước mịn màng lơ lửng trong không khí mát lạnh. Qua kẽ mây xám mở rộng phía trên mái ngói, ánh trăng hạ tuần nhạt màu chiếu xuống mặt sông Thu Bồn rộng phẳng một vệt bạc dịu mắt. Mọi con phố, mọi bến thuyền và cả những lũy tre xanh bên kia bãi bồi đều chìm sâu trong một giấc ngủ không chút ồn ào."
+    },
+    {
+      "id": "h15",
+      "kicker": "CHƯƠNG 14 · ĐẦM LẦY VÀ BÃI CÁT VEN BIỂN CỬA ĐẠI",
+      "chapter": "Tiếng Sóng Biển Xa Vọng Nhẹ Vào Đêm Khuya",
+      "headline": "Nơi Dòng Sông Hiền Hòa Gặp Gỡ Đại Dương Rộng Lớn",
+      "asset_path": "art/vg-sleep-01/g07_tam_giang_lagoon.jpg",
+      "source_credit": "Vùng cửa biển yên tĩnh đêm khuya miền Trung",
+      "narration": "Cách phố cổ chỉ một quãng chèo thuyền ngắn về phía đông là cửa biển rộng mở, nơi nước ngọt phù sa từ ngàn nguồn đổ về hòa êm ái vào làn sóng mặn xanh thẫm. Vào giờ canh ba, gió từ ngoài khơi thổi vào thật dịu, mang theo chút vị mặn trong lành đi dọc theo những rặng dừa nước và bãi cát phẳng. Tiếng sóng biển từ xa vỗ đều đặn vào triền cát, chậm rãi như một bản nhạc ru cổ xưa chưa từng tắt nghỉ suốt hàng nghìn mùa thu."
+    },
+    {
+      "id": "h16",
+      "kicker": "CHƯƠNG 15 · NHỮNG ĐÊM MƯA BÌNH YÊN CỦA BAO THẾ HỆ",
+      "chapter": "Nỗi Lo Hôm Nay Rồi Cũng Tan Như Hơi Nước",
+      "headline": "Sự Vững Chãi Của Thời Gian Ôm Ấp Tâm Trí Bạn",
+      "asset_path": "art/vg-sleep-01/g05_hue_perfume_river.jpg",
+      "source_credit": "Dòng sông đêm yên tĩnh phản chiếu ánh đèn ấm",
+      "narration": "Nghĩ lại thật kỳ diệu: đúng tại vùng đất ven sông yên ả này bốn trăm năm trước, cũng từng có biết bao người thương nhân, người thợ gốm, người lái đò nằm nghe tiếng mưa rơi mà bâng khuâng nghĩ tới ngày mai. Thế rồi mọi bão giông đều tan, mọi buổi sáng ấm áp đều lần lượt tới đúng hẹn. Những bận tâm nho nhỏ của riêng bạn đêm nay cũng thế thôi — hãy đặt chúng nằm lại bên ngoài cánh cửa gỗ, để bản thân được nghỉ ngơi hoàn toàn vô lo."
+    },
+    {
+      "id": "h17",
+      "kicker": "CHƯƠNG 16 · NHỮNG ĐÔI BÀN TAY GỐM THANH HÀ NGHỈ NGƠI",
+      "chapter": "Lò Nung Đất Nguội Dần Bên Bờ Sông Cổ",
+      "headline": "Hương Đất Sét Ẩm Trong Cơn Mưa Phùn Miền Trung",
+      "asset_path": "art/vh-sleep-01/s02_ben_song_nhi_ha.jpg",
+      "source_credit": "Làng gốm ven sông lắng dịu sau một ngày quay bàn xoay",
+      "narration": "Ngược dòng sông Thu Bồn không xa về phía tây phố cảng là xóm thợ gốm Thanh Hà nép mình bình yên dưới những rặng tre ngà. Suốt từ sáng sớm, những bàn xoay gỗ mộc mạc đã quay đều tăm tắp, biến từng nắm đất sét nâu dẻo mịn lấy từ bãi bồi thành chén, bát, ấm trà và những chiếc ngói âm dương cong mềm. Đến tối, than củi trong lò gốm bầu đã rút xuống thành lớp tro ấm màu đỏ thẫm. Những mẻ chén mới được xếp ngay ngắn trong gian nhà tranh khô ráo chờ nguội hẳn qua đêm. Mùi đất ẩm hòa cùng hơi nước sông mát lạnh tạo thành thứ hương thơm bình dị khiến lồng ngực mỗi người đều thả lỏng êm ái."
+    },
+    {
+      "id": "h18",
+      "kicker": "CHƯƠNG 17 · LÀNG MỘC KIM BỒNG LẶNG TIẾNG ĐỤC ĐẼO",
+      "chapter": "Mùn Cưa Thơm Mùi Gỗ Mít Dưới Mái Xưởng Đêm",
+      "headline": "Những Đường Chạm Tinh Xảo Nghỉ Ngơi Trong Bóng Tối",
+      "asset_path": "art/vh-sleep-01/s05_phuong_giay_do_lua.jpg",
+      "source_credit": "Xưởng mộc truyền thống yên ắng giữa màn đêm thu",
+      "narration": "Bên kia bờ sông, làng mộc Kim Bồng cũng đã tắt hẳn tiếng cưa kéo rì rào và tiếng đục gỗ lách cách quen thuộc của ban ngày. Trên nền xưởng lác đác lớp mùn cưa mềm màu vàng nhạt tỏa ra mùi gỗ mít, gỗ kiền kiền và gỗ lim ấm nồng dễ chịu. Những chiếc đục sắt, chiếc bào gỗ mòn bóng theo năm tháng được bác thợ cả lau sạch bằng giẻ khô rồi xếp ngay ngắn vào chiếc hòm gỗ bên góc tường. Giống như chính bàn tay con người cần khép lại nghỉ ngơi sau giờ lao động, từng mảnh gỗ đang chờ được ghép thành vì kèo hay khoang thuyền mới cũng đang lặng lẽ thở đều trong giấc ngủ tĩnh lặng của màn đêm."
+    },
+    {
+      "id": "h19",
+      "kicker": "CHƯƠNG 18 · CHÈN NẾN SÁP ONG BÊN BÀN TRÀ KHUYA",
+      "chapter": "Chén Nước Vối Ấm Còn Dịu Hương Thảo Mộc",
+      "headline": "Ánh Lửa Bé Nhỏ Xua Tan Cái Se Lạnh Mùa Mưa",
+      "asset_path": "art/vh-sleep-01/s07_bua_com_chieu.jpg",
+      "source_credit": "Ấm trà gốm cổ tỏa khói mỏng trong ánh nến dịu",
+      "narration": "Nơi phòng khách cũ nhìn ra khoảng giếng trời ẩm ướt, một cụ ông khẽ nhấp ngụm nước lá vối ấm còn thoảng hương gừng già trước khi đi ngủ. Không khí cuối thu ở xứ Quảng mang theo cái lạnh rất khẽ, vừa đủ để người ta trân trọng cảm giác được mặc thêm tấm áo vải bông mềm và ngồi nép vào hơi ấm yên tĩnh trong gian nhà gỗ kín gió. Mọi câu chuyện lớn nhỏ suốt cả một năm buôn bán đều đã dịu lại thành những tiếng thở dài nhẹ nhõm, sẵn sàng giao phó trọn vẹn cho màn đêm."
+    },
+    {
+      "id": "h20",
+      "kicker": "CHƯƠNG 19 · NHỮNG BÔNG HOA GIẤY VÀ RÈM VẢI KHÔ RÁO",
+      "chapter": "Hàng Hóa Đường Xa Được Gói Ghém Cẩn Thận",
+      "headline": "Sự Ngăn Nắp Mang Lại Bình An Cho Tâm Trí",
+      "asset_path": "art/vh-sleep-01/s04_pho_phuong_ke_cho.jpg",
+      "source_credit": "Gian hàng cổ ngăn nắp trong ánh đèn mờ ban đêm",
+      "narration": "Trước khi tắt hẳn đèn, mỗi gia đình thương nhân xưa đều có thói quen đi một vòng thật chậm khắp gian trước để kiểm tra lại then cài, che kín các hũ gia vị thơm như tiêu, hồi, thảo quả và kéo gọn những tấm vải thô phủ lên kệ hàng. Sự ngăn nắp giản dị ấy mang lại một cảm giác an tâm kỳ lạ: không còn thứ gì bị bỏ quên ngoài mưa gió, mọi đồ vật đều đã nằm đúng chỗ của nó và sẵn sàng chờ ánh nắng buổi sáng mai."
+    },
+    {
+      "id": "h21",
+      "kicker": "CHƯƠNG 20 · RỪNG DỪA NƯỚC XÀO XẠC TRONG GIÓ SÔNG",
+      "chapter": "Lá Xanh Rạp Nhẹ Theo Dòng Triều Lên Chậm",
+      "headline": "Tấm Lưới Tự Nhiên Ôm Ấp Cả Phố Cảng Xưa",
+      "asset_path": "art/vg-sleep-01/g07_tam_giang_lagoon.jpg",
+      "source_credit": "Vùng dừa nước ven sông tĩnh mịch lúc nửa đêm",
+      "narration": "Cạnh hạ lưu sông Thu Bồn là cả một vùng rừng dừa nước xanh thẫm mọc san sát dọc theo các lạch nhỏ quanh co. Khi gió đêm thổi qua những tàu lá dài mềm mại, cả vùng sông nước vang lên âm thanh xào xạc êm ái như tiếng ai đang nhẹ tay quạt mát cho giấc ngủ của trẻ thơ. Từng chú đom đóm nhỏ xíu thi thoảng lại lướt qua giữa làn sương ẩm, chớp tắt những chấm sáng vàng xanh hiền hòa rồi khuất vào tán lá dày."
+    },
+    {
+      "id": "h22",
+      "kicker": "CHƯƠNG 21 · TIẾNG GIỌT NƯỚC RƠI TRONG CHUM SÀNH",
+      "chapter": "Nước Mưa Thu Đầu Mùa Trong Vắt Sau Hiên",
+      "headline": "Nhịp Điệu Ngọt Lành Nuôi Dưỡng Cả Xóm Nhỏ",
+      "asset_path": "art/vh-sleep-01/s06_ngo_gach_gieng_nuoc.jpg",
+      "source_credit": "Chiếc chum sành hứng mưa dưới mái ngói rêu phong",
+      "narration": "Dưới góc mái ngói sau sân nhà cổ thường đặt sẵn một chiếc chum sành lớn màu nâu bóng để hứng dòng nước mưa thu sạch trong trượt dọc theo máng tre. Mỗi giọt nước rơi xuống mặt nước đã đầy bên trong phát ra tiếng tõm nhỏ tròn trịa, ngân khẽ vài nhịp rồi tắt êm vào màn mưa dày hơn ngoài kia. Tiếng động nhỏ xíu, lặp lại nhẹ nhàng ấy khiến mọi dòng suy nghĩ rối rắm trong đầu dần tan ra thành những vòng sóng phẳng lặng."
+    },
+    {
+      "id": "h23",
+      "kicker": "CHƯƠNG 22 · ÁNH ĐÈN TỪ NGÔI CHÙA CỔ PHÍA NGOÀI PHỐ",
+      "chapter": "Một Nén Hương Khuya Và Tiếng Chuông Mỏng",
+      "headline": "Sự Tĩnh Tại Không Đòi Hỏi Lời Giải Đáp",
+      "asset_path": "art/vh-sleep-01/s14_hoang_thanh_canh_hai.jpg",
+      "source_credit": "Mái chùa cổ thanh tịnh giữa màn sương mưa đêm",
+      "narration": "Ẩn sau những hàng cây cổ thụ ven rìa phố cảng là mái ngói cong rêu phong của ngôi chùa gỗ nhỏ yên tĩnh. Đêm nay, giữa khoảng sân vắng chỉ còn một ngọn đèn dầu leo lét tỏa sáng ấm trước thềm gỗ và tiếng chuông đồng ngân rất khẽ lúc chuyển canh. Âm vang tròn đầy lan chầm chậm qua từng tán cây ướt sương rồi dịu dần vào dòng sông tối, nhắc nhở mọi tâm hồn còn đang thao thức rằng bình yên vốn luôn nằm sẵn ngay trong khoảnh khắc buông lỏng này."
+    },
+    {
+      "id": "h24",
+      "kicker": "CHƯƠNG 23 · ĐÊM TRẦM MẶC TRÊN DÒNG NƯỚC ĐEN",
+      "chapter": "Thả Trôi Những Mệt Mỏi Như Đèn Hoa Đăng",
+      "headline": "Gửi Lại Muộn Phiền Cho Sông Nước Mang Đi",
+      "asset_path": "art/vg-sleep-01/g05_hue_perfume_river.jpg",
+      "source_credit": "Mặt sông phẳng lặng mang đi mọi âu lo trong đêm",
+      "narration": "Hãy thử hình dung bạn nhẹ nhàng gấp một chiếc thuyền giấy nhỏ bằng giấy dó mềm, đặt trọn những lo lắng vụn vặt còn sót lại của ngày hôm nay vào bên trong, rồi khẽ thả nó xuống dòng nước êm đềm của sông Thu Bồn. Dòng nước dịu dàng đón lấy chiếc thuyền nhỏ ấy và chậm rãi đưa nó trôi xa, xa dần về phía cửa biển tối thẳm cho tới khi khuất hẳn sau màn sương bạc. Đôi tay bạn bây giờ đã trống rỗng, nhẹ nhõm và sẵn sàng chìm sâu vào giấc ngủ."
+    },
+    {
+      "id": "h25",
+      "kicker": "CHƯƠNG 24 · SỰ YÊN Ả TRÊN CON PHỐ NGỦ SÂU",
+      "chapter": "Không Còn Ánh Đèn Nào Thức Quá Khuya",
+      "headline": "Từng Hàng Cột Gỗ Cổ Thở Đều Trong Đêm Mát",
+      "asset_path": "art/vh-sleep-01/s14_hoang_thanh_canh_hai.jpg",
+      "source_credit": "Phố cổ chìm sâu vào sự yên lặng tuyệt đối lúc nửa đêm",
+      "narration": "Giờ đây ngay cả chiếc đèn lồng cuối cùng treo dưới hiên nhà đầu ngõ cũng đã lặng lẽ tắt dần ánh nến, chỉ còn vệt khói mỏng tan vào không khí ẩm mát. Toàn bộ khu phố cổ đứng im lìm vững chãi dưới màn đêm màu chàm thẫm. Mọi hàng rào tre, mọi mái ngói cong và mọi con thuyền nhỏ đều đang giữ trọn một nhịp tĩnh lặng sâu sắc, mời gọi đôi mắt bạn khép lại thật nhẹ và không cần mở ra nữa cho tới sáng."
+    },
+    {
+      "id": "h26",
+      "kicker": "CHƯƠNG 25 · THẢ LỎNG ĐÔI VAI THEO TIẾNG MƯA",
+      "chapter": "Mỗi Hơi Thở Ra Nhẹ Thêm Một Chút",
+      "headline": "Cơ Thể Bạn Đang Chìm Dần Vào Sự An Toàn Tuyệt Đối",
+      "asset_path": "art/vg-sleep-01/g02_sleeper_cabin.jpg",
+      "source_credit": "Ô cửa sổ mưa đêm ấm áp · Thư giãn sâu cơ thể",
+      "narration": "Hãy cảm nhận tấm chăn mềm đang giữ ấm toàn bộ cơ thể bạn lúc này. Để đôi vai nặng dần và hạ xuống mặt đệm êm, để hàm dưới thả lỏng nhẹ nhàng, để mười đầu ngón tay duỗi mềm không còn nắm giữ điều gì nữa. Giống như một chiếc thuyền gỗ đã thả neo vững vàng trong vũng sông kín gió, bạn không còn phải chèo chống đi đâu thêm trong đêm nay."
+    },
+    {
+      "id": "h27",
+      "kicker": "CHƯƠNG 26 · NHỮNG SỢI SƯƠNG MỎNG LÚC CANH TƯ",
+      "chapter": "Hơi Nước Nhẹ Lững Lờ Trên Mặt Sông Phẳng",
+      "headline": "Khi Đêm Sâu Đã Chuyển Dần Sang Bình Minh",
+      "asset_path": "art/vg-sleep-01/g08_salt_fields_night.jpg",
+      "source_credit": "Bầu trời đêm thanh bình trước khi bình minh ghé đến",
+      "narration": "Sang tới canh tư, cả dải sông nước rộng mênh mang phủ kín một lớp sương mỏng trắng ngần trôi chậm theo dòng triều sớm. Từng ánh sao xa trên cao dần dịu màu nhạt hơn. Mọi thứ xung quanh vẫn yên ắng tuyệt đối, không hề có tiếng còi xe hay ánh sáng gắt nào phá vỡ bầu không gian êm đềm mà bạn đang nương náu."
+    },
+    {
+      "id": "h28",
+      "kicker": "CHƯƠNG 27 · MỘT BÌNH MINH ĐỎ HỒNG PHÍA CỬA BIỂN",
+      "chapter": "Chào Đón Ngày Mới Êm Ái Không Chút Vội Vã",
+      "headline": "Ánh Sáng Mật Ong Phủ Lên Mái Ngói Rêu Cũ",
+      "asset_path": "art/vh-sleep-01/s17_canh_nam_binh_minh.jpg",
+      "source_credit": "Bình minh dịu nhẹ phủ xuống những mái ngói cổ bên sông",
+      "narration": "Phía chân trời phía đông ngoài cửa biển, một dải hồng rất nhạt dần ửng lên sau lớp mây mỏng rồi loang ấm dần sang sắc vàng mật ong hiền hòa. Nắng sớm đậu nhẹ xuống những hàng mái ngói phủ rêu, hong khô dần những hạt sương còn đọng lại từ đêm mưa qua. Một ngày mới thanh sạch đang mở ra dịu dàng, kiên nhẫn chờ đợi cho tới khi cơ thể bạn đã ngủ thật đủ giấc."
+    },
+    {
+      "id": "h29",
+      "kicker": "CHƯƠNG 28 · KHỞI ĐẦU TỪ TỐN CỦA BẾN CẢNG CỔ",
+      "chapter": "Mọi Vẻ Đẹp Đều Trở Lại Khi Con Người Nghỉ Đủ",
+      "headline": "Tâm Trí Nhẹ Bẫng Như Sông Thu Bồn Buổi Sớm",
+      "asset_path": "art/vg-sleep-01/g10_southern_river_dawn.jpg",
+      "source_credit": "Mặt sông phẳng lặng đón nắng mai dịu dàng",
+      "narration": "Trên mặt sông phẳng lặng, hơi nước ấm lững lờ tan vào làn nắng đầu ngày. Mọi mệt mỏi cũ của buổi chiều hôm qua đều đã được cơn mưa thu gội rửa sạch sẽ hết rồi. Điều duy nhất còn lại bên bạn chỉ là sự thanh thản, dịu nhẹ và bình yên sâu thẳm."
+    },
+    {
+      "id": "h30",
+      "kicker": "CHƯƠNG 29 · LẮNG NGHE TIẾNG MƯA TAN DẦN",
+      "chapter": "Để Giọng Kể Khẽ Rời Khỏi Khoảng Không Tĩnh Lặng",
+      "headline": "Cả Phố Cảng Cổ Ôm Lấy Giấc Ngủ Của Bạn",
+      "asset_path": "art/vh-sleep-01/s01_thang_long_twilight.jpg",
+      "source_credit": "Phố cổ thanh bình chìm trong sự an yên trọn vẹn",
+      "narration": "Hãy để toàn bộ hình ảnh của đêm Hội An bốn trăm năm trước dịu lại thật mờ trong trí nhớ: ánh đèn lồng vàng run nhẹ dưới mái hiên rêu, mùi trầm hương ấm áp, tiếng mõ tre canh đêm đều đặn và cơn mưa thu êm ả gõ nhẹ lên từng phiến đá cũ. Bạn đang được nghỉ ngơi thật an toàn và trọn vẹn."
+    },
+    {
+      "id": "h31",
+      "kicker": "LỜI CHÚC NGỦ NGON · BÒ HỌC LỊCH SỬ ĐÊM KHUYA",
+      "chapter": "Chúc Bạn Một Đêm Ngủ Thật Sâu & Thật Êm",
+      "headline": "Hẹn Gặp Bạn Trong Những Trang Sử Đêm Khuya Tiếp Theo",
+      "asset_path": "art/vh-sleep-01/s03_thuyen_buong_neo.jpg",
+      "source_credit": "Bò Học Lịch Sử · Đêm Khuya",
+      "narration": "Cảm ơn bạn đã cùng Bò Học Lịch Sử đi qua một đêm mưa thu thật bình yên nơi phố cảng xưa. Nếu những câu chuyện chậm rãi như thế này giúp bạn dễ chìm vào giấc ngủ hơn, lúc nào tỉnh dậy hãy nhớ thả tim, để lại một dòng bình luận và đăng ký kênh để chúng ta còn đồng hành trong nhiều đêm thanh bình tiếp theo nhé. Còn bây giờ, hãy khép nhẹ đôi mắt, lắng nghe tiếng mưa đêm còn rơi đều bên tai và chúc bạn ngủ thật ngon."
+    }
+  ]
+}

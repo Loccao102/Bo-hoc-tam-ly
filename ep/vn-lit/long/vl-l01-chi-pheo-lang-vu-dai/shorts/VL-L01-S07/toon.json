@@ -10,15 +10,15 @@
   "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 1501,
+  "totalFrames": 1567,
   "sliceSource": {
     "longId": "VL-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
     "sliceId": "VL-L01-S07",
     "startBeat": "b48",
     "endBeat": "b52",
-    "startSec": 512.4198,
-    "endSec": 558.4355,
+    "startSec": 514.5321,
+    "endSec": 561.738,
     "audioMode": "sliced_from_long"
   },
   "beats": [
@@ -26,7 +26,7 @@
       "id": "b48",
       "chapter": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+",
       "startFrame": 0,
-      "durationFrames": 355,
+      "durationFrames": 370,
       "stage": "vu_dai_village",
       "shot": "archive_desk",
       "transition": "iris",
@@ -74,8 +74,8 @@
     {
       "id": "b49",
       "chapter": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+",
-      "startFrame": 355,
-      "durationFrames": 360,
+      "startFrame": 370,
+      "durationFrames": 368,
       "stage": "vu_dai_village",
       "shot": "custom_scene",
       "transition": "whip_left",
@@ -108,8 +108,8 @@
     {
       "id": "b51",
       "chapter": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+",
-      "startFrame": 715,
-      "durationFrames": 345,
+      "startFrame": 738,
+      "durationFrames": 341,
       "stage": "vu_dai_village",
       "shot": "metaphor_scale",
       "transition": "pop_zoom",
@@ -146,8 +146,8 @@
     {
       "id": "b52",
       "chapter": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+",
-      "startFrame": 1060,
-      "durationFrames": 324,
+      "startFrame": 1079,
+      "durationFrames": 340,
       "stage": "vu_dai_village",
       "shot": "thought_bubble",
       "transition": "whip_left",
@@ -200,16 +200,16 @@
     },
     {
       "id": "outro_link",
-      "startFrame": 1384,
-      "durationFrames": 117,
+      "startFrame": 1419,
+      "durationFrames": 148,
       "stage": "vu_dai_village",
       "shot": "spotlight_stage",
       "transition": "iris",
       "bgmMood": "warm",
-      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
       "lines": [
         {
-          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
@@ -228,12 +228,12 @@
         }
       ],
       "ctaButtons": true,
-      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "longLinkText": "Chí Phèo",
       "card": {
         "type": "memorial",
-        "kicker": "XEM TIẾP TRỌN BỘ",
-        "title": "Chí Phèo",
-        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Chí Phèo (Nam Cao): Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi \"Ai Cho Tao Lương Thiện?\"",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
       "foley": [
         "pop"

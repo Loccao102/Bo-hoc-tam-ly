@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng IKEA: Tại sao bạn yêu món đồ tự lắp ráp hơn đồ mua sẵn đẹp hơn?",
-    "hudTitle": "BHTL-S36 · Hiệu Ứng IKEA",
+    "hudTitle": "Hiệu Ứng IKEA",
     "coverTitle": "TỰ LẮP CÁI KỆ HƠI LỆCH · VẪN THẤY ĐẸP HƠN ĐỒ MUA SẴN? HIỆU ỨNG IKEA!",
     "coverHighlight": "ĐỊNH GIÁ CAO HƠN 63%!",
-    "coverKicker": "TÂM LÝ HÀNH VI & NĂNG SUẤT · BHTL-S36",
+    "coverKicker": "TÂM LÝ HÀNH VI & NĂNG SUẤT",
     "coverSub": "Norton, Mochon & Ariely (2012, JCP · Hộp IKEA +63%, Origami 5×)",
     "coverPhoto": "art/experiments/cash_banknotes.jpg",
     "coverMood": "excited",
@@ -37,7 +37,7 @@
     "subtitle": "Công sức tự tay hoàn thành khiến não yêu món đồ (và cả ý tưởng của mình) mù quáng hơn bạn tưởng!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ HÀNH VI & NĂNG SUẤT",
-    "episodeLabel": "BHTL-S36",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "Năm hai nghìn mười hai tại Trường Kinh doanh Harvard, nhóm giáo sư Michael Norton, Daniel Mochon và Dan Ariely phát giấy cho một trăm linh sáu sinh viên nghiệp dư tự gấp ếch và hạc giấy Origami. Thành phẩm ra đời thì trông buồn cười khỏi nói — con thì méo xệch, con thì nhàu nát như tờ giấy nháp! Thế nhưng lúc đem ra đấu giá thật, đám sinh viên đó lại sẵn sàng trả giá cho con ếch méo của chính mình cao gấp gần năm lần người ngoài — thậm chí gần bằng luôn giá tác phẩm của nghệ nhân Origami chuyên nghiệp! Đó chính là Hiệu ứng IKEA — IKEA Effect!",
       "sayTts": "Năm hai nghìn mười hai tại Trường Kinh doanh <en>Harvard</en>, || nhóm giáo sư <en>Michael Norton</en>, <en>Daniel Mochon</en> và <en>Dan Ariely</en> phát giấy cho một trăm linh sáu sinh viên nghiệp dư tự gấp ếch và hạc giấy <en>Origami</en>. || Thành phẩm ra đời thì trông buồn cười khỏi nói — con thì méo xệch, con thì nhàu nát như tờ giấy nháp! || Thế nhưng lúc đem ra đấu giá thật, || đám sinh viên đó lại sẵn sàng trả giá cho con ếch méo của chính mình cao gấp gần năm lần người ngoài — thậm chí gần bằng luôn giá tác phẩm của nghệ nhân <en>Origami</en> chuyên nghiệp! || Đó chính là Hiệu ứng <en>IKEA</en> — <en>IKEA Effect</en>!",
       "headline": "TỰ GẤP CON ẾCH GIẤY NHĂN NHÚM · RỒI ĐÒI BÁN GIÁ NGANG NGHỆ NHÂN ORIGAMI?",
-      "kicker": "THÍ NGHIỆM DỞ KHÓC DỞ CƯỜI (2012) · BHTL-S36",
+      "kicker": "THÍ NGHIỆM DỞ KHÓC DỞ CƯỜI (2012)",
       "stamp": null,
       "stampTone": "red",
       "mood": "excited",

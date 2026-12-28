@@ -1660,7 +1660,8 @@
               "action": "point_up",
               "prop": "sword",
               "facing": 1,
-              "seed": 11
+              "seed": 11,
+              "label": "Quang Trung"
             }
           ]
         },
@@ -3116,7 +3117,8 @@
               "action": "point_up",
               "prop": "sword",
               "facing": 1,
-              "seed": 22
+              "seed": 22,
+              "label": "Quang Trung"
             }
           ]
         },
@@ -3340,7 +3342,8 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.6
         }
-      ]
+      ],
+      "ctaButtons": true
     }
   ]
 }

@@ -1460,7 +1460,7 @@ export const BoHocLichSuVideo: React.FC<BoHocLichSuVideoProps> = ({
               letterSpacing: 1,
             }}
           >
-            {bundle.episodeId} · HỒ SƠ {beatNumber}/{totalBeatsStr}
+            BÒ HỌC LỊCH SỬ · PHẦN {beatNumber}/{totalBeatsStr}
           </span>
         </div>
       </div>

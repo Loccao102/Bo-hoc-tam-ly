@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2052,
+  "totalFrames": 1587,
   "sliceSource": {
     "longId": "VH-L03",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
     "sliceId": "VH-L03-S01",
     "startBeat": "b02",
     "endBeat": "b07",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 46.7036,
+    "endSec": 94.3464,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -62,7 +62,7 @@
         "delayFrames": 48
       },
       "startFrame": 0,
-      "durationFrames": 435,
+      "durationFrames": 320,
       "lines": [
         {
           "text": "Bạn thử tưởng tượng cảnh này nha.",
@@ -122,8 +122,8 @@
           "seed": 6
         }
       },
-      "startFrame": 435,
-      "durationFrames": 417,
+      "startFrame": 320,
+      "durationFrames": 285,
       "lines": [
         {
           "text": "Cuối năm một nghìn bảy trăm tám mươi tám, Lê Chiêu Thống yếu thế, vội cầu viện nhà Thanh.",
@@ -219,8 +219,8 @@
         "talk": true,
         "seed": 1
       },
-      "startFrame": 852,
-      "durationFrames": 425,
+      "startFrame": 605,
+      "durationFrames": 302,
       "lines": [
         {
           "text": "Quân Thanh tiến từ Lạng Sơn, Cao Bằng và Tuyên Quang, chiếm gọn Thăng Long.",
@@ -267,8 +267,8 @@
           "talk": true
         }
       },
-      "startFrame": 1277,
-      "durationFrames": 400,
+      "startFrame": 907,
+      "durationFrames": 269,
       "lines": [
         {
           "text": "Tin cấp báo vượt đèo Hải Vân chạy thẳng vào Phú Xuân, tức Huế ngày nay.",
@@ -316,8 +316,8 @@
           "seed": 2
         }
       ],
-      "startFrame": 1677,
-      "durationFrames": 375,
+      "startFrame": 1176,
+      "durationFrames": 254,
       "lines": [
         {
           "text": "Tướng sĩ khuyên Nguyễn Huệ chính vị hoàng đế để danh chính ngôn thuận.",
@@ -334,9 +334,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1430,
+      "durationFrames": 157,
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Quang Trung thần tốc 1789",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

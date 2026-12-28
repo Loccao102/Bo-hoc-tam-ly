@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng Google: Điện thoại đang biến trí nhớ của bạn thành \"thư mục chỉ nhớ nơi tìm\"",
-    "hudTitle": "BHTL-S31 · Hiệu Ứng Google",
+    "hudTitle": "Hiệu Ứng Google",
     "coverTitle": "KHÔNG NHỚ NỔI SỐ ĐIỆN THOẠI NGƯỜI THÂN? NÃO BẠN ĐANG DÍNH 'HIỆU ỨNG GOOGLE'!",
     "coverHighlight": "31% VS 22%!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S31",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Sparrow, Liu & Wegner (2011, Science) · Risko & Gilbert (2016)",
     "coverPhoto": "art/experiments/smartphone_subway.jpg",
     "coverMood": "curious",
@@ -37,7 +37,7 @@
     "subtitle": "Khi biết thông tin đã lưu trên mạng, não tự động xóa nội dung và chỉ giữ lại 'đường dẫn tra cứu'!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S31",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "Đố bạn trong ba giây nhé — không được mở điện thoại: đọc ngay số điện thoại của bạn thân nhất, hoặc của người yêu bạn xem nào! Khựng lại mất ba giây rồi đúng không? Đừng lo bạn không bị mất trí nhớ sớm đâu — kể cả giáo sư Bò hồi xưa thuộc lòng mười lăm số máy bàn mà giờ mở máy ra còn hay quên mình vừa định gõ chữ gì! Não chúng ta chỉ đang chạy đúng cơ chế khoa học mang tên Hiệu ứng Google — Google Effect!",
       "sayTts": "Đố bạn trong ba giây nhé — không được mở điện thoại: || đọc ngay số điện thoại của bạn thân nhất, hoặc của người yêu bạn xem nào! || Khựng lại mất ba giây rồi đúng không? || Đừng lo bạn không bị mất trí nhớ sớm đâu — kể cả giáo sư Bò hồi xưa thuộc lòng mười lăm số máy bàn mà giờ mở máy ra còn hay quên mình vừa định gõ chữ gì! || Não chúng ta chỉ đang chạy đúng cơ chế khoa học mang tên Hiệu ứng <en>Google</en> — <en>Google Effect</en>!",
       "headline": "TEST 3 GIÂY: KHÔNG MỞ DANH BẠ — BẠN ĐỌC NỔI SỐ ĐIỆN THOẠI CỦA BẠN THÂN KHÔNG?",
-      "kicker": "BÀI KIỂM TRA TRÍ NHỚ SỐ · BHTL-S31",
+      "kicker": "BÀI KIỂM TRA TRÍ NHỚ SỐ",
       "stamp": null,
       "stampTone": "red",
       "mood": "skeptical",

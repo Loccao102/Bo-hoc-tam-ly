@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2175,
+  "totalFrames": 2336,
   "sliceSource": {
     "longId": "VH-L03",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
     "sliceId": "VH-L03-S05",
     "startBeat": "b36",
     "endBeat": "b40",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 343.7717,
+    "endSec": 416.372,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -64,7 +64,7 @@
         }
       ],
       "startFrame": 0,
-      "durationFrames": 435,
+      "durationFrames": 382,
       "lines": [
         {
           "text": "Rạng sáng ngày mồng năm tháng giêng năm Kỷ Dậu.",
@@ -128,8 +128,8 @@
         "bubbleText": "Sáng tạo đỉnh cao!",
         "delayFrames": 48
       },
-      "startFrame": 435,
-      "durationFrames": 435,
+      "startFrame": 382,
+      "durationFrames": 423,
       "lines": [
         {
           "text": "Và đây là phát minh chiến thuật khiến sách sử đời sau vẫn phải ngả mũ thán phục.",
@@ -203,8 +203,8 @@
           "seed": 6
         }
       ],
-      "startFrame": 870,
-      "durationFrames": 435,
+      "startFrame": 805,
+      "durationFrames": 407,
       "lines": [
         {
           "text": "Bình minh ló dạng, tiếng trống trận vang rền rung chuyển cả mặt đất.",
@@ -261,8 +261,8 @@
           "seed": 2
         }
       ],
-      "startFrame": 1305,
-      "durationFrames": 435,
+      "startFrame": 1212,
+      "durationFrames": 423,
       "lines": [
         {
           "text": "Khoảnh khắc quyết định đến rồi.",
@@ -315,8 +315,8 @@
           "talk": true
         }
       },
-      "startFrame": 1740,
-      "durationFrames": 435,
+      "startFrame": 1635,
+      "durationFrames": 544,
       "lines": [
         {
           "text": "Đúng lúc Ngọc Hồi đang rực cháy, mũi thọc sâu thứ hai đánh thẳng vào đồn Khương Thượng, tức khu vực Gò Đống Đa ngày nay.",
@@ -338,9 +338,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 2179,
+      "durationFrames": 157,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Quang Trung thần tốc 1789",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

@@ -20,10 +20,10 @@
   "fps": 30,
   "meta": {
     "title": "Nỗi đau thất tình dưới máy quét fMRI: Tại sao chia tay rồi ngực bạn đau y hệt bị bỏng ngoài da?",
-    "hudTitle": "BHTL-S89 · Não Thất Tình Dưới Máy fMRI",
+    "hudTitle": "Não Thất Tình Dưới Máy fMRI",
     "coverTitle": "CHIA TAY XONG THẤY NGỰC NHÓI ĐAU THẬT · KHÔNG PHẢI BẠN LÀM QUÁ ĐÂU!",
     "coverHighlight": "ĐAU NHƯ BỊ BỎNG!",
-    "coverKicker": "TÂM LÝ TÌNH CẢM & HẸN HÒ · BHTL-S89",
+    "coverKicker": "TÂM LÝ TÌNH CẢM & HẸN HÒ",
     "coverSub": "Ethan Kross et al. (2011, PNAS · N = 40) & Helen Fisher et al. (2010 · N = 15)",
     "coverPhoto": "art/experiments/fmri_brain.jpg",
     "coverMood": "worried",
@@ -31,7 +31,7 @@
     "subtitle": "Khoa học thần kinh vỗ vai bạn: nỗi đau thất tình là có thật về mặt sinh học!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ TÌNH CẢM & HẸN HÒ",
-    "episodeLabel": "BHTL-S89",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -57,7 +57,7 @@
       "say": "Nếu bạn đang đi qua một cuộc chia tay và thấy ngực cứ thắt lại, ăn không ngon ngủ không yên, rồi nghe ai đó phẩy tay bảo \"ôi dào, có mỗi chuyện yêu đương mà làm quá lên!\" — thì đừng tự thấy mình yếu đuối nhé! Dưới máy quét não fMRI, các nhà khoa học thần kinh đã chứng minh nỗi đau thất tình không hề nằm trong trí tưởng tượng đâu: bộ não của bạn đang phản ứng y hệt lúc da thịt bị tổn thương thật sự đấy!",
       "sayTts": "Nếu bạn đang đi qua một cuộc chia tay và thấy ngực cứ thắt lại, ăn không ngon ngủ không yên, || rồi nghe ai đó phẩy tay bảo \"ôi dào, có mỗi chuyện yêu đương mà làm quá lên!\" — || thì đừng tự thấy mình yếu đuối nhé! || Dưới máy quét não <en>fMRI</en>, các nhà khoa học thần kinh đã chứng minh nỗi đau thất tình không hề nằm trong trí tưởng tượng đâu: || bộ não của bạn đang phản ứng y hệt lúc da thịt bị tổn thương thật sự đấy!",
       "headline": "AI BẢO \"CÓ MỖI CHUYỆN CHIA TAY MÀ LÀM QUÁ\"? NÃO BẠN ĐANG ĐAU THẬT ĐẤY!",
-      "kicker": "KHOA HỌC VỖ VỀ TRÁI TIM · BHTL-S89",
+      "kicker": "KHOA HỌC VỖ VỀ TRÁI TIM",
       "stamp": null,
       "stampTone": "red",
       "mood": "worried",

@@ -1,0 +1,168 @@
+{
+  "long_hub_id": "VH-L02",
+  "long_hub_title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+  "channel": "vn-history",
+  "rollout_strategy": "Day 1: Long 16:9 + Short #1; Days 2-7: 1 Short/day driving viewers to Long Hub",
+  "total_shorts": 7,
+  "total_days": 7,
+  "days": [
+    {
+      "day": 1,
+      "items": [
+        {
+          "day": 1,
+          "slot": "primary",
+          "type": "long",
+          "format": "16:9",
+          "composition": "ToonLong-16x9",
+          "id": "VH-L02",
+          "title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+          "role": "Hub video dài (nguồn traffic chính từ toàn bộ Shorts)"
+        },
+        {
+          "day": 1,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L02-S01",
+          "slice_id": "VH-L02-S01",
+          "title": "Câu nói 10 chữ của Trần Thủ Độ khiến cả triều đình tỉnh ngủ",
+          "hook_banner": "ĐẦU THẦN CHƯA RƠI XUỐNG ĐẤT!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S01\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S01\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 32.28,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L02"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "items": [
+        {
+          "day": 2,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L02-S02",
+          "slice_id": "VH-L02-S02",
+          "title": "Vườn không nhà trống: Vì sao kỵ binh Mông Cổ chết đứng ở Thăng Long?",
+          "hook_banner": "ĐÁNH SÒNG PHẲNG LÀ THUA!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S02\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S02\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 56.65,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L02"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "items": [
+        {
+          "day": 3,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L02-S03",
+          "slice_id": "VH-L02-S03",
+          "title": "Trần Quốc Toản bóp nát quả cam: Chính sử hay giai thoại?",
+          "hook_banner": "KHÔNG ĐƯỢC HỌP, BÓP NÁT CAM!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S03\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S03\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 42.19,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L02"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "items": [
+        {
+          "day": 4,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L02-S04",
+          "slice_id": "VH-L02-S04",
+          "title": "Hội nghị Diên Hồng 1284: Bài toán đồng thuận toàn dân đỉnh nhất sử Việt",
+          "hook_banner": "NÊN HÒA HAY NÊN ĐÁNH?",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S04\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S04\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 43.5,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L02"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "items": [
+        {
+          "day": 5,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L02-S05",
+          "slice_id": "VH-L02-S05",
+          "title": "Tháng 5/1285: Chuỗi phản công thần tốc đánh tan 50 vạn quân Nguyên",
+          "hook_banner": "COMBO 4 TRẬN THẮNG LIÊN TIẾP!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S05\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S05\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 44.27,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L02"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "items": [
+        {
+          "day": 6,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L02-S06",
+          "slice_id": "VH-L02-S06",
+          "title": "Trần Khánh Dư chặt dạ dày giặc ở Vân Đồn trước khi khóa sổ Bạch Đằng",
+          "hook_banner": "ĐÁNH VÀO DẠ DÀY ĐỐI THỦ!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S06\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S06\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 52.02,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L02"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "items": [
+        {
+          "day": 7,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L02-S07",
+          "slice_id": "VH-L02-S07",
+          "title": "Công và tội của Thái sư Trần Thủ Độ: Nhìn lịch sử không tô hồng",
+          "hook_banner": "CÔNG GIỮ NƯỚC & PHÉP NƯỚC NGHIÊM!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S07\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\shorts\\VH-L02-S07\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 56.98,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L02"
+        }
+      ]
+    }
+  ]
+}

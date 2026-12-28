@@ -31,6 +31,19 @@ content/publish_log.json
 # ep/*/*/*/exports/
 # ep/*/*/*/outputs/
 # ep/*/*/*/generated/
+ep/*/*/*/generated/
+ep/*/*/*/work/
+ep/*/*/*/audio/
+ep/*/*/*/exports/qa/
+ep/*/*/*/outputs/qa_contact_sheet*
+ep/*/*/*/outputs/*.png
+ep/*/*/*/outputs/*.jpg
+ep/*/*/*/outputs/shorts/*.png
+ep/*/*/*/outputs/shorts/*.jpg
+ep/*/*/*/exports/*.png
+ep/*/*/*/exports/*.jpg
+ep/*/*/*/exports/shorts/*.png
+ep/*/*/*/exports/shorts/*.jpg
 studio/public/audio/
 studio/src/episodes/activeBundle.json
 !studio/src/episodes/activeBundle.example.json

@@ -1,0 +1,58 @@
+{
+  "episode_id": "VH-L05",
+  "channel": "vn-history",
+  "format": "long",
+  "duration_sec": 554.76,
+  "duration_minutes_rounded": 9,
+  "default_title": "Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút: Màn Bẫy Thủy Triều Chấm Dứt 1.000 Năm Bắc Thuộc",
+  "hot_title_variants": [
+    "Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút: Màn Bẫy Thủy Triều Chấm Dứt 1.000 Năm Bắc Thuộc",
+    "Giải oan lịch sử: Sự thật ít ai kể về Ngô Quyền & Bạch Đằng 938 (9 phút)",
+    "Vì sao sách giáo khoa chỉ kể một nửa về Ngô Quyền & Bạch Đằng 938?",
+    "Bò xuyên không về chứng kiến toàn bộ Ngô Quyền & Bạch Đằng 938 trong 9 phút!"
+  ],
+  "pinned_comment": "Nếu là bạn sống ở thời Ngô Quyền & Bạch Đằng 938, bạn sẽ chọn phương án nào? Bình luận bên dưới cho Bò biết nhé!",
+  "source_credit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Mở đầu"
+    },
+    {
+      "time": "00:36",
+      "seconds": 36.27,
+      "label": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân"
+    },
+    {
+      "time": "01:46",
+      "seconds": 106.27,
+      "label": "Chương 2: Nhát Dao Phản Bội Của Kiều Công Tiễn"
+    },
+    {
+      "time": "03:04",
+      "seconds": 183.5,
+      "label": "Chương 3: Ái Châu Xuất Quân & Nước Cờ Thần Tốc"
+    },
+    {
+      "time": "04:20",
+      "seconds": 260.03,
+      "label": "Chương 4: Bài Toán Thủy Triều & Bãi Cọc Gỗ Lim Bịt Sắt"
+    },
+    {
+      "time": "06:03",
+      "seconds": 363.07,
+      "label": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại"
+    },
+    {
+      "time": "07:43",
+      "seconds": 463.17,
+      "label": "Chương 6: Mùa Xuân Năm 939 & Di Sản Nghìn Năm"
+    },
+    {
+      "time": "08:57",
+      "seconds": 537.17,
+      "label": "Kết luận"
+    }
+  ]
+}

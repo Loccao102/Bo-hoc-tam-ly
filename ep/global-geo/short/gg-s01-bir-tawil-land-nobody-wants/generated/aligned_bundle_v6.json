@@ -4,7 +4,7 @@
   "title": "Bir Tawil: The Land No Country Claims",
   "subtitle": "The 1899 vs 1902 Colonial Border Trap",
   "fps": 30,
-  "totalFrames": 2843,
+  "totalFrames": 2659,
   "beats": [
     {
       "id": "b01",
@@ -536,14 +536,16 @@
     {
       "id": "b10",
       "startFrame": 2593,
-      "durationFrames": 250,
+      "durationFrames": 66,
       "visual_module": "TacticalMap",
       "headline": "Borders That Break the Map.",
       "kicker": "ATLAS & ASH · GEOPOLITICS",
-      "narration": "A century later, one sloppy colonial pencil still locks an entire desert in limbo. Follow Atlas and Ash.",
+      "narration": "A century later, one sloppy colonial pencil still locks an entire desert in limbo. Drop a like, subscribe to Atlas and Ash, and tell us in the comments which border paradox we should map next.",
       "statCallout": "NEXT: STRAIT OF HORMUZ",
       "highlight_words": [
         "colonial",
+        "like",
+        "subscribe",
         "Atlas",
         "Ash"
       ],

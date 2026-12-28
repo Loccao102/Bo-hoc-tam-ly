@@ -17,7 +17,7 @@
     "titleYt": "Why Taking Photos Actually Makes You Forget the Moment",
     "titleTiktok": "Filming the concert makes you forget it — unless you do this one trick.",
     "pinComment": "When was the last concert, trip, or sunset you watched purely with your own eyes?",
-    "nextEpisodeHook": "Related deep-dive: Alone Together — Modern Hyper-Connectivity (MB-L09)."
+    "nextEpisodeHook": "Related deep-dive: Alone Together — Modern Hyper-Connectivity."
   },
   "promptKit": {},
   "audioStyle": "sleep",
@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "Why Taking Photos Actually Makes You Forget the Moment",
-    "hudTitle": "MB-S13 · Photo Impairment",
+    "hudTitle": "Photo Impairment",
     "coverTitle": "FILMING THE MOMENT QUIETLY ERASES IT",
     "coverHighlight": "HENKEL · 2014",
-    "coverKicker": "MEMORY & ATTENTION · MB-S13",
+    "coverKicker": "MEMORY & ATTENTION",
     "coverSub": "Linda Henkel (2014) · Psychological Science · Fairfield Univ.",
     "coverPhoto": "art/experiments/recording_concert.jpg",
     "coverMood": "curious",
@@ -37,7 +37,7 @@
     "subtitle": "Linda Henkel (2014) · Psychological Science · Fairfield Univ.",
     "brand": "MindBull",
     "series": "MEMORY & ATTENTION",
-    "episodeLabel": "MB-S13",
+    "episodeLabel": "SHORT",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "Look around any concert or sunset: a sea of glowing rectangles filming memories nobody will ever replay. Worse, that lens is quietly erasing the memory inside your own head.",
       "sayTts": "Look around any concert or sunset: a sea of glowing rectangles filming memories nobody will ever replay. Worse, that lens is quietly erasing the memory inside your own head.",
       "headline": "PRESSING RECORD TELLS YOUR BRAIN TO STOP SAVING",
-      "kicker": "MEMORY & ATTENTION · MB-S13",
+      "kicker": "MEMORY & ATTENTION",
       "stamp": null,
       "stampTone": "teal",
       "mood": "skeptical",
@@ -259,7 +259,7 @@
           },
           {
             "label": "Pocket the screen",
-            "sub": "Watch MB-L09 on real presence.",
+            "sub": "Explore the full episode on real presence.",
             "tone": "teal"
           }
         ],
@@ -282,7 +282,7 @@
       "say": "Tell us the last moment you watched purely with your own eyes. Hit like and subscribe to MindBull for quieter, sharper living.",
       "sayTts": "Tell us the last moment you watched purely with your own eyes. Hit like and subscribe to MindBull for quieter, sharper living.",
       "headline": "WHEN DID YOU LAST WATCH WITHOUT A SCREEN?",
-      "kicker": "MINDBULL · MB-S13",
+      "kicker": "MINDBULL",
       "stamp": null,
       "stampTone": "teal",
       "mood": "confident",

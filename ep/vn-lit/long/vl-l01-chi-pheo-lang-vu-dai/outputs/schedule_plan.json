@@ -1,0 +1,168 @@
+{
+  "long_hub_id": "VL-L01",
+  "long_hub_title": "Chí Phèo (Nam Cao): Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi \"Ai Cho Tao Lương Thiện?\"",
+  "channel": "vn-lit",
+  "rollout_strategy": "Day 1: Long 16:9 + Short #1; Days 2-7: 1 Short/day driving viewers to Long Hub",
+  "total_shorts": 7,
+  "total_days": 7,
+  "days": [
+    {
+      "day": 1,
+      "items": [
+        {
+          "day": 1,
+          "slot": "primary",
+          "type": "long",
+          "format": "16:9",
+          "composition": "ToonLong-16x9",
+          "id": "VL-L01",
+          "title": "Chí Phèo (Nam Cao): Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi \"Ai Cho Tao Lương Thiện?\"",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+          "role": "Hub video dài (nguồn traffic chính từ toàn bộ Shorts)"
+        },
+        {
+          "day": 1,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VL-L01-S01",
+          "slice_id": "VL-L01-S01",
+          "title": "Chí Phèo không sinh ra là lưu manh: từ lò gạch cũ đến tuổi 20 hiền lành",
+          "hook_banner": "LÒ GẠCH CŨ → ANH CANH ĐIỀN HIỀN LÀNH",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S01\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S01\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 62.79,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VL-L01"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "items": [
+        {
+          "day": 2,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VL-L01-S02",
+          "slice_id": "VL-L01-S02",
+          "title": "Cơn ghen của Bá Kiến & 7–8 năm nhà tù không bản án",
+          "hook_banner": "KHÔNG TỘI DANH · KHÔNG PHIÊN TÒA",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S02\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S02\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 73.44,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VL-L01"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "items": [
+        {
+          "day": 3,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VL-L01-S03",
+          "slice_id": "VL-L01-S03",
+          "title": "Trở về làng Vũ Đại: Mất cả nhân hình lẫn nhân tính",
+          "hook_banner": "NẠN NHÂN VẪN NHỚ RÕ MẶT KẺ THÙ!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S03\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S03\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 64.76,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VL-L01"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "items": [
+        {
+          "day": 4,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VL-L01-S04",
+          "slice_id": "VL-L01-S04",
+          "title": "Nghệ thuật mềm nắn rắn buông: Bá Kiến biến Chí thành con dao đòi nợ",
+          "hook_banner": "5 ĐỒNG BẠC & CHIÊU MỀM NẮN RẮN BUÔNG",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S04\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S04\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 76.92,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VL-L01"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "items": [
+        {
+          "day": 5,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VL-L01-S05",
+          "slice_id": "VL-L01-S05",
+          "title": "Buổi sáng tỉnh rượu & bát cháo hành đầu tiên cứu lấy phần người",
+          "hook_banner": "BÁT CHÁO HÀNH ĐẦU TIÊN TRONG ĐỜI",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S05\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S05\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 76.42,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VL-L01"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "items": [
+        {
+          "day": 6,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VL-L01-S06",
+          "slice_id": "VL-L01-S06",
+          "title": "Bức tường định kiến của bà cô Thị Nở & câu hỏi \"Ai cho tao lương thiện?\"",
+          "hook_banner": "AI CHO TAO LƯƠNG THIỆN?",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S06\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S06\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 78.12,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VL-L01"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "items": [
+        {
+          "day": 7,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VL-L01-S07",
+          "slice_id": "VL-L01-S07",
+          "title": "Thị Nở nhìn xuống bụng & cái lò gạch cũ bỏ không ám ảnh mãi",
+          "hook_banner": "VÒNG LẶP LÒ GẠCH CŨ KHÔNG HỒI KẾT",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S07\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\shorts\\VL-L01-S07\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 52.12,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VL-L01"
+        }
+      ]
+    }
+  ]
+}

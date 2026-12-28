@@ -236,7 +236,7 @@ const BroadcastScoreboardHUD: React.FC<{
           }}
         />
         <span style={{ fontSize: isLong ? 16 : 20, fontWeight: 900, letterSpacing: 1.6, color: BROADCAST.white, textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>
-          SA BÀN 90&apos; · {bundle.episodeId}
+          SA BÀN 90 PHÚT
         </span>
       </div>
       <div style={{ fontSize: isLong ? 16 : 19, fontWeight: 900, color: BROADCAST.neonBright, letterSpacing: 1.0, textShadow: "0 2px 8px rgba(0,0,0,0.9)" }}>

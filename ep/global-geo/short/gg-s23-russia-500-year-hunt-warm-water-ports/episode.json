@@ -552,13 +552,13 @@
         ],
         "pins": [
           {
-            "label": "Bir Tawil (GG-S01)",
+            "label": "Bir Tawil",
             "lon": 33.74,
             "lat": 21.87,
             "tag": "WATCH PART 1"
           },
           {
-            "label": "Sevastopol (GG-S23)",
+            "label": "Sevastopol",
             "lon": 33.52,
             "lat": 44.61,
             "tag": "WARM PORT",

@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng hào quang (Halo Effect): Tại sao người có ngoại hình sáng dễ được tin tưởng hơn?",
-    "hudTitle": "BHTL-S24 · Hiệu Ứng Hào Quang",
+    "hudTitle": "Hiệu Ứng Hào Quang",
     "coverTitle": "NGOẠI HÌNH SÁNG · NÓI CHUYỆN CÓ GU = AUTO ĐÁNG TIN? BẪY NÃO CỰC NGUY HIỂM!",
     "coverHighlight": "HALO EFFECT!",
-    "coverKicker": "TÂM LÝ XÃ HỘI KINH ĐIỂN · BHTL-S24",
+    "coverKicker": "TÂM LÝ XÃ HỘI KINH ĐIỂN",
     "coverSub": "Edward Thorndike (1920) · Nisbett & Wilson (1977, JPSP · N = 118)",
     "coverPhoto": "art/experiments/theater_auditorium.jpg",
     "coverMood": "skeptical",
@@ -37,7 +37,7 @@
     "subtitle": "Não bộ tự động suy diễn 1 ưu điểm nổi bật sang toàn bộ nhân cách — kể cả khi bạn thề mình rất khách quan!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI KINH ĐIỂN",
-    "episodeLabel": "BHTL-S24",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "Thử nhanh trong ba giây nhé: hai người cùng khuyên bạn một phương án đầu tư giống hệt từng chữ một. Người A mặc vest phẳng phiu, góc mặt sáng, giọng nói ấm áp tự tin; người B mặc áo phông nhăn nhúm, hơi lúng túng và nói vấp hai lần. Trong đầu bạn vừa nghiêng về người A đúng không? Cẩn thận nha — nếu bạn nghĩ mình chọn bằng lý trí thì bạn vừa dính trọn Hiệu ứng Hào quang — Halo Effect!",
       "sayTts": "Thử nhanh trong ba giây nhé: || hai người cùng khuyên bạn một phương án đầu tư giống hệt từng chữ một. || Người A mặc vest phẳng phiu, góc mặt sáng, giọng nói ấm áp tự tin; || người B mặc áo phông nhăn nhúm, hơi lúng túng và nói vấp hai lần. || Trong đầu bạn vừa nghiêng về người A đúng không? || Cẩn thận nha — nếu bạn nghĩ mình chọn bằng lý trí thì bạn vừa dính trọn Hiệu ứng Hào quang — <en>Halo Effect</en>!",
       "headline": "BÀI TEST 3 GIÂY: HAI CHUYÊN GIA NÓI Y HỆT NHAU — BẠN TIN AI HƠN?",
-      "kicker": "THỬ THÁCH PHẢN XẠ NÃO · BHTL-S24",
+      "kicker": "THỬ THÁCH PHẢN XẠ NÃO",
       "stamp": null,
       "stampTone": "red",
       "mood": "skeptical",

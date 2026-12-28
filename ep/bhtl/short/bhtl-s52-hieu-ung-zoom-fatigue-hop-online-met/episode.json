@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng Zoom Fatigue: Vì sao WFH họp online 1 tiếng còn sập nguồn hơn họp ở công ty 3 tiếng?",
-    "hudTitle": "BHTL-S52 · Hiệu Ứng Zoom Fatigue",
+    "hudTitle": "Hiệu Ứng Zoom Fatigue",
     "coverTitle": "WFH HỌP ONLINE 1 TIẾNG · SAO SẬP NGUỒN HƠN HỌP THẬT 3 TIẾNG?",
     "coverHighlight": "ZOOM FATIGUE!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S52",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "GS. Jeremy Bailenson (2021, Đại học Stanford VHIL) — 4 Nguyên nhân quá tải",
     "coverPhoto": "art/experiments/laptop_hands_work.jpg",
     "coverMood": "exhausted",
@@ -26,7 +26,7 @@
     "subtitle": "Cảm giác có người cầm gương dí sát mặt bạn suốt 60 phút liên tục!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S52",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Dân văn phòng với sinh viên nghe coi có đúng không nè: WFH ở nhà bật máy lạnh mát rượi, trên mặc áo sơ mi chỉn chu dưới mặc quần đùi, chẳng phải hít khói bụi kẹt xe một mét nào — vậy mà họp Zoom hay Google Meet xong đúng một tiếng, tắt màn hình cái rụp là đầu óc rũ rượi còn mệt hơn đi họp công ty ba tiếng đồng hồ! Không phải tại bạn lười đâu, Stanford gọi thẳng tên hội chứng này là Zoom Fatigue!",
       "sayTts": "Dân văn phòng với sinh viên nghe coi có đúng không nè: <en>WFH</en> ở nhà bật máy lạnh mát rượi, trên mặc áo sơ mi chỉn chu dưới mặc quần đùi, chẳng phải hít khói bụi kẹt xe một mét nào — vậy mà họp <en>Zoom</en> hay <en>Google Meet</en> xong đúng một tiếng, tắt màn hình cái rụp là đầu óc rũ rượi còn mệt hơn đi họp công ty ba tiếng đồng hồ! Không phải tại bạn lười đâu, <en>Stanford</en> gọi thẳng tên hội chứng này là <en>Zoom Fatigue</en>!",
       "headline": "WFH MẶC SƠ MI QUẦN ĐÙI HỌP 1 TIẾNG · TẮT MÁY XONG SẬP NGUỒN LUÔN?",
-      "kicker": "NỖI ĐAU DÂN VĂN PHÒNG & SINH VIÊN · BHTL-S52",
+      "kicker": "NỖI ĐAU DÂN VĂN PHÒNG & SINH VIÊN",
       "stamp": null,
       "stampTone": "red",
       "mood": "exhausted",

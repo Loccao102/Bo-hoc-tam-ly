@@ -10,15 +10,15 @@
   "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2288,
+  "totalFrames": 2350,
   "sliceSource": {
     "longId": "VL-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
     "sliceId": "VL-L01-S06",
     "startBeat": "b41",
     "endBeat": "b46",
-    "startSec": 435.8821,
-    "endSec": 508.0203,
+    "startSec": 437.0731,
+    "endSec": 510.2705,
     "audioMode": "sliced_from_long"
   },
   "beats": [
@@ -26,7 +26,7 @@
       "id": "b41",
       "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
       "startFrame": 0,
-      "durationFrames": 358,
+      "durationFrames": 376,
       "stage": "vu_dai_village",
       "shot": "ots_left",
       "transition": "whip_right",
@@ -77,8 +77,8 @@
     {
       "id": "b42",
       "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
-      "startFrame": 358,
-      "durationFrames": 337,
+      "startFrame": 376,
+      "durationFrames": 345,
       "stage": "quote_night",
       "shot": "spotlight_stage",
       "transition": "pop_zoom",
@@ -128,8 +128,8 @@
     {
       "id": "b43",
       "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
-      "startFrame": 695,
-      "durationFrames": 359,
+      "startFrame": 721,
+      "durationFrames": 364,
       "stage": "quote_night",
       "shot": "closeup_bust",
       "transition": "flash",
@@ -176,8 +176,8 @@
     {
       "id": "b44",
       "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
-      "startFrame": 1054,
-      "durationFrames": 386,
+      "startFrame": 1085,
+      "durationFrames": 377,
       "stage": "vu_dai_village",
       "shot": "side_scroll_chase",
       "transition": "whip_left",
@@ -225,8 +225,8 @@
     {
       "id": "b45",
       "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
-      "startFrame": 1440,
-      "durationFrames": 338,
+      "startFrame": 1462,
+      "durationFrames": 353,
       "stage": "vu_dai_village",
       "shot": "custom_scene",
       "transition": "whip_right",
@@ -259,8 +259,8 @@
     {
       "id": "b46",
       "chapter": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng",
-      "startFrame": 1778,
-      "durationFrames": 393,
+      "startFrame": 1815,
+      "durationFrames": 387,
       "stage": "quote_night",
       "shot": "court_tribunal",
       "transition": "flash",
@@ -309,16 +309,16 @@
     },
     {
       "id": "outro_link",
-      "startFrame": 2171,
-      "durationFrames": 117,
+      "startFrame": 2202,
+      "durationFrames": 148,
       "stage": "vu_dai_village",
       "shot": "spotlight_stage",
       "transition": "iris",
       "bgmMood": "warm",
-      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
       "lines": [
         {
-          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
@@ -337,12 +337,12 @@
         }
       ],
       "ctaButtons": true,
-      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "longLinkText": "Chí Phèo",
       "card": {
         "type": "memorial",
-        "kicker": "XEM TIẾP TRỌN BỘ",
-        "title": "Chí Phèo",
-        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Chí Phèo (Nam Cao): Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi \"Ai Cho Tao Lương Thiện?\"",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
       "foley": [
         "pop"

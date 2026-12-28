@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 1802,
+  "totalFrames": 1382,
   "sliceSource": {
     "longId": "VH-L03",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
     "sliceId": "VH-L03-S03",
     "startBeat": "b20",
     "endBeat": "b24",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 186.407,
+    "endSec": 227.2018,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -72,7 +72,7 @@
         "delayFrames": 46
       },
       "startFrame": 0,
-      "durationFrames": 367,
+      "durationFrames": 259,
       "lines": [
         {
           "text": "Ngày hai mươi tháng chạp, đại quân tới Tam Điệp – Biện Sơn.",
@@ -133,8 +133,8 @@
           "seed": 7
         }
       ],
-      "startFrame": 367,
-      "durationFrames": 334,
+      "startFrame": 259,
+      "durationFrames": 236,
       "lines": [
         {
           "text": "Rồi tới màn tâm lý chiến đỉnh cao nhất.",
@@ -181,8 +181,8 @@
         "bubbleText": "Tết nhất ai mà đi đánh nhau? Uống tiếp đi!",
         "bubbleStyle": "dream"
       },
-      "startFrame": 701,
-      "durationFrames": 350,
+      "startFrame": 495,
+      "durationFrames": 229,
       "lines": [
         {
           "text": "Bên kia Thăng Long, Tôn Sĩ Nghị vẫn yên tâm mở tiệc giao thừa.",
@@ -255,8 +255,8 @@
           "prop": "pointer"
         }
       },
-      "startFrame": 1051,
-      "durationFrames": 384,
+      "startFrame": 724,
+      "durationFrames": 249,
       "lines": [
         {
           "text": "Nhìn dòng thời gian tốc độ ánh sáng này đi bạn.",
@@ -363,8 +363,8 @@
         "talk": true,
         "seed": 1
       },
-      "startFrame": 1435,
-      "durationFrames": 367,
+      "startFrame": 973,
+      "durationFrames": 252,
       "lines": [
         {
           "text": "Quang Trung chia quân làm năm mũi giáp công cực gắt.",
@@ -381,9 +381,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1225,
+      "durationFrames": 157,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Quang Trung thần tốc 1789",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

@@ -16,6 +16,8 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from title_sanitizer import has_internal_id
+
 CHANNEL_RULES: dict[str, dict[str, Any]] = {
     "global-geo": {
         "uses_mascot": False,
@@ -68,6 +70,9 @@ def validate_episode(ep_path: Path) -> list[str]:
     channel = str(data.get("channel") or "").strip().lower()
     errors: list[str] = []
 
+    if has_internal_id(str(data.get("title") or "")):
+        errors.append(f"Episode title contains forbidden internal code: '{data.get('title')}'")
+
     if channel not in CHANNEL_RULES:
         errors.append(f"Unknown or unconfigured v5 channel '{channel}'.")
         return errors
@@ -78,6 +83,11 @@ def validate_episode(ep_path: Path) -> list[str]:
         bid = beat.get("id") or f"beat_{idx + 1}"
         mod = str(beat.get("visual_module") or "KenBurnsPhoto")
         vp = beat.get("visualProps") or {}
+
+        for field_name in ("headline", "kicker", "chapter", "longLinkText"):
+            val = beat.get(field_name)
+            if isinstance(val, str) and has_internal_id(val):
+                errors.append(f"[{bid}] Field '{field_name}' contains forbidden internal code: '{val}'")
 
         if mod == "SplitCompare":
             errors.append(

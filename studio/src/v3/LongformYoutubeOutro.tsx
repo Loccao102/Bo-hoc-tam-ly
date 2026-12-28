@@ -4,6 +4,7 @@ import { BullHost } from "../components/BullHost";
 import { FontStyles, ScribbleDefs } from "../components/PaperElements";
 import { FONT_FAMILY, PALETTE, THEMES } from "../theme";
 import { ActiveEpisodeBundle } from "../types";
+import { cleanViewerTitle } from "../v5/UnifiedBoOutroCard";
 
 /**
  * 10-second (300 frames @ 30fps) YouTube End Screen Outro for 16:9 Long-form videos.
@@ -16,7 +17,7 @@ export const LongformYoutubeOutro: React.FC<{ bundle: ActiveEpisodeBundle }> = (
   const th = THEMES[bundle.theme] || THEMES["mind-lab"];
   const isEn = bundle.lang === "en" || bundle.channel === "mindbull";
   const brand = bundle.meta.brand || (isEn ? "MindBull" : "Bò Học Tâm Lý");
-  const hudTitle = bundle.meta.hudTitle || "";
+  const hudTitle = cleanViewerTitle(bundle.meta.hudTitle);
 
   const topIn = spring({ frame, fps, config: { damping: 16, stiffness: 140 } });
   const leftIn = spring({ frame: Math.max(0, frame - 8), fps, config: { damping: 15, stiffness: 135 } });

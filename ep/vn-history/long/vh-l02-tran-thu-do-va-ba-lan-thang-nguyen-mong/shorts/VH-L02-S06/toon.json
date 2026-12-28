@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2388,
+  "totalFrames": 1563,
   "sliceSource": {
     "longId": "VH-L02",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
     "sliceId": "VH-L02-S06",
     "startBeat": "b39",
     "endBeat": "b42",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 454.8032,
+    "endSec": 501.5409,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -58,7 +58,7 @@
       },
       "id": "b39",
       "startFrame": 0,
-      "durationFrames": 683,
+      "durationFrames": 387,
       "lines": [
         {
           "text": "Thế là Trần Khánh Dư lập tức tung đòn hiểm vào đúng cái dạ dày của giặc tại vùng biển Vân Đồn.",
@@ -131,8 +131,8 @@
         "delayFrames": 50
       },
       "id": "b40",
-      "startFrame": 683,
-      "durationFrames": 565,
+      "startFrame": 387,
+      "durationFrames": 338,
       "lines": [
         {
           "text": "Khoảnh khắc mất sạch thuyền lương tại Vân Đồn, bài toán của Thoát Hoan đảo chiều hoàn toàn.",
@@ -177,8 +177,8 @@
         }
       },
       "id": "b41",
-      "startFrame": 1248,
-      "durationFrames": 575,
+      "startFrame": 725,
+      "durationFrames": 343,
       "lines": [
         {
           "text": "Những chiếc cọc gỗ Bạch Đằng tìm thấy tại Quảng Ninh ngày nay vẫn là bằng chứng vật lý sống động.",
@@ -253,8 +253,8 @@
         "talk": true
       },
       "id": "b42",
-      "startFrame": 1823,
-      "durationFrames": 565,
+      "startFrame": 1068,
+      "durationFrames": 337,
       "lines": [
         {
           "text": "Ngày mùng chín tháng tư năm một nghìn hai trăm tám mươi tám, thủy quân của Ô Mã Nhi buộc phải rút ra biển.",
@@ -271,9 +271,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1405,
+      "durationFrames": 158,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

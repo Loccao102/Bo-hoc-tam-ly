@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Bí mật \"hợp vibe / hợp tần số\": Tại sao có người mới gặp 10 phút đã thân, có người nói 3 câu đã sượng trân?",
-    "hudTitle": "BHTL-S79 · Bí Mật 'Hợp Tần Số'",
+    "hudTitle": "Bí Mật 'Hợp Tần Số'",
     "coverTitle": "MỚI GẶP 10 PHÚT ĐÃ HỢP VIBE · DO DUYÊN HAY DO 250 MILI GIÂY?",
     "coverHighlight": "BÍ MẬT 250 MILI GIÂY!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S79",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Emma Templeton & Thalia Wheatley (2022, PNAS · N = 66 & n = 22 · ĐH Dartmouth)",
     "coverPhoto": "art/experiments/coffee_friends.jpg",
     "coverMood": "excited",
@@ -26,7 +26,7 @@
     "subtitle": "Không phải tâm linh — não bạn đo tốc độ bắt nhịp cuộc trò chuyện!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S79",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Ủa bạn có thấy cuộc đời kỳ lạ chỗ này không: có những người vừa mới gặp lần đầu, ngồi uống cốc trà đá đúng mười phút đã thấy \"hợp vibe\" kinh khủng, tung hứng mượt mà như hai cái đầu đang xài chung một cục wifi! Ngược lại, có những người rõ tử tế, lịch sự, nhưng ngồi đối diện nhau nói đúng ba câu là thấy sượng trân, hết sạch văn chỉ mong chóng hết giờ. Tưởng là chuyện tâm linh hay hợp cung hoàng đạo — hóa ra khoa học đo chính xác cái \"duyên\" này bằng mili giây luôn đấy!",
       "sayTts": "Ủa bạn có thấy cuộc đời kỳ lạ chỗ này không: có những người vừa mới gặp lần đầu, ngồi uống cốc trà đá đúng mười phút đã thấy \"hợp <en>vibe</en>\" kinh khủng, tung hứng mượt mà như hai cái đầu đang xài chung một cục <en>wifi</en>! Ngược lại, có những người rõ tử tế, lịch sự, nhưng ngồi đối diện nhau nói đúng ba câu là thấy sượng trân, hết sạch văn chỉ mong chóng hết giờ. Tưởng là chuyện tâm linh hay hợp cung hoàng đạo — hóa ra khoa học đo chính xác cái \"duyên\" này bằng mili giây luôn đấy!",
       "headline": "MỚI NGỒI TRÀ ĐÁ 10 PHÚT ĐÃ NHƯ TRI KỶ · CÓ NGƯỜI NÓI 3 CÂU ĐÃ SƯỢNG TRÂN?",
-      "kicker": "BÍ ẨN \"HỢP VIBE\" · BHTL-S79",
+      "kicker": "BÍ ẨN \"HỢP VIBE\"",
       "stamp": null,
       "stampTone": "red",
       "mood": "curious",

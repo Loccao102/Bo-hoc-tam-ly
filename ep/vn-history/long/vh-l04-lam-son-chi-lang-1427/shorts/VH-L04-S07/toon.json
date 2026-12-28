@@ -10,23 +10,23 @@
   "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2842,
+  "totalFrames": 1975,
   "sliceSource": {
     "longId": "VH-L04",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
     "sliceId": "VH-L04-S07",
     "startBeat": "b46",
     "endBeat": "b50",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 510.9674,
+    "endSec": 571.8885,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b46",
       "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
       "startFrame": 0,
-      "durationFrames": 593,
+      "durationFrames": 381,
       "stage": "quote_night",
       "shot": "archive_desk",
       "transition": "iris",
@@ -73,8 +73,8 @@
     {
       "id": "b47",
       "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
-      "startFrame": 593,
-      "durationFrames": 546,
+      "startFrame": 381,
+      "durationFrames": 354,
       "stage": "quote_night",
       "shot": "spotlight_stage",
       "transition": "pop_zoom",
@@ -124,8 +124,8 @@
     {
       "id": "b48",
       "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
-      "startFrame": 1139,
-      "durationFrames": 601,
+      "startFrame": 735,
+      "durationFrames": 375,
       "stage": "quote_night",
       "shot": "archive_desk",
       "transition": "whip_left",
@@ -176,8 +176,8 @@
     {
       "id": "b49",
       "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
-      "startFrame": 1740,
-      "durationFrames": 574,
+      "startFrame": 1110,
+      "durationFrames": 386,
       "stage": "atlas_studio",
       "shot": "ots_left",
       "transition": "iris",
@@ -230,8 +230,8 @@
     {
       "id": "b50",
       "chapter": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay",
-      "startFrame": 2314,
-      "durationFrames": 528,
+      "startFrame": 1496,
+      "durationFrames": 334,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "whip_right",
@@ -271,9 +271,48 @@
           "prop": "pointer",
           "talk": true
         }
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1830,
+      "durationFrames": 145,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Lam Sơn & Chi Lăng 1427",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

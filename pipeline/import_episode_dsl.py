@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 from ep_paths import resolve_episode_dir
+from title_sanitizer import clean_viewer_title, has_internal_id
 import json
 import re
 import shutil
@@ -341,6 +342,27 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
         if cp in media_registry:
             sc["coverPhoto"] = str(media_registry[cp].get("photo") or "")
 
+    _ep_label_fallback = ("FULL EPISODE" if fmt in {"long", "longform"} else "SHORT") if lang == "en" else ("TRỌN TẬP" if fmt in {"long", "longform"} else "TẬP NGẮN")
+    _clean_pkg = {
+        k: (clean_viewer_title(v, strip_style_tags=True) if isinstance(v, str) and k in {"titleYt", "titleTiktok", "nextEpisodeHook"} else v)
+        for k, v in (packaging or {}).items()
+    }
+    _clean_shorts = []
+    for sc in short_clips:
+        if isinstance(sc, dict):
+            sc_c = dict(sc)
+            for sk in ("title", "coverTitle", "coverKicker", "subtitle", "episodeLabel"):
+                if isinstance(sc_c.get(sk), str):
+                    sc_c[sk] = clean_viewer_title(sc_c[sk], strip_style_tags=True)
+            if "episodeLabel" in sc_c and not str(sc_c.get("episodeLabel") or "").strip():
+                sc_c["episodeLabel"] = "SHORT" if lang == "en" else "TẬP NGẮN"
+            _clean_shorts.append(sc_c)
+        else:
+            _clean_shorts.append(sc)
+    _raw_ep_label = clean_viewer_title(str(meta.get("episode_label") or ""), strip_style_tags=True)
+    if not _raw_ep_label or has_internal_id(_raw_ep_label):
+        _raw_ep_label = _ep_label_fallback
+
     episode = {
         "schemaVersion": "3.0",
         "id": episode_id,
@@ -356,31 +378,31 @@ def parse_dsl(script_path: Path) -> dict[str, Any]:
         "tone": str(fm.get("tone") or ""),
         "takeawayMode": str(fm.get("takeaway_mode") or ""),
         "ctaMode": str(fm.get("cta_mode") or ""),
-        "packaging": packaging,
+        "packaging": _clean_pkg,
         "promptKit": prompt_kit,
         "audioStyle": str(fm.get("audio_style") or ("sleep" if channel == "mindbull" else ("editorial" if channel == "loccao" else "documentary"))),
         "musicPreset": str(fm.get("music_preset") or ("mindbull_sleep" if channel == "mindbull" else ("loccao_editorial" if channel == "loccao" else "zine_documentary"))),
         "targetLufs": float(fm.get("target_lufs") or (-14.0 if (channel == "loccao" or fmt != "longform") else -15.5)),
         "fps": int(fm.get("fps") or 30),
         "meta": {
-            "title": str(meta.get("title") or slug),
-            "hudTitle": str(meta.get("hud_title") or ""),
-            "coverTitle": str(meta.get("cover_title") or meta.get("title") or slug),
-            "coverHighlight": str(meta.get("cover_highlight") or ""),
-            "coverKicker": str(meta.get("cover_kicker") or ("LOC CAO · MÙA 3" if channel == "loccao" else "TÂM LÝ HỌC THỰC NGHIỆM")),
-            "coverSub": str(meta.get("cover_sub") or ""),
+            "title": clean_viewer_title(str(meta.get("title") or slug), strip_style_tags=True),
+            "hudTitle": clean_viewer_title(str(meta.get("hud_title") or ""), strip_style_tags=True),
+            "coverTitle": clean_viewer_title(str(meta.get("cover_title") or meta.get("title") or slug), strip_style_tags=True),
+            "coverHighlight": clean_viewer_title(str(meta.get("cover_highlight") or ""), strip_style_tags=True),
+            "coverKicker": clean_viewer_title(str(meta.get("cover_kicker") or ("LOC CAO · MÙA 3" if channel == "loccao" else "TÂM LÝ HỌC THỰC NGHIỆM")), strip_style_tags=True),
+            "coverSub": clean_viewer_title(str(meta.get("cover_sub") or ""), strip_style_tags=True),
             "coverPhoto": cover_photo,
             "coverMood": str(meta.get("cover_mood") or ("confident" if channel == "loccao" else "shocked")),
-            "coverStamp": str(meta.get("cover_stamp") or ""),
-            "subtitle": str(meta.get("subtitle") or ""),
+            "coverStamp": clean_viewer_title(str(meta.get("cover_stamp") or ""), strip_style_tags=True),
+            "subtitle": clean_viewer_title(str(meta.get("subtitle") or ""), strip_style_tags=True),
             "brand": str(meta.get("brand") or ("Loc Cao" if channel == "loccao" else ("MindBull" if channel == "mindbull" else "Bò Học Tâm Lý"))),
             "series": str(meta.get("series") or ("MÙA 3 · THỰC CHIẾN AI" if channel == "loccao" else "TÂM LÝ HỌC XÃ HỘI")),
-            "episodeLabel": str(meta.get("episode_label") or episode_id),
-            "nextTeaser": str(meta.get("next_teaser") or ""),
+            "episodeLabel": _raw_ep_label,
+            "nextTeaser": clean_viewer_title(str(meta.get("next_teaser") or ""), strip_style_tags=True),
         },
         "chapters": chapters,
         "beats": beats,
-        "shortClips": short_clips,
+        "shortClips": _clean_shorts,
         "mediaAssets": media_registry,
     }
     return episode

@@ -10,23 +10,23 @@
   "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2879,
+  "totalFrames": 1885,
   "sliceSource": {
     "longId": "VG-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
     "sliceId": "VG-L01-S07",
     "startBeat": "b48",
     "endBeat": "b53",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 475.3057,
+    "endSec": 533.1551,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b48",
       "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
       "startFrame": 0,
-      "durationFrames": 547,
+      "durationFrames": 335,
       "stage": "atlas_studio",
       "shot": "map_pip",
       "transition": "whip_left",
@@ -126,8 +126,8 @@
     {
       "id": "b49",
       "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
-      "startFrame": 547,
-      "durationFrames": 429,
+      "startFrame": 335,
+      "durationFrames": 244,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "whip_right",
@@ -174,8 +174,8 @@
     {
       "id": "b50",
       "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
-      "startFrame": 976,
-      "durationFrames": 537,
+      "startFrame": 579,
+      "durationFrames": 334,
       "stage": "atlas_studio",
       "shot": "map_pip",
       "transition": "pop_zoom",
@@ -262,8 +262,8 @@
     {
       "id": "b51",
       "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
-      "startFrame": 1513,
-      "durationFrames": 419,
+      "startFrame": 913,
+      "durationFrames": 252,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "whip_left",
@@ -310,8 +310,8 @@
     {
       "id": "b52",
       "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
-      "startFrame": 1932,
-      "durationFrames": 518,
+      "startFrame": 1165,
+      "durationFrames": 305,
       "stage": "atlas_studio",
       "shot": "map_pip",
       "transition": "whip_right",
@@ -398,8 +398,8 @@
     {
       "id": "b53",
       "chapter": "Chương 6: Eo Biển Malacca & Mặt Tiền Hàng Hải Của Việt Nam",
-      "startFrame": 2450,
-      "durationFrames": 429,
+      "startFrame": 1470,
+      "durationFrames": 266,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "pop_zoom",
@@ -449,9 +449,48 @@
         "prop": "globe",
         "bubbleText": "Hai cửa ngõ quá đỉnh!",
         "delayFrames": 58
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1736,
+      "durationFrames": 149,
+      "stage": "atlas_studio",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "5 nút cổ chai địa lý thế giới",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "5 Nút Cổ Chai Địa Lý Quyết Định Vận Mệnh Thế Giới Trong 14 Phút (Hormuz, Suez, Malacca & Việt Nam)",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

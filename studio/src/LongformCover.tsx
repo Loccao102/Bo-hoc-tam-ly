@@ -4,6 +4,7 @@ import { BullHost } from "./components/BullHost";
 import { FontStyles, PaperNote, ScribbleDefs } from "./components/PaperElements";
 import { FONT_FAMILY, PALETTE, THEMES } from "./theme";
 import { ActiveEpisodeBundle, BullMood } from "./types";
+import { cleanViewerTitle } from "./v5/UnifiedBoOutroCard";
 
 /**
  * Authentic Paper Zine 16:9 YouTube Thumbnail (1920x1080) with razor-sharp 1C v4.5 Professor Bull
@@ -13,8 +14,9 @@ export const LongformCover: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundl
   const m = bundle.meta;
   const th = THEMES[bundle.theme] || THEMES["mind-lab"];
   const photo = m.coverPhoto ? staticFile(m.coverPhoto) : null;
-  const headline = (m.coverTitle || m.title || "BÒ HỌC TÂM LÝ").toUpperCase();
-  const highlight = (m.coverHighlight || "").toUpperCase();
+  const headline = cleanViewerTitle(m.coverTitle || m.title || "BÒ HỌC TÂM LÝ").toUpperCase();
+  const highlight = cleanViewerTitle(m.coverHighlight || "").toUpperCase();
+  const cleanKicker = cleanViewerTitle(m.coverKicker || "");
 
   return (
     <AbsoluteFill
@@ -76,9 +78,9 @@ export const LongformCover: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundl
             <span style={{ width: 13, height: 13, borderRadius: "50%", backgroundColor: PALETTE.coral, display: "inline-block" }} />
             {m.brand.toUpperCase()}
           </div>
-          {m.coverKicker && (
+          {cleanKicker && (
             <div style={{ fontFamily: FONT_FAMILY, fontSize: 24, fontWeight: 800, color: th.secondary, letterSpacing: "0.03em" }}>
-              {m.coverKicker}
+              {cleanKicker}
             </div>
           )}
         </div>

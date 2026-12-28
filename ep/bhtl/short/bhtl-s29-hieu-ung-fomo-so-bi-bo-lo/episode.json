@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng FOMO: Tại sao cứ thấy cả mạng săn trend, check-in là bụng bạn cồn cào dù chẳng thật sự thích?",
-    "hudTitle": "BHTL-S29 · Hiệu Ứng FOMO",
+    "hudTitle": "Hiệu Ứng FOMO",
     "coverTitle": "SĂN TREND XẾP HÀNG 2 TIẾNG · CHỈ VÌ SỢ BỊ TỐI CỔ?",
     "coverHighlight": "HIỆU ỨNG FOMO!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S29",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Andrew Przybylski et al. (2013 · 3 Nghiên cứu, N = 3.179 · CHB)",
     "coverPhoto": "art/experiments/concert_crowd.jpg",
     "coverMood": "worried",
@@ -26,7 +26,7 @@
     "subtitle": "Không phải bạn thật sự thích món đồ đó — bạn chỉ sợ bị đứng ngoài bộ lạc!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S29",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Khai thật nha: tối thứ Bảy bạn đang mệt rũ chỉ muốn nằm đắp chăn xem phim, nhưng vừa lướt story thấy cả hội bạn check-in concert rình rang, rồi cả mạng đổ xô xếp hàng hai tiếng mua ly trà sữa mới hay săn Labubu, canh flash sale không giờ... tự dưng bụng bạn bồn chồn như vừa mất sổ gạo! Dù bình thường bạn chẳng mê mấy thứ đó lắm, bạn vẫn sợ mình bị \"tối cổ\". Đó chính là FOMO — nỗi sợ bị bỏ lỡ!",
       "sayTts": "Khai thật nha: tối thứ Bảy bạn đang mệt rũ chỉ muốn nằm đắp chăn xem phim, nhưng vừa lướt <en>story</en> thấy cả hội bạn <en>check-in</en> <en>concert</en> rình rang, rồi cả mạng đổ xô xếp hàng hai tiếng mua ly trà sữa mới hay săn <en>Labubu</en>, canh <en>flash sale</en> không giờ... tự dưng bụng bạn bồn chồn như vừa mất sổ gạo! Dù bình thường bạn chẳng mê mấy thứ đó lắm, bạn vẫn sợ mình bị \"tối cổ\". Đó chính là <en>FOMO</en> — nỗi sợ bị bỏ lỡ!",
       "headline": "KHÔNG MÊ ĐÁM ĐÔNG · SAO THẤY CẢ MẠNG ĐU TREND LẠI BỒN CHỒN KHÔNG YÊN?",
-      "kicker": "CĂN BỆNH SỢ \"TỐI CỔ\" · BHTL-S29",
+      "kicker": "CĂN BỆNH SỢ \"TỐI CỔ\"",
       "stamp": null,
       "stampTone": "red",
       "mood": "worried",

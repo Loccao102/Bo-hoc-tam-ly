@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Hội chứng kiệt sức thông tin (Brain Fog): Tại sao Chủ nhật nằm lướt mạng cả ngày mà tối đầu óc vẫn đặc quánh?",
-    "hudTitle": "BHTL-S77 · Kiệt Sức Thông Tin",
+    "hudTitle": "Kiệt Sức Thông Tin",
     "coverTitle": "CHỦ NHẬT NẰM XẢ HƠI CẢ NGÀY · SAO TỐI ĐẦU ÓC ĐẶC QUÁNH BRAIN FOG?",
     "coverHighlight": "KIỆT SỨC THÔNG TIN!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S77",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Alvin Toffler (1970) · Eppler & Mengis (2004, The Information Society)",
     "coverPhoto": "art/experiments/smartphone_subway.jpg",
     "coverMood": "exhausted",
@@ -26,7 +26,7 @@
     "subtitle": "Bạn không nghỉ ngơi khi lướt clip ngắn — bạn đang ép não chạy 100 tab trình duyệt!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S77",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Ủa có ai bị tình trạng vô lý này mỗi tối Chủ nhật không: rõ ràng cả ngày chẳng dọn nhà, chẳng chạy việc, chỉ nằm ườn trên giường lướt Reels, TikTok với Threads bốn tiếng để \"nghỉ xả hơi\" — vậy mà tới tối đầu óc cứ đặc quánh như sương mù, gọi là Brain Fog, ai hỏi \"tối nay ăn gì?\" cũng thấy mệt chẳng buồn suy nghĩ! Bạn không bị lười hay thiếu ngủ đâu — não bạn vừa bị \"cháy RAM\" vì Hội chứng Kiệt sức Thông tin đấy!",
       "sayTts": "Ủa có ai bị tình trạng vô lý này mỗi tối Chủ nhật không: rõ ràng cả ngày chẳng dọn nhà, chẳng chạy việc, chỉ nằm ườn trên giường lướt <en>Reels</en>, <en>TikTok</en> với <en>Threads</en> bốn tiếng để \"nghỉ xả hơi\" — vậy mà tới tối đầu óc cứ đặc quánh như sương mù, gọi là <en>Brain Fog</en>, ai hỏi \"tối nay ăn gì?\" cũng thấy mệt chẳng buồn suy nghĩ! Bạn không bị lười hay thiếu ngủ đâu — não bạn vừa bị \"cháy <en>RAM</en>\" vì Hội chứng Kiệt sức Thông tin đấy!",
       "headline": "CHỦ NHẬT NẰM ƯỜN XẢ HƠI · SAO TỐI ĐẦU ÓC ĐẶC QUÁNH NHƯ SƯƠNG MÙ?",
-      "kicker": "BỆNH BRAIN FOG CỦA NGƯỜI TRẺ · BHTL-S77",
+      "kicker": "BỆNH BRAIN FOG CỦA NGƯỜI TRẺ",
       "stamp": null,
       "stampTone": "red",
       "mood": "exhausted",

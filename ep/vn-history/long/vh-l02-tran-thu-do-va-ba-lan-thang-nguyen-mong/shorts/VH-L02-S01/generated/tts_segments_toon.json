@@ -1,0 +1,100 @@
+[
+  {
+    "beat_idx": 0,
+    "beat_id": "b02",
+    "voice": "Hải Đăng",
+    "base_preset": "Hải Đăng",
+    "eq_profile": "narrator_clean",
+    "speed": 1.09,
+    "pitch": 1.015,
+    "start": 0.06,
+    "end": 4.8483,
+    "pause_after": 0.24,
+    "text": "Nếu phải chọn một nhân vật có dây thần kinh làm bằng thép của sử Việt, nhiều người gọi tên Trần Thủ Độ."
+  },
+  {
+    "beat_idx": 0,
+    "beat_id": "b02",
+    "voice": "Hải Đăng",
+    "base_preset": "Hải Đăng",
+    "eq_profile": "narrator_clean",
+    "speed": 1.09,
+    "pitch": 1.015,
+    "start": 5.0883,
+    "end": 9.4956,
+    "pause_after": 0.24,
+    "text": "Khi đế chế Mông Cổ vừa nuốt chửng nửa thế giới, ông chỉ nói đúng một câu khiến cả triều đình tỉnh ngủ."
+  },
+  {
+    "beat_idx": 0,
+    "beat_id": "b02",
+    "voice": "Hải Đăng",
+    "base_preset": "Hải Đăng",
+    "eq_profile": "narrator_clean",
+    "speed": 1.09,
+    "pitch": 1.015,
+    "start": 9.7356,
+    "end": 11.9075,
+    "pause_after": 0.45,
+    "text": "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo."
+  },
+  {
+    "beat_idx": 1,
+    "beat_id": "b06",
+    "voice": "Hải Đăng",
+    "base_preset": "Hải Đăng",
+    "eq_profile": "narrator_clean",
+    "speed": 1.09,
+    "pitch": 1.015,
+    "start": 12.4175,
+    "end": 16.034,
+    "pause_after": 0.24,
+    "text": "Hôm nay, mình kể một giai thoại nổi tiếng nhất về tính cách thẳng như kẻ chỉ của Trần Thủ Độ."
+  },
+  {
+    "beat_idx": 1,
+    "beat_id": "b06",
+    "voice": "Hải Đăng",
+    "base_preset": "Hải Đăng",
+    "eq_profile": "narrator_clean",
+    "speed": 1.09,
+    "pitch": 1.015,
+    "start": 16.274,
+    "end": 19.3427,
+    "pause_after": 0.24,
+    "text": "Vợ ông là Linh Từ Quốc Mẫu từng xin ông cho một người quen làm chức câu đương."
+  },
+  {
+    "beat_idx": 1,
+    "beat_id": "b06",
+    "voice": "Hải Đăng",
+    "base_preset": "Hải Đăng",
+    "eq_profile": "narrator_clean",
+    "speed": 1.09,
+    "pitch": 1.015,
+    "start": 19.5827,
+    "end": 24.3665,
+    "pause_after": 0.24,
+    "text": "Ông không nói nhiều, chỉ bảo nếu ngươi làm chức đó nhờ ta thì phải chặt một ngón chân cho dễ phân biệt."
+  },
+  {
+    "beat_idx": 1,
+    "beat_id": "b06",
+    "voice": "Hải Đăng",
+    "base_preset": "Hải Đăng",
+    "eq_profile": "narrator_clean",
+    "speed": 1.09,
+    "pitch": 1.015,
+    "start": 24.6065,
+    "end": 26.6523,
+    "pause_after": 0.45,
+    "text": "Ông quen sợ xanh mặt, rút lui ngay lập tức."
+  },
+  {
+    "beat_idx": 2,
+    "start": 27.0023,
+    "end": 32.281,
+    "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+    "voice": "Hải Đăng"
+  }
+]

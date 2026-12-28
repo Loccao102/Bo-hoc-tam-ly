@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-05)
+TIÊU ĐỀ: Checklist 5 đầu việc vặt dễ bị thay thế nhất & Cách nâng cấp vai trò
+CÔNG CỤ: Checklist 5 việc vặt + Prompt chuyển giao sang hệ thống
+TỪ KHÓA COMMENT: AUTO
+
+=== PROMPT COPY-PASTE ===
+Hãy đóng vai Giám đốc Vận hành. Đây là lịch làm việc 1 tuần của tôi: [Dán các việc bạn làm mỗi ngày].
+Hãy chia toàn bộ công việc của tôi thành 3 nhóm:
+1. Việc vặt lặp lại (AI/Automation làm thay được >80%) — đề xuất cách tự động hóa ngay.
+2. Việc trung gian (chuyển tiếp tin nhắn, tổng hợp file) — đề xuất mẫu chuẩn để cắt 50% thời gian.
+3. Việc tạo đòn bẩy cao (ra quyết định, xử lý ngoại lệ, đàm phán khách hàng) — chỉ cách tôi dồn 70% thời gian vào nhóm này.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Đừng nhầm lẫn giữa 'bận rộn cả ngày' và 'tạo ra giá trị khó thay thế'.
+- Mỗi tháng hãy tự động hóa hoặc bỏ hẳn ít nhất 1 đầu việc lặp thủ công.

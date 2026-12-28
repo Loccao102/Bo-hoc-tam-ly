@@ -1,0 +1,58 @@
+{
+  "episode_id": "VH-L02",
+  "channel": "vn-history",
+  "format": "long",
+  "duration_sec": 635.71,
+  "duration_minutes_rounded": 11,
+  "default_title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+  "hot_title_variants": [
+    "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+    "Giải oan lịch sử: Sự thật ít ai kể về Trần Thủ Độ & 3 lần thắng Nguyên Mông (11 phút)",
+    "Vì sao sách giáo khoa chỉ kể một nửa về Trần Thủ Độ & 3 lần thắng Nguyên Mông?",
+    "Bò xuyên không về chứng kiến toàn bộ Trần Thủ Độ & 3 lần thắng Nguyên Mông trong 11 phút!"
+  ],
+  "pinned_comment": "Nếu là bạn sống ở thời Trần Thủ Độ & 3 lần thắng Nguyên Mông, bạn sẽ chọn phương án nào? Bình luận bên dưới cho Bò biết nhé!",
+  "source_credit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Mở đầu"
+    },
+    {
+      "time": "01:07",
+      "seconds": 66.67,
+      "label": "Chương 1: Kẻ Cứng Nhất Triều Trần & Câu Nói Để Đời"
+    },
+    {
+      "time": "02:10",
+      "seconds": 129.9,
+      "label": "Chương 2: Năm 1258 — Cơn Bão Mông Cổ Đầu Tiên & Vườn Không Nhà Trống"
+    },
+    {
+      "time": "04:06",
+      "seconds": 245.5,
+      "label": "Chương 3: Năm 1284 — Bến Bình Than, Quả Cam Bị Bóp & Hội Nghị Diên Hồng"
+    },
+    {
+      "time": "05:38",
+      "seconds": 338.5,
+      "label": "Chương 4: Năm 1285 — Bỏ Kinh Thành Rút Lui & Đòn Phản Công Đông Bộ Đầu"
+    },
+    {
+      "time": "07:17",
+      "seconds": 436.77,
+      "label": "Chương 5: Năm 1287–1288 — Bẫy Lương Vân Đồn & Rừng Cọc Bạch Đằng"
+    },
+    {
+      "time": "09:00",
+      "seconds": 539.63,
+      "label": "Chương 6: Hào Khí Đông A & Bài Học Cho Thế Hệ Hôm Nay"
+    },
+    {
+      "time": "10:17",
+      "seconds": 616.53,
+      "label": "Kết luận"
+    }
+  ]
+}

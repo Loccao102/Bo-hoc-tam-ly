@@ -11,8 +11,8 @@
       "kicker": "OPENING · STEPPING BACK 1,900 YEARS",
       "chapter": "Welcome to Chronos & Crown History for Sleep",
       "headline": "An Ordinary Evening in Ancient Rome, 120 AD",
-      "asset_path": "art/gh-s01/gh_v8_roman_phalanx.png",
-      "source_credit": "Chronos & Crown · Boring History for Deep Sleep",
+      "asset_path": "art/sleep-covers/gh_sleep01_rome_night_cover.jpg",
+      "source_credit": "Chronos & Crown · Nocturnal Rome 120 AD",
       "narration": "Hello, and welcome. Tonight, let us leave behind the noise of modern clocks, glowing screens, and hurried schedules. Settle comfortably under your blanket, let your breathing grow slow and steady, and travel back nearly nineteen centuries to an ordinary autumn evening in the city of Rome around the year one hundred and twenty, during the peaceful reign of Emperor Hadrian. Tonight there will be no dramatic battles, no shouted speeches in the Senate, and no urgent dates to memorize. Instead, we will walk slowly through the quiet rhythms of everyday life after sunset in the ancient capital—the fading warmth of brick walls, the scent of olive oil lamps and baking bread, and the deep stillness that once blanketed a million sleeping citizens."
     },
     {
@@ -186,5 +186,6 @@
       "source_credit": "Chronos & Crown · History for Sleep",
       "narration": "History books love to remember empires by their battles, monuments, and dramatic turning points. Yet the truest fabric of human history is made of billions of quiet, ordinary evenings just like this one—warm soup, flickering oil lamps, steady fountains in the dark, and the timeless human longing for a safe, peaceful night's rest. Thank you for traveling back nineteen centuries with Chronos and Crown tonight. If calm, unhurried history stories help you unwind and fall asleep more easily, please remember to like this video and subscribe to the channel for many more quiet journeys through the ancient world. Now let your eyes stay softly closed, breathe out slowly, and enjoy a deep, restful, peaceful sleep. Goodnight."
     }
-  ]
+  ],
+  "tailRainSec": 50.0
 }

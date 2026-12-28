@@ -1,0 +1,14 @@
+EPISODE: LC-11 (lc-11-cong-thuc-viet-prompt-4-phan-ai-tra-loi-dung-ngay-lan-dau)
+STORY ARC: result_first_demo | TONE: builder_direct | TAKEAWAY: - | CTA: save_prompt
+
+[YouTube Title]
+Công thức viết Prompt 4 phần (B-N-Đ-C) giúp AI trả lời đúng ý ngay lần đầu tiên
+
+[TikTok / Reels Title]
+AI trả lời chung chung như sách giáo khoa? Lưu ngay công thức Prompt 4 phần này ⚡
+
+[Pin Comment]
+Lưu ngay khung Prompt 4 phần B-N-Đ-C này dùng cho mọi công việc — bình luận chữ PROMPT để nhận bản mẫu copy-paste nhé 👇
+
+[Next Episode Hook]
+Tập sau: Nhật ký xây thật — mình đã cắt 70% thời gian làm video bằng pipeline tự động thế nào!

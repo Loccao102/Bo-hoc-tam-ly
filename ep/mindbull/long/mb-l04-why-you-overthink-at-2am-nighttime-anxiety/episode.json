@@ -37,7 +37,7 @@
     "subtitle": "Wegner (1987) · Walker (2007) · Nolen-Hoeksema (2008) · Scullin (2018)",
     "brand": "MindBull",
     "series": "BEHAVIORAL & NEURO-WELLNESS",
-    "episodeLabel": "MB-L04",
+    "episodeLabel": "FULL EPISODE",
     "nextTeaser": ""
   },
   "chapters": [
@@ -724,7 +724,7 @@
       "coverTitle": "TRYING NOT TO OVERTHINK AT 2 AM? · YOU JUST MADE IT LOUDER!",
       "coverHighlight": "WHITE BEAR TRAP",
       "subtitle": "Daniel Wegner (1987, JPSP) · Ironic Process Theory",
-      "episodeLabel": "MB-S22",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/vintage_clock_desk.jpg",
       "sliceFromChapter": "ch01",
       "beatIds": [
@@ -741,7 +741,7 @@
       "coverTitle": "WHY YOUR BRAIN REPLAYS EMBARRASSING MEMORIES AT 2 AM",
       "coverHighlight": "+60% AMYGDALA SPIKE!",
       "subtitle": "Yoo & Walker (2007, Current Biology) · Nolen-Hoeksema",
-      "episodeLabel": "MB-S07",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/fmri_brain.jpg",
       "sliceFromChapter": "ch02",
       "beatIds": [

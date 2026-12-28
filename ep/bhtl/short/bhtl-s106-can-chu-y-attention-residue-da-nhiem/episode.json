@@ -24,10 +24,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng \"Cặn chú ý\" (Attention Residue): Liếc tin nhắn 3 giây nhưng mất 23 phút để tập trung lại!",
-    "hudTitle": "BHTL-S106 · Cặn Chú Ý",
+    "hudTitle": "Cặn Chú Ý",
     "coverTitle": "CHỈ 'LIẾC NHANH' 3 GIÂY · MÀ NÃO MẤT HƠN 23 PHÚT ĐỂ QUAY LẠI!",
     "coverHighlight": "CẶN CHÚ Ý!",
-    "coverKicker": "TẬP TRUNG & CAI NGHIỆN SỐ · BHTL-S106",
+    "coverKicker": "TẬP TRUNG & CAI NGHIỆN SỐ",
     "coverSub": "Sophie Leroy (2009, OBHDP) & Gloria Mark (UC Irvine)",
     "coverPhoto": "art/experiments/vintage_clock_desk.jpg",
     "coverMood": "shocked",
@@ -35,7 +35,7 @@
     "subtitle": "Chuyển tab liên tục không làm bạn nhanh hơn — nó chỉ để lại cặn bẩn trong vùng tập trung!",
     "brand": "Bò Học Tâm Lý",
     "series": "TẬP TRUNG & CAI NGHIỆN SỐ",
-    "episodeLabel": "BHTL-S106",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -61,7 +61,7 @@
       "say": "Tự nhủ chỉ liếc tin nhắn đúng ba giây thôi mà? Não bạn không chuyển tab nhanh như ngón tay đâu!",
       "sayTts": "Tự nhủ chỉ liếc tin nhắn đúng ba giây thôi mà? || Não bạn không chuyển <en>tab</en> nhanh như ngón tay đâu!",
       "headline": "LIẾC TIN 3 GIÂY · TỔN HẠI HƠN BẠN TƯỞNG GẤP BỘI!",
-      "kicker": "ĐA NHIỆM LÀ ẢO GIÁC · BHTL-S106",
+      "kicker": "ĐA NHIỆM LÀ ẢO GIÁC",
       "stamp": null,
       "stampTone": "teal",
       "mood": "skeptical",

@@ -1,0 +1,32 @@
+{
+  "b02": {
+    "src": "maps/gh-s04-battle-of-myeongnyang-1597-13-vs-133/b02_relief.jpg",
+    "bounds": [
+      101.25,
+      11.1784,
+      157.5,
+      55.77657
+    ],
+    "zoom": 5
+  },
+  "b04": {
+    "src": "maps/gh-s04-battle-of-myeongnyang-1597-13-vs-133/b04_relief.jpg",
+    "bounds": [
+      -22.5,
+      -21.94305,
+      90.0,
+      66.51326
+    ],
+    "zoom": 4
+  },
+  "b05": {
+    "src": "maps/gh-s04-battle-of-myeongnyang-1597-13-vs-133/b05_relief.jpg",
+    "bounds": [
+      -22.5,
+      -21.94305,
+      90.0,
+      66.51326
+    ],
+    "zoom": 4
+  }
+}

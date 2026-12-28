@@ -1,0 +1,168 @@
+{
+  "long_hub_id": "VH-L05",
+  "long_hub_title": "Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút: Màn Bẫy Thủy Triều Chấm Dứt 1.000 Năm Bắc Thuộc",
+  "channel": "vn-history",
+  "rollout_strategy": "Day 1: Long 16:9 + Short #1; Days 2-7: 1 Short/day driving viewers to Long Hub",
+  "total_shorts": 7,
+  "total_days": 7,
+  "days": [
+    {
+      "day": 1,
+      "items": [
+        {
+          "day": 1,
+          "slot": "primary",
+          "type": "long",
+          "format": "16:9",
+          "composition": "ToonLong-16x9",
+          "id": "VH-L05",
+          "title": "Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút: Màn Bẫy Thủy Triều Chấm Dứt 1.000 Năm Bắc Thuộc",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+          "role": "Hub video dài (nguồn traffic chính từ toàn bộ Shorts)"
+        },
+        {
+          "day": 1,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L05-S01",
+          "slice_id": "VH-L05-S01",
+          "title": "Dùng thủy triều kết thúc 1.000 năm Bắc thuộc trong 1 buổi chiều",
+          "hook_banner": "VŨ KHÍ KHÔNG CẦN THUỐC SÚNG CỦA NGÔ QUYỀN!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S01\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S01\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 50.03,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L05"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "items": [
+        {
+          "day": 2,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L05-S02",
+          "slice_id": "VH-L05-S02",
+          "title": "Kiều Công Tiễn: Nhát dao phản bội và tội danh cõng rắn cắn gà nhà",
+          "hook_banner": "AI ĐÃ MỞ TOANG CỬA CHO GIẶC NAM HÁN?",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S02\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S02\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 68.95,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L05"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "items": [
+        {
+          "day": 3,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L05-S03",
+          "slice_id": "VH-L05-S03",
+          "title": "Nước cờ thần tốc từ Ái Châu: Dẹp nội phản trước khi giặc tới",
+          "hook_banner": "VÌ SAO NGÔ QUYỀN PHẢI ĐÁNH ĐẠI LA TRƯỚC?",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S03\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S03\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 56.56,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L05"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "items": [
+        {
+          "day": 4,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L05-S04",
+          "slice_id": "VH-L05-S04",
+          "title": "Nhật triều Vịnh Bắc Bộ: Phép màu vật lý phía sau bãi cọc Bạch Đằng",
+          "hook_banner": "BÍ MẬT VẬT LÝ GIÚP GIẤU KÍN RỪNG CỌC!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S04\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S04\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 61.93,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L05"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "items": [
+        {
+          "day": 5,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L05-S05",
+          "slice_id": "VH-L05-S05",
+          "title": "Thuyền nhẹ nhử địch: Đòn tâm lý hạ gục Lưu Hoằng Thao",
+          "hook_banner": "CÁI BẪY HOÀN HẢO TRÊN SÔNG BẠCH ĐẰNG!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S05\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S05\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 58.31,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L05"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "items": [
+        {
+          "day": 6,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L05-S06",
+          "slice_id": "VH-L05-S06",
+          "title": "Giờ G nước rút: Cọc sắt nhô lên, hạm đội Nam Hán tan vỡ",
+          "hook_banner": "KHOẢNH KHẮC ĐỊNH MỆNH MÙA ĐÔNG 938!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S06\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S06\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 58.76,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L05"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "items": [
+        {
+          "day": 7,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L05-S07",
+          "slice_id": "VH-L05-S07",
+          "title": "Năm 939: Vì sao Ngô Quyền được tôn vinh là Tổ Trung Hưng?",
+          "hook_banner": "1 TRẬN ĐÁNH ĐỔI VẬN MỆNH 1.000 NĂM!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S07\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\shorts\\VH-L05-S07\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 75.05,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L05"
+        }
+      ]
+    }
+  ]
+}

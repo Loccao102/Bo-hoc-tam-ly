@@ -10,23 +10,23 @@
   "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2877,
+  "totalFrames": 2008,
   "sliceSource": {
     "longId": "VH-L04",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
     "sliceId": "VH-L04-S03",
     "startBeat": "b19",
     "endBeat": "b23",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 209.3154,
+    "endSec": 271.2997,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b19",
       "chapter": "Chương 3: Bước Ngoặt Nghệ An",
       "startFrame": 0,
-      "durationFrames": 574,
+      "durationFrames": 374,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "iris",
@@ -73,8 +73,8 @@
     {
       "id": "b20",
       "chapter": "Chương 3: Bước Ngoặt Nghệ An",
-      "startFrame": 574,
-      "durationFrames": 601,
+      "startFrame": 374,
+      "durationFrames": 394,
       "stage": "atlas_studio",
       "shot": "split_vs",
       "transition": "whip_right",
@@ -131,8 +131,8 @@
     {
       "id": "b21",
       "chapter": "Chương 3: Bước Ngoặt Nghệ An",
-      "startFrame": 1175,
-      "durationFrames": 601,
+      "startFrame": 768,
+      "durationFrames": 370,
       "stage": "atlas_studio",
       "shot": "map_pip",
       "transition": "pop_zoom",
@@ -191,8 +191,8 @@
     {
       "id": "b22",
       "chapter": "Chương 3: Bước Ngoặt Nghệ An",
-      "startFrame": 1776,
-      "durationFrames": 564,
+      "startFrame": 1138,
+      "durationFrames": 359,
       "stage": "atlas_studio",
       "shot": "crowd_march",
       "transition": "whip_left",
@@ -259,8 +259,8 @@
     {
       "id": "b23",
       "chapter": "Chương 3: Bước Ngoặt Nghệ An",
-      "startFrame": 2340,
-      "durationFrames": 537,
+      "startFrame": 1497,
+      "durationFrames": 366,
       "stage": "atlas_studio",
       "shot": "relation_graph",
       "transition": "iris",
@@ -352,9 +352,48 @@
             "dashed": true
           }
         ]
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1863,
+      "durationFrames": 145,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Lam Sơn & Chi Lăng 1427",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

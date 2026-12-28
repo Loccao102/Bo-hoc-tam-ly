@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "Lỗi quy kết cơ bản: Tại sao người khác đi trễ là do vô kỷ luật, còn mình là do kẹt xe?",
-    "hudTitle": "BHTL-S28 · Lỗi Quy Kết Cơ Bản",
+    "hudTitle": "Lỗi Quy Kết Cơ Bản",
     "coverTitle": "NGƯỜI KHÁC ĐI TRỄ = VÔ KỶ LUẬT · MÌNH ĐI TRỄ = DO KẸT XE?",
     "coverHighlight": "TIÊU CHUẨN KÉP NÃO BỘ!",
-    "coverKicker": "TÂM LÝ XÃ HỘI KINH ĐIỂN · BHTL-S28",
+    "coverKicker": "TÂM LÝ XÃ HỘI KINH ĐIỂN",
     "coverSub": "Lee Ross (1977) · Ross, Amabile & Steinmetz (1977, JPSP · Stanford)",
     "coverPhoto": "art/experiments/vintage_clock_desk.jpg",
     "coverMood": "skeptical",
@@ -37,7 +37,7 @@
     "subtitle": "Ta chấm điểm người khác bằng TÍNH CÁCH, nhưng luôn tự chấm mình bằng HOÀN CẢNH!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI KINH ĐIỂN",
-    "episodeLabel": "BHTL-S28",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "Hôm nay cho giáo sư Bò tự thú trước bình minh luôn nè: sáng thứ hai đi làm, thấy đồng nghiệp tới trễ mười lăm phút là trong đầu tự bật loa phán xét: \"Ôi sao người này vô kỷ luật, chẳng tôn trọng giờ giấc ai hết!\" Nhưng đúng chiều hôm sau tới lượt mình đi họp trễ đúng mười lăm phút, trong đầu lập tức có hẳn một bộ phim biện minh dài ba tập: \"Tại ngã tư kẹt xe kinh khủng, tại mưa đột ngột, tại cái đèn đỏ lâu bất thường!\" Sao cùng một lỗi mà tiêu chuẩn kép dữ vậy? Chúc mừng bạn vừa chạm mặt Lỗi quy kết cơ bản — Fundamental Attribution Error!",
       "sayTts": "Hôm nay cho giáo sư Bò tự thú trước bình minh luôn nè: || sáng thứ hai đi làm, thấy đồng nghiệp tới trễ mười lăm phút là trong đầu tự bật loa phán xét: \"Ôi sao người này vô kỷ luật, chẳng tôn trọng giờ giấc ai hết!\" || Nhưng đúng chiều hôm sau tới lượt mình đi họp trễ đúng mười lăm phút, || trong đầu lập tức có hẳn một bộ phim biện minh dài ba tập: || \"Tại ngã tư kẹt xe kinh khủng, tại mưa đột ngột, tại cái đèn đỏ lâu bất thường!\" || Sao cùng một lỗi mà tiêu chuẩn kép dữ vậy? Chúc mừng bạn vừa chạm mặt Lỗi quy kết cơ bản — <en>Fundamental Attribution Error</en>!",
       "headline": "NGƯỜI TA TẠT ĐẦU XE = \"VÔ Ý THỨC\" · MÌNH TẠT NHẸ = \"ĐANG VỘI HỌP GẤP\"?",
-      "kicker": "CẢNH ĐỜI THƯỜNG VIỆT NAM · BHTL-S28",
+      "kicker": "CẢNH ĐỜI THƯỜNG VIỆT NAM",
       "stamp": null,
       "stampTone": "red",
       "mood": "skeptical",

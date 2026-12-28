@@ -24,10 +24,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng Ben Franklin: Muốn ai đó quý bạn hơn, đừng cứ chiều họ mãi — hãy nhờ họ giúp một việc nhỏ!",
-    "hudTitle": "BHTL-S99 · Hiệu Ứng Ben Franklin",
+    "hudTitle": "Hiệu Ứng Ben Franklin",
     "coverTitle": "CÀNG NHIỆT TÌNH GIÚP ĐỠ · SAO HỌ VẪN HỜ HỮNG VỚI BẠN?",
     "coverHighlight": "NHỜ NGƯỢC LẠI!",
-    "coverKicker": "TÂM LÝ TÌNH BẠN & KẾT NỐI · BHTL-S99",
+    "coverKicker": "TÂM LÝ TÌNH BẠN & KẾT NỐI",
     "coverSub": "Jon Jecker & David Landy (1969, Human Relations · N = 74)",
     "coverPhoto": "art/experiments/coffee_friends.jpg",
     "coverMood": "curious",
@@ -35,7 +35,7 @@
     "subtitle": "Người đã từng giúp bạn một việc nhỏ thường tự nhiên thấy quý bạn hơn!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ TÌNH BẠN & KẾT NỐI",
-    "episodeLabel": "BHTL-S99",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -61,7 +61,7 @@
       "say": "Muốn người mới quý bạn? Đừng vội mua trà sữa cả tuần. Hãy nhờ họ chỉ giùm một việc nhỏ xíu!",
       "sayTts": "Muốn người mới quý bạn? || Đừng vội mua trà sữa cả tuần. || Hãy nhờ họ chỉ giùm một việc nhỏ xíu!",
       "headline": "MUỐN NGƯỜI TA QUÝ MÌNH · ĐỪNG CHỈ LO CHO ĐI!",
-      "kicker": "NGHỊCH LÝ KẾT BẠN · BHTL-S99",
+      "kicker": "NGHỊCH LÝ KẾT BẠN",
       "stamp": null,
       "stampTone": "teal",
       "mood": "curious",

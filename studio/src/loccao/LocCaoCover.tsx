@@ -4,6 +4,7 @@ import { ActiveEpisodeBundle } from "../types";
 import { BaoMascot, normalizeBaoMood } from "./BaoMascot";
 import { BAO_FONT, BAO_PALETTE, cleanDisplayText, LocCaoFontStyles } from "./baoTheme";
 import { LocCaoBackdrop } from "./LocCaoVideo";
+import { cleanViewerTitle } from "../v5/UnifiedBoOutroCard";
 
 export interface LocCaoCoverProps {
   bundle: ActiveEpisodeBundle;
@@ -23,11 +24,11 @@ export const LocCaoCover: React.FC<LocCaoCoverProps> = ({ bundle }) => {
   const photoRel = m.coverPhoto || fallbackPhotoBeat?.sceneProps?.photo || "";
   const photoSrc = photoRel ? staticFile(photoRel) : null;
 
-  const headline = cleanDisplayText(m.coverTitle || m.title || "Loc Cao · Mùa 3");
-  const highlight = cleanDisplayText(m.coverHighlight || "");
-  const kicker = cleanDisplayText(m.coverKicker || "TÔI LÀ BAO · AI THỰC CHIẾN");
-  const subtitle = cleanDisplayText(m.coverSub || m.subtitle || "");
-  const epLabel = cleanDisplayText(m.episodeLabel || "TẬP 01");
+  const headline = cleanDisplayText(cleanViewerTitle(m.coverTitle || m.title || "Loc Cao · Mùa 3"));
+  const highlight = cleanDisplayText(cleanViewerTitle(m.coverHighlight || ""));
+  const kicker = cleanDisplayText(cleanViewerTitle(m.coverKicker || "TÔI LÀ BAO · AI THỰC CHIẾN"));
+  const subtitle = cleanDisplayText(cleanViewerTitle(m.coverSub || m.subtitle || ""));
+  const epLabel = cleanDisplayText(cleanViewerTitle(m.episodeLabel)) || "MÙA 3";
   const photoCaption = cleanDisplayText(
     m.coverPhotoCaption || fallbackPhotoBeat?.sceneProps?.photoCaption || "TƯ LIỆU THỰC TẾ"
   );

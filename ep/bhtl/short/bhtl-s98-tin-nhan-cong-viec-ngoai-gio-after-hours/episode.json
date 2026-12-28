@@ -24,10 +24,10 @@
   "fps": 30,
   "meta": {
     "title": "Sếp chưa nhắn gì mà bạn vẫn căng thẳng? Nghiên cứu \"Sợi dây xích vô hình\" ngoài giờ làm",
-    "hudTitle": "BHTL-S98 · Nhắn Việc Ngoài Giờ",
+    "hudTitle": "Nhắn Việc Ngoài Giờ",
     "coverTitle": "CHỈ CẦN BIẾT TỐI NAY CÓ THỂ BỊ NHẮN VIỆC · LÀ ĐỦ KIỆT SỨC RỒI!",
     "coverHighlight": "DÂY XÍCH VÔ HÌNH!",
-    "coverKicker": "TÂM LÝ CÔNG SỞ & RANH GIỚI · BHTL-S98",
+    "coverKicker": "TÂM LÝ CÔNG SỞ & RANH GIỚI",
     "coverSub": "Belkin, Becker & Conroy (2020, GOM · 2021, JOM)",
     "coverPhoto": "art/experiments/phone_notebook_table.jpg",
     "coverMood": "worried",
@@ -35,7 +35,7 @@
     "subtitle": "Thứ bào mòn bạn không phải số tin nhắn — mà là nỗi lo phải luôn trực chiến!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ CÔNG SỞ & RANH GIỚI",
-    "episodeLabel": "BHTL-S98",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -61,7 +61,7 @@
       "say": "Tám giờ tối đang ăn, máy rung một cái là tim nhảy dựng. Thứ rút cạn bạn là nỗi lo phải luôn trực chiến!",
       "sayTts": "Tám giờ tối đang ăn, || máy rung một cái là tim nhảy dựng. || Thứ rút cạn bạn là nỗi lo phải luôn trực chiến!",
       "headline": "ĐIỆN THOẠI CHƯA RUNG · SAO TIM ĐÃ HƠI RUN?",
-      "kicker": "SỢI DÂY XÍCH VÔ HÌNH · BHTL-S98",
+      "kicker": "SỢI DÂY XÍCH VÔ HÌNH",
       "stamp": null,
       "stampTone": "teal",
       "mood": "worried",

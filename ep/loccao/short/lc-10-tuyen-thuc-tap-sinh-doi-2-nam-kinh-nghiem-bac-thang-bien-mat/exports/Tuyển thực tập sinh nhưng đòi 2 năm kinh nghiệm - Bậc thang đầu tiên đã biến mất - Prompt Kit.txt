@@ -1,0 +1,16 @@
+LOC CAO — PROMPT KIT (LC-10)
+TIÊU ĐỀ: Prompt biến bài tập / dự án cá nhân thành Case Study tương đương 6 tháng đi làm
+CÔNG CỤ: Lộ trình 3 bước tạo kinh nghiệm thật + Prompt viết Case Study sinh viên
+TỪ KHÓA COMMENT: INTERN
+
+=== PROMPT COPY-PASTE ===
+Tôi là sinh viên/người mới chuyển ngành ứng tuyển vị trí [Tên vị trí].
+Tôi chưa có kinh nghiệm công ty, nhưng tôi đã tự làm dự án/bài tập này: [Mô tả ngắn việc bạn đã làm].
+Hãy giúp tôi biến nó thành 1 Case Study chuyên nghiệp dài tối đa 1 trang gồm:
+1. Bối cảnh & Bài toán kinh doanh thực tế.
+2. Quy trình 3 bước tôi đã làm (kèm công cụ & AI hỗ trợ).
+3. Kết quả đo lường được + Bài học rút ra nếu áp dụng vào công ty thật.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Đừng xin 'cho em vào học việc' — hãy xin 'cho em giải thử 1 đầu việc nhỏ này trong 2 tuần'.
+- 1 dự án cá nhân giải quyết bài toán thật có giá trị hơn 3 kỳ thực tập chỉ đi pha trà và nhập liệu.

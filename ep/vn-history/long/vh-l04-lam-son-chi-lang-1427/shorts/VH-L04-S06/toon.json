@@ -10,23 +10,23 @@
   "sourceCredit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 3378,
+  "totalFrames": 2380,
   "sliceSource": {
     "longId": "VH-L04",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l04-lam-son-chi-lang-1427\\toon_full.json",
     "sliceId": "VH-L04-S06",
     "startBeat": "b37",
     "endBeat": "b42",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 406.0958,
+    "endSec": 480.5004,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b37",
       "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
       "startFrame": 0,
-      "durationFrames": 518,
+      "durationFrames": 362,
       "stage": "atlas_studio",
       "shot": "wide_stage",
       "transition": "iris",
@@ -96,8 +96,8 @@
     {
       "id": "b38",
       "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
-      "startFrame": 518,
-      "durationFrames": 546,
+      "startFrame": 362,
+      "durationFrames": 365,
       "stage": "atlas_studio",
       "shot": "animated_chart_host",
       "transition": "whip_right",
@@ -165,8 +165,8 @@
     {
       "id": "b39",
       "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
-      "startFrame": 1064,
-      "durationFrames": 546,
+      "startFrame": 727,
+      "durationFrames": 374,
       "stage": "quote_night",
       "shot": "peephole_pov",
       "transition": "cut",
@@ -200,8 +200,8 @@
     {
       "id": "b40",
       "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
-      "startFrame": 1610,
-      "durationFrames": 611,
+      "startFrame": 1101,
+      "durationFrames": 384,
       "stage": "atlas_studio",
       "shot": "metaphor_scale",
       "transition": "pop_zoom",
@@ -243,8 +243,8 @@
     {
       "id": "b41",
       "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
-      "startFrame": 2221,
-      "durationFrames": 537,
+      "startFrame": 1485,
+      "durationFrames": 364,
       "stage": "atlas_studio",
       "shot": "court_tribunal",
       "transition": "iris",
@@ -303,8 +303,8 @@
     {
       "id": "b42",
       "chapter": "Chương 5: Xương Giang & Hội Thề Đông Quan",
-      "startFrame": 2758,
-      "durationFrames": 620,
+      "startFrame": 1849,
+      "durationFrames": 386,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "whip_left",
@@ -350,9 +350,48 @@
           "prop": "pointer",
           "talk": true
         }
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 2235,
+      "durationFrames": 145,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Lam Sơn & Chi Lăng 1427",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập Lam Sơn & Chi Lăng 1427!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

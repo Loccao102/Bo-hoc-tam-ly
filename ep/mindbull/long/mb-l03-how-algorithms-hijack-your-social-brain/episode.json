@@ -37,7 +37,7 @@
     "subtitle": "Brady (2017) · Vosoughi (2018) · Cinelli (2021) · Horton & Wohl (1956)",
     "brand": "MindBull",
     "series": "MODERN DIGITAL & SOCIAL PSYCHOLOGY",
-    "episodeLabel": "MB-L03",
+    "episodeLabel": "FULL EPISODE",
     "nextTeaser": ""
   },
   "chapters": [
@@ -758,7 +758,7 @@
       "hud": "default",
       "shot": "closeup",
       "register": "casual",
-      "say": "Notice tomorrow morning, without any self-judgment, which of these four wires pulls at your sleeve first — an outrage headline, a reassuring echo chamber, or a comforting parasocial stream. Share your reflections calmly in the comments below, and thank you for spending this quiet evening with MindBull. Please like and subscribe to MindBull for the next episode.",
+      "say": "Notice tomorrow morning, without any self-judgment, which of these four wires pulls at your sleeve first — an outrage headline, a reassuring echo chamber, or a comforting parasocial stream. Share your reflections calmly in the comments below, and thank you for spending this quiet evening with MindBull.",
       "sayTts": "Notice tomorrow morning, without any self-judgment, which of these four wires pulls at your sleeve first — || an outrage headline, a reassuring echo chamber, or a comforting parasocial stream. || Share your reflections calmly in the comments below, and thank you for spending this quiet evening with MindBull.",
       "headline": "WHICH OF THESE FOUR MECHANISMS CATCHES YOUR ATTENTION MOST OFTEN?",
       "kicker": "MINDBULL · THANK YOU FOR LISTENING",
@@ -795,7 +795,7 @@
       "coverTitle": "WHY OUTRAGE SPREADS 6× FASTER THAN TRUTH!",
       "coverHighlight": "+20% PER OUTRAGE WORD",
       "subtitle": "Brady et al. (2017, PNAS) · Vosoughi et al. (2018, Science)",
-      "episodeLabel": "MB-S05",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/nyu_washington_square_arch.jpg",
       "sliceFromChapter": "ch01",
       "beatIds": [
@@ -812,7 +812,7 @@
       "coverTitle": "WHY YOUR BRAIN THINKS CREATORS ARE YOUR REAL FRIENDS",
       "coverHighlight": "PARASOCIAL ILLUSION",
       "subtitle": "Horton & Wohl (1956) · Derrick (2009) · Bond (2016)",
-      "episodeLabel": "MB-S06",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/vintage_tv_1950s.jpg",
       "sliceFromChapter": "ch03",
       "beatIds": [

@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 1852,
+  "totalFrames": 1331,
   "sliceSource": {
     "longId": "VH-L02",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
     "sliceId": "VH-L02-S05",
     "startBeat": "b32",
     "endBeat": "b34",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 377.5734,
+    "endSec": 416.5618,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -61,7 +61,7 @@
       ],
       "id": "b32",
       "startFrame": 0,
-      "durationFrames": 604,
+      "durationFrames": 383,
       "lines": [
         {
           "text": "Chiến thuật nhà Trần cực kỳ thực dụng.",
@@ -132,8 +132,8 @@
         "delayFrames": 50
       },
       "id": "b33",
-      "startFrame": 604,
-      "durationFrames": 663,
+      "startFrame": 383,
+      "durationFrames": 419,
       "lines": [
         {
           "text": "Rồi tháng năm năm một nghìn hai trăm tám mươi lăm, mùa phản công bùng nổ như pháo hoa liên hoàn.",
@@ -187,8 +187,8 @@
         }
       ],
       "id": "b34",
-      "startFrame": 1267,
-      "durationFrames": 585,
+      "startFrame": 802,
+      "durationFrames": 371,
       "lines": [
         {
           "text": "Tình tiết Thoát Hoan phải chui vào ống đồng cho quân kéo chạy qua biên giới được sách An Nam Chí Lược và nhiều tài liệu ghi lại đầy châm biếm.",
@@ -200,9 +200,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1173,
+      "durationFrames": 158,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

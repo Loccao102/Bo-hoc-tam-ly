@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Tại sao mỗi khi cuộc sống đang yên ổn, lòng bạn lại bỗng thấy bất an như sắp có biến?",
-    "hudTitle": "BHTL-S22 · Nỗi Sợ Bình Yên",
+    "hudTitle": "Nỗi Sợ Bình Yên",
     "coverTitle": "ĐANG YÊN ĐANG LÀNH · SAO LÒNG LẠI BẤT AN NHƯ SẮP CÓ BIẾN?",
     "coverHighlight": "NỖI SỢ HẠNH PHÚC!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S22",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Mohsen Joshanloo et al. (2014, N = 3.930 · 14 Quốc gia) · Brené Brown",
     "coverPhoto": "art/experiments/calm_lakeside_sunset.jpg",
     "coverMood": "worried",
@@ -26,7 +26,7 @@
     "subtitle": "Càng muốn tự bảo vệ mình khỏi nỗi đau, ta lại càng tự đánh cắp niềm vui đang có.",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S22",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Có bao giờ cuộc sống bạn tự dưng trôi chảy bất thường: công việc suôn sẻ, lương về đúng hẹn, người thương đang cười ngay bên cạnh — nhưng thay vì thở phào, lồng ngực bạn lại bất chợt thắt nhẹ một cái kèm suy nghĩ cực vô lý: \"Ủa sao dạo này yên ổn quá vậy... có khi nào sắp có biến lớn không ta?\" Rồi trong đầu lại văng vẳng câu người lớn hay dặn từ bé: \"Cười nhiều coi chừng lát khóc!\" Nếu bạn từng giật mình y chang vậy, bạn không hề đa nghi hay tiêu cực đâu.",
       "sayTts": "Có bao giờ cuộc sống bạn tự dưng trôi chảy bất thường: công việc suôn sẻ, lương về đúng hẹn, người thương đang cười ngay bên cạnh — nhưng thay vì thở phào, lồng ngực bạn lại bất chợt thắt nhẹ một cái kèm suy nghĩ cực vô lý: \"Ủa sao dạo này yên ổn quá vậy... có khi nào sắp có biến lớn không ta?\" Rồi trong đầu lại văng vẳng câu người lớn hay dặn từ bé: \"Cười nhiều coi chừng lát khóc!\" Nếu bạn từng giật mình y chang vậy, bạn không hề đa nghi hay tiêu cực đâu.",
       "headline": "ĐANG YÊN ĐANG LÀNH · SAO BỖNG LẠNH SỐNG LƯNG SỢ SẮP CÓ BIẾN?",
-      "kicker": "NỖI LO ÍT AI DÁM NÓI THÀNH LỜI · BHTL-S22",
+      "kicker": "NỖI LO ÍT AI DÁM NÓI THÀNH LỜI",
       "stamp": null,
       "stampTone": "red",
       "mood": "worried",

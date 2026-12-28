@@ -2,7 +2,7 @@
   "id": "VL-S01",
   "channel": "vn-lit",
   "format": "short",
-  "title": "Chí Phèo: \"Ai cho tao lương thiện?\" — Hồ sơ một nạn nhân (Hoạt hình Chubby Ink)",
+  "title": "Chí Phèo: \"Ai cho tao lương thiện?\" — Hồ sơ một nạn nhân",
   "longHubId": "VL-L01",
   "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Bò Học Văn",
   "english_terms": [],
@@ -24,12 +24,33 @@
         "badge": "NHÂN VẬT NÀO ĐÂY?"
       },
       "actors": [
-        { "preset": "chi_pheo", "x": 540, "y": 1445, "scale": 1.65, "mood": "sad", "action": "idle", "showLabel": false, "seed": 1 }
+        {
+          "preset": "chi_pheo",
+          "x": 540,
+          "y": 1445,
+          "scale": 1.65,
+          "mood": "sad",
+          "action": "idle",
+          "showLabel": false,
+          "seed": 1
+        }
       ],
       "fx": {
         "reactions": [
-          { "x": 360, "y": 980, "text": "?", "color": "#F59E0B", "scale": 1.25 },
-          { "x": 720, "y": 1020, "text": "?", "color": "#EF4444", "scale": 1.15 }
+          {
+            "x": 360,
+            "y": 980,
+            "text": "?",
+            "color": "#F59E0B",
+            "scale": 1.25
+          },
+          {
+            "x": 720,
+            "y": 1020,
+            "text": "?",
+            "color": "#EF4444",
+            "scale": 1.15
+          }
         ]
       }
     },
@@ -43,8 +64,15 @@
       "sfx": "boom",
       "narration": "Chính là Chí Phèo của Nam Cao! Hồi cấp ba học thuộc để đi thi, nhưng lớn rồi đọc lại mới thấy đây thật ra là hồ sơ một nạn nhân.",
       "pauseAfter": 0.3,
-      "burstColors": { "bg": "#172554", "ray": "#F59E0B" },
-      "camera": { "mode": "medium", "zoom": 1.05, "dolly": "in" },
+      "burstColors": {
+        "bg": "#172554",
+        "ray": "#F59E0B"
+      },
+      "camera": {
+        "mode": "medium",
+        "zoom": 1.05,
+        "dolly": "in"
+      },
       "card": {
         "type": "chronicle",
         "kicker": "LẬT MỞ HỒ SƠ · ĐÔI LỨA XỨNG ĐÔI (1941)",
@@ -52,11 +80,25 @@
         "highlight": "bi kịch bị cướp quyền làm người!"
       },
       "actors": [
-        { "preset": "chi_pheo", "x": 540, "scale": 2.9, "mood": "shocked", "action": "talk", "talk": true, "seed": 2 }
+        {
+          "preset": "chi_pheo",
+          "x": 540,
+          "scale": 2.9,
+          "mood": "shocked",
+          "action": "talk",
+          "talk": true,
+          "seed": 2
+        }
       ],
       "fx": {
         "reactions": [
-          { "x": 810, "y": 820, "text": "OAN!", "color": "#EF4444", "scale": 1.2 }
+          {
+            "x": 810,
+            "y": 820,
+            "text": "OAN!",
+            "color": "#EF4444",
+            "scale": 1.2
+          }
         ]
       }
     },
@@ -78,7 +120,14 @@
           "sfxText": "NGOAN!",
           "sfxColor": "#15803D",
           "actors": [
-            { "preset": "chi_pheo_young", "dx": -0.22, "mood": "happy", "action": "nod", "facing": 1, "seed": 11 }
+            {
+              "preset": "chi_pheo_young",
+              "dx": -0.22,
+              "mood": "happy",
+              "action": "nod",
+              "facing": 1,
+              "seed": 11
+            }
           ]
         },
         {
@@ -88,8 +137,25 @@
           "sfxText": "TOANG!",
           "sfxColor": "#DC2626",
           "actors": [
-            { "preset": "ba_kien", "dx": -0.26, "mood": "smug", "action": "point_up", "prop": "fan", "facing": 1, "scale": 1.15, "seed": 12 },
-            { "preset": "chi_pheo_young", "dx": 0.24, "mood": "shocked", "action": "panic_wave", "facing": -1, "scale": 1.12, "seed": 13 }
+            {
+              "preset": "ba_kien",
+              "dx": -0.26,
+              "mood": "smug",
+              "action": "point_up",
+              "prop": "fan",
+              "facing": 1,
+              "scale": 1.15,
+              "seed": 12
+            },
+            {
+              "preset": "chi_pheo_young",
+              "dx": 0.24,
+              "mood": "shocked",
+              "action": "panic_wave",
+              "facing": -1,
+              "scale": 1.12,
+              "seed": 13
+            }
           ]
         },
         {
@@ -99,7 +165,16 @@
           "sfxText": "BIẾN!",
           "sfxColor": "#F59E0B",
           "actors": [
-            { "preset": "chi_pheo", "dx": -0.18, "mood": "angry", "action": "point_up", "prop": "sword", "facing": 1, "talk": true, "seed": 14 }
+            {
+              "preset": "chi_pheo",
+              "dx": -0.18,
+              "mood": "angry",
+              "action": "point_up",
+              "prop": "sword",
+              "facing": 1,
+              "talk": true,
+              "seed": 14
+            }
           ]
         }
       ],
@@ -121,8 +196,20 @@
         "leftTitle": "Bá Kiến (cường hào)",
         "rightTitle": "Chí (canh điền · 0 tội danh)",
         "badgeText": "OAN!",
-        "leftActor": { "preset": "ba_kien", "mood": "smug", "action": "point_up", "prop": "fan", "talk": true, "seed": 6 },
-        "rightActor": { "preset": "chi_pheo_young", "mood": "shocked", "action": "panic_wave", "seed": 7 }
+        "leftActor": {
+          "preset": "ba_kien",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "fan",
+          "talk": true,
+          "seed": 6
+        },
+        "rightActor": {
+          "preset": "chi_pheo_young",
+          "mood": "shocked",
+          "action": "panic_wave",
+          "seed": 7
+        }
       },
       "actors": []
     },
@@ -142,8 +229,22 @@
         "body": "Lấy đầu bò trị đầu bò: biến nạn nhân thành công cụ đàn áp chính người làng Vũ Đại!"
       },
       "actors": [
-        { "preset": "chi_pheo", "x": 960, "mood": "angry", "seed": 8 },
-        { "preset": "ba_kien", "x": 380, "mood": "smug", "action": "talk", "talk": true, "prop": "fan", "showLabel": true, "seed": 9 }
+        {
+          "preset": "chi_pheo",
+          "x": 960,
+          "mood": "angry",
+          "seed": 8
+        },
+        {
+          "preset": "ba_kien",
+          "x": 380,
+          "mood": "smug",
+          "action": "talk",
+          "talk": true,
+          "prop": "fan",
+          "showLabel": true,
+          "seed": 9
+        }
       ]
     },
     {
@@ -163,12 +264,37 @@
         "highlight": "phần người ngủ quên bao năm!"
       },
       "actors": [
-        { "preset": "thi_no", "x": 365, "scale": 1.54, "mood": "happy", "action": "talk", "prop": "bowl", "showLabel": true, "seed": 10 },
-        { "preset": "chi_pheo", "x": 735, "scale": 1.54, "facing": -1, "mood": "happy", "action": "nod", "talk": true, "showLabel": true, "seed": 11 }
+        {
+          "preset": "thi_no",
+          "x": 365,
+          "scale": 1.54,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "bowl",
+          "showLabel": true,
+          "seed": 10
+        },
+        {
+          "preset": "chi_pheo",
+          "x": 735,
+          "scale": 1.54,
+          "facing": -1,
+          "mood": "happy",
+          "action": "nod",
+          "talk": true,
+          "showLabel": true,
+          "seed": 11
+        }
       ],
       "fx": {
         "reactions": [
-          { "x": 550, "y": 1015, "text": "♥", "color": "#DC2626", "scale": 1.2 }
+          {
+            "x": 550,
+            "y": 1015,
+            "text": "♥",
+            "color": "#DC2626",
+            "scale": 1.2
+          }
         ]
       }
     },
@@ -189,7 +315,16 @@
         "body": "Đáng sợ nhất không phải nghèo đói — mà là xã hội không chừa đường quay về."
       },
       "actors": [
-        { "preset": "chi_pheo", "x": 540, "y": 1445, "scale": 1.62, "mood": "sad", "action": "bow", "showLabel": true, "seed": 12 }
+        {
+          "preset": "chi_pheo",
+          "x": 540,
+          "y": 1445,
+          "scale": 1.62,
+          "mood": "sad",
+          "action": "bow",
+          "showLabel": true,
+          "seed": 12
+        }
       ]
     },
     {
@@ -208,11 +343,31 @@
         "body": "Với bạn: ai mới là thủ phạm lớn nhất đẩy Chí Phèo vào bước đường cùng?"
       },
       "actors": [
-        { "preset": "bo_van_host", "x": 355, "scale": 1.52, "mood": "happy", "action": "talk", "talk": true, "prop": "book", "showLabel": true, "seed": 13 },
-        { "preset": "thi_no", "x": 745, "scale": 1.5, "facing": -1, "mood": "happy", "action": "nod", "prop": "bowl", "showLabel": true, "seed": 14 }
+        {
+          "preset": "bo_van_host",
+          "x": 355,
+          "scale": 1.52,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "prop": "book",
+          "showLabel": true,
+          "seed": 13
+        },
+        {
+          "preset": "thi_no",
+          "x": 745,
+          "scale": 1.5,
+          "facing": -1,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "bowl",
+          "showLabel": true,
+          "seed": 14
+        }
       ],
       "ctaButtons": true,
-      "longLinkText": "Hồ sơ đầy đủ: Giải mã cả làng Vũ Đại (VL-L01)"
+      "longLinkText": "Hồ sơ đầy đủ: Giải mã cả làng Vũ Đại"
     }
   ]
 }

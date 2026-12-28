@@ -1,0 +1,33 @@
+=== CAPTION ĐĂNG TIKTOK / REELS / SHORTS (LC-06) ===
+100 Gmail mỗi sáng? Xây trợ lý tự lọc mail gấp & nhắc deadline trong 15 phút ⚡
+
+Tôi là Bao — cài 1 lần trong 15 phút để mỗi sáng chỉ đọc đúng 3 email thực sự gấp.
+
+Bình luận chữ MAIL để Bao gửi trọn bộ Template luồng Make + Prompt phân loại 3 nhãn Gmail nhé 👇
+
+#LocCao #ThucChienAI #CongViec2027 #AIThucChien #HieuSuat
+
+=== TIÊU ĐỀ YOUTUBE SHORTS ===
+Tự xây trợ lý lọc Gmail & nhắc Deadline bằng AI không cần biết code (Make + Gemini miễn phí)
+
+=== BÌNH LUẬN GHIM (PIN COMMENT) ===
+Bình luận chữ MAIL để Bao gửi trọn bộ Template luồng Make + Prompt phân loại 3 nhãn Gmail nhé 👇
+
+=== HOOK TẬP TIẾP THEO ===
+Tập sau: Vì sao rải 50 bản CV không ai gọi? Luật 7,4 giây phũ phàng của HR!
+
+=== PROMPT COPY-PASTE ===
+Công cụ: Gmail + Make.com (miễn phí) + Gemini API / Google Sheets
+Mẫu: Template Prompt phân loại Gmail 3 cấp độ & trích xuất Deadline tự động
+
+Phân tích Email dưới đây:
+Tiêu đề: [Subject] | Người gửi: [From] | Nội dung: [Body]
+Chỉ trả về JSON gọn gồm đúng 4 trường:
+- priority: "GAP" (có hạn chót <48h hoặc sếp/khách hàng) | "CAN_XU_LY" | "THAM_KHAO"
+- summary: Tóm tắt tối đa 1 câu 15 chữ bằng tiếng Việt.
+- deadline: Ngày giờ hạn chót (hoặc "Không có").
+- action: 1 việc cụ thể tôi cần làm tiếp theo.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Chỉ bật tự động gửi thông báo Telegram/Zalo cho nhóm nhãn GAP để không bị spam ngược.
+- Gói miễn phí của Make.com cho 1.000 lượt chạy/tháng — quá dư cho hộp thư cá nhân.

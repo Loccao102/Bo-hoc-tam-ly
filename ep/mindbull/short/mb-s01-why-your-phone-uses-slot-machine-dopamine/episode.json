@@ -17,7 +17,7 @@
     "titleYt": "Why Your Thumb Refreshes Like a Las Vegas Slot Machine",
     "titleTiktok": "Pull-to-refresh isn't convenience. It's Skinner's 1957 slot lever.",
     "pinComment": "Which app gets your automatic thumb pull-to-refresh first every morning? Drop it below.",
-    "nextEpisodeHook": "Full deep-dive: How Algorithms Hijack Your Social Brain (MB-L03)."
+    "nextEpisodeHook": "Full deep-dive: How Algorithms Hijack Your Social Brain."
   },
   "promptKit": {},
   "audioStyle": "sleep",
@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "Why Your Thumb Refreshes Like a Las Vegas Slot Machine",
-    "hudTitle": "MB-S01 · The Slot Machine Thumb",
+    "hudTitle": "The Slot Machine Thumb",
     "coverTitle": "YOUR FEED IS A POCKET SLOT MACHINE",
     "coverHighlight": "VARIABLE REWARDS",
-    "coverKicker": "DIGITAL BEHAVIORAL SCIENCE · MB-S01",
+    "coverKicker": "DIGITAL BEHAVIORAL SCIENCE",
     "coverSub": "Ferster & Skinner (1957) · Schedules of Reinforcement",
     "coverPhoto": "art/experiments/slot_machine_vintage.jpg",
     "coverMood": "skeptical",
@@ -37,7 +37,7 @@
     "subtitle": "Ferster & Skinner (1957) · Schedules of Reinforcement",
     "brand": "MindBull",
     "series": "DIGITAL BEHAVIORAL SCIENCE",
-    "episodeLabel": "MB-S01",
+    "episodeLabel": "SHORT",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "Watch your own thumb when you open a feed and drag it down. You are not checking for news. You are pulling a slot machine lever.",
       "sayTts": "Watch your own thumb when you open a feed and drag it down. You are not checking for news. You are pulling a slot machine lever.",
       "headline": "PULL-TO-REFRESH IS A DISGUISED SLOT LEVER",
-      "kicker": "DAY 1 · BEHAVIORAL SCIENCE · MB-S01",
+      "kicker": "DAY 1 · BEHAVIORAL SCIENCE",
       "stamp": null,
       "stampTone": "teal",
       "mood": "skeptical",
@@ -258,7 +258,7 @@
             "tone": "gold"
           },
           {
-            "label": "Watch MB-L03 next",
+            "label": "Watch full episode next",
             "sub": "Full breakdown of algorithmic triggers.",
             "tone": "teal"
           }
@@ -282,7 +282,7 @@
       "say": "Drop the one app you catch yourself refreshing blindly in the comments. Hit like and subscribe to MindBull for daily brain science without the fluff.",
       "sayTts": "Drop the one app you catch yourself refreshing blindly in the comments. Hit like and subscribe to MindBull for daily brain science without the fluff.",
       "headline": "WHICH APP OWNS YOUR AUTOMATIC THUMB?",
-      "kicker": "MINDBULL · MB-S01",
+      "kicker": "MINDBULL",
       "stamp": null,
       "stampTone": "teal",
       "mood": "confident",

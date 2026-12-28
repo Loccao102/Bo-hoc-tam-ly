@@ -10,23 +10,23 @@
   "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2171,
+  "totalFrames": 1503,
   "sliceSource": {
     "longId": "VH-L05",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
     "sliceId": "VH-L05-S01",
     "startBeat": "b02",
     "endBeat": "b06",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 39.6328,
+    "endSec": 84.5572,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b02",
       "chapter": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
       "startFrame": 0,
-      "durationFrames": 623,
+      "durationFrames": 381,
       "stage": "binh_than_dock",
       "shot": "spotlight_stage",
       "transition": "iris",
@@ -84,8 +84,8 @@
     {
       "id": "b04",
       "chapter": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
-      "startFrame": 623,
-      "durationFrames": 507,
+      "startFrame": 381,
+      "durationFrames": 308,
       "stage": "atlas_studio",
       "shot": "chalkboard_sketch",
       "transition": "pop_zoom",
@@ -134,8 +134,8 @@
     {
       "id": "b05",
       "chapter": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
-      "startFrame": 1130,
-      "durationFrames": 516,
+      "startFrame": 689,
+      "durationFrames": 342,
       "stage": "atlas_studio",
       "shot": "timeline_scroll",
       "transition": "whip_right",
@@ -200,8 +200,8 @@
     {
       "id": "b06",
       "chapter": "Chương 1: Đêm Dài Một Nghìn Năm & Thế Cờ Tĩnh Hải Quân",
-      "startFrame": 1646,
-      "durationFrames": 525,
+      "startFrame": 1031,
+      "durationFrames": 319,
       "stage": "atlas_studio",
       "shot": "map_pip",
       "transition": "pop_zoom",
@@ -256,9 +256,48 @@
         "prop": "pointer",
         "side": "right",
         "talk": true
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1350,
+      "durationFrames": 153,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Ngô Quyền & Bạch Đằng 938",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút: Màn Bẫy Thủy Triều Chấm Dứt 1.000 Năm Bắc Thuộc",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

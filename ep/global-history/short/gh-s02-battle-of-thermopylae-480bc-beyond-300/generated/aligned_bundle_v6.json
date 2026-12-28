@@ -4,7 +4,7 @@
   "title": "Battle of Thermopylae (480 BC): Why It Wasn't Just 300 Spartans",
   "subtitle": "CHRONOS & CROWN · MILITARY ARCHIVE",
   "fps": 30,
-  "totalFrames": 2095,
+  "totalFrames": 2121,
   "beats": [
     {
       "id": "b01",
@@ -262,7 +262,17 @@
             "label": "Goat Path",
             "active": false
           }
-        ]
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b02_relief.jpg",
+          "bounds": [
+            -22.5,
+            0.0,
+            67.5,
+            74.01954
+          ],
+          "zoom": 4
+        }
       },
       "wordTimings": [
         {
@@ -478,7 +488,17 @@
             "label": "Goat Path",
             "active": false
           }
-        ]
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b03_relief.jpg",
+          "bounds": [
+            -22.5,
+            -21.94305,
+            90.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
       },
       "wordTimings": [
         {
@@ -1080,7 +1100,17 @@
             "label": "Salamis Win",
             "active": false
           }
-        ]
+        ],
+        "reliefMap": {
+          "src": "maps/gh-s02-battle-of-thermopylae-480bc-beyond-300/b06_relief.jpg",
+          "bounds": [
+            -22.5,
+            -21.94305,
+            90.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
       },
       "wordTimings": [
         {
@@ -1319,7 +1349,7 @@
     {
       "id": "b08",
       "startFrame": 1898,
-      "durationFrames": 197,
+      "durationFrames": 223,
       "visual_module": "KenBurnsPhoto",
       "headline": "Geometry Beat Numbers at the Hot Gates",
       "kicker": "CHRONOS & CROWN · NEXT DISPATCH",

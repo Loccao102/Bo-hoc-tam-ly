@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Doomscrolling: Tại sao 1 giờ sáng càng hóng drama và đọc tin tiêu cực bạn càng không dừng lướt được?",
-    "hudTitle": "BHTL-S30 · Tâm Lý Doomscrolling",
+    "hudTitle": "Tâm Lý Doomscrolling",
     "coverTitle": "1 GIỜ SÁNG HÓNG DRAMA & TIN XẤU · RÕ MỆT MÀ KHÔNG TẮT MÁY ĐƯỢC?",
     "coverHighlight": "BẪY DOOMSCROLLING!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S30",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Soroka et al. (2019, PNAS · N = 1.156 · 17 Quốc gia) · Satıcı et al. (2022)",
     "coverPhoto": "art/experiments/empty_street_night.jpg",
     "coverMood": "shocked",
@@ -26,7 +26,7 @@
     "subtitle": "Não tưởng đọc thêm tin xấu là đang tự bảo vệ — nhưng thực ra chỉ đang tự bơm lo âu!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S30",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Gọi tên hội cú đêm nha: một giờ sáng đã tắt đèn trùm chăn đi ngủ rồi, tự dưng lướt TikTok với Threads trúng ngay một vụ drama cực căng, hay một loạt tin khủng hoảng dồn dập. Đọc xong thấy tim đập nhanh, người bức bối cực khó chịu, miệng lẩm bẩm \"nốt clip này thôi rồi ngủ\" — nhưng ngón cái lại cứ tự trượt check phốt tới tận hai rưỡi sáng! Không phải bạn thiếu ý chí đâu, bạn vừa lọt hố Doomscrolling rồi!",
       "sayTts": "Gọi tên hội cú đêm nha: một giờ sáng đã tắt đèn trùm chăn đi ngủ rồi, tự dưng lướt <en>TikTok</en> với <en>Threads</en> trúng ngay một vụ <en>drama</en> cực căng, hay một loạt tin khủng hoảng dồn dập. Đọc xong thấy tim đập nhanh, người bức bối cực khó chịu, miệng lẩm bẩm \"nốt <en>clip</en> này thôi rồi ngủ\" — nhưng ngón cái lại cứ tự trượt <en>check</en> phốt tới tận hai rưỡi sáng! Không phải bạn thiếu ý chí đâu, bạn vừa lọt hố <en>Doomscrolling</en> rồi!",
       "headline": "1 GIỜ SÁNG TRÙM CHĂN HÓNG BIẾN, ĐỌC TIN XẤU · MỆT RŨ MÀ KHÔNG DỪNG ĐƯỢC?",
-      "kicker": "BỆNH CÚ ĐÊM THỜI SỐ · BHTL-S30",
+      "kicker": "BỆNH CÚ ĐÊM THỜI SỐ",
       "stamp": null,
       "stampTone": "red",
       "mood": "exhausted",

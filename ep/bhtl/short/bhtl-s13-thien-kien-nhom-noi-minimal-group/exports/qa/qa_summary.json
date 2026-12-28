@@ -1,30 +1,30 @@
 {
   "slug": "bhtl-s13-thien-kien-nhom-noi-minimal-group",
   "episode_id": "BHTL-S13",
-  "base_name": "BHTL-S13 - Thiên kiến nhóm nội (Minimal Group) - Chỉ cần tung đồng xu chia đội cũng đủ tạo",
+  "base_name": "Thiên kiến nhóm nội (Minimal Group) - Chỉ cần tung đồng xu chia đội cũng đủ tạo ra phân",
   "passed": true,
   "cover_16x9": null,
-  "cover_9x16": "E:\\Video\\ep\\bhtl\\short\\bhtl-s13-thien-kien-nhom-noi-minimal-group\\exports\\BHTL-S13 - Thiên kiến nhóm nội (Minimal Group) - Chỉ cần tung đồng xu chia đội cũng đủ tạo - thumb.png",
+  "cover_9x16": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s13-thien-kien-nhom-noi-minimal-group\\exports\\Thiên kiến nhóm nội (Minimal Group) - Chỉ cần tung đồng xu chia đội cũng đủ tạo ra phân - thumb.png",
   "reports": [
     {
-      "file": "E:\\Video\\ep\\bhtl\\short\\bhtl-s13-thien-kien-nhom-noi-minimal-group\\exports\\BHTL-S13 - Thiên kiến nhóm nội (Minimal Group) - Chỉ cần tung đồng xu chia đội cũng đủ tạo.mp4",
+      "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s13-thien-kien-nhom-noi-minimal-group\\exports\\Thiên kiến nhóm nội (Minimal Group) - Chỉ cần tung đồng xu chia đội cũng đủ tạo ra phân.mp4",
       "passed": true,
       "lufs": -14.5,
-      "true_peak_db": -2.7,
-      "duration_sec": 152.79,
-      "size_mb": 79.2,
+      "true_peak_db": -3.0,
+      "duration_sec": 151.29,
+      "size_mb": 78.39,
       "resolution": "1080x1920",
-      "asr_match_pct": 96.5,
-      "max_static_sec": 33.64,
-      "contact_sheet": "E:\\Video\\ep\\bhtl\\short\\bhtl-s13-thien-kien-nhom-noi-minimal-group\\exports\\qa\\BHTL-S13 - Thiên kiến nhóm nội (Minimal Group) - Chỉ cần tung đồng xu chia đội cũng đủ tạo-qa-sheet.jpg",
+      "asr_match_pct": 96.4,
+      "max_static_sec": 33.46,
+      "contact_sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s13-thien-kien-nhom-noi-minimal-group\\exports\\qa\\Thiên kiến nhóm nội (Minimal Group) - Chỉ cần tung đồng xu chia đội cũng đủ tạo ra phân-qa-sheet.jpg",
       "warnings": [
-        "File Short nặng 79.2 MB (> 60 MB).",
-        "Beat b01 kéo dài 29.3s (ngưỡng khuyên dùng <= 9s).",
-        "Beat b02 kéo dài 30.8s (ngưỡng khuyên dùng <= 9s).",
-        "Beat b03 kéo dài 22.3s (ngưỡng khuyên dùng <= 9s).",
-        "Beat b04 kéo dài 33.6s (ngưỡng khuyên dùng <= 9s).",
+        "File Short nặng 78.39 MB (> 60 MB).",
+        "Beat b01 kéo dài 28.8s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b02 kéo dài 29.9s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b03 kéo dài 22.4s (ngưỡng khuyên dùng <= 9s).",
+        "Beat b04 kéo dài 33.5s (ngưỡng khuyên dùng <= 9s).",
         "Beat b06 kéo dài 18.1s (ngưỡng khuyên dùng <= 9s).",
-        "Beat b07 kéo dài 12.9s (ngưỡng khuyên dùng <= 9s)."
+        "Beat b07 kéo dài 12.8s (ngưỡng khuyên dùng <= 9s)."
       ]
     }
   ]

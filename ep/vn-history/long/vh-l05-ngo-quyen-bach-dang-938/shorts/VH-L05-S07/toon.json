@@ -10,23 +10,23 @@
   "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 3420,
+  "totalFrames": 2254,
   "sliceSource": {
     "longId": "VH-L05",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
     "sliceId": "VH-L05-S07",
     "startBeat": "b46",
     "endBeat": "b51",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 467.0766,
+    "endSec": 537.0262,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b46",
       "chapter": "Chương 6: Mùa Xuân Năm 939 & Di Sản Nghìn Năm",
       "startFrame": 0,
-      "durationFrames": 570,
+      "durationFrames": 343,
       "stage": "atlas_studio",
       "shot": "timeline_scroll",
       "transition": "whip_left",
@@ -93,8 +93,8 @@
     {
       "id": "b47",
       "chapter": "Chương 6: Mùa Xuân Năm 939 & Di Sản Nghìn Năm",
-      "startFrame": 570,
-      "durationFrames": 561,
+      "startFrame": 343,
+      "durationFrames": 343,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "whip_right",
@@ -140,8 +140,8 @@
     {
       "id": "b48",
       "chapter": "Chương 6: Mùa Xuân Năm 939 & Di Sản Nghìn Năm",
-      "startFrame": 1131,
-      "durationFrames": 579,
+      "startFrame": 686,
+      "durationFrames": 350,
       "stage": "atlas_studio",
       "shot": "animated_chart_host",
       "transition": "pop_zoom",
@@ -199,8 +199,8 @@
     {
       "id": "b49",
       "chapter": "Chương 6: Mùa Xuân Năm 939 & Di Sản Nghìn Năm",
-      "startFrame": 1710,
-      "durationFrames": 543,
+      "startFrame": 1036,
+      "durationFrames": 343,
       "stage": "atlas_studio",
       "shot": "metaphor_scale",
       "transition": "whip_left",
@@ -238,8 +238,8 @@
     {
       "id": "b50",
       "chapter": "Chương 6: Mùa Xuân Năm 939 & Di Sản Nghìn Năm",
-      "startFrame": 2253,
-      "durationFrames": 543,
+      "startFrame": 1379,
+      "durationFrames": 349,
       "stage": "sunset_memorial",
       "shot": "wide_stage",
       "transition": "cut",
@@ -315,8 +315,8 @@
     {
       "id": "b51",
       "chapter": "Chương 6: Mùa Xuân Năm 939 & Di Sản Nghìn Năm",
-      "startFrame": 2796,
-      "durationFrames": 624,
+      "startFrame": 1728,
+      "durationFrames": 373,
       "stage": "quote_night",
       "shot": "court_tribunal",
       "transition": "pop_zoom",
@@ -360,9 +360,48 @@
         },
         "headline": "VỊ TRÍ TRONG LỊCH SỬ DÂN TỘC",
         "verdictBadge": "TỔ TRUNG HƯNG"
+      }
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 2101,
+      "durationFrames": 153,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Ngô Quyền & Bạch Đằng 938",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút: Màn Bẫy Thủy Triều Chấm Dứt 1.000 Năm Bắc Thuộc",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
-      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
-      "ctaButtons": true
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

@@ -10,23 +10,23 @@
   "sourceCredit": "Sử liệu: Đại Việt Sử Ký Toàn Thư, Việt Sử Lược, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2448,
+  "totalFrames": 1751,
   "sliceSource": {
     "longId": "VH-L05",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l05-ngo-quyen-bach-dang-938\\toon_full.json",
     "sliceId": "VH-L05-S05",
     "startBeat": "b36",
     "endBeat": "b40",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 366.2641,
+    "endSec": 419.4666,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b36",
       "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
       "startFrame": 0,
-      "durationFrames": 472,
+      "durationFrames": 291,
       "stage": "binh_than_dock",
       "shot": "crowd_march",
       "transition": "iris",
@@ -68,8 +68,8 @@
     {
       "id": "b37",
       "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
-      "startFrame": 472,
-      "durationFrames": 516,
+      "startFrame": 291,
+      "durationFrames": 351,
       "stage": "binh_than_dock",
       "shot": "split_vs",
       "transition": "whip_left",
@@ -124,8 +124,8 @@
     {
       "id": "b38",
       "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
-      "startFrame": 988,
-      "durationFrames": 507,
+      "startFrame": 642,
+      "durationFrames": 339,
       "stage": "binh_than_dock",
       "shot": "side_scroll_chase",
       "transition": "whip_right",
@@ -173,8 +173,8 @@
     {
       "id": "b39",
       "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
-      "startFrame": 1495,
-      "durationFrames": 481,
+      "startFrame": 981,
+      "durationFrames": 312,
       "stage": "binh_than_dock",
       "shot": "thought_bubble",
       "transition": "pop_zoom",
@@ -223,8 +223,8 @@
     {
       "id": "b40",
       "chapter": "Chương 5: Giờ G Trên Sông Bạch Đằng — Cái Bẫy Khép Lại",
-      "startFrame": 1976,
-      "durationFrames": 472,
+      "startFrame": 1293,
+      "durationFrames": 305,
       "stage": "quote_night",
       "shot": "peephole_pov",
       "transition": "flash",
@@ -265,9 +265,48 @@
         "boom"
       ],
       "peepholeLabel": "NƯỚC RÚT! PHẢN CÔNG!",
-      "musicCut": true,
-      "longLinkText": "Xem chi tiết ở tập Ngô Quyền & Bạch Đằng 938!",
-      "ctaButtons": true
+      "musicCut": true
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1598,
+      "durationFrames": 153,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Ngô Quyền & Bạch Đằng 938",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Trận Bạch Đằng 938 Của Ngô Quyền Trong 14 Phút: Màn Bẫy Thủy Triều Chấm Dứt 1.000 Năm Bắc Thuộc",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

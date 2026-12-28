@@ -4,6 +4,7 @@ import { BullHost } from "./components/BullHost";
 import { FontStyles, PaperBackground, PaperNote, ScribbleDefs } from "./components/PaperElements";
 import { FONT_FAMILY, PALETTE, THEMES } from "./theme";
 import { ActiveEpisodeBundle, BullMood } from "./types";
+import { cleanViewerTitle } from "./v5/UnifiedBoOutroCard";
 
 /**
  * Authentic Paper Zine 9:16 Cover (1080x1920) featuring the rigged 1C Wax-Pencil Professor Bull.
@@ -12,8 +13,9 @@ export const CoverStill: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundle }
   const m = bundle.meta;
   const th = THEMES[bundle.theme] || THEMES["mind-lab"];
   const photo = m.coverPhoto ? staticFile(m.coverPhoto) : null;
-  const headline = (m.coverTitle || m.title || "BÒ HỌC TÂM LÝ").toUpperCase();
-  const highlight = (m.coverHighlight || "").toUpperCase();
+  const headline = cleanViewerTitle(m.coverTitle || m.title || "BÒ HỌC TÂM LÝ").toUpperCase();
+  const highlight = cleanViewerTitle(m.coverHighlight || "").toUpperCase();
+  const epLabel = cleanViewerTitle(m.episodeLabel) || (bundle.lang === "en" ? "SHORT" : "TẬP NGẮN");
 
   return (
     <AbsoluteFill>
@@ -59,7 +61,7 @@ export const CoverStill: React.FC<{ bundle: ActiveEpisodeBundle }> = ({ bundle }
               display: "inline-block",
             }}
           />
-          {m.brand.toUpperCase()} · {m.episodeLabel || "SHORT"}
+          {m.brand.toUpperCase()} · {epLabel}
         </div>
       </div>
 

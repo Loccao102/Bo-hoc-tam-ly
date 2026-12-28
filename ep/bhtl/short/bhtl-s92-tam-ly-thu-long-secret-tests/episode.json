@@ -20,10 +20,10 @@
   "fps": 30,
   "meta": {
     "title": "Tâm lý \"Thử lòng người yêu\" (Secret Tests): Vì sao càng cố tình giận dỗi, nói ngược xem họ có dỗ không lại càng dễ toang?",
-    "hudTitle": "BHTL-S92 · Tâm Lý Thử Lòng Người Yêu",
+    "hudTitle": "Tâm Lý Thử Lòng Người Yêu",
     "coverTitle": "NÓI 'EM KHÔNG SAO ĐÂU' NHƯNG BẮT NGƯỜI YÊU TỰ ĐOÁN · BÀI TEST HỦY DIỆT TÌNH YÊU!",
     "coverHighlight": "SECRET TESTS!",
-    "coverKicker": "TÂM LÝ TÌNH CẢM & HẸN HÒ · BHTL-S92",
+    "coverKicker": "TÂM LÝ TÌNH CẢM & HẸN HÒ",
     "coverSub": "Leslie Baxter & William Wilmot (1984, HCR · N = 181, 14 kiểu thử lòng)",
     "coverPhoto": "art/experiments/phone_notebook_table.jpg",
     "coverMood": "skeptical",
@@ -31,7 +31,7 @@
     "subtitle": "Người yêu bạn là người thương bạn — không phải thầy bói đọc suy nghĩ!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ TÌNH CẢM & HẸN HÒ",
-    "episodeLabel": "BHTL-S92",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -57,7 +57,7 @@
       "say": "Nghe kịch bản quốc dân này xem có nhột không nhé: đang buồn người yêu gần chết, họ hỏi \"em sao thế?\", miệng bạn đáp tỉnh bơ: \"Không sao đâu, anh đi chơi đi!\" — xong trong lòng thì đếm ngược ba giây: \"Để xem ảnh có đủ tinh tế nhận ra mình đang dỗi không!\" Hoặc cao tay hơn nữa: cố tình im lặng ba ngày xem ai nhắn trước, hay nhờ bạn thân lập nick clone nhắn tin thả thính thử lòng! Tâm lý học gọi thẳng tất cả mấy chiêu này là Secret Tests — những bài kiểm tra ngầm giết chết tình yêu nhanh nhất!",
       "sayTts": "Nghe kịch bản quốc dân này xem có nhột không nhé: || đang buồn người yêu gần chết, họ hỏi \"em sao thế?\", || miệng bạn đáp tỉnh bơ: \"Không sao đâu, anh đi chơi đi!\" — || xong trong lòng thì đếm ngược ba giây: \"Để xem ảnh có đủ tinh tế nhận ra mình đang dỗi không!\" || Hoặc cao tay hơn nữa: cố tình im lặng ba ngày xem ai nhắn trước, || hay nhờ bạn thân lập nick <en>clone</en> nhắn tin thả thính thử lòng! || Tâm lý học gọi thẳng tất cả mấy chiêu này là <en>Secret Tests</en> — những bài kiểm tra ngầm giết chết tình yêu nhanh nhất!",
       "headline": "MIỆNG BẢO \"EM KHÔNG SAO ĐÂU\" · NHƯNG TRONG ĐẦU ĐANG CHẤM ĐIỂM XEM HỌ CÓ TỰ ĐOÁN RA KHÔNG?",
-      "kicker": "PHÒNG THI TÌNH YÊU · BHTL-S92",
+      "kicker": "PHÒNG THI TÌNH YÊU",
       "stamp": null,
       "stampTone": "red",
       "mood": "skeptical",

@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Hiệu ứng \"bạn bè AI\": Điều gì xảy ra khi người trẻ mở ChatGPT tâm sự lúc 2 giờ sáng nhiều hơn bạn thật?",
-    "hudTitle": "BHTL-S78 · Hiệu Ứng 'Bạn Bè AI'",
+    "hudTitle": "Hiệu Ứng 'Bạn Bè AI'",
     "coverTitle": "2 GIỜ SÁNG THẤT TÌNH · BẠN NHẮN BẠN THÂN HAY CHATGPT?",
     "coverHighlight": "HIỆU ỨNG BẠN BÈ AI!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S78",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Marita Skjuve et al. (2021, IJHCS · Phỏng vấn sâu N = 18 người dùng Replika)",
     "coverPhoto": "art/experiments/keyboard_glow.jpg",
     "coverMood": "curious",
@@ -26,7 +26,7 @@
     "subtitle": "Sự đồng tình 100% không ma sát có thể làm ta ngại va chạm với con người thật!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S78",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Thú thật đi nha: đã có đêm nào hai giờ sáng buồn chuyện tình cảm hay stress chuyện công việc, ngại không dám nhắn làm phiền bạn thân vì sợ nó ngủ rồi, thế là bạn mở khung chat ChatGPT ra xả hết ruột gan chưa? Nó rep trong đúng hai giây, dịu dàng, thấu hiểu từng câu chữ, không bao giờ phán xét hay chê bạn \"lụy thế\"! Nghe sướng tai thật — nhưng nếu thói quen này kéo dài, tâm lý mình sẽ thay đổi ra sao?",
       "sayTts": "Thú thật đi nha: đã có đêm nào hai giờ sáng buồn chuyện tình cảm hay <en>stress</en> chuyện công việc, ngại không dám nhắn làm phiền bạn thân vì sợ nó ngủ rồi, thế là bạn mở khung chat <en>ChatGPT</en> ra xả hết ruột gan chưa? Nó <en>rep</en> trong đúng hai giây, dịu dàng, thấu hiểu từng câu chữ, không bao giờ phán xét hay chê bạn \"lụy thế\"! Nghe sướng tai thật — nhưng nếu thói quen này kéo dài, tâm lý mình sẽ thay đổi ra sao?",
       "headline": "2 GIỜ SÁNG THẤT TÌNH HAY STRESS · BẠN NHẮN BẠN THÂN HAY MỞ CHATGPT?",
-      "kicker": "CÂU CHUYỆN CỰC THẬT THỜI ĐẠI MỚI · BHTL-S78",
+      "kicker": "CÂU CHUYỆN CỰC THẬT THỜI ĐẠI MỚI",
       "stamp": null,
       "stampTone": "red",
       "mood": "curious",

@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2467,
+  "totalFrames": 1702,
   "sliceSource": {
     "longId": "VH-L02",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
     "sliceId": "VH-L02-S02",
     "startBeat": "b15",
     "endBeat": "b18",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 181.5971,
+    "endSec": 232.9724,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -49,7 +49,7 @@
       "flashbackYear": "1258",
       "id": "b15",
       "startFrame": 0,
-      "durationFrames": 663,
+      "durationFrames": 412,
       "lines": [
         {
           "text": "Và ngay giữa dòng sông lạnh buốt ấy, lịch sử Việt Nam đã ghi lại một trong những câu thoại đắt giá nhất.",
@@ -100,8 +100,8 @@
         "delayFrames": 50
       },
       "id": "b16",
-      "startFrame": 663,
-      "durationFrames": 634,
+      "startFrame": 412,
+      "durationFrames": 400,
       "lines": [
         {
           "text": "Chiến lược vườn không nhà trống của nhà Trần nghe tưởng đơn giản nhưng cực kỳ tàn nhẫn với kẻ xâm lược.",
@@ -146,8 +146,8 @@
         }
       },
       "id": "b17",
-      "startFrame": 1297,
-      "durationFrames": 457,
+      "startFrame": 812,
+      "durationFrames": 269,
       "lines": [
         {
           "text": "Kinh thành Thăng Long thời Trần từng là trung tâm sầm uất bậc nhất cả nước.",
@@ -190,8 +190,8 @@
         "bannerText": "PHẢN CÔNG ĐÔNG BỘ ĐẦU · GIẶC THÁO CHẠY"
       },
       "id": "b18",
-      "startFrame": 1754,
-      "durationFrames": 713,
+      "startFrame": 1081,
+      "durationFrames": 463,
       "lines": [
         {
           "text": "Chỉ sau chín ngày đói khát trong thành trống, quân Mông Cổ bị đánh úp thẳng vào bến Đông Bộ Đầu.",
@@ -213,9 +213,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1544,
+      "durationFrames": 158,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

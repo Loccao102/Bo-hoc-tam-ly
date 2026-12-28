@@ -1,0 +1,15 @@
+LOC CAO — PROMPT KIT (LC-08)
+TIÊU ĐỀ: Bộ 3 nhóm công cụ AI tối giản (Anti-FOMO Stack 2026–2027)
+CÔNG CỤ: 1 LLM chính (ChatGPT/Claude/Gemini) + NotebookLM + 1 công cụ Automation (Make/Sheets)
+TỪ KHÓA COMMENT: 3MON
+
+=== PROMPT COPY-PASTE ===
+Tôi làm nghề [Nghề của bạn], mục tiêu 90 ngày tới là [Mục tiêu cụ thể].
+Hãy thiết kế cho tôi bộ 3 công cụ AI tối giản (1 công cụ tư duy & viết, 1 công cụ đọc tài liệu nguồn, 1 công cụ tự động hóa quy trình) sao cho:
+1. Tổng chi phí <= 20 USD/tháng (ưu tiên bản miễn phí).
+2. Mỗi công cụ chỉ học đúng 3 tính năng dùng 80% thời gian.
+3. Lộ trình 3 tuần để thành thạo từng món qua bài tập thật trong công việc.
+
+=== LƯU Ý THỰC CHIẾN ===
+- Mỗi khi thấy 1 tool AI mới viral trên mạng, hãy hỏi: nó có thay được việc mình đang làm hàng tuần không? Nếu không, tắt tab.
+- Giỏi sâu 3 công cụ tạo ra tiền; biết sơ sơ 30 công cụ chỉ tạo ra hóa đơn gia hạn.

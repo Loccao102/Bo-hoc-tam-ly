@@ -5,13 +5,14 @@
   "thumbHook": "TẠI SAO NÃO THỨC LÚC 2 GIỜ SÁNG?",
   "subtitle": "Bò Học Tâm Lý · Đêm Khuya · Giáo sư Bò + Tiếng mưa đêm",
   "fps": 15,
+  "tailRainSec": 45.0,
   "beats": [
     {
       "id": "b01",
       "kicker": "MỞ MÀN · LÀM DỊU TÂM TRÍ LÚC 2 GIỜ SÁNG",
       "chapter": "Chào Mừng Đến Với Bò Học Tâm Lý Đêm Khuya",
       "headline": "Tại Sao Não Bộ Cứ Suy Nghĩ Không Ngừng Lúc Nửa Đêm?",
-      "asset_path": "art/experiments/rainy_window_night.jpg",
+      "asset_path": "art/sleep-covers/mb_sleep01_2am_rain_window.jpg",
       "source_credit": "Bò Học Tâm Lý · Đêm Khuya",
       "narration": "Xin chào bạn. Đêm nay, bạn không cần phải giải quyết thêm bất kỳ vấn đề nào, không cần sắp xếp lịch trình cho ngày mai, và cũng không cần ép bản thân phải ngủ ngay lập tức. Hãy đặt điện thoại úp xuống cạnh gối, thả lỏng cơ hàm, hạ nhẹ hai bờ vai xuống đệm êm và hít vào một hơi thật khoan thai. Trong hơn mười lăm phút sắp tới, Giáo sư Bò sẽ cùng bạn trò chuyện thật chậm về một hiện tượng tâm lý mà hầu như ai trong chúng ta cũng từng trải qua: vì sao cả buổi tối ta thấy rất buồn ngủ và mệt mỏi, nhưng hễ vừa tắt đèn nằm xuống giường vào lúc nửa đêm hay hai giờ sáng, bộ não lại đột nhiên bật sáng như một căn phòng mở hết công tắc. Đêm nay sẽ không có những khái niệm nặng nề hay lời khuyên vội vã; chỉ có nhịp mưa đều đặn, tiếng đàn êm ái, và sự thấu hiểu nhẹ nhàng để tâm trí bạn tự buông lỏng rồi chìm vào giấc ngủ sâu."
     },
@@ -143,16 +144,61 @@
     },
     {
       "id": "b16",
-      "kicker": "CHƯƠNG 15 · TRÔI NHẸ NƠI RÌA CỦA GIẤC NGỦ",
+      "kicker": "CHƯƠNG 15 · NGHỊCH LÝ CỦA ĐÈN MÀN HÌNH VÀ NHỊP SINH HỌC",
+      "chapter": "Khi Ánh Sáng Dịu Báo Hiệu Đã Đến Giờ Nghỉ",
+      "headline": "Để Đôi Mắt Được Nghỉ Ngơi Trong Bóng Tối Ấm Áp",
+      "asset_path": "art/sleep-covers/mb_sleep01_2am_rain_window.jpg",
+      "source_credit": "Ánh đèn ngủ vàng dịu · Melatonin tự nhiên ban đêm",
+      "narration": "Từ hàng trăm nghìn năm trước khi bóng đèn sợi đốt hay màn hình điện thoại xuất hiện, đôi mắt con người chỉ biết đúng hai tín hiệu rất hiền hòa để đo nhịp thời gian: ánh nắng xanh rực rỡ của bầu trời ban trưa và ánh lửa hổ phách ấm áp khi mặt trời khuất núi. Trong não bộ có một tuyến nhỏ mang tên tuyến tùng luôn lặng lẽ dõi theo lượng ánh sáng ấy. Chỉ cần ánh sáng xanh từ màn hình tắt đi và căn phòng dịu xuống thành sắc tối êm đềm, tuyến tùng sẽ nhẹ nhàng thả vào dòng máu những giọt melatonin tự nhiên giống như một tấm chăn mỏng màu chàm kéo ngang qua toàn bộ hệ thần kinh. Khi bạn tắt hẳn ánh sáng mạnh và để mí mắt khép lại trong căn phòng yên tĩnh, cơ thể không cần phải gồng mình tìm kiếm giấc ngủ nữa; nó chỉ đang ngoan ngoãn làm theo đúng bản năng cổ xưa mà hàng nghìn thế hệ đi trước đã tin tưởng mỗi khi màn đêm buông xuống."
+    },
+    {
+      "id": "b17",
+      "kicker": "CHƯƠNG 16 · NHỮNG SỢI ĐÀN KÝ ỨC KHÔNG CÒN CẦN GIỮ CHẶT",
+      "chapter": "Cho Phép Một Ngày Dài Khép Lại Dịu Dàng",
+      "headline": "Không Cần Hoàn Hảo Mới Xứng Đáng Được Ngủ Ngon",
+      "asset_path": "art/experiments/couple_bench_clean.jpg",
+      "source_credit": "Tâm lý học chấp nhận · Buông nhẹ áp lực cuối ngày",
+      "narration": "Rất nhiều người nằm trằn trọc lúc khuya không phải vì ngày hôm nay có chuyện gì thật sự quá lớn lao, mà bởi sâu bên trong họ luôn mang một cảm giác quen thuộc rằng mình vẫn chưa làm đủ nhiều. Một email gửi chưa trau chuốt, một câu nói còn hơi ngập ngừng, hay một mục tiêu trong tháng vẫn còn đang dang dở bỗng kéo dài sang tận phòng ngủ. Nhưng tâm lý học luôn nhắc nhở ta một sự thật nhẹ nhõm: nghỉ ngơi không phải là phần thưởng chỉ dành cho người đã làm xong hết mọi việc trên đời. Nghỉ ngơi là quyền tự nhiên và là điều kiện sinh học cơ bản nhất để một con người bình thường có thể bước vào ngày mai với trái tim ấm và đôi mắt sáng hơn. Ngay giờ phút này, mọi nỗ lực của bạn trong ngày hôm nay đều đã đủ rồi. Bạn hoàn toàn được phép dừng lại và nghỉ ngơi."
+    },
+    {
+      "id": "b18",
+      "kicker": "CHƯƠNG 17 · ĐỂ NỖI LO ĐI QUA NHƯ MÂY MÙA THU",
+      "chapter": "Quan Sát Nhẹ Nhàng Mà Không Bước Lên Chuyến Tàu Suy Nghĩ",
+      "headline": "Bạn Là Bầu Trời Rộng, Không Phải Đám Mây Đang Trôi",
+      "asset_path": "art/experiments/calm_lakeside_sunset.jpg",
+      "source_credit": "Chánh niệm dịu dàng · Tách nhẹ khỏi vòng lặp lo âu",
+      "narration": "Trong tâm lý học trị liệu nhận thức dựa trên chánh niệm, có một hình ảnh ẩn dụ vô cùng bình yên dành cho những đêm đầu óc còn hơi xao động. Nếu mỗi suy nghĩ xuất hiện lúc hai giờ sáng giống như một toa tàu chậm chạy ngang qua sân ga tối, bạn không hề bị bắt buộc phải mua vé và bước lên bất kỳ toa tàu nào. Một ý nghĩ về công việc tuần sau ghé tới, bạn chỉ cần mỉm cười rất khẽ trong tâm trí, gật đầu nhận biết rồi để nó tự trôi qua khúc cua phía xa. Bạn cũng không phải đánh nhau với nó, càng không phải cố xua đuổi nó ra khỏi ga. Bạn chỉ đơn giản đứng yên trong khoang chờ ấm áp, lắng nghe tiếng mưa đêm đều đặn chạm nhẹ trên mái hiên và để những đám mây suy nghĩ cứ tự do tan dần vào khoảng trời rộng lớn."
+    },
+    {
+      "id": "b19",
+      "kicker": "CHƯƠNG 18 · TIẾNG MƯA ĐÊM LÀM MỀM MỌI GÓC CẠNH",
+      "chapter": "Lắng Nghe Âm Thanh Liên Tục Không Đòi Hỏi Phản Hồi",
+      "headline": "Mái Nhà Che Chở & Hơi Ấm Giữa Đêm Khuya",
+      "asset_path": "art/experiments/empty_street_night.jpg",
+      "source_credit": "Âm thanh tự nhiên · Cảm giác an toàn nguyên thủy",
+      "narration": "Từ thuở loài người còn nép mình trong những mái lều gỗ ấm áp, tiếng mưa đều đặn rơi ngoài cửa sổ luôn mang theo một thông điệp an toàn sâu thẳm. Khi ngoài kia đang ẩm ướt và yên ắng, thế giới dường như cũng tạm nghỉ chân giống như bạn. Không có cuộc hẹn nào còn mở cửa lúc này, không có ai đợi bạn phải trả lời ngay lập tức. Toàn bộ con phố dài bên ngoài khung kính đang lặng lẽ được làn mưa mát lành gột sạch bụi bặm của ban ngày, chuẩn bị cho một buổi sáng trong trẻo phía trước. Còn bên trong căn phòng nhỏ này, bạn đang khô ráo, ấm áp và hoàn toàn bình an trên chiếc gối quen thuộc của riêng mình."
+    },
+    {
+      "id": "b20",
+      "kicker": "CHƯƠNG 19 · CĂN NHÀ NHỎ BÊN TRONG TRÍ TƯỞNG TƯỢNG",
+      "chapter": "Hành Trình Trở Về Không Gian Bình Yên Nhất",
+      "headline": "Mùi Trà Thảo Mộc & Ngọn Đèn Bàn Vàng Dịu",
+      "asset_path": "art/experiments/phone_notebook_table.jpg",
+      "source_credit": "Góc phòng ấm áp · Thư giãn thị giác trước khi ngủ",
+      "narration": "Nếu vẫn còn đôi chút tỉnh táo dịu nhẹ, bạn hãy thử vẽ thật mờ trong tâm trí một góc nhà yên tĩnh nhất mà bạn từng yêu quý. Có thể đó là hiên nhà gỗ lộng gió của ông bà ngày nhỏ, một quán trà vắng bên triền đồi mờ sương, hay đơn giản là chính căn phòng quen thuộc đang ôm lấy bạn lúc này. Ở nơi đó, mọi vật dụng đều đặt ngay ngắn và hiền hòa. Chiếc đèn ngủ tỏa ánh vàng nhạt vừa đủ để thấy vài giọt mưa đọng nhẹ trên kính. Hơi ấm từ tấm chăn len bao phủ êm ái khắp cơ thể, khiến từng khớp vai, từng ngón tay và từng hơi thở đều chậm lại một cách tự nhiên đến kỳ lạ."
+    },
+    {
+      "id": "b21",
+      "kicker": "CHƯƠNG 20 · TRÔI NHẸ NƠI RÌA CỦA GIẤC NGỦ",
       "chapter": "Lắng Nghe Mà Không Cần Theo Kịp Từng Câu Chữ",
       "headline": "Để Giọng Nói Hòa Vào Tiếng Mưa & Tiếng Đàn Êm",
-      "asset_path": "art/experiments/rainy_window_night.jpg",
+      "asset_path": "art/sleep-covers/mb_sleep01_2am_rain_window.jpg",
       "source_credit": "Giọt mưa đêm chạm nhẹ lên khung kính tối",
       "narration": "Đến đoạn này của đêm nay, có thể bạn sẽ cảm thấy sự chú ý của mình bắt đầu bồng bềnh lúc rõ lúc mờ, lúc nghe kịp một câu chữ, lúc lại trôi đi theo một hình ảnh mơ màng nào đó mà chẳng cần cố gắng gì cả. Hãy tưởng tượng mỗi dòng suy nghĩ lúc này giống như một chiếc thuyền giấy nhỏ đang trôi thật chậm trên một dòng sông rộng, tối và phẳng lặng. Bạn không cần bước xuống thuyền, cũng không cần chèo lái nó đi đâu cả; chỉ cần ngồi thật ấm trên bờ và nhìn từng chiếc thuyền lặng lẽ trôi khuất vào màn sương. Từ lúc này trở đi, bạn không cần cố nhớ hay lắng nghe trọn vẹn từng lời nữa. Hãy để giọng kể chậm này tan dần vào cùng một tầng âm thanh êm ái với tiếng đàn piano mỏng nhẹ và tiếng mưa đêm đều đặn bên tai."
     },
     {
-      "id": "b17",
-      "kicker": "CHƯƠNG 16 · CHÌM SÂU VÀO SỰ YÊN TĨNH CỦA MÀN ĐÊM",
+      "id": "b22",
+      "kicker": "CHƯƠNG 21 · CHÌM SÂU VÀO SỰ YÊN TĨNH CỦA MÀN ĐÊM",
       "chapter": "Cảm Nhận Hơi Ấm Tấm Chăn & Nhịp Thở Đều Đặn",
       "headline": "Mọi Công Việc Đều An Toàn Nằm Chờ Bình Minh",
       "asset_path": "art/experiments/empty_street_night.jpg",
@@ -160,13 +206,13 @@
       "narration": "Hãy cảm nhận sức nặng dịu êm của tấm chăn phủ trên đôi vai và đôi chân bạn. Cảm nhận làn không khí mát nhẹ đi vào qua từng nhịp thở khoan thai, và hơi ấm tan ra thật êm trong từng nhịp thở ra không vội vã. Không còn đầu việc nào cần bạn phải giải quyết trong đêm nay nữa. Mọi tin nhắn chưa trả lời, mọi kế hoạch cho tuần tới và mọi câu hỏi còn bỏ ngỏ đều đang ngoan ngoãn chờ ánh nắng buổi sáng mai. Hãy để tâm trí bạn trở nên rộng mở, thênh thang và phẳng lặng như mặt hồ yên ả lúc gió chiều đã lặng hẳn, chỉ còn phản chiếu vài ánh sao xa trong sự tĩnh lặng trọn vẹn không chút gắng sức."
     },
     {
-      "id": "b18",
+      "id": "b23",
       "kicker": "LỜI CHÚC NGỦ NGON · BÒ HỌC TÂM LÝ ĐÊM KHUYA",
       "chapter": "Cảm Ơn Bạn Đã Cho Bản Thân Được Nghỉ Ngơi",
       "headline": "Chúc Bạn Có Một Giấc Ngủ Thật Sâu & Thật An Yên",
       "asset_path": "art/experiments/calm_lakeside_sunset.jpg",
       "source_credit": "Bò Học Tâm Lý · Đêm Khuya",
-      "narration": "Cảm ơn bạn vì suốt một ngày dài đã cố gắng rất nhiều, và cảm ơn bạn đã cho phép bản thân dừng lại nghỉ ngơi trọn vẹn trong đêm nay. Nếu những câu chuyện tâm lý kể chậm như thế này giúp đầu óc bạn dịu lại và dễ đi vào giấc ngủ hơn, bạn hãy bấm thích và đăng ký kênh Bò Học Tâm Lý để đón nghe thêm nhiều tập đêm khuya bình yên khác nhé. Còn bây giờ, hãy khép nhẹ đôi mắt, buông lỏng hoàn toàn mọi suy nghĩ, lắng nghe tiếng mưa đêm êm đềm thêm một lát nữa, và chúc bạn ngủ thật sâu, thật êm và thật ngon giấc."
+      "narration": "Cảm ơn bạn vì suốt một ngày dài đã cố gắng rất nhiều, và cảm ơn bạn đã cho phép bản thân dừng lại nghỉ ngơi trọn vẹn trong đêm nay. Nếu những câu chuyện tâm lý kể chậm như thế này giúp đầu óc bạn dịu lại và dễ đi vào giấc ngủ hơn, bạn hãy bấm thích, để lại một bình luận nhẹ nhàng và đăng ký kênh Bò Học Tâm Lý để đón nghe thêm nhiều tập đêm khuya bình yên khác nhé. Còn bây giờ, hãy khép nhẹ đôi mắt, buông lỏng hoàn toàn mọi suy nghĩ, lắng nghe tiếng mưa đêm êm đềm thêm một lát nữa, và chúc bạn ngủ thật sâu, thật êm và thật ngon giấc."
     }
   ]
 }

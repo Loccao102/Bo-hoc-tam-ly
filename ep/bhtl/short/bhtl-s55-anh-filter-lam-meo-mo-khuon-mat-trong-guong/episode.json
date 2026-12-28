@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Ám ảnh cam thường & ảnh Filter: Tại sao càng quen mặt trên app, nhìn gương bạn càng thấy tự ti?",
-    "hudTitle": "BHTL-S55 · Ảo Giác Ảnh Filter",
+    "hudTitle": "Ảo Giác Ảnh Filter",
     "coverTitle": "LỠ BẬT CAM THƯỜNG TẮT VỘI TRONG 0,5 GIÂY · SAO NHÌN MÌNH LẠ HOẮC?",
     "coverHighlight": "ẢO GIÁC ẢNH FILTER!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S55",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Fardouly et al. (2015, N=112 · Body Image) · Rajanala et al. (2018, JAMA · 55%)",
     "coverPhoto": "art/experiments/livestream_creator.jpg",
     "coverMood": "worried",
@@ -26,7 +26,7 @@
     "subtitle": "Không phải mặt mộc bạn xấu đi — mà bộ não đã bị cài lại thước đo phi thực tế!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S55",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Ai từng trải qua cú sốc tâm lý này rồi giơ tay nha: đang định chụp tấm ảnh gửi bạn, lỡ tay bấm nhầm sang cam thường — mặt mộc hiện lên một phát là giật nảy mình tắt vội trong nửa giây như vừa gặp ma, rồi chạy ngay qua app chỉnh ảnh hay TikTok filter cà da, nâng mũi, bóp cằm! Ủa rõ ràng mặt thật của bạn năm nay có xấu đi đâu, chỉ là bộ thước đo trong não bạn vừa bị phần mềm bẻ cong rồi!",
       "sayTts": "Ai từng trải qua cú sốc tâm lý này rồi giơ tay nha: đang định chụp tấm ảnh gửi bạn, lỡ tay bấm nhầm sang cam thường — mặt mộc hiện lên một phát là giật nảy mình tắt vội trong nửa giây như vừa gặp ma, rồi chạy ngay qua <en>app</en> chỉnh ảnh hay <en>TikTok</en> <en>filter</en> cà da, nâng mũi, bóp cằm! Ủa rõ ràng mặt thật của bạn năm nay có xấu đi đâu, chỉ là bộ thước đo trong não bạn vừa bị phần mềm bẻ cong rồi!",
       "headline": "LỠ BẤM NHẦM CAM THƯỜNG · GIẬT MÌNH TẮT VỘI TRONG NỬA GIÂY?",
-      "kicker": "CÚ SỐC RẤT THẬT THỜI APP LỌC · BHTL-S55",
+      "kicker": "CÚ SỐC RẤT THẬT THỜI APP LỌC",
       "stamp": null,
       "stampTone": "red",
       "mood": "worried",

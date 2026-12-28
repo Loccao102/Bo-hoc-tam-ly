@@ -851,9 +851,6 @@ export const UniversalShowrunnerVideo: React.FC<UniversalShowrunnerVideoProps> =
           <span style={{ fontSize: 16, fontWeight: 900, letterSpacing: 2.2, color: theme.text }}>
             {theme.badgeText}
           </span>
-          <span style={{ fontSize: 14, fontWeight: 600, color: theme.textMuted }}>
-            · {bundle.episodeId}
-          </span>
         </div>
         <div style={{ fontSize: 14, fontWeight: 700, color: theme.textMuted, letterSpacing: 1.2 }}>
           {bundle.title}

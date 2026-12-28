@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư, Khâm Định Việt Sử Thông Giám Cương Mục · Tư liệu: Wikimedia Commons · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 1872,
+  "totalFrames": 1307,
   "sliceSource": {
     "longId": "VH-L02",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l02-tran-thu-do-va-ba-lan-thang-nguyen-mong\\toon_full.json",
     "sliceId": "VH-L02-S04",
     "startBeat": "b25",
     "endBeat": "b27",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 300.1257,
+    "endSec": 338.3508,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -44,7 +44,7 @@
       },
       "id": "b25",
       "startFrame": 0,
-      "durationFrames": 703,
+      "durationFrames": 447,
       "lines": [
         {
           "text": "Đỉnh cao dân chủ thời phong kiến diễn ra tại thềm điện Diên Hồng tháng chạp năm một nghìn hai trăm tám mươi tư.",
@@ -95,8 +95,8 @@
         }
       },
       "id": "b26",
-      "startFrame": 703,
-      "durationFrames": 565,
+      "startFrame": 447,
+      "durationFrames": 342,
       "lines": [
         {
           "text": "Vua Trần Nhân Tông không chỉ là vị tướng chỉ huy giữa bão lửa.",
@@ -153,8 +153,8 @@
         "delayFrames": 50
       },
       "id": "b27",
-      "startFrame": 1268,
-      "durationFrames": 604,
+      "startFrame": 789,
+      "durationFrames": 360,
       "lines": [
         {
           "text": "Bạn thử đặt mình vào góc nhìn một người nông dân làng cổ thời ấy.",
@@ -176,9 +176,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1149,
+      "durationFrames": 158,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Trần Thủ Độ & 3 lần thắng Nguyên Mông!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Trần Thủ Độ & 3 lần thắng Nguyên Mông",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn Bộ Chuyện Trần Thủ Độ & 3 Lần Thắng Nguyên Mông Trong 14 Phút: Hào Khí Đông A",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

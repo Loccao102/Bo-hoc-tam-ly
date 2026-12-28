@@ -2,7 +2,7 @@
   "id": "VH-S12",
   "channel": "vn-history",
   "format": "short",
-  "title": "Thái sư Trần Thủ Độ: \"Đầu thần chưa rơi xuống đất\" (Hoạt hình Chubby Ink)",
+  "title": "Thái sư Trần Thủ Độ: \"Đầu thần chưa rơi xuống đất\"",
   "longHubId": "VH-L02",
   "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư (1258) · Bản đồ: Natural Earth 50m",
   "english_terms": [],
@@ -24,12 +24,34 @@
         "badge": "AI ĐÃ NÓI CÂU NÀY?"
       },
       "actors": [
-        { "preset": "silhouette_hero", "x": 540, "y": 1445, "scale": 1.68, "mood": "angry", "action": "point_up", "prop": "sword", "showLabel": true, "seed": 1 }
+        {
+          "preset": "silhouette_hero",
+          "x": 540,
+          "y": 1445,
+          "scale": 1.68,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "showLabel": true,
+          "seed": 1
+        }
       ],
       "fx": {
         "reactions": [
-          { "x": 360, "y": 980, "text": "?", "color": "#F59E0B", "scale": 1.25 },
-          { "x": 720, "y": 1020, "text": "?", "color": "#EF4444", "scale": 1.15 }
+          {
+            "x": 360,
+            "y": 980,
+            "text": "?",
+            "color": "#F59E0B",
+            "scale": 1.25
+          },
+          {
+            "x": 720,
+            "y": 1020,
+            "text": "?",
+            "color": "#EF4444",
+            "scale": 1.15
+          }
         ]
       }
     },
@@ -49,8 +71,21 @@
         "leftTitle": "Trần Thủ Độ (1258)",
         "rightTitle": "Không phải Hưng Đạo (1285)!",
         "badgeText": "VS",
-        "leftActor": { "preset": "tran_thu_do", "mood": "angry", "action": "point_up", "prop": "sword", "talk": true, "seed": 2 },
-        "rightActor": { "preset": "su_gia_host", "mood": "smug", "action": "shrug", "prop": "fan", "seed": 3 }
+        "leftActor": {
+          "preset": "tran_thu_do",
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "talk": true,
+          "seed": 2
+        },
+        "rightActor": {
+          "preset": "su_gia_host",
+          "mood": "smug",
+          "action": "shrug",
+          "prop": "fan",
+          "seed": 3
+        }
       },
       "actors": []
     },
@@ -67,12 +102,32 @@
       "card": {
         "type": "stat_vs",
         "kicker": "GÓC NHÌN ĐA CHIỀU · KIẾN TRÚC SƯ TRIỀU TRẦN",
-        "leftStat": { "value": "175 năm", "label": "Nền móng nhà Trần" },
-        "rightStat": { "value": "3 lần", "label": "Đánh thắng Nguyên Mông" }
+        "leftStat": {
+          "value": "175 năm",
+          "label": "Nền móng nhà Trần"
+        },
+        "rightStat": {
+          "value": "3 lần",
+          "label": "Đánh thắng Nguyên Mông"
+        }
       },
       "actors": [
-        { "preset": "vua_thai_tong", "x": 120, "mood": "idle", "seed": 4 },
-        { "preset": "tran_thu_do", "x": 680, "mood": "thinking", "action": "talk", "talk": true, "prop": "book", "showLabel": true, "seed": 5 }
+        {
+          "preset": "vua_thai_tong",
+          "x": 120,
+          "mood": "idle",
+          "seed": 4
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 680,
+          "mood": "thinking",
+          "action": "talk",
+          "talk": true,
+          "prop": "book",
+          "showLabel": true,
+          "seed": 5
+        }
       ]
     },
     {
@@ -85,21 +140,43 @@
       "sfx": "pop",
       "narration": "Ông chống chạy chức siêu gắt luôn! Vợ là Linh Từ Quốc mẫu, phu nhân quyền lực nhất triều, xin chức nhỏ cấp xã cho họ hàng cũng bị gạt phăng.",
       "pauseAfter": 0.3,
-      "burstColors": { "bg": "#991B1B", "ray": "#F59E0B" },
-      "camera": { "mode": "medium", "zoom": 1.04, "dolly": "in", "dutchAngle": -2.5 },
+      "burstColors": {
+        "bg": "#991B1B",
+        "ray": "#F59E0B"
+      },
+      "camera": {
+        "mode": "medium",
+        "zoom": 1.04,
+        "dolly": "in",
+        "dutchAngle": -2.5
+      },
       "card": {
         "type": "bubble",
         "kicker": "KỶ CƯƠNG THÉP · KHÔNG CỬA SAU",
         "body": "Vợ xin chức câu đương (chức nhỏ cấp xã) cho người thân → Ông thẳng tay bác bỏ để làm gương!"
       },
       "actors": [
-        { "preset": "tran_thu_do", "x": 540, "scale": 2.88, "mood": "angry", "action": "point_up", "talk": true, "seed": 6 }
+        {
+          "preset": "tran_thu_do",
+          "x": 540,
+          "scale": 2.88,
+          "mood": "angry",
+          "action": "point_up",
+          "talk": true,
+          "seed": 6
+        }
       ],
       "fx": {
         "speedLines": true,
         "speedColor": "#FEF08A",
         "reactions": [
-          { "x": 815, "y": 830, "text": "GẮT!", "color": "#DC2626", "scale": 1.18 }
+          {
+            "x": 815,
+            "y": 830,
+            "text": "GẮT!",
+            "color": "#DC2626",
+            "scale": 1.18
+          }
         ]
       }
     },
@@ -113,7 +190,14 @@
       "sfx": "whoosh",
       "narration": "Tháng giêng năm một nghìn hai trăm năm mươi tám, quân Mông Cổ tràn thẳng vào Thăng Long. Cả triều đình rút xuống Thiên Mạc, vua lo lắng hỏi kế.",
       "pauseAfter": 0.3,
-      "crowdPreset": { "preset": "yuan_soldier", "count": 7, "mood": "angry", "action": "walk", "prop": "spear", "facing": -1 },
+      "crowdPreset": {
+        "preset": "yuan_soldier",
+        "count": 7,
+        "mood": "angry",
+        "action": "walk",
+        "prop": "spear",
+        "facing": -1
+      },
       "card": {
         "type": "chronicle",
         "kicker": "THÁNG GIÊNG 1258 · KHÁNG CHIẾN LẦN I",
@@ -121,11 +205,33 @@
         "highlight": "Thiên Mạc!"
       },
       "actors": [
-        { "preset": "vua_thai_tong", "x": 280, "scale": 1.48, "mood": "sweat_panic", "action": "panic_wave", "showLabel": true, "seed": 8 },
-        { "preset": "tran_thu_do", "x": 760, "scale": 1.54, "facing": -1, "mood": "angry", "action": "idle", "prop": "sword", "showLabel": true, "seed": 9 }
+        {
+          "preset": "vua_thai_tong",
+          "x": 280,
+          "scale": 1.48,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "showLabel": true,
+          "seed": 8
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 760,
+          "scale": 1.54,
+          "facing": -1,
+          "mood": "angry",
+          "action": "idle",
+          "prop": "sword",
+          "showLabel": true,
+          "seed": 9
+        }
       ],
       "fx": {
-        "dust": { "x": 620, "y": 1430, "count": 5 }
+        "dust": {
+          "x": 620,
+          "y": 1430,
+          "count": 5
+        }
       }
     },
     {
@@ -140,22 +246,69 @@
       "pauseAfter": 0.35,
       "map": {
         "region": "vietnam",
-        "center": [108.4, 15.8],
+        "center": [
+          108.4,
+          15.8
+        ],
         "scale": 1520,
-        "highlightIsoCodes": ["704"],
+        "highlightIsoCodes": [
+          "704"
+        ],
         "showVietnamIslands": true,
-        "route": [[105.92, 20.76], [105.89, 20.9], [105.85, 21.04]],
+        "route": [
+          [
+            105.92,
+            20.76
+          ],
+          [
+            105.89,
+            20.9
+          ],
+          [
+            105.85,
+            21.04
+          ]
+        ],
         "routeColor": "#DC2626",
         "titleBadge": "ĐẠI THẮNG ĐÔNG BỘ ĐẦU · 29/1/1258",
         "sourceNote": "Bản đồ: Natural Earth / world-atlas 50m",
         "inset": {
           "title": "PHẢN CÔNG NGƯỢC SÔNG HỒNG",
-          "center": [105.88, 20.92],
+          "center": [
+            105.88,
+            20.92
+          ],
           "scale": 15000,
-          "route": [[105.92, 20.76], [105.89, 20.9], [105.85, 21.04]],
+          "route": [
+            [
+              105.92,
+              20.76
+            ],
+            [
+              105.89,
+              20.9
+            ],
+            [
+              105.85,
+              21.04
+            ]
+          ],
           "pins": [
-            { "label": "Thiên Mạc", "lon": 105.92, "lat": 20.76, "dx": -118, "dy": 8 },
-            { "label": "Đông Bộ Đầu", "lon": 105.85, "lat": 21.04, "isDanger": true, "dx": 14, "dy": -12 }
+            {
+              "label": "Thiên Mạc",
+              "lon": 105.92,
+              "lat": 20.76,
+              "dx": -118,
+              "dy": 8
+            },
+            {
+              "label": "Đông Bộ Đầu",
+              "lon": 105.85,
+              "lat": 21.04,
+              "isDanger": true,
+              "dx": 14,
+              "dy": -12
+            }
           ]
         }
       },
@@ -188,7 +341,16 @@
         "body": "Một câu nói cứu trọn khí thế cả vương triều trong giờ phút sinh tử."
       },
       "actors": [
-        { "preset": "tran_thu_do", "x": 540, "y": 1445, "scale": 1.62, "mood": "sad", "action": "bow", "showLabel": true, "seed": 12 }
+        {
+          "preset": "tran_thu_do",
+          "x": 540,
+          "y": 1445,
+          "scale": 1.62,
+          "mood": "sad",
+          "action": "bow",
+          "showLabel": true,
+          "seed": 12
+        }
       ]
     },
     {
@@ -203,15 +365,34 @@
       "pauseAfter": 0.4,
       "card": {
         "type": "bubble",
-        "kicker": "XEM TIẾP HỒ SƠ DÀI · 12 PHÚT",
+        "kicker": "CÙNG THẢO LUẬN",
         "body": "Theo bạn: Trần Thủ Độ là quyền thần cứng rắn hay đại công thần giữ nước?"
       },
       "actors": [
-        { "preset": "su_gia_host", "x": 360, "scale": 1.52, "mood": "happy", "action": "talk", "talk": true, "prop": "fan", "showLabel": true, "seed": 13 },
-        { "preset": "tran_thu_do", "x": 740, "scale": 1.5, "facing": -1, "mood": "smug", "action": "nod", "showLabel": true, "seed": 14 }
+        {
+          "preset": "su_gia_host",
+          "x": 360,
+          "scale": 1.52,
+          "mood": "happy",
+          "action": "talk",
+          "talk": true,
+          "prop": "fan",
+          "showLabel": true,
+          "seed": 13
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 740,
+          "scale": 1.5,
+          "facing": -1,
+          "mood": "smug",
+          "action": "nod",
+          "showLabel": true,
+          "seed": 14
+        }
       ],
       "ctaButtons": true,
-      "longLinkText": "Xem trọn bộ 3 lần thắng Nguyên Mông (VH-L02)"
+      "longLinkText": "3 lần thắng Nguyên Mông"
     }
   ]
 }

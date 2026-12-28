@@ -24,7 +24,7 @@
     "subtitle": "Holt-Lunstad (2010) · Dunbar's 150 · Sherry Turkle · Harvard 85-Year Study",
     "brand": "MindBull",
     "series": "MODERN SOCIAL PSYCHOLOGY",
-    "episodeLabel": "MB-L09",
+    "episodeLabel": "FULL EPISODE",
     "nextTeaser": ""
   },
   "chapters": [
@@ -531,7 +531,7 @@
       "coverTitle": "YOUR BRAIN MAXES OUT AT 150 FRIENDS!",
       "coverHighlight": "DUNBAR'S NUMBER 150",
       "subtitle": "Robin Dunbar (1992) · University of Oxford",
-      "episodeLabel": "MB-S14",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/robin_dunbar.jpg",
       "sliceFromChapter": "ch01",
       "beatIds": [
@@ -548,7 +548,7 @@
       "coverTitle": "TEXTING ALL DAY · STILL FEELING EMPTY?",
       "coverHighlight": "ALONE TOGETHER",
       "subtitle": "Sherry Turkle (MIT) · Alone Together (2011)",
-      "episodeLabel": "MB-S15",
+      "episodeLabel": "SHORT",
       "coverPhoto": "art/experiments/sherry_turkle.jpg",
       "sliceFromChapter": "ch02",
       "beatIds": [

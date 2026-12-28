@@ -1,0 +1,68 @@
+{
+  "episode_id": "VL-L01",
+  "channel": "vn-lit",
+  "format": "long",
+  "duration_sec": 607.18,
+  "duration_minutes_rounded": 10,
+  "default_title": "Chí Phèo (Nam Cao): Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi \"Ai Cho Tao Lương Thiện?\"",
+  "hot_title_variants": [
+    "Chí Phèo (Nam Cao): Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi \"Ai Cho Tao Lương Thiện?\"",
+    "Đọc lại Chí Phèo ở tuổi 22+: Hóa ra hồi đi học mình hiểu sai hết!",
+    "Nạn nhân hay kẻ ác? Giải mã trọn bộ Chí Phèo trong 10 phút",
+    "Bò mặc áo bà ba về tận nơi xem lại Chí Phèo theo đúng nguyên tác!"
+  ],
+  "pinned_comment": "Chi tiết nào trong Chí Phèo khiến bạn ám ảnh hoặc bất ngờ nhất khi đọc lại? Bình luận ngay nhé!",
+  "source_credit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Mở đầu"
+    },
+    {
+      "time": "00:48",
+      "seconds": 48.03,
+      "label": "Chương 1: Không Phải Lưu Manh Bẩm Sinh"
+    },
+    {
+      "time": "01:48",
+      "seconds": 108.27,
+      "label": "Chương 2: Cơn Ghen Của Bá Kiến & Nhà Tù Thực Dân"
+    },
+    {
+      "time": "03:35",
+      "seconds": 214.53,
+      "label": "Chương 3: Nghệ Thuật “Mềm Nắn Rắn Buông”"
+    },
+    {
+      "time": "03:37",
+      "seconds": 217.13,
+      "label": "Chương 3: Nghệ Thuật \"Mềm Nắn Rắn Buông\""
+    },
+    {
+      "time": "05:13",
+      "seconds": 313.13,
+      "label": "Chương 4: Buổi Sáng Tỉnh Rượu & Bát Cháo Hành"
+    },
+    {
+      "time": "06:50",
+      "seconds": 410.23,
+      "label": "Chương 5: Bức Tường Định Kiến & Câu Hỏi Xé Lòng"
+    },
+    {
+      "time": "08:31",
+      "seconds": 510.53,
+      "label": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Tuổi 22+"
+    },
+    {
+      "time": "08:35",
+      "seconds": 514.6,
+      "label": "Chương 6: Cái Lò Gạch Cũ Bỏ Không & Bài Học Cho Tuổi 22+"
+    },
+    {
+      "time": "09:22",
+      "seconds": 561.9,
+      "label": "Kết luận"
+    }
+  ]
+}

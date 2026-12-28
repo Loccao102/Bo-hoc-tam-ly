@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Hội chứng \"sợ nghe điện thoại\" của Gen Z: Tại sao chuông reo là đứng hình, chỉ muốn nhắn tin?",
-    "hudTitle": "BHTL-S27 · Sợ Nghe Điện Thoại",
+    "hudTitle": "Sợ Nghe Điện Thoại",
     "coverTitle": "CHUÔNG REO LÀ ĐỨNG HÌNH · CHỜ TẮT MỚI NHẮN 'CÓ GÌ KHÔNG'?",
     "coverHighlight": "HỘI CHỨNG SỢ NGHE MÁY!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S27",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Amit Kumar & Nicholas Epley (2021, JEP: General · It's Surprisingly Nice to Hear You)",
     "coverPhoto": "art/experiments/rotary_telephone.jpg",
     "coverMood": "shocked",
@@ -26,7 +26,7 @@
     "subtitle": "Không phải vô lễ — mà vì cuộc gọi tước mất nút 'xóa đi viết lại'!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S27",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Khỏi chối nha: trừ cuộc gọi của anh shipper báo xuống lấy trà sữa, còn lại hễ số lạ hay đồng nghiệp bất ngờ gọi tới là bạn cầm máy nhìn chằm chằm màn hình, tim đập thình thịch chờ chuông tắt hẳn — rồi đúng năm giây sau nhắn một câu tỉnh queo: \"Ơi nãy mình bận xíu, có chuyện gì nhắn nha!\" Người lớn hay kêu Gen Z nhát gan với vô lễ, nhưng tâm lý học lại bênh bạn chằm chặp đấy!",
       "sayTts": "Khỏi chối nha: trừ cuộc gọi của anh <en>shipper</en> báo xuống lấy trà sữa, còn lại hễ số lạ hay đồng nghiệp bất ngờ gọi tới là bạn cầm máy nhìn chằm chằm màn hình, tim đập thình thịch chờ chuông tắt hẳn — rồi đúng năm giây sau nhắn một câu tỉnh queo: \"Ơi nãy mình bận xíu, có chuyện gì nhắn nha!\" Người lớn hay kêu <en>Gen Z</en> nhát gan với vô lễ, nhưng tâm lý học lại bênh bạn chằm chặp đấy!",
       "headline": "CHUÔNG REO LÀ ĐỨNG HÌNH · CHỜ TẮT RỒI NHẮN \"CÓ GÌ KHÔNG?\"",
-      "kicker": "BỆNH LẠ CỦA GEN Z · BHTL-S27",
+      "kicker": "BỆNH LẠ CỦA GEN Z",
       "stamp": null,
       "stampTone": "red",
       "mood": "shocked",

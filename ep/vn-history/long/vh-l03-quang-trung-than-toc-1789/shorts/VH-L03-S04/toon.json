@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2175,
+  "totalFrames": 2214,
   "sliceSource": {
     "longId": "VH-L03",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
     "sliceId": "VH-L03-S04",
     "startBeat": "b28",
     "endBeat": "b32",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 243.2287,
+    "endSec": 311.7862,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -52,7 +52,7 @@
         }
       ],
       "startFrame": 0,
-      "durationFrames": 435,
+      "durationFrames": 376,
       "lines": [
         {
           "text": "Đêm ba mươi rạng sáng mồng một Tết Kỷ Dậu.",
@@ -125,8 +125,8 @@
           "seed": 6
         }
       ],
-      "startFrame": 435,
-      "durationFrames": 435,
+      "startFrame": 376,
+      "durationFrames": 406,
       "lines": [
         {
           "text": "Một tiếng lệnh gọn lỏn.",
@@ -192,8 +192,8 @@
           "seed": 7
         }
       ],
-      "startFrame": 870,
-      "durationFrames": 435,
+      "startFrame": 782,
+      "durationFrames": 412,
       "lines": [
         {
           "text": "Nửa đêm mồng ba tháng giêng, đại quân của Quang Trung lặng lẽ áp sát đồn Hà Hồi.",
@@ -256,8 +256,8 @@
         "bubbleText": "Chiến thắng không tốn tên!",
         "delayFrames": 46
       },
-      "startFrame": 1305,
-      "durationFrames": 435,
+      "startFrame": 1194,
+      "durationFrames": 478,
       "lines": [
         {
           "text": "Hàng vạn tiếng hô vang rền cùng lúc từ mọi hướng: hàng đi thì sống, chống lại thì chết.",
@@ -316,8 +316,8 @@
           "seed": 6
         }
       },
-      "startFrame": 1740,
-      "durationFrames": 435,
+      "startFrame": 1672,
+      "durationFrames": 385,
       "lines": [
         {
           "text": "Quang Trung thu trọn kho lương thực và vũ khí của đồn Hà Hồi để bồi bổ ngay cho quân mình.",
@@ -339,9 +339,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 2057,
+      "durationFrames": 157,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Quang Trung thần tốc 1789",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

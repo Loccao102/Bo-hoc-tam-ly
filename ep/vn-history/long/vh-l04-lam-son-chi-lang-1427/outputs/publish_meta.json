@@ -1,0 +1,58 @@
+{
+  "episode_id": "VH-L04",
+  "channel": "vn-history",
+  "format": "long",
+  "duration_sec": 604.92,
+  "duration_minutes_rounded": 10,
+  "default_title": "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+  "hot_title_variants": [
+    "Toàn Bộ 10 Năm Khởi Nghĩa Lam Sơn & Trận Chi Lăng 1427 Trong 14 Phút",
+    "Giải oan lịch sử: Sự thật ít ai kể về Lam Sơn & Chi Lăng 1427 (10 phút)",
+    "Vì sao sách giáo khoa chỉ kể một nửa về Lam Sơn & Chi Lăng 1427?",
+    "Bò xuyên không về chứng kiến toàn bộ Lam Sơn & Chi Lăng 1427 trong 10 phút!"
+  ],
+  "pinned_comment": "Nếu là bạn sống ở thời Lam Sơn & Chi Lăng 1427, bạn sẽ chọn phương án nào? Bình luận bên dưới cho Bò biết nhé!",
+  "source_credit": "Tư liệu: Đại Việt Sử Ký Toàn Thư · Lam Sơn Thực Lục · Bình Ngô Đại Cáo (Nguyễn Trãi) · Bò Học Lịch Sử",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Mở đầu"
+    },
+    {
+      "time": "00:24",
+      "seconds": 24.2,
+      "label": "Chương 1: Mất Nước & Hội Thề Lũng Nhai"
+    },
+    {
+      "time": "01:49",
+      "seconds": 109.33,
+      "label": "Chương 2: Đói Khát Chí Linh & Lê Lai Cứu Chúa"
+    },
+    {
+      "time": "03:27",
+      "seconds": 206.63,
+      "label": "Chương 3: Bước Ngoặt Nghệ An"
+    },
+    {
+      "time": "04:53",
+      "seconds": 293.4,
+      "label": "Chương 4: Bẫy Núi Chi Lăng"
+    },
+    {
+      "time": "06:43",
+      "seconds": 402.9,
+      "label": "Chương 5: Xương Giang & Hội Thề Đông Quan"
+    },
+    {
+      "time": "08:27",
+      "seconds": 507.37,
+      "label": "Chương 6: Bình Ngô Đại Cáo & Bài Học Cho Hôm Nay"
+    },
+    {
+      "time": "09:46",
+      "seconds": 585.77,
+      "label": "Kết luận"
+    }
+  ]
+}

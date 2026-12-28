@@ -20,10 +20,10 @@
   "fps": 30,
   "meta": {
     "title": "36 câu hỏi & 4 phút nhìn thẳng vào mắt nhau: Tình yêu có thật sự tạo ra được trong phòng thí nghiệm?",
-    "hudTitle": "BHTL-S26 · 36 Câu Hỏi Tạo Gần Gũi",
+    "hudTitle": "36 Câu Hỏi Tạo Gần Gũi",
     "coverTitle": "NHẮN 'ĂN CƠM CHƯA' 3 THÁNG VẪN NHẠT · NHƯNG 36 CÂU HỎI KÉO GẦN TRONG 45 PHÚT?",
     "coverHighlight": "36 CÂU HỎI!",
-    "coverKicker": "TÂM LÝ TÌNH CẢM & HẸN HÒ · BHTL-S26",
+    "coverKicker": "TÂM LÝ TÌNH CẢM & HẸN HÒ",
     "coverSub": "Arthur Aron et al. (1997, PSPB · 45 phút tự bộc lộ sâu dần)",
     "coverPhoto": "art/experiments/couple_cafe_talk.jpg",
     "coverMood": "curious",
@@ -31,7 +31,7 @@
     "subtitle": "Tình cảm không nở ra từ 100 câu hỏi xã giao — mà từ sự chân thành có nhịp độ!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ TÌNH CẢM & HẸN HÒ",
-    "episodeLabel": "BHTL-S26",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -57,7 +57,7 @@
       "say": "Thú thật đi: hồi tán tỉnh crush, có phải bạn từng nhắn đúng bộ ba câu thần chú \"em ăn cơm chưa\", \"hôm nay đi làm mệt không\", \"ngủ ngon nhé\" suốt ba tháng trời — xong cuối cùng hai đứa vẫn nhạt như canh không muối không? Vậy mà có một nhà tâm lý học lại thiết kế được bộ ba mươi sáu câu hỏi kéo hai người hoàn toàn xa lạ xích lại cực gần chỉ trong bốn mươi lăm phút! Bùa yêu thật hay là khoa học? Cùng soi ngay nhé!",
       "sayTts": "Thú thật đi: hồi tán tỉnh <en>crush</en>, || có phải bạn từng nhắn đúng bộ ba câu thần chú \"em ăn cơm chưa\", \"hôm nay đi làm mệt không\", \"ngủ ngon nhé\" suốt ba tháng trời — || xong cuối cùng hai đứa vẫn nhạt như canh không muối không? || Vậy mà có một nhà tâm lý học lại thiết kế được bộ ba mươi sáu câu hỏi kéo hai người hoàn toàn xa lạ xích lại cực gần chỉ trong bốn mươi lăm phút! || Bùa yêu thật hay là khoa học? Cùng soi ngay nhé!",
       "headline": "NHẮN \"ĂN CƠM CHƯA\" ĐỦ 90 NGÀY VẪN NHẠT · NHƯNG 45 PHÚT CÓ THỂ LÀM HAI NGƯỜI LẠ THÂN NHAU?",
-      "kicker": "THỦ THUẬT PHÒNG THÍ NGHIỆM · BHTL-S26",
+      "kicker": "THỦ THUẬT PHÒNG THÍ NGHIỆM",
       "stamp": null,
       "stampTone": "red",
       "mood": "skeptical",

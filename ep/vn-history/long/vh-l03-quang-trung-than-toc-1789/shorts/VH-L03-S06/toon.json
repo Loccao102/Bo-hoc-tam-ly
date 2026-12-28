@@ -10,16 +10,16 @@
   "sourceCredit": "Chính sử: Đại Nam Chính Biên Liệt Truyện, Khâm Định Việt Sử Thông Giám Cương Mục · Văn học lịch sử: Hoàng Lê Nhất Thống Chí (Ngô gia văn phái) · Bản đồ: Natural Earth / world-atlas 50m · Bò Học Lịch Sử",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 1740,
+  "totalFrames": 1889,
   "sliceSource": {
     "longId": "VH-L03",
-    "longToonPath": "E:\\Video\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l03-quang-trung-than-toc-1789\\toon_full.json",
     "sliceId": "VH-L03-S06",
     "startBeat": "b41",
     "endBeat": "b44",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 416.402,
+    "endSec": 474.1243,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
@@ -52,7 +52,7 @@
         "bannerText": "MỒNG 5 TẾT · TÔN SĨ NGHỊ BỎ ẤN TÍN THÁO CHẠY!"
       },
       "startFrame": 0,
-      "durationFrames": 435,
+      "durationFrames": 477,
       "lines": [
         {
           "text": "Đồn Khương Thượng bốc cháy ngùn ngụt, thái thú Sầm Nghi Đống tuyệt vọng thắt cổ tự tử.",
@@ -154,8 +154,8 @@
         "talk": true,
         "seed": 1
       },
-      "startFrame": 435,
-      "durationFrames": 435,
+      "startFrame": 477,
+      "durationFrames": 463,
       "lines": [
         {
           "text": "Chưa hết đâu nha.",
@@ -224,8 +224,8 @@
           "seed": 1
         }
       ],
-      "startFrame": 870,
-      "durationFrames": 435,
+      "startFrame": 940,
+      "durationFrames": 418,
       "lines": [
         {
           "text": "Lê Chiêu Thống vội vã chạy theo Tôn Sĩ Nghị sang tận đất Bắc, kết thúc hoàn toàn vai trò lịch sử của triều Hậu Lê.",
@@ -294,8 +294,8 @@
           "talk": true
         }
       },
-      "startFrame": 1305,
-      "durationFrames": 435,
+      "startFrame": 1358,
+      "durationFrames": 374,
       "lines": [
         {
           "text": "Tổng kết nhanh tốc độ phá đồn trong năm ngày Tết Kỷ Dậu.",
@@ -322,9 +322,48 @@
           "voice": "Hải Đăng",
           "pauseAfter": 0.38
         }
+      ]
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1732,
+      "durationFrames": 157,
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
       ],
-      "longLinkText": "Xem chi tiết ở tập Quang Trung thần tốc 1789!",
-      "ctaButtons": true
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "Quang Trung thần tốc 1789",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Toàn bộ chiến dịch thần tốc Kỷ Dậu 1789 của Quang Trung trong 14 phút",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }

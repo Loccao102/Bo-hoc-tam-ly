@@ -631,7 +631,7 @@ export const SideScrollChaseShot: React.FC<{
           <line key={i} x1={((localFrame * 28 + i * 280) % (width + 200)) - 100} y1={floorY - 260 + i * 68} x2={((localFrame * 28 + i * 280) % (width + 200)) + 140} y2={floorY - 260 + i * 68} stroke={theme.ink} strokeOpacity={0.2} strokeWidth={5} strokeLinecap="round" />
         ))}
         <ChubbyStickRig
-          config={resolveToonCast(runner.preset)}
+          config={resolveToonCast(runner.preset, runner.label ? { label: runner.label } : undefined)}
           x={isLong ? width * 0.30 : 285}
           y={floorY + 6}
           scale={isLong ? 1.56 : 1.52}
@@ -645,7 +645,7 @@ export const SideScrollChaseShot: React.FC<{
           seed={2}
         />
         <ChubbyStickRig
-          config={resolveToonCast(chaser.preset)}
+          config={resolveToonCast(chaser.preset, chaser.label ? { label: chaser.label } : undefined)}
           x={isLong ? width * 0.70 : 790}
           y={floorY + 6}
           scale={isLong ? 1.56 : 1.52}
@@ -695,7 +695,7 @@ export const CourtTribunalShot: React.FC<{
         {/* Elevated judge dais */}
         <rect x={isLong ? width * 0.25 : 150} y={isLong ? 416 : 678} width={isLong ? width * 0.5 : width - 300} height={isLong ? 104 : 160} rx={16} fill="#5C3A21" stroke={theme.ink} strokeWidth={8} />
         <ChubbyStickRig
-          config={resolveToonCast(judge.preset)}
+          config={resolveToonCast(judge.preset, judge.label ? { label: judge.label } : undefined)}
           x={width * 0.5}
           y={isLong ? 452 : 720}
           scale={isLong ? 1.12 : 1.58}
@@ -710,7 +710,7 @@ export const CourtTribunalShot: React.FC<{
         {/* Lower floor & defendant */}
         <rect x={0} y={isLong ? 720 : 1380} width={width} height={height} fill="#362417" stroke={theme.ink} strokeWidth={6} />
         <ChubbyStickRig
-          config={resolveToonCast(accused.preset)}
+          config={resolveToonCast(accused.preset, accused.label ? { label: accused.label } : undefined)}
           x={width * 0.5}
           y={isLong ? 816 : 1495}
           scale={isLong ? 1.24 : 1.62}
@@ -940,7 +940,7 @@ export const ThoughtBubbleShot: React.FC<{
         {dreamActor && (
           <svg width={220} height={200} viewBox="0 0 220 200" style={{ flexShrink: 0 }}>
             <ChubbyStickRig
-              config={resolveToonCast(dreamActor.preset)}
+              config={resolveToonCast(dreamActor.preset, dreamActor.label ? { label: dreamActor.label } : undefined)}
               x={110}
               y={108 + 182 * 0.8}
               scale={0.8}
@@ -975,7 +975,7 @@ export const ThoughtBubbleShot: React.FC<{
         <circle cx={isLong ? width * 0.295 : 370} cy={isLong ? 515 : 880} r={26} fill="#FFFFFF" stroke={theme.ink} strokeWidth={6} />
         <circle cx={isLong ? width * 0.25 : 320} cy={isLong ? 575 : 970} r={18} fill="#FFFFFF" stroke={theme.ink} strokeWidth={5} />
         <ChubbyStickRig
-          config={resolveToonCast(thinker.preset)}
+          config={resolveToonCast(thinker.preset, thinker.label ? { label: thinker.label } : undefined)}
           x={isLong ? width * 0.17 : 260}
           y={isLong ? height - 285 : 1320}
           scale={isLong ? 1.62 : 1.08}
@@ -1077,7 +1077,7 @@ export const RetroTvNewsShot: React.FC<{
           </div>
           <svg width={tvW - 68} height={tvH - 68} style={{ position: "absolute", inset: 0 }}>
             <ChubbyStickRig
-              config={resolveToonCast(anchor.preset)}
+              config={resolveToonCast(anchor.preset, anchor.label ? { label: anchor.label } : undefined)}
               x={(tvW - 68) / 2}
               y={isLong ? 455 : 620}
               scale={isLong ? 1.82 : 2.05}

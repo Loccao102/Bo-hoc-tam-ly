@@ -17,7 +17,7 @@
     "titleYt": "The Asch Experiment: Why Smart People Agree With Obvious Lies",
     "titleTiktok": "75% denied their own eyes just to avoid standing alone.",
     "pinComment": "Have you ever stayed silent in a meeting when everyone agreed on something obviously wrong?",
-    "nextEpisodeHook": "Full documentary: The Obedience Blueprint (MB-L07)."
+    "nextEpisodeHook": "Full documentary: The Obedience Blueprint."
   },
   "promptKit": {},
   "audioStyle": "sleep",
@@ -26,10 +26,10 @@
   "fps": 30,
   "meta": {
     "title": "The Asch Experiment: Why Smart People Agree With Obvious Lies",
-    "hudTitle": "MB-S08 · Asch Conformity",
+    "hudTitle": "Asch Conformity",
     "coverTitle": "75% DENIED THEIR OWN EYES FOR THE GROUP",
     "coverHighlight": "ASCH · 1951",
-    "coverKicker": "DARK SOCIAL PSYCHOLOGY · MB-S08",
+    "coverKicker": "DARK SOCIAL PSYCHOLOGY",
     "coverSub": "Solomon Asch (1951 · 1955) · Swarthmore College",
     "coverPhoto": "art/experiments/asch_experiment.png",
     "coverMood": "shocked",
@@ -37,7 +37,7 @@
     "subtitle": "Solomon Asch (1951 · 1955) · Swarthmore College",
     "brand": "MindBull",
     "series": "DARK SOCIAL PSYCHOLOGY",
-    "episodeLabel": "MB-S08",
+    "episodeLabel": "SHORT",
     "nextTeaser": ""
   },
   "chapters": [
@@ -63,7 +63,7 @@
       "say": "Look at this card. You could spot the matching line in half a second. Yet put seven confident actors around you picking the wrong line, and odds are you might cave.",
       "sayTts": "Look at this card. You could spot the matching line in half a second. Yet put seven confident actors around you picking the wrong line, and odds are you might cave.",
       "headline": "TWO SECONDS TO SPOT · HARD TO SAY ALOUD",
-      "kicker": "DARK SOCIAL PSYCHOLOGY · MB-S08",
+      "kicker": "DARK SOCIAL PSYCHOLOGY",
       "stamp": null,
       "stampTone": "teal",
       "mood": "skeptical",
@@ -273,7 +273,7 @@
             "tone": "gold"
           },
           {
-            "label": "Watch MB-L07 next",
+            "label": "Watch full episode next",
             "sub": "Full obedience & Milgram blueprint.",
             "tone": "teal"
           }
@@ -297,7 +297,7 @@
       "say": "Ever stay quiet in a room that got it obviously wrong? Share below, hit like, and subscribe to MindBull for sharper independent thinking.",
       "sayTts": "Ever stay quiet in a room that got it obviously wrong? Share below, hit like, and subscribe to MindBull for sharper independent thinking.",
       "headline": "WOULD YOU BE THE 25% — OR STAY QUIET?",
-      "kicker": "MINDBULL · MB-S08",
+      "kicker": "MINDBULL",
       "stamp": null,
       "stampTone": "teal",
       "mood": "confident",

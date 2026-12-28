@@ -10,15 +10,15 @@
   "sourceCredit": "Nguyên tác: Chí Phèo — Nam Cao (1941) · Tư liệu: Wikimedia Commons · Bò Học Văn",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 1862,
+  "totalFrames": 1886,
   "sliceSource": {
     "longId": "VL-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-lit\\long\\vl-l01-chi-pheo-lang-vu-dai\\toon_full.json",
     "sliceId": "VL-L01-S01",
     "startBeat": "b02",
     "endBeat": "b08",
-    "startSec": 50.155,
-    "endSec": 108.2385,
+    "startSec": 50.2838,
+    "endSec": 108.1521,
     "audioMode": "sliced_from_long"
   },
   "beats": [
@@ -26,7 +26,7 @@
       "id": "b02",
       "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
       "startFrame": 0,
-      "durationFrames": 303,
+      "durationFrames": 311,
       "stage": "vu_dai_village",
       "shot": "custom_scene",
       "transition": "iris",
@@ -68,8 +68,8 @@
     {
       "id": "b05",
       "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
-      "startFrame": 303,
-      "durationFrames": 339,
+      "startFrame": 311,
+      "durationFrames": 331,
       "stage": "vu_dai_village",
       "shot": "timeline_scroll",
       "transition": "whip_right",
@@ -134,7 +134,7 @@
       "id": "b06",
       "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
       "startFrame": 642,
-      "durationFrames": 351,
+      "durationFrames": 344,
       "stage": "vu_dai_village",
       "shot": "flashback_sepia",
       "transition": "flash",
@@ -197,8 +197,8 @@
     {
       "id": "b07",
       "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
-      "startFrame": 993,
-      "durationFrames": 379,
+      "startFrame": 986,
+      "durationFrames": 374,
       "stage": "vu_dai_village",
       "shot": "thought_bubble",
       "transition": "pop_zoom",
@@ -245,8 +245,8 @@
     {
       "id": "b08",
       "chapter": "Chương 1: Không Phải Lưu Manh Bẩm Sinh",
-      "startFrame": 1372,
-      "durationFrames": 373,
+      "startFrame": 1360,
+      "durationFrames": 378,
       "stage": "vu_dai_village",
       "shot": "archive_desk",
       "transition": "whip_left",
@@ -291,16 +291,16 @@
     },
     {
       "id": "outro_link",
-      "startFrame": 1745,
-      "durationFrames": 117,
+      "startFrame": 1738,
+      "durationFrames": 148,
       "stage": "vu_dai_village",
       "shot": "spotlight_stage",
       "transition": "iris",
       "bgmMood": "warm",
-      "narration": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
       "lines": [
         {
-          "text": "Muốn biết trọn vẹn câu chuyện? Xem tập full Chí Phèo ở liên kết bên dưới nha!",
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
           "voice": "Hải Đăng",
           "pauseAfter": 0.45
         }
@@ -319,12 +319,12 @@
         }
       ],
       "ctaButtons": true,
-      "longLinkText": "Xem tập full Chí Phèo ở liên kết!",
+      "longLinkText": "Chí Phèo",
       "card": {
         "type": "memorial",
-        "kicker": "XEM TIẾP TRỌN BỘ",
-        "title": "Chí Phèo",
-        "body": "Bấm liên kết bên dưới để xem từ đầu đến cuối nhé!"
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "Chí Phèo (Nam Cao): Toàn Bộ Câu Chuyện Từ Lò Gạch Cũ Đến Câu Hỏi \"Ai Cho Tao Lương Thiện?\"",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
       },
       "foley": [
         "pop"

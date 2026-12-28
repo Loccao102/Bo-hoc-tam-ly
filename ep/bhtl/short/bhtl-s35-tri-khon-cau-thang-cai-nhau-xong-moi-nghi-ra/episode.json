@@ -15,10 +15,10 @@
   "fps": 30,
   "meta": {
     "title": "Trí khôn cầu thang: Tại sao lúc bị cà khịa thì cứng họng, tối đi tắm lại hóa 'chiến thần phòng tắm'?",
-    "hudTitle": "BHTL-S35 · Trí Khôn Cầu Thang",
+    "hudTitle": "Trí Khôn Cầu Thang",
     "coverTitle": "LÚC BỊ CÀ KHỊA THÌ CỨNG HỌNG · ĐI TẮM LẠI HÓA CHIẾN THẦN PHẢN BIỆN?",
     "coverHighlight": "TRÍ KHÔN CẦU THANG!",
-    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S35",
+    "coverKicker": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
     "coverSub": "Denis Diderot (1773) · Cơ chế Stress cấp tính & Vỏ não trước trán (Arnsten, 2009)",
     "coverPhoto": "art/experiments/denis_diderot_1767.jpg",
     "coverMood": "angry",
@@ -26,7 +26,7 @@
     "subtitle": "Não bạn không chậm — lúc căng thẳng nó chỉ tạm ngắt cầu dao vùng ngôn ngữ!",
     "brand": "Bò Học Tâm Lý",
     "series": "TÂM LÝ XÃ HỘI HIỆN ĐẠI",
-    "episodeLabel": "BHTL-S35",
+    "episodeLabel": "TẬP NGẮN",
     "nextTeaser": ""
   },
   "chapters": [
@@ -52,7 +52,7 @@
       "say": "Điểm danh ngay hội \"chiến thần phòng tắm\" nha! Đã bao nhiêu lần bạn bị sếp mắng oan hay bị ai đó cà khịa một câu cực xéo sắc giữa đám đông — ngay lúc đó não bỗng trắng xóa như tờ giấy trắng, đứng đơ ra chẳng bật lại nổi nửa câu. Vậy mà tối về đứng dưới vòi hoa sen, bạn lại tự đóng cả hai vai, tuôn ra cả bài diễn văn combat thắng áp đảo mười không trong đầu rồi vỗ đùi tiếc hùi hụi: \"Trời ơi lúc chiều nói câu này là họ tắt điện rồi!\"",
       "sayTts": "Điểm danh ngay hội \"chiến thần phòng tắm\" nha! Đã bao nhiêu lần bạn bị sếp mắng oan hay bị ai đó cà khịa một câu cực xéo sắc giữa đám đông — ngay lúc đó não bỗng trắng xóa như tờ giấy trắng, đứng đơ ra chẳng bật lại nổi nửa câu. Vậy mà tối về đứng dưới vòi hoa sen, bạn lại tự đóng cả hai vai, tuôn ra cả bài diễn văn <en>combat</en> thắng áp đảo mười không trong đầu rồi vỗ đùi tiếc hùi hụi: \"Trời ơi lúc chiều nói câu này là họ tắt điện rồi!\"",
       "headline": "LÚC BỊ CÀ KHỊA THÌ CỨNG HỌNG · TỐI ĐI TẮM LẠI THÀNH CHIẾN THẦN COMBAT?",
-      "kicker": "NỖI ẤM ỨC QUỐC DÂN · BHTL-S35",
+      "kicker": "NỖI ẤM ỨC QUỐC DÂN",
       "stamp": null,
       "stampTone": "red",
       "mood": "angry",

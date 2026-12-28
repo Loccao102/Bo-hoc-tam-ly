@@ -9,6 +9,7 @@ import { ToonChannelId, resolveToonCast } from "./castPresets";
 import { TOON_CHANNEL_THEMES } from "./channelThemes";
 import { ToonEraId, resolveCowForEra } from "./eraWardrobes";
 import { ToonAtlas, ToonAtlasProps } from "./ToonAtlas";
+import { UnifiedBoOutroCard } from "../v5/UnifiedBoOutroCard";
 import {
   CloseupBurstStage,
   ComicTriptychStage,
@@ -258,8 +259,15 @@ export const ToonEpisodePlayer: React.FC<{
   const localFrame = Math.max(0, frame - beat.startFrame);
   const localProg = Math.min(1, localFrame / Math.max(1, beat.durationFrames));
 
+  const isOutroCtaBeat = Boolean(
+    beat.ctaButtons ||
+      beat.longLinkText ||
+      (idx === beats.length - 1 && bundle.format === "long")
+  );
+
   // Keep floor elevated inside strict safe zones so character name pills clear floating subtitles
-  const floorY = isLong ? 790 : beat.map ? 1525 : 1445;
+  // On outro CTA beats, lower slightly on 9:16 (1475) so actors have >170px sky clearance below UnifiedBoOutroCard!
+  const floorY = isLong ? 790 : beat.map ? 1525 : isOutroCtaBeat ? 1475 : 1445;
 
   const rawAmp =
     bundle.mouthOpen && bundle.mouthOpen.length > 0
@@ -345,10 +353,25 @@ export const ToonEpisodePlayer: React.FC<{
 
   const renderActorsStandard = () =>
     beat.actors.map((act, i) => {
-      const enterP = spring({ frame: localFrame, fps, config: { damping: 13, stiffness: 90 } });
+      const enterP = spring({ frame: localFrame, fps, config: { damping: 14, stiffness: 100 } });
       let ax = act.x;
-      if (act.enterFrom === "left") ax = interpolate(enterP, [0, 1], [-120, act.x]);
-      if (act.enterFrom === "right") ax = interpolate(enterP, [0, 1], [width + 120, act.x]);
+      let aScale = act.scale ?? (isLong ? 1.25 : 1.56);
+      let ay = act.y ?? floorY + 4;
+
+      if (isOutroCtaBeat) {
+        if (isLong) {
+          // Remap actors neatly to the left half so the right split Outro Card never overlaps
+          ax = 190 + Math.max(0, Math.min(1, act.x / 1920)) * 660;
+          aScale = Math.min(aScale, 1.32);
+        } else {
+          // Clamp vertical scale on 9:16 so character heads clear the upper Outro Card (bottom <= 850px)
+          aScale = Math.min(aScale, 1.24);
+          ay = Math.max(ay, 1465);
+        }
+      }
+
+      if (act.enterFrom === "left") ax = interpolate(enterP, [0, 1], [-120, ax]);
+      if (act.enterFrom === "right") ax = interpolate(enterP, [0, 1], [width + 120, ax]);
       const cfg = resolveToonCast(act.preset, {
         ...(act.label ? { label: act.label } : {}),
         ...(act.flagText ? { flagText: act.flagText } : {}),
@@ -358,9 +381,9 @@ export const ToonEpisodePlayer: React.FC<{
           key={i}
           config={cfg}
           x={ax}
-          y={act.y ?? floorY + 4}
-          scale={act.scale ?? (isLong ? 1.25 : 1.56)}
-          facing={act.facing ?? 1}
+          y={ay}
+          scale={aScale}
+          facing={isOutroCtaBeat && isLong ? 1 : act.facing ?? 1}
           mood={act.mood ?? "idle"}
           action={act.action ?? "idle"}
           prop={act.prop ?? "none"}
@@ -704,57 +727,22 @@ export const ToonEpisodePlayer: React.FC<{
       {shot === "wide_stage" && <HalftoneOverlay opacity={0.025} spacing={28} id="stage-ht" />}
       {flashAlpha > 0 && <AbsoluteFill style={{ backgroundColor: "#FFFDF7", opacity: flashAlpha, pointerEvents: "none" }} />}
 
-      {renderCard()}
+      {!isOutroCtaBeat && renderCard()}
 
-      {beat.ctaButtons && (
-        <div
-          style={{
-            position: "absolute",
-            ...(beat.id === "outro_link" && !isLong
-              ? { top: 790 }
-              : { bottom: beat.longLinkText ? (isLong ? 186 : 604) : (isLong ? 108 : 532) }),
-            left: "50%",
-            transform: "translateX(-50%)",
-            display: "flex",
-            gap: 16,
-            zIndex: 12,
-          }}
-        >
-          {[
-            { icon: "♥", txt: "THẢ TIM", bg: "#DC2626" },
-            { icon: "★", txt: "ĐĂNG KÝ", bg: "#B45309" },
-            { icon: "💬", txt: "BÌNH LUẬN", bg: "#1D4ED8" },
-          ].map((b) => (
-            <div key={b.txt} style={{ backgroundColor: b.bg, color: "#FFFFFF", border: `4.5px solid ${INK}`, borderRadius: 99, padding: isLong ? "8px 20px" : "10px 22px", fontSize: isLong ? 18 : 20, fontWeight: 900, boxShadow: "0 6px 0 rgba(26,20,17,0.28)", whiteSpace: "nowrap" }}>
-              {b.icon} {b.txt}
-            </div>
-          ))}
-        </div>
-      )}
-
-      {beat.longLinkText && (
-        <div
-          style={{
-            position: "absolute",
-            ...(beat.id === "outro_link" && !isLong
-              ? { top: 874 }
-              : { bottom: isLong ? 112 : 526 }),
-            left: "50%",
-            transform: "translateX(-50%)",
-            backgroundColor: "#FEF08A",
-            color: INK,
-            border: `4.5px solid ${INK}`,
-            borderRadius: 99,
-            padding: "10px 28px",
-            fontSize: 22,
-            fontWeight: 900,
-            boxShadow: "0 6px 0 rgba(26,20,17,0.28)",
-            whiteSpace: "nowrap",
-            zIndex: 13,
-          }}
-        >
-          ▶ {beat.longLinkText}
-        </div>
+      {isOutroCtaBeat && (
+        <UnifiedBoOutroCard
+          channelName={theme.name}
+          handle={theme.handle}
+          lang="vi"
+          variant="zine"
+          isLong={isLong}
+          kicker={beat.card?.kicker}
+          promptTitle={beat.card?.title}
+          promptBody={beat.card?.body}
+          longTargetTitle={beat.longLinkText}
+          accentColor={theme.accent}
+          localStartFrame={beat.startFrame}
+        />
       )}
 
       {/* 9:16 EDITORIAL 20% / 60% / 20% FRAME (subtle branded bands outside the 60% core action box!) */}
@@ -893,8 +881,8 @@ export const ToonEpisodePlayer: React.FC<{
         </div>
       )}
 
-      {/* V4 SIGNATURE RUNNING GAG: Peeking Period-Costumed Cow Cameo! */}
-      {beat.cameoPeek && !isChapterCard && (() => {
+      {/* V4 SIGNATURE RUNNING GAG: Peeking Period-Costumed Cow Cameo! (Hidden on right side during 16:9 Outro Card) */}
+      {beat.cameoPeek && !isChapterCard && !(isOutroCtaBeat && isLong && beat.cameoPeek.side === "right") && (() => {
         const cp = beat.cameoPeek;
         const useEra: ToonEraId = cp.era || beat.era || bundle.era || (bundle.channel === "vn-history" ? "tran_dynasty" : bundle.channel === "vn-lit" ? "vu_dai_1940" : "modern_geo");
         const cowCfg = resolveCowForEra(useEra, cp.label);

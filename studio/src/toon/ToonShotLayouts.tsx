@@ -489,16 +489,17 @@ export const CornerPresenterBadge: React.FC<{
   seed?: number;
 }> = ({ preset, label, mood = "happy", action = "point_up", prop = "pointer", viseme, accent = "#F59E0B", side = "left", isLong = false, seed = 9 }) => {
   const cfg = resolveToonCast(preset, label ? { label } : undefined);
-  const size = isLong ? 290 : 320;
+  const size = isLong ? 290 : 230;
   return (
     <div
       style={{
         position: "absolute",
-        bottom: isLong ? 196 : 274,
-        left: side === "left" ? (isLong ? 54 : 52) : undefined,
-        right: side === "right" ? (isLong ? 54 : 52) : undefined,
+        bottom: isLong ? 196 : 515,
+        left: side === "left" ? (isLong ? 54 : 44) : undefined,
+        right: side === "right" ? (isLong ? 54 : 44) : undefined,
         width: size,
         height: size,
+        zIndex: 12,
       }}
     >
       <div

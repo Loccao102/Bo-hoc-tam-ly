@@ -10,23 +10,23 @@
   "sourceCredit": "Số liệu: EIA (U.S. Energy Information Administration) · UNCTAD Review of Maritime Transport · Bản đồ: Natural Earth / world-atlas 50m · Tư liệu: Wikimedia Commons · Bò Học Địa Lý",
   "english_terms": [],
   "fps": 30,
-  "totalFrames": 2371,
+  "totalFrames": 1647,
   "sliceSource": {
     "longId": "VG-L01",
-    "longToonPath": "E:\\Video\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
+    "longToonPath": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-geo\\long\\vg-l01-5-nut-co-chai-dia-ly-the-gioi\\toon_full.json",
     "sliceId": "VG-L01-S05",
     "startBeat": "b36",
     "endBeat": "b40",
-    "startSec": null,
-    "endSec": null,
-    "audioMode": "dry_run_pending"
+    "startSec": 362.1604,
+    "endSec": 412.0799,
+    "audioMode": "sliced_from_long"
   },
   "beats": [
     {
       "id": "b36",
       "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
       "startFrame": 0,
-      "durationFrames": 537,
+      "durationFrames": 342,
       "stage": "atlas_studio",
       "shot": "archive_desk",
       "transition": "iris",
@@ -74,8 +74,8 @@
     {
       "id": "b37",
       "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
-      "startFrame": 537,
-      "durationFrames": 449,
+      "startFrame": 342,
+      "durationFrames": 293,
       "stage": "atlas_studio",
       "shot": "chalkboard_sketch",
       "transition": "whip_left",
@@ -123,8 +123,8 @@
     {
       "id": "b38",
       "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
-      "startFrame": 986,
-      "durationFrames": 547,
+      "startFrame": 635,
+      "durationFrames": 323,
       "stage": "atlas_studio",
       "shot": "metaphor_scale",
       "transition": "pop_zoom",
@@ -162,8 +162,8 @@
     {
       "id": "b39",
       "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
-      "startFrame": 1533,
-      "durationFrames": 419,
+      "startFrame": 958,
+      "durationFrames": 261,
       "stage": "binh_than_dock",
       "shot": "crowd_march",
       "transition": "whip_right",
@@ -211,8 +211,8 @@
     {
       "id": "b40",
       "chapter": "Chương 5: Eo Biển Bosphorus & Biển Đen — Nút Thắt Lương Thực",
-      "startFrame": 1952,
-      "durationFrames": 419,
+      "startFrame": 1219,
+      "durationFrames": 279,
       "stage": "sunset_memorial",
       "shot": "flashback_sepia",
       "transition": "cut",
@@ -263,9 +263,48 @@
       "foley": [
         "whoosh"
       ],
-      "flashbackYear": "1453",
-      "longLinkText": "Xem chi tiết ở tập 5 nút cổ chai địa lý thế giới!",
-      "ctaButtons": true
+      "flashbackYear": "1453"
+    },
+    {
+      "id": "outro_link",
+      "startFrame": 1498,
+      "durationFrames": 149,
+      "stage": "atlas_studio",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "narration": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+      "lines": [
+        {
+          "text": "Muốn xem trọn vẹn câu chuyện? Bấm liên kết bên dưới, đừng quên thả tim, bình luận và đăng ký kênh nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_dia_ly",
+          "x": 540,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 99
+        }
+      ],
+      "ctaButtons": true,
+      "longLinkText": "5 nút cổ chai địa lý thế giới",
+      "card": {
+        "type": "memorial",
+        "kicker": "CÙNG THẢO LUẬN",
+        "title": "5 Nút Cổ Chai Địa Lý Quyết Định Vận Mệnh Thế Giới Trong 14 Phút (Hormuz, Suez, Malacca & Việt Nam)",
+        "body": "Bấm liên kết bên dưới để xem trọn tập từ đầu đến cuối nhé!"
+      },
+      "foley": [
+        "pop"
+      ]
     }
   ]
 }
