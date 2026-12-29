@@ -26,6 +26,7 @@ from publish_dispatcher import append_publish_log
 from publish_facebook import publish_to_facebook_reels
 from publish_tiktok import publish_to_tiktok
 from publish_youtube import load_channels_registry, publish_to_youtube
+from production_ledger import canonical_episode_id, claim_lock, complete_checkin
 
 
 def load_schedule_map() -> dict[str, Path]:
@@ -54,6 +55,8 @@ def main():
     ap.add_argument("--platforms", default="youtube,facebook", help="Comma-separated platforms to process")
     ap.add_argument("--limit", type=int, default=0, help="Max total uploads this run (0 = unlimited)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true", help="Override multi-machine lock or already-published ledger guard")
+    ap.add_argument("--no-ledger", action="store_true", help="Skip Supabase production ledger check-in")
     args = ap.parse_args()
 
     ch = args.channel.lower().strip()
@@ -95,7 +98,41 @@ def main():
                     yt_title = f"{yt_title} #Shorts"
 
             print(f"\n>>> [{plat.upper()}] {ep} @ {slot}", flush=True)
+            canon_ep = canonical_episode_id(ep)
+            ledger_claimed = False
             try:
+                if not args.dry_run and not args.no_ledger:
+                    lk = claim_lock(
+                        canon_ep,
+                        "publish",
+                        ttl_minutes=30,
+                        force=args.force,
+                        platform=plat,
+                        channel_id=ch,
+                        format_type=fmt,
+                        title=title,
+                    )
+                    if not lk.get("ok"):
+                        reason = lk.get("reason")
+                        if reason == "already_published_on_platform":
+                            pe = lk.get("platform_entry") or {}
+                            st[plat] = {
+                                "ok": True,
+                                "url": pe.get("url"),
+                                "video_id": pe.get("video_id"),
+                                "scheduled_at": pe.get("scheduled_at") or slot,
+                                "uploaded_at": pe.get("uploaded_at"),
+                                "synced_from_ledger": True,
+                            }
+                            save_schedule(schedule_path, data)
+                            summary["skipped"] += 1
+                            print(f"    [ledger] Already published on {plat} by another machine -> synced locally & skipped ({pe.get('url')})", flush=True)
+                            continue
+                        print(f"    [ledger] BLOCKED ({reason}): {lk}", flush=True)
+                        summary["skipped"] += 1
+                        continue
+                    ledger_claimed = True
+
                 if plat == "youtube":
                     res = publish_to_youtube(
                         episode=ep,
@@ -128,16 +165,33 @@ def main():
                     uploads_done += 1
                     continue
 
+                now_utc = datetime.datetime.now(datetime.timezone.utc).isoformat()
                 st[plat] = {
                     "ok": True,
                     "url": res.get("url"),
                     "video_id": res.get("video_id"),
                     "scheduled_at": slot,
-                    "uploaded_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    "uploaded_at": now_utc,
                 }
                 save_schedule(schedule_path, data)
+                if ledger_claimed:
+                    try:
+                        complete_checkin(
+                            canon_ep,
+                            "publish",
+                            success=True,
+                            new_status="published",
+                            publish_status="Đã lên lịch",
+                            youtube_url=res.get("url") if plat == "youtube" else None,
+                            facebook_url=res.get("url") if plat == "facebook" else None,
+                            tiktok_status="inbox" if plat == "tiktok" else None,
+                            scheduled_at=slot,
+                            platform_state={plat: st[plat]},
+                        )
+                    except Exception as lexc:
+                        print(f"    [ledger warning] Check-out failed: {lexc}", flush=True)
                 append_publish_log({
-                    "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    "timestamp": now_utc,
                     "episode_id": ep,
                     "channel": ch,
                     "platforms": [plat],
@@ -153,6 +207,11 @@ def main():
             except Exception as e:
                 err_str = str(e)
                 print(f"    ERROR ({plat} {ep}): {err_str}", flush=True)
+                if ledger_claimed:
+                    try:
+                        complete_checkin(canon_ep, "publish", success=False, note=err_str[:200])
+                    except Exception:
+                        pass
                 if plat == "youtube" and ("quotaExceeded" in err_str or "uploadLimitExceeded" in err_str):
                     yt_quota_hit = True
                     summary["yt_quota_hit"] = True

@@ -113,6 +113,8 @@ def main() -> None:
     ap.add_argument("--pace", type=float, default=1.0)
     ap.add_argument("--concurrency", type=int, default=8)
     ap.add_argument("--scale", type=float, default=1.0)
+    ap.add_argument("--force", action="store_true", help="Override active multi-machine lock or already-published block")
+    ap.add_argument("--no-ledger", action="store_true", help="Emergency offline escape hatch: skip Supabase production ledger check-in")
     args = ap.parse_args()
 
     script = args.script.resolve()
@@ -154,6 +156,10 @@ def main() -> None:
             cmd = [sys.executable, ROOT / "pipeline" / "render_sleep_v1.py", probe_slug]
             if args.skip_tts:
                 cmd.append("--skip-tts")
+            if args.force:
+                cmd.append("--force")
+            if args.no_ledger:
+                cmd.append("--no-ledger")
             run(cmd, cwd=ROOT)
             emit_progress("done", 100, "Sleep Long + Companion Shorts complete!")
             return
@@ -169,6 +175,10 @@ def main() -> None:
                 cmd.append("--skip-tts")
             if args.mode == "short_only":
                 cmd.append("--no-shorts")
+            if args.force:
+                cmd.append("--force")
+            if args.no_ledger:
+                cmd.append("--no-ledger")
             run(cmd, cwd=ROOT)
             emit_progress("done", 100, "Toon episode + Companion Shorts complete!")
             return
@@ -189,6 +199,33 @@ def main() -> None:
         ep_dir = resolve_episode_dir(slug)
         episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
 
+    import contextlib
+    from production_ledger import canonical_episode_id, production_guard
+
+    _ep_canon = canonical_episode_id(str(episode.get("id") or slug), ep_dir=ep_dir)
+    _ch_id = str(episode.get("channel") or "bhtl").strip().lower()
+    _fmt_id = "short" if args.mode == "short_only" else str(episode.get("format") or "short").strip().lower()
+    _title_str = str((episode.get("meta") or {}).get("title") or (episode.get("packaging") or {}).get("titleYt") or slug)
+    _rel_script = script.relative_to(ROOT).as_posix() if script.is_relative_to(ROOT) else str(script)
+
+    with contextlib.ExitStack() as _stack:
+        _checkin = _stack.enter_context(
+            production_guard(
+                _ep_canon,
+                "render",
+                channel=_ch_id,
+                format_type=_fmt_id,
+                title=_title_str,
+                slug=slug,
+                script_git_path=_rel_script,
+                force=args.force,
+                disabled=args.no_ledger,
+            )
+        )
+        _run_episode_body(args, episode, slug, ep_dir, _checkin)
+
+
+def _run_episode_body(args: argparse.Namespace, episode: dict, slug: str, ep_dir: Path, _checkin: dict) -> None:
     if not args.skip_tts and args.mode != "re_slice_shorts":
         emit_progress("tts", 18, f"Synthesizing voice ({episode['lang']})")
         if episode.get("lang") == "en":
@@ -197,7 +234,7 @@ def main() -> None:
             run([sys.executable, ROOT / "pipeline" / "tts_vieneu.py", slug, "--precision", args.precision])
 
     if args.skip_tts and not (ep_dir / "generated" / "tts_segments.json").is_file():
-        ap.error(
+        raise SystemExit(
             f"--skip-tts needs an existing {ep_dir / 'generated' / 'tts_segments.json'} "
             "(generated/ is gitignored). Run once without --skip-tts first."
         )
@@ -514,6 +551,8 @@ def main() -> None:
         "reports": qa_outputs,
     }
     (qa_dir / "qa_summary.json").write_text(json.dumps(qa_summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    if qa_summary["passed"]:
+        _checkin["new_status"] = "qa_review"
     emit_progress("completed", 100, f"Finished {base_name} (QA passed={qa_summary['passed']})")
 
 

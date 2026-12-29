@@ -1282,6 +1282,8 @@ def main() -> None:
     ap.add_argument("--no-shorts", action="store_true", help="For Long episodes, skip auto-slicing & rendering companion 9:16 Shorts into outputs/shorts/")
     ap.add_argument("--still-frames", help="Comma-separated frame indices to render preview PNG stills instead of MP4")
     ap.add_argument("--out", help="Custom output MP4 path")
+    ap.add_argument("--force", action="store_true", help="Override active multi-machine lock or already-published block")
+    ap.add_argument("--no-ledger", action="store_true", help="Emergency offline escape hatch: skip Supabase production ledger check-in")
     args = ap.parse_args()
 
     toon_path = Path(args.toon_json).resolve()
@@ -1318,6 +1320,29 @@ def main() -> None:
     if args.qa_only:
         return
 
+    import contextlib
+    from production_ledger import canonical_episode_id, production_guard
+
+    _ep_canon = canonical_episode_id(str(bundle.get("id") or ep_dir.name), ep_dir=ep_dir)
+    _rel_toon = toon_path.relative_to(ROOT).as_posix() if toon_path.is_relative_to(ROOT) else str(toon_path)
+    with contextlib.ExitStack() as _stack:
+        _checkin = _stack.enter_context(
+            production_guard(
+                _ep_canon,
+                "render",
+                channel=str(bundle.get("channel") or "vn-history"),
+                format_type=str(bundle.get("format") or "long"),
+                title=str(bundle.get("title") or ep_dir.name),
+                slug=ep_dir.name,
+                script_git_path=_rel_toon,
+                force=args.force,
+                disabled=args.no_ledger or bool(args.still_frames),
+            )
+        )
+        _execute_toon_render(args, bundle, ep_dir, toon_path, _checkin)
+
+
+def _execute_toon_render(args: argparse.Namespace, bundle: dict, ep_dir: Path, toon_path: Path, _checkin: dict) -> None:
     # 2. Build Audio + Lip-Sync + Props (channel-aware energetic voice cadence for vn-sport!)
     ch = str(bundle.get("channel") or "")
     eff_speed = args.speed if args.speed is not None else (1.16 if ch == "vn-sport" else 1.09)
@@ -1399,6 +1424,9 @@ def main() -> None:
         pass
 
     print(f"\nDONE! Rendered {out_mp4} ({size_mb:.1f} MB)")
+    if out_mp4.is_file() and out_mp4.stat().st_size > 1_000_000:
+        _checkin["new_status"] = "qa_review"
+        _checkin["note"] = f"ToonEngine rendered {out_mp4.name} ({size_mb:.1f} MB)"
 
     # Unified 1-Command Factory: Long Toon -> Auto Companion 9:16 Shorts in outputs/shorts/
     if render_bundle.get("format") == "long" and not args.no_shorts:

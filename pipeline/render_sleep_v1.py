@@ -1479,6 +1479,8 @@ def main() -> int:
     ap.add_argument("--no-shorts", action="store_true", help="Skip auto-generating Zero-re-TTS 9:16 Sleep Companion Shorts into outputs/shorts/")
     ap.add_argument("--compile", nargs="+", help="List of rendered sleep slugs to merge into a 60-120 min compilation")
     ap.add_argument("--out-slug", default="sleep-compilation-01", help="Output slug for --compile mode")
+    ap.add_argument("--force", action="store_true", help="Override active multi-machine lock or already-published block")
+    ap.add_argument("--no-ledger", action="store_true", help="Emergency offline escape hatch: skip Supabase production ledger check-in")
     args = ap.parse_args()
 
     if args.compile:
@@ -1486,15 +1488,38 @@ def main() -> int:
     if not args.slug:
         ap.print_help()
         return 2
-    return render_single_sleep_episode(
-        args.slug,
-        skip_tts=args.skip_tts,
-        tts_override=args.tts,
-        tts_workers=args.tts_workers,
-        video_workers=args.video_workers,
-        fps=args.fps,
-        no_shorts=args.no_shorts,
-    )
+
+    from production_ledger import canonical_episode_id, production_guard
+
+    ep_dir = resolve_episode_dir(args.slug)
+    ep_json = ep_dir / "episode.json"
+    ep_meta = json.loads(ep_json.read_text(encoding="utf-8")) if ep_json.is_file() else {}
+    ep_canon = canonical_episode_id(str(ep_meta.get("id") or ep_dir.name), ep_dir=ep_dir)
+    rel_ep = ep_json.relative_to(ROOT).as_posix() if ep_json.is_file() and ep_json.is_relative_to(ROOT) else str(ep_json)
+    with production_guard(
+        ep_canon,
+        "render",
+        channel=str(ep_meta.get("channel") or ep_dir.parent.parent.name),
+        format_type="longform",
+        title=str(ep_meta.get("title") or ep_dir.name),
+        slug=ep_dir.name,
+        script_git_path=rel_ep,
+        force=args.force,
+        disabled=args.no_ledger,
+    ) as _checkin:
+        rc = render_single_sleep_episode(
+            args.slug,
+            skip_tts=args.skip_tts,
+            tts_override=args.tts,
+            tts_workers=args.tts_workers,
+            video_workers=args.video_workers,
+            fps=args.fps,
+            no_shorts=args.no_shorts,
+        )
+        if rc == 0:
+            _checkin["new_status"] = "qa_review"
+            _checkin["note"] = "Sleep Mode v2 rendered"
+        return rc
 
 
 if __name__ == "__main__":

@@ -449,6 +449,8 @@ def main() -> int:
     parser.add_argument("--concurrency", type=int, default=6)
     parser.add_argument("--skip-tts", action="store_true")
     parser.add_argument("--no-sfx", action="store_true")
+    parser.add_argument("--force", action="store_true", help="Override active multi-machine lock or already-published block")
+    parser.add_argument("--no-ledger", action="store_true", help="Emergency offline escape hatch: skip Supabase production ledger check-in")
     args = parser.parse_args()
 
     ep_dir = resolve_episode_dir(args.slug)
@@ -492,31 +494,49 @@ def main() -> int:
 
     bundle = normalize_bundle_v6(raw, args.slug)
 
-    # 2. TTS + aligned SFX mix
-    voice_wav = ep_dir / "audio" / "narration.wav"
-    if not args.skip_tts or not voice_wav.is_file():
-        voice_wav = generate_voice(args.slug, ep_dir, bundle["channel"])
+    from production_ledger import canonical_episode_id, production_guard
 
-    final_wav = align_and_mix_sfx(ep_dir, bundle, voice_wav, args.no_sfx)
-    pub_audio = STUDIO_DIR / "public" / "audio" / f"{args.slug}_v6.wav"
-    pub_audio.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(final_wav, pub_audio)
-    bundle["audioFile"] = f"audio/{args.slug}_v6.wav"
-    bundle["audioNoMusicFile"] = f"audio/{args.slug}_v6.wav"
+    _ep_canon = canonical_episode_id(str(raw.get("id") or ep_dir.name), ep_dir=ep_dir)
+    _rel_ep = ep_json.relative_to(ROOT).as_posix() if ep_json.is_relative_to(ROOT) else str(ep_json)
+    with production_guard(
+        _ep_canon,
+        "render",
+        channel=str(bundle.get("channel") or "vn-history"),
+        format_type=args.mode,
+        title=str(bundle.get("title") or ep_dir.name),
+        slug=ep_dir.name,
+        script_git_path=_rel_ep,
+        force=args.force,
+        disabled=args.no_ledger,
+    ) as _checkin:
+        # 2. TTS + aligned SFX mix
+        voice_wav = ep_dir / "audio" / "narration.wav"
+        if not args.skip_tts or not voice_wav.is_file():
+            voice_wav = generate_voice(args.slug, ep_dir, bundle["channel"])
 
-    # 3. Render requested format(s) + covers + chapters.txt
-    out_dir = ep_dir / "outputs"
-    out_dir.mkdir(parents=True, exist_ok=True)
-    export_chapters(bundle, out_dir / "chapters.txt")
-    props_path = ep_dir / "generated" / "remotion_props_v6.json"
+        final_wav = align_and_mix_sfx(ep_dir, bundle, voice_wav, args.no_sfx)
+        pub_audio = STUDIO_DIR / "public" / "audio" / f"{args.slug}_v6.wav"
+        pub_audio.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(final_wav, pub_audio)
+        bundle["audioFile"] = f"audio/{args.slug}_v6.wav"
+        bundle["audioNoMusicFile"] = f"audio/{args.slug}_v6.wav"
 
-    modes = ["long16x9", "short9x16"] if args.mode == "dual" else [args.mode]
-    is_dual = args.mode == "dual"
-    try:
-        for m in modes:
-            render_target(args.slug, bundle, m, out_dir, args.concurrency, props_path, is_dual=is_dual)
-    finally:
-        pub_audio.unlink(missing_ok=True)
+        # 3. Render requested format(s) + covers + chapters.txt
+        out_dir = ep_dir / "outputs"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        export_chapters(bundle, out_dir / "chapters.txt")
+        props_path = ep_dir / "generated" / "remotion_props_v6.json"
+
+        modes = ["long16x9", "short9x16"] if args.mode == "dual" else [args.mode]
+        is_dual = args.mode == "dual"
+        try:
+            for m in modes:
+                render_target(args.slug, bundle, m, out_dir, args.concurrency, props_path, is_dual=is_dual)
+        finally:
+            pub_audio.unlink(missing_ok=True)
+
+        _checkin["new_status"] = "qa_review"
+        _checkin["note"] = f"Showrunner v6 rendered ({args.mode})"
 
     print(f"RENDER V6 COMPLETE: {out_dir}")
     return 0

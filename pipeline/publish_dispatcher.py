@@ -15,6 +15,7 @@ from pathlib import Path
 from publish_facebook import publish_to_facebook_reels
 from publish_tiktok import publish_to_tiktok
 from publish_youtube import ROOT, load_episode_bundle, publish_to_youtube
+from production_ledger import canonical_episode_id, claim_lock, complete_checkin
 
 LOG_PATH = ROOT / "content" / "publish_log.json"
 
@@ -91,16 +92,39 @@ def main():
     ap.add_argument("--post-comment", action="store_true")
     ap.add_argument("--tiktok-mode", default="inbox", choices=("inbox", "direct"))
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true", help="Override active multi-machine lock or already-published platform guard")
+    ap.add_argument("--no-ledger", action="store_true", help="Skip Supabase production ledger check-in")
     args = ap.parse_args()
 
     bundle = load_episode_bundle(args.episode)
+    canon_id = canonical_episode_id(args.episode)
+    ch_id = (args.channel or bundle["channel"]).strip().lower()
     platforms = [p.strip().lower() for p in args.platforms.split(",") if p.strip()]
     results = {}
     any_ok = False
     all_ok = True
 
     for plat in platforms:
+        claimed_here = False
         try:
+            if not args.dry_run and not args.no_ledger:
+                lk = claim_lock(
+                    canon_id,
+                    "publish",
+                    ttl_minutes=30,
+                    force=args.force,
+                    platform=plat,
+                    channel_id=ch_id,
+                    format_type=bundle.get("format", "short"),
+                    title=args.title or bundle.get("title"),
+                    slug=bundle.get("slug"),
+                )
+                if not lk.get("ok"):
+                    results[plat] = {"ok": False, "platform": plat, "blocked_by_ledger": True, **lk}
+                    all_ok = False
+                    continue
+                claimed_here = True
+
             if plat == "youtube":
                 r = publish_to_youtube(
                     episode=args.episode,
@@ -135,11 +159,31 @@ def main():
             results[plat] = r
             if r.get("ok"):
                 any_ok = True
+                if claimed_here:
+                    complete_checkin(
+                        canon_id,
+                        "publish",
+                        success=True,
+                        new_status="published",
+                        publish_status="Đã lên lịch" if args.publish_at else "Đã đăng",
+                        youtube_url=r.get("url") if plat == "youtube" else None,
+                        facebook_url=r.get("url") if plat == "facebook" else None,
+                        tiktok_status="inbox" if plat == "tiktok" else None,
+                        scheduled_at=args.publish_at,
+                        platform_state={plat: {"ok": True, "url": r.get("url"), "video_id": r.get("video_id"), "scheduled_at": args.publish_at}},
+                    )
             else:
                 all_ok = False
+                if claimed_here:
+                    complete_checkin(canon_id, "publish", success=False, note=str(r.get("error") or "")[:200])
         except Exception as e:
             results[plat] = {"ok": False, "platform": plat, "error": str(e)}
             all_ok = False
+            if claimed_here:
+                try:
+                    complete_checkin(canon_id, "publish", success=False, note=str(e)[:200])
+                except Exception:
+                    pass
 
     record = {
         "timestamp": datetime.datetime.now(datetime.timezone.utc).isoformat(),
