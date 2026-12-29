@@ -776,9 +776,11 @@
           "uploaded_at": "2026-12-14T02:35:25.174216+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "quota_wait": true,
-          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-25T18:30:00+07:00",
+          "uploaded_at": "2026-12-29T16:18:52.932717+00:00"
         }
       }
     },
@@ -798,6 +800,13 @@
           "video_id": "5WMcRCKC0_w",
           "scheduled_at": "2026-12-26T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:35:47.786463+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-26T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T16:19:14.900613+00:00"
         }
       }
     },
@@ -817,6 +826,10 @@
           "video_id": "nqBFw4orkgU",
           "scheduled_at": "2026-12-26T19:00:00+07:00",
           "uploaded_at": "2026-12-15T04:01:07.132130+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-34-dong-goi-1-trang-portfolio-trong-1-buoi-toi\\exports or in content/drive_links.json"
         }
       }
     },
@@ -836,6 +849,10 @@
           "video_id": "pbnF4fV8f3I",
           "scheduled_at": "2026-12-27T11:30:00+07:00",
           "uploaded_at": "2026-12-15T04:01:31.865801+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-35-90-phan-tram-hoc-ai-xem-clip-khong-dung-duoc\\exports or in content/drive_links.json"
         }
       }
     },
@@ -855,6 +872,10 @@
           "video_id": "YGeGhHjaVnY",
           "scheduled_at": "2026-12-27T19:00:00+07:00",
           "uploaded_at": "2026-12-15T04:01:58.421058+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-36-viet-email-de-xuat-khong-dinh-mui-van-ai\\exports or in content/drive_links.json"
         }
       }
     },
@@ -874,6 +895,10 @@
           "video_id": "a2E318S9GPE",
           "scheduled_at": "2026-12-28T11:30:00+07:00",
           "uploaded_at": "2026-12-15T04:02:24.126104+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-37-bay-on-dinh-gia-3-nam-lap-lai-1-nam-kinh-nghiem\\exports or in content/drive_links.json"
         }
       }
     },
@@ -893,6 +918,10 @@
           "video_id": "ZMm9ONRB4-o",
           "scheduled_at": "2026-12-28T19:00:00+07:00",
           "uploaded_at": "2026-12-15T04:02:50.707773+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-38-tu-tao-bo-qa-checklist-truoc-khi-ban-giao-viec\\exports or in content/drive_links.json"
         }
       }
     },
@@ -912,6 +941,10 @@
           "video_id": "TNK3eBdn1gg",
           "scheduled_at": "2026-12-29T11:30:00+07:00",
           "uploaded_at": "2026-12-15T04:03:19.720285+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-39-kinh-te-1-nguoi-solopreneur-2027-ngang-team-10-nguoi\\exports or in content/drive_links.json"
         }
       }
     },
@@ -931,6 +964,10 @@
           "video_id": "omRaCy4y75I",
           "scheduled_at": "2026-12-29T19:00:00+07:00",
           "uploaded_at": "2026-12-15T04:03:49.216602+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-40-sai-lam-dot-tien-api-kiem-soat-chi-phi-ai-duoi-10-do\\exports or in content/drive_links.json"
         }
       }
     },
@@ -950,6 +987,10 @@
           "video_id": "FQGgnNtc_d4",
           "scheduled_at": "2026-12-30T11:30:00+07:00",
           "uploaded_at": "2026-12-15T04:04:19.955623+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-41-hoc-ky-nang-moi-nhanh-gap-3-bang-day-nguoc-ai\\exports or in content/drive_links.json"
         }
       }
     },
@@ -969,6 +1010,10 @@
           "video_id": "ux52BywcBnc",
           "scheduled_at": "2026-12-30T19:00:00+07:00",
           "uploaded_at": "2026-12-28T09:29:04.832661+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-56-tu-dong-noi-form-khach-hang-sang-sheets-telegram\\exports or in content/drive_links.json"
         }
       }
     },
@@ -988,6 +1033,10 @@
           "video_id": "Yo-jMidrt8M",
           "scheduled_at": "2026-12-31T11:30:00+07:00",
           "uploaded_at": "2026-12-28T09:29:31.636511+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-57-ai-trich-xuat-hoa-don-bang-bieu-lon-xon\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1007,6 +1056,10 @@
           "video_id": "twxx_tcoL68",
           "scheduled_at": "2026-12-31T19:00:00+07:00",
           "uploaded_at": "2026-12-28T09:29:47.125688+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-60-cong-thuc-tinh-roi-truoc-khi-lam-tu-dong-hoa\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1026,6 +1079,10 @@
           "video_id": "KKiOVBaKGYs",
           "scheduled_at": "2027-01-01T11:30:00+07:00",
           "uploaded_at": "2026-12-28T09:30:08.611944+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-78-dung-dan-api-key-vao-code-hay-commit-git\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1045,6 +1102,256 @@
           "video_id": "3CKnMz5bm0g",
           "scheduled_at": "2027-01-01T19:00:00+07:00",
           "uploaded_at": "2026-12-28T09:30:35.949888+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-86-bao-gia-theo-gia-tri-thay-vi-theo-gio\\exports or in content/drive_links.json"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-02T11:30:00+07:00",
+      "episode": "LC-42",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách chạy Local LLM bảo mật dữ liệu công ty bằng Ollama & LM Studio (không lộ file mật)",
+      "status": {
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2027-01-02T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T17:09:11.059184+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/QKCOf0fsQo4",
+          "video_id": "QKCOf0fsQo4",
+          "scheduled_at": "2027-01-02T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T17:03:23.323600+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-02T19:00:00+07:00",
+      "episode": "LC-43",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách debug code do AI viết ra: 4 bước thoát vòng lặp sửa chỗ này hỏng chỗ kia",
+      "status": {
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2027-01-02T19:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:09:19.065176+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/l4vEizo0R5Y",
+          "video_id": "l4vEizo0R5Y",
+          "scheduled_at": "2027-01-02T19:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:03:43.827868+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-03T11:30:00+07:00",
+      "episode": "LC-44",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Ngừng prompt kiểu đoán mò: Cách viết bản Spec 1 trang giúp AI làm đúng ngay lượt đầu",
+      "status": {
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2027-01-03T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T17:09:28.254728+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/YqlRw9VYVXE",
+          "video_id": "YqlRw9VYVXE",
+          "scheduled_at": "2027-01-03T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T17:04:03.317631+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-03T19:00:00+07:00",
+      "episode": "LC-45",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách tự xây Micro-tool nội bộ trong 1 buổi chiều để giải quyết nút thắt của team",
+      "status": {
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2027-01-03T19:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:09:36.880103+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/cjX_L4KdV4s",
+          "video_id": "cjX_L4KdV4s",
+          "scheduled_at": "2027-01-03T19:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:04:23.354619+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-04T11:30:00+07:00",
+      "episode": "LC-46",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách cắt một nửa số cuộc họp vô bổ bằng mẫu cập nhật bất đồng bộ (Async) 3 phần",
+      "status": {
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2027-01-04T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T17:09:44.497718+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/b_kFi_fVxnU",
+          "video_id": "b_kFi_fVxnU",
+          "scheduled_at": "2027-01-04T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T17:04:42.910023+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-04T19:00:00+07:00",
+      "episode": "LC-47",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách đóng gói và định giá dịch vụ Retainer hàng tháng cho freelancer & tư vấn độc lập",
+      "status": {
+        "tiktok": {
+          "ok": false,
+          "quota_wait": true,
+          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/gzolPWk_yU8",
+          "video_id": "gzolPWk_yU8",
+          "scheduled_at": "2027-01-04T19:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:05:07.131615+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-05T11:30:00+07:00",
+      "episode": "LC-48",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách xây kho tri thức cá nhân RAG có trích nguồn trong 15 phút bằng NotebookLM",
+      "status": {
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-48-xay-kho-tri-thuc-rag-ca-nhan-co-trich-nguon\\exports or in content/drive_links.json"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/HsRgA68fK9Q",
+          "video_id": "HsRgA68fK9Q",
+          "scheduled_at": "2027-01-05T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T17:05:36.419194+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-05T19:00:00+07:00",
+      "episode": "LC-49",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Ngừng chạy theo leaderboard: Cách tự đánh giá mô hình Open-Weight bằng 10 ca thử thật",
+      "status": {
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-49-danh-gia-mo-hinh-open-weight-khong-tin-mu-leaderboard\\exports or in content/drive_links.json"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/z9h8lj-4Zjw",
+          "video_id": "z9h8lj-4Zjw",
+          "scheduled_at": "2027-01-05T19:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:05:57.978904+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-06T11:30:00+07:00",
+      "episode": "LC-50",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Cách xây con hào sự nghiệp năm 2027: Vì sao giỏi công cụ thôi là chưa đủ?",
+      "status": {
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-50-xay-con-hao-su-nghiep-2027-kho-thay-the\\exports or in content/drive_links.json"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/ruBpqS6bPNU",
+          "video_id": "ruBpqS6bPNU",
+          "scheduled_at": "2027-01-06T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T17:06:17.986894+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-06T19:00:00+07:00",
+      "episode": "LC-51",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "title": "Vì sao chat với AI quá dài lại càng ngơ? Cách xử lý Context Rot bằng khối bàn giao 5 dòng",
+      "status": {
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\loccao\\short\\lc-51-tranh-context-rot-khi-chat-ai-qua-dai\\exports or in content/drive_links.json"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/FyMmrtYajrg",
+          "video_id": "FyMmrtYajrg",
+          "scheduled_at": "2027-01-06T19:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:06:39.730873+00:00"
         }
       }
     }

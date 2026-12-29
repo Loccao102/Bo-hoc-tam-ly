@@ -1004,9 +1004,11 @@
           "uploaded_at": "2026-12-14T02:38:51.377935+00:00"
         },
         "tiktok": {
-          "ok": false,
-          "quota_wait": true,
-          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-26T18:30:00+07:00",
+          "uploaded_at": "2026-12-29T16:16:09.265234+00:00"
         }
       }
     },
@@ -1034,6 +1036,13 @@
           "video_id": "1219996194302532",
           "scheduled_at": "2026-12-27T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:39:10.477666+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-27T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T16:16:32.037291+00:00"
         }
       }
     },
@@ -1079,6 +1088,13 @@
           "video_id": "1659729198967030",
           "scheduled_at": "2026-12-28T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:39:37.124676+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-28T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T16:16:55.494944+00:00"
         }
       }
     },
@@ -1106,6 +1122,13 @@
           "video_id": "2439604906444379",
           "scheduled_at": "2026-12-28T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:39:56.664032+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-28T18:30:00+07:00",
+          "uploaded_at": "2026-12-29T16:17:19.908081+00:00"
         }
       }
     },
@@ -1133,6 +1156,13 @@
           "video_id": "1550942370416280",
           "scheduled_at": "2026-12-29T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:40:17.748131+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2026-12-29T11:30:00+07:00",
+          "uploaded_at": "2026-12-29T16:17:47.560781+00:00"
         }
       }
     },
@@ -1160,6 +1190,10 @@
           "video_id": "1155336997207206",
           "scheduled_at": "2026-12-29T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:40:39.464596+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "Command '['C:\\\\Users\\\\Admin\\\\.gemini\\\\antigravity\\\\plugin_cli_shims\\\\agy-plugin-cli-2649048194\\\\gdrive.CMD', 'readonly', 'ls', '1etVnf0EgHu_9E08AG9jaqdVQ7C8tHZtT', '--max', '0', '--json']' returned non-zero exit status 1."
         }
       }
     },
@@ -1187,6 +1221,10 @@
           "video_id": "2390706895073259",
           "scheduled_at": "2026-12-30T11:30:00+07:00",
           "uploaded_at": "2026-12-14T02:40:58.445897+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "Command '['C:\\\\Users\\\\Admin\\\\.gemini\\\\antigravity\\\\plugin_cli_shims\\\\agy-plugin-cli-2649048194\\\\gdrive.CMD', 'readonly', 'ls', '1aU70CV9Ua3aMgQtLt4EWyvYiNyCJLXbp', '--max', '0', '--json']' returned non-zero exit status 1."
         }
       }
     },
@@ -1214,6 +1252,10 @@
           "video_id": "1900037411153345",
           "scheduled_at": "2026-12-30T18:30:00+07:00",
           "uploaded_at": "2026-12-14T02:41:18.754794+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "Command '['C:\\\\Users\\\\Admin\\\\.gemini\\\\antigravity\\\\plugin_cli_shims\\\\agy-plugin-cli-2649048194\\\\gdrive.CMD', 'readonly', 'ls', '11dHyLJ-iHUTRk3aRVlXZPt5HRCm37YYi', '--max', '0', '--json']' returned non-zero exit status 1."
         }
       }
     },
@@ -1259,6 +1301,13 @@
           "video_id": "1997005438349967",
           "scheduled_at": "2027-01-01T12:00:00+07:00",
           "uploaded_at": "2026-12-15T03:47:44.151855+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2027-01-01T12:00:00+07:00",
+          "uploaded_at": "2026-12-29T16:18:09.493382+00:00"
         }
       }
     },
@@ -1304,6 +1353,10 @@
           "video_id": "4406400402837494",
           "scheduled_at": "2027-01-02T12:00:00+07:00",
           "uploaded_at": "2026-12-15T03:49:41.184976+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\shorts or in content/drive_links.json"
         }
       }
     },
@@ -1331,6 +1384,10 @@
           "video_id": "1025992759949911",
           "scheduled_at": "2027-01-02T20:00:00+07:00",
           "uploaded_at": "2026-12-15T03:50:24.190415+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\long\\bhtl-l08-tam-ly-people-pleaser-luon-noi-khong-sao-dau\\exports\\shorts or in content/drive_links.json"
         }
       }
     },
@@ -1358,6 +1415,13 @@
           "video_id": "2299825434747209",
           "scheduled_at": "2027-01-03T12:00:00+07:00",
           "uploaded_at": "2026-12-15T03:51:28.774724+00:00"
+        },
+        "tiktok": {
+          "ok": true,
+          "url": "https://www.tiktok.com/tiktokstudio/content",
+          "video_id": null,
+          "scheduled_at": "2027-01-03T12:00:00+07:00",
+          "uploaded_at": "2026-12-29T16:18:30.640254+00:00"
         }
       }
     },
@@ -1385,6 +1449,10 @@
           "video_id": "1964188158296616",
           "scheduled_at": "2027-01-03T20:00:00+07:00",
           "uploaded_at": "2026-12-15T03:52:35.590935+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s24-hieu-ung-hao-quang-halo-effect\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1412,6 +1480,10 @@
           "video_id": "1812285516551084",
           "scheduled_at": "2027-01-04T12:00:00+07:00",
           "uploaded_at": "2026-12-15T03:53:44.352735+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s28-loi-quy-ket-co-ban-fundamental-attribution-error\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1457,6 +1529,10 @@
           "video_id": "1502727765344121",
           "scheduled_at": "2027-01-05T12:00:00+07:00",
           "uploaded_at": "2026-12-15T03:55:42.946755+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\shorts or in content/drive_links.json"
         }
       }
     },
@@ -1484,6 +1560,10 @@
           "video_id": "1499579105683622",
           "scheduled_at": "2027-01-05T20:00:00+07:00",
           "uploaded_at": "2026-12-15T03:56:24.247992+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\long\\bhtl-l09-tinh-ban-truong-thanh-im-lang-roi-mat-hut\\exports\\shorts or in content/drive_links.json"
         }
       }
     },
@@ -1511,6 +1591,10 @@
           "video_id": "2033460220659880",
           "scheduled_at": "2027-01-06T12:00:00+07:00",
           "uploaded_at": "2026-12-15T03:57:28.340709+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s31-hieu-ung-google-tri-nho-so\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1538,6 +1622,10 @@
           "video_id": "1145677268232133",
           "scheduled_at": "2027-01-06T20:00:00+07:00",
           "uploaded_at": "2026-12-15T03:58:39.099829+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s36-hieu-ung-ikea-tu-lap-rap-lai-yeu-hon\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1565,6 +1653,10 @@
           "video_id": "2453942015347862",
           "scheduled_at": "2027-01-07T12:00:00+07:00",
           "uploaded_at": "2026-12-25T10:27:43.577699+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s97-nghi-cuoi-tuan-van-met-psychological-detachment\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1592,6 +1684,10 @@
           "video_id": "1506089291585865",
           "scheduled_at": "2027-01-07T20:00:00+07:00",
           "uploaded_at": "2026-12-25T10:27:59.916347+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s98-tin-nhan-cong-viec-ngoai-gio-after-hours\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1619,6 +1715,10 @@
           "video_id": "1829598131651406",
           "scheduled_at": "2027-01-08T12:00:00+07:00",
           "uploaded_at": "2026-12-25T10:28:09.585487+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s99-hieu-ung-ben-franklin-nho-giup-mot-viec-nho\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1646,6 +1746,10 @@
           "video_id": "1113966708326023",
           "scheduled_at": "2027-01-08T20:00:00+07:00",
           "uploaded_at": "2026-12-25T10:28:20.740996+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s100-tro-chuyen-30-giay-voi-nguoi-la-weak-ties\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1673,6 +1777,10 @@
           "video_id": "1497502445043704",
           "scheduled_at": "2027-01-09T12:00:00+07:00",
           "uploaded_at": "2026-12-25T10:28:33.404846+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s101-tiem-can-tiet-kiem-qua-da-tightwad-spendthrift\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1700,6 +1808,10 @@
           "video_id": "1078224108625951",
           "scheduled_at": "2027-01-09T20:00:00+07:00",
           "uploaded_at": "2026-12-25T10:30:44.652761+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s102-luong-hang-xom-tang-lam-ban-buon-hon\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1727,6 +1839,10 @@
           "video_id": "1165648036175566",
           "scheduled_at": "2027-01-10T12:00:00+07:00",
           "uploaded_at": "2026-12-25T10:30:57.473930+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s103-nghich-ly-24-hu-mut-choice-overload\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1754,6 +1870,10 @@
           "video_id": "1209325001437044",
           "scheduled_at": "2027-01-10T20:00:00+07:00",
           "uploaded_at": "2026-12-25T10:31:10.573320+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s104-bay-chon-hoan-hao-maximizer-vs-satisficer\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1781,6 +1901,10 @@
           "video_id": "1357999836433533",
           "scheduled_at": "2027-01-11T12:00:00+07:00",
           "uploaded_at": "2026-12-25T10:31:24.057703+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s105-dien-thoai-up-tren-ban-van-hut-nao-brain-drain\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1808,6 +1932,10 @@
           "video_id": "1405241481556036",
           "scheduled_at": "2027-01-11T20:00:00+07:00",
           "uploaded_at": "2026-12-25T10:31:35.589311+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s106-can-chu-y-attention-residue-da-nhiem\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1835,6 +1963,10 @@
           "video_id": "2757428848008618",
           "scheduled_at": "2027-01-12T12:00:00+07:00",
           "uploaded_at": "2026-12-25T10:31:47.773762+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s107-tu-ngang-chan-minh-self-handicapping\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1862,6 +1994,10 @@
           "video_id": "1042414848288708",
           "scheduled_at": "2027-01-12T20:00:00+07:00",
           "uploaded_at": "2026-12-25T10:32:00.192994+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s108-loi-khen-thong-minh-lam-so-thu-thach\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1889,6 +2025,10 @@
           "video_id": "1690691535881915",
           "scheduled_at": "2027-01-13T12:00:00+07:00",
           "uploaded_at": "2026-12-25T10:32:11.776482+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s109-hoi-chung-ke-gia-mao-impostor-phenomenon\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1916,6 +2056,10 @@
           "video_id": "29723388220647181",
           "scheduled_at": "2027-01-13T20:00:00+07:00",
           "uploaded_at": "2026-12-25T10:32:23.918032+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s110-tu-mang-minh-khong-giup-tien-bo-self-compassion\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1943,6 +2087,10 @@
           "video_id": "nb8dAtlDTTI",
           "scheduled_at": "2027-01-14T12:00:00+07:00",
           "uploaded_at": "2026-12-28T09:27:36.676214+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s111-seen-khong-rep-nao-dau-nhu-nga-xe\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1970,6 +2118,10 @@
           "video_id": "lLFrEE-8ueM",
           "scheduled_at": "2027-01-14T20:00:00+07:00",
           "uploaded_at": "2026-12-28T09:27:51.686447+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s112-sep-nhan-em-oi-ranh-khong-tim-dap-nhanh\\exports or in content/drive_links.json"
         }
       }
     },
@@ -1997,6 +2149,10 @@
           "video_id": "8XbsFc1Dd-k",
           "scheduled_at": "2027-01-15T12:00:00+07:00",
           "uploaded_at": "2026-12-28T09:28:04.928038+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s113-chot-don-12h-dem-dopamine-het-vui\\exports or in content/drive_links.json"
         }
       }
     },
@@ -2024,6 +2180,10 @@
           "video_id": "433bIg--n08",
           "scheduled_at": "2027-01-15T20:00:00+07:00",
           "uploaded_at": "2026-12-28T09:28:21.914279+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s114-khoe-kheo-threads-khien-nguoi-ta-kho-chiu\\exports or in content/drive_links.json"
         }
       }
     },
@@ -2051,6 +2211,195 @@
           "video_id": "1NX64Kt27BQ",
           "scheduled_at": "2027-01-16T12:00:00+07:00",
           "uploaded_at": "2026-12-28T09:28:40.529486+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "error": "No rendered MP4 found locally in C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\bhtl\\short\\bhtl-s115-nhan-tin-muot-gap-ngoai-doi-do-cung\\exports or in content/drive_links.json"
+        }
+      }
+    },
+    {
+      "slot": "2026-12-30T22:00:00+07:00",
+      "episode": "BHTL-SLEEP-01",
+      "format": "longform",
+      "platforms": [
+        "youtube"
+      ],
+      "title": "Tại Sao Não Bộ Cứ Suy Nghĩ Không Ngừng Lúc 2 Giờ Sáng? — Tâm Lý Học Về Sự Buông Lỏng (Nghe Để Ngủ)",
+      "status": {
+        "youtube": {
+          "ok": true,
+          "url": "https://youtu.be/i_rIwc7JLGE",
+          "video_id": "i_rIwc7JLGE",
+          "scheduled_at": "2026-12-30T22:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:03:01.249363+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-16T20:00:00+07:00",
+      "episode": "BHTL-S08",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Thí nghiệm hang cướp Robbers Cave: Hai nhóm người bình thường biến thành kẻ thù trong 5 ngày",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/3504500426388214",
+          "video_id": "3504500426388214",
+          "scheduled_at": "2027-01-16T20:00:00+07:00",
+          "uploaded_at": "2026-12-29T16:14:46.591573+00:00"
+        },
+        "tiktok": {
+          "ok": false,
+          "quota_wait": true,
+          "error": "TikTok Sandbox giới hạn tối đa 5 bản nháp chờ / 24h"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/9fI92bLfdmM",
+          "video_id": "9fI92bLfdmM",
+          "scheduled_at": "2027-01-16T20:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:07:15.027078+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-17T12:00:00+07:00",
+      "episode": "BHTL-S09",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Bất hòa nhận thức (Cognitive Dissonance): Tại sao càng lỡ sai người ta càng cố cãi bảo vệ?",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1187658977302213",
+          "video_id": "1187658977302213",
+          "scheduled_at": "2027-01-17T12:00:00+07:00",
+          "uploaded_at": "2026-12-29T16:15:03.400073+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/qzlE-gfZJz0",
+          "video_id": "qzlE-gfZJz0",
+          "scheduled_at": "2027-01-17T12:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:07:50.619784+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-17T20:00:00+07:00",
+      "episode": "BHTL-S10",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Phẫn nộ lan truyền (Moral Outrage): Vì sao tin gây tức giận lan nhanh hơn tin thật?",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/29865865506381514",
+          "video_id": "29865865506381514",
+          "scheduled_at": "2027-01-17T20:00:00+07:00",
+          "uploaded_at": "2026-12-29T16:15:21.829028+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/urrtwZLtj_8",
+          "video_id": "urrtwZLtj_8",
+          "scheduled_at": "2027-01-17T20:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:08:39.541343+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-18T12:00:00+07:00",
+      "episode": "BHTL-SLEEP-01-S01",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Bộ Não Sáng Mai Sẽ Sáng Suốt Hơn Đêm Nay Gấp Nhiều Lần",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1189101973843520",
+          "video_id": "1189101973843520",
+          "scheduled_at": "2027-01-18T12:00:00+07:00",
+          "uploaded_at": "2026-12-29T16:15:32.618045+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/UfQATswQa_w",
+          "video_id": "UfQATswQa_w",
+          "scheduled_at": "2027-01-18T12:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:08:46.829216+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-18T20:00:00+07:00",
+      "episode": "BHTL-SLEEP-01-S02",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Mọi Công Việc Đều An Toàn Nằm Chờ Bình Minh",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1722169855980281",
+          "video_id": "1722169855980281",
+          "scheduled_at": "2027-01-18T20:00:00+07:00",
+          "uploaded_at": "2026-12-29T16:15:42.411303+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/LiEiMV_JfkI",
+          "video_id": "LiEiMV_JfkI",
+          "scheduled_at": "2027-01-18T20:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:08:54.008513+00:00"
+        }
+      }
+    },
+    {
+      "slot": "2027-01-19T12:00:00+07:00",
+      "episode": "BHTL-SLEEP-01-S03",
+      "format": "short",
+      "platforms": [
+        "youtube",
+        "facebook",
+        "tiktok"
+      ],
+      "title": "Tiếng Thì Thầm Ban Trưa Trở Thành Tiếng Vang Lúc Đêm Khuya",
+      "status": {
+        "facebook": {
+          "ok": true,
+          "url": "https://www.facebook.com/reel/1841089886944331",
+          "video_id": "1841089886944331",
+          "scheduled_at": "2027-01-19T12:00:00+07:00",
+          "uploaded_at": "2026-12-29T16:15:52.389621+00:00"
+        },
+        "youtube": {
+          "ok": true,
+          "url": "https://youtube.com/shorts/fHqgIFJqvhs",
+          "video_id": "fHqgIFJqvhs",
+          "scheduled_at": "2027-01-19T12:00:00+07:00",
+          "uploaded_at": "2026-12-29T17:09:01.681310+00:00"
         }
       }
     }

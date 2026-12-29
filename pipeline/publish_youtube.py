@@ -176,8 +176,9 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
     """Locate episode directory, MP4 (falling back to Google Drive if missing locally), thumbnail, and metadata."""
     ep_dir = None
     target = episode_id_or_slug.strip()
-    sat_match = re.match(r"^([A-Za-z]+-L\d+)-(S\d+)$", target, re.I)
+    sat_match = re.match(r"^([A-Za-z]+-(?:L|SLEEP-?)\d+)-(S\d+)$", target, re.I)
     sat_code = target.upper() if sat_match else None
+    sat_idx = (int(sat_match.group(2)[1:]) - 1) if sat_match else None
     lookup_target = sat_match.group(1) if sat_match else target
 
     direct = resolve_episode_dir(lookup_target)
@@ -188,12 +189,16 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
         legacy_root = ROOT / "episodes"
         if legacy_root.is_dir():
             candidates.extend(Path(d) for d in sorted(glob.glob(str(legacy_root / "*"))))
+        lt_low = lookup_target.lower()
         for d in candidates:
+            if d.name.lower() == lt_low or d.name.lower().startswith(lt_low + "-"):
+                ep_dir = d
+                break
             ej = d / "episode.json"
             if ej.is_file():
                 try:
                     data = json.loads(ej.read_text(encoding="utf-8"))
-                    if str(data.get("id", "")).upper() == lookup_target.upper() or str(data.get("slug", "")).lower() == lookup_target.lower():
+                    if str(data.get("id", "")).upper() == lookup_target.upper() or str(data.get("slug", "")).lower() == lt_low:
                         ep_dir = d
                         break
                 except Exception:
@@ -205,25 +210,31 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
     ep_data = json.loads(ep_json_path.read_text(encoding="utf-8")) if ep_json_path.is_file() else {}
     ep_id_str = sat_code or str(ep_data.get("id") or ep_dir.name)
     exports = (ep_dir / "exports" / "shorts") if sat_code else (ep_dir / "exports")
-    outputs = ep_dir / "outputs"
+    outputs = (ep_dir / "outputs" / "shorts") if sat_code else (ep_dir / "outputs")
     media_dir = exports
+    sat_meta: dict = {}
     if sat_code:
         mp4s = (
             sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and p.name.upper().startswith(sat_code)])
             if exports.is_dir()
             else []
         )
+        if not mp4s and outputs.is_dir():
+            out_all = sorted([p for p in outputs.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
+            if sat_idx is not None and 0 <= sat_idx < len(out_all):
+                mp4s = [out_all[sat_idx]]
+                media_dir = outputs
     else:
         mp4s = (
             sorted([p for p in exports.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
             if exports.is_dir()
             else []
         )
-    if not mp4s and outputs.is_dir():
-        out_mp4s = sorted([p for p in outputs.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
-        if out_mp4s:
-            mp4s = out_mp4s
-            media_dir = outputs
+        if not mp4s and outputs.is_dir():
+            out_mp4s = sorted([p for p in outputs.iterdir() if p.is_file() and p.suffix.lower() == ".mp4" and not p.name.startswith("tmp-")])
+            if out_mp4s:
+                mp4s = out_mp4s
+                media_dir = outputs
     thumbs = (
         sorted([p for p in media_dir.iterdir() if p.is_file() and (p.name.lower().endswith("thumb.png") or p.name.lower().endswith("cover-9x16.png") or p.name.lower().endswith("cover-16x9.png"))])
         if media_dir.is_dir()
@@ -234,7 +245,15 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
     from_drive = False
     if mp4s:
         mp4 = mp4s[0]
-        thumb = thumbs[0] if thumbs else None
+        sib_thumb = mp4.with_name(f"{mp4.stem} - thumb.png")
+        thumb = sib_thumb if sib_thumb.is_file() else (thumbs[0] if thumbs else None)
+        if sat_code:
+            sib_json = mp4.with_suffix(".json")
+            if sib_json.is_file():
+                try:
+                    sat_meta = json.loads(sib_json.read_text(encoding="utf-8"))
+                except Exception:
+                    sat_meta = {}
     elif drive_entry:
         if allow_drive_download:
             mp4, thumb = _fetch_mp4_from_drive(drive_entry, exports)
@@ -249,12 +268,17 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
     pkg = ep_data.get("packaging") or {}
     meta = ep_data.get("meta") or {}
     channel = str(ep_data.get("channel") or "bhtl").strip().lower()
-    fmt = "short" if sat_code else str(ep_data.get("format") or "short").strip().lower()
+    inferred_fmt = "longform" if ep_dir.parent.name.lower() == "long" else "short"
+    fmt = "short" if sat_code else str(ep_data.get("format") or inferred_fmt).strip().lower()
+    if not sat_code and ep_dir.parent.name.lower() == "long" and "sleep" in ep_dir.name.lower():
+        fmt = "longform"
 
     if sat_code:
-        # Derive clean title from satellite short filename ("CODE - Title.mp4")
-        raw_stem = mp4.stem
-        yt_title = raw_stem.split(" - ", 1)[1].strip() if " - " in raw_stem else raw_stem
+        if sat_meta.get("title"):
+            yt_title = str(sat_meta["title"]).strip()
+        else:
+            raw_stem = mp4.stem
+            yt_title = raw_stem.split(" - ", 1)[1].strip() if " - " in raw_stem else raw_stem
     else:
         yt_title = (pkg.get("titleYt") or meta.get("title") or mp4.stem).strip()
     if fmt == "short" and "#shorts" not in yt_title.lower() and len(yt_title) <= 92:
@@ -343,9 +367,13 @@ def load_episode_bundle(episode_id_or_slug: str, allow_drive_download: bool = Tr
             if hashtags:
                 desc_parts.append(str(hashtags).strip())
 
-    description = "\n\n".join(p for p in desc_parts if p).strip()[:4900]
-    social_caption = (short_caption_only or description).strip()[:2200]
-    pin_comment = str(pkg.get("pinComment") or "").strip()
+    if sat_meta.get("caption"):
+        description = str(sat_meta["caption"]).strip()[:4900]
+        social_caption = str(sat_meta["caption"]).strip()[:2200]
+    else:
+        description = "\n\n".join(p for p in desc_parts if p).strip()[:4900]
+        social_caption = (short_caption_only or description).strip()[:2200]
+    pin_comment = str(sat_meta.get("pinned_comment") or pkg.get("pinComment") or "").strip()
 
     ch_cfg_meta = get_channel_config(channel)
     tags = list(ch_cfg_meta.get("tags") or [])
