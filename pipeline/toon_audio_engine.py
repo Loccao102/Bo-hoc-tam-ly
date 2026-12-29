@@ -154,6 +154,40 @@ def _synth_foley(kind: str, sr: int = SR) -> np.ndarray:
         b1 = np.sin(2 * np.pi * 56 * t) * np.exp(-((t - 0.10) ** 2) / 0.0022)
         b2 = np.sin(2 * np.pi * 48 * t) * np.exp(-((t - 0.30) ** 2) / 0.0032) * 0.72
         return ((b1 + b2) * 0.34).astype(np.float32)
+    if kind == "whistle_short":
+        dur = 0.38
+        n = int(sr * dur)
+        t = np.linspace(0, dur, n, endpoint=False)
+        env = np.minimum(1.0, t / 0.015) * np.minimum(1.0, (dur - t) / 0.035)
+        trill = 0.72 + 0.28 * np.sin(2 * np.pi * 32 * t)
+        sig = 0.58 * np.sin(2 * np.pi * 2840 * t) + 0.42 * np.sin(2 * np.pi * 3140 * t)
+        return (sig * trill * env * 0.20).astype(np.float32)
+    if kind == "stadium_swell":
+        dur = 1.25
+        n = int(sr * dur)
+        t = np.linspace(0, dur, n, endpoint=False)
+        noise = rng.normal(0.0, 1.0, n).astype(np.float32)
+        crowd = _lowpass_smooth(noise, 18) - _lowpass_smooth(noise, 140)
+        sub = np.sin(2 * np.pi * 92 * t) * 0.22
+        env = np.sin(np.pi * (t / dur)) ** 1.15
+        return ((crowd * 0.85 + sub) * env * 0.28).astype(np.float32)
+    if kind == "breaking_whoosh":
+        dur = 0.45
+        n = int(sr * dur)
+        t = np.linspace(0, dur, n, endpoint=False)
+        noise = rng.normal(0.0, 1.0, n).astype(np.float32)
+        sweep = (_lowpass_smooth(noise, 16) - _lowpass_smooth(noise, 90)) * np.sin(np.pi * (t / dur)) ** 1.4
+        punch = np.sin(2 * np.pi * np.cumsum(145 * np.exp(-t * 10) + 48) / sr) * np.exp(-t * 9.5)
+        chime = (np.sin(2 * np.pi * 880 * t) + 0.5 * np.sin(2 * np.pi * 1320 * t)) * np.exp(-t * 8.5)
+        return ((sweep * 0.48 + punch * 0.65 + chime * 0.26) * 0.30).astype(np.float32)
+    if kind == "radar_ping":
+        dur = 0.65
+        n = int(sr * dur)
+        t = np.linspace(0, dur, n, endpoint=False)
+        p1 = np.sin(2 * np.pi * 1480 * t) * np.exp(-t * 11.0) * np.minimum(1.0, t / 0.005)
+        t2 = np.maximum(0.0, t - 0.22)
+        p2 = np.where(t >= 0.22, np.sin(2 * np.pi * 1480 * t2) * np.exp(-t2 * 13.0) * 0.42, 0.0)
+        return ((p1 + p2) * 0.22).astype(np.float32)
     return np.zeros(0, dtype=np.float32)
 
 
@@ -187,6 +221,11 @@ def _synth_ambience(kind: str, n: int, sr: int = SR) -> np.ndarray:
     if kind == "study_room":
         noise = rng.normal(0, 1, n).astype(np.float32)
         return (_lowpass_smooth(noise, 260) * 0.032).astype(np.float32)
+    if kind == "stadium_crowd":
+        noise = rng.normal(0, 1, n).astype(np.float32)
+        murmur = _lowpass_smooth(noise, 28) - _lowpass_smooth(noise, 220)
+        swell = 0.72 + 0.28 * np.sin(2 * np.pi * 0.22 * t)
+        return (murmur * swell * 0.055).astype(np.float32)
     return np.zeros(n, dtype=np.float32)
 
 

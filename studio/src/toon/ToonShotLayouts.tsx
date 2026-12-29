@@ -30,7 +30,11 @@ export type ToonShotType =
   | "thought_bubble"
   | "metaphor_scale"
   | "retro_tv_news"
-  | "custom_scene";
+  | "custom_scene"
+  // Geo & Sport Embedded Pro Shots (v6)
+  | "geo_real_map"
+  | "sport_tactical_pitch"
+  | "sport_hero_stage";
 
 export type ToonTransitionType = "cut" | "whip_left" | "whip_right" | "pop_zoom" | "flash" | "iris";
 

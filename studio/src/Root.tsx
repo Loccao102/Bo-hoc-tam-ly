@@ -43,6 +43,7 @@ import {
 import { ToonShotCatalog16x9 } from "./toon/ToonShotCatalog16x9";
 import { ArtDirectorBlindTest16x9 } from "./toon/ArtDirectorBlindTest16x9";
 import { BoEraWardrobeShowcase16x9 } from "./toon/BoEraWardrobeShowcase16x9";
+import { GeoSportArtShowcase16x9, GeoSportBreakingShowcase9x16 } from "./toon/GeoSportArtShowcase";
 
 const bundle = rawBundle as unknown as ActiveEpisodeBundle;
 const longformBundle = rawBundle as unknown as LongformBundle;
@@ -386,6 +387,22 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="GeoSportArtShowcase-16x9"
+        component={GeoSportArtShowcase16x9}
+        durationInFrames={120}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="GeoSportBreakingShowcase-9x16"
+        component={GeoSportBreakingShowcase9x16}
+        durationInFrames={60}
+        fps={30}
+        width={1080}
+        height={1920}
       />
       <Composition
         id="ToonShort-9x16"

@@ -35,7 +35,7 @@ STUDIO_DIR = ROOT / "studio"
 CAST_PRESETS_TS = STUDIO_DIR / "src" / "toon" / "castPresets.ts"
 PUBLIC_AUDIO_DIR = STUDIO_DIR / "public" / "audio"
 
-VALID_CHANNELS = {"vn-history", "vn-lit", "vn-geo"}
+VALID_CHANNELS = {"vn-history", "vn-lit", "vn-geo", "vn-sport"}
 VALID_FORMATS = {"short", "long"}
 VALID_STAGES = {"binh_than_dock", "vu_dai_village", "atlas_studio", "quote_night", "sunset_memorial"}
 VALID_SHOTS = {
@@ -63,10 +63,24 @@ VALID_SHOTS = {
     "metaphor_scale",
     "retro_tv_news",
     "custom_scene",
+    # V6 Geo & Sport Embedded Pro shots
+    "geo_real_map",
+    "sport_tactical_pitch",
+    "sport_hero_stage",
 }
 MAX_SHOT_OVERLAP_RATIO = 0.40
 VALID_TRANSITIONS = {"cut", "whip_left", "whip_right", "pop_zoom", "flash", "iris"}
-VALID_SFX = {"gong", "whoosh", "pop", "boom", "none"}
+VALID_SFX = {
+    "gong",
+    "whoosh",
+    "pop",
+    "boom",
+    "whistle_short",
+    "stadium_swell",
+    "breaking_whoosh",
+    "radar_ping",
+    "none",
+}
 
 FPS = 30
 TAIL_SEC = 0.85
@@ -168,6 +182,12 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
             errors.append(f"[{bid}] shot='metaphor_scale' requires scaleMetaphor object.")
         if shot == "retro_tv_news" and not isinstance(b.get("tvNews"), dict):
             errors.append(f"[{bid}] shot='retro_tv_news' requires tvNews object.")
+        if shot == "geo_real_map" and not isinstance(b.get("geoRealMap"), dict):
+            errors.append(f"[{bid}] shot='geo_real_map' requires geoRealMap object.")
+        if shot == "sport_tactical_pitch" and not isinstance(b.get("sportPitch"), dict):
+            errors.append(f"[{bid}] shot='sport_tactical_pitch' requires sportPitch object.")
+        if shot == "sport_hero_stage" and not isinstance(b.get("sportHero"), dict):
+            errors.append(f"[{bid}] shot='sport_hero_stage' requires sportHero object.")
 
         sfx = str(b.get("sfx") or "none")
         if sfx not in VALID_SFX:
@@ -203,7 +223,7 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
 
         # Check cast presets
         actors = b.get("actors") or []
-        has_special_cast = any(isinstance(b.get(k), dict) for k in ("splitVs", "pipHost", "chapterCard", "chalkboard", "timeline", "relationGraph", "chartHost", "archiveDesk", "tribunal", "chase", "thought", "scaleMetaphor", "tvNews")) or isinstance(b.get("panels"), list) or bool(b.get("customScene")) or bool(b.get("crowdPreset")) or bool(b.get("peepholeLabel"))
+        has_special_cast = any(isinstance(b.get(k), dict) for k in ("splitVs", "pipHost", "chapterCard", "chalkboard", "timeline", "relationGraph", "chartHost", "archiveDesk", "tribunal", "chase", "thought", "scaleMetaphor", "tvNews", "geoRealMap", "sportPitch", "sportHero")) or isinstance(b.get("panels"), list) or bool(b.get("customScene")) or bool(b.get("crowdPreset")) or bool(b.get("peepholeLabel"))
         if not actors and not map_spec and not has_special_cast:
             warnings.append(f"[{bid}] Beat has neither actors[] nor map.")
         for ai, act in enumerate(actors):
@@ -1249,8 +1269,8 @@ def main() -> None:
     ap.add_argument("toon_json", help="Path to episode toon.json bundle")
     ap.add_argument("--voice", default="Hải Đăng", help="Single storyteller voice/role (default: Hải Đăng; supports nu_bac, nu_trung, nu_nam, nam_nam, nam_trung, nam_bac_ke or any VieNeu preset)")
     ap.add_argument("--voice-mode", default="storyteller", choices=("storyteller", "multi"), help="storyteller (default): 1 cohesive narrator voice for entire episode; multi: allow per-line voice switching")
-    ap.add_argument("--speed", type=float, default=1.09, help="Pitch-preserving speed multiplier (default: 1.09)")
-    ap.add_argument("--pitch", type=float, default=1.015, help="Pitch multiplier (default: 1.015)")
+    ap.add_argument("--speed", type=float, default=None, help="Pitch-preserving speed multiplier (default: 1.16 for vn-sport, 1.09 for other channels)")
+    ap.add_argument("--pitch", type=float, default=None, help="Pitch multiplier (default: 1.02 for vn-sport, 1.015 for other channels)")
     ap.add_argument("--temperature", type=float, default=0.54, help="VieNeu-TTS temperature (default: 0.54)")
     ap.add_argument("--precision", default="fp32", choices=("fp32", "int8"))
     ap.add_argument("--concurrency", type=int, default=6, help="Remotion render concurrency")
@@ -1298,15 +1318,18 @@ def main() -> None:
     if args.qa_only:
         return
 
-    # 2. Build Audio + Lip-Sync + Props
+    # 2. Build Audio + Lip-Sync + Props (channel-aware energetic voice cadence for vn-sport!)
+    ch = str(bundle.get("channel") or "")
+    eff_speed = args.speed if args.speed is not None else (1.16 if ch == "vn-sport" else 1.09)
+    eff_pitch = args.pitch if args.pitch is not None else (1.02 if ch == "vn-sport" else 1.015)
     render_bundle, props_path = build_render_bundle(
         bundle=bundle,
         ep_dir=ep_dir,
         skip_tts=args.skip_tts,
         no_sfx=args.no_sfx,
         voice_name=args.voice,
-        speed=args.speed,
-        pitch=args.pitch,
+        speed=eff_speed,
+        pitch=eff_pitch,
         temperature=args.temperature,
         precision=args.precision,
         voice_mode=args.voice_mode,

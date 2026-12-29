@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Audio, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont as loadBeVietnam } from "@remotion/google-fonts/BeVietnamPro";
 import { loadFont as loadNotoSerif } from "@remotion/google-fonts/NotoSerif";
-import { ChubbyStickRig, ToonAction, ToonMood, ToonProp, ToonViseme } from "./ChubbyStickRig";
+import { ChubbyStickRig, ToonAction, ToonCharacterView, ToonMood, ToonProp, ToonViseme } from "./ChubbyStickRig";
 import { CartoonStageBackdrop, ComicImpactBurst, ComicSpeedLines, ReactionPop, SpeechBubble, StagePreset } from "./CartoonStage";
 import { DustPuffs, QuoteQuizNightStage, SunsetMemorialStage } from "./VhS11Stages";
 import { ToonChannelId, resolveToonCast } from "./castPresets";
@@ -45,6 +45,14 @@ import {
 import { VlL01LoGachCu, VlL01LoGachKetSuong, VlL01NhaBaKien, VlL01SoDoVuDai } from "./episodes/VlL01CustomScenes";
 import { ToonWorldStage, hasWorldStage } from "./ToonWorldStages";
 import { ToonUniqueComposition, resolveProgressiveAction } from "./ToonUniqueCompositions";
+import {
+  ToonGeoRealMapShot,
+  ToonGeoRealMapSpec,
+  ToonSportHeroStage,
+  ToonSportHeroStageSpec,
+  ToonSportPitchShot,
+  ToonSportPitchSpec,
+} from "./ToonGeoSportShots";
 
 loadBeVietnam("normal", { weights: ["600", "700", "800", "900"], subsets: ["latin", "vietnamese"] });
 loadNotoSerif("normal", { weights: ["700", "900"], subsets: ["latin", "vietnamese"] });
@@ -60,6 +68,7 @@ export interface ToonActorSpec {
   y?: number;
   scale?: number;
   facing?: 1 | -1;
+  headView?: ToonCharacterView;
   mood?: ToonMood;
   action?: ToonAction;
   prop?: ToonProp;
@@ -144,6 +153,10 @@ export interface ToonBeatSpec {
   imageSrc?: string;
   propHint?: string;
   actorArcs?: Array<{ act2Action?: ToonAction; act3Action?: ToonAction; driftX?: number }>;
+  /** V6 Embedded Pro Geo & Sport Shots */
+  geoRealMap?: ToonGeoRealMapSpec;
+  sportPitch?: ToonSportPitchSpec;
+  sportHero?: ToonSportHeroStageSpec;
   /** V4 Era Wardrobe & Peeking Cow Cameo ("Bò xuyên không nhòm chuyện") */
   era?: ToonEraId;
   cameoPeek?: {
@@ -412,6 +425,7 @@ export const ToonEpisodePlayer: React.FC<{
           y={ay}
           scale={aScale}
           facing={isOutroCtaBeat && isLong ? 1 : act.facing ?? 1}
+          headView={act.headView}
           mood={act.mood ?? "idle"}
           action={dynAction}
           prop={act.prop ?? "none"}
@@ -470,6 +484,44 @@ export const ToonEpisodePlayer: React.FC<{
       if (beat.customScene === "vl_l01_lo_gach_ket_suong") return <VlL01LoGachKetSuong localFrame={localFrame} width={width} height={height} />;
       if (beat.customScene === "vl_l01_nha_ba_kien") return <VlL01NhaBaKien localFrame={localFrame} width={width} height={height} computeViseme={computeViseme} showTitle={false} />;
       if (beat.customScene === "vl_l01_so_do_vu_dai") return <VlL01SoDoVuDai localFrame={localFrame} width={width} height={height} />;
+    }
+
+    // === V6 Embedded Pro Geo & Sport Shots ===
+    if (shot === "geo_real_map" && beat.geoRealMap) {
+      return (
+        <ToonGeoRealMapShot
+          theme={theme}
+          spec={beat.geoRealMap}
+          localFrame={localFrame}
+          width={width}
+          height={height}
+          computeViseme={computeViseme}
+        />
+      );
+    }
+    if (shot === "sport_tactical_pitch" && beat.sportPitch) {
+      return (
+        <ToonSportPitchShot
+          theme={theme}
+          spec={beat.sportPitch}
+          localFrame={localFrame}
+          width={width}
+          height={height}
+          computeViseme={computeViseme}
+        />
+      );
+    }
+    if (shot === "sport_hero_stage" && beat.sportHero) {
+      return (
+        <ToonSportHeroStage
+          spec={beat.sportHero}
+          localFrame={localFrame}
+          width={width}
+          height={height}
+          computeViseme={computeViseme}
+          fallbackActors={beat.actors}
+        />
+      );
     }
 
     // === V3 Edutainment Shots ===
@@ -535,6 +587,7 @@ export const ToonEpisodePlayer: React.FC<{
               y={cuY}
               scale={cuScale}
               facing={hero.facing ?? 1}
+              headView={hero.headView}
               mood={hero.mood ?? "shocked"}
               action={hero.action ?? "talk"}
               prop={hero.prop ?? "none"}
@@ -703,6 +756,9 @@ export const ToonEpisodePlayer: React.FC<{
     "metaphor_scale",
     "retro_tv_news",
     "custom_scene",
+    "geo_real_map",
+    "sport_tactical_pitch",
+    "sport_hero_stage",
   ]);
 
   const renderCard = () => {
@@ -778,6 +834,9 @@ export const ToonEpisodePlayer: React.FC<{
       "retro_tv_news",
       "flashback_sepia",
       "side_scroll_chase",
+      "geo_real_map",
+      "sport_tactical_pitch",
+      "sport_hero_stage",
     ]).has(shot) ||
     beat.customScene === "vl_l01_lo_gach_cu" ||
     beat.customScene === "vl_l01_lo_gach_ket_suong" ||
@@ -954,7 +1013,17 @@ export const ToonEpisodePlayer: React.FC<{
       {/* V4 SIGNATURE RUNNING GAG: Peeking Period-Costumed Cow Cameo! (Hidden on right side during 16:9 Outro Card) */}
       {beat.cameoPeek && !isChapterCard && !(isOutroCtaBeat && isLong && beat.cameoPeek.side === "right") && (() => {
         const cp = beat.cameoPeek;
-        const useEra: ToonEraId = cp.era || beat.era || bundle.era || (bundle.channel === "vn-history" ? "tran_dynasty" : bundle.channel === "vn-lit" ? "vu_dai_1940" : "modern_geo");
+        const useEra: ToonEraId =
+          cp.era ||
+          beat.era ||
+          bundle.era ||
+          (bundle.channel === "vn-history"
+            ? "tran_dynasty"
+            : bundle.channel === "vn-lit"
+            ? "vu_dai_1940"
+            : bundle.channel === "vn-sport"
+            ? "modern_sport"
+            : "modern_geo");
         const cowCfg = resolveCowForEra(useEra, cp.label);
         const startF = cp.delayFrames ?? 18;
         const pop = spring({ frame: Math.max(0, localFrame - startF), fps, config: { damping: 11, stiffness: 145 } });

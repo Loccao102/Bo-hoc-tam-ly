@@ -34,7 +34,8 @@ export type VisualModuleType =
   | "PowerDiagram"
   | "ComicPanel"
   | "DoodleComic"
-  | "GeoCrossSection";
+  | "GeoCrossSection"
+  | "GeoBreakingNews";
 
 export type CowMood =
   | "strategist"

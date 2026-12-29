@@ -25,7 +25,13 @@ export type ToonAction =
   | "panic_wave"
   | "nod"
   | "shrug"
-  | "bow";
+  | "bow"
+  | "siuuu"
+  | "bicycle_kick"
+  | "freekick_stance"
+  | "trophy_lift"
+  | "coach_tactic"
+  | "knee_slide";
 
 export type ToonHat =
   | "none"
@@ -38,7 +44,8 @@ export type ToonHat =
   | "mu_luoi_trai"
   | "toc_dai"
   | "mu_canh_chuon"
-  | "mu_mong_co";
+  | "mu_mong_co"
+  | "gaming_headset";
 
 export type ToonProp =
   | "none"
@@ -54,7 +61,14 @@ export type ToonProp =
   | "pointer"
   | "wine_jug"
   | "hoe"
-  | "imperial_seal";
+  | "imperial_seal"
+  | "football"
+  | "tactics_board"
+  | "golden_ball"
+  | "ucl_trophy"
+  | "whistle"
+  | "compass"
+  | "magnifying_glass";
 
 export interface ChubbyStickConfig {
   id?: string;
@@ -85,10 +99,20 @@ export interface ChubbyStickConfig {
   glasses?: boolean;
   mustache?: "none" | "scholar" | "villager" | "royal";
   beard?: boolean;
+  beardStyle?: "none" | "long" | "trimmed" | "goatee";
   scarfColor?: string;
   blush?: boolean;
-  /** Distinct traditional collar / sash style */
-  outfitStyle?: "ao_giao_linh" | "ao_ba_ba" | "explorer_vest" | "royal_robe" | "soldier_armor" | "tunic";
+  /** Distinct traditional or sports collar / sash / kit style */
+  outfitStyle?:
+    | "ao_giao_linh"
+    | "ao_ba_ba"
+    | "explorer_vest"
+    | "royal_robe"
+    | "soldier_armor"
+    | "tunic"
+    | "football_jersey"
+    | "coach_suit"
+    | "esports_jersey";
   /** Text rendered on held flag prop */
   flagText?: string;
   /** Unmistakable character identity & silhouette traits (Art Director pass) */
@@ -98,8 +122,23 @@ export interface ChubbyStickConfig {
   teethStyle?: "normal" | "bared_white" | "buck";
   chestTattoo?: boolean;
   jowls?: boolean;
-  hairStyle?: "none" | "spiky_wild" | "frizzy_bun";
+  hairStyle?:
+    | "none"
+    | "spiky_wild"
+    | "frizzy_bun"
+    | "cr7_spiky_2008"
+    | "cr7_undercut_2014"
+    | "cr7_noodle_2017"
+    | "bald_shiny"
+    | "messi_short"
+    | "faker_bowl";
   shoulderTowel?: boolean;
+  /** Sports kit / jersey personalization */
+  jerseyNumber?: string;
+  jerseyName?: string;
+  jerseyStripes?: "none" | "vertical" | "collar_gold" | "vn_star" | "t1_chevron" | "mu_collar";
+  shortsColor?: string;
+  crestColor?: string;
 }
 
 export type ToonCharacterView = "front" | "three_quarter" | "side" | "back";
@@ -445,6 +484,127 @@ const CartoonProp: React.FC<{
     );
   }
 
+  if (prop === "football") {
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 12})`}>
+        <circle cx={0} cy={0} r={19} fill="#FFFFFF" stroke={inkColor} strokeWidth={4.4} />
+        {/* Classic central black pentagon + radiating seams */}
+        <polygon points="0,-7 7,-2 4,6 -4,6 -7,-2" fill="#18181B" stroke={inkColor} strokeWidth={1.6} strokeLinejoin="round" />
+        <line x1={0} y1={-7} x2={0} y2={-18} stroke={inkColor} strokeWidth={2.2} />
+        <line x1={7} y1={-2} x2={17} y2={-6} stroke={inkColor} strokeWidth={2.2} />
+        <line x1={4} y1={6} x2={12} y2={15} stroke={inkColor} strokeWidth={2.2} />
+        <line x1={-4} y1={6} x2={-12} y2={15} stroke={inkColor} strokeWidth={2.2} />
+        <line x1={-7} y1={-2} x2={-17} y2={-6} stroke={inkColor} strokeWidth={2.2} />
+        {/* Edge black panel hints */}
+        <path d="M -5 -18 L 0 -14 L 5 -18 Z" fill="#18181B" />
+        <path d="M 15 -10 L 13 -4 L 18 -3 Z" fill="#18181B" />
+        <path d="M -15 -10 L -13 -4 L -18 -3 Z" fill="#18181B" />
+        {/* Crisp gloss arc */}
+        <path d="M -10 -11 Q -4 -15 3 -13" fill="none" stroke="#FFFFFF" strokeWidth={2.6} strokeLinecap="round" opacity={0.85} />
+      </g>
+    );
+  }
+
+  if (prop === "ucl_trophy") {
+    const glint = 0.72 + Math.sin(frame * 0.25) * 0.28;
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 36})`}>
+        {/* Oversized iconic "Big Ears" (Tai Voi) handles */}
+        <path d="M -16 -22 C -46 -30, -48 8, -22 14 C -36 4, -34 -16, -15 -14 Z" fill="#E2E8F0" stroke={inkColor} strokeWidth={4} strokeLinejoin="round" />
+        <path d="M 16 -22 C 46 -30, 48 8, 22 14 C 36 4, 34 -16, 15 -14 Z" fill="#E2E8F0" stroke={inkColor} strokeWidth={4} strokeLinejoin="round" />
+        {/* Main silver chalice body */}
+        <path d="M -20 -34 L 20 -34 C 22 -4, 14 14, 7 22 L -7 22 C -14 14, -22 -4, -20 -34 Z" fill="#F1F5F9" stroke={inkColor} strokeWidth={4.2} strokeLinejoin="round" />
+        {/* Metallic shading band */}
+        <path d="M 4 -32 L 16 -32 C 17 -6, 11 10, 5 18 L 2 18 C 6 8, 7 -8, 4 -32 Z" fill="#94A3B8" opacity={0.62} />
+        <line x1={-10} y1={-28} x2={-7} y2={12} stroke="#FFFFFF" strokeWidth={4} strokeLinecap="round" opacity={0.9} />
+        {/* Rim & stepped pedestal */}
+        <ellipse cx={0} cy={-34} rx={21} ry={5.5} fill="#CBD5E1" stroke={inkColor} strokeWidth={3.6} />
+        <rect x={-10} y={21} width={20} height={8} rx={2} fill="#CBD5E1" stroke={inkColor} strokeWidth={3.4} />
+        <path d="M -18 29 L 18 29 L 22 40 L -22 40 Z" fill="#1E293B" stroke={inkColor} strokeWidth={3.8} strokeLinejoin="round" />
+        <rect x={-12} y={32} width={24} height={4} rx={1} fill="#FBBF24" />
+        {/* Championship sparkles */}
+        <path d="M -28 -42 L -25 -34 L -17 -31 L -25 -28 L -28 -20 L -31 -28 L -39 -31 L -31 -34 Z" fill="#FEF08A" opacity={glint} />
+        <path d="M 28 -44 L 30 -39 L 35 -37 L 30 -35 L 28 -30 L 26 -35 L 21 -37 L 26 -39 Z" fill="#FFFFFF" opacity={glint} />
+      </g>
+    );
+  }
+
+  if (prop === "golden_ball") {
+    const glint = 0.7 + Math.cos(frame * 0.24) * 0.3;
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 26})`}>
+        {/* Faceted pyrite pedestal */}
+        <path d="M -18 24 L -12 8 L 12 8 L 18 24 Z" fill="#92400E" stroke={inkColor} strokeWidth={4} strokeLinejoin="round" />
+        <path d="M -12 8 L 0 24 L 12 8 Z" fill="#B45309" />
+        <rect x={-9} y={14} width={18} height={6} rx={1.5} fill="#FDE047" stroke={inkColor} strokeWidth={2} />
+        {/* Lustrous golden football sphere */}
+        <circle cx={0} cy={-8} r={20} fill="#F59E0B" stroke={inkColor} strokeWidth={4.4} />
+        <circle cx={-4} cy={-12} r={14} fill="#FBBF24" opacity={0.78} />
+        <path d="M -14 -8 Q 0 -16 14 -8 M -12 2 Q 0 -4 12 2 M 0 -27 Q -7 -8 0 11 M 0 -27 Q 7 -8 0 11" fill="none" stroke="#92400E" strokeWidth={2} opacity={0.65} />
+        <ellipse cx={-7} cy={-16} rx={6} ry={3.5} fill="#FEF9C3" transform="rotate(-28 -7 -16)" />
+        {/* Golden star sparkle */}
+        <path d="M 20 -26 L 22 -20 L 28 -18 L 22 -16 L 20 -10 L 18 -16 L 12 -18 L 18 -20 Z" fill="#FEF08A" opacity={glint} />
+      </g>
+    );
+  }
+
+  if (prop === "tactics_board") {
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 12}) rotate(-10)`}>
+        <rect x={-21} y={-27} width={42} height={54} rx={5} fill="#065F46" stroke={inkColor} strokeWidth={4.2} />
+        {/* Clipboard metal clip */}
+        <rect x={-10} y={-31} width={20} height={8} rx={2.5} fill="#CBD5E1" stroke={inkColor} strokeWidth={3} />
+        {/* White pitch outline */}
+        <rect x={-16} y={-20} width={32} height={42} fill="none" stroke="#ECFDF5" strokeWidth={1.8} opacity={0.9} />
+        <line x1={-16} y1={1} x2={16} y2={1} stroke="#ECFDF5" strokeWidth={1.6} opacity={0.85} />
+        <circle cx={0} cy={1} r={5.5} fill="none" stroke="#ECFDF5" strokeWidth={1.5} opacity={0.85} />
+        {/* Tactical markers & red arrow */}
+        <circle cx={-8} cy={12} r={3} fill="#38BDF8" />
+        <circle cx={8} cy={12} r={3} fill="#38BDF8" />
+        <path d="M -8 10 Q -2 -2 6 -11" fill="none" stroke="#FACC15" strokeWidth={2.5} strokeDasharray="3 2" />
+        <polygon points="8,-14 2,-10 7,-7" fill="#FACC15" />
+        <text x={-9} y={-8} fill="#F87171" fontSize={9} fontWeight={900}>X</text>
+      </g>
+    );
+  }
+
+  if (prop === "whistle") {
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 6}) rotate(-18)`}>
+        <path d="M -18 -4 L 4 -4 C 14 -4, 18 4, 14 12 C 10 19, -2 19, -6 10 L -18 4 Z" fill="#E2E8F0" stroke={inkColor} strokeWidth={3.8} strokeLinejoin="round" />
+        <circle cx={5} cy={6} r={4.5} fill="#475569" stroke={inkColor} strokeWidth={2.2} />
+        <circle cx={-20} cy={0} r={5} fill="none" stroke="#FACC15" strokeWidth={3} />
+      </g>
+    );
+  }
+
+  if (prop === "compass") {
+    const needleRot = Math.sin(frame * 0.14) * 18 - 25;
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 12})`}>
+        <circle cx={0} cy={-24} r={5.5} fill="none" stroke="#D97706" strokeWidth={3.5} />
+        <circle cx={0} cy={0} r={20} fill="#D97706" stroke={inkColor} strokeWidth={4.2} />
+        <circle cx={0} cy={0} r={14.5} fill="#FFFBEB" stroke={inkColor} strokeWidth={2.5} />
+        <g transform={`rotate(${needleRot})`}>
+          <polygon points="0,-11 4,0 -4,0" fill="#DC2626" />
+          <polygon points="0,11 4,0 -4,0" fill="#1E3A8A" />
+          <circle cx={0} cy={0} r={2.8} fill="#1A1411" />
+        </g>
+      </g>
+    );
+  }
+
+  if (prop === "magnifying_glass") {
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 12}) rotate(-24)`}>
+        <rect x={-4.5} y={14} width={9} height={24} rx={4} fill="#78350F" stroke={inkColor} strokeWidth={3.8} />
+        <circle cx={0} cy={-4} r={19} fill="rgba(125, 211, 252, 0.48)" stroke="#D97706" strokeWidth={6} />
+        <circle cx={0} cy={-4} r={21} fill="none" stroke={inkColor} strokeWidth={3.8} />
+        <path d="M -10 -12 Q -3 -18 6 -14" fill="none" stroke="#FFFFFF" strokeWidth={3.5} strokeLinecap="round" opacity={0.9} />
+      </g>
+    );
+  }
+
   // pointer (aims outward away from face/glasses toward board or photo!)
   return (
     <g transform={`translate(${hand.x}, ${hand.y}) rotate(36)`}>
@@ -556,6 +716,7 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
   const realFrame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const frame = frameOverride ?? realFrame;
+  const uid = React.useId().replace(/:/g, "");
 
   const {
     skinColor = "#FFF3DF",
@@ -573,6 +734,7 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
     glasses = false,
     mustache = "none",
     beard = false,
+    beardStyle,
     scarfColor,
     blush = true,
     outfitStyle = "tunic",
@@ -586,7 +748,14 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
     jowls = false,
     hairStyle = "none",
     shoulderTowel = false,
+    jerseyNumber,
+    jerseyName,
+    jerseyStripes = "none",
+    shortsColor,
+    crestColor,
   } = config;
+  const resolvedBeardStyle = beardStyle ?? (beard ? "long" : "none");
+  const textUnflip = facing === -1 ? "scale(-1, 1)" : undefined;
 
   // Breathing & secondary motion
   const breath = Math.sin(frame * 0.11 + seed * 1.7);
@@ -681,6 +850,71 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
     leftHand = { x: 18, y: -76 };
     rightHand = { x: 30, y: -76 };
     dynHeadTilt += 12;
+  } else if (action === "siuuu") {
+    // Two-phase Ronaldo SIUUU: airborne launch (0..13) -> iconic wide power landing (14+)
+    if (frame < 14) {
+      const arc = Math.sin((frame / 14) * Math.PI);
+      jumpLift = 12 + arc * 54 * intensity;
+      bodyY -= jumpLift;
+      bodyTilt = 6;
+      leftFoot = { x: -hipW - 6, y: -jumpLift * 0.65 };
+      rightFoot = { x: hipW + 10, y: -jumpLift * 0.8 };
+      leftHand = { x: -16, y: -112 - jumpLift * 0.55 };
+      rightHand = { x: 20, y: -116 - jumpLift * 0.55 };
+      squashY = 1.1;
+      squashX = 0.91;
+    } else {
+      const landPop = spring({ frame: frame - 14, fps, config: { damping: 10, stiffness: 165 } });
+      bodyY += interpolate(landPop, [0, 1], [10, 4]);
+      bodyTilt = -5;
+      dynHeadTilt += -9;
+      squashX = interpolate(landPop, [0, 1], [1.14, 1.07]);
+      squashY = interpolate(landPop, [0, 1], [0.89, 0.95]);
+      leftFoot = { x: -hipW - 32, y: 0 };
+      rightFoot = { x: hipW + 32, y: 0 };
+      leftHand = { x: -shoulderW - 56, y: -36 };
+      rightHand = { x: shoulderW + 56, y: -36 };
+    }
+  } else if (action === "bicycle_kick") {
+    jumpLift = 64 * intensity;
+    bodyY -= jumpLift;
+    bodyTilt = -104;
+    dynHeadTilt += 14;
+    leftFoot = { x: -18, y: -42 };
+    rightFoot = { x: 48, y: -114 };
+    leftHand = { x: -shoulderW - 30, y: -78 };
+    rightHand = { x: shoulderW + 24, y: -92 };
+    squashY = 1.07;
+    squashX = 0.94;
+  } else if (action === "freekick_stance") {
+    leftFoot = { x: -hipW - 24, y: 0 };
+    rightFoot = { x: hipW + 24, y: 0 };
+    bodyTilt = 3;
+    dynHeadTilt += 3;
+    leftHand = { x: -shoulderW - 22, y: -38 + breath * 2 };
+    rightHand = { x: shoulderW + 22, y: -38 + breath * 2 };
+  } else if (action === "trophy_lift") {
+    bodyY -= 4;
+    dynHeadTilt += -6;
+    squashY = 1.05;
+    squashX = 0.96;
+    const sway = Math.sin(frame * 0.16) * 4;
+    leftHand = { x: -34, y: -206 + sway };
+    rightHand = { x: 34, y: -206 + sway };
+  } else if (action === "coach_tactic") {
+    const g = Math.sin(frame * 0.24 + seed);
+    bodyTilt = 5;
+    dynHeadTilt += g * 4;
+    leftHand = { x: -shoulderW - 16, y: -76 };
+    rightHand = { x: shoulderW + 42 + g * 8, y: -112 + Math.cos(frame * 0.26) * 10 };
+  } else if (action === "knee_slide") {
+    bodyY += 26;
+    bodyTilt = -12;
+    dynHeadTilt += -8;
+    leftFoot = { x: -58, y: -2 };
+    rightFoot = { x: -26, y: 0 };
+    leftHand = { x: -shoulderW - 42, y: -96 };
+    rightHand = { x: shoulderW + 42, y: -102 };
   }
 
   // Resolve 360-degree character view angle cleanly before torso geometry
@@ -713,7 +947,7 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
   const legLen = 36;
   const lArmIK = solveTwoBoneIK(lShoulder, leftHand, armLen, armLen, 1);
   const rArmIK = solveTwoBoneIK(rShoulder, rightHand, armLen, armLen, isMoving ? 1 : -1);
-  const lLegIK = solveTwoBoneIK(lHip, leftFoot, legLen, legLen, -1);
+  const lLegIK = solveTwoBoneIK(lHip, leftFoot, legLen, legLen, isMoving ? -1 : 1);
   const rLegIK = solveTwoBoneIK(rHip, rightFoot, legLen, legLen, isMoving ? -1 : 1);
 
   // Automatic deterministic eye blink (natural ~3.2s rhythm)
@@ -721,12 +955,32 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
   const isBlinking =
     blinkCycle >= 91 && blinkCycle <= 94 && mood !== "shocked" && mood !== "sweat_panic";
 
-  const activePropHand = propHand === "left" ? lArmIK.end : rArmIK.end;
+  const activePropHand =
+    action === "trophy_lift" && (prop === "ucl_trophy" || prop === "golden_ball")
+      ? { x: 0, y: -214 }
+      : action === "coach_tactic" && prop === "tactics_board"
+      ? lArmIK.end
+      : propHand === "left"
+      ? lArmIK.end
+      : rArmIK.end;
   const scarfWave = Math.sin(frame * 0.16 + seed) * 10;
   const shadowScale = Math.max(0.48, 1 - jumpLift / 110);
+  const torsoD = beanTorsoPath(shoulderY, hipY, torsoHalfW, bellyBulge);
+  const siuuuLanded = action === "siuuu" && frame >= 14;
+  const isJersey = outfitStyle === "football_jersey";
+  const jerseyInk =
+    bodyColor.toUpperCase() === "#FFFFFF" || bodyColor.toUpperCase() === "#F8FAFC"
+      ? "#0F172A"
+      : "#FFFFFF";
 
   return (
     <g transform={`translate(${x}, ${y}) scale(${scale * facing}, ${scale * heightScale})`}>
+      <defs>
+        <clipPath id={`torso-clip-${uid}`}>
+          <path d={torsoD} />
+        </clipPath>
+      </defs>
+
       {/* Ground Contact Shadow */}
       {!hideShadow && (
         <ellipse
@@ -738,6 +992,47 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
         />
       )}
 
+      {/* SIUUU Power Landing Shockwave & Energy Spikes */}
+      {siuuuLanded && (
+        <g>
+          <ellipse cx={0} cy={6} rx={96} ry={18} fill="none" stroke="#FDE047" strokeWidth={5} opacity={0.85} />
+          <ellipse cx={0} cy={6} rx={124} ry={24} fill="none" stroke="#FFFFFF" strokeWidth={3.5} strokeDasharray="16 10" opacity={0.72} />
+          {[-95, -62, 62, 95].map((sx, si) => (
+            <path
+              key={si}
+              d={`M ${sx * 0.72} 2 L ${sx} -18 L ${sx * 0.84} 4 Z`}
+              fill="#FDE047"
+              stroke={inkColor}
+              strokeWidth={2.2}
+              strokeLinejoin="round"
+            />
+          ))}
+        </g>
+      )}
+
+      {/* Knee Slide Turf Spray Puffs */}
+      {action === "knee_slide" && (
+        <g opacity={0.88}>
+          <path d="M -24 2 Q -56 -14 -82 -4 Q -62 6 -28 8 Z" fill="#A3E635" stroke={inkColor} strokeWidth={2.5} />
+          <circle cx={-74} cy={-12} r={5} fill="#ECFCCB" />
+          <circle cx={-90} cy={-4} r={3.5} fill="#84CC16" />
+        </g>
+      )}
+
+      {/* Bicycle Kick Swoop Arc & Airborne Ball */}
+      {action === "bicycle_kick" && (
+        <g>
+          <path d="M -52 -164 A 92 92 0 0 1 78 -174" fill="none" stroke="#38BDF8" strokeWidth={8} strokeLinecap="round" opacity={0.8} />
+          <path d="M -38 -154 A 78 78 0 0 1 66 -166" fill="none" stroke="#FDE047" strokeWidth={4} strokeLinecap="round" strokeDasharray="12 8" />
+          {prop === "none" && (
+            <g transform="translate(88, -172)">
+              <circle cx={0} cy={0} r={17} fill="#FFFFFF" stroke={inkColor} strokeWidth={4} />
+              <polygon points="0,-6 6,-2 3,5 -3,5 -6,-2" fill="#18181B" />
+            </g>
+          )}
+        </g>
+      )}
+
       {/* Main Character Root with Squash/Stretch + Tilt */}
       <g
         transform={`translate(0, 0) rotate(${bodyTilt}, 0, ${hipY}) scale(${squashX}, ${squashY})`}
@@ -745,15 +1040,39 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
         {/* BACK LEG (Two-Pass Seamless!) */}
         <g>
           <path d={limbPath(lHip, lLegIK.mid, lLegIK.end)} fill="none" stroke={inkColor} strokeWidth={19} strokeLinecap="round" strokeLinejoin="round" />
-          <path d={limbPath(lHip, lLegIK.mid, lLegIK.end)} fill="none" stroke={limbColor} strokeWidth={11.5} strokeLinecap="round" strokeLinejoin="round" />
+          <path d={limbPath(lHip, lLegIK.mid, lLegIK.end)} fill="none" stroke={isJersey ? skinColor : limbColor} strokeWidth={11.5} strokeLinecap="round" strokeLinejoin="round" />
+          {isJersey && (
+            <path
+              d={`M ${((lLegIK.mid.x + lLegIK.end.x) * 0.5).toFixed(1)} ${((lLegIK.mid.y + lLegIK.end.y) * 0.5).toFixed(1)} L ${lLegIK.end.x.toFixed(1)} ${lLegIK.end.y.toFixed(1)}`}
+              fill="none"
+              stroke={bodyColor === "#FFFFFF" || bodyColor === "#F8FAFC" ? accentColor : bodyColor}
+              strokeWidth={11.2}
+              strokeLinecap="round"
+            />
+          )}
           <ellipse cx={lLegIK.end.x + 6} cy={lLegIK.end.y + 1} rx={13} ry={7.5} fill={shoeColor} stroke={inkColor} strokeWidth={4.2} />
+          {isJersey && (
+            <line x1={lLegIK.end.x - 1} y1={lLegIK.end.y + 8} x2={lLegIK.end.x + 12} y2={lLegIK.end.y + 8} stroke="#FFFFFF" strokeWidth={2.6} strokeDasharray="3 3" />
+          )}
         </g>
 
         {/* FRONT LEG (Two-Pass Seamless!) */}
         <g>
           <path d={limbPath(rHip, rLegIK.mid, rLegIK.end)} fill="none" stroke={inkColor} strokeWidth={19} strokeLinecap="round" strokeLinejoin="round" />
-          <path d={limbPath(rHip, rLegIK.mid, rLegIK.end)} fill="none" stroke={limbColor} strokeWidth={11.5} strokeLinecap="round" strokeLinejoin="round" />
+          <path d={limbPath(rHip, rLegIK.mid, rLegIK.end)} fill="none" stroke={isJersey ? skinColor : limbColor} strokeWidth={11.5} strokeLinecap="round" strokeLinejoin="round" />
+          {isJersey && (
+            <path
+              d={`M ${((rLegIK.mid.x + rLegIK.end.x) * 0.5).toFixed(1)} ${((rLegIK.mid.y + rLegIK.end.y) * 0.5).toFixed(1)} L ${rLegIK.end.x.toFixed(1)} ${rLegIK.end.y.toFixed(1)}`}
+              fill="none"
+              stroke={bodyColor === "#FFFFFF" || bodyColor === "#F8FAFC" ? accentColor : bodyColor}
+              strokeWidth={11.2}
+              strokeLinecap="round"
+            />
+          )}
           <ellipse cx={rLegIK.end.x + 7} cy={rLegIK.end.y + 1} rx={13.5} ry={7.5} fill={shoeColor} stroke={inkColor} strokeWidth={4.2} />
+          {isJersey && (
+            <line x1={rLegIK.end.x} y1={rLegIK.end.y + 8} x2={rLegIK.end.x + 13} y2={rLegIK.end.y + 8} stroke="#FFFFFF" strokeWidth={2.6} strokeDasharray="3 3" />
+          )}
         </g>
 
         {/* BACK ARM (Two-Pass Seamless!) */}
@@ -876,6 +1195,214 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
             />
           )}
 
+          {/* PRO FOOTBALL JERSEY (Clippable Stripes, Shorts Hem, Front Crest/#, AND Back Name/Number!) */}
+          {outfitStyle === "football_jersey" && (
+            <>
+              <g clipPath={`url(#torso-clip-${uid})`}>
+                {/* Vertical stripes (Argentina / Juve / Milan style) */}
+                {jerseyStripes === "vertical" && (
+                  <>
+                    <rect x={-34} y={shoulderY - 10} width={15} height={hipY - shoulderY + 30} fill={accentColor} />
+                    <rect x={-7.5} y={shoulderY - 10} width={15} height={hipY - shoulderY + 30} fill={accentColor} />
+                    <rect x={19} y={shoulderY - 10} width={15} height={hipY - shoulderY + 30} fill={accentColor} />
+                  </>
+                )}
+                {/* Shoulder trim stripes (Real Madrid / Portugal) */}
+                {(jerseyStripes === "collar_gold" || jerseyStripes === "mu_collar") && (
+                  <>
+                    <line x1={-torsoHalfW} y1={shoulderY + 3} x2={-14} y2={shoulderY - 2} stroke={accentColor} strokeWidth={5.5} />
+                    <line x1={torsoHalfW} y1={shoulderY + 3} x2={14} y2={shoulderY - 2} stroke={accentColor} strokeWidth={5.5} />
+                  </>
+                )}
+                {/* Athletic shorts lower band */}
+                <rect
+                  x={-torsoHalfW - 24}
+                  y={hipY - 12}
+                  width={(torsoHalfW + 24) * 2}
+                  height={34}
+                  fill={shortsColor || limbColor}
+                />
+                <line
+                  x1={-torsoHalfW - 20}
+                  y1={hipY - 12}
+                  x2={torsoHalfW + 20}
+                  y2={hipY - 12}
+                  stroke={inkColor}
+                  strokeWidth={4.2}
+                />
+              </g>
+              {/* Re-stroke clean torso outline over clipped fills */}
+              <path d={torsoD} fill="none" stroke={inkColor} strokeWidth={6} strokeLinejoin="round" />
+
+              {/* Front / 3/4 view jersey collar, crest & chest number */}
+              {!isBackView && (
+                <g>
+                  <path
+                    d={`M -16 ${shoulderY - 3} L 0 ${shoulderY + 13} L 16 ${shoulderY - 3}`}
+                    fill="none"
+                    stroke={accentColor}
+                    strokeWidth={6}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d={`M -16 ${shoulderY - 3} L 0 ${shoulderY + 13} L 16 ${shoulderY - 3}`}
+                    fill="none"
+                    stroke={inkColor}
+                    strokeWidth={2.2}
+                    strokeLinejoin="round"
+                  />
+                  {jerseyStripes === "vn_star" ? (
+                    <polygon
+                      points={`0,${shoulderY + 17} 4.5,${shoulderY + 29} 17,${shoulderY + 29} 7,${shoulderY + 37} 10.8,${shoulderY + 49} 0,${shoulderY + 41.5} -10.8,${shoulderY + 49} -7,${shoulderY + 37} -17,${shoulderY + 29} -4.5,${shoulderY + 29}`}
+                      fill="#FACC15"
+                      stroke={inkColor}
+                      strokeWidth={2.4}
+                      strokeLinejoin="round"
+                    />
+                  ) : (
+                    <>
+                      {/* Club / National Crest Shield */}
+                      <path
+                        d={`M 12 ${shoulderY + 18} L 24 ${shoulderY + 18} L 24 ${shoulderY + 28} Q 18 ${shoulderY + 35} 12 ${shoulderY + 28} Z`}
+                        fill={crestColor || accentColor}
+                        stroke={inkColor}
+                        strokeWidth={2.6}
+                        strokeLinejoin="round"
+                      />
+                      {/* Front chest squad number (un-mirrored!) */}
+                      {jerseyNumber && (
+                        <g transform={`translate(-16, ${shoulderY + 32}) ${textUnflip || ""}`}>
+                          <text
+                            x={0}
+                            y={0}
+                            textAnchor="middle"
+                            fill={jerseyInk}
+                            stroke={jerseyInk === "#FFFFFF" ? inkColor : "none"}
+                            strokeWidth={jerseyInk === "#FFFFFF" ? 2.5 : 0}
+                            paintOrder="stroke fill"
+                            fontFamily="Be Vietnam Pro, sans-serif"
+                            fontWeight={900}
+                            fontSize={16}
+                          >
+                            {jerseyNumber}
+                          </text>
+                        </g>
+                      )}
+                    </>
+                  )}
+                </g>
+              )}
+
+              {/* Back view: Iconic Arched Jersey Name & HUGE Squad Number (un-mirrored & below shoulder cap!) */}
+              {isBackView && (
+                <g transform={`translate(0, ${shoulderY + 36}) ${textUnflip || ""}`}>
+                  {jerseyName && (
+                    <text
+                      x={0}
+                      y={-9}
+                      textAnchor="middle"
+                      fill={jerseyInk}
+                      stroke={jerseyInk === "#FFFFFF" ? inkColor : "#FFFFFF"}
+                      strokeWidth={2.2}
+                      paintOrder="stroke fill"
+                      fontFamily="Be Vietnam Pro, sans-serif"
+                      fontWeight={900}
+                      fontSize={jerseyName.length > 6 ? 8.5 : 10.2}
+                      letterSpacing="0.2"
+                    >
+                      {jerseyName}
+                    </text>
+                  )}
+                  {jerseyNumber && (
+                    <text
+                      x={0}
+                      y={24}
+                      textAnchor="middle"
+                      fill={jerseyInk}
+                      stroke={jerseyInk === "#FFFFFF" ? inkColor : "#FFFFFF"}
+                      strokeWidth={4.2}
+                      paintOrder="stroke fill"
+                      fontFamily="Be Vietnam Pro, sans-serif"
+                      fontWeight={900}
+                      fontSize={35}
+                    >
+                      {jerseyNumber}
+                    </text>
+                  )}
+                </g>
+              )}
+            </>
+          )}
+
+          {/* COACH TOUCHLINE SUIT (Pep Guardiola / Bò Sa Bàn!) */}
+          {outfitStyle === "coach_suit" && (
+            <g>
+              <rect x={-16} y={shoulderY - 8} width={32} height={14} rx={5} fill="#0F172A" stroke={inkColor} strokeWidth={3.6} />
+              {!isBackView && (
+                <>
+                  <path d={`M -20 ${shoulderY + 2} L -6 ${shoulderY + 38} L -10 ${hipY + 8}`} fill="none" stroke="#334155" strokeWidth={4.5} strokeLinecap="round" />
+                  <path d={`M 20 ${shoulderY + 2} L 6 ${shoulderY + 38} L 10 ${hipY + 8}`} fill="none" stroke="#334155" strokeWidth={4.5} strokeLinecap="round" />
+                  <circle cx={14} cy={shoulderY + 24} r={3.5} fill={accentColor} />
+                </>
+              )}
+            </g>
+          )}
+
+          {/* PRO ESPORTS JERSEY (Faker T1!) */}
+          {outfitStyle === "esports_jersey" && (
+            <>
+              <g clipPath={`url(#torso-clip-${uid})`}>
+                <path
+                  d={`M -48 ${shoulderY + 14} L 0 ${shoulderY + 42} L 48 ${shoulderY + 14} L 48 ${shoulderY + 28} L 0 ${shoulderY + 56} L -48 ${shoulderY + 28} Z`}
+                  fill={accentColor}
+                />
+                <path d={`M -22 ${shoulderY - 2} L 0 ${shoulderY + 12} L 22 ${shoulderY - 2}`} fill="none" stroke={accentColor} strokeWidth={5.5} />
+              </g>
+              <path d={torsoD} fill="none" stroke={inkColor} strokeWidth={6} strokeLinejoin="round" />
+              {!isBackView ? (
+                <g transform={`translate(0, ${shoulderY + 32}) ${textUnflip || ""}`}>
+                  <text
+                    x={0}
+                    y={0}
+                    textAnchor="middle"
+                    fill="#FDE047"
+                    stroke={inkColor}
+                    strokeWidth={3}
+                    paintOrder="stroke fill"
+                    fontFamily="Be Vietnam Pro, sans-serif"
+                    fontWeight={900}
+                    fontSize={16}
+                    letterSpacing="0.8"
+                  >
+                    T1
+                  </text>
+                  {[-12, -6, 0, 6, 12].map((sx, idx) => (
+                    <circle key={idx} cx={sx} cy={-14} r={2} fill="#FACC15" />
+                  ))}
+                </g>
+              ) : (
+                <g transform={`translate(0, ${shoulderY + 36}) ${textUnflip || ""}`}>
+                  <text
+                    x={0}
+                    y={0}
+                    textAnchor="middle"
+                    fill="#FFFFFF"
+                    stroke={inkColor}
+                    strokeWidth={3}
+                    paintOrder="stroke fill"
+                    fontFamily="Be Vietnam Pro, sans-serif"
+                    fontWeight={900}
+                    fontSize={13}
+                    letterSpacing="1.2"
+                  >
+                    {jerseyName || "FAKER"}
+                  </text>
+                </g>
+              )}
+            </>
+          )}
+
           {/* Scarf neck wrap */}
           {scarfColor && (
             <ellipse cx={0} cy={shoulderY + 2} rx={26} ry={10} fill={scarfColor} stroke={inkColor} strokeWidth={4.2} />
@@ -988,6 +1515,21 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
                 <>
                   <ellipse cx={-12} cy={-8} rx={19} ry={15} fill="#1A1411" opacity={0.9} transform="rotate(-14 -12 -8)" />
                   <ellipse cx={22} cy={14} rx={11} ry={9} fill="#1A1411" opacity={0.85} />
+                </>
+              ) : hairStyle === "bald_shiny" ? (
+                <>
+                  {/* Pep Guardiola smooth bald back dome with specular sheen */}
+                  <path d="M -22 -24 Q -6 -34 12 -26" fill="none" stroke="#FFFFFF" strokeWidth={5.5} strokeLinecap="round" opacity={0.8} />
+                </>
+              ) : hairStyle === "cr7_noodle_2017" ? (
+                <>
+                  {/* Tapered dark undercut fade at nape + golden noodle curls crowning top */}
+                  <path
+                    d={`M ${-headR - 2} 8 A ${headR + 3} ${headR - 2} 0 1 1 ${headR + 2} 8 Q ${headR * 0.55} 22 0 18 Q ${-headR * 0.55} 22 ${-headR - 2} 8 Z`}
+                    fill="#2A1B12"
+                    stroke={inkColor}
+                    strokeWidth={3.5}
+                  />
                 </>
               ) : (
                 <>
@@ -1137,8 +1679,20 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
           {mustache === "villager" && (
             <path d="M -20 13 Q -10 7 0 12 Q 10 7 20 13 Q 10 15 0 12 Q -10 15 -20 13 Z" fill={hairColor} stroke={inkColor} strokeWidth={2.2} />
           )}
-          {beard && (
+          {resolvedBeardStyle === "long" && (
             <path d="M -14 28 C -16 52, -4 62, 0 66 C 4 62, 16 52, 14 28 Q 0 34 -14 28 Z" fill={hairColor} stroke={inkColor} strokeWidth={4} strokeLinejoin="round" />
+          )}
+          {resolvedBeardStyle === "trimmed" && (
+            <path
+              d="M -38 8 C -36 32, -18 43, 0 43 C 18 43, 36 32, 38 8 C 32 22, 18 27, 13 24 C 8 28, -8 28, -13 24 C -18 27, -32 22, -38 8 Z"
+              fill={hairColor}
+              stroke={inkColor}
+              strokeWidth={3.2}
+              strokeLinejoin="round"
+            />
+          )}
+          {resolvedBeardStyle === "goatee" && (
+            <path d="M -14 24 C -12 36, 12 36, 14 24 Q 0 28 -14 24 Z" fill={hairColor} stroke={inkColor} strokeWidth={3} strokeLinejoin="round" />
           )}
 
           {/* Iconic crisscross face scars & rough stubble (Chí Phèo!) */}
@@ -1172,9 +1726,144 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
               <rect x={-7} y={14} width={6.5} height={11} rx={1.5} fill="#FFFFFF" stroke={inkColor} strokeWidth={2.2} />
               <rect x={0.5} y={14} width={6.5} height={11} rx={1.5} fill="#FFFFFF" stroke={inkColor} strokeWidth={2.2} />
             </g>
+          ) : siuuuLanded && viseme === "X" ? (
+            <g>
+              <path d="M -17 9 Q 0 4 17 9 Q 14 28 0 28 Q -14 28 -17 9 Z" fill="#7F1D1D" stroke={inkColor} strokeWidth={4} strokeLinejoin="round" />
+              <path d="M -12 10 L 12 10 L 10 15 L -10 15 Z" fill="#FFFFFF" />
+              <ellipse cx={0} cy={23} rx={7} ry={4} fill="#FB7185" />
+            </g>
           ) : (
             <ToonMouth viseme={viseme} mood={mood} inkColor={inkColor} />
           )}
+            </g>
+          )}
+
+          {/* ERA-ACCURATE FOREGROUND HAIRSTYLES (CR7 2008 / 2014 / 2017 Noodle, Pep Bald, Messi, Faker!) */}
+          {hairStyle === "cr7_noodle_2017" && (
+            <g>
+              {/* Tapered dark undercut temples */}
+              {!isBackView && (
+                <>
+                  <path d="M -46 -4 C -48 -22, -38 -36, -26 -34 L -31 -12 L -44 -2 Z" fill="#2A1B12" stroke={inkColor} strokeWidth={3.2} strokeLinejoin="round" />
+                  <path d="M 46 -4 C 48 -22, 38 -36, 26 -34 L 31 -12 L 44 -2 Z" fill="#2A1B12" stroke={inkColor} strokeWidth={3.2} strokeLinejoin="round" />
+                </>
+              )}
+              {/* Dark wavy curly hair volume base (natural hair silhouette, asymmetrical sweep!) */}
+              <path
+                d="M -38 -20 C -44 -42, -22 -60, 4 -58 C 28 -58, 44 -42, 38 -20 C 22 -26, -20 -26, -38 -20 Z"
+                fill="#3E2716"
+                stroke={inkColor}
+                strokeWidth={4.5}
+                strokeLinejoin="round"
+              />
+              {/* Asymmetrical frosted golden-blonde curly "Tóc Mì Tôm" noodle strands cascading across crown! */}
+              {[
+                { d: "M -34 -24 C -40 -36, -28 -48, -18 -40 C -22 -30, -26 -24, -34 -24 Z", fill: "#D97706" },
+                { d: "M -24 -26 C -30 -44, -12 -58, -2 -44 C 4 -34, -8 -24, -24 -26 Z", fill: "#FDE047" },
+                { d: "M -6 -30 C -4 -52, 16 -60, 22 -42 C 26 -32, 10 -24, -6 -30 Z", fill: "#FBBF24" },
+                { d: "M 14 -26 C 22 -46, 40 -48, 38 -28 C 36 -20, 22 -20, 14 -26 Z", fill: "#FDE047" },
+                { d: "M -14 -22 C -10 -34, 2 -36, 10 -24 C 16 -18, -4 -16, -14 -22 Z", fill: "#FEF08A" },
+              ].map((curl, ci) => (
+                <path key={ci} d={curl.d} fill={curl.fill} stroke={inkColor} strokeWidth={3.1} strokeLinejoin="round" />
+              ))}
+              {/* Loose curly noodle wisps hanging slightly over forehead & wavy texture lines */}
+              <path
+                d="M -26 -36 Q -18 -46 -10 -34 M -4 -44 Q 6 -54 14 -40 M 18 -38 Q 28 -44 32 -32 M -16 -24 Q -6 -30 4 -22"
+                fill="none"
+                stroke="#78350F"
+                strokeWidth={2.4}
+                strokeLinecap="round"
+                opacity={0.75}
+              />
+              <path
+                d="M -20 -42 Q -14 -48 -8 -40 M 2 -48 Q 10 -54 16 -44"
+                fill="none"
+                stroke="#FFFBEB"
+                strokeWidth={2.4}
+                strokeLinecap="round"
+                opacity={0.9}
+              />
+            </g>
+          )}
+
+          {hairStyle === "cr7_undercut_2014" && (
+            <g>
+              {/* Sleek tapered dark undercut sides */}
+              {!isBackView && (
+                <>
+                  <path d="M -46 -2 C -48 -20, -40 -34, -26 -36 L -30 -14 Z" fill="#1E1510" stroke={inkColor} strokeWidth={3.2} strokeLinejoin="round" />
+                  <path d="M 46 -2 C 48 -20, 40 -34, 26 -36 L 30 -14 Z" fill="#1E1510" stroke={inkColor} strokeWidth={3.2} strokeLinejoin="round" />
+                </>
+              )}
+              {/* High sculpted glossy pompadour swept up-and-right */}
+              <path
+                d="M -34 -24 C -36 -48, -6 -62, 22 -54 C 42 -48, 46 -32, 34 -20 C 16 -26, -12 -24, -34 -24 Z"
+                fill="#1E1510"
+                stroke={inkColor}
+                strokeWidth={4.8}
+                strokeLinejoin="round"
+              />
+              {/* Razor-sharp shaved hard-part line (iconic 2014 La Décima cut!) */}
+              {!isBackView && (
+                <path d="M -32 -25 L -16 -39" stroke={skinColor} strokeWidth={3.4} strokeLinecap="round" />
+              )}
+              {/* Glossy gel specular shine streaks */}
+              <path d="M -10 -44 Q 10 -50 26 -40" fill="none" stroke="#FFFFFF" strokeWidth={3.8} strokeLinecap="round" opacity={0.45} />
+              <path d="M -2 -35 Q 12 -39 24 -32" fill="none" stroke="#FFFFFF" strokeWidth={2.4} strokeLinecap="round" opacity={0.32} />
+            </g>
+          )}
+
+          {hairStyle === "cr7_spiky_2008" && (
+            <g>
+              {/* Energetic MU 2008 gelled spikes */}
+              <path
+                d="M -42 -12 L -46 -28 L -32 -26 L -34 -48 L -16 -36 L -6 -58 L 6 -38 L 22 -56 L 24 -34 L 44 -42 L 38 -20 L 44 -10 Q 18 -24 0 -22 Q -18 -24 -42 -12 Z"
+                fill={hairColor}
+                stroke={inkColor}
+                strokeWidth={4.5}
+                strokeLinejoin="round"
+              />
+              {/* Frosted gel tip glints */}
+              <path d="M -10 -50 L -6 -55 M 18 -49 L 22 -53 M -32 -41 L -33 -46" stroke="#E2E8F0" strokeWidth={3} strokeLinecap="round" opacity={0.8} />
+            </g>
+          )}
+
+          {hairStyle === "bald_shiny" && !isBackView && (
+            <g>
+              {/* Pep Guardiola unmistakable gleaming bald dome! */}
+              <path d="M -24 -26 Q -10 -36 6 -30" fill="none" stroke="#FFFFFF" strokeWidth={6} strokeLinecap="round" opacity={0.85} />
+              <path d="M -14 -19 Q -5 -24 4 -21" fill="none" stroke="#FFFFFF" strokeWidth={3} strokeLinecap="round" opacity={0.62} />
+              {/* Comic 4-point sparkle star */}
+              <g transform={`translate(-28, -32) scale(${0.85 + Math.sin(frame * 0.25) * 0.2})`}>
+                <path d="M 0 -12 L 3 -3 L 12 0 L 3 3 L 0 12 L -3 3 L -12 0 L -3 -3 Z" fill="#FEF08A" stroke={inkColor} strokeWidth={1.8} />
+              </g>
+            </g>
+          )}
+
+          {hairStyle === "messi_short" && !isBackView && (
+            <g>
+              <path
+                d="M -46 -4 C -48 -36, -24 -52, 2 -50 C 28 -52, 48 -34, 46 -4 C 38 -18, 22 -24, 8 -20 C -6 -16, -22 -20, -34 -16 C -40 -14, -44 -10, -46 -4 Z"
+                fill={hairColor}
+                stroke={inkColor}
+                strokeWidth={4.6}
+                strokeLinejoin="round"
+              />
+              <path d="M -18 -36 Q 4 -44 24 -34" fill="none" stroke="#FFFFFF" strokeWidth={3.2} strokeLinecap="round" opacity={0.26} />
+            </g>
+          )}
+
+          {hairStyle === "faker_bowl" && !isBackView && (
+            <g>
+              {/* Classic sleek Korean two-block bowl cut */}
+              <path
+                d="M -47 0 C -50 -36, -28 -52, 0 -52 C 28 -52, 50 -36, 47 0 C 40 -12, 24 -16, 10 -14 L 4 -24 L -2 -14 C -18 -16, -38 -12, -47 0 Z"
+                fill={hairColor}
+                stroke={inkColor}
+                strokeWidth={4.8}
+                strokeLinejoin="round"
+              />
+              <path d="M -22 -34 Q 0 -42 22 -34" fill="none" stroke="#FFFFFF" strokeWidth={3.5} strokeLinecap="round" opacity={0.28} />
             </g>
           )}
 
@@ -1270,6 +1959,28 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
               <path d="M -46 12 L -40 -26 C -20 -38, 20 -38, 40 -26 L 46 12 Q 0 0 -46 12 Z" fill={hatColor} stroke={inkColor} strokeWidth={5.4} strokeLinejoin="round" />
               <path d="M -40 -4 Q 0 -14 40 -4" fill="none" stroke={hatAccent} strokeWidth={5} />
               <circle cx={0} cy={-16} r={7.5} fill={hatAccent} stroke={inkColor} strokeWidth={3} />
+            </g>
+          )}
+
+          {/* Pro Esports Gaming Headset (Faker T1!) */}
+          {hat === "gaming_headset" && (
+            <g>
+              {/* Padded headband arching cleanly over crown */}
+              <path d="M -48 -2 C -50 -58, 50 -58, 48 -2" fill="none" stroke={inkColor} strokeWidth={13} strokeLinecap="round" />
+              <path d="M -48 -2 C -50 -58, 50 -58, 48 -2" fill="none" stroke={hatColor} strokeWidth={7.5} strokeLinecap="round" />
+              <path d="M -22 -42 Q 0 -48 22 -42" fill="none" stroke={hatAccent} strokeWidth={4} strokeLinecap="round" />
+              {/* Over-ear cups */}
+              <rect x={-56} y={-10} width={15} height={28} rx={7} fill={hatColor} stroke={inkColor} strokeWidth={4} />
+              <rect x={-52} y={-4} width={6} height={16} rx={3} fill={hatAccent} />
+              <rect x={41} y={-10} width={15} height={28} rx={7} fill={hatColor} stroke={inkColor} strokeWidth={4} />
+              <rect x={46} y={-4} width={6} height={16} rx={3} fill={hatAccent} />
+              {/* Curved boom microphone toward mouth */}
+              {!isBackView && (
+                <>
+                  <path d="M -48 12 Q -36 26 -14 20" fill="none" stroke={inkColor} strokeWidth={4.5} strokeLinecap="round" />
+                  <ellipse cx={-12} cy={20} rx={5.5} ry={3.8} fill="#18181B" stroke={inkColor} strokeWidth={2.4} />
+                </>
+              )}
             </g>
           )}
 

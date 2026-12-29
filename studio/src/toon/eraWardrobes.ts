@@ -6,7 +6,8 @@ export type ToonEraId =
   | "tay_son"
   | "vu_dai_1940"
   | "vo_nhat_1945"
-  | "modern_geo";
+  | "modern_geo"
+  | "modern_sport";
 
 export interface EraWardrobeMeta {
   id: ToonEraId;
@@ -164,6 +165,30 @@ export const BO_ERA_WARDROBES: Record<ToonEraId, EraWardrobeMeta> = {
       chubbiness: 1.2,
       heightScale: 0.98,
       outfitStyle: "explorer_vest",
+      blush: true,
+    },
+  },
+  modern_sport: {
+    id: "modern_sport",
+    label: "Bò Sa Bàn",
+    periodTag: "Thể Thao · Chiến Thuật",
+    defaultProp: "whistle",
+    description: "Áo khoác HLV xanh ngọc, mũ lưỡi trai neon, còi & sa bàn chiến thuật",
+    config: {
+      label: "Bò Sa Bàn",
+      skinColor: "#FFF4E3",
+      bodyColor: "#047857",
+      accentColor: "#A3E635",
+      limbColor: "#0F172A",
+      shoeColor: "#1E293B",
+      hat: "mu_luoi_trai",
+      hatColor: "#022C22",
+      hatAccent: "#A3E635",
+      glasses: true,
+      isCowMascot: true,
+      chubbiness: 1.18,
+      heightScale: 0.98,
+      outfitStyle: "coach_suit",
       blush: true,
     },
   },

@@ -1,6 +1,6 @@
 import { ToonChannelId } from "./castPresets";
 
-export type ChannelMaterial = "scroll_ink" | "notebook_wash" | "atlas_radar";
+export type ChannelMaterial = "scroll_ink" | "notebook_wash" | "atlas_radar" | "tactical_turf";
 
 export interface ToonChannelTheme {
   id: ToonChannelId;
@@ -86,5 +86,23 @@ export const TOON_CHANNEL_THEMES: Record<ToonChannelId, ToonChannelTheme> = {
     badgeBg: "#0C4A6E",
     headingFont: "Be Vietnam Pro, sans-serif",
     creditDefault: "Dữ liệu bản đồ: Natural Earth / world-atlas 50m",
+  },
+  "vn-sport": {
+    id: "vn-sport",
+    material: "tactical_turf",
+    name: "SA BÀN 90'",
+    handle: "@SaBan90Phut",
+    paperBg: "#ECFDF5",
+    deskBg: "#022C22",
+    boardBg: "#042F2E",
+    lineColor: "rgba(16, 185, 129, 0.22)",
+    ink: "#0F172A",
+    accent: "#84CC16",
+    accent2: "#EF4444",
+    boardText: "#F0FDF4",
+    defaultStamp: "SA BÀN 90'",
+    badgeBg: "#022C22",
+    headingFont: "Be Vietnam Pro, sans-serif",
+    creditDefault: "Phân tích chiến thuật & câu chuyện thể thao · Sa Bàn 90'",
   },
 };

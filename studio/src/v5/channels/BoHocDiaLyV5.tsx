@@ -10,6 +10,7 @@ import { KineticCaptionV5 } from "../KineticCaptionV5";
 import { GeoMapV5 } from "../engines/geo/GeoMapV5";
 import { MapLibre3DFlyover } from "../engines/geo/MapLibre3DFlyover";
 import { GeoCrossSectionV6 } from "../engines/geo/GeoCrossSectionV6";
+import { GeoBreakingNewsV6 } from "../engines/geo/GeoBreakingNewsV6";
 import { ParallaxArchive25D } from "../engines/history/ParallaxArchive25D";
 import { NewspaperZoomV5 } from "../engines/editorial/NewspaperZoomV5";
 import { SplitCompareV5 } from "../engines/editorial/SplitCompareV5";
@@ -29,6 +30,9 @@ const TEXT = "#FAF6EE";
 
 const renderVnGeoVisual = (beat: ShowrunnerBeat, compact: boolean) => {
   const vp = (beat.visualProps || {}) as Record<string, any>;
+  if (beat.visual_module === "GeoBreakingNews") {
+    return <GeoBreakingNewsV6 vp={vp} beat={beat} compact={compact} />;
+  }
   if (beat.visual_module === "GeoCrossSection") {
     return (
       <GeoCrossSectionV6
@@ -187,13 +191,15 @@ const VnGeoBeatScene: React.FC<{ bundle: ShowrunnerBundle; beat: ShowrunnerBeat;
         }}
       />
 
-      <EditorialHeaderV6
-        brand="BÒ HỌC ĐỊA LÝ"
-        kicker={beat.kicker}
-        headline={beat.headline}
-        accentColor={SKY_LIGHT}
-        isLong={isLong}
-      />
+      {beat.visual_module !== "GeoBreakingNews" && (
+        <EditorialHeaderV6
+          brand="BÒ HỌC ĐỊA LÝ"
+          kicker={beat.kicker}
+          headline={beat.headline}
+          accentColor={SKY_LIGHT}
+          isLong={isLong}
+        />
+      )}
 
       <div
         style={{

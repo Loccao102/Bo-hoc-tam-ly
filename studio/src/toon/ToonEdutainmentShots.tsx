@@ -101,6 +101,39 @@ export const ChannelMaterialSurface: React.FC<{
     );
   }
 
+  if (theme.material === "tactical_turf") {
+    const stripe = 96;
+    const grid = 64;
+    return (
+      <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", inset: 0 }}>
+        <rect width={width} height={height} fill={bg} />
+        {/* Alternating mowed-turf stripes */}
+        {Array.from({ length: Math.ceil(width / stripe) }).map((_, i) =>
+          i % 2 === 0 ? (
+            <rect
+              key={`st${i}`}
+              x={i * stripe}
+              y={0}
+              width={stripe}
+              height={height}
+              fill={dark ? "rgba(255,255,255,0.032)" : "rgba(16,185,129,0.07)"}
+            />
+          ) : null
+        )}
+        {/* Crisp tactical grid */}
+        {Array.from({ length: Math.ceil(width / grid) }).map((_, i) => (
+          <line key={`v${i}`} x1={i * grid} y1={0} x2={i * grid} y2={height} stroke={dark ? "rgba(132,204,22,0.09)" : theme.lineColor} strokeWidth={1.3} />
+        ))}
+        {Array.from({ length: Math.ceil(height / grid) }).map((_, i) => (
+          <line key={`h${i}`} x1={0} y1={i * grid} x2={width} y2={i * grid} stroke={dark ? "rgba(132,204,22,0.09)" : theme.lineColor} strokeWidth={1.3} />
+        ))}
+        {/* Faint center tactical pitch circle */}
+        <circle cx={width * 0.5} cy={height * 0.5} r={Math.min(width, height) * 0.24} fill="none" stroke={dark ? "rgba(240,253,244,0.12)" : "rgba(4,120,87,0.12)"} strokeWidth={3} />
+        <line x1={width * 0.5} y1={0} x2={width * 0.5} y2={height} stroke={dark ? "rgba(240,253,244,0.09)" : "rgba(4,120,87,0.10)"} strokeWidth={2.5} />
+      </svg>
+    );
+  }
+
   // atlas_radar
   const grid = 64;
   return (

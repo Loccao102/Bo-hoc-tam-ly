@@ -1,0 +1,220 @@
+{
+  "id": "VS-S14",
+  "channel": "vn-sport",
+  "format": "short",
+  "era": "modern_sport",
+  "title": "Ronaldo Tóc Mì Tôm 2017 & Bí Mật Đêm Cardiff Lịch Sử",
+  "shortTopic": "Ronaldo 2017: Đêm Cardiff Tóc Mì Tôm & Cú Nhảy Siuuu",
+  "sourceCredit": "Dữ liệu UEFA Champions League · Sa Bàn 90'",
+  "fps": 30,
+  "beats": [
+    {
+      "id": "b01",
+      "startFrame": 0,
+      "durationFrames": 180,
+      "stage": "atlas_studio",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "ambience": "stadium_crowd",
+      "sfx": "whistle_short",
+      "foley": ["whistle_short", "stadium_swell"],
+      "narration": "Ai còn nhớ mái tóc mì tôm huyền thoại năm hai nghìn không trăm mười bảy của Cristiano Ronaldo ở đêm chung kết Cardiff?",
+      "sportHero": {
+        "heroText": "SIUUU!",
+        "eraTag": "CHUNG KẾT C1 CARDIFF 2017 · TÓC MÌ TÔM",
+        "subTag": "CÚ ĐÚP VÀO LƯỚI JUVENTUS · REAL MADRID 4-1",
+        "accentColor": "#FDE047",
+        "secondaryColor": "#A855F7"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2017_noodle",
+          "x": 540,
+          "scale": 1.68,
+          "mood": "happy",
+          "action": "siuuu",
+          "showLabel": true,
+          "seed": 1
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "startFrame": 180,
+      "durationFrames": 210,
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "whoosh",
+      "narration": "Từ chàng trai tóc dựng ở Manchester năm hai nghìn không trăm lẻ tám đến kiểu undercut năm hai nghìn mười bốn. Mỗi kiểu tóc đều gắn với một thời kỳ bùng nổ.",
+      "card": {
+        "type": "chronicle",
+        "kicker": "TIẾN HÓA PHONG THÁI CR7",
+        "body": "2008 MU Tóc Dựng → 2014 Undercut La Décima → 2017 Tóc Mì Tôm Cardiff",
+        "highlight": "5 Quả Bóng Vàng"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2008_mu",
+          "x": 230,
+          "scale": 1.24,
+          "mood": "smug",
+          "action": "talk",
+          "prop": "football",
+          "showLabel": true,
+          "seed": 2
+        },
+        {
+          "preset": "ronaldo_2014_real",
+          "x": 540,
+          "scale": 1.26,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "showLabel": true,
+          "seed": 3
+        },
+        {
+          "preset": "ronaldo_2017_noodle",
+          "x": 850,
+          "scale": 1.26,
+          "facing": -1,
+          "headView": "back",
+          "mood": "idle",
+          "action": "idle",
+          "showLabel": true,
+          "seed": 4
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "startFrame": 390,
+      "durationFrames": 240,
+      "stage": "atlas_studio",
+      "shot": "sport_tactical_pitch",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "sfx": "pop",
+      "narration": "Tại sao Ronaldo ba mươi hai tuổi vẫn xé nát hàng thủ Juventus? Vì anh bỏ hẳn việc rê dắt ngoài biên, di chuyển cắt thẳng vào khoảng trống trung lộ.",
+      "sportPitch": {
+        "title": "Pha Cắt Mặt Trung Lộ Của Số 7",
+        "formation": "4-4-2 DIAMOND",
+        "kicker": "SA BÀN DI CHUYỂN KHÔNG BÓNG",
+        "takeaway": "Bỏ bám biên, chạy chỗ cắt mặt trung vệ đúng 1 nhịp bóng.",
+        "statBig": "10 BÀN / 5 TRẬN",
+        "homeColor": "#7C3AED",
+        "awayColor": "#0F172A",
+        "zones": [
+          { "x": 64, "y": 24, "w": 24, "h": 52, "label": "VÙNG SÁT THỦ", "color": "#FDE047" }
+        ],
+        "players": [
+          { "number": 7, "label": "CR7", "team": "home", "from": [58, 22], "to": [78, 46], "highlight": true },
+          { "number": 2, "label": "Carvajal", "team": "home", "from": [66, 82], "to": [78, 80] },
+          { "number": 10, "label": "Modric", "team": "home", "from": [54, 62], "to": [66, 66] },
+          { "number": 19, "label": "Bonucci", "team": "away", "from": [78, 36], "to": [82, 42] },
+          { "number": 3, "label": "Chiellini", "team": "away", "from": [78, 60], "to": [82, 64] }
+        ],
+        "arrows": [
+          { "from": [58, 22], "to": [76, 44], "curve": -22, "color": "#FDE047", "label": "CẮT MẶT DỨT ĐIỂM" },
+          { "from": [78, 80], "to": [78, 50], "curve": 16, "color": "#38BDF8", "label": "TRẢ NGƯỢC TUYẾN 2" }
+        ],
+        "ball": { "from": [78, 80], "to": [78, 46] },
+        "coach": {
+          "preset": "coach_host_sport",
+          "mood": "smug",
+          "action": "coach_tactic",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 5
+        }
+      },
+      "actors": []
+    },
+    {
+      "id": "b04",
+      "startFrame": 630,
+      "durationFrames": 210,
+      "stage": "atlas_studio",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Từ cú xe đạp chổng ngược cho tới màn ăn mừng Siuuu vang dội, Ronaldo biến mọi lời chê bai thành nhiên liệu để vô địch.",
+      "sportHero": {
+        "heroText": "CR7 · LEGACY",
+        "eraTag": "5 QUẢ BÓNG VÀNG · 5 CÚP C1",
+        "subTag": "BIỂU TƯỢNG Ý CHÍ CỦA BÓNG ĐÁ HIỆN ĐẠI",
+        "accentColor": "#FBBF24",
+        "secondaryColor": "#38BDF8"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2014_real",
+          "x": 340,
+          "scale": 1.32,
+          "mood": "happy",
+          "action": "bicycle_kick",
+          "showLabel": false,
+          "seed": 6
+        },
+        {
+          "preset": "ronaldo_2017_noodle",
+          "x": 740,
+          "scale": 1.38,
+          "facing": -1,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "golden_ball",
+          "showLabel": true,
+          "seed": 7
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "startFrame": 840,
+      "durationFrames": 180,
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "playful",
+      "sfx": "pop",
+      "ctaButtons": true,
+      "longLinkText": "Toàn bộ cuộc đời Cristiano Ronaldo trong 15 phút",
+      "narration": "Theo bạn, Ronaldo hai nghìn không trăm lẻ tám hay tóc mì tôm đỉnh hơn? Nhớ thả tim, đăng ký kênh và bình luận, xem tập đầy đủ ở liên kết nhé!",
+      "card": {
+        "type": "bubble",
+        "kicker": "SA BÀN 90' · HỎI NHANH",
+        "title": "MU 2008 hay Real 2017 Mì Tôm?",
+        "body": "Bình luận phiên bản CR7 bạn mê nhất!"
+      },
+      "actors": [
+        {
+          "preset": "coach_host_sport",
+          "x": 340,
+          "scale": 1.2,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "whistle",
+          "talk": true,
+          "showLabel": true,
+          "seed": 8
+        },
+        {
+          "preset": "ronaldo_2017_noodle",
+          "x": 740,
+          "scale": 1.2,
+          "facing": -1,
+          "mood": "smug",
+          "action": "freekick_stance",
+          "prop": "football",
+          "showLabel": true,
+          "seed": 9
+        }
+      ]
+    }
+  ]
+}
