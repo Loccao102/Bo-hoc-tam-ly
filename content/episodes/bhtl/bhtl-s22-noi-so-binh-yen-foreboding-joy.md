@@ -21,10 +21,10 @@ english_terms:
   - Journal of Cross-Cultural Psychology
 meta:
   title: "Tại sao mỗi khi cuộc sống đang yên ổn, lòng bạn lại bỗng thấy bất an như sắp có biến?"
-  hud_title: "BHTL-S22 · Nỗi Sợ Bình Yên"
+  hud_title: "Nỗi Sợ Bình Yên"
   cover_title: "ĐANG YÊN ĐANG LÀNH · SAO LÒNG LẠI BẤT AN NHƯ SẮP CÓ BIẾN?"
   cover_highlight: "NỖI SỢ HẠNH PHÚC!"
-  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S22"
+  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   cover_sub: "Mohsen Joshanloo et al. (2014, N = 3.930 · 14 Quốc gia) · Brené Brown"
   cover_photo: calm_lakeside_sunset
   cover_photo_caption: "Khoảnh khắc chiều hoàng hôn tĩnh lặng — nhưng nhiều người lại chẳng dám thả lỏng để tận hưởng · Wikimedia Commons"
@@ -33,7 +33,7 @@ meta:
   subtitle: "Càng muốn tự bảo vệ mình khỏi nỗi đau, ta lại càng tự đánh cắp niềm vui đang có."
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
-  episode_label: "BHTL-S22"
+  episode_label: "TẬP NGẮN"
 media:
   calm_lakeside_sunset:
     photo: "art/experiments/calm_lakeside_sunset.jpg"
@@ -62,7 +62,7 @@ media:
 
 ### beat b01 | register: casual | shot: closeup | mood: worried | pose: think_chin | prop: none | camera: push_in | trans: fade
 headline: ĐANG YÊN ĐANG LÀNH · SAO BỖNG LẠNH SỐNG LƯNG SỢ SẮP CÓ BIẾN?
-kicker: NỖI LO ÍT AI DÁM NÓI THÀNH LỜI · BHTL-S22
+kicker: NỖI LO ÍT AI DÁM NÓI THÀNH LỜI
 ```visual
 scene: HostStage
 media: calm_lakeside_sunset
@@ -154,8 +154,8 @@ Bạn không đang phòng bị cho tương lai đâu. Bạn chỉ đang tự rú
 
 ### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
 headline: KHI CƠN LO GHÉ QUA, HÃY NÓI THẦM: "BIẾT ƠN VÌ HÔM NAY ĐANG ỔN"
-kicker: BÒ HỌC TÂM LÝ · TẬP S22
+kicker: BÒ HỌC TÂM LÝ · TẬP NGẮN
 ```visual
 scene: HostStage
 ```
-Lần tới khi mọi thứ đang êm đềm mà lồng ngực tự dưng thấy chênh vênh, đừng cố gồng xua nó đi. Cứ hít sâu một hơi rồi nói thầm: "Mình rất biết ơn vì ngay lúc này, mọi thứ đang ổn." Bạn xứng đáng được tận hưởng sự bình yên mà bạn đã đi qua bao giông bão mới có được — bạn có từng tự kìm mình không dám vui hết cỡ chưa? Kể lại bên dưới nhé!
+Lần tới khi mọi thứ đang êm đềm mà lồng ngực tự dưng thấy chênh vênh, đừng cố gồng xua nó đi. Cứ hít sâu một hơi rồi nói thầm: "Mình rất biết ơn vì ngay lúc này, mọi thứ đang ổn." Bạn xứng đáng được tận hưởng sự bình yên sau bao giông bão — thả tim nếu thấy chạm lòng, bình luận xem bạn có từng tự kìm mình không dám vui hết cỡ chưa, và đăng ký Bò Học Tâm Lý để nghe thêm những góc khuất tâm lý mỗi ngày nhé!

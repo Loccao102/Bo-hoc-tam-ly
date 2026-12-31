@@ -272,7 +272,7 @@ panels:
     tone: "teal"
 source: "Wansink, Painter & North (2005), Obesity Research, N = 54"
 ```
-Năm hai nghìn không trăm linh năm, nhà nghiên cứu Brian Wansink tại Đại học Cornell làm một thí nghiệm cực kỳ tinh quái với năm mươi tư tình nguyện viên. Ông mời họ ăn súp cà chua, nhưng giấu một đường ống nhỏ dưới mặt bàn để từ từ bơm thêm súp vào nửa số chiếc bát mà người ăn không hay biết. Kết quả chấn động: nhóm ăn bát súp không đáy nạp nhiều hơn tới bảy mươi ba phần trăm lượng súp so với nhóm dùng bát thường, vậy mà khi được hỏi, họ vẫn khăng khăng mình ăn ít như mọi người và chẳng hề thấy quá no.
+Năm hai nghìn không trăm linh năm, nhà nghiên cứu Brian Wansink tại Đại học Cornell làm một thí nghiệm cực kỳ nổi tiếng với năm mươi tư tình nguyện viên. Ông mời họ ăn súp cà chua, nhưng giấu một đường ống nhỏ dưới mặt bàn để từ từ bơm thêm súp vào nửa số chiếc bát mà người ăn không hay biết. Báo cáo ban đầu ghi nhận nhóm bát không đáy ăn nhiều hơn tới bảy mươi ba phần trăm, nhưng khi được hỏi, họ vẫn nghĩ mình ăn ít như mọi người. Lưu ý nhỏ cho công tâm: về sau nhiều công trình khác từ phòng lab Wansink từng vướng tranh luận về dữ liệu và cần được kiểm chứng lại — nhưng riêng ý tưởng về "tín hiệu điểm dừng" vẫn cực kỳ hữu ích khi nhìn vào thiết kế giao diện.
 
 ### beat c2-03 | register: research | layout: floating | bull: pip | bg: default | hud: minimal | shot: standard | mood: thinking | pose: think_chin | prop: clipboard | camera: push_in | trans: wipe
 headline: AZA RASKIN & ADAM ALTER: ĐÁNH CẮP "STOPPING CUES"
@@ -466,6 +466,6 @@ kicker: HẸN GẶP LẠI Ở TẬP TIẾP THEO
 ```visual
 scene: HostStage
 media: phone_notebook_table
-callout: "Bạn bị ứng dụng nào 'hút hồn' nhiều nhất vào ban đêm? Bình luận bên dưới và đăng ký Bò Học Tâm Lý nhé!"
+callout: "Thả tim, bình luận ứng dụng hay 'hút hồn' bạn nhất & đăng ký Bò Học Tâm Lý nhé!"
 ```
-Màn hình điện thoại không xấu; nó chỉ quá giỏi trong việc khai thác những lỗ hổng cổ xưa trong bộ não loài người. Hiểu bản vẽ của nó rồi, quyền bấm nút dừng lại nằm trong tay bạn. Bạn thường bị ứng dụng nào hút thời gian nhiều nhất lúc nửa đêm? Kể dưới phần bình luận cho mình biết, và nhớ đăng ký Bò Học Tâm Lý để cùng giải phẫu tiếp những cơ chế thú vị khác trong tập tới nhé!
+Màn hình điện thoại không xấu; nó chỉ quá giỏi trong việc khai thác những lỗ hổng cổ xưa trong bộ não loài người. Hiểu bản vẽ của nó rồi, quyền bấm nút dừng lại nằm trong tay bạn. Nếu tập này giúp bạn tỉnh ra đôi chút, nhớ thả tim, kể dưới phần bình luận ứng dụng nào hay hút thời gian của bạn nhất lúc nửa đêm, và đăng ký Bò Học Tâm Lý để cùng giải phẫu tiếp những cơ chế thú vị khác trong tập tới nhé!

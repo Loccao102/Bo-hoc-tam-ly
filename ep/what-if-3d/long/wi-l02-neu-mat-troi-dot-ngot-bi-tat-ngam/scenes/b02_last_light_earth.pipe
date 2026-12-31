@@ -1,0 +1,41 @@
+# WI-L02 Beat 02: 8m20s last light terminator sweeping sharply across NASA Earth & ISS satellite
+smooth(180)
+world(top="#01030a", horizon="#040d1f", bottom="#010207", strength=0.38)
+u = frame / max(1, frames)
+
+# Deep space stars
+_star = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+inst(_star, name="stars", at=[((rand(i, 13) - 0.5) * 36, 12 + rand(i, 17) * 16, (rand(i, 21) - 0.5) * 24) for i in range(85)])
+
+# Real NASA Blue Marble Earth — strong side-angle terminator cuts vividly between sunlit day & night
+earth = load("earth_sphere.obj") | scale(1.36) | rot(18, -6, lerp(-28, 28, u)) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.66, clearcoat=0.06)
+
+# True silhouette atmosphere halo ring perpendicular to camera ray (natural sharp terminator sweeps across Earth)
+atmos = torus(1.71, 0.024, segs=80) | rot(90, 0, 0) | move(0.0, 0.14, 0.0) | mat("neon", color="#38bdf8", emission=1.8)
+
+# Detailed ISS-style orbital satellite positioned cleanly above the limb (clear of Earth's shadow path)
+sat_pos = (lerp(-2.25, -1.05, u), lerp(-1.85, -2.15, u), lerp(1.18, 0.96, u))
+sat_rot = (14, -18, 26)
+sat_body = join(
+  cyl(0.065, 0.44, axis=x, segs=16),
+  box(0.60, 0.032, 0.032),
+  sphere(0.056, segs=14, rings=10, at=(0.24, 0, 0))
+) | mat("aluminum", roughness=0.30, metallic=0.82)
+sat_wings = join(
+  box(0.19, 0.62, 0.012, at=(-0.22, 0.36, 0)),
+  box(0.19, 0.62, 0.012, at=(-0.22, -0.36, 0)),
+  box(0.19, 0.62, 0.012, at=(0.22, 0.36, 0)),
+  box(0.19, 0.62, 0.012, at=(0.22, -0.36, 0))
+) | mat("plastic", color="#2563eb", color2="#0f172a", shader="checker", scale=14, metallic=0.35, roughness=0.26)
+sat_gold = cyl(0.072, 0.12, axis=x, at=(-0.06, 0, 0), segs=14) | mat("gold", roughness=0.26)
+inst(sat_body, name="iss_body", at=sat_pos, rot=sat_rot)
+inst(sat_wings, name="iss_wings", at=sat_pos, rot=sat_rot)
+inst(sat_gold, name="iss_gold", at=sat_pos, rot=sat_rot)
+
+# Distant dying Sun glowing dimly from far left edge
+last_sun = sphere(0.24, segs=20, rings=16, at=(-3.9, 2.2, 0.72)) | mat("neon", color="#fff1d6", emission=6.0)
+
+camera((lerp(-0.3, 0.2, u), lerp(-5.8, -5.2, u), lerp(0.45, 0.28, u)), (0.0, 0.0, 0.04), fov=43)
+light("sun", dir=(0.94, 0.30, -0.14), power=8.4, color="#fff2d6")
+light("sun", dir=(-0.78, 0.45, 0.25), power=1.05, color="#3b82f6")
+render(ground=false, tonemap="aces", bloom=0.36, lens=0.10, spp=12, bounces=5)

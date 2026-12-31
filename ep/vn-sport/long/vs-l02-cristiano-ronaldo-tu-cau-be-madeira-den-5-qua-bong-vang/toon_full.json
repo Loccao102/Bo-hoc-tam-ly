@@ -1,0 +1,2870 @@
+{
+  "id": "VS-L02",
+  "channel": "vn-sport",
+  "format": "long",
+  "era": "modern_sport",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Cristiano Ronaldo",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 17321,
+  "title": "Cristiano Ronaldo: Từ Cậu Bé Nghèo Phải Mổ Tim Ở Đảo Madeira Đến Đỉnh Cao 5 Quả Bóng Vàng",
+  "sourceCredit": "Hồ sơ bóng đá quốc tế · UEFA & FIFA · Sa Bàn 90'",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VS-L02-S01",
+      "targetDay": 1,
+      "title": "Từ Cậu Bé Nghèo Đảo Madeira Đến Tư Duy Bóng Đá Đường Phố",
+      "hookBanner": "ĐỨA TRẺ NGHÈO KHÔNG CHỊU THUA",
+      "startBeat": "b01",
+      "endBeat": "b07",
+      "ctaLine": "Xem tập full hành trình Ronaldo ở liên kết!"
+    },
+    {
+      "id": "VS-L02-S02",
+      "targetDay": 2,
+      "title": "Ca Mổ Tim Tuổi 15 Suýt Cướp Đi Sự Nghiệp Của Ronaldo",
+      "hookBanner": "SUÝT PHẢI GIẢI NGHỆ Ở TUỔI 15",
+      "startBeat": "b11",
+      "endBeat": "b15",
+      "ctaLine": "Xem tập full hành trình Ronaldo ở liên kết!"
+    },
+    {
+      "id": "VS-L02-S03",
+      "targetDay": 3,
+      "title": "Chiếc Áo Số 7 Nặng Ký & Đêm Mưa Nước Mắt Moscow 2008",
+      "hookBanner": "ĐÊM MƯA MOSCOW & QUẢ BÓNG VÀNG ĐẦU TIÊN",
+      "startBeat": "b17",
+      "endBeat": "b22",
+      "ctaLine": "Xem tập full hành trình Ronaldo ở liên kết!"
+    },
+    {
+      "id": "VS-L02-S04",
+      "targetDay": 4,
+      "title": "Cuộc Đua Siêu Nhân Ronaldo vs Messi Tại Real Madrid",
+      "hookBanner": "KHI HAI QUÁI VẬT ĐẨY NHAU LÊN ĐỈNH",
+      "startBeat": "b24",
+      "endBeat": "b27",
+      "ctaLine": "Xem tập full hành trình Ronaldo ở liên kết!"
+    },
+    {
+      "id": "VS-L02-S05",
+      "targetDay": 5,
+      "title": "Chấn Thương Gối Tuổi 30 & Cú Lột Xác Chiến Thuật Đỉnh Cao",
+      "hookBanner": "TỪ TIỀN VỆ BIÊN THÀNH SÁT THỦ VÒNG CẤM",
+      "startBeat": "b28",
+      "endBeat": "b31",
+      "ctaLine": "Xem tập full hành trình Ronaldo ở liên kết!"
+    },
+    {
+      "id": "VS-L02-S06",
+      "targetDay": 6,
+      "title": "Cú Xe Đạp Chổng Ngược Turin & Khoảnh Khắc Vô Địch Euro",
+      "hookBanner": "CẢ KHÁN ĐÀI ĐỐI THỦ PHẢI VỖ TAY",
+      "startBeat": "b32",
+      "endBeat": "b35",
+      "ctaLine": "Xem tập full hành trình Ronaldo ở liên kết!"
+    },
+    {
+      "id": "VS-L02-S07",
+      "targetDay": 7,
+      "title": "Hơn 900 Bàn Thắng & Lời Hẹn Với Cuộc Đời Lionel Messi",
+      "hookBanner": "KỶ LUẬT ĐÁNH BẠI THỜI GIAN",
+      "startBeat": "b36",
+      "endBeat": "b41",
+      "ctaLine": "Xem tập full hành trình Ronaldo ở liên kết!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "chapter": "Mở đầu",
+      "stage": "quote_night",
+      "worldStage": "sport_trophy_museum_gold",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "sfx": "boom",
+      "narration": "Tài năng mà không có nỗ lực thì chẳng là gì cả. Thử đoán trong ba giây nhé. Câu nói ấy là tuyên ngôn sống của một cầu thủ từng suýt phải giải nghệ vì mổ tim ở tuổi mười lăm. Nhưng nhiều năm sau, anh lại đứng trên đỉnh cao thế giới bóng đá mà cả hành tinh phải ngước nhìn.",
+      "lines": [
+        {
+          "text": "Tài năng mà không có nỗ lực thì chẳng là gì cả.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thử đoán trong ba giây nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Câu nói ấy là tuyên ngôn sống của một cầu thủ từng suýt phải giải nghệ vì mổ tim ở tuổi mười lăm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng nhiều năm sau, anh lại đứng trên đỉnh cao thế giới bóng đá mà cả hành tinh phải ngước nhìn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 515,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "coach_host_sport",
+          "x": 960,
+          "scale": 1.48,
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "whistle",
+          "talk": true,
+          "showLabel": true,
+          "seed": 101,
+          "label": "Sa Bàn 90'"
+        }
+      ],
+      "musicCut": true,
+      "card": {
+        "type": "quote_quiz",
+        "kicker": "ĐOÁN NHANH 3 GIÂY",
+        "title": "\"Tài năng mà không có nỗ lực thì chẳng là gì cả.\"",
+        "body": "Từng mổ tim tuổi 15 → Vươn lên đỉnh thế giới",
+        "badge": "AI ĐÂY?"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "nod",
+          "driftX": 24
+        }
+      ],
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "worldStage": "sport_old_trafford_floodlights",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "narration": "Đúng rồi, đó chính là Cristiano Ronaldo! Năm Quả Bóng Vàng danh giá. Năm chức vô địch Champions League rực sáng. Và hơn chín trăm bàn thắng chính thức trong sự nghiệp, một con số khiến cả lịch sử phải nín thở. Nhưng ánh hào quang hôm nay bắt đầu từ một căn phòng nhỏ dột nát giữa đảo núi Madeira.",
+      "lines": [
+        {
+          "text": "Đúng rồi, đó chính là Cristiano Ronaldo!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm Quả Bóng Vàng danh giá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm chức vô địch Champions League rực sáng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và hơn chín trăm bàn thắng chính thức trong sự nghiệp, một con số khiến cả lịch sử phải nín thở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng ánh hào quang hôm nay bắt đầu từ một căn phòng nhỏ dột nát giữa đảo núi Madeira.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 514,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2014_real",
+          "x": 960,
+          "scale": 1.88,
+          "mood": "happy",
+          "action": "siuuu",
+          "prop": "golden_ball",
+          "talk": false,
+          "showLabel": true,
+          "seed": 102,
+          "label": "Cristiano Ronaldo"
+        }
+      ],
+      "sportHero": {
+        "heroText": "SIUUU!",
+        "eraTag": "5 QUẢ BÓNG VÀNG · 5 CHAMPIONS LEAGUE",
+        "subTag": "HƠN 900 BÀN THẮNG SỰ NGHIỆP CHÍNH THỨC",
+        "accentColor": "#FDE047",
+        "secondaryColor": "#38BDF8",
+        "crowdFlash": true
+      },
+      "startFrame": 515
+    },
+    {
+      "id": "b03",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madrid_tactical_board",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Chào mừng bạn đến với Sa Bàn chín mươi phút. Hôm nay, tụi mình kể trọn đời Cristiano Ronaldo qua năm chặng lớn. Từ đảo nghèo Madeira, ca mổ tim tuổi mười lăm, đến đêm mưa Moscow đầy nước mắt. Và cách anh tái sinh ở tuổi ba mươi để viết tiếp lịch sử!",
+      "lines": [
+        {
+          "text": "Chào mừng bạn đến với Sa Bàn chín mươi phút.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay, tụi mình kể trọn đời Cristiano Ronaldo qua năm chặng lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ đảo nghèo Madeira, ca mổ tim tuổi mười lăm, đến đêm mưa Moscow đầy nước mắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và cách anh tái sinh ở tuổi ba mươi để viết tiếp lịch sử!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 454,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "chalkboard": {
+        "title": "HÀNH TRÌNH CR7: 5 CHẶNG LỊCH SỬ",
+        "subtitle": "Sa Bàn 90' · Từ đảo nghèo Madeira đến hơn 900 bàn thắng",
+        "bullets": [
+          "Chương 1: Đảo Madeira & tinh thần đường phố",
+          "Chương 2: Nước mắt Lisbon & ca mổ tim tuổi 15",
+          "Chương 3: Áo số 7 Man United & đêm mưa Moscow",
+          "Chương 4: Bernabéu, cuộc đua Messi & cú lột xác tuổi 30",
+          "Chương 5: Sắc áo Bồ Đào Nha & di sản kỷ luật"
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 103
+        }
+      },
+      "startFrame": 1029
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1 · Madeira",
+      "stage": "quote_night",
+      "worldStage": "sport_funchal_harbor_dawn",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Chương một: Cậu bé nghèo trên đảo Madeira và những trận cầu chân đất.",
+      "lines": [
+        {
+          "text": "Chương một: Cậu bé nghèo trên đảo Madeira và những trận cầu chân đất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 126,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 1 · 1985–1997",
+        "title": "Đảo Núi Madeira",
+        "subtitle": "Căn phòng nhỏ, đôi bàn tay chai sần của mẹ & quả bóng lăn trên dốc đá"
+      },
+      "startFrame": 1483
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1 · Madeira",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madeira_hill_alley",
+      "sceneVariant": "cin_high_angle_isolated",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "sfx": "whoosh",
+      "narration": "Ngày mùng năm tháng hai năm một nghìn chín trăm tám mươi lăm, Ronaldo chào đời ở Funchal. Hòn đảo nhỏ giữa Đại Tây Dương đẹp như tranh nhưng nghèo đến thắt lòng. Nhà anh cheo leo trên con dốc hẹp, mái tôn kêu vang mỗi khi trời đổ mưa rào. Bốn anh chị em chen chúc trong một căn phòng nhỏ đến mức không có nổi chỗ cất đồ chơi.",
+      "lines": [
+        {
+          "text": "Ngày mùng năm tháng hai năm một nghìn chín trăm tám mươi lăm, Ronaldo chào đời ở Funchal.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hòn đảo nhỏ giữa Đại Tây Dương đẹp như tranh nhưng nghèo đến thắt lòng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhà anh cheo leo trên con dốc hẹp, mái tôn kêu vang mỗi khi trời đổ mưa rào.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bốn anh chị em chen chúc trong một căn phòng nhỏ đến mức không có nổi chỗ cất đồ chơi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 583,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_kid_madeira",
+          "x": 910,
+          "scale": 1.38,
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 105,
+          "label": "Ronaldo nhỏ"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "FUNCHAL · MADEIRA · 1985",
+        "title": "Mái Nhà Tôn Giữa Đại Tây Dương",
+        "body": "4 anh chị em chen chúc trong căn phòng nhỏ trên dốc đá"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 35
+        }
+      ],
+      "startFrame": 1609
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1 · Madeira",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madeira_street_pitch",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "shot": "flashback_sepia",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Mẹ anh, bà Dolores, làm thêm hết ca dọn dẹp lại đến phụ bếp thâu đêm. Đôi giày đá bóng khi ấy là món đồ xa xỉ không dám mơ tới. Đêm nào mẹ cũng mệt lả nhưng vẫn mỉm cười vì các con. Chính sự hy sinh của mẹ đã gieo vào lòng cậu bé món nợ ân tình phải trả bằng cả cuộc đời.",
+      "lines": [
+        {
+          "text": "Mẹ anh, bà Dolores, làm thêm hết ca dọn dẹp lại đến phụ bếp thâu đêm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đôi giày đá bóng khi ấy là món đồ xa xỉ không dám mơ tới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đêm nào mẹ cũng mệt lả nhưng vẫn mỉm cười vì các con.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính sự hy sinh của mẹ đã gieo vào lòng cậu bé món nợ ân tình phải trả bằng cả cuộc đời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 545,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [
+        {
+          "preset": "mother_dolores",
+          "x": 760,
+          "scale": 1.44,
+          "mood": "sad",
+          "action": "nod",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 106,
+          "label": "Mẹ Dolores"
+        },
+        {
+          "preset": "ronaldo_kid_madeira",
+          "x": 1160,
+          "scale": 1.32,
+          "mood": "happy",
+          "action": "bow",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 107,
+          "label": "Ronaldo nhỏ"
+        }
+      ],
+      "flashbackYear": "1992",
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 18
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "jump",
+          "driftX": -22
+        }
+      ],
+      "startFrame": 2192
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1 · Madeira",
+      "stage": "atlas_studio",
+      "worldStage": "sport_grandma_courtyard_warm",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "whistle_short",
+      "narration": "Trên dốc đá cuội, không có bóng xịn thì cậu cuộn tất cũ làm bóng. Ronaldo rê qua cả những anh lớn hơn mình ba bốn tuổi. Thua một bàn là khóc nức nở, nhưng sau nước mắt là bản năng ghét thua trận đến tận xương tủy.",
+      "lines": [
+        {
+          "text": "Trên dốc đá cuội, không có bóng xịn thì cậu cuộn tất cũ làm bóng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo rê qua cả những anh lớn hơn mình ba bốn tuổi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thua một bàn là khóc nức nở, nhưng sau nước mắt là bản năng ghét thua trận đến tận xương tủy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 401,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "chase": {
+        "runner": {
+          "preset": "ronaldo_kid_madeira",
+          "label": "Ronaldo nhỏ",
+          "mood": "happy",
+          "action": "run",
+          "prop": "football",
+          "seed": 108
+        },
+        "chaser": {
+          "preset": "scout_notebook",
+          "label": "Đám bạn lớn",
+          "mood": "sweat_panic",
+          "action": "run",
+          "prop": "none",
+          "seed": 109
+        },
+        "bannerText": "GHÉT THUA TỪ SÂN ĐÁ DỐC"
+      },
+      "startFrame": 2737
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 1 · Madeira",
+      "stage": "atlas_studio",
+      "worldStage": "sport_rosario_brick_street",
+      "sceneVariant": "cin_thought_cloud_left",
+      "shot": "thought_bubble",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Ngoài giờ học, cậu phụ cha gom áo tập ở đội nghiệp dư Andorinha. Nhiều bạn cười nhạo nghề nhặt đồ của cha cậu. Nhưng bên đường biên, hai cha con vẫn lặng lẽ mơ về những sân khấu rực sáng nhất châu Âu.",
+      "lines": [
+        {
+          "text": "Ngoài giờ học, cậu phụ cha gom áo tập ở đội nghiệp dư Andorinha.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhiều bạn cười nhạo nghề nhặt đồ của cha cậu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng bên đường biên, hai cha con vẫn lặng lẽ mơ về những sân khấu rực sáng nhất châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 371,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "ronaldo_kid_madeira",
+          "label": "Ronaldo (10 tuổi)",
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "football",
+          "seed": 110
+        },
+        "dreamActor": {
+          "preset": "ronaldo_sporting_28",
+          "label": "Giấc mơ lớn",
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "golden_ball",
+          "seed": 111
+        },
+        "bubbleText": "Một ngày nào đó, cả thế giới sẽ nhớ tên mình!",
+        "bubbleStyle": "dream"
+      },
+      "startFrame": 3138
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 1 · Madeira",
+      "stage": "atlas_studio",
+      "worldStage": "sport_portugal_red_tunnel",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "shot": "ots_left",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "whoosh",
+      "narration": "Năm một nghìn chín trăm chín mươi bảy, Sporting Lisbon mời cậu bé mười hai tuổi thử việc. Chỉ cần ba ngày bứt tốc, Ronaldo đã khiến ban huấn luyện gật đầu ngay. Cái giá duy nhất là rời xa vòng tay mẹ gần một nghìn cây số.",
+      "lines": [
+        {
+          "text": "Năm một nghìn chín trăm chín mươi bảy, Sporting Lisbon mời cậu bé mười hai tuổi thử việc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ cần ba ngày bứt tốc, Ronaldo đã khiến ban huấn luyện gật đầu ngay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cái giá duy nhất là rời xa vòng tay mẹ gần một nghìn cây số.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 401,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "scout_notebook",
+          "x": 640,
+          "scale": 1.46,
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "tactics_board",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 112,
+          "label": "Tuyển trạch Sporting"
+        },
+        {
+          "preset": "ronaldo_kid_madeira",
+          "x": 1240,
+          "scale": 1.38,
+          "mood": "happy",
+          "action": "walk",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 113,
+          "label": "Ronaldo (12 tuổi)"
+        }
+      ],
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "talk",
+          "driftX": 14
+        },
+        {
+          "act2Action": "jump",
+          "act3Action": "nod",
+          "driftX": -40
+        }
+      ],
+      "startFrame": 3509
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 2 · Ca mổ tim",
+      "stage": "quote_night",
+      "worldStage": "sport_lisbon_academy_gate",
+      "sceneVariant": "chap_parting_palace_doors",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "solemn",
+      "sfx": "gong",
+      "narration": "Chương hai: Những đêm cô đơn ở Lisbon và ca mổ tim suýt khép lại tất cả ở tuổi mười lăm.",
+      "lines": [
+        {
+          "text": "Chương hai: Những đêm cô đơn ở Lisbon và ca mổ tim suýt khép lại tất cả ở tuổi mười lăm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 180,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 2 · 1997–2003",
+        "title": "Nước Mắt & Ca Mổ Tim",
+        "subtitle": "Bị chế giễu giọng đảo · Nhớ mẹ đến bật khóc · Đứng trước cửa tử sự nghiệp"
+      },
+      "startFrame": 3910
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2 · Ca mổ tim",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lisbon_dorm_night",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "shot": "closeup_bust",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Đến Lisbon, Ronaldo lạc lõng vì chất giọng đảo Madeira đặc sệt bị bạn bè cười cợt. Đêm nào ở ký túc xá, cậu bé mười hai tuổi cũng gọi về khóc đòi mẹ đón. Bạn bè còn xa lánh vì nghĩ cậu bé nhà quê quá ồn ào. Mẹ cậu từng cầm sẵn vé máy bay, nhưng rồi cậu quyết định cắn răng ở lại.",
+      "lines": [
+        {
+          "text": "Đến Lisbon, Ronaldo lạc lõng vì chất giọng đảo Madeira đặc sệt bị bạn bè cười cợt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đêm nào ở ký túc xá, cậu bé mười hai tuổi cũng gọi về khóc đòi mẹ đón.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bạn bè còn xa lánh vì nghĩ cậu bé nhà quê quá ồn ào.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mẹ cậu từng cầm sẵn vé máy bay, nhưng rồi cậu quyết định cắn răng ở lại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 545,
+      "camera": {
+        "mode": "medium",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_kid_madeira",
+          "x": 960,
+          "scale": 1.62,
+          "mood": "sad",
+          "action": "shrug",
+          "prop": "none",
+          "talk": true,
+          "showLabel": true,
+          "seed": 114,
+          "label": "Đêm nhớ nhà Lisbon"
+        }
+      ],
+      "card": {
+        "type": "bubble",
+        "kicker": "KÝ TÚC XÁ SPORTING · 1997",
+        "body": "\"Mẹ ơi con muốn về nhà...\" — Nhưng cậu đã chọn ở lại."
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "idle",
+          "driftX": -24
+        }
+      ],
+      "startFrame": 4090
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2 · Ca mổ tim",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lisbon_heart_clinic",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "shot": "peephole_pov",
+      "transition": "flash",
+      "bgmMood": "mystery",
+      "sfx": "boom",
+      "narration": "Nhưng đáng sợ nhất là chính trái tim trong lồng ngực. Tuổi mười lăm, bác sĩ phát hiện anh mắc hội chứng nhịp tim nhanh bất thường, ngồi yên tim vẫn đập thình thịch. Cảnh báo rất lạnh lùng: hoặc lên bàn mổ đầy rủi ro, hoặc bỏ bóng đá mãi mãi.",
+      "lines": [
+        {
+          "text": "Nhưng đáng sợ nhất là chính trái tim trong lồng ngực.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tuổi mười lăm, bác sĩ phát hiện anh mắc hội chứng nhịp tim nhanh bất thường, ngồi yên tim vẫn đập thình thịch.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cảnh báo rất lạnh lùng: hoặc lên bàn mổ đầy rủi ro, hoặc bỏ bóng đá mãi mãi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 432,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "doctor_specialist",
+          "x": 690,
+          "scale": 1.5,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "magnifying_glass",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "seed": 115,
+          "label": "Bác sĩ tim mạch"
+        },
+        {
+          "preset": "ronaldo_sporting_28",
+          "x": 1220,
+          "scale": 1.48,
+          "mood": "shocked",
+          "action": "idle",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 116,
+          "label": "Ronaldo (15 tuổi)"
+        }
+      ],
+      "peepholeLabel": "HỒ SƠ Y TẾ TUỔI 15 · RỐI LOẠN NHỊP TIM",
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "nod",
+          "driftX": 10
+        },
+        {
+          "act2Action": "shrug",
+          "act3Action": "bow",
+          "driftX": -10
+        }
+      ],
+      "startFrame": 4635
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2 · Ca mổ tim",
+      "stage": "atlas_studio",
+      "worldStage": "sport_sporting_alvalade_turf",
+      "sceneVariant": "cin_low_angle_heroic",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "narration": "Ca mổ bằng tia laser diễn ra buổi sáng, chiều anh đã xuất viện. Điều kinh ngạc nhất là chỉ vài ngày sau, cậu thiếu niên ấy đã lao trở lại sân tập. Cận kề mất giấc mơ đã rèn cho anh sự lì lợm hiếm thấy.",
+      "lines": [
+        {
+          "text": "Ca mổ bằng tia laser diễn ra buổi sáng, chiều anh đã xuất viện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Điều kinh ngạc nhất là chỉ vài ngày sau, cậu thiếu niên ấy đã lao trở lại sân tập.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cận kề mất giấc mơ đã rèn cho anh sự lì lợm hiếm thấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 394,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_sporting_28",
+          "x": 960,
+          "scale": 1.56,
+          "mood": "happy",
+          "action": "jump",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 117,
+          "label": "Trở lại sau mổ tim"
+        }
+      ],
+      "card": {
+        "type": "stat_vs",
+        "kicker": "CA MỔ LASER TUỔI 15",
+        "title": "Sáng Lên Bàn Mổ · Chiều Đã Xuất Viện",
+        "leftStat": {
+          "value": "15",
+          "label": "Tuổi đối mặt giải nghệ"
+        },
+        "rightStat": {
+          "value": "VÀI NGÀY",
+          "label": "Đã quay lại sân tập"
+        }
+      },
+      "actorArcs": [
+        {
+          "act2Action": "run",
+          "act3Action": "point_up",
+          "driftX": 48
+        }
+      ],
+      "startFrame": 5067
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2 · Ca mổ tim",
+      "stage": "atlas_studio",
+      "worldStage": "sport_press_conference_flash",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "shot": "retro_tv_news",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "sfx": "breaking_whoosh",
+      "narration": "Anh buộc tạ vào mắt cá chân tập lén lúc đêm khuya. Năm mười bảy tuổi, chàng trai gầy gò xưa bước lên đội một Sporting với áo số hai mươi tám. Cả Bồ Đào Nha xôn xao trước cơn lốc vừa chạy vừa múa trên biên.",
+      "lines": [
+        {
+          "text": "Anh buộc tạ vào mắt cá chân tập lén lúc đêm khuya.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm mười bảy tuổi, chàng trai gầy gò xưa bước lên đội một Sporting với áo số hai mươi tám.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cả Bồ Đào Nha xôn xao trước cơn lốc vừa chạy vừa múa trên biên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 394,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "journalist_mic",
+          "label": "Phóng viên thể thao",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "none",
+          "seed": 118
+        },
+        "headline": "CƠN LỐC SỐ 28 TẠI SPORTING LISBON",
+        "ticker": "Cầu thủ 17 tuổi Ronaldo khiến cả giải VĐQG Bồ Đào Nha chấn động vì tốc độ và kỹ thuật đảo chân..."
+      },
+      "startFrame": 5461
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2 · Ca mổ tim",
+      "stage": "atlas_studio",
+      "worldStage": "sport_old_trafford_tunnel",
+      "sceneVariant": "cin_comic_3strip_a",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "whistle_short",
+      "narration": "Mùa hè hai nghìn không trăm linh ba, trận giao hữu với Manchester United đổi đời anh mãi mãi. Sporting Lisbon thắng ba một, còn chàng trai mười tám tuổi đảo chân làm quay cuồng hàng thủ Anh. Trên chuyến bay về, chính cầu thủ Quỷ Đỏ năn nỉ Sir Alex mua ngay cậu nhóc ấy.",
+      "lines": [
+        {
+          "text": "Mùa hè hai nghìn không trăm linh ba, trận giao hữu với Manchester United đổi đời anh mãi mãi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sporting Lisbon thắng ba một, còn chàng trai mười tám tuổi đảo chân làm quay cuồng hàng thủ Anh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trên chuyến bay về, chính cầu thủ Quỷ Đỏ năn nỉ Sir Alex mua ngay cậu nhóc ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 462,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#064E3B",
+          "caption": "Trận giao hữu tháng 8/2003",
+          "sfxText": "VÚT!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "ronaldo_sporting_28",
+              "mood": "smug",
+              "action": "run",
+              "prop": "football",
+              "scale": 1.15,
+              "seed": 119
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "Hàng thủ Man United chóng mặt",
+          "sfxText": "CHOÁNG!",
+          "sfxColor": "#FCA5A5",
+          "actors": [
+            {
+              "preset": "scout_notebook",
+              "mood": "sweat_panic",
+              "action": "panic_wave",
+              "scale": 1.1,
+              "seed": 120
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E3A8A",
+          "caption": "Sir Alex: \"Phải ký ngay!\"",
+          "sfxText": "CHỐT!",
+          "sfxColor": "#93C5FD",
+          "actors": [
+            {
+              "preset": "sir_alex_ferguson",
+              "mood": "happy",
+              "action": "point_up",
+              "prop": "tactics_board",
+              "scale": 1.14,
+              "seed": 121
+            }
+          ]
+        }
+      ],
+      "startFrame": 5855
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 3 · Man United",
+      "stage": "quote_night",
+      "worldStage": "sport_wembley_2011_night",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "sfx": "gong",
+      "narration": "Chương ba: Sức nặng chiếc áo số bảy và đêm mưa nước mắt tại Moscow.",
+      "lines": [
+        {
+          "text": "Chương ba: Sức nặng chiếc áo số bảy và đêm mưa nước mắt tại Moscow.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 134,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 3 · 2003–2009",
+        "title": "Chiếc Áo Số 7 & Moscow",
+        "subtitle": "Sir Alex Ferguson · Những buổi tập dưới mưa · Quả Bóng Vàng đầu tiên"
+      },
+      "startFrame": 6317
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 3 · Man United",
+      "stage": "atlas_studio",
+      "worldStage": "sport_carrington_rain_drill",
+      "sceneVariant": "cin_ots_right_counter",
+      "shot": "ots_right",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "narration": "Ronaldo chỉ muốn xin chiếc áo số hai mươi tám quen thuộc. Nhưng Sir Alex Ferguson lắc đầu, rồi trao thẳng cho anh chiếc áo số bảy huyền thoại. Đó là số áo từng thuộc về George Best, Eric Cantona và David Beckham. Nhiều người nghĩ cậu nhóc mười tám tuổi sẽ sụp đổ dưới sức nặng khổng lồ ấy.",
+      "lines": [
+        {
+          "text": "Ronaldo chỉ muốn xin chiếc áo số hai mươi tám quen thuộc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng Sir Alex Ferguson lắc đầu, rồi trao thẳng cho anh chiếc áo số bảy huyền thoại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là số áo từng thuộc về George Best, Eric Cantona và David Beckham.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhiều người nghĩ cậu nhóc mười tám tuổi sẽ sụp đổ dưới sức nặng khổng lồ ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 499,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "sir_alex_ferguson",
+          "x": 680,
+          "scale": 1.54,
+          "mood": "smug",
+          "action": "talk",
+          "prop": "whistle",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "seed": 122,
+          "label": "Sir Alex Ferguson"
+        },
+        {
+          "preset": "ronaldo_2008_mu",
+          "x": 1260,
+          "scale": 1.48,
+          "mood": "shocked",
+          "action": "nod",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 123,
+          "label": "CR7 (18 tuổi)"
+        }
+      ],
+      "card": {
+        "type": "bubble",
+        "kicker": "OLD TRAFFORD · THÁNG 8/2003",
+        "body": "Từ số 28 khiêm tốn → Áo số 7 huyền thoại của Quỷ Đỏ"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "nod",
+          "driftX": 16
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "siuuu",
+          "driftX": -18
+        }
+      ],
+      "startFrame": 6451
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 3 · Man United",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madrid_midnight_gym",
+      "sceneVariant": "cin_army_horizon_march",
+      "shot": "relation_graph",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "sfx": "pop",
+      "narration": "Sir Alex không chỉ ký với một tài năng, ông rèn cả một cỗ máy chiến thắng. Dưới mưa lạnh Carrington, Ronaldo luôn đến sớm nhất và về muộn nhất. Ông cấm biểu diễn rườm rà, ép anh học chọn vị trí và dứt điểm gọn gàng. Đổi lại, Ronaldo luôn coi Sir Alex như người cha thứ hai trong bóng đá.",
+      "lines": [
+        {
+          "text": "Sir Alex không chỉ ký với một tài năng, ông rèn cả một cỗ máy chiến thắng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dưới mưa lạnh Carrington, Ronaldo luôn đến sớm nhất và về muộn nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông cấm biểu diễn rườm rà, ép anh học chọn vị trí và dứt điểm gọn gàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đổi lại, Ronaldo luôn coi Sir Alex như người cha thứ hai trong bóng đá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 515,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "relationGraph": {
+        "title": "LÒ RÈN NHÀ VÔ ĐỊCH TẠI MAN UNITED",
+        "nodes": [
+          {
+            "id": "cr7",
+            "label": "Ronaldo",
+            "role": "Số 7 Quỷ Đỏ",
+            "x": 0.5,
+            "y": 0.52,
+            "color": "#EF4444",
+            "preset": "ronaldo_2008_mu"
+          },
+          {
+            "id": "saf",
+            "label": "Sir Alex",
+            "role": "Người cha thứ hai",
+            "x": 0.2,
+            "y": 0.26,
+            "color": "#1E3A8A",
+            "preset": "sir_alex_ferguson"
+          },
+          {
+            "id": "gym",
+            "label": "Carrington",
+            "role": "Tập dưới mưa",
+            "x": 0.8,
+            "y": 0.26,
+            "color": "#059669"
+          },
+          {
+            "id": "goal",
+            "label": "42 Bàn",
+            "role": "Mùa 2007–08",
+            "x": 0.8,
+            "y": 0.78,
+            "color": "#D97706"
+          },
+          {
+            "id": "mind",
+            "label": "Kỷ Luật",
+            "role": "Tâm lý sắt đá",
+            "x": 0.2,
+            "y": 0.78,
+            "color": "#7C3AED"
+          }
+        ],
+        "edges": [
+          {
+            "from": "saf",
+            "to": "cr7",
+            "label": "Rèn bản lĩnh",
+            "color": "#1E3A8A"
+          },
+          {
+            "from": "gym",
+            "to": "cr7",
+            "label": "Cường độ cao",
+            "color": "#059669"
+          },
+          {
+            "from": "mind",
+            "to": "cr7",
+            "label": "Không thỏa mãn",
+            "color": "#7C3AED"
+          },
+          {
+            "from": "cr7",
+            "to": "goal",
+            "label": "Bùng nổ 2008",
+            "color": "#D97706"
+          }
+        ]
+      },
+      "startFrame": 6950
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3 · Man United",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lamasia_dorm_window",
+      "sceneVariant": "cin_map_expedition_a",
+      "shot": "timeline_scroll",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "narration": "Chỉ sau năm mùa giải, anh lột xác từ cầu thủ thích múa chân thành mũi nhọn săn bàn toàn diện. Tốc độ kinh hoàng, sút xa sấm sét và bật nhảy như bay. Mùa hai nghìn không trăm linh bảy, linh tám, anh nã tới bốn mươi hai bàn thắng.",
+      "lines": [
+        {
+          "text": "Chỉ sau năm mùa giải, anh lột xác từ cầu thủ thích múa chân thành mũi nhọn săn bàn toàn diện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tốc độ kinh hoàng, sút xa sấm sét và bật nhảy như bay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mùa hai nghìn không trăm linh bảy, linh tám, anh nã tới bốn mươi hai bàn thắng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 424,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "timeline": {
+        "title": "HÀNH TRÌNH TIẾN HÓA TẠI OLD TRAFFORD",
+        "nodes": [
+          {
+            "year": "2003",
+            "label": "Cậu bé 18",
+            "detail": "Chào sân áo số 7"
+          },
+          {
+            "year": "2005",
+            "label": "Thử lửa",
+            "detail": "Vượt nỗi đau mất cha"
+          },
+          {
+            "year": "2007",
+            "label": "Bùng nổ",
+            "detail": "Cú đúp cá nhân Anh"
+          },
+          {
+            "year": "2008",
+            "label": "Đỉnh cao",
+            "detail": "42 bàn · UCL · QBV",
+            "isHighlight": true
+          }
+        ],
+        "host": {
+          "preset": "ronaldo_2008_mu",
+          "label": "CR7 2008",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "football",
+          "seed": 124
+        }
+      },
+      "startFrame": 7465
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3 · Man United",
+      "stage": "atlas_studio",
+      "worldStage": "sport_moscow_2008_rain_pitch",
+      "sceneVariant": "cin_silhouette_ridge",
+      "shot": "wide_stage",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "narration": "Chung kết Champions League năm hai nghìn không trăm linh tám giữa cơn mưa xối xả Moscow. Ronaldo bật cao đánh đầu mở tỷ số, cả sân vận động như rung chuyển. Nhưng Chelsea gỡ hòa, đẩy trận đấu vào loạt sút luân lưu nghẹt thở.",
+      "lines": [
+        {
+          "text": "Chung kết Champions League năm hai nghìn không trăm linh tám giữa cơn mưa xối xả Moscow.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo bật cao đánh đầu mở tỷ số, cả sân vận động như rung chuyển.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng Chelsea gỡ hòa, đẩy trận đấu vào loạt sút luân lưu nghẹt thở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 386,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2008_mu",
+          "x": 960,
+          "scale": 1.62,
+          "mood": "happy",
+          "action": "jump",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 125,
+          "label": "Bàn mở tỷ số Moscow"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "CHUNG KẾT CHAMPIONS LEAGUE · 21/5/2008",
+        "title": "Đêm Mưa Lạnh Tại Moscow",
+        "body": "Đánh đầu mở tỷ số → Kéo nhau tới loạt luân lưu định mệnh"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "freekick_stance",
+          "act3Action": "panic_wave",
+          "driftX": 20
+        }
+      ],
+      "startFrame": 7889
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3 · Man United",
+      "stage": "quote_night",
+      "worldStage": "sport_moscow_penalty_spot",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "shot": "spotlight_stage",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "boom",
+      "narration": "Cú sút luân lưu của anh bị Petr Cech cản phá, Ronaldo gục khóc giữa màn mưa. Anh tưởng mình là tội đồ, nhưng đồng đội cứu thua đúng lúc. Chiếc cúp bạc đầu tiên được nâng lên trong nước mắt vỡ òa.",
+      "lines": [
+        {
+          "text": "Cú sút luân lưu của anh bị Petr Cech cản phá, Ronaldo gục khóc giữa màn mưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh tưởng mình là tội đồ, nhưng đồng đội cứu thua đúng lúc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chiếc cúp bạc đầu tiên được nâng lên trong nước mắt vỡ òa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 363,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2008_mu",
+          "x": 960,
+          "scale": 1.62,
+          "mood": "sad",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "talk": false,
+          "showLabel": true,
+          "seed": 126,
+          "label": "Nước mắt & Cúp C1"
+        }
+      ],
+      "card": {
+        "type": "bubble",
+        "kicker": "TỪ VỰC THẲM ĐẾN ĐỈNH CAO",
+        "body": "Sút hỏng luân lưu → Khóc nức nở → Lần đầu nâng cúp Champions League"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "bow",
+          "act3Action": "trophy_lift",
+          "driftX": 0
+        }
+      ],
+      "startFrame": 8275
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3 · Man United",
+      "stage": "atlas_studio",
+      "worldStage": "sport_ballon_dor_gala_2008",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "shot": "sport_hero_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Cuối năm hai nghìn không trăm linh tám, ở tuổi hai mươi ba, anh giành Quả Bóng Vàng đầu tiên. Cậu bé từng cuộn tất đá bóng trên dốc đá Madeira nay đứng cao nhất châu Âu. Nhưng với Ronaldo, đỉnh cao đó mới chỉ là màn khởi động.",
+      "lines": [
+        {
+          "text": "Cuối năm hai nghìn không trăm linh tám, ở tuổi hai mươi ba, anh giành Quả Bóng Vàng đầu tiên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cậu bé từng cuộn tất đá bóng trên dốc đá Madeira nay đứng cao nhất châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng với Ronaldo, đỉnh cao đó mới chỉ là màn khởi động.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 409,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2008_mu",
+          "x": 960,
+          "scale": 1.84,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "golden_ball",
+          "talk": false,
+          "showLabel": true,
+          "seed": 127,
+          "label": "QBV 2008 · Tuổi 23"
+        }
+      ],
+      "sportHero": {
+        "heroText": "2008",
+        "eraTag": "QUẢ BÓNG VÀNG ĐẦU TIÊN",
+        "subTag": "TỪ CẬU BÉ MADEIRA ĐẾN VUA CHÂU ÂU Ở TUỔI 23",
+        "accentColor": "#FBBF24",
+        "secondaryColor": "#EF4444",
+        "crowdFlash": true
+      },
+      "startFrame": 8638
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "quote_night",
+      "worldStage": "sport_bernabeu_unveiling_white",
+      "sceneVariant": "chap_turning_folio_page",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "sfx": "gong",
+      "narration": "Chương bốn: Biển người Bernabéu, cuộc đua siêu nhân với Messi và cú lột xác tuổi ba mươi.",
+      "lines": [
+        {
+          "text": "Chương bốn: Biển người Bernabéu, cuộc đua siêu nhân với Messi và cú lột xác tuổi ba mươi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 157,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 4 · 2009–2018",
+        "title": "Bernabéu & Cuộc Đua Với Messi",
+        "subtitle": "80.000 khán giả · Viêm gân gối tuổi 30 · Cú xe đạp chổng ngược Turin"
+      },
+      "startFrame": 9047
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "atlas_studio",
+      "worldStage": "sport_barca_locker_tactics",
+      "sceneVariant": "cin_torchlight_whisper",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Mùa hè hai nghìn không trăm linh chín, tám mươi nghìn khán giả lấp kín Santiago Bernabéu. Tiếng hô một hai ba Hala Madrid mở ra chín năm điên rồ nhất lịch sử câu lạc bộ. Anh ghi bốn trăm năm mươi bàn chỉ sau bốn trăm ba mươi tám trận đấu.",
+      "lines": [
+        {
+          "text": "Mùa hè hai nghìn không trăm linh chín, tám mươi nghìn khán giả lấp kín Santiago Bernabéu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tiếng hô một hai ba Hala Madrid mở ra chín năm điên rồ nhất lịch sử câu lạc bộ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh ghi bốn trăm năm mươi bàn chỉ sau bốn trăm ba mươi tám trận đấu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 432,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2014_real",
+          "x": 960,
+          "scale": 1.66,
+          "mood": "smug",
+          "action": "raise_flag",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 128,
+          "label": "Ra mắt Bernabéu"
+        }
+      ],
+      "card": {
+        "type": "stat_vs",
+        "kicker": "SANTIAGO BERNABÉU · 2009–2018",
+        "title": "Kỷ Lục Vô Tiền Khoáng Hậu Tại Real Madrid",
+        "leftStat": {
+          "value": "438",
+          "label": "Trận đấu chính thức"
+        },
+        "rightStat": {
+          "value": "450",
+          "label": "Bàn thắng lịch sử"
+        }
+      },
+      "actorArcs": [
+        {
+          "act2Action": "siuuu",
+          "act3Action": "point_up",
+          "driftX": 26
+        }
+      ],
+      "startFrame": 9204
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "atlas_studio",
+      "worldStage": "sport_el_clasico_night_clash",
+      "sceneVariant": "cin_split_vs_clash",
+      "shot": "split_vs",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "boom",
+      "narration": "Đối diện anh là Lionel Messi trong màu áo Barcelona của Pep Guardiola. Mỗi trận El Clásico, cả thế giới ngừng thở nhìn hai siêu nhân thuộc về hành tinh khác. Messi ghi hai bàn, Ronaldo lập tức đáp trả bằng cú hat-trick không khoan nhượng.",
+      "lines": [
+        {
+          "text": "Đối diện anh là Lionel Messi trong màu áo Barcelona của Pep Guardiola.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mỗi trận El Clásico, cả thế giới ngừng thở nhìn hai siêu nhân thuộc về hành tinh khác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Messi ghi hai bàn, Ronaldo lập tức đáp trả bằng cú hat-trick không khoan nhượng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 386,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#F8FAFC",
+        "rightBg": "#1E3A8A",
+        "leftTitle": "RONALDO · REAL MADRID",
+        "rightTitle": "MESSI · BARCELONA",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "ronaldo_2014_real",
+          "label": "CR7",
+          "mood": "angry",
+          "action": "freekick_stance",
+          "prop": "football",
+          "seed": 129
+        },
+        "rightActor": {
+          "preset": "messi_barca_2009",
+          "label": "Messi",
+          "mood": "smug",
+          "action": "run",
+          "prop": "football",
+          "seed": 130
+        }
+      },
+      "startFrame": 9636
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "atlas_studio",
+      "worldStage": "sport_91_goals_scoreboard",
+      "sceneVariant": "cin_split_before_after",
+      "shot": "animated_chart_host",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "radar_ping",
+      "narration": "Năm hai nghìn không trăm mười hai, Messi lập kỷ lục chín mươi mốt bàn một năm. Ronaldo không run sợ, anh nâng chuẩn của chính mình lên năm mươi đến sáu mươi bàn mỗi mùa. Chính Messi là ngọn lửa ép Ronaldo phải hoàn hảo đến từng mi-li-mét.",
+      "lines": [
+        {
+          "text": "Năm hai nghìn không trăm mười hai, Messi lập kỷ lục chín mươi mốt bàn một năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo không run sợ, anh nâng chuẩn của chính mình lên năm mươi đến sáu mươi bàn mỗi mùa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính Messi là ngọn lửa ép Ronaldo phải hoàn hảo đến từng mi-li-mét.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 409,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "chartHost": {
+        "title": "CUỘC ĐUA SIÊU NHÂN · BÀN THẮNG NĂM 2012",
+        "subtitle": "Chuẩn mực ghi bàn chưa từng có tiền lệ trong bóng đá hiện đại",
+        "bars": [
+          {
+            "label": "Messi (2012)",
+            "value": 91,
+            "display": "91 bàn",
+            "color": "#2563EB",
+            "highlight": true
+          },
+          {
+            "label": "Ronaldo (2012)",
+            "value": 63,
+            "display": "63 bàn",
+            "color": "#F59E0B",
+            "highlight": true
+          },
+          {
+            "label": "Ronaldo (2013)",
+            "value": 69,
+            "display": "69 bàn",
+            "color": "#D97706"
+          },
+          {
+            "label": "Tiền đạo thường",
+            "value": 28,
+            "display": "28 bàn",
+            "color": "#64748B"
+          }
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "Phân tích",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 131
+        }
+      },
+      "startFrame": 10022
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lisbon_decima_2014",
+      "sceneVariant": "edu_circular_sundial_clock",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Năm hai nghìn không trăm mười bốn, ngay tại thủ đô Lisbon nơi anh từng khóc vì nhớ nhà. Ronaldo ghi kỷ lục mười bảy bàn chỉ trong một mùa giải Champions League. Real Madrid hoàn tất giấc mơ chiếc cúp thứ mười mang tên La Décima. Những tiếng chê bai năm nào hóa thành sự nể phục của cả châu Âu.",
+      "lines": [
+        {
+          "text": "Năm hai nghìn không trăm mười bốn, ngay tại thủ đô Lisbon nơi anh từng khóc vì nhớ nhà.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo ghi kỷ lục mười bảy bàn chỉ trong một mùa giải Champions League.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Real Madrid hoàn tất giấc mơ chiếc cúp thứ mười mang tên La Décima.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Những tiếng chê bai năm nào hóa thành sự nể phục của cả châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 515,
+      "camera": {
+        "mode": "medium",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2014_real",
+          "x": 960,
+          "scale": 1.64,
+          "mood": "happy",
+          "action": "siuuu",
+          "prop": "ucl_trophy",
+          "talk": false,
+          "showLabel": true,
+          "seed": 132,
+          "label": "17 Bàn · La Décima"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "LISBON · THÁNG 5/2014",
+        "title": "Kỷ Lục 17 Bàn Một Mùa C1",
+        "body": "Trở lại nơi từng rơi nước mắt năm 12 tuổi để nâng chiếc cúp thứ 10 cùng Real"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "trophy_lift",
+          "act3Action": "siuuu",
+          "driftX": 12
+        }
+      ],
+      "startFrame": 10431
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "quote_night",
+      "worldStage": "sport_pep_chalkboard_room",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "shot": "metaphor_scale",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "boom",
+      "narration": "Nhưng qua tuổi ba mươi, chấn thương viêm gân gối trái bắt đầu bào mòn tốc độ của anh. Nhiều chuyên gia dự đoán Ronaldo sẽ sớm tụt dốc. Giữa ngã rẽ tuổi tác, anh chọn tự tái sinh thay vì chấp nhận già đi.",
+      "lines": [
+        {
+          "text": "Nhưng qua tuổi ba mươi, chấn thương viêm gân gối trái bắt đầu bào mòn tốc độ của anh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhiều chuyên gia dự đoán Ronaldo sẽ sớm tụt dốc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giữa ngã rẽ tuổi tác, anh chọn tự tái sinh thay vì chấp nhận già đi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 378,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "NGÃ RẼ TUỔI 30 · CHẤN THƯƠNG GỐI",
+        "leftLabel": "Dựa vào tốc độ tuổi trẻ (Suy giảm)",
+        "rightLabel": "Tái sinh tư duy & chọn vị trí (Bền bỉ)",
+        "tilt": 16
+      },
+      "startFrame": 10946
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "atlas_studio",
+      "worldStage": "sport_camp_nou_corner_flag",
+      "sceneVariant": "cin_comic_3strip_b",
+      "shot": "comic_triptych",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "pop",
+      "narration": "Anh cắt giảm mỡ thừa, ngủ nhiều giấc ngắn và ngâm lạnh hồi phục giữa đêm. Bữa tối nhà Ronaldo chỉ toàn ức gà luộc, bông cải và nước lọc. Ăn xong, anh lại rủ đồng đội ra phòng gym tập thêm một hiệp.",
+      "lines": [
+        {
+          "text": "Anh cắt giảm mỡ thừa, ngủ nhiều giấc ngắn và ngâm lạnh hồi phục giữa đêm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bữa tối nhà Ronaldo chỉ toàn ức gà luộc, bông cải và nước lọc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ăn xong, anh lại rủ đồng đội ra phòng gym tập thêm một hiệp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 371,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#0F172A",
+          "caption": "Thực đơn kỷ luật thép",
+          "sfxText": "CHUẨN!",
+          "sfxColor": "#34D399",
+          "actors": [
+            {
+              "preset": "ronaldo_2014_real",
+              "mood": "smug",
+              "action": "nod",
+              "scale": 1.12,
+              "seed": 133
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E293B",
+          "caption": "Ngâm lạnh hồi phục nửa đêm",
+          "sfxText": "LẠNH!",
+          "sfxColor": "#38BDF8",
+          "actors": [
+            {
+              "preset": "doctor_specialist",
+              "mood": "happy",
+              "action": "point_up",
+              "scale": 1.1,
+              "seed": 134
+            }
+          ]
+        },
+        {
+          "bgColor": "#312E81",
+          "caption": "Phòng gym là ngôi nhà thứ 2",
+          "sfxText": "BỀN!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "ronaldo_2017_noodle",
+              "mood": "angry",
+              "action": "squeeze",
+              "scale": 1.14,
+              "seed": 135
+            }
+          ]
+        }
+      ],
+      "startFrame": 11324
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "atlas_studio",
+      "worldStage": "sport_camp_nou_golden_turf",
+      "sceneVariant": "cin_map_expedition_b",
+      "shot": "sport_tactical_pitch",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "radar_ping",
+      "narration": "Dưới tay Zidane, Ronaldo lột xác ngoạn mục trên sa bàn chiến thuật. Bỏ thói quen bám biên tốn sức, anh bó vào trung lộ như một bóng ma. Anh giả chạy ngược rồi bất ngờ cắt mặt vào điểm mù của trung vệ. Bóng chạm chân đúng một nhịp, mành lưới rung lên trước khi hậu vệ kịp quay đầu.",
+      "lines": [
+        {
+          "text": "Dưới tay Zidane, Ronaldo lột xác ngoạn mục trên sa bàn chiến thuật.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bỏ thói quen bám biên tốn sức, anh bó vào trung lộ như một bóng ma.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh giả chạy ngược rồi bất ngờ cắt mặt vào điểm mù của trung vệ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bóng chạm chân đúng một nhịp, mành lưới rung lên trước khi hậu vệ kịp quay đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 507,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "sportPitch": {
+        "title": "LỘT XÁC CHIẾN THUẬT: TỪ CÁNH VÀO VÒNG CẤM",
+        "formation": "REAL 4-3-1-2",
+        "kicker": "BÀI HỌC SA BÀN TUỔI 30+",
+        "takeaway": "Bỏ rê dắt biên tốn sức → Rình điểm mù, cắt mặt 1 chạm!",
+        "statBig": "1 CHẠM",
+        "homeColor": "#F8FAFC",
+        "awayColor": "#DC2626",
+        "zones": [
+          {
+            "x": 74,
+            "y": 24,
+            "w": 24,
+            "h": 52,
+            "label": "VÙNG SÁT THỦ",
+            "color": "#FACC15"
+          },
+          {
+            "x": 48,
+            "y": 8,
+            "w": 26,
+            "h": 24,
+            "label": "BIÊN CŨ",
+            "labelPos": "top",
+            "color": "#38BDF8"
+          }
+        ],
+        "players": [
+          {
+            "number": "7",
+            "label": "CR7",
+            "team": "home",
+            "from": [
+              58,
+              22
+            ],
+            "to": [
+              86,
+              44
+            ],
+            "highlight": true
+          },
+          {
+            "number": "9",
+            "label": "Benzema",
+            "team": "home",
+            "from": [
+              72,
+              62
+            ],
+            "to": [
+              78,
+              70
+            ]
+          },
+          {
+            "number": "10",
+            "label": "Modric",
+            "team": "home",
+            "from": [
+              46,
+              52
+            ],
+            "to": [
+              56,
+              50
+            ]
+          },
+          {
+            "number": "12",
+            "label": "Marcelo",
+            "team": "home",
+            "from": [
+              44,
+              18
+            ],
+            "to": [
+              66,
+              16
+            ]
+          },
+          {
+            "number": "4",
+            "label": "CB1",
+            "team": "away",
+            "from": [
+              82,
+              42
+            ],
+            "to": [
+              80,
+              56
+            ]
+          },
+          {
+            "number": "3",
+            "label": "CB2",
+            "team": "away",
+            "from": [
+              83,
+              62
+            ],
+            "to": [
+              84,
+              68
+            ]
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              60,
+              24
+            ],
+            "to": [
+              84,
+              42
+            ],
+            "curve": -26,
+            "color": "#FDE047",
+            "label": "Cắt vào điểm mù"
+          },
+          {
+            "from": [
+              66,
+              18
+            ],
+            "to": [
+              85,
+              41
+            ],
+            "curve": -20,
+            "color": "#38BDF8",
+            "dashed": true,
+            "label": "Tạt bóng sớm"
+          }
+        ],
+        "ball": {
+          "from": [
+            66,
+            18
+          ],
+          "to": [
+            86,
+            44
+          ]
+        },
+        "coach": {
+          "preset": "zidane_coach_suit",
+          "label": "HLV Zidane",
+          "mood": "smug",
+          "action": "coach_tactic",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 136
+        }
+      },
+      "startFrame": 11695
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "atlas_studio",
+      "worldStage": "sport_cardiff_2017_purple_final",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "shot": "ots_left",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "narration": "Chung kết năm hai nghìn không trăm mười bảy tại Cardiff là câu trả lời đanh thép. Áo tím, tóc highlight mì tôm, cú đúp một chạm xé lưới Juventus. Real Madrid phá lời nguyền bảo vệ thành công ngai vàng châu Âu.",
+      "lines": [
+        {
+          "text": "Chung kết năm hai nghìn không trăm mười bảy tại Cardiff là câu trả lời đanh thép.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Áo tím, tóc highlight mì tôm, cú đúp một chạm xé lưới Juventus.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Real Madrid phá lời nguyền bảo vệ thành công ngai vàng châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 363,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2017_noodle",
+          "x": 760,
+          "scale": 1.6,
+          "mood": "smug",
+          "action": "knee_slide",
+          "prop": "ucl_trophy",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 137,
+          "label": "CR7 Cardiff 2017"
+        },
+        {
+          "preset": "zidane_coach_suit",
+          "x": 1240,
+          "scale": 1.5,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "tactics_board",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 138,
+          "label": "Zidane"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "CARDIFF · 2017 · ÁO TÍM TÓC MÌ TÔM",
+        "title": "Cú Đúp Một Chạm Phá Lời Nguyền C1",
+        "body": "Real Madrid 4–1 Juventus · Đỉnh cao bản năng sát thủ vòng cấm"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "siuuu",
+          "act3Action": "trophy_lift",
+          "driftX": 22
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "nod",
+          "driftX": -18
+        }
+      ],
+      "startFrame": 12202
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 4 · Real Madrid",
+      "stage": "atlas_studio",
+      "worldStage": "sport_turin_2018_bicycle_stage",
+      "sceneVariant": "cin_outro_1",
+      "shot": "sport_hero_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "sfx": "boom",
+      "narration": "Đêm Turin năm hai nghìn không trăm mười tám, Ronaldo bật cao hai mét ba mươi tám. Cú xe đạp chổng ngược xé toạc lưới Juventus khiến cả sân vận động nín lặng một giây. Rồi hàng chục nghìn cổ động viên đối thủ đồng loạt đứng dậy vỗ tay tán thưởng một kiệt tác.",
+      "lines": [
+        {
+          "text": "Đêm Turin năm hai nghìn không trăm mười tám, Ronaldo bật cao hai mét ba mươi tám.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cú xe đạp chổng ngược xé toạc lưới Juventus khiến cả sân vận động nín lặng một giây.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Rồi hàng chục nghìn cổ động viên đối thủ đồng loạt đứng dậy vỗ tay tán thưởng một kiệt tác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 454,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2017_noodle",
+          "x": 960,
+          "y": 760,
+          "scale": 1.88,
+          "mood": "happy",
+          "action": "bicycle_kick",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 139,
+          "label": "Siêu phẩm Turin 2018"
+        }
+      ],
+      "sportHero": {
+        "heroText": "2.38M",
+        "eraTag": "TURIN · CHAMPIONS LEAGUE 2018",
+        "subTag": "CÚ XE ĐẠP CHỔNG NGƯỢC KHIẾN CẢ KHÁN ĐÀI ĐỐI THỦ VỖ TAY",
+        "accentColor": "#A855F7",
+        "secondaryColor": "#FDE047",
+        "crowdFlash": true
+      },
+      "startFrame": 12565
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "quote_night",
+      "worldStage": "sport_paris_euro2016_sideline",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Chương năm: Sắc áo Bồ Đào Nha, hơn chín trăm bàn thắng và bài học không bao giờ cũ.",
+      "lines": [
+        {
+          "text": "Chương năm: Sắc áo Bồ Đào Nha, hơn chín trăm bàn thắng và bài học không bao giờ cũ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 164,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 5 · DI SẢN BẤT TỬ",
+        "title": "Bồ Đào Nha & Hơn 900 Bàn",
+        "subtitle": "Người đội trưởng bên đường biên Euro 2016 · Kỷ luật đánh bại thời gian"
+      },
+      "startFrame": 13019
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_maracana_2014_rain",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "sfx": "whoosh",
+      "narration": "Ai bảo anh ích kỷ, hãy nhớ chung kết Euro hai nghìn không trăm mười sáu tại Paris. Bị chấn thương gối rời sân trên cáng, nhưng đến hiệp phụ anh lao ra sát đường biên. Hét khản cổ chỉ đạo đồng đội hệt như một huấn luyện viên thực thụ.",
+      "lines": [
+        {
+          "text": "Ai bảo anh ích kỷ, hãy nhớ chung kết Euro hai nghìn không trăm mười sáu tại Paris.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bị chấn thương gối rời sân trên cáng, nhưng đến hiệp phụ anh lao ra sát đường biên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hét khản cổ chỉ đạo đồng đội hệt như một huấn luyện viên thực thụ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 424,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_portugal",
+          "x": 960,
+          "scale": 1.62,
+          "mood": "angry",
+          "action": "coach_tactic",
+          "prop": "whistle",
+          "talk": true,
+          "showLabel": true,
+          "seed": 140,
+          "label": "Đội trưởng bên đường biên"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "CHUNG KẾT EURO 2016 · PARIS",
+        "title": "Rời Sân Trên Cáng · Chỉ Đạo Bên Đường Biên",
+        "body": "Tinh thần thủ lĩnh đẩy cả đội tuyển Bồ Đào Nha vượt qua chủ nhà Pháp"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "raise_flag",
+          "driftX": 30
+        }
+      ],
+      "startFrame": 13183
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_berlin_2015_confetti",
+      "sceneVariant": "cin_boat_prow_glide",
+      "shot": "spotlight_stage",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Bàn thắng của Éder đưa Bồ Đào Nha lần đầu chạm tay vào cúp lớn. Nước mắt năm mười hai tuổi ở Lisbon nay hóa thành nụ cười rạng rỡ nhất đời người đội trưởng. Với anh, năm chiếc cúp châu Âu cũng không nặng bằng tình yêu dành cho màu áo đỏ ấy.",
+      "lines": [
+        {
+          "text": "Bàn thắng của Éder đưa Bồ Đào Nha lần đầu chạm tay vào cúp lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nước mắt năm mười hai tuổi ở Lisbon nay hóa thành nụ cười rạng rỡ nhất đời người đội trưởng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Với anh, năm chiếc cúp châu Âu cũng không nặng bằng tình yêu dành cho màu áo đỏ ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 447,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_portugal",
+          "x": 960,
+          "scale": 1.68,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "talk": false,
+          "showLabel": true,
+          "seed": 141,
+          "label": "Vô địch Euro 2016"
+        }
+      ],
+      "card": {
+        "type": "bubble",
+        "kicker": "TỰ HÀO BỒ ĐÀO NHA",
+        "body": "Danh hiệu lớn đầu tiên cho quê hương — giấc mơ cả đời đã thành hiện thực!"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "jump",
+          "act3Action": "siuuu",
+          "driftX": -14
+        }
+      ],
+      "startFrame": 13607
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_saudi_desert_stadium",
+      "sceneVariant": "edu_horizontal_bar_race",
+      "shot": "animated_chart_host",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "radar_ping",
+      "narration": "Khi bạn bè cùng thời đã treo giày, Ronaldo vẫn cháy hết mình ở Saudi Arabia tuổi bốn mươi. Tháng chín năm hai nghìn không trăm hai mươi tư, anh chạm mốc chín trăm bàn chính thức. Và ánh mắt anh vẫn rực sáng hướng về cột mốc một nghìn bàn lịch sử.",
+      "lines": [
+        {
+          "text": "Khi bạn bè cùng thời đã treo giày, Ronaldo vẫn cháy hết mình ở Saudi Arabia tuổi bốn mươi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tháng chín năm hai nghìn không trăm hai mươi tư, anh chạm mốc chín trăm bàn chính thức.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và ánh mắt anh vẫn rực sáng hướng về cột mốc một nghìn bàn lịch sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 439,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "chartHost": {
+        "title": "BỨC TƯỜNG BẤT TỬ: HƠN 900 BÀN THẮNG CHÍNH THỨC",
+        "subtitle": "Ghi bàn đều đặn ở Bồ Đào Nha, Anh, Tây Ban Nha, Ý & Saudi Arabia",
+        "bars": [
+          {
+            "label": "Real Madrid",
+            "value": 450,
+            "display": "450 bàn",
+            "color": "#F59E0B",
+            "highlight": true
+          },
+          {
+            "label": "Man United",
+            "value": 145,
+            "display": "145 bàn",
+            "color": "#EF4444"
+          },
+          {
+            "label": "Bồ Đào Nha",
+            "value": 135,
+            "display": "135+ bàn",
+            "color": "#10B981",
+            "highlight": true
+          },
+          {
+            "label": "Juventus",
+            "value": 101,
+            "display": "101 bàn",
+            "color": "#8B5CF6"
+          },
+          {
+            "label": "Al-Nassr & Sporting",
+            "value": 90,
+            "display": "90+ bàn",
+            "color": "#38BDF8"
+          }
+        ],
+        "host": {
+          "preset": "ronaldo_portugal",
+          "label": "CR7 Tuổi 40",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "golden_ball",
+          "talk": true,
+          "seed": 142
+        }
+      },
+      "startFrame": 14054
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_metlife_2016_tears",
+      "sceneVariant": "cin_court_judgment_dais",
+      "shot": "court_tribunal",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "sfx": "pop",
+      "narration": "Trên mạng vẫn cãi Ronaldo thành công do may mắn hay ích kỷ. Nhưng số liệu hơn hai mươi năm ở bốn giải đấu hàng đầu không bao giờ biết nói dối. Bản án công bằng nhất gói gọn trong hai chữ: kỷ luật.",
+      "lines": [
+        {
+          "text": "Trên mạng vẫn cãi Ronaldo thành công do may mắn hay ích kỷ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng số liệu hơn hai mươi năm ở bốn giải đấu hàng đầu không bao giờ biết nói dối.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bản án công bằng nhất gói gọn trong hai chữ: kỷ luật.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 371,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "coach_host_sport",
+          "label": "Lịch sử bóng đá",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "whistle",
+          "seed": 143
+        },
+        "accused": {
+          "preset": "journalist_mic",
+          "label": "Định kiến",
+          "mood": "sweat_panic",
+          "action": "shrug",
+          "prop": "none",
+          "seed": 144
+        },
+        "headline": "PHÁN QUYẾT CHO HƠN 20 NĂM ĐỈNH CAO",
+        "verdictBadge": "100% KỶ LUẬT"
+      },
+      "startFrame": 14493
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_newells_dirt_pitch",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "shot": "chalkboard_sketch",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "narration": "Người thường sợ tiếng la ó, sợ bị nói đã hết thời. Còn Ronaldo gom hết hoài nghi đốt thành nhiên liệu cho buổi tập ngày mai. Khán đài càng huýt sáo, anh càng chạy nhanh và sút căng hơn.",
+      "lines": [
+        {
+          "text": "Người thường sợ tiếng la ó, sợ bị nói đã hết thời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn Ronaldo gom hết hoài nghi đốt thành nhiên liệu cho buổi tập ngày mai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khán đài càng huýt sáo, anh càng chạy nhanh và sút căng hơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 340,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "chalkboard": {
+        "title": "3 BÀI HỌC KỶ LUẬT TỪ CUỘC ĐỜI CR7",
+        "subtitle": "Áp dụng được ngay cho học tập & công việc hằng ngày",
+        "bullets": [
+          "Biến lời chê bai thành nhiên liệu để hành động",
+          "Dám thay đổi cách chơi khi hoàn cảnh & tuổi tác đổi khác",
+          "Giữ thói quen nhỏ đều đặn suốt nhiều năm liền"
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 145
+        }
+      },
+      "startFrame": 14864
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_barcelona_napkin_cafe",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "shot": "metaphor_scale",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Giữa thiên phú bẩm sinh và sự rèn luyện khắc nghiệt, điều gì đưa bạn đi xa hơn? Bạn có thể không sinh ra ở vạch đích. Nhưng chỉ cần mỗi ngày kỷ luật hơn hôm qua một chút, khoảng cách nào cũng san phẳng.",
+      "lines": [
+        {
+          "text": "Giữa thiên phú bẩm sinh và sự rèn luyện khắc nghiệt, điều gì đưa bạn đi xa hơn?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bạn có thể không sinh ra ở vạch đích.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng chỉ cần mỗi ngày kỷ luật hơn hôm qua một chút, khoảng cách nào cũng san phẳng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 378,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "CÔNG THỨC VƯỢT GIỚI HẠN CỦA RONALDO",
+        "leftLabel": "Xuất phát điểm nghèo & bệnh tim",
+        "rightLabel": "Kỷ luật điên rồ suốt 20 năm",
+        "tilt": -18
+      },
+      "startFrame": 15204
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_eight_ballons_hall",
+      "sceneVariant": "cin_stealth_ambush_reveal",
+      "shot": "split_vs",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "narration": "Cuối cùng, ta không thể nhắc Ronaldo mà quên một cái tên vĩ đại khác. Họ chia nhau mười ba Quả Bóng Vàng suốt hơn một thập kỷ. Một bên là kỷ luật thép, bên kia là phép màu thiên phú.",
+      "lines": [
+        {
+          "text": "Cuối cùng, ta không thể nhắc Ronaldo mà quên một cái tên vĩ đại khác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ chia nhau mười ba Quả Bóng Vàng suốt hơn một thập kỷ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên là kỷ luật thép, bên kia là phép màu thiên phú.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 348,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#FEF3C7",
+        "rightBg": "#DBEAFE",
+        "leftTitle": "5 QUẢ BÓNG VÀNG · KỶ LUẬT",
+        "rightTitle": "8 QUẢ BÓNG VÀNG · THIÊN PHÚ",
+        "badgeText": "2 VUA",
+        "leftActor": {
+          "preset": "ronaldo_portugal",
+          "label": "CR7",
+          "mood": "smug",
+          "action": "siuuu",
+          "prop": "golden_ball",
+          "seed": 146
+        },
+        "rightActor": {
+          "preset": "messi_barca_2015",
+          "label": "Messi",
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "golden_ball",
+          "seed": 147
+        }
+      },
+      "startFrame": 15582
+    },
+    {
+      "id": "b41",
+      "chapter": "Chương 5 · Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lusail_golden_exterior",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "sfx": "whoosh",
+      "narration": "Nhưng cậu bé bên kia đại dương cũng mang một bi kịch tuổi thơ không kém cạnh. Thiếu hụt hormone tăng trưởng ở Argentina và bản hợp đồng ký vội trên tờ giấy ăn tại Barcelona. Đó là câu chuyện kỳ diệu của thiên tài thuận chân trái lớn nhất lịch sử. Tập tiếp theo của Sa Bàn chín mươi phút sẽ kể trọn đời Lionel Messi từ Rosario đến đỉnh vàng Lusail!",
+      "lines": [
+        {
+          "text": "Nhưng cậu bé bên kia đại dương cũng mang một bi kịch tuổi thơ không kém cạnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thiếu hụt hormone tăng trưởng ở Argentina và bản hợp đồng ký vội trên tờ giấy ăn tại Barcelona.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là câu chuyện kỳ diệu của thiên tài thuận chân trái lớn nhất lịch sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tập tiếp theo của Sa Bàn chín mươi phút sẽ kể trọn đời Lionel Messi từ Rosario đến đỉnh vàng Lusail!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 598,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [
+        {
+          "preset": "messi_barca_2015",
+          "x": 960,
+          "scale": 1.6,
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "golden_ball",
+          "talk": false,
+          "showLabel": true,
+          "seed": 148,
+          "label": "Tập tiếp theo: Lionel Messi"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "ĐÓN XEM TẬP TIẾP THEO · SA BÀN 90'",
+        "title": "Lionel Messi: Từ Giấy Ăn Đến 8 Quả Bóng Vàng",
+        "body": "Rosario · Bệnh hormone tăng trưởng · Hành trình chạm tới chiếc cúp World Cup"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "trophy_lift",
+          "driftX": 24
+        }
+      ],
+      "startFrame": 15930
+    },
+    {
+      "id": "b42",
+      "chapter": "Kết thúc",
+      "stage": "sunset_memorial",
+      "worldStage": "sport_legacy_sunset_pitch",
+      "sceneVariant": "cin_outro_split_finale",
+      "shot": "spotlight_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Cuối cùng, Ronaldo chứng minh một chân lý giản dị mà mạnh mẽ. Tài năng cho bạn điểm xuất phát, còn kỷ luật mới quyết định bạn đi xa đến đâu. Cảm ơn bạn đã xem trọn câu chuyện cùng Sa Bàn chín mươi phút. Nếu thấy câu chuyện này truyền thêm lửa cho bạn, hãy nhấn thích và thả tim nhé. Đừng quên bấm đăng ký kênh và bật chuông để đón xem tập tiếp theo về Lionel Messi. Và hãy bình luận khoảnh khắc nào của Ronaldo làm bạn nổi da gà nhất nhé!",
+      "lines": [
+        {
+          "text": "Cuối cùng, Ronaldo chứng minh một chân lý giản dị mà mạnh mẽ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tài năng cho bạn điểm xuất phát, còn kỷ luật mới quyết định bạn đi xa đến đâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cảm ơn bạn đã xem trọn câu chuyện cùng Sa Bàn chín mươi phút.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu thấy câu chuyện này truyền thêm lửa cho bạn, hãy nhấn thích và thả tim nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đừng quên bấm đăng ký kênh và bật chuông để đón xem tập tiếp theo về Lionel Messi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và hãy bình luận khoảnh khắc nào của Ronaldo làm bạn nổi da gà nhất nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.6
+        }
+      ],
+      "durationFrames": 793,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "coach_host_sport",
+          "x": 660,
+          "scale": 1.54,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "tactics_board",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "seed": 149,
+          "label": "Sa Bàn 90'"
+        },
+        {
+          "preset": "ronaldo_portugal",
+          "x": 1240,
+          "scale": 1.56,
+          "mood": "happy",
+          "action": "siuuu",
+          "prop": "golden_ball",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 150,
+          "label": "Cristiano Ronaldo"
+        }
+      ],
+      "ctaButtons": true,
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 20
+        },
+        {
+          "act2Action": "trophy_lift",
+          "act3Action": "bow",
+          "driftX": -22
+        }
+      ],
+      "startFrame": 16528
+    }
+  ]
+}

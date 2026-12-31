@@ -1,0 +1,30 @@
+# WI-L01 Beat 03: Moment of ocean impact — boiling 8 km displaced cavity crater + translucent vapor shock dome + glowing core
+smooth(180)
+world(top="#0f1d30", horizon="#4b5a6e", bottom="#0a1624", strength=1.10, fog=0.011, fog_height=12, fog_color="#3b4d63", glow=(0.68, 0.32, 0.14))
+u = frame / max(1, frames)
+
+# Surrounding deep ocean plane with crisp specular ripples
+sea = box(54, 54, 0.35, at=(0, 0, -0.35)) | mat("water", color="#072b40", depth=2.5, shader="ripple", scale=2.6, bump=10)
+
+# Dramatic boiling 8 km ocean cavity with curling steep splash rim
+cavity = load("impact_cavity.obj") | scale(1.0, 1.0, lerp(0.88, 1.18, ease(u, "out"))) | move(0, 0, 0.02) | mat("plastic", texture="impact_water_tex.jpg", bump_tex="ocean_tsunami_bump.jpg", bump=1.25, roughness=0.16, clearcoat=0.88)
+
+# Intense white-orange vaporization core erupting out of the crater floor
+core_fire = sphere(1.25, segs=32, rings=20) | scale(1.0, 1.0, 1.25) | move(0, 0, 0.72) | mat("neon", color="#fff1d6", emission=5.2)
+core_mid = sphere(2.05, segs=32, rings=20) | scale(1.0, 1.0, 1.0) | move(0, 0, 0.55) | mat("neon", color="#f97316", emission=1.9, alpha=0.44)
+
+# Expanding translucent shock vapor condensation dome above the rim
+dome_s = lerp(0.88, 1.24, ease(u, "out"))
+vapor_dome = load("impact_vapor_dome.obj") | scale(dome_s, dome_s, dome_s * 0.92) | move(0, 0, 0.08) | mat("snow", texture="impact_vapor_rgba.png", roughness=0.55)
+
+# Curling high-velocity spray plume ring flying outward from the crater lip
+spray_ring = load("tsunami_spray.obj") | scale(0.9, 1.3, 0.85) | rot(0, 0, 90) | move(0, -3.4, 0.0) | mat("snow", texture="ocean_spray_rgba.png", roughness=0.52)
+
+# Organic splash plume jets bursting from crater lip
+_jet = cone(0.38, 0.09, 2.35, segs=12) | mat("snow", texture="ocean_spray_rgba.png", roughness=0.52)
+inst(_jet, name="jets", at=[(3.35 * cos(radians(i * 22.5)), 3.35 * sin(radians(i * 22.5)), 1.95) for i in range(16)], rot=[(34 * sin(radians(i * 22.5)), -34 * cos(radians(i * 22.5)), 0) for i in range(16)])
+
+camera((lerp(-1.2, 2.2, u), lerp(-12.6, -11.2, u), lerp(4.8, 5.8, u)), (0.0, 0.0, 1.35), fov=48)
+light("point", at=(0, 0, 2.6), power=4200, color="#ffb36b", radius=0.9)
+light("sun", dir=(0.45, 0.72, -0.48), power=4.8, color="#dbeafe")
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.12, spp=12, bounces=6)

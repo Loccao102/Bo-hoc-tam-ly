@@ -1,0 +1,38 @@
+# WI-L01 Beat 07: Glowing molten ejecta meteors streaking across dark storm clouds above silhouetted mountain range & wet highway
+smooth(36)
+world(top="#0c0814", horizon="#642612", bottom="#0b090e", strength=0.95, fog=0.015, fog_height=14, fog_color="#381812", glow=(0.86, 0.30, 0.09))
+u = frame / max(1, frames)
+
+# Wet dark coastal asphalt highway reflecting glowing fiery sky
+highway = box(8.5, 42, 0.18, at=(0, 8, -0.09)) | mat("asphalt", color="#181c24", roughness=0.12, clearcoat=0.75)
+dashes = box(0.14, 2.2, 0.015, at=[(0, -8 + i * 5.0, 0.01) for i in range(9)]) | mat("plastic", color="#f59e0b", roughness=0.65)
+edge_l = box(0.14, 42, 0.015, at=(-3.7, 8, 0.01)) | mat("plastic", color="#cbd5e1", roughness=0.7)
+edge_r = box(0.14, 42, 0.015, at=(3.7, 8, 0.01)) | mat("plastic", color="#cbd5e1", roughness=0.7)
+
+# Silhouetted ridged mountain range flanking the valley
+mt_l = terrain(24, 34, 6.2, res=50, seed=71, octaves=5, ridged=true, falloff=0.18) | move(-13.5, 11.0, -0.2) | mat("concrete", color="#1e1b22", roughness=0.92)
+mt_r = terrain(24, 34, 6.8, res=50, seed=73, octaves=5, ridged=true, falloff=0.18) | move(13.5, 13.5, -0.2) | mat("concrete", color="#1a1820", roughness=0.92)
+
+# Overhead dark RGBA storm cloud veil lit orange from beneath by molten meteors
+storm_veil = sheet(
+  rows=[[(-18 + i * 6.0, 4.0 + j * 5.0, 7.6 + 0.7 * sin(i + j)) for i in range(7)] for j in range(5)],
+  t=0.0
+) | mat("snow", texture="storm_cloud_rgba.png", roughness=0.82)
+
+# Highway streetlamps
+_lamp = join(cyl(0.06, 3.8, z0=0, segs=8), box(0.5, 0.2, 0.1, at=(0.25, 0, 3.8))) | mat("steel", color="#334155")
+_bulb = box(0.35, 0.14, 0.05, at=(0.3, 0, 3.74)) | mat("neon", color="#fde68a", emission=4.2)
+inst(_lamp, name="hlamp_l", at=[(-4.3, -2 + i * 8.0, 0) for i in range(4)])
+inst(_bulb, name="hbulb_l", at=[(-4.3, -2 + i * 8.0, 0) for i in range(4)])
+
+# Unified blazing meteors: incandescent head attached EXACTLY to leading tip of each glowing tapered tail!
+# Direction vector from tail-start to head: (+0.85, -0.15, -0.50) normalized approx (0.85, -0.15, -0.50)
+_m_pos = [(-6.2 + (i % 5) * 3.5 + u * 2.2, 11.0 + (i % 4) * 5.2, 6.6 - (i % 3) * 1.15 - u * 1.3) for i in range(12)]
+_head = sphere(0.16, segs=14, rings=10) | mat("neon", color="#fff7ed", emission=6.8)
+inst(_head, name="mhead", at=_m_pos)
+tails = join([tube([(p[0] - 3.0, p[1] + 0.55, p[2] + 1.8), (p[0], p[1], p[2])], [0.015, 0.095], segs=8) for p in _m_pos]) | mat("neon", color="#f97316", emission=3.8)
+
+camera((lerp(-0.8, 0.6, u), lerp(-7.8, -6.2, u), lerp(1.55, 1.85, u)), (0.0, 14.0, 3.15), fov=50)
+light("point", at=[(-1.5, 8.0, 6.2), (3.5, 14.0, 5.8)], power=2400, color="#fb923c", radius=0.8)
+light("point", at=[(-4.0, -2 + i * 8.0, 3.6) for i in range(3)], power=280, color="#fde68a", radius=0.2)
+render(ground=false, tonemap="aces", bloom=0.38, lens=0.14, spp=10, bounces=5)

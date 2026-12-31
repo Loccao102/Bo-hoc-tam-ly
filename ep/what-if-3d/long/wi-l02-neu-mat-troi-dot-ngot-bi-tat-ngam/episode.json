@@ -1,0 +1,120 @@
+{
+  "id": "WI-L02",
+  "channel": "what-if-3d",
+  "format": "long",
+  "brand": "What If 3D",
+  "voice": "Hải Đăng",
+  "voice_speed": 1.08,
+  "title": "Điều Gì Xảy Ra Nếu Mặt Trời Đột Ngột Tắt Ngấm?",
+  "next_hook": "Bình luận kịch bản vũ trụ tiếp theo bạn muốn tụi mình giả lập bằng 3D chân thực nhé!",
+  "beats": [
+    {
+      "id": "b01",
+      "kicker": "GIÂY 0 · TRÁI TIM HỆ MẶT TRỜI NGỪNG ĐẬP",
+      "headline": "Lò Phản Ứng Nhiệt Hạch Khổng Lồ Đột Ngột Tắt Ngấm",
+      "stat": "0 WATT ÁNH SÁNG",
+      "sfx_cue": "space_pulse",
+      "narration": "Hãy tưởng tượng ngay lúc này, ngôi sao đang sưởi ấm toàn bộ Hệ Mặt Trời đột nhiên tắt ngấm không một tiếng động. Những vành nhật hoa rực lửa co rút dần, đẩy quả cầu plasma khổng lồ chìm vào bóng tối lạnh lẽo của vũ trụ.",
+      "bob_script": "scenes/b01_sun_corona_collapse.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b02",
+      "kicker": "PHÚT 8 GIÂY 20 · TIA NẮNG CUỐI CÙNG",
+      "headline": "Bóng Tối Ập Tới Sau Đúng 8 Phút 20 Giây",
+      "stat": "8 PHÚT 20 GIÂY",
+      "sfx_cue": "space_pulse",
+      "narration": "Vì ánh sáng cần tám phút hai mươi giây để vượt qua một trăm năm mươi triệu cây số tới Trái Đất, nên suốt khoảng thời gian đó bầu trời vẫn xanh rực bình thường. Chỉ tới khi tia sáng cuối cùng chạm qua tầng khí quyển, ranh giới bóng tối mới quét sạch cả hành tinh.",
+      "bob_script": "scenes/b02_last_light_earth.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b03",
+      "kicker": "PHÚT THỨ 9 · GIỮA TRƯA HÓA ĐÊM THÂU",
+      "headline": "Bầu Trời Đầy Sao Hiện Ra Ngay Giữa Buổi Trưa",
+      "stat": "ĐÈN ĐÔ THỊ BẬT SÁNG",
+      "sfx_cue": "firestorm_wind",
+      "narration": "Ngay giữa trưa nắng gắt, mặt trời bỗng biến mất chỉ còn lại vòm trời đen kịt đầy sao. Ánh đèn từ hàng triệu ô cửa kính tòa nhà chọc trời đồng loạt sáng rực, cố níu giữ chút hơi ấm cuối cùng khi nhiệt độ bên ngoài bắt đầu tụt dốc không phanh.",
+      "bob_script": "scenes/b03_midday_blackout_city.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b04",
+      "kicker": "PHÚT THỨ 9 · ĐỨT XÍCH LỰC HẤP DẪN",
+      "headline": "Trái Đất Văng Khỏi Quỹ Đạo Theo Đường Tiếp Tuyến",
+      "stat": "LAO ĐI 107.000 KM/H",
+      "sfx_cue": "asteroid_rumble",
+      "narration": "Nếu lực hấp dẫn cũng biến mất cùng tốc độ ánh sáng, cả tám hành tinh sẽ lập tức tuột khỏi vòng quay quanh Mặt Trời. Trái Đất phóng thẳng vào không gian liên sao theo đường tiếp tuyến với vận tốc hơn một trăm linh bảy nghìn cây số mỗi giờ.",
+      "bob_script": "scenes/b04_tangent_solar_escape.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b05",
+      "kicker": "THÁNG THỨ 1 · KỶ BĂNG HÀ TỨC THÌ",
+      "headline": "Toàn Bộ Siêu Đô Thị Bị Chôn Vùi Trong Băng Giá",
+      "stat": "NHIỆT ĐỘ -73 °C",
+      "sfx_cue": "ice_crack",
+      "narration": "Chỉ sau vài tuần thiếu vắng ánh nắng, nhiệt độ bề mặt Trái Đất lao xuống âm hai mươi rồi âm bảy mươi ba độ C trong năm đầu tiên. Mọi thành phố sầm uất hóa thành hẻm núi băng tuyết im lìm, phủ đầy sương mù đông cứng và gió rít lạnh buốt.",
+      "bob_script": "scenes/b05_frozen_skyline.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b06",
+      "kicker": "NĂM THỨ 1 · ĐẠI DƯƠNG ĐÓNG BĂNG",
+      "headline": "Mặt Đại Tây Dương Nứt Toác Thành Băng Đáy Dày",
+      "stat": "LỚP BĂNG DÀY 100 M",
+      "sfx_cue": "ice_crack",
+      "narration": "Trên khắp các đại dương, sóng lớn ngừng vỗ và mặt biển kết tinh thành những phiến băng khổng lồ xô đẩy nhau tạo nên các sống núi sắc nhọn. Thế nhưng kỳ diệu là lớp băng dày phía trên lại trở thành chiếc áo cách nhiệt bảo vệ nước lỏng bên dưới.",
+      "bob_script": "scenes/b06_frozen_ocean_sheet.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b07",
+      "kicker": "NƠI TRÚ ẨN CUỐI CÙNG CỦA NHÂN LOẠI",
+      "headline": "Những Căn Cứ Địa Nhiệt Sâu Dưới Lòng Đất Đóng Băng",
+      "stat": "SƯỞI ẤM TỪ LÕI",
+      "sfx_cue": "asteroid_rumble",
+      "narration": "Để sinh tồn trên một hành tinh không còn mặt trời, con người phải đào sâu xuống dưới lớp vỏ băng cứng. Nguồn điện từ nhiệt năng lõi Trái Đất và lò phản ứng hạt nhân sẽ thắp sáng các hầm trú ẩn hình vòm, nuôi cây trồng bằng đèn nhân tạo.",
+      "bob_script": "scenes/b07_underground_geothermal_shelter.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b08",
+      "kicker": "SỰ SỐNG VẪN TỒN TẠI DƯỚI ĐÁY BIỂN",
+      "headline": "Ống Khói Thủy Nhiệt Vẫn Rực Nóng Giữa Bóng Đêm",
+      "stat": "NƯỚC NÓNG 300 °C",
+      "sfx_cue": "ocean_roar",
+      "narration": "Sâu bốn cây số dưới mặt băng đại dương, sự sống thậm chí không hề hay biết Mặt Trời đã biến mất. Quanh các miệng ống khói thủy nhiệt phun nước nóng ba trăm độ C, cả hệ sinh thái kỳ lạ vẫn sinh sôi nhờ hóa tổng hợp từ lòng đất.",
+      "bob_script": "scenes/b08_hydrothermal_vent_oasis.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b09",
+      "kicker": "HÀNH TRÌNH VÔ TẬN TRONG DẢI NGÂN HÀ",
+      "headline": "Trái Đất Hóa Thành Hành Tinh Lang Thang Giữa Các Vì Sao",
+      "stat": "ÂM 240 °C",
+      "sfx_cue": "space_pulse",
+      "narration": "Hàng trăm năm sau, nhiệt độ bề mặt tiến sát âm hai trăm bốn mươi độ C khi bầu khí quyển cũng đông cứng thành tuyết xanh. Hành tinh xanh xưa kia nay lặng lẽ trôi giữa dải Ngân Hà mênh mông. Hãy nhấn thích, bình luận kịch bản bạn muốn xem và đăng ký kênh nhé!",
+      "bob_script": "scenes/b09_rogue_earth_galaxy.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    }
+  ]
+}

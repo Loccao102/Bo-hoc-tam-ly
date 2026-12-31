@@ -21,10 +21,10 @@ english_terms:
   - JEP
 meta:
   title: "Hội chứng \"sợ nghe điện thoại\" của Gen Z: Tại sao chuông reo là đứng hình, chỉ muốn nhắn tin?"
-  hud_title: "BHTL-S27 · Sợ Nghe Điện Thoại"
+  hud_title: "Sợ Nghe Điện Thoại"
   cover_title: "CHUÔNG REO LÀ ĐỨNG HÌNH · CHỜ TẮT MỚI NHẮN 'CÓ GÌ KHÔNG'?"
   cover_highlight: "HỘI CHỨNG SỢ NGHE MÁY!"
-  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S27"
+  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   cover_sub: "Amit Kumar & Nicholas Epley (2021, JEP: General · It's Surprisingly Nice to Hear You)"
   cover_photo: rotary_telephone
   cover_photo_caption: "Với thế hệ lớn lên cùng khung chat, tiếng chuông bất ngờ giống như một bài kiểm tra miệng không báo trước · Wikimedia Commons"
@@ -33,7 +33,7 @@ meta:
   subtitle: "Không phải vô lễ — mà vì cuộc gọi tước mất nút 'xóa đi viết lại'!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
-  episode_label: "BHTL-S27"
+  episode_label: "TÂM LÝ XÃ HỘI"
 media:
   rotary_telephone:
     photo: "art/experiments/rotary_telephone.jpg"
@@ -62,12 +62,12 @@ media:
 
 ### beat b01 | register: casual | shot: closeup | mood: shocked | pose: shrug | prop: none | camera: shake | trans: fade
 headline: CHUÔNG REO LÀ ĐỨNG HÌNH · CHỜ TẮT RỒI NHẮN "CÓ GÌ KHÔNG?"
-kicker: BỆNH LẠ CỦA GEN Z · BHTL-S27
+kicker: TÂM LÝ THẾ HỆ SỐ
 ```visual
 scene: HostStage
 media: rotary_telephone
 ```
-Khỏi chối nha: trừ cuộc gọi của anh shipper báo xuống lấy trà sữa, còn lại hễ số lạ hay đồng nghiệp bất ngờ gọi tới là bạn cầm máy nhìn chằm chằm màn hình, tim đập thình thịch chờ chuông tắt hẳn — rồi đúng năm giây sau nhắn một câu tỉnh queo: "Ơi nãy mình bận xíu, có chuyện gì nhắn nha!" Người lớn hay kêu Gen Z nhát gan với vô lễ, nhưng tâm lý học lại bênh bạn chằm chặp đấy!
+Thấy số lạ gọi là tim đập thình thịch chờ chuông tắt? || Rồi đúng năm giây sau nhắn tỉnh queo: "Nãy mình bận xíu, có chuyện gì nhắn nha!" || Trừ cuộc gọi của anh shipper báo xuống lấy trà sữa thì ai cũng từng vậy. || Người lớn hay kêu Gen Z nhát gan với vô lễ, nhưng tâm lý học lại bênh bạn chằm chặp đấy!
 
 ### beat b02 | register: research | shot: standard | mood: thinking | pose: present | prop: none | camera: pan_slow | trans: whip
 headline: NHẮN TIN (BẤT ĐỒNG BỘ) VS GỌI ĐIỆN (KIỂM TRA MIỆNG BẤT NGỜ)
@@ -81,7 +81,7 @@ rightBadge: "NHẮN TIN BẤT ĐỒNG BỘ"
 rightTitle: "Toàn quyền kiểm soát câu chữ"
 rightSub: "Được đọc kỹ, suy nghĩ, chọn icon dịu dàng và chỉnh sửa cho lịch sự nhất."
 ```
-Trong tâm lý học giao tiếp, nhắn tin là giao tiếp bất đồng bộ — bạn có vài chục giây để suy nghĩ, xóa đi viết lại và thả thêm cái mặt cười cho đỡ gắt. Ngược lại, một cuộc gọi không báo trước là giao tiếp đồng bộ áp lực cao: nó kéo tụt bạn khỏi việc đang làm, chẳng cho biết trước chủ đề, chẳng cho thấy nét mặt đối phương, và ép bạn trả lời ngay trong một giây không có nút hoàn tác!
+Trong tâm lý học giao tiếp, nhắn tin là giao tiếp bất đồng bộ. || Bạn có thời gian suy nghĩ, xóa đi viết lại và thả thêm mặt cười cho đỡ gắt. || Ngược lại, cuộc gọi bất ngờ là giao tiếp đồng bộ áp lực cao! || Nó kéo bạn khỏi việc đang làm, giấu mất nét mặt đối phương và ép trả lời ngay không có nút hoàn tác.
 
 ### beat b03 | register: research | shot: standard | mood: worried | pose: point_up | prop: brain | camera: push_in | trans: bloom
 headline: 3 LÝ DO TIẾNG CHUÔNG REO BIẾN THÀNH CÒI BÁO ĐỘNG ĐỎ
@@ -106,7 +106,7 @@ panels:
     tone: "teal"
 source: "Tâm lý học Giao tiếp số & Hiện tượng Telephobia"
 ```
-Chưa kể, vì mọi chuyện bình thường giờ ai cũng nhắn tin cho tiện, nên não người trẻ học luôn một phản xạ điều kiện cực gắt: hễ ai đó gọi thẳng không nhắn trước, chín mươi phần trăm là có biến, trễ hẹn, hoặc sắp bị "sấy"! Từ chỗ là lời chào thân thiện, tiếng chuông điện thoại biến thẳng thành tiếng còi báo động nhỏ trong đầu bạn.
+Chưa kể, mọi chuyện thường giờ ai cũng nhắn tin cho tiện. || Nên não người trẻ học luôn một phản xạ cực gắt: || ai gọi thẳng không báo trước là sắp có biến hoặc bị "sấy"! || Tiếng chuông điện thoại từ lời chào thân thiện biến thẳng thành còi báo động nhỏ trong đầu bạn.
 
 ### beat b04 | register: research | shot: cutaway | mood: excited | pose: present | prop: clipboard | camera: pan_slow | trans: wipe
 headline: CÚ BẺ LÁI TỪ THÍ NGHIỆM CỦA KUMAR & EPLEY (2021, JEP: GENERAL)
@@ -121,7 +121,7 @@ journal: "Journal of Experimental Psychology: General · Nhiều thí nghiệm (
 quote: "Người ta chọn nhắn tin vì đoán gọi điện sẽ rất gượng gạo — nhưng thực tế, nghe giọng nói tạo kết nối mạnh hơn hẳn mà độ gượng gạo KHÔNG HỀ TĂNG!"
 highlight: "độ gượng gạo KHÔNG HỀ TĂNG!"
 ```
-Nhưng bất ngờ nằm ở loạt thí nghiệm năm hai nghìn hai mươi mốt của Amit Kumar và Nicholas Epley trên tạp chí Journal of Experimental Psychology: General, trong đó có nghiên cứu thực địa trên một trăm linh ba người kết nối lại với bạn cũ cùng các nhóm thí nghiệm phòng lab. Khi được hỏi trước, ai cũng đoán gọi điện sẽ gượng gạo và khó xử hơn nhắn tin rất nhiều nên đồng loạt chọn nhắn tin. Nhưng đến lúc nhấc máy nói chuyện thật, kết quả đảo ngược hoàn toàn: nghe giọng nói thật mang lại cảm giác gắn kết ấm áp hơn hẳn nhắn tin, trong khi độ gượng gạo thực tế chẳng hề tăng lên chút nào!
+Nhưng cú bẻ lái nằm ở loạt thí nghiệm năm hai nghìn hai mươi mốt của Amit Kumar và Nicholas Epley. || Nghiên cứu đăng trên tạp chí Journal of Experimental Psychology: General, gồm nhóm một trăm linh ba người kết nối lại với bạn cũ. || Trước khi gọi, ai cũng đoán nghe máy sẽ gượng gạo hơn nhắn tin. || Đến lúc nói chuyện thật, kết quả đảo ngược hoàn toàn! || Nghe giọng nói thật tạo kết nối ấm áp hơn hẳn, mà độ gượng gạo chẳng hề tăng thêm chút nào.
 
 ### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: curious | pose: think_chin | prop: none | camera: focus_close | trans: fade
 headline: BẠN KHÔNG SỢ NÓI CHUYỆN VỚI CON NGƯỜI...
@@ -150,12 +150,12 @@ nodes:
     sub: "Bạn không bao giờ bị ép phải trả lời hoàn hảo trong vòng 1 giây!"
     tone: "mint"
 ```
-Hóa ra bạn không hề sợ con người — bạn chỉ dị ứng với cảm giác bị đánh úp khi chưa kịp lên dây cót thôi. Nên mẹo giao tiếp cực tinh tế thời nay là: trước khi gọi ai, cứ nhắn một dòng ngắn báo chủ đề; còn khi máy mình đổ chuông, hít sâu hai nhịp và nhớ rằng bạn luôn có quyền bảo "để mình kiểm tra lại rồi nhắn sau nha"!
+Hóa ra bạn không sợ con người — bạn chỉ dị ứng cảm giác bị đánh úp khi chưa lên dây cót thôi. || Mẹo giao tiếp cực tinh tế: trước khi gọi ai, cứ nhắn một dòng ngắn báo chủ đề. || Còn khi máy đổ chuông, hít sâu hai nhịp rồi hẵng bấm nghe. || Bạn luôn có quyền nói: "Để mình kiểm tra lại rồi nhắn sau nha!"
 
 ### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
 headline: BẠN THUỘC TEAM "ALO CHO LẸ" HAY TEAM "NHẮN TIN ĐI ĐỪNG GỌI"?
-kicker: BÒ HỌC TÂM LÝ · TẬP S27
+kicker: BÒ HỌC TÂM LÝ · TÂM LÝ XÃ HỘI
 ```visual
 scene: HostStage
 ```
-Điểm danh nhẹ bên dưới xem ai thuộc team "nhắn hai chục dòng vẫn khỏe chứ gọi ba mươi giây là đứng tim" nào — nhớ gửi tập này cho đứa bạn hay gọi thẳng không thèm nhắn trước nha!
+Bạn thuộc team "alo cho lẹ" hay "nhắn hai chục dòng vẫn khỏe hơn gọi ba mươi giây"? || Thả tim, bình luận chọn phe bên dưới và đăng ký kênh Bò Học Tâm Lý nhé!

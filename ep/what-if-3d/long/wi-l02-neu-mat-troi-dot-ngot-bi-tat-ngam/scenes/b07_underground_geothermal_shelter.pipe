@@ -1,0 +1,41 @@
+# WI-L02 Beat 07: Glowing subterranean geothermal bunker dome lit warm amber under frozen crust cutaway
+smooth(36)
+world(top="#08162a", horizon="#18324d", bottom="#0b111a", strength=0.88, fog=0.011, fog_height=14, fog_color="#14293f")
+u = frame / max(1, frames)
+
+# Frozen glacial surface cap floating across the top cutaway layer
+surface_ice = box(18, 12, 0.92, at=(0, 2.0, 3.88)) | mat("snow", color="#dbeafe", subsurface=0.45, roughness=0.44)
+# Cutaway rocky earth crust framing the underground cavern cleanly
+crust_back = box(18, 2.2, 6.8, at=(0, 5.4, 0.6)) | mat("concrete", color="#3a424e", grime=0.75, dirt=0.65)
+crust_l = box(3.6, 10, 6.8, at=(-7.2, 1.5, 0.6)) | mat("concrete", color="#3e4652", grime=0.75)
+crust_r = box(3.6, 10, 6.8, at=(7.2, 1.5, 0.6)) | mat("concrete", color="#3e4652", grime=0.75)
+cavern_floor = box(18, 14, 0.5, at=(0, 1.0, -2.55)) | mat("concrete", color="#2d3440", grime=0.7, roughness=0.68)
+
+# Glowing geothermal magma conduits rising cleanly beneath the bunker foundation
+pipe_l = tube([(-5.2, 0.0, -2.28), (-2.6, 0.0, -2.02), (-1.1, 0.0, -1.92)], 0.18, segs=12) | mat("neon", color="#f97316", emission=4.6)
+pipe_r = tube([(5.2, 0.0, -2.28), (2.6, 0.0, -2.02), (1.1, 0.0, -1.92)], 0.18, segs=12) | mat("neon", color="#f97316", emission=4.6)
+core_pit = cyl(1.45, 0.16, at=(0, 0, -2.24), segs=32) | mat("neon", color="#fb923c", emission=5.6)
+
+# Multi-level warm amber geodesic subterranean bunker dome
+bunker_base = cyl(3.4, 0.55, at=(0, 0.4, -2.05), segs=36) | mat("steel", color="#475569", roughness=0.38)
+inner_decks = join(
+  cyl(2.45, 1.05, at=(0, 0.4, -1.35), segs=28),
+  cyl(1.75, 0.92, at=(0, 0.4, -0.45), segs=28)
+) | mat("windows", scale=1.9, bay=0.72, lit=0.98, color="#334155", color2="#fde68a")
+dome_shell = sphere(3.15, segs=40, rings=24, at=(0, 0.4, -1.78)) - box(8, 8, 4, at=(0, 0.4, -3.78)) | mat("glass", color="#fed7aa", roughness=0.08, transmission=0.74)
+dome_ribs = join([torus(3.18, 0.055, segs=44) | rot(90, 0, j * 30) | move(0, 0.4, -1.78) for j in range(6)]) - box(8, 8, 4, at=(0, 0.4, -3.78)) | mat("steel", color="#64748b", roughness=0.32)
+
+# Elevator shaft piercing up through frozen crust to glowing cyan surface beacon
+shaft = cyl(0.42, 4.2, at=(0, 0.4, 2.35), segs=18) | mat("steel", color="#64748b", roughness=0.38)
+hatch_light = sphere(0.24, segs=14, rings=10, at=(0, 0.4, 4.55)) | mat("neon", color="#22d3ee", emission=4.4)
+
+# Side glowing hydroponic greenhouse pod bathed in warm grow-lights
+hydro_pod = cyl(0.95, 2.6, axis=x, at=(3.65, 0.4, -1.15), segs=20) | mat("glass", color="#d9f99d", transmission=0.68, roughness=0.10)
+hydro_beds = box(2.1, 1.15, 0.25, at=(3.65, 0.4, -1.48)) | mat("leaf", color="#22c55e", roughness=0.65)
+hydro_lamp = box(2.0, 0.22, 0.08, at=(3.65, 0.4, -0.52)) | mat("neon", color="#fef08a", emission=4.5)
+
+camera((lerp(-2.0, 1.8, u), lerp(-10.8, -9.8, u), lerp(1.05, 0.55, u)), (0.25, 0.4, 0.35), fov=46)
+light("point", at=(0, 0.4, -0.2), power=2400, color="#ffd08a", radius=0.6)
+light("point", at=(3.6, 0.2, -0.5), power=620, color="#fef08a", radius=0.35)
+light("area", at=(-3.5, -8.0, 5.5), look=(0.0, 1.0, 0.5), size=8.0, power=2400, color="#bae6fd")
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.12, spp=12, bounces=6)

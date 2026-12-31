@@ -42,18 +42,18 @@ english_terms:
   - Hiring Manager
 meta:
   title: "Phỏng vấn 2027 không còn hỏi lý thuyết nữa — họ test cái gì?"
-  hud_title: "Mùa 3 · Tập 18 · Phỏng vấn 2027 test cái gì?"
+  hud_title: "Phỏng vấn 2027 test cái gì?"
   cover_title: "PHỎNG VẤN 2027"
   cover_highlight: "HỌ TEST ĐÚNG 3 THỨ NÀY"
-  cover_kicker: "LOC CAO · MÙA 3 · TẬP 18"
+  cover_kicker: "LOC CAO · SỰ NGHIỆP 2027"
   cover_sub: "Bỏ học thuộc định nghĩa · Chuẩn bị Live Case & Soi lỗi AI"
   cover_photo: office_meeting_room
   cover_mood: confident
   cover_stamp: "3 BÀI TEST MỚI"
-  subtitle: "Tôi là Bao — vì sao học vẹt 100 câu lý thuyết không còn tác dụng và 3 kỹ năng bị soi kỹ nhất năm 2027."
+  subtitle: "Vì sao học vẹt lý thuyết không còn tác dụng và 3 kỹ năng bị soi kỹ nhất năm 2027."
   brand: "Loc Cao"
-  series: "MÙA 3 · SỰ NGHIỆP 2027"
-  episode_label: "TẬP 18"
+  series: "SỰ NGHIỆP 2027"
+  episode_label: "SỰ NGHIỆP 2027"
 media:
   office_meeting_room:
     photo: "art/loccao/office_meeting_room.jpg"
@@ -71,21 +71,21 @@ media:
     cleared: true
 ---
 
-## ch01 | Mùa 3 · Tập 18: Phỏng vấn 2027 không còn hỏi lý thuyết nữa
+## ch01 | Phỏng vấn 2027 không còn hỏi lý thuyết nữa
 
 ### beat b01 | register: casual | shot: closeup | mood: skeptical | pose: talk | prop: clipboard | camera: push_in | trans: fade
-headline: HỌC THUỘC 100 CÂU LÝ THUYẾT · VẪN RỚT NGAY VÒNG PHỎNG VẤN 2027
-kicker: TÔI LÀ BAO · MÙA 3 · TẬP 18
+headline: HỌC THUỘC LÝ THUYẾT · VẪN RỚT VÒNG PHỎNG VẤN 2027
+kicker: SỰ NGHIỆP 2027 · PHỎNG VẤN
 pause_after: 0.36
 ```visual
 scene: SplitVsMotion
-kicker: "TÔI LÀ BAO · THỰC TẾ PHÒNG PHỎNG VẤN 2026–2027"
+kicker: "THỰC TẾ PHÒNG PHỎNG VẤN 2026–2027"
 title: "Phỏng vấn kiểu cũ vs Phỏng vấn thực chiến 2027"
 leftLabel: "KIỂU CŨ (ĐANG LỖI THỜI)"
 leftItems:
   - "Hỏi định nghĩa thuộc lòng từ giáo trình"
   - "Cấm tra cứu Google, cấm mở tài liệu"
-  - "Chỉ cần học vẹt bộ 100 câu hỏi mẫu là qua"
+  - "Chỉ cần học vẹt bộ câu hỏi lý thuyết mẫu"
 rightLabel: "KIỂU MỚI (2026–2027)"
 rightItems:
   - "Mở máy xử lý 1 ca lỗi thật trong 20 phút"
@@ -94,7 +94,7 @@ rightItems:
 verdict: "AI TRẢ LỜI ĐƯỢC MỌI CÂU LÝ THUYẾT — NÊN HỌ CHỈ TEST THỨ AI KHÔNG LÀM ĐƯỢC!"
 source: "Xu hướng tuyển dụng công nghệ & tri thức toàn cầu 2025–2026"
 ```
-Nhiều công ty công nghệ và doanh nghiệp lớn giờ không còn cấm ứng viên mở AI trong buổi phỏng vấn nữa — || họ cho mở thoải mái, rồi ngồi nhìn bạn xử lý. || Tôi là Bao. || Nếu bạn vẫn đang học thuộc lòng một trăm câu lý thuyết cũ, || bạn đang ôn sai đề hoàn toàn cho mùa tuyển dụng hai nghìn không trăm hai bảy.
+Phỏng vấn năm hai nghìn không trăm hai bảy đang soi đúng ba kỹ năng hoàn toàn mới. || Nhiều công ty công nghệ giờ cho mở AI thoải mái, rồi ngồi xem bạn xử lý. || Nếu vẫn học thuộc lòng định nghĩa cũ, bạn đang ôn sai đề rồi đấy!
 
 ### beat b02 | register: research | shot: cutaway | mood: thinking | pose: present | prop: lightbulb | camera: pan_slow | trans: wipe
 headline: HỌ KHÔNG HỎI "CÁI NÀY LÀ GÌ?" — HỌ HỎI "TẠI SAO NÓ HỎNG?"
@@ -156,7 +156,7 @@ outputLines:
   - "✓ Không còn bị khớp khi giám khảo hỏi xoáy 'Tại sao chọn cách này?'"
 source: "Mẹo cực hay: Bật chế độ nói chuyện bằng giọng nói (Voice Mode) để luyện nói thành tiếng!"
 ```
-Cách luyện hiệu quả nhất trước khi đi phỏng vấn: || bật chế độ nói chuyện bằng giọng nói trên ChatGPT hoặc Claude, || dán câu Prompt giả lập trưởng bộ phận khó tính này vào. || Chỉ cần luyện trước ba buổi mười lăm phút, vào phòng thật bạn sẽ bình tĩnh và sắc bén hơn hẳn.
+Cách luyện hiệu quả nhất trước ngày đi phỏng vấn: || bật chế độ giọng nói trên ChatGPT hoặc Claude, rồi dán câu Prompt này vào. || Chạy thử ba buổi, mỗi buổi mười lăm phút. || Vào phòng thật bạn sẽ bình tĩnh và phản xạ sắc bén hơn hẳn.
 
 ### beat b05 | register: research | shot: cutaway | mood: confident | pose: present | prop: checklist | camera: zoom | trans: whip
 headline: MẸO "THINK ALOUD" GIÚP BẠN GHI ĐIỂM NGAY CẢ KHI CHƯA RA ĐÁP ÁN
@@ -177,17 +177,17 @@ Và nhớ một mẹo nhỏ ăn điểm cực lớn: || đừng bao giờ ngồi
 
 ### beat b06 | register: casual | shot: closeup | mood: excited | pose: point_up | prop: megaphone | camera: push_in | trans: bloom
 headline: LƯU LẠI CHUẨN BỊ CHO MÙA PHỎNG VẤN SẮP TỚI
-kicker: LOC CAO · MÙA 3 · TẬP 18
+kicker: LOC CAO · SỰ NGHIỆP 2027
 pause_after: 0.42
-say_tts: Tôi là Bao. || Lưu tập này lại chuẩn bị trước mùa tuyển dụng, || hoặc bình luận chữ PV nếu bạn muốn nhận trọn bộ <en>Prompt</en> giả lập phỏng vấn tình huống hai nghìn không trăm hai bảy nhé.
+say_tts: Tôi là Bao. || Thả tim nếu bạn sắp bước vào mùa tuyển dụng. || Bình luận chữ PV để nhận bộ <en>Prompt</en> giả lập phỏng vấn tình huống. || Nhớ đăng ký kênh <en>Loc Cao</en> để đón mẹo thực chiến nhé.
 ```visual
 scene: BaoStoryStage
 media: office_meeting_room
-kicker: "LOC CAO · MÙA 3 · TẬP 18"
+kicker: "LOC CAO · SỰ NGHIỆP 2027"
 headline: "LƯU NGAY CHO MÙA PHỎNG VẤN 2027"
 subline: "Bình luận chữ PV để nhận Prompt giả lập phỏng vấn tình huống thực chiến!"
 badge: "SAVE · COMMENT: PV"
 widget: ping
 widgetLabel: "NHẬN PROMPT PV"
 ```
-Tôi là Bao. Lưu tập này lại chuẩn bị trước mùa tuyển dụng, hoặc bình luận chữ PV nếu bạn muốn nhận trọn bộ Prompt giả lập phỏng vấn tình huống 2027 nhé.
+Tôi là Bao. Thả tim nếu bạn sắp bước vào mùa tuyển dụng. Bình luận chữ PV để nhận bộ Prompt giả lập phỏng vấn tình huống. Nhớ đăng ký kênh Loc Cao để đón mẹo thực chiến nhé.

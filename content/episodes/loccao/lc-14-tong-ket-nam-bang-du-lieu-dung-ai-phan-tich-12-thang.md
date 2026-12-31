@@ -109,7 +109,7 @@ pause_after: 0.36
 scene: WikiEvidenceBoard
 media: corporate_office_floor
 sourceBadge: "KHOA HỌC HÀNH VI · RECENCY BIAS"
-title: "Vì sao 80% mục tiêu năm mới thất bại ngay trong tháng 2?"
+title: "Vì sao phần lớn mục tiêu năm mới bị bỏ dở ngay trong tháng 2?"
 year: "2025"
 quote: "Khi tổng kết bằng trí nhớ, não chịu Thiên kiến Gần đây (Recency Bias): ta chỉ nhớ vài tuần cuối năm và tự đánh giá sai nơi thời gian thực sự bị đốt."
 highlightText: "chỉ nhớ vài tuần cuối năm · đánh giá sai nơi đốt thời gian"
@@ -188,15 +188,15 @@ Bước ba: chạy câu Prompt yêu cầu AI phân tích thẳng thắn, cấm n
 headline: BÌNH LUẬN 2027 NHẬN KHUNG REVIEW CUỐI NĂM BẰNG DỮ LIỆU
 kicker: LOC CAO · MÙA 3 · TẬP 14
 pause_after: 0.42
-say_tts: Tôi là Bao. || Bình luận số hai không hai bảy bên dưới để mình gửi trọn bộ hướng dẫn xuất lịch và khung <en>Prompt</en> tổng kết mười hai tháng bằng dữ liệu thật nhé.
+say_tts: Tôi là Bao. || Thả tim để lưu quy trình này, || bình luận số hai không hai bảy bên dưới để mình gửi khung <en>Prompt</en> tổng kết mười hai tháng bằng dữ liệu thật, || và nhấn đăng ký kênh để cập nhật mẹo AI làm việc gọn hơn mỗi tuần nhé.
 ```visual
 scene: BaoStoryStage
 media: corporate_office_floor
 kicker: "LOC CAO · MÙA 3 · TẬP 14"
 headline: "BÌNH LUẬN \"2027\" NHẬN KHUNG REVIEW"
-subline: "Tổng kết 12 tháng bằng dữ liệu thật — chốt gọn 90 ngày bứt tốc!"
-badge: "COMMENT: 2027"
+subline: "Thả tim · Bình luận 2027 nhận khung Review · Follow kênh nhé!"
+badge: "LIKE · COMMENT: 2027 · FOLLOW"
 widget: ping
 widgetLabel: "NHẬN KHUNG 2027"
 ```
-Tôi là Bao. Bình luận số 2027 bên dưới để mình gửi trọn bộ hướng dẫn xuất lịch và khung Prompt tổng kết 12 tháng bằng dữ liệu thật nhé.
+Tôi là Bao. Thả tim để lưu quy trình này, bình luận số 2027 bên dưới để mình gửi khung Prompt tổng kết 12 tháng bằng dữ liệu thật, và nhấn đăng ký kênh để cập nhật mẹo AI làm việc gọn hơn mỗi tuần nhé.

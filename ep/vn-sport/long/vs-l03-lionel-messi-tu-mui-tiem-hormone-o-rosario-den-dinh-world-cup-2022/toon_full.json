@@ -1,0 +1,2863 @@
+{
+  "id": "VS-L03",
+  "channel": "vn-sport",
+  "format": "long",
+  "era": "modern_sport",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Lionel Messi",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 18169,
+  "title": "Lionel Messi: Từ Mũi Tiêm Hormone Ở Rosario Đến Giấc Mơ World Cup 2022 Trọn Vẹn",
+  "sourceCredit": "Hồ sơ bóng đá quốc tế · FIFA & Barcelona · Sa Bàn 90'",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VS-L03-S01",
+      "targetDay": 1,
+      "title": "Câu nói nổi tiếng của Messi: 17 năm cho một đêm tỏa sáng",
+      "hookBanner": "17 NĂM ĐỂ TRỞ THÀNH HIỆN TƯỢNG",
+      "startBeat": "b01",
+      "endBeat": "b03",
+      "ctaLine": "Xem trọn bộ cuộc đời Lionel Messi ở liên kết!"
+    },
+    {
+      "id": "VS-L03-S02",
+      "targetDay": 2,
+      "title": "Bà ngoại Celia & lý do Messi luôn chỉ hai ngón tay lên trời",
+      "hookBanner": "MỖI BÀN THẮNG LÀ MỘT LỜI CẢM ƠN",
+      "startBeat": "b05",
+      "endBeat": "b08",
+      "ctaLine": "Xem trọn bộ cuộc đời Lionel Messi ở liên kết!"
+    },
+    {
+      "id": "VS-L03-S03",
+      "targetDay": 3,
+      "title": "Tự tiêm hormone mỗi tối & bản hợp đồng trên chiếc khăn giấy",
+      "hookBanner": "HỢP ĐỒNG KHĂN GIẤY THAY ĐỔI BÓNG ĐÁ",
+      "startBeat": "b11",
+      "endBeat": "b14",
+      "ctaLine": "Xem trọn bộ cuộc đời Lionel Messi ở liên kết!"
+    },
+    {
+      "id": "VS-L03-S04",
+      "targetDay": 4,
+      "title": "Cách Pep biến Messi thành Số 9 ảo phá nát cả châu Âu",
+      "hookBanner": "SỐ 9 ẢO · 91 BÀN THẮNG NĂM 2012",
+      "startBeat": "b19",
+      "endBeat": "b22",
+      "ctaLine": "Xem trọn bộ cuộc đời Lionel Messi ở liên kết!"
+    },
+    {
+      "id": "VS-L03-S05",
+      "targetDay": 5,
+      "title": "Đêm MetLife đẫm nước mắt & lời khẩn cầu 'Đừng đi, Leo!'",
+      "hookBanner": "ĐỪNG ĐI LEO · CẢ QUỐC GIA GỌI TÊN",
+      "startBeat": "b27",
+      "endBeat": "b31",
+      "ctaLine": "Xem trọn bộ cuộc đời Lionel Messi ở liên kết!"
+    },
+    {
+      "id": "VS-L03-S06",
+      "targetDay": 6,
+      "title": "Từ lời nguyền 28 năm đến đêm chung kết Lusail 3-3 điên rồ",
+      "hookBanner": "3–3 · LUÂN LƯU · CÚP VÀNG TRỌN VẸN",
+      "startBeat": "b33",
+      "endBeat": "b37",
+      "ctaLine": "Xem trọn bộ cuộc đời Lionel Messi ở liên kết!"
+    },
+    {
+      "id": "VS-L03-S07",
+      "targetDay": 7,
+      "title": "8 Quả bóng vàng & bài học lớn nhất cuộc đời Lionel Messi",
+      "hookBanner": "KIÊN NHẪN LÀM NÊN HUYỀN THOẠI",
+      "startBeat": "b39",
+      "endBeat": "b42",
+      "ctaLine": "Xem trọn bộ cuộc đời Lionel Messi ở liên kết!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "chapter": "Mở đầu",
+      "stage": "quote_night",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "sfx": "boom",
+      "narration": "Ở tập trước, chúng ta đã theo chân Cristiano Ronaldo từ đảo Madeira đến đỉnh cao châu Âu. Hôm nay, là câu chuyện về người còn lại của thời đại rực rỡ ấy. Ông từng nói: Tôi bắt đầu sớm và ở lại muộn, năm này qua năm khác. Phải mất mười bảy năm và một trăm mười bốn ngày để tôi trở thành hiện tượng chỉ sau một đêm.",
+      "lines": [
+        {
+          "text": "Ở tập trước, chúng ta đã theo chân Cristiano Ronaldo từ đảo Madeira đến đỉnh cao châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay, là câu chuyện về người còn lại của thời đại rực rỡ ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông từng nói: Tôi bắt đầu sớm và ở lại muộn, năm này qua năm khác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phải mất mười bảy năm và một trăm mười bốn ngày để tôi trở thành hiện tượng chỉ sau một đêm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_old_trafford_floodlights",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "messi_2022_arg",
+          "x": 960,
+          "scale": 1.48,
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": false,
+          "seed": 11
+        }
+      ],
+      "foley": [
+        "boom"
+      ],
+      "musicCut": true,
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "talk",
+          "driftX": 18
+        }
+      ],
+      "card": {
+        "type": "quote_quiz",
+        "kicker": "ĐOÁN NHÂN VẬT · BA GIÂY SUY NGHĨ",
+        "title": "Ai đã nói câu này?",
+        "body": "“Mất 17 năm và 114 ngày để trở thành hiện tượng chỉ sau một đêm.”",
+        "badge": "3... 2... 1..."
+      },
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Vâng, đó chính là Lionel Messi, thiên tài nhỏ bé bước ra từ thành phố Rosario đầy bụi đỏ. Tám Quả bóng vàng, bốn cúp Champions League, hai danh hiệu Copa America và chiếc cúp vàng World Cup. Nhưng trước khi thế giới cúi đầu trước anh, từng có những đêm Leo khóc lặng vì sợ phải dừng chơi bóng.",
+      "lines": [
+        {
+          "text": "Vâng, đó chính là Lionel Messi, thiên tài nhỏ bé bước ra từ thành phố Rosario đầy bụi đỏ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tám Quả bóng vàng, bốn cúp Champions League, hai danh hiệu Copa America và chiếc cúp vàng World Cup.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng trước khi thế giới cúi đầu trước anh, từng có những đêm Leo khóc lặng vì sợ phải dừng chơi bóng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_eight_ballons_hall",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "camera": {
+        "mode": "punch_in",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "messi_2022_arg",
+          "x": 960,
+          "scale": 1.82,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "golden_ball",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "seed": 12
+        }
+      ],
+      "foley": [
+        "stadium_swell"
+      ],
+      "sportHero": {
+        "heroText": "LIONEL MESSI",
+        "eraTag": "8 QUẢ BÓNG VÀNG · WORLD CUP 2022",
+        "subTag": "TỪ CẬU BÉ ROSARIO ĐẾN ĐỈNH CAO VĨNH CỬU",
+        "accentColor": "#38BDF8",
+        "secondaryColor": "#FDE047",
+        "crowdFlash": true
+      },
+      "startFrame": 444
+    },
+    {
+      "id": "b03",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "whoosh",
+      "narration": "Chào mừng bạn đến với Sa Bàn chín mươi. Hôm nay ta đi qua năm chặng đời của Leo: bà ngoại Celia, mũi tiêm hormone và bản hợp đồng khăn giấy. Rồi đến cuộc cách mạng Số chín ảo của Pep, nỗi đau Maracana và đêm Lusail bất tử.",
+      "lines": [
+        {
+          "text": "Chào mừng bạn đến với Sa Bàn chín mươi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay ta đi qua năm chặng đời của Leo: bà ngoại Celia, mũi tiêm hormone và bản hợp đồng khăn giấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Rồi đến cuộc cách mạng Số chín ảo của Pep, nỗi đau Maracana và đêm Lusail bất tử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_madrid_tactical_board",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "chalkboard": {
+        "title": "5 CHẶNG ĐỜI LIONEL MESSI",
+        "subtitle": "Sa Bàn 90' · Hồ sơ huyền thoại bóng đá",
+        "bullets": [
+          "Rosario & bàn tay nâng đỡ của bà ngoại Celia",
+          "Mũi tiêm hormone mỗi đêm & hợp đồng khăn giấy",
+          "Số chín ảo Pep Guardiola & 91 bàn thắng năm 2012",
+          "Đáy vực 2014–2016 đến đêm Lusail World Cup 2022"
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 13
+        }
+      },
+      "startFrame": 888
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1: Cậu Bé Rosario",
+      "stage": "atlas_studio",
+      "shot": "chapter_card",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Chương một: Cậu bé đất đỏ Rosario và đôi bàn tay của bà ngoại Celia. Mọi huyền thoại vĩ đại đều bắt đầu từ một sân bóng gồ ghề nơi chưa ai biết tên mình.",
+      "lines": [
+        {
+          "text": "Chương một: Cậu bé đất đỏ Rosario và đôi bàn tay của bà ngoại Celia.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mọi huyền thoại vĩ đại đều bắt đầu từ một sân bóng gồ ghề nơi chưa ai biết tên mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 348,
+      "worldStage": "sport_rosario_brick_street",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 01 · ROSARIO 1987–1999",
+        "title": "Cậu Bé Đất Đỏ & Bà Ngoại Celia",
+        "subtitle": "Nơi giấc mơ bắt đầu trước khi có đôi giày vừa chân"
+      },
+      "startFrame": 1332
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1: Cậu Bé Rosario",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "sfx": "none",
+      "narration": "Ngày hai mươi tư tháng sáu năm một nghìn chín trăm tám mươi bảy, Lionel ra đời trong gia đình lao động ở Rosario. Bố anh làm việc ở nhà máy thép, mẹ làm nghề dọn dẹp theo giờ, còn sân nhà chỉ là con hẻm gạch đỏ. Đứa bé ấy nhỏ hơn hẳn bạn cùng lứa, nhưng cứ chạm bóng là như dính keo vào bàn chân trái.",
+      "lines": [
+        {
+          "text": "Ngày hai mươi tư tháng sáu năm một nghìn chín trăm tám mươi bảy, Lionel ra đời trong gia đình lao động ở Rosario.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bố anh làm việc ở nhà máy thép, mẹ làm nghề dọn dẹp theo giờ, còn sân nhà chỉ là con hẻm gạch đỏ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đứa bé ấy nhỏ hơn hẳn bạn cùng lứa, nhưng cứ chạm bóng là như dính keo vào bàn chân trái.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_grandma_courtyard_warm",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [
+        {
+          "preset": "messi_kid_rosario",
+          "x": 740,
+          "scale": 1.18,
+          "mood": "happy",
+          "action": "jump",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 14
+        },
+        {
+          "preset": "grandma_celia",
+          "x": 1180,
+          "scale": 1.3,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none",
+          "facing": -1,
+          "talk": true,
+          "showLabel": true,
+          "seed": 15
+        }
+      ],
+      "actorArcs": [
+        {
+          "act2Action": "idle",
+          "act3Action": "talk",
+          "driftX": 40
+        },
+        {
+          "act2Action": "talk",
+          "act3Action": "nod",
+          "driftX": -25
+        }
+      ],
+      "startFrame": 1680
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Cậu Bé Rosario",
+      "stage": "atlas_studio",
+      "shot": "ots_left",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "whistle_short",
+      "narration": "Năm Leo bốn tuổi, đội bóng nhí Grandoli thiếu đúng một cầu thủ để ra sân. Huấn luyện viên nhìn cậu bé thấp lủn rồi lắc đầu vì sợ va chạm sẽ làm Leo gãy xương. Chính bà ngoại Celia bước ra, cương quyết nói: Cứ cho cháu tôi vào sân đi, ông sẽ thấy điều kỳ diệu.",
+      "lines": [
+        {
+          "text": "Năm Leo bốn tuổi, đội bóng nhí Grandoli thiếu đúng một cầu thủ để ra sân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Huấn luyện viên nhìn cậu bé thấp lủn rồi lắc đầu vì sợ va chạm sẽ làm Leo gãy xương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính bà ngoại Celia bước ra, cương quyết nói: Cứ cho cháu tôi vào sân đi, ông sẽ thấy điều kỳ diệu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_newells_dirt_pitch",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "medium",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "scout_notebook",
+          "x": 420,
+          "scale": 1.25,
+          "mood": "thinking",
+          "action": "shrug",
+          "prop": "whistle",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 16
+        },
+        {
+          "preset": "grandma_celia",
+          "x": 1220,
+          "scale": 1.48,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "none",
+          "facing": -1,
+          "talk": true,
+          "showLabel": true,
+          "seed": 17
+        }
+      ],
+      "foley": [
+        "whistle_short"
+      ],
+      "startFrame": 2124
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1: Cậu Bé Rosario",
+      "stage": "atlas_studio",
+      "shot": "sport_hero_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Quả bóng vừa lăn tới chân, cậu bé bốn tuổi ấy lướt qua hai đối thủ lớn hơn như cơn gió. Từ ngày hôm đó, cả xóm không còn hỏi Leo cao bao nhiêu nữa. Người ta chỉ hỏi bao giờ bóng mới rời khỏi cái chân trái kỳ lạ kia.",
+      "lines": [
+        {
+          "text": "Quả bóng vừa lăn tới chân, cậu bé bốn tuổi ấy lướt qua hai đối thủ lớn hơn như cơn gió.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ ngày hôm đó, cả xóm không còn hỏi Leo cao bao nhiêu nữa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người ta chỉ hỏi bao giờ bóng mới rời khỏi cái chân trái kỳ lạ kia.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_lisbon_academy_gate",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "camera": {
+        "mode": "punch_in",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "messi_kid_rosario",
+          "x": 960,
+          "scale": 1.56,
+          "mood": "happy",
+          "action": "run",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 18
+        }
+      ],
+      "sportHero": {
+        "heroText": "LA PULGA",
+        "eraTag": "CLB GRANDOLI · TUỔI LÊN BỐN",
+        "subTag": "CON BỌ CHÉT NHỎ LÀM CẢ KHU PHỐ SỬNG SỐT",
+        "accentColor": "#FDE047",
+        "secondaryColor": "#38BDF8"
+      },
+      "startFrame": 2568
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 1: Cậu Bé Rosario",
+      "stage": "sunset_memorial",
+      "shot": "spotlight_stage",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Nhưng bà Celia qua đời khi Leo mới mười một tuổi, trước khi kịp thấy cháu mình khoác áo Barcelona. Vậy nên mỗi khi ghi bàn, Leo lại giơ hai ngón tay thẳng lên bầu trời xanh. Đó không phải động tác ăn mừng cho máy quay, đó là lời cảm ơn lặng lẽ gửi về cho bà ngoại.",
+      "lines": [
+        {
+          "text": "Nhưng bà Celia qua đời khi Leo mới mười một tuổi, trước khi kịp thấy cháu mình khoác áo Barcelona.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy nên mỗi khi ghi bàn, Leo lại giơ hai ngón tay thẳng lên bầu trời xanh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó không phải động tác ăn mừng cho máy quay, đó là lời cảm ơn lặng lẽ gửi về cho bà ngoại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_madeira_street_pitch",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "messi_kid_rosario",
+          "x": 960,
+          "scale": 1.44,
+          "mood": "sad",
+          "action": "point_up",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 19
+        }
+      ],
+      "musicCut": true,
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "bow",
+          "driftX": 0
+        }
+      ],
+      "card": {
+        "type": "memorial",
+        "kicker": "MỖI BÀN THẮNG · MỘT LỜI TRI ÂN",
+        "title": "Hai Ngón Tay Lên Trời",
+        "body": "Dành tặng bà ngoại Celia — người đầu tiên tin rằng Leo sẽ trở thành huyền thoại."
+      },
+      "startFrame": 3012
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 1: Cậu Bé Rosario",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "whoosh",
+      "narration": "Khi gia nhập đội trẻ Newell's Old Boys, Leo trở thành trái tim của thế hệ vàng sinh năm tám bảy. Trong sáu năm khoác áo đỏ đen, cậu ghi tới gần năm trăm bàn thắng. Nhưng ngay khi tài năng bùng cháy nhất, một bản án y khoa bất ngờ chặn đứng tất cả.",
+      "lines": [
+        {
+          "text": "Khi gia nhập đội trẻ Newell's Old Boys, Leo trở thành trái tim của thế hệ vàng sinh năm tám bảy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trong sáu năm khoác áo đỏ đen, cậu ghi tới gần năm trăm bàn thắng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng ngay khi tài năng bùng cháy nhất, một bản án y khoa bất ngờ chặn đứng tất cả.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_sporting_alvalade_turf",
+      "sceneVariant": "edu_horizontal_bar_race",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "chartHost": {
+        "title": "Bàn Thắng Của Thế Hệ Vàng 1987",
+        "subtitle": "NEWELL'S OLD BOYS · 1994–2000",
+        "bars": [
+          {
+            "label": "Trung bình tiền đạo trẻ",
+            "value": 95,
+            "display": "~95 bàn",
+            "color": "#64748B"
+          },
+          {
+            "label": "Cột mốc ngôi sao học viện",
+            "value": 210,
+            "display": "~210 bàn",
+            "color": "#38BDF8"
+          },
+          {
+            "label": "Lionel Messi (6 năm)",
+            "value": 500,
+            "display": "~500 bàn",
+            "color": "#EF4444",
+            "highlight": true
+          }
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 20
+        }
+      },
+      "startFrame": 3456
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 2: Mũi Tiêm & Khăn Giấy",
+      "stage": "atlas_studio",
+      "shot": "chapter_card",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "gong",
+      "narration": "Chương hai: Những mũi tiêm trong đêm và bản hợp đồng trên chiếc khăn giấy định mệnh. Để đi đến châu Âu, cậu bé mười ba tuổi đã phải đặt cược cả tuổi thơ của mình.",
+      "lines": [
+        {
+          "text": "Chương hai: Những mũi tiêm trong đêm và bản hợp đồng trên chiếc khăn giấy định mệnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Để đi đến châu Âu, cậu bé mười ba tuổi đã phải đặt cược cả tuổi thơ của mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 357,
+      "worldStage": "sport_rosario_hormone_clinic",
+      "sceneVariant": "chap_torch_lantern_illumination",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 02 · 1997–2003",
+        "title": "Mũi Tiêm Đêm & Tờ Khăn Giấy",
+        "subtitle": "Khi Argentina rơi vào khủng hoảng và cả giấc mơ treo trên sợi chỉ"
+      },
+      "startFrame": 3900
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2: Mũi Tiêm & Khăn Giấy",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Ở tuổi lên mười, bác sĩ chẩn đoán Leo bị thiếu hụt hormone tăng trưởng nghiêm trọng. Nếu không điều trị, anh có thể chỉ dừng lại ở chiều cao khoảng một mét bốn mươi. Chi phí thuốc lên tới hơn một nghìn đô la mỗi tháng, con số khổng lồ với một gia đình công nhân.",
+      "lines": [
+        {
+          "text": "Ở tuổi lên mười, bác sĩ chẩn đoán Leo bị thiếu hụt hormone tăng trưởng nghiêm trọng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu không điều trị, anh có thể chỉ dừng lại ở chiều cao khoảng một mét bốn mươi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chi phí thuốc lên tới hơn một nghìn đô la mỗi tháng, con số khổng lồ với một gia đình công nhân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_lisbon_dorm_night",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "medium",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "doctor_specialist",
+          "x": 680,
+          "scale": 1.32,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "book",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "seed": 21
+        },
+        {
+          "preset": "messi_kid_rosario",
+          "x": 1190,
+          "scale": 1.05,
+          "mood": "sad",
+          "action": "idle",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 22
+        }
+      ],
+      "startFrame": 4257
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Mũi Tiêm & Khăn Giấy",
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Tệ hơn nữa, đúng lúc ấy kinh tế Argentina lao dốc không phanh và bảo hiểm cắt luôn phần hỗ trợ. Mỗi tối trước khi đi ngủ, cậu bé gầy gò tự cầm ống kim tiêm thẳng vào từng bên đùi mình. Hết đùi trái lại sang đùi phải, đau đến mức nước mắt cứ lăn dài nhưng không một lời than thở.",
+      "lines": [
+        {
+          "text": "Tệ hơn nữa, đúng lúc ấy kinh tế Argentina lao dốc không phanh và bảo hiểm cắt luôn phần hỗ trợ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mỗi tối trước khi đi ngủ, cậu bé gầy gò tự cầm ống kim tiêm thẳng vào từng bên đùi mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hết đùi trái lại sang đùi phải, đau đến mức nước mắt cứ lăn dài nhưng không một lời than thở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_argentina_crisis_dusk",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "camera": {
+        "mode": "punch_in",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "messi_kid_rosario",
+          "x": 960,
+          "scale": 2.4,
+          "mood": "sad",
+          "action": "idle",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": false,
+          "seed": 23
+        }
+      ],
+      "musicCut": true,
+      "startFrame": 4701
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2: Mũi Tiêm & Khăn Giấy",
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "pop",
+      "narration": "Đội bóng lớn nhất nước lúc bấy giờ là River Plate rất thích Leo nhưng cuối cùng lại lắc đầu từ chối. Họ không dám trả hóa đơn thuốc hàng tháng cho một cậu bé quá nhỏ con. Trước khi tài năng kịp chiến thắng, chiếc bàn cân tài chính đã suýt đè bẹp giấc mơ bóng đá.",
+      "lines": [
+        {
+          "text": "Đội bóng lớn nhất nước lúc bấy giờ là River Plate rất thích Leo nhưng cuối cùng lại lắc đầu từ chối.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ không dám trả hóa đơn thuốc hàng tháng cho một cậu bé quá nhỏ con.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trước khi tài năng kịp chiến thắng, chiếc bàn cân tài chính đã suýt đè bẹp giấc mơ bóng đá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_carrington_rain_drill",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "Bài Toán Sinh Tử Ở Tuổi 13",
+        "leftLabel": "Tài năng thiên bẩm hiếm có",
+        "rightLabel": "Chi phí 1.000 USD / tháng giữa khủng hoảng",
+        "tilt": 0.55
+      },
+      "startFrame": 5145
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Mũi Tiêm & Khăn Giấy",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "narration": "Tháng chín năm hai nghìn, gia đình liều mình đưa Leo sang thử việc tại Barcelona. Giám đốc thể thao Carles Rexach vừa xem mười phút đã thốt lên: Phải ký ngay, bằng mọi giá. Vì không mang giấy tờ, ngày mười bốn tháng mười hai, ông ký vội cam kết lên một chiếc khăn giấy quán cà phê.",
+      "lines": [
+        {
+          "text": "Tháng chín năm hai nghìn, gia đình liều mình đưa Leo sang thử việc tại Barcelona.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giám đốc thể thao Carles Rexach vừa xem mười phút đã thốt lên: Phải ký ngay, bằng mọi giá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vì không mang giấy tờ, ngày mười bốn tháng mười hai, ông ký vội cam kết lên một chiếc khăn giấy quán cà phê.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_barcelona_napkin_cafe",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "scout_notebook",
+          "x": 860,
+          "scale": 1.28,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "book",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "label": "Carles Rexach",
+          "seed": 24
+        },
+        {
+          "preset": "messi_kid_rosario",
+          "x": 1240,
+          "scale": 1.15,
+          "mood": "shocked",
+          "action": "nod",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 25
+        }
+      ],
+      "propHint": "🧻",
+      "startFrame": 5589
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2: Mũi Tiêm & Khăn Giấy",
+      "stage": "atlas_studio",
+      "shot": "thought_bubble",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Đổi lại bản hợp đồng ấy là sự chia ly đau thắt lòng ở học viện La Masia. Mẹ và anh chị em quay về Argentina, chỉ còn Leo và bố ở lại căn phòng lạnh xa quê. Trong phòng thay đồ, cậu bé im ắng đến mức nhiều đồng đội mới tưởng rằng Leo bị câm.",
+      "lines": [
+        {
+          "text": "Đổi lại bản hợp đồng ấy là sự chia ly đau thắt lòng ở học viện La Masia.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mẹ và anh chị em quay về Argentina, chỉ còn Leo và bố ở lại căn phòng lạnh xa quê.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trong phòng thay đồ, cậu bé im ắng đến mức nhiều đồng đội mới tưởng rằng Leo bị câm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_lamasia_dorm_window",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "medium",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "messi_kid_rosario",
+          "label": "Leo 13 tuổi",
+          "mood": "sad",
+          "action": "idle",
+          "talk": false,
+          "seed": 26
+        },
+        "dreamActor": {
+          "preset": "grandma_celia",
+          "label": "Rosario",
+          "mood": "happy",
+          "action": "nod",
+          "seed": 27
+        },
+        "bubbleText": "Con sẽ cố gắng chịu đau... để một ngày gia đình mình tự hào!",
+        "bubbleStyle": "dream"
+      },
+      "startFrame": 6033
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Mũi Tiêm & Khăn Giấy",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Nhưng hễ ra sân tập, sự rụt rè biến mất hoàn toàn như một phép màu. Leo dùng đôi chân để nói chuyện thay cho mọi lời giải thích về ngôn ngữ hay nỗi nhớ nhà. Cánh cửa đội một Barcelona bắt đầu hé mở cho cậu thiếu niên mảnh khảnh mang áo số ba mươi.",
+      "lines": [
+        {
+          "text": "Nhưng hễ ra sân tập, sự rụt rè biến mất hoàn toàn như một phép màu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Leo dùng đôi chân để nói chuyện thay cho mọi lời giải thích về ngôn ngữ hay nỗi nhớ nhà.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cánh cửa đội một Barcelona bắt đầu hé mở cho cậu thiếu niên mảnh khảnh mang áo số ba mươi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_camp_nou_corner_flag",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "messi_barca_2009",
+          "x": 960,
+          "scale": 1.35,
+          "mood": "happy",
+          "action": "walk",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Leo · La Masia",
+          "seed": 28
+        }
+      ],
+      "startFrame": 6477
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "chapter_card",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Chương ba: Ngọn đuốc của Ronaldinho và cuộc cách mạng Số chín ảo thay đổi lịch sử. Từ đây, thế giới không chỉ xem Messi chơi bóng, họ đang chứng kiến một nghệ thuật mới.",
+      "lines": [
+        {
+          "text": "Chương ba: Ngọn đuốc của Ronaldinho và cuộc cách mạng Số chín ảo thay đổi lịch sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ đây, thế giới không chỉ xem Messi chơi bóng, họ đang chứng kiến một nghệ thuật mới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 348,
+      "worldStage": "sport_camp_nou_golden_turf",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 03 · BARCELONA 2004–2015",
+        "title": "Số Chín Ảo & Đỉnh Cao Hành Tinh",
+        "subtitle": "Ronaldinho trao đuốc · Pep tái định nghĩa bóng đá · 91 bàn một năm"
+      },
+      "startFrame": 6921
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Ở tuổi mười bảy, khi Leo vừa lên đội một, người dang rộng vòng tay đón anh chính là Ronaldinho. Chính anh là người bấm đường chuyền thiên tài giúp Leo ghi bàn thắng đầu tiên ở Camp Nou. Và khi chia tay Barca, Ronaldinho trao lại chiếc áo số mười như trao cả ngọn lửa cho đứa em nhỏ.",
+      "lines": [
+        {
+          "text": "Ở tuổi mười bảy, khi Leo vừa lên đội một, người dang rộng vòng tay đón anh chính là Ronaldinho.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính anh là người bấm đường chuyền thiên tài giúp Leo ghi bàn thắng đầu tiên ở Camp Nou.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và khi chia tay Barca, Ronaldinho trao lại chiếc áo số mười như trao cả ngọn lửa cho đứa em nhỏ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_barca_locker_tactics",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [
+        {
+          "preset": "ronaldinho_barca",
+          "x": 720,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "football",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "label": "Ronaldinho #10",
+          "seed": 29
+        },
+        {
+          "preset": "messi_barca_2009",
+          "x": 1220,
+          "scale": 1.4,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Messi #30→#10",
+          "seed": 30
+        }
+      ],
+      "foley": [
+        "stadium_swell"
+      ],
+      "startFrame": 7269
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "sport_tactical_pitch",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "radar_ping",
+      "narration": "Bước ngoặt chiến thuật lớn nhất đến ngay trước trận siêu kinh điển trên sân Bernabeu năm hai nghìn không trăm lẻ chín. Đêm trước trận đấu, Pep Guardiola gọi Leo vào phòng và kéo anh rời khỏi cánh phải. Ông bảo: Ngày mai cậu đá ngay giữa hai trung vệ, nhưng lùi sâu để nhận bóng như một tiền vệ.",
+      "lines": [
+        {
+          "text": "Bước ngoặt chiến thuật lớn nhất đến ngay trước trận siêu kinh điển trên sân Bernabeu năm hai nghìn không trăm lẻ chín.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đêm trước trận đấu, Pep Guardiola gọi Leo vào phòng và kéo anh rời khỏi cánh phải.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông bảo: Ngày mai cậu đá ngay giữa hai trung vệ, nhưng lùi sâu để nhận bóng như một tiền vệ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_pep_chalkboard_room",
+      "sceneVariant": "cin_map_expedition_a",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "foley": [
+        "radar_ping"
+      ],
+      "sportPitch": {
+        "title": "Cách Mạng Số Chín Ảo Của Pep Guardiola",
+        "formation": "4-3-3 FALSE 9",
+        "kicker": "EL CLÁSICO · BERNABÉU 2009 (6-2)",
+        "takeaway": "Messi lùi sâu hút trung vệ ra khỏi vòng cấm, mở hành lang cho Henry & Eto'o đâm chéo.",
+        "statBig": "6 – 2",
+        "homeColor": "#1D4ED8",
+        "awayColor": "#E2E8F0",
+        "zones": [
+          {
+            "x": 52,
+            "y": 32,
+            "w": 24,
+            "h": 36,
+            "label": "KHOẢNG TRỐNG",
+            "color": "#FDE047"
+          }
+        ],
+        "players": [
+          {
+            "number": 10,
+            "label": "Messi",
+            "team": "home",
+            "from": [
+              72,
+              50
+            ],
+            "to": [
+              56,
+              50
+            ],
+            "highlight": true
+          },
+          {
+            "number": 14,
+            "label": "Henry",
+            "team": "home",
+            "from": [
+              66,
+              18
+            ],
+            "to": [
+              82,
+              34
+            ]
+          },
+          {
+            "number": 9,
+            "label": "Eto'o",
+            "team": "home",
+            "from": [
+              66,
+              82
+            ],
+            "to": [
+              82,
+              66
+            ]
+          },
+          {
+            "number": 6,
+            "label": "Xavi",
+            "team": "home",
+            "from": [
+              44,
+              34
+            ],
+            "to": [
+              48,
+              36
+            ]
+          },
+          {
+            "number": 8,
+            "label": "Iniesta",
+            "team": "home",
+            "from": [
+              44,
+              66
+            ],
+            "to": [
+              48,
+              64
+            ]
+          },
+          {
+            "number": 5,
+            "label": "CB1",
+            "team": "away",
+            "from": [
+              76,
+              38
+            ],
+            "to": [
+              66,
+              44
+            ]
+          },
+          {
+            "number": 4,
+            "label": "CB2",
+            "team": "away",
+            "from": [
+              76,
+              62
+            ],
+            "to": [
+              66,
+              56
+            ]
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              72,
+              50
+            ],
+            "to": [
+              56,
+              50
+            ],
+            "curve": 0,
+            "color": "#FDE047",
+            "label": "LÙI SÂU HÚT NGƯỜI"
+          },
+          {
+            "from": [
+              66,
+              18
+            ],
+            "to": [
+              82,
+              34
+            ],
+            "curve": -16,
+            "color": "#38BDF8",
+            "label": "CẮT NÁCH GHI BÀN"
+          },
+          {
+            "from": [
+              66,
+              82
+            ],
+            "to": [
+              82,
+              66
+            ],
+            "curve": 16,
+            "color": "#38BDF8",
+            "label": "ĐÂM CHÉO TRUNG LỘ"
+          }
+        ],
+        "ball": {
+          "from": [
+            44,
+            34
+          ],
+          "to": [
+            56,
+            50
+          ]
+        },
+        "coach": {
+          "preset": "pep_guardiola",
+          "label": "Pep Guardiola",
+          "mood": "smug",
+          "action": "coach_tactic",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 31
+        }
+      },
+      "startFrame": 7713
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "cut",
+      "bgmMood": "playful",
+      "sfx": "pop",
+      "narration": "Đòn đánh ấy tạo nên cơn ác mộng không lời giải cho mọi hàng phòng ngự châu Âu. Nếu trung vệ theo kèm Leo, khoảng trống sau lưng lập tức bị Xavi và Iniesta chọc thủng. Còn nếu trung vệ đứng yên, Messi nhận bóng quay người và tự mình dứt điểm vào góc chết.",
+      "lines": [
+        {
+          "text": "Đòn đánh ấy tạo nên cơn ác mộng không lời giải cho mọi hàng phòng ngự châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu trung vệ theo kèm Leo, khoảng trống sau lưng lập tức bị Xavi và Iniesta chọc thủng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn nếu trung vệ đứng yên, Messi nhận bóng quay người và tự mình dứt điểm vào góc chết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_el_clasico_night_clash",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "relationGraph": {
+        "title": "Tam Giác Địa Ngục Khiến Châu Âu Bất Lực",
+        "nodes": [
+          {
+            "id": "messi",
+            "label": "Messi (#10)",
+            "role": "Số 9 ảo · Lùi sâu",
+            "x": 0.5,
+            "y": 0.5,
+            "color": "#DBEAFE",
+            "preset": "messi_barca_2009"
+          },
+          {
+            "id": "pep",
+            "label": "Pep Guardiola",
+            "role": "Kiến trúc sư chiến thuật",
+            "x": 0.5,
+            "y": 0.14,
+            "color": "#FEF3C7",
+            "preset": "pep_guardiola"
+          },
+          {
+            "id": "xavi",
+            "label": "Xavi & Iniesta",
+            "role": "Chuyền xuyên tuyến",
+            "x": 0.18,
+            "y": 0.72,
+            "color": "#DCFCE7"
+          },
+          {
+            "id": "wings",
+            "label": "Henry / Pedro / Villa",
+            "role": "Đâm vào nách hậu vệ",
+            "x": 0.82,
+            "y": 0.72,
+            "color": "#FEE2E2"
+          }
+        ],
+        "edges": [
+          {
+            "from": "pep",
+            "to": "messi",
+            "label": "Gieo vai trò mới",
+            "color": "#D97706"
+          },
+          {
+            "from": "xavi",
+            "to": "messi",
+            "label": "Nhồi bóng giữa tuyến",
+            "color": "#166534"
+          },
+          {
+            "from": "messi",
+            "to": "wings",
+            "label": "Hút trung vệ & mở khe",
+            "color": "#1D4ED8"
+          }
+        ]
+      },
+      "startFrame": 8157
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Đỉnh cao hoàn hảo của triết lý ấy là đêm chung kết Wembley năm hai nghìn không trăm mười một. Trước Manchester United, Barcelona kiểm soát bóng như thôi miên và hạ gục đối thủ ba một. Sir Alex Ferguson sau trận đã phải thừa nhận đó là tập thể mạnh nhất ông từng đối đầu.",
+      "lines": [
+        {
+          "text": "Đỉnh cao hoàn hảo của triết lý ấy là đêm chung kết Wembley năm hai nghìn không trăm mười một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trước Manchester United, Barcelona kiểm soát bóng như thôi miên và hạ gục đối thủ ba một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sir Alex Ferguson sau trận đã phải thừa nhận đó là tập thể mạnh nhất ông từng đối đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_wembley_2011_night",
+      "sceneVariant": "cin_split_before_after",
+      "camera": {
+        "mode": "punch_in",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "messi_barca_2009",
+          "x": 760,
+          "scale": 1.62,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Messi · Wembley 2011",
+          "seed": 32
+        },
+        {
+          "preset": "pep_guardiola",
+          "x": 1220,
+          "scale": 1.5,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Pep Guardiola",
+          "seed": 33
+        }
+      ],
+      "foley": [
+        "stadium_swell"
+      ],
+      "sportHero": {
+        "heroText": "WEMBLEY 2011",
+        "eraTag": "BARCELONA 3–1 MAN UNITED",
+        "subTag": "TUYỆT TÁC TIKI-TAKA TRONG LỊCH SỬ CHAMPIONS LEAGUE",
+        "accentColor": "#FDE047",
+        "secondaryColor": "#DC2626"
+      },
+      "startFrame": 8601
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "sfx": "pop",
+      "narration": "Và rồi năm hai nghìn không trăm mười hai, Messi chạm tới con số khiến cả hành tinh choáng váng. Chín mươi mốt bàn thắng chính thức chỉ trong một năm dương lịch. Cứ khoảng sáu mươi sáu phút trên sân cỏ, lưới đối phương lại rung lên bởi đôi chân trái của anh.",
+      "lines": [
+        {
+          "text": "Và rồi năm hai nghìn không trăm mười hai, Messi chạm tới con số khiến cả hành tinh choáng váng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chín mươi mốt bàn thắng chính thức chỉ trong một năm dương lịch.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cứ khoảng sáu mươi sáu phút trên sân cỏ, lưới đối phương lại rung lên bởi đôi chân trái của anh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_91_goals_scoreboard",
+      "sceneVariant": "cin_stealth_ambush_reveal",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "chartHost": {
+        "title": "Kỷ Lục Vô Tiền Khoáng Hậu Năm 2012",
+        "subtitle": "SỐ BÀN THẮNG TRONG MỘT NĂM DƯƠNG LỊCH",
+        "bars": [
+          {
+            "label": "Kỷ lục cũ · Gerd Müller (1972)",
+            "value": 85,
+            "display": "85 bàn",
+            "color": "#64748B"
+          },
+          {
+            "label": "Lionel Messi (2012)",
+            "value": 91,
+            "display": "91 bàn",
+            "color": "#F59E0B",
+            "highlight": true
+          }
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 34
+        }
+      },
+      "startFrame": 9045
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "split_vs",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "boom",
+      "narration": "Cũng trong thập kỷ ấy, thế giới được chứng kiến cuộc đua vĩ đại nhất lịch sử thể thao. Bên này là Ronaldo bằng ý chí sắt thép và thể chất hoàn hảo. Bên kia là Messi như dòng nước mượt mà, biến mọi điều phức tạp thành tối giản.",
+      "lines": [
+        {
+          "text": "Cũng trong thập kỷ ấy, thế giới được chứng kiến cuộc đua vĩ đại nhất lịch sử thể thao.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bên này là Ronaldo bằng ý chí sắt thép và thể chất hoàn hảo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bên kia là Messi như dòng nước mượt mà, biến mọi điều phức tạp thành tối giản.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_ballon_dor_gala_2008",
+      "sceneVariant": "cin_split_vs_clash",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#1E3A8A",
+        "rightBg": "#7C2D12",
+        "leftTitle": "LIONEL MESSI · 8 BÓNG VÀNG",
+        "rightTitle": "CRISTIANO RONALDO · 5 BÓNG VÀNG",
+        "badgeText": "KỶ NGUYÊN ĐỘC NHẤT",
+        "leftActor": {
+          "preset": "messi_barca_2015",
+          "label": "Messi #10",
+          "mood": "smug",
+          "action": "freekick_stance",
+          "prop": "golden_ball",
+          "talk": false,
+          "seed": 35
+        },
+        "rightActor": {
+          "preset": "ronaldo_2014_real",
+          "label": "Ronaldo #7",
+          "mood": "angry",
+          "action": "siuuu",
+          "prop": "football",
+          "talk": false,
+          "seed": 36
+        }
+      },
+      "startFrame": 9489
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Năm hai nghìn không trăm mười lăm, Barcelona hoàn tất cú ăn ba vĩ đại thứ hai tại Berlin. Bộ ba Messi, Suarez và Neymar không hề ích kỷ tranh nhau ánh đèn sân khấu. Họ nhường nhau từng quả phạt đền, nâng nhau đi qua mọi chướng ngại để mang về cúp châu Âu thứ tư cho Leo.",
+      "lines": [
+        {
+          "text": "Năm hai nghìn không trăm mười lăm, Barcelona hoàn tất cú ăn ba vĩ đại thứ hai tại Berlin.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bộ ba Messi, Suarez và Neymar không hề ích kỷ tranh nhau ánh đèn sân khấu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ nhường nhau từng quả phạt đền, nâng nhau đi qua mọi chướng ngại để mang về cúp châu Âu thứ tư cho Leo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_berlin_2015_confetti",
+      "sceneVariant": "cin_comic_3strip_a",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "messi_barca_2015",
+          "x": 960,
+          "scale": 1.54,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Messi · Berlin 2015",
+          "seed": 37
+        },
+        {
+          "preset": "journalist_mic",
+          "x": 1340,
+          "scale": 1.24,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "none",
+          "facing": -1,
+          "talk": true,
+          "showLabel": true,
+          "label": "Báo chí châu Âu",
+          "seed": 38
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "BERLIN 2015 · CÚ ĂN BA LỊCH SỬ",
+        "title": "Tam Kiếm Hợp Bích MSN",
+        "body": "La Liga · Cúp Nhà Vua · Champions League — Đỉnh cao tập thể của bóng đá hiện đại.",
+        "highlight": "122 bàn thắng / mùa"
+      },
+      "startFrame": 9933
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 3: Số 9 Ảo & Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "whoosh",
+      "narration": "Ở cấp câu lạc bộ, Messi đã giành tất cả những gì một cầu thủ có thể mơ tới. Nhưng có một cái bóng khổng lồ luôn bám sát lưng anh suốt mười mấy năm ròng. Đó là chiếc áo sọc xanh trắng của đội tuyển Argentina, nơi danh hiệu luôn trượt qua đầu ngón tay.",
+      "lines": [
+        {
+          "text": "Ở cấp câu lạc bộ, Messi đã giành tất cả những gì một cầu thủ có thể mơ tới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng có một cái bóng khổng lồ luôn bám sát lưng anh suốt mười mấy năm ròng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là chiếc áo sọc xanh trắng của đội tuyển Argentina, nơi danh hiệu luôn trượt qua đầu ngón tay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_bernabeu_unveiling_white",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "timeline": {
+        "title": "Sự Nghiệp CLB Thăng Hoa Trước Cơn Bão Đội Tuyển",
+        "nodes": [
+          {
+            "year": "2004",
+            "label": "Ra mắt Barca",
+            "detail": "Tuổi 17 · áo số 30"
+          },
+          {
+            "year": "2009",
+            "label": "Số 9 ảo",
+            "detail": "Cú ăn 6 lịch sử",
+            "isHighlight": true
+          },
+          {
+            "year": "2011",
+            "label": "Wembley",
+            "detail": "Cúp C1 thứ 3"
+          },
+          {
+            "year": "2012",
+            "label": "91 bàn",
+            "detail": "Kỷ lục thế giới",
+            "isHighlight": true
+          },
+          {
+            "year": "2015",
+            "label": "Berlin",
+            "detail": "Cú ăn 3 thứ 2"
+          }
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "happy",
+          "action": "walk",
+          "prop": "pointer",
+          "seed": 39
+        }
+      },
+      "startFrame": 10377
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 4: Thung Lũng Tối Nhất",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "sfx": "gong",
+      "narration": "Chương bốn: Thung lũng tối nhất cuộc đời Messi. Ba năm liên tiếp, ba trận chung kết cùng đội tuyển quốc gia, và ba lần tan nát trái tim.",
+      "lines": [
+        {
+          "text": "Chương bốn: Thung lũng tối nhất cuộc đời Messi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ba năm liên tiếp, ba trận chung kết cùng đội tuyển quốc gia, và ba lần tan nát trái tim.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 295,
+      "worldStage": "sport_maracana_2014_rain",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 04 · 2014–2016",
+        "title": "Ba Chung Kết · Một Vết Sẹo",
+        "subtitle": "Maracanã 2014 · Santiago 2015 · Đêm nước mắt MetLife 2016"
+      },
+      "startFrame": 10821
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4: Thung Lũng Tối Nhất",
+      "stage": "quote_night",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Năm hai nghìn không trăm mười bốn tại Brazil, Messi chỉ còn cách cúp vàng World Cup đúng một bước chân. Cơ hội trôi qua, Mario Gotze ghi bàn ở hiệp phụ thứ hai. Bức ảnh Messi đứng lặng nhìn chằm chằm chiếc cúp vàng trong tiếng reo hò của người Đức trở thành nỗi ám ảnh cả đời.",
+      "lines": [
+        {
+          "text": "Năm hai nghìn không trăm mười bốn tại Brazil, Messi chỉ còn cách cúp vàng World Cup đúng một bước chân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cơ hội trôi qua, Mario Gotze ghi bàn ở hiệp phụ thứ hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bức ảnh Messi đứng lặng nhìn chằm chằm chiếc cúp vàng trong tiếng reo hò của người Đức trở thành nỗi ám ảnh cả đời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_portugal_red_tunnel",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "medium",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "messi_2022_arg",
+          "x": 960,
+          "scale": 1.18,
+          "mood": "sad",
+          "action": "idle",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Maracanã 2014",
+          "seed": 40
+        }
+      ],
+      "musicCut": true,
+      "startFrame": 11116
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4: Thung Lũng Tối Nhất",
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "breaking_whoosh",
+      "narration": "Rồi cơn ác mộng lặp lại hai lần liên tiếp ở chung kết Copa America trước đội tuyển Chile. Một phần dư luận quê nhà bắt đầu chỉ trích cay nghiệt: Messi chỉ đá hết mình vì tiền của Barcelona. Thậm chí có người gọi anh là kẻ mất hồn mỗi khi khoác áo tuyển Argentina.",
+      "lines": [
+        {
+          "text": "Rồi cơn ác mộng lặp lại hai lần liên tiếp ở chung kết Copa America trước đội tuyển Chile.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một phần dư luận quê nhà bắt đầu chỉ trích cay nghiệt: Messi chỉ đá hết mình vì tiền của Barcelona.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thậm chí có người gọi anh là kẻ mất hồn mỗi khi khoác áo tuyển Argentina.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_press_conference_flash",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "foley": [
+        "breaking_whoosh"
+      ],
+      "tvNews": {
+        "anchor": {
+          "preset": "journalist_mic",
+          "label": "Bình luận viên",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "none",
+          "talk": true,
+          "seed": 41
+        },
+        "headline": "ARGENTINA GỤC NGÃ TRẬN CHUNG KẾT THỨ 3 LIÊN TIẾP",
+        "ticker": "WORLD CUP 2014 · COPA 2015 · COPA 2016 — ÁP LỰC ĐÈ NẶNG LÊN ĐÔI VAI LIONEL MESSI"
+      },
+      "startFrame": 11560
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4: Thung Lũng Tối Nhất",
+      "stage": "quote_night",
+      "shot": "spotlight_stage",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Đêm chung kết ở sân MetLife năm hai nghìn không trăm mười sáu, áp lực dồn nén lên đến đỉnh điểm. Chính Messi sút quả phạt đền đầu tiên bay vọt lên khán đài. Bước ra khỏi phòng thay đồ với đôi mắt đỏ hoe, anh nói khẽ: Với tôi, đội tuyển quốc gia thế là hết.",
+      "lines": [
+        {
+          "text": "Đêm chung kết ở sân MetLife năm hai nghìn không trăm mười sáu, áp lực dồn nén lên đến đỉnh điểm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính Messi sút quả phạt đền đầu tiên bay vọt lên khán đài.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bước ra khỏi phòng thay đồ với đôi mắt đỏ hoe, anh nói khẽ: Với tôi, đội tuyển quốc gia thế là hết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_metlife_2016_tears",
+      "sceneVariant": "cin_silhouette_ridge",
+      "camera": {
+        "mode": "punch_in",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "messi_2022_arg",
+          "x": 960,
+          "scale": 1.56,
+          "mood": "sad",
+          "action": "bow",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "MetLife 2016",
+          "seed": 42
+        }
+      ],
+      "musicCut": true,
+      "startFrame": 12004
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4: Thung Lũng Tối Nhất",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Đó là khoảnh khắc khiến hàng triệu người hâm mộ bàng hoàng nhận ra sự thật đằng sau ánh hào quang. Người ta tưởng thất bại trên sân cỏ là điều đau nhất. Nhưng nỗi đau xé lòng hơn cả là cảm giác cố gắng bằng cả tính mạng mà quê nhà vẫn quay lưng.",
+      "lines": [
+        {
+          "text": "Đó là khoảnh khắc khiến hàng triệu người hâm mộ bàng hoàng nhận ra sự thật đằng sau ánh hào quang.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người ta tưởng thất bại trên sân cỏ là điều đau nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng nỗi đau xé lòng hơn cả là cảm giác cố gắng bằng cả tính mạng mà quê nhà vẫn quay lưng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_paris_euro2016_sideline",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "chalkboard": {
+        "title": "ĐIỀU GÌ ẨN SAU QUYẾT ĐỊNH GIÃ TỪ?",
+        "subtitle": "Cái giá vô hình của người mang kỳ vọng cả dân tộc",
+        "bullets": [
+          "Bề nổi: Sút hỏng luân lưu ở đêm chung kết MetLife",
+          "Áp lực: Thua 3 trận chung kết trong đúng 24 tháng",
+          "Tổn thương: Bị nghi ngờ tình yêu dành cho màu áo quê hương"
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "sad",
+          "action": "shrug",
+          "prop": "none",
+          "talk": true,
+          "seed": 43
+        }
+      },
+      "startFrame": 12448
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 4: Thung Lũng Tối Nhất",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Chỉ sau vài giờ, cả đất nước Argentina như tỉnh giấc khỏi cơn mê giận dữ. Hàng chục nghìn người xuống đường giữa mưa, cả tổng thống và trẻ nhỏ đều khóc xin: Đừng đi, Leo. Và chính tình yêu ấy đã kéo Messi quay trở lại, không phải vì danh hiệu, mà vì lời hứa chưa trọn vẹn.",
+      "lines": [
+        {
+          "text": "Chỉ sau vài giờ, cả đất nước Argentina như tỉnh giấc khỏi cơn mê giận dữ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàng chục nghìn người xuống đường giữa mưa, cả tổng thống và trẻ nhỏ đều khóc xin: Đừng đi, Leo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và chính tình yêu ấy đã kéo Messi quay trở lại, không phải vì danh hiệu, mà vì lời hứa chưa trọn vẹn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_argentina_training_dawn",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [
+        {
+          "preset": "messi_2022_arg",
+          "x": 760,
+          "scale": 1.38,
+          "mood": "thinking",
+          "action": "nod",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Messi trở lại",
+          "seed": 44
+        },
+        {
+          "preset": "di_maria_arg",
+          "x": 1160,
+          "scale": 1.38,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "flag",
+          "flagText": "ĐỪNG ĐI LEO",
+          "facing": -1,
+          "talk": true,
+          "showLabel": true,
+          "label": "Di María & đồng đội",
+          "seed": 45
+        }
+      ],
+      "startFrame": 12892
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "chapter_card",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Chương năm: Bình minh ở Maracana, đêm huyền thoại Lusail và chiếc cúp vàng trọn vẹn. Khi bạn không bỏ cuộc sau nỗi đau sâu nhất, số phận sẽ trả lại cho bạn cái kết đẹp hơn cả giấc mơ.",
+      "lines": [
+        {
+          "text": "Chương năm: Bình minh ở Maracana, đêm huyền thoại Lusail và chiếc cúp vàng trọn vẹn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi bạn không bỏ cuộc sau nỗi đau sâu nhất, số phận sẽ trả lại cho bạn cái kết đẹp hơn cả giấc mơ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 393,
+      "worldStage": "sport_lusail_golden_exterior",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 05 · 2021–2026",
+        "title": "Giấc Mơ World Cup Trọn Vẹn",
+        "subtitle": "Scaloni · Maracanã 2021 · Đêm bất tử Lusail 2022"
+      },
+      "startFrame": 13336
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Dưới bàn tay của huấn luyện viên trẻ Lionel Scaloni, một thế hệ chiến binh sẵn sàng chạy vì Messi ra đời. Tháng bảy năm hai nghìn không trăm hai mươi mốt, ngay tại sân Maracana, Di Maria lốp bóng đánh bại Brazil. Lời nguyền hai mươi tám năm không danh hiệu vỡ tan, Leo quỳ sụp xuống cỏ và khóc như một đứa trẻ.",
+      "lines": [
+        {
+          "text": "Dưới bàn tay của huấn luyện viên trẻ Lionel Scaloni, một thế hệ chiến binh sẵn sàng chạy vì Messi ra đời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tháng bảy năm hai nghìn không trăm hai mươi mốt, ngay tại sân Maracana, Di Maria lốp bóng đánh bại Brazil.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lời nguyền hai mươi tám năm không danh hiệu vỡ tan, Leo quỳ sụp xuống cỏ và khóc như một đứa trẻ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_maracana_2021_copa",
+      "sceneVariant": "cin_comic_3strip_b",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "scaloni_coach",
+          "x": 580,
+          "scale": 1.32,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "tactics_board",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "HLV Scaloni",
+          "seed": 46
+        },
+        {
+          "preset": "messi_2022_arg",
+          "x": 960,
+          "scale": 1.44,
+          "mood": "happy",
+          "action": "knee_slide",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Messi #10",
+          "seed": 47
+        },
+        {
+          "preset": "di_maria_arg",
+          "x": 1340,
+          "scale": 1.36,
+          "mood": "happy",
+          "action": "jump",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Di María #11",
+          "seed": 48
+        }
+      ],
+      "foley": [
+        "stadium_swell"
+      ],
+      "startFrame": 13729
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "sport_tactical_pitch",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "radar_ping",
+      "narration": "Đến Qatar năm hai nghìn không trăm hai mươi hai, cả tập thể bước vào trận chung kết World Cup với một cái đầu lạnh. Scaloni xếp Di Maria bám rộng cánh trái kéo giãn hàng thủ Pháp, để Messi tự do điều phối ở nách phải. Chiến thuật ấy khóa chặt điểm mạnh đối phương và giúp Argentina dẫn trước hai không đầy thuyết phục.",
+      "lines": [
+        {
+          "text": "Đến Qatar năm hai nghìn không trăm hai mươi hai, cả tập thể bước vào trận chung kết World Cup với một cái đầu lạnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Scaloni xếp Di Maria bám rộng cánh trái kéo giãn hàng thủ Pháp, để Messi tự do điều phối ở nách phải.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chiến thuật ấy khóa chặt điểm mạnh đối phương và giúp Argentina dẫn trước hai không đầy thuyết phục.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_lusail_kickoff_lights",
+      "sceneVariant": "cin_map_expedition_b",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "foley": [
+        "radar_ping"
+      ],
+      "sportPitch": {
+        "title": "Đòn Khóa Cánh Chung Kết Lusail 2022",
+        "formation": "4-3-3 → 4-4-2",
+        "kicker": "CHUNG KẾT WORLD CUP · ARGENTINA VS PHÁP",
+        "takeaway": "Di María cô lập cánh trái, Messi tự do ở half-space phải kết nối với Álvarez & Mac Allister.",
+        "statBig": "2 – 0",
+        "homeColor": "#38BDF8",
+        "awayColor": "#1E3A8A",
+        "zones": [
+          {
+            "x": 58,
+            "y": 8,
+            "w": 30,
+            "h": 26,
+            "label": "DI MARÍA CÔ LẬP",
+            "color": "#FDE047"
+          },
+          {
+            "x": 54,
+            "y": 54,
+            "w": 26,
+            "h": 30,
+            "label": "VÙNG MESSI",
+            "color": "#A3E635"
+          }
+        ],
+        "players": [
+          {
+            "number": 11,
+            "label": "Di María",
+            "team": "home",
+            "from": [
+              54,
+              18
+            ],
+            "to": [
+              80,
+              22
+            ],
+            "highlight": true
+          },
+          {
+            "number": 10,
+            "label": "Messi",
+            "team": "home",
+            "from": [
+              62,
+              68
+            ],
+            "to": [
+              74,
+              58
+            ],
+            "highlight": true
+          },
+          {
+            "number": 9,
+            "label": "Álvarez",
+            "team": "home",
+            "from": [
+              70,
+              44
+            ],
+            "to": [
+              82,
+              42
+            ]
+          },
+          {
+            "number": 20,
+            "label": "Mac All.",
+            "team": "home",
+            "from": [
+              46,
+              36
+            ],
+            "to": [
+              62,
+              34
+            ]
+          },
+          {
+            "number": 10,
+            "label": "Mbappé",
+            "team": "away",
+            "from": [
+              38,
+              22
+            ],
+            "to": [
+              36,
+              26
+            ]
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              62,
+              68
+            ],
+            "to": [
+              70,
+              44
+            ],
+            "curve": -18,
+            "color": "#A3E635",
+            "label": "CHUYỀN MỞ BIÊN"
+          },
+          {
+            "from": [
+              70,
+              44
+            ],
+            "to": [
+              80,
+              22
+            ],
+            "curve": -18,
+            "color": "#FDE047",
+            "label": "ĐẢO CÁNH KẾT LIỄU"
+          }
+        ],
+        "ball": {
+          "from": [
+            62,
+            68
+          ],
+          "to": [
+            80,
+            22
+          ]
+        },
+        "coach": {
+          "preset": "scaloni_coach",
+          "label": "Lionel Scaloni",
+          "mood": "smug",
+          "action": "coach_tactic",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 49
+        }
+      },
+      "startFrame": 14173
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "split_vs",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "boom",
+      "narration": "Nhưng số phận không chịu viết một kịch bản dễ dàng. Chỉ trong chín mươi bảy giây điên rồ, Kylian Mbappe bùng nổ gỡ hòa hai đều rồi kéo trận đấu tới tỷ số ba đều. Đó là màn đấu trí và bản lĩnh nghẹt thở nhất trong lịch sử các trận chung kết World Cup.",
+      "lines": [
+        {
+          "text": "Nhưng số phận không chịu viết một kịch bản dễ dàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ trong chín mươi bảy giây điên rồ, Kylian Mbappe bùng nổ gỡ hòa hai đều rồi kéo trận đấu tới tỷ số ba đều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là màn đấu trí và bản lĩnh nghẹt thở nhất trong lịch sử các trận chung kết World Cup.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_saudi_desert_stadium",
+      "sceneVariant": "cin_court_judgment_dais",
+      "camera": {
+        "mode": "punch_in",
+        "dolly": "in"
+      },
+      "actors": [],
+      "foley": [
+        "boom"
+      ],
+      "splitVs": {
+        "leftBg": "#0284C7",
+        "rightBg": "#1E3A8A",
+        "leftTitle": "LIONEL MESSI · CÚ ĐÚP",
+        "rightTitle": "KYLIAN MBAPPÉ · HAT-TRICK",
+        "badgeText": "3 – 3 ĐIÊN RỒ",
+        "leftActor": {
+          "preset": "messi_2022_arg",
+          "label": "Messi #10",
+          "mood": "angry",
+          "action": "freekick_stance",
+          "prop": "football",
+          "talk": false,
+          "seed": 50
+        },
+        "rightActor": {
+          "preset": "mbappe_france_10",
+          "label": "Mbappé #10",
+          "mood": "smug",
+          "action": "run",
+          "prop": "football",
+          "talk": false,
+          "seed": 51
+        }
+      },
+      "startFrame": 14617
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "quote_night",
+      "shot": "ots_right",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "sfx": "whistle_short",
+      "narration": "Loạt luân lưu định mệnh tại Lusail, cả hai quốc gia nín thở theo từng cú chạy đà. Khác với đêm MetLife sáu năm trước, lần này ánh mắt Messi bình tĩnh lạ thường. Anh sút nhẹ nhàng đánh lừa thủ môn, rồi Montiel tung cú đá quyết định đưa Argentina lên đỉnh thế giới.",
+      "lines": [
+        {
+          "text": "Loạt luân lưu định mệnh tại Lusail, cả hai quốc gia nín thở theo từng cú chạy đà.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khác với đêm MetLife sáu năm trước, lần này ánh mắt Messi bình tĩnh lạ thường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh sút nhẹ nhàng đánh lừa thủ môn, rồi Montiel tung cú đá quyết định đưa Argentina lên đỉnh thế giới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_lusail_penalty_drama",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "medium",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "mbappe_france_10",
+          "x": 1440,
+          "scale": 1.24,
+          "mood": "shocked",
+          "action": "idle",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 52
+        },
+        {
+          "preset": "messi_2022_arg",
+          "x": 700,
+          "scale": 1.5,
+          "mood": "happy",
+          "action": "freekick_stance",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Messi bình tĩnh",
+          "seed": 53
+        }
+      ],
+      "foley": [
+        "whistle_short"
+      ],
+      "musicCut": true,
+      "startFrame": 15061
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Khi trái bóng chạm lưới, Messi quỳ xuống rồi ngửa mặt lên trời, mỉm cười trong làn nước mắt hạnh phúc. Phải mất mười sáu năm từ lần đầu dự World Cup, từ cậu bé tự tiêm thuốc đến người đội trưởng tóc điểm sương. Giấc mơ lớn nhất đời anh cuối cùng đã trở thành sự thật.",
+      "lines": [
+        {
+          "text": "Khi trái bóng chạm lưới, Messi quỳ xuống rồi ngửa mặt lên trời, mỉm cười trong làn nước mắt hạnh phúc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phải mất mười sáu năm từ lần đầu dự World Cup, từ cậu bé tự tiêm thuốc đến người đội trưởng tóc điểm sương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giấc mơ lớn nhất đời anh cuối cùng đã trở thành sự thật.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_lusail_gold_confetti",
+      "sceneVariant": "cin_army_horizon_march",
+      "camera": {
+        "mode": "punch_in",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "messi_2022_arg",
+          "x": 960,
+          "scale": 1.84,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "golden_ball",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "VÔ ĐỊCH THẾ GIỚI",
+          "seed": 54
+        }
+      ],
+      "foley": [
+        "stadium_swell"
+      ],
+      "sportHero": {
+        "heroText": "CAMPEONES!",
+        "eraTag": "LUSAIL · 18 THÁNG 12 NĂM 2022",
+        "subTag": "ARGENTINA 3–3 PHÁP (PEN 4–2) · ĐỈNH CAO TRỌN VẸN",
+        "accentColor": "#FDE047",
+        "secondaryColor": "#38BDF8",
+        "crowdFlash": true
+      },
+      "startFrame": 15505
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "none",
+      "narration": "Trở về Buenos Aires, gần năm triệu người tràn kín mọi đại lộ để đón những người hùng. Chiếc xe buýt diễu hành không thể nhúc nhích, biến thủ đô Argentina thành biển áo xanh trắng bất tận. Và không lâu sau đó, Leo lặng lẽ bước vào chương bình yên cuối sự nghiệp tại Inter Miami.",
+      "lines": [
+        {
+          "text": "Trở về Buenos Aires, gần năm triệu người tràn kín mọi đại lộ để đón những người hùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chiếc xe buýt diễu hành không thể nhúc nhích, biến thủ đô Argentina thành biển áo xanh trắng bất tận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và không lâu sau đó, Leo lặng lẽ bước vào chương bình yên cuối sự nghiệp tại Inter Miami.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_buenos_aires_parade",
+      "sceneVariant": "cin_boat_prow_glide",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [
+        {
+          "preset": "messi_2022_arg",
+          "x": 760,
+          "scale": 1.38,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "flag",
+          "flagText": "ARGENTINA ★★★",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Đội trưởng",
+          "seed": 55
+        },
+        {
+          "preset": "scaloni_coach",
+          "x": 1160,
+          "scale": 1.34,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "label": "HLV Scaloni",
+          "seed": 56
+        }
+      ],
+      "startFrame": 15949
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "spotlight_stage",
+      "transition": "cut",
+      "bgmMood": "playful",
+      "sfx": "pop",
+      "narration": "Dưới ánh nắng Miami trong màu áo hồng rực rỡ, anh không còn phải gánh áp lực chứng minh mình với bất kỳ ai. Mỗi pha chạm bóng giờ đây chỉ đơn thuần là niềm vui tinh khiết của cậu bé Rosario năm xưa. Bóng đá đã cho anh tất cả, và anh trả lại cho bóng đá sự tử tế đẹp nhất.",
+      "lines": [
+        {
+          "text": "Dưới ánh nắng Miami trong màu áo hồng rực rỡ, anh không còn phải gánh áp lực chứng minh mình với bất kỳ ai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mỗi pha chạm bóng giờ đây chỉ đơn thuần là niềm vui tinh khiết của cậu bé Rosario năm xưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bóng đá đã cho anh tất cả, và anh trả lại cho bóng đá sự tử tế đẹp nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_miami_pink_palms",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [
+        {
+          "preset": "messi_barca_2015",
+          "x": 960,
+          "scale": 1.44,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "football",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "label": "Chương mới Miami",
+          "seed": 57
+        }
+      ],
+      "card": {
+        "type": "bubble",
+        "kicker": "DI SẢN VĨNH CỬU · INTER MIAMI",
+        "title": "Chơi Bóng Vì Niềm Vui Thuần Khiết",
+        "body": "8 Quả bóng vàng · 4 Champions League · 2 Copa América · 1 World Cup · Hơn 45 danh hiệu tập thể."
+      },
+      "startFrame": 16393
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "none",
+      "narration": "Đừng chỉ nhớ Messi như người sinh ra đã có phép màu ở đôi chân trái. Phía sau tài năng là những năm tháng tuổi thơ đau nhói vì kim tiêm và ba năm gục ngã trong bóng tối. Tài năng giúp bạn mở cửa thật nhanh, nhưng chỉ có sự kiên nhẫn mới giữ bạn đứng vững tới phút cuối.",
+      "lines": [
+        {
+          "text": "Đừng chỉ nhớ Messi như người sinh ra đã có phép màu ở đôi chân trái.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phía sau tài năng là những năm tháng tuổi thơ đau nhói vì kim tiêm và ba năm gục ngã trong bóng tối.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tài năng giúp bạn mở cửa thật nhanh, nhưng chỉ có sự kiên nhẫn mới giữ bạn đứng vững tới phút cuối.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_trophy_museum_gold",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "chalkboard": {
+        "title": "BÀI HỌC LỚN NHẤT TỪ LIONEL MESSI",
+        "subtitle": "Ghi chú cho chính bạn ngoài sân cỏ",
+        "bullets": [
+          "Đỉnh cao: 8 Quả bóng vàng & World Cup 2022",
+          "Bí mật: Khiêm tốn, thích nghi & nâng tầm đồng đội",
+          "Nền móng: Không bỏ cuộc sau cú ngã đau nhất đời"
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "happy",
+          "action": "nod",
+          "prop": "book",
+          "talk": true,
+          "seed": 58
+        }
+      },
+      "startFrame": 16837
+    },
+    {
+      "id": "b41",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "sfx": "whoosh",
+      "narration": "Nếu bạn lầm tưởng Messi thành công vì được trời ban sẵn mọi thứ, hãy nhớ lại chiếc khăn giấy năm ấy. Thế hệ vàng Ronaldo và Messi đang dần khép lại, nhưng lịch sử bóng đá vẫn còn những tượng đài khác. Ở tập tiếp theo, chúng ta sẽ ngược dòng về nghệ sĩ thiên tài Zinedine Zidane hoặc người ngoài hành tinh Ronaldo béo.",
+      "lines": [
+        {
+          "text": "Nếu bạn lầm tưởng Messi thành công vì được trời ban sẵn mọi thứ, hãy nhớ lại chiếc khăn giấy năm ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế hệ vàng Ronaldo và Messi đang dần khép lại, nhưng lịch sử bóng đá vẫn còn những tượng đài khác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở tập tiếp theo, chúng ta sẽ ngược dòng về nghệ sĩ thiên tài Zinedine Zidane hoặc người ngoài hành tinh Ronaldo béo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_messi_horizon_twilight",
+      "sceneVariant": "edu_myth_vs_truth_stamp",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "relationGraph": {
+        "title": "Huyền Thoại Kế Tiếp Trên Sa Bàn 90'",
+        "nodes": [
+          {
+            "id": "cr7",
+            "label": "C. Ronaldo",
+            "role": "Tập trước",
+            "x": 0.2,
+            "y": 0.5,
+            "color": "#FEE2E2",
+            "preset": "ronaldo_2014_real"
+          },
+          {
+            "id": "leo",
+            "label": "Lionel Messi",
+            "role": "Hôm nay",
+            "x": 0.5,
+            "y": 0.5,
+            "color": "#DBEAFE",
+            "preset": "messi_2022_arg"
+          },
+          {
+            "id": "next",
+            "label": "Zidane / R9",
+            "role": "Tập tiếp theo!",
+            "x": 0.8,
+            "y": 0.5,
+            "color": "#FEF3C7"
+          }
+        ],
+        "edges": [
+          {
+            "from": "cr7",
+            "to": "leo",
+            "label": "Kỷ nguyên song mã",
+            "color": "#1D4ED8"
+          },
+          {
+            "from": "leo",
+            "to": "next",
+            "label": "Bạn chọn ai?",
+            "color": "#D97706",
+            "dashed": true
+          }
+        ]
+      },
+      "startFrame": 17281
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 5: Giấc Mơ Trọn Vẹn",
+      "stage": "atlas_studio",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Cảm ơn bạn đã đồng hành cùng Sa Bàn chín mươi suốt câu chuyện của Lionel Messi. Nếu tập này chạm đến trái tim bạn, hãy thả tim và đăng ký kênh để không bỏ lỡ tập mới. Và đừng quên bình luận xem bạn muốn tụi mình kể về Zinedine Zidane hay Ronaldo Nazario tiếp theo nhé!",
+      "lines": [
+        {
+          "text": "Cảm ơn bạn đã đồng hành cùng Sa Bàn chín mươi suốt câu chuyện của Lionel Messi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu tập này chạm đến trái tim bạn, hãy thả tim và đăng ký kênh để không bỏ lỡ tập mới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và đừng quên bình luận xem bạn muốn tụi mình kể về Zinedine Zidane hay Ronaldo Nazario tiếp theo nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 444,
+      "worldStage": "sport_legacy_sunset_pitch",
+      "sceneVariant": "cin_outro_split_finale",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "coach_host_sport",
+          "x": 640,
+          "scale": 1.28,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "whistle",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "label": "HLV Sa Bàn",
+          "seed": 59
+        },
+        {
+          "preset": "messi_2022_arg",
+          "x": 1120,
+          "scale": 1.32,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "golden_ball",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "label": "Lionel Messi",
+          "seed": 60
+        }
+      ],
+      "ctaButtons": true,
+      "card": {
+        "type": "bubble",
+        "kicker": "SA BÀN 90' · CHỌN TẬP TIẾP THEO",
+        "title": "Zidane hay Ronaldo Nazário?",
+        "body": "Thả tim · Đăng ký kênh · Bình luận tên huyền thoại bạn muốn xem!"
+      },
+      "startFrame": 17725
+    }
+  ]
+}

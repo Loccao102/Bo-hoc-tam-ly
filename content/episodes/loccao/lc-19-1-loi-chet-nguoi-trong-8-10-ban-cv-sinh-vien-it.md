@@ -44,18 +44,18 @@ english_terms:
   - Prompt
 meta:
   title: "1 lỗi chết người trong 8/10 bản CV sinh viên IT mình vừa sửa"
-  hud_title: "Mùa 3 · Tập 19 · Lỗi chết người trong 8/10 CV IT"
+  hud_title: "Lỗi chết người trong 8/10 CV IT"
   cover_title: "8/10 CV SINH VIÊN IT"
   cover_highlight: "DÍNH ĐÚNG 1 LỖI CHẾT NGƯỜI"
-  cover_kicker: "LOC CAO · MÙA 3 · TẬP 19"
+  cover_kicker: "LOC CAO · REVIEW CV IT"
   cover_sub: "Case thực tế từ buổi Review CV · Góc nhìn Tech Lead"
   cover_photo: coding_laptop
   cover_mood: shocked
   cover_stamp: "8/10 CV IT DÍNH"
-  subtitle: "Tôi là Bao — liệt kê 20 công nghệ + app To-Do giống hệt nhau là cách nhanh nhất bị Tech Lead loại."
+  subtitle: "Liệt kê 20 công nghệ + app To-Do giống hệt nhau là cách nhanh nhất bị Tech Lead loại."
   brand: "Loc Cao"
-  series: "MÙA 3 · NGƯỢC DÒNG & XÂY THẬT"
-  episode_label: "TẬP 19"
+  series: "NGƯỢC DÒNG & XÂY THẬT"
+  episode_label: "REVIEW CV IT"
 media:
   coding_laptop:
     photo: "art/loccao/coding_laptop.jpg"
@@ -73,32 +73,32 @@ media:
     cleared: true
 ---
 
-## ch01 | Mùa 3 · Tập 19: 1 lỗi chết người trong 8/10 CV sinh viên IT
+## ch01 | 1 lỗi chết người trong 8/10 CV sinh viên IT
 
 ### beat b01 | register: casual | shot: closeup | mood: angry | pose: talk | prop: laptop | camera: push_in | trans: fade
-headline: ĐỪNG LIỆT KÊ 20 NGÔN NGỮ LẬP TRÌNH KHI CHƯA DEPLOY NỔI 1 DỰ ÁN THẬT
-kicker: TÔI LÀ BAO · REVIEW CV IT · TẬP 19
+headline: ĐỪNG NHỒI 20 CÔNG NGHỆ KHI CHƯA DEPLOY 1 DỰ ÁN THẬT
+kicker: REVIEW CV IT · GÓC NHÌN TECH LEAD
 pause_after: 0.36
 ```visual
 scene: KineticStatMotion
 media: coding_laptop
-kicker: "TỔNG HỢP TỪ CÁC PHIÊN REVIEW CV SINH VIÊN IT"
+kicker: "MẪU TỰ TỔNG HỢP TỪ CÁC PHIÊN REVIEW CV SINH VIÊN IT"
 statValue: "8/10"
 statUnit: "BẢN CV"
 statLabel: "Sinh viên IT mắc cùng 1 lỗi: Khoe danh sách công nghệ dài dằng dặc nhưng dự án chỉ mô tả 'làm web bán hàng bằng React + Node'"
 deltaBadge: "LỖI #1 KHIẾN TECH LEAD ĐÓNG FILE NGAY"
 bars:
-  - label: "Liệt kê công cụ + Clone bài mẫu"
-    value: 82
+  - label: "Liệt kê công cụ + Clone bài mẫu (8/10)"
+    value: 80
     max: 100
     accent: "coral"
-  - label: "Có Live Demo + Bài toán kỹ thuật thật"
-    value: 18
+  - label: "Có Live Demo + Bài toán kỹ thuật thật (2/10)"
+    value: 20
     max: 100
     accent: "emerald"
-source: "Tổng hợp thực tế từ các phiên Review CV sinh viên IT"
+source: "Mẫu ghi nhận thực tế từ các phiên Review CV sinh viên IT (8/10 bản)"
 ```
-Đừng nhồi hai mươi ngôn ngữ lập trình và framework vào CV sinh viên IT nữa. || Tôi là Bao. || Trong mười bản CV sinh viên công nghệ mình vừa sửa gần đây, || có tới tám bản dính đúng một lỗi chết người: khoe cả rổ công nghệ nhưng mô tả dự án rỗng tuếch chẳng chứng minh được bạn thực sự giải bài toán gì.
+Đừng nhồi hai mươi ngôn ngữ lập trình vào CV sinh viên IT nữa. || Trong mười bản CV mình vừa sửa gần đây, tám bản dính đúng một lỗi chết người. || Họ khoe cả rổ công nghệ, nhưng mục dự án lại rỗng tuếch — chẳng thấy bạn tự giải bài toán nào.
 
 ### beat b02 | register: research | shot: standard | mood: skeptical | pose: present | prop: clipboard | camera: pan_slow | trans: wipe
 headline: SOI BÚT ĐỎ PHẦN PROJECTS TRÊN CV SINH VIÊN IT
@@ -117,12 +117,12 @@ auditPairs:
     good: "Core Stack: TypeScript · Next.js · PostgreSQL · Docker (chỉ giữ 4 món dùng sâu)."
     tag: "BẪY NHỒI TOOL"
   - bad: "Dự án Web Bán Hàng: Làm chức năng đăng nhập, giỏ hàng, thanh toán bằng React & Node."
-    good: "Xử lý trùng đơn hàng lúc cao điểm bằng DB Transaction, cắt thời gian tải trang từ 3,2s xuống 0,7s + Link Live."
+    good: "(Ví dụ) Xử lý trùng đơn bằng DB Transaction, cắt tải trang từ 3,2s xuống 0,7s + Link Live."
     tag: "MÔ TẢ DỰ ÁN"
 verdict: "TECH LEAD KHÔNG TUYỂN BÁCH KHOA TOÀN THƯ — HỌ TUYỂN NGƯỜI BIẾT GIẢI LỖI THẬT!"
 source: "Tiêu chuẩn sàng lọc CV Intern/Fresher IT thực tế"
 ```
-Nhìn hai dòng này bạn sẽ thấy ngay vì sao rớt: || dòng trên nhồi mười lăm công nghệ từ C cộng cộng tới Kubernetes, Tech Lead hỏi sâu một câu là lộ ngay học cưỡi ngựa xem hoa. || Còn phần dự án chỉ ghi làm đăng nhập và giỏ hàng — || AI giờ tạo trang đó trong hai phút, không có gì để đánh giá năng lực của bạn cả.
+Nhìn hai dòng này bạn sẽ thấy ngay lý do rớt. || Dòng trên nhồi mười lăm công nghệ từ C cộng cộng tới Kubernetes. || Tech Lead hỏi sâu một câu là lộ ngay học cưỡi ngựa xem hoa. || Còn mục dự án chỉ ghi làm đăng nhập và giỏ hàng — AI tạo trang đó trong hai phút!
 
 ### beat b03 | register: research | shot: standard | mood: confident | pose: point_up | prop: none | twist_silence: true | min_dur: 1.40
 headline: KHUNG SỬA CV IT TRONG 5 PHÚT CHUẨN TECH LEAD
@@ -188,17 +188,17 @@ Bạn cứ dán phần mô tả dự án cũ vào câu Prompt đóng vai Tech Le
 
 ### beat b06 | register: casual | shot: closeup | mood: excited | pose: point_up | prop: megaphone | camera: push_in | trans: bloom
 headline: BÌNH LUẬN CHỮ FIX NHẬN KHUNG TỰ RÀ CV IT 5 PHÚT
-kicker: LOC CAO · MÙA 3 · TẬP 19
+kicker: LOC CAO · REVIEW CV IT
 pause_after: 0.42
-say_tts: Tôi là Bao. || Bình luận chữ <en>Fix</en> bên dưới để mình gửi trọn bộ khung tự rà CV IT năm phút kèm mẫu <en>Prompt</en> viết lại phần dự án chuẩn <en>Tech Lead</en> nhé.
+say_tts: Tôi là Bao. || Thả tim nếu bạn đang sửa CV chuẩn bị đi thực tập. || Bình luận chữ <en>Fix</en> để nhận khung tự rà năm phút chuẩn <en>Tech Lead</en>. || Nhớ đăng ký kênh <en>Loc Cao</en> nhé.
 ```visual
 scene: BaoStoryStage
 media: workspace_laptop_notes
-kicker: "LOC CAO · MÙA 3 · TẬP 19"
+kicker: "LOC CAO · REVIEW CV IT"
 headline: "BÌNH LUẬN \"FIX\" NHẬN KHUNG RÀ CV IT"
 subline: "Sửa dứt điểm lỗi 8/10 sinh viên IT hay mắc trước mùa tuyển dụng!"
 badge: "COMMENT: FIX"
 widget: ping
 widgetLabel: "NHẬN KHUNG FIX"
 ```
-Tôi là Bao. Bình luận chữ FIX bên dưới để mình gửi trọn bộ khung tự rà CV IT 5 phút kèm mẫu Prompt viết lại phần dự án chuẩn Tech Lead nhé.
+Tôi là Bao. Thả tim nếu bạn đang sửa CV chuẩn bị đi thực tập. Bình luận chữ FIX để nhận khung tự rà năm phút chuẩn Tech Lead. Nhớ đăng ký kênh Loc Cao nhé.

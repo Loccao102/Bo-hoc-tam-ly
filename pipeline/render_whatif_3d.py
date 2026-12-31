@@ -270,8 +270,13 @@ def synthesize_beats_vieneu(
     return beat_wavs, beat_durs, beat_subs
 
 
-def make_sci_fi_bed(total_sec: float, out_wav: Path, beat_starts: list[float]) -> Path:
-    """Synthesize a clean, subtle cinematic ambient pulse + soft beat-transition whooshes (zero external assets)."""
+def make_sci_fi_bed(
+    total_sec: float,
+    out_wav: Path,
+    beat_starts: list[float],
+    beat_sfx_cues: list[str] | None = None,
+) -> Path:
+    """Synthesize a clean, subtle cinematic ambient pulse + soft beat-transition whooshes + optional per-beat ambience cues."""
     sr = 48000
     n = int(round(total_sec * sr))
     t = np.linspace(0.0, total_sec, n, endpoint=False, dtype=np.float64)
@@ -283,7 +288,7 @@ def make_sci_fi_bed(total_sec: float, out_wav: Path, beat_starts: list[float]) -
         + 0.30 * np.sin(2.0 * np.pi * 110.00 * t)
         + 0.18 * np.sin(2.0 * np.pi * 146.83 * t)
         + 0.10 * np.sin(2.0 * np.pi * 220.00 * t)
-    ) * lfo * 0.055
+    ) * lfo * 0.052
 
     # Soft filtered whoosh / sub-thump at every beat change
     rng = np.random.default_rng(42)
@@ -300,9 +305,90 @@ def make_sci_fi_bed(total_sec: float, out_wav: Path, beat_starts: list[float]) -
         # Low sub-boom sweep (95Hz -> 42Hz) + tiny air shimmer
         freq = 95.0 - 53.0 * tt
         phase = 2.0 * np.pi * np.cumsum(freq) / sr
-        boom = 0.16 * np.sin(phase) * env
-        air = 0.025 * rng.standard_normal(i1 - i0) * env
+        boom = 0.15 * np.sin(phase) * env
+        air = 0.022 * rng.standard_normal(i1 - i0) * env
         sfx[i0:i1] += boom + air
+
+    # Optional subtle procedural ambience layer per beat
+    if beat_sfx_cues and beat_starts:
+        def _smooth_noise(length: int, alpha: float, seed: int) -> np.ndarray:
+            local_rng = np.random.default_rng(seed)
+            raw = local_rng.standard_normal(length)
+            # Fast vectorized moving-average low-pass for smooth rumble / surf / wind texture
+            win = max(3, int(round(1.0 / max(1e-4, alpha))))
+            kernel = np.ones(win, dtype=np.float64) / float(win)
+            smoothed = np.convolve(raw, kernel, mode="same")
+            mx = float(np.max(np.abs(smoothed))) or 1.0
+            return smoothed / mx
+
+        for idx, cue_raw in enumerate(beat_sfx_cues):
+            cue = (cue_raw or "").strip().lower()
+            if not cue or idx >= len(beat_starts):
+                continue
+            i0 = max(0, int(round(beat_starts[idx] * sr)))
+            end_t = beat_starts[idx + 1] if idx + 1 < len(beat_starts) else total_sec
+            i1 = min(n, int(round(end_t * sr)))
+            seg_n = i1 - i0
+            if seg_n < sr // 4:
+                continue
+            lt = np.linspace(0.0, seg_n / float(sr), seg_n, endpoint=False, dtype=np.float64)
+            # Smooth fade in/out to avoid transition clicks
+            fade = min(seg_n // 3, int(0.65 * sr))
+            win_env = np.ones(seg_n, dtype=np.float64)
+            if fade > 1:
+                win_env[:fade] = np.linspace(0.0, 1.0, fade) ** 1.5
+                win_env[-fade:] = np.linspace(1.0, 0.0, fade) ** 1.5
+
+            layer = np.zeros(seg_n, dtype=np.float64)
+            if cue == "asteroid_rumble":
+                sub = (0.55 * np.sin(2.0 * np.pi * (34.0 + 3.5 * np.sin(2.0 * np.pi * 0.18 * lt)) * lt)
+                       + 0.45 * np.sin(2.0 * np.pi * 51.0 * lt))
+                rumble_n = _smooth_noise(seg_n, 0.0025, 100 + idx)
+                layer = (0.042 * sub + 0.048 * rumble_n) * (0.75 + 0.25 * np.sin(2.0 * np.pi * 0.23 * lt))
+            elif cue == "ocean_roar":
+                surf_lo = _smooth_noise(seg_n, 0.006, 200 + idx)
+                surf_mid = _smooth_noise(seg_n, 0.025, 250 + idx) - _smooth_noise(seg_n, 0.004, 260 + idx)
+                swell = 0.55 + 0.45 * np.sin(2.0 * np.pi * 0.28 * lt + idx)
+                layer = (0.052 * surf_lo + 0.026 * surf_mid) * swell
+            elif cue == "firestorm_wind":
+                wind = _smooth_noise(seg_n, 0.018, 300 + idx) - _smooth_noise(seg_n, 0.003, 310 + idx)
+                howl_f = 165.0 + 48.0 * np.sin(2.0 * np.pi * 0.22 * lt)
+                howl = np.sin(2.0 * np.pi * np.cumsum(howl_f) / sr)
+                gust = 0.50 + 0.50 * np.sin(2.0 * np.pi * 0.34 * lt + 0.7)
+                # Tiny sparse heat crackles
+                crackle_rng = np.random.default_rng(320 + idx)
+                crackle = np.zeros(seg_n, dtype=np.float64)
+                n_pops = max(4, int((seg_n / sr) * 2.5))
+                pop_idx = crackle_rng.integers(0, max(1, seg_n - 80), size=n_pops)
+                for p in pop_idx:
+                    crackle[p : p + 40] += crackle_rng.uniform(0.015, 0.04) * np.exp(-np.linspace(0, 5, 40))
+                layer = (0.038 * wind + 0.014 * howl) * gust + crackle
+            elif cue == "ice_crack":
+                shimmer = (0.5 * np.sin(2.0 * np.pi * 587.33 * lt) + 0.5 * np.sin(2.0 * np.pi * 880.0 * lt)) * (
+                    0.5 + 0.5 * np.sin(2.0 * np.pi * 0.35 * lt)
+                )
+                cold_air = _smooth_noise(seg_n, 0.012, 400 + idx)
+                cracks = np.zeros(seg_n, dtype=np.float64)
+                cr_rng = np.random.default_rng(420 + idx)
+                n_cr = max(2, int((seg_n / sr) * 0.7))
+                for p in cr_rng.integers(int(0.4 * sr), max(int(0.5 * sr), seg_n - int(0.25 * sr)), size=n_cr):
+                    clen = min(int(0.18 * sr), seg_n - p)
+                    ctt = np.linspace(0.0, clen / float(sr), clen, endpoint=False)
+                    burst = cr_rng.standard_normal(clen) * np.exp(-ctt * 28.0)
+                    snap = np.sin(2.0 * np.pi * (1400.0 - 900.0 * ctt / 0.18) * ctt) * np.exp(-ctt * 36.0)
+                    cracks[p : p + clen] += 0.045 * burst + 0.055 * snap
+                layer = 0.014 * shimmer + 0.022 * cold_air + cracks
+            elif cue == "space_pulse":
+                # Slow deep sonar-like heartbeat pulse every ~2.1s
+                period = 2.1
+                phase_p = np.mod(lt, period)
+                pulse_env = np.exp(-phase_p * 3.8)
+                pulse = np.sin(2.0 * np.pi * 65.41 * lt) * pulse_env
+                ping_env = np.exp(-np.mod(lt + 0.9, period * 2.0) * 5.2)
+                ping = np.sin(2.0 * np.pi * 523.25 * lt) * ping_env
+                layer = 0.048 * pulse + 0.012 * ping
+
+            sfx[i0:i1] += layer * win_env
 
     mix = pad + sfx
     # Gentle fade in/out
@@ -336,9 +422,108 @@ def render_hud_overlay_png(
     draw = ImageDraw.Draw(img)
     is_short = height > width
 
-    # Subtle top & bottom gradient scrims so text is ALWAYS razor-sharp over bright/dark 3D scenes
-    top_h = int(height * (0.24 if is_short else 0.22))
-    bot_h = int(height * (0.27 if is_short else 0.24))
+    if not is_short:
+        # 16:9 Cinema Documentary framing: ultra-clean top edge & compact bottom-center bar (>80% viewport clear)
+        top_h = int(height * 0.16)
+        bot_h = int(height * 0.16)
+        for y in range(top_h):
+            alpha = int(148 * ((1.0 - y / float(top_h)) ** 1.55))
+            draw.line([(0, y), (width, y)], fill=(6, 10, 20, alpha))
+        for y in range(height - bot_h, height):
+            p = (y - (height - bot_h)) / float(bot_h)
+            alpha = int(165 * (p ** 1.45))
+            draw.line([(0, y), (width, y)], fill=(6, 10, 20, alpha))
+
+        pad_x = 56
+        top_y = 26
+        bh = 38
+        f_badge = load_font(17, bold=True)
+        f_stat = load_font(17, bold=True)
+        f_kick = load_font(15, bold=True)
+        f_head = load_font(30, bold=True)
+        f_sub = load_font(25, bold=True)
+
+        # Compact top-left glass brand badge
+        b_txt = f"●  {brand.upper()}"
+        bb = draw.textbbox((0, 0), b_txt, font=f_badge)
+        bw = (bb[2] - bb[0]) + 34
+        draw.rounded_rectangle(
+            [pad_x, top_y, pad_x + bw, top_y + bh],
+            radius=19,
+            fill=(10, 18, 34, 178),
+            outline=(56, 189, 248, 190),
+            width=2,
+        )
+        draw.text((pad_x + 15, top_y + 8), "●", font=f_badge, fill=(34, 211, 238, 255))
+        draw.text((pad_x + 36, top_y + 8), brand.upper(), font=f_badge, fill=(241, 245, 249, 255))
+
+        # Compact top-right orange telemetry pill
+        if stat:
+            sb = draw.textbbox((0, 0), stat, font=f_stat)
+            sw = (sb[2] - sb[0]) + 32
+            sx = width - pad_x - sw
+            draw.rounded_rectangle(
+                [sx, top_y, sx + sw, top_y + bh],
+                radius=19,
+                fill=(234, 88, 12, 215),
+                outline=(255, 237, 213, 185),
+                width=2,
+            )
+            draw.text((sx + 16, top_y + 8), stat, font=f_stat, fill=(255, 255, 255, 255))
+
+        # Clean top-left small kicker + single-line headline tucked tightly near top
+        hl_y = top_y + bh + 10
+        if kicker:
+            draw.text((pad_x + 3, hl_y + 1), kicker.upper(), font=f_kick, fill=(0, 0, 0, 170))
+            draw.text((pad_x + 2, hl_y), kicker.upper(), font=f_kick, fill=(56, 189, 248, 245))
+            hl_y += 22
+
+        hl_max_w = int(width * 0.78)
+        hl_txt = headline.strip()
+        while hl_txt and draw.textbbox((0, 0), hl_txt, font=f_head)[2] > hl_max_w:
+            if " " not in hl_txt:
+                hl_txt = hl_txt[:-2]
+                break
+            hl_txt = hl_txt.rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+        draw.text((pad_x + 2, hl_y + 2), hl_txt, font=f_head, fill=(0, 0, 0, 185))
+        draw.text((pad_x, hl_y), hl_txt, font=f_head, fill=(255, 255, 255, 255))
+
+        # Clean bottom-center translucent caption bar (1-2 lines max, generous width)
+        cap_max_w = min(1500, width - 220)
+        sub_lines = wrap_text(draw, narration, f_sub, cap_max_w - 56)[:2]
+        line_h = 33
+        longest = max((draw.textbbox((0, 0), ln, font=f_sub)[2] for ln in sub_lines), default=420)
+        box_w = min(cap_max_w, max(480, longest + 56))
+        box_h = len(sub_lines) * line_h + 24
+        box_x0 = (width - box_w) // 2
+        box_x1 = box_x0 + box_w
+        box_bottom = height - 24
+        box_top = box_bottom - box_h
+        draw.rounded_rectangle(
+            [box_x0, box_top, box_x1, box_bottom],
+            radius=16,
+            fill=(8, 13, 24, 182),
+            outline=(56, 189, 248, 120),
+            width=2,
+        )
+        sy = box_top + 11
+        for line in sub_lines:
+            lb = draw.textbbox((0, 0), line, font=f_sub)
+            lw = lb[2] - lb[0]
+            draw.text(((width - lw) // 2, sy), line, font=f_sub, fill=(248, 250, 252, 255))
+            sy += line_h
+
+        # Sleek thin bottom progress bar
+        bar_y = height - 7
+        draw.rectangle([0, bar_y, width, height], fill=(15, 23, 42, 160))
+        draw.rectangle([0, bar_y, int(width * max(0.015, min(1.0, progress))), height], fill=(6, 182, 212, 245))
+
+        img.save(out_png)
+        return out_png
+
+    # 9:16 Vertical Shorts layout (unchanged)
+    top_h = int(height * 0.24)
+    bot_h = int(height * 0.27)
     for y in range(top_h):
         alpha = int(195 * ((1.0 - y / float(top_h)) ** 1.4))
         draw.line([(0, y), (width, y)], fill=(8, 13, 24, alpha))
@@ -347,14 +532,14 @@ def render_hud_overlay_png(
         alpha = int(215 * (p ** 1.25))
         draw.line([(0, y), (width, y)], fill=(8, 13, 24, alpha))
 
-    pad_x = 56 if is_short else 90
-    top_y = 74 if is_short else 42
+    pad_x = 56
+    top_y = 74
 
     # Top row: Brand pill (left) + Telemetry stat pill (right)
-    f_badge = load_font(26 if is_short else 22, bold=True)
-    f_stat = load_font(26 if is_short else 22, bold=True)
-    f_head = load_font(54 if is_short else 44, bold=True)
-    f_sub = load_font(38 if is_short else 32, bold=True)
+    f_badge = load_font(26, bold=True)
+    f_stat = load_font(26, bold=True)
+    f_head = load_font(54, bold=True)
+    f_sub = load_font(38, bold=True)
 
     # Brand badge
     b_txt = f"●  {brand.upper()}"
@@ -376,7 +561,7 @@ def render_hud_overlay_png(
     # Headline under pills
     hl_y = top_y + bh + 22
     if kicker:
-        f_kick = load_font(24 if is_short else 20, bold=True)
+        f_kick = load_font(24, bold=True)
         draw.text((pad_x + 4, hl_y), kicker.upper(), font=f_kick, fill=(56, 189, 248, 255))
         hl_y += 34
 
@@ -385,13 +570,13 @@ def render_hud_overlay_png(
         # Soft drop shadow + crisp white text
         draw.text((pad_x + 3, hl_y + 3), line, font=f_head, fill=(0, 0, 0, 200))
         draw.text((pad_x, hl_y), line, font=f_head, fill=(255, 255, 255, 255))
-        hl_y += 64 if is_short else 52
+        hl_y += 64
 
     # Bottom subtitle box (clean, readable, generous safe margin above Shorts UI)
     sub_lines = wrap_text(draw, narration, f_sub, width - pad_x * 2 - 48)[:3]
-    line_h = 50 if is_short else 42
+    line_h = 50
     box_h = len(sub_lines) * line_h + 38
-    box_bottom = height - (210 if is_short else 64)
+    box_bottom = height - 210
     box_top = box_bottom - box_h
     draw.rounded_rectangle(
         [pad_x, box_top, width - pad_x, box_bottom],
@@ -501,12 +686,15 @@ def render_bob_beat_clip(
     out_h: int,
     render_scale: float = 0.5,
     fps: int = 20,
+    bob_fps: int | None = None,
     fast: bool = True,
+    spp: int | None = None,
 ) -> Path:
     """Render 1 beat's 3D Bob `.pipe` animation -> crisp upscaled MP4 with synced kinetic HUD overlays."""
     bob_w = max(240, int(round(out_w * render_scale)) // 2 * 2)
     bob_h = max(240, int(round(out_h * render_scale)) // 2 * 2)
-    n_frames = max(12, int(math.ceil(duration_sec * fps)))
+    eff_bob_fps = bob_fps or fps
+    n_frames = max(12, int(math.ceil(duration_sec * eff_bob_fps)))
     y4m_path = out_mp4.with_suffix(".y4m")
 
     cmd = [
@@ -520,10 +708,12 @@ def render_bob_beat_clip(
         "--frames",
         str(n_frames),
         "--fps",
-        str(fps),
+        str(eff_bob_fps),
     ]
     if fast:
         cmd.append("--fast")
+    elif spp is not None:
+        cmd.extend(["--spp", str(spp)])
     cmd.append(str(pipe_path))
 
     t0 = time.time()
@@ -557,7 +747,8 @@ def render_bob_beat_clip(
         check=True,
     )
     y4m_path.unlink(missing_ok=True)
-    print(f"    [bob-3d] {pipe_path.name} -> {n_frames}f @ {bob_w}x{bob_h} rendered in {t_bob:.1f}s", flush=True)
+    mode_tag = "fast" if fast else f"raytrace spp={spp or 'script'}"
+    print(f"    [bob-3d] {pipe_path.name} ({mode_tag}) -> {n_frames}f @ {bob_w}x{bob_h} ({eff_bob_fps}fps) rendered in {t_bob:.1f}s", flush=True)
     return out_mp4
 
 
@@ -613,12 +804,13 @@ def main() -> int:
         # 1. Validate every Bob .pipe script up-front via ultra-fast 2-frame render
         pipe_paths: list[Path] = []
         tmp_chk = gen_dir / "_validate.y4m"
+        val_size = "256x144" if out_w > out_h else "160x284"
         for b in beats:
             pp = ep_dir / str(b["bob_script"])
             if not pp.is_file():
                 raise FileNotFoundError(f"Missing Bob 3D scene: {pp}")
             chk = subprocess.run(
-                [str(bob_exe), "eval", "-q", "--fast", "--render", str(tmp_chk), "--size", "160x284", "--frames", "2", "--fps", "20", str(pp)],
+                [str(bob_exe), "eval", "-q", "--fast", "--render", str(tmp_chk), "--size", val_size, "--frames", "2", "--fps", "20", str(pp)],
                 capture_output=True,
                 text=True,
                 cwd=str(pp.parent),
@@ -669,6 +861,9 @@ def main() -> int:
             if args.reuse_clips and clip_mp4.is_file() and clip_mp4.stat().st_mtime >= latest_src:
                 print(f"    [bob-3d] Reusing up-to-date {clip_mp4.name}", flush=True)
             else:
+                beat_raytrace = bool(args.raytrace or b.get("raytrace"))
+                beat_spp = int(b["spp"]) if b.get("spp") is not None else None
+                beat_bob_fps = int(b["bob_fps"]) if b.get("bob_fps") is not None else None
                 render_bob_beat_clip(
                     bob_exe,
                     pp,
@@ -679,7 +874,9 @@ def main() -> int:
                     out_h=out_h,
                     render_scale=args.render_scale,
                     fps=args.fps,
-                    fast=not args.raytrace,
+                    bob_fps=beat_bob_fps,
+                    fast=not beat_raytrace,
+                    spp=beat_spp,
                 )
             clip_paths.append(clip_mp4)
 
@@ -722,7 +919,8 @@ def main() -> int:
             check=True,
         )
         total_dur = total_body_dur + outro_dur
-        bed_wav = make_sci_fi_bed(total_dur, audio_dir / "bed_sfx.wav", beat_starts)
+        beat_sfx_cues = [str(b.get("sfx_cue") or "") for b in beats]
+        bed_wav = make_sci_fi_bed(total_dur, audio_dir / "bed_sfx.wav", beat_starts, beat_sfx_cues=beat_sfx_cues)
         master_wav = audio_dir / "master_mix.wav"
         subprocess.run(
             [

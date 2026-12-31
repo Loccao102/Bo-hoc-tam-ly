@@ -1,0 +1,55 @@
+# WI-L01 Beat 09: Planetary defense — gold-foil & blue-solar-panel NASA DART kinetic impactor steering toward asteroid
+smooth(180)
+world(top="#01040c", horizon="#050e1e", bottom="#010308", strength=0.48)
+u = frame / max(1, frames)
+
+# Starfield
+_star = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+inst(_star, name="stars", at=[((rand(i, 7) - 0.5) * 36, 12 + rand(i, 11) * 14, (rand(i, 17) - 0.5) * 24) for i in range(85)])
+
+# Distant target cratered asteroid on upper-right
+ast = load("asteroid_1km.obj") | scale(1.15) | rot(20, -15, lerp(10, 46, u)) | move(3.15, 4.3, 0.72) | mat("plastic", texture="asteroid_albedo.jpg", bump_tex="asteroid_bump.jpg", bump=0.55, roughness=0.88)
+
+# Subtle glowing deflection trajectory guide line toward the target
+_guide = sphere(0.026, segs=8, rings=6) | mat("neon", color="#22d3ee", emission=2.6)
+inst(_guide, name="guide", at=[(lerp(-0.5, 2.35, i / 11.0), lerp(-0.2, 3.65, i / 11.0), lerp(0.0, 0.62, i / 11.0)) for i in range(12)])
+
+# Detailed NASA DART Spacecraft positioned cleanly via inst() (crinkled gold Kapton foil bus + twin wide blue ROSA solar wings + high-gain dish + cyan ion plume)
+sx = lerp(-1.25, -0.45, ease(u, "smooth"))
+sy = lerp(-0.65, -0.05, ease(u, "smooth"))
+sz = lerp(-0.10, 0.06, ease(u, "smooth"))
+srot = (10, -12, 34)
+sat_pos = (sx, sy, sz)
+
+bus = box(1.05, 0.85, 0.82) | bevel(all, 0.05) | mat("gold", texture="dart_foil_tex.jpg", roughness=0.26, metallic=0.86)
+hardware = join(
+  cyl(0.28, 0.28, axis=x, at=(0.56, 0, 0), segs=20),
+  cyl(0.045, 4.2, axis=y, at=(-0.05, 0, 0), segs=12),
+  cyl(0.032, 0.36, axis=y, at=(0.05, -0.45, 0.18), segs=10)
+) | mat("aluminum", roughness=0.30, metallic=0.84)
+dark_parts = join(
+  cyl(0.18, 0.16, axis=x, at=(0.72, 0, 0), segs=20),
+  cone(0.22, 0.14, 0.28, axis=x, at=(-0.66, 0, 0), segs=20)
+) | mat("steel", color="#1e293b", metallic=0.9, roughness=0.18)
+dish = cone(0.42, 0.06, 0.18, axis=y, at=(0.05, -0.62, 0.28), segs=24) | rot(25, 0, 0) | mat("plastic", color="#f1f5f9", roughness=0.32)
+wings = join(
+  box(0.76, 3.05, 0.035, at=(-0.05, -2.02, 0)),
+  box(0.76, 3.05, 0.035, at=(-0.05, 2.02, 0))
+) | mat("plastic", texture="dart_solar_tex.jpg", roughness=0.20, metallic=0.35, clearcoat=0.72)
+ion_plume = cone(0.16, 0.02, 1.35, axis=x, at=(-1.42, 0, 0), segs=20) | mat("neon", color="#22d3ee", emission=5.4, alpha=0.75)
+
+inst(bus, name="dart_bus", at=sat_pos, rot=srot)
+inst(hardware, name="dart_hw", at=sat_pos, rot=srot)
+inst(dark_parts, name="dart_dk", at=sat_pos, rot=srot)
+inst(dish, name="dart_dish", at=sat_pos, rot=srot)
+inst(wings, name="dart_wings", at=sat_pos, rot=srot)
+inst(ion_plume, name="dart_ion", at=sat_pos, rot=srot)
+
+# Distant blue Earth crescent off to far left for orbital scale
+earth_bg = load("earth_sphere.obj") | scale(1.05) | move(-5.2, 5.4, -1.4) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.72)
+
+camera((lerp(-0.2, 0.25, u), lerp(-5.8, -5.2, u), lerp(1.25, 0.98, u)), (0.55, 1.15, 0.18), fov=45)
+light("sun", dir=(0.55, 0.65, -0.45), power=7.2, color="#fffaf0")
+light("sun", dir=(-0.68, 0.45, 0.30), power=2.0, color="#60a5fa")
+light("point", at=(sx - 1.2, sy - 0.8, sz + 0.1), power=460, color="#38bdf8", radius=0.25)
+render(ground=false, tonemap="aces", bloom=0.32, lens=0.10, spp=12, bounces=5)

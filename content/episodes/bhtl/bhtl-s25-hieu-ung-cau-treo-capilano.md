@@ -23,10 +23,10 @@ english_terms:
   - Date
 meta:
   title: "Hiệu ứng \"Cầu treo Capilano\": Tại sao hẹn hò đi xem phim kinh dị hay chơi cảm giác mạnh lại dễ rung động hơn?"
-  hud_title: "BHTL-S25 · Hiệu Ứng Cầu Treo Capilano"
+  hud_title: "Hiệu Ứng Cầu Treo Capilano"
   cover_title: "TIM ĐẬP THÌNH THỊCH · LÀ YÊU THẬT HAY SỢ RỚT CẦU?"
   cover_highlight: "HIỆU ỨNG CẦU TREO!"
-  cover_kicker: "TÂM LÝ TÌNH CẢM & HẸN HÒ · BHTL-S25"
+  cover_kicker: "TÂM LÝ TÌNH CẢM & HẸN HÒ"
   cover_sub: "Donald Dutton & Arthur Aron (1974, JPSP · 50% vs 12,5% gọi lại)"
   cover_photo: capilano_bridge_hd
   cover_photo_caption: "Cầu treo Capilano (Canada) cao 70m — địa điểm của thí nghiệm kinh điển về nhận nhầm cảm xúc · Tim Trad / Wikimedia Commons"
@@ -35,7 +35,7 @@ meta:
   subtitle: "Não bạn rất hay nhận nhầm cơn sợ hãi thành tiếng sét ái tình!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ TÌNH CẢM & HẸN HÒ"
-  episode_label: "BHTL-S25"
+  episode_label: "TÂM LÝ HẸN HÒ"
 media:
   capilano_bridge_hd:
     photo: "art/experiments/capilano_bridge_hd.jpg"
@@ -63,13 +63,13 @@ media:
 ## ch01 | Giải mã "Hiệu ứng Cầu treo Capilano" trong hẹn hò
 
 ### beat b01 | register: casual | pause_after: 0.36 | shot: closeup | mood: curious | pose: point_up | prop: none | camera: push_in | trans: fade
-headline: MỚI HẸN HÒ ĐI XEM PHIM MA · SAO VỀ LẠI TƯƠNG TƯ NGƯỜI TA CẢ TUẦN?
-kicker: CÚ LỪA ADRENALINE · BHTL-S25
+headline: XEM PHIM MA XONG · SAO LẠI TƯƠNG TƯ CRUSH CẢ TUẦN?
+kicker: CÚ LỪA ADRENALINE
 ```visual
 scene: HostStage
 media: roller_coaster_clean
 ```
-Có bao giờ bạn rủ crush đi uống cà phê ngồi nói chuyện đàng hoàng thì thấy nhạt hơn nước ốc, || nhưng hôm sau thử rủ đi xem phim ma hoặc chơi tàu lượn siêu tốc xong, tự dưng về nhà lại nhớ người ta điên đảo chưa? || Khoan vội tin là duyên trời se nhé — rất có thể tim bạn lúc đó đập thình thịch chỉ vì sợ rớt khỏi ghế, || rồi bộ não lanh chanh tưởng nhầm thành tiếng sét ái tình thôi đấy!
+Đi xem phim ma về tự dưng nhớ crush điên đảo? || Ngồi cà phê đàng hoàng thì thấy nhạt hơn nước ốc. || Nhưng hễ rủ chơi tàu lượn siêu tốc xong lại tương tư cả tuần! || Khoan vội tin là duyên trời se nhé. || Tim đập thình thịch có khi chỉ vì sợ rớt ghế, || rồi não lanh chanh tưởng nhầm thành tiếng sét ái tình thôi đấy!
 
 ### beat b02 | register: research | pause_after: 0.46 | shot: cutaway | mood: excited | pose: present | prop: clipboard | camera: pan_slow | trans: whip
 headline: THÍ NGHIỆM CẦU TREO CAPILANO (DUTTON & ARON, 1974)
@@ -91,7 +91,7 @@ clues:
     detail: "Sau khi làm khảo sát ngắn, cô đưa số điện thoại nếu họ muốn hỏi thêm về kết quả nghiên cứu."
 source: "Donald Dutton & Arthur Aron (1974), JPSP — Misattribution of Arousal"
 ```
-Năm một nghìn chín trăm bảy mươi tư, hai nhà tâm lý học Donald Dutton và Arthur Aron làm một thí nghiệm cực kỳ bá đạo ở Canada. || Họ nhờ cùng một nữ trợ lý đứng ở hai cây cầu khác nhau để phỏng vấn những chàng trai đi một mình: || một bên là cầu treo Capilano cao bảy mươi mét lắc lư giữa vực sâu, || còn bên kia là cây cầu gỗ thấp vững như bàn thạch. || Khảo sát xong, cô đều đưa số điện thoại rồi bảo nếu muốn biết thêm kết quả thì cứ gọi nhé.
+Năm một nghìn chín trăm bảy mươi tư, hai nhà tâm lý học Donald Dutton và Arthur Aron làm một thí nghiệm cực bá đạo ở Canada. || Họ nhờ cùng một nữ trợ lý phỏng vấn các chàng trai đi một mình ở hai cây cầu. || Một bên là cầu treo Capilano cao bảy mươi mét lắc lư giữa vực sâu. || Còn bên kia là cây cầu gỗ thấp vững như bàn thạch. || Khảo sát xong, cô đều đưa số điện thoại nếu họ muốn hỏi thêm kết quả.
 
 ### beat b03 | register: research | pause_after: 0.48 | shot: cutaway | mood: shocked | pose: point_up | prop: magnifying_glass | camera: push_in | trans: bloom
 headline: TỶ LỆ GỌI LẠI CHO NỮ TRỢ LÝ: CHÊNH LỆCH GẤP 4 LẦN!
@@ -116,7 +116,7 @@ bars:
     tone: "teal"
 source: "Dutton & Aron (1974), JPSP · Khác biệt biến mất khi đổi sang nam phỏng vấn"
 ```
-Kết quả công bố trên tạp chí JPSP làm giới khoa học bật cười vì quá phũ: || ở cây cầu gỗ an toàn, trong mười sáu người cầm số chỉ có đúng hai anh gọi lại — tức mười hai phẩy năm phần trăm. || Còn trên cầu treo Capilano chòng chành, || có tới chín trên mười tám anh gọi điện hỏi thăm — tròn năm mươi phần trăm, cao gấp bốn lần! || Chưa hết, truyện ngắn họ viết ngay trên cầu treo cũng nồng nàn lãng mạn hơn hẳn nhóm đi cầu thường.
+Kết quả đăng trên tạp chí JPSP khiến giới khoa học bật cười vì quá phũ. || Ở cầu gỗ an toàn, mười sáu người cầm số chỉ có hai anh gọi lại — tức mười hai phẩy năm phần trăm. || Còn trên cầu treo Capilano chòng chành, chín trên mười tám anh gọi điện hỏi thăm. || Tròn năm mươi phần trăm, cao gấp bốn lần! || Chưa hết, truyện ngắn họ viết trên cầu treo cũng lãng mạn hơn hẳn nhóm đi cầu thường.
 
 ### beat b04 | register: research | pause_after: 0.44 | shot: standard | mood: thinking | pose: present | prop: brain | camera: pan_slow | trans: wipe
 headline: CƠ CHẾ "GÁN NHẦM KÍCH THÍCH" (MISATTRIBUTION OF AROUSAL)
@@ -138,7 +138,7 @@ steps:
     sub: "Não dán luôn nhãn 'rung động' lên cơn hồi hộp sinh lý."
     tone: "coral"
 ```
-Lý do cực kỳ đơn giản nhưng hơi đau lòng cho phe tin vào định mệnh: || khi bạn sợ hãi, hồi hộp hay lo âu, cơ thể bơm adrenaline khiến tim đập nhanh và lòng bàn tay ướt mồ hôi — || y hệt triệu chứng sinh lý khi bạn đang phải lòng ai đó! || Bộ não vốn lười phân biệt nguồn gốc, thấy tim đập thình thịch đúng lúc người đẹp đứng trước mặt, thế là nó dán luôn mác: "Chết rồi, mình yêu người này mất rồi!"
+Lý do cực đơn giản nhưng hơi đau lòng cho phe tin vào định mệnh. || Khi sợ hãi hay hồi hộp, cơ thể bơm adrenaline làm tim đập nhanh và tay ướt mồ hôi. || Triệu chứng sinh lý đó y hệt lúc bạn đang phải lòng ai! || Bộ não vốn lười phân biệt nguồn gốc. || Thấy tim đập thình thịch đúng lúc người đẹp đứng trước mặt, nó dán luôn mác: "Chết rồi, mình yêu mất rồi!"
 
 ### beat b05 | register: research | twist_silence: true | min_dur: 1.85 | shot: closeup | mood: skeptical | pose: think_chin | prop: none | camera: focus_close | trans: fade
 headline: NÊN CÓ NHỮNG MỐI TÌNH ĐẦY DRAMA CỨ TƯỞNG LÀ "YÊU SÂU ĐẬM"...
@@ -167,12 +167,12 @@ nodes:
     sub: "Ngồi uống trà đá yên ả không có gì giật gân mà vẫn thấy ấm áp dễ chịu -> Đó mới là rung động bền lâu."
     tone: "teal"
 ```
-Hiệu ứng cầu treo giải thích một sự thật rất đáng suy ngẫm: ||| đôi khi bạn cứ tưởng mình yêu điên cuồng một mối quan hệ đầy drama, cãi vã và bất an — || nhưng hóa ra thứ khiến tim bạn đập liên hồi chỉ là cơn lo sợ, chứ không phải hạnh phúc. || Đi chơi cảm giác mạnh để buổi date đầu thêm vui thì quá tuyệt, || nhưng muốn biết mình có thật sự hợp nhau không, hãy thử cùng nhau đi qua một buổi chiều ngồi cà phê thật bình yên nhé!
+Hiệu ứng cầu treo giải thích một sự thật rất đáng suy ngẫm. ||| Có những mối tình đầy drama, cãi vã và bất an khiến bạn tưởng là yêu sâu đậm. || Hóa ra thứ làm tim đập liên hồi chỉ là cơn lo sợ, không phải hạnh phúc! || Đi chơi cảm giác mạnh cho buổi date đầu thêm vui thì quá tuyệt. || Nhưng muốn biết hợp nhau thật không, hãy thử ngồi cà phê thật bình yên bên nhau nhé.
 
 ### beat b07 | register: casual | pause_after: 0.45 | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
-headline: BUỔI DATE ĐẦU CỦA BẠN: CHỌN CÀ PHÊ ÊM Ả HAY PHIM MA CHO TIM ĐẬP MẠNH?
-kicker: BÒ HỌC TÂM LÝ · TẬP S25
+headline: BUỔI DATE ĐẦU: CÀ PHÊ ÊM Ả HAY PHIM MA?
+kicker: BÒ HỌC TÂM LÝ · TÂM LÝ HẸN HÒ
 ```visual
 scene: HostStage
 ```
-Hỏi thật nha: nếu cuối tuần này đi hẹn hò buổi đầu, || bạn chọn ngồi cà phê tâm sự nhẹ nhàng hay chơi liều rủ đi xem phim kinh dị áp dụng luôn hiệu ứng cầu treo? || Bình luận gu hẹn hò của bạn bên dưới cho cả nhà cùng tham khảo với nha!
+Hỏi thật nha: đi hẹn hò buổi đầu, bạn chọn cà phê êm ả hay phim kinh dị cho tim đập mạnh? || Thả tim nếu từng bị não lừa kiểu này, bình luận gu hẹn hò bên dưới nhé. || Nhớ đăng ký kênh Bò Học Tâm Lý để xem thêm nhiều thí nghiệm tình cảm thú vị!

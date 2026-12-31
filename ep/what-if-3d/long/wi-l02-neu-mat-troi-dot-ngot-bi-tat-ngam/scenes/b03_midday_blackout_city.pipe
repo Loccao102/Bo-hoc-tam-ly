@@ -1,0 +1,52 @@
+# WI-L02 Beat 03: Metropolis skyscraper canyon with warm window grids under wide pitch-black starlit midday sky
+smooth(32)
+world(top="#010308", horizon="#091122", bottom="#020409", strength=0.36, fog=0.010, fog_height=22, fog_color="#0a1426", glow=(0.24, 0.16, 0.08))
+u = frame / max(1, frames)
+
+# Crisp starlit midday sky visible clearly in the canyon gap above the boulevard
+_star = sphere(0.14, segs=8, rings=6) | mat("neon", color="#f0f9ff", emission=4.4)
+inst(_star, name="stars", at=[(-24 + rand(i, 11) * 48, 44 + rand(i, 17) * 18, 12 + rand(i, 23) * 24) for i in range(75)])
+
+# Wide asphalt avenue running down X axis with golden lane markings & wet reflections
+road = box(90, 14, 0.18, at=(10, 0, -0.09)) | mat("asphalt", color="#1a1f28", roughness=0.20, clearcoat=0.52)
+walk_n = box(90, 4.5, 0.24, at=(10, 9.2, 0.03)) | mat("concrete", color="#3a414c", grime=0.6)
+walk_s = box(90, 4.5, 0.24, at=(10, -9.2, 0.03)) | mat("concrete", color="#3a414c", grime=0.6)
+dashes = box(2.4, 0.12, 0.012, at=[(-16 + i * 6.0, y, 0.01) for i in range(12) for y in (-3.6, 3.6)]) | mat("plastic", color="#cbd5e1", roughness=0.65)
+dbl_y = box(90, 0.12, 0.012, at=[(10, -0.18, 0.01), (10, 0.18, 0.01)]) | mat("plastic", color="#f59e0b", roughness=0.6)
+
+# Warmly lit skyscrapers flanking BOTH sides of the wide canyon corridor
+def _ntower(name, x, y, w, d, h, lit_p, wc) = [
+  inst(box(w, d, h, z0=0) | mat("windows", scale=1/2.8, bay=0.82, lit=lit_p, color=wc, color2="#fde68a", wear=0.30, grime=0.45), at=(x, y, 0), name=name + "_w"),
+  inst(join(box(w + 0.3, d + 0.3, 0.5, z0=h - 0.1), box(w * 0.45, d * 0.45, 1.5, z0=h + 0.4)) | mat("concrete", color="#2c3440", grime=0.65), at=(x, y, 0), name=name + "_r"),
+  inst(sphere(0.18, segs=10, rings=8, at=(0, 0, h + 2.15)) | mat("neon", color="#ef4444", emission=3.0), at=(x, y, 0), name=name + "_b")
+]
+
+_ntower("l1", 2, 16.5, 7.2, 6.2, 22, 0.88, "#1e293b")
+_ntower("l2", 14, 16.0, 8.0, 6.8, 29, 0.92, "#1f2937")
+_ntower("l3", 27, 16.5, 7.6, 6.5, 25, 0.86, "#27303f")
+_ntower("l4", 40, 16.0, 8.4, 7.0, 32, 0.92, "#1e293b")
+_ntower("r1", 3, -16.5, 7.4, 6.2, 20, 0.86, "#1f2937")
+_ntower("r2", 15, -17.0, 8.0, 6.6, 26, 0.88, "#1e293b")
+_ntower("r3", 28, -16.5, 7.6, 6.4, 23, 0.84, "#243040")
+_ntower("r4", 41, -17.0, 8.2, 6.8, 28, 0.88, "#1e293b")
+
+# Warm glowing streetlamps down both curbs
+_lamp = join(cyl(0.08, 6.4, z0=0, segs=10), box(0.32, 1.4, 0.14, at=(0, -0.65, 6.4))) | mat("steel", color="#334155")
+_bulb = box(0.28, 0.65, 0.06, at=(0, -1.0, 6.32)) | mat("neon", color="#fde68a", emission=4.8)
+_lpts = [(0 + i * 11, 7.2, 0.15) for i in range(4)]
+inst(_lamp, name="ln", at=_lpts)
+inst(_bulb, name="bn", at=_lpts)
+inst(_lamp, name="ls", at=[(2 + i * 11, -7.2, 0.15) for i in range(4)], rot=(0, 0, 180))
+
+# Parked cars with warm headlights along the blackout avenue
+_car = join(box(3.8, 1.75, 0.72, z0=0.35), box(2.0, 1.55, 0.60, at=(-0.2, 0, 1.0)), cyl(0.32, 0.24, axis=y, at=[(x, y, 0.32) for x in (-1.1, 1.1) for y in (-0.82, 0.82)], segs=12)) | mat("paint", color="#334155", metallic=0.4, roughness=0.25, clearcoat=0.75)
+_hl = box(0.10, 0.36, 0.16, at=[(1.92, -0.58, 0.62), (1.92, 0.58, 0.62)]) | mat("neon", color="#fef9c3", emission=5.5)
+_cpts = [(-1.5, -2.5, 0.0), (8.5, 2.8, 0.0), (16.0, -3.0, 0.0), (24.5, 2.4, 0.0)]
+inst(_car, name="cars", at=_cpts)
+inst(_hl, name="hls", at=_cpts)
+
+# Camera positioned squarely DOWN the canyon center looking straight into the starlit pitch-black midday sky!
+camera((lerp(-14.5, -10.5, u), 0.0, lerp(2.8, 3.4, u)), (28.0, 0.0, 9.5), fov=56)
+light("point", at=[(0 + i * 11, 5.8, 6.1) for i in range(4)], color="#ffdca8", power=780, radius=0.25)
+light("sun", dir=(0.3, 0.6, -0.7), power=0.80, color="#93c5fd")
+render(ground=false, tonemap="aces", bloom=0.36, lens=0.14, spp=10, bounces=5)

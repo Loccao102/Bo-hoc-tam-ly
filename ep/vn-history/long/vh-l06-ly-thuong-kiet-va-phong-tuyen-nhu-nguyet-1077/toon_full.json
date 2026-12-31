@@ -1,0 +1,2645 @@
+{
+  "id": "VH-L06",
+  "channel": "vn-history",
+  "format": "long",
+  "era": "ly_1077",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Lý Thường Kiệt 1077",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 19737,
+  "title": "Lý Thường Kiệt 1077: Cú Đánh Phủ Đầu Sang Tận Đất Tống Và Đêm Sông Như Nguyệt Lịch Sử",
+  "sourceCredit": "Chính sử: Đại Việt Sử Ký Toàn Thư · Bò Học Lịch Sử",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VH-L06-S01",
+      "targetDay": 1,
+      "title": "Đoán trong 3 giây: Vị tướng nào đọc Nam Quốc Sơn Hà giữa đêm sương?",
+      "hookBanner": "SÔNG NÚI NƯỚC NAM VUA NAM Ở!",
+      "startBeat": "b01",
+      "endBeat": "b04",
+      "ctaLine": "Xem trọn tập Lý Thường Kiệt 1077 ở liên kết!"
+    },
+    {
+      "id": "VH-L06-S02",
+      "targetDay": 2,
+      "title": "Vì sao Lý Thường Kiệt dám đánh phủ đầu thẳng sang tận đất Tống năm 1075?",
+      "hookBanner": "NGỒI YÊN ĐỢI GIẶC HAY ĐÁNH CHẶN TRƯỚC?",
+      "startBeat": "b11",
+      "endBeat": "b14",
+      "ctaLine": "Xem trọn tập Lý Thường Kiệt 1077 ở liên kết!"
+    },
+    {
+      "id": "VH-L06-S03",
+      "targetDay": 3,
+      "title": "42 ngày vây hãm Ung Châu và cú đốt sạch kho lương làm Tống chậm 1 năm",
+      "hookBanner": "BẺ GÃY HẬU CẦN GIẶC NGAY TRÊN ĐẤT GIẶC!",
+      "startBeat": "b15",
+      "endBeat": "b17",
+      "ctaLine": "Xem trọn tập Lý Thường Kiệt 1077 ở liên kết!"
+    },
+    {
+      "id": "VH-L06-S04",
+      "targetDay": 4,
+      "title": "Phòng tuyến sông Như Nguyệt: Lũy đất tre 100 km chặn đứng 10 vạn quân Tống",
+      "hookBanner": "BỨC TƯỜNG THÉP TRƯỚC CỬA NGÕ THĂNG LONG!",
+      "startBeat": "b19",
+      "endBeat": "b24",
+      "ctaLine": "Xem trọn tập Lý Thường Kiệt 1077 ở liên kết!"
+    },
+    {
+      "id": "VH-L06-S05",
+      "targetDay": 5,
+      "title": "Đêm sông Như Nguyệt: Bài thơ thần xé toạc sương mù đánh gục quân Tống",
+      "hookBanner": "ĐÒN TÂM LÝ CHIẾN ĐỈNH CAO NĂM 1077!",
+      "startBeat": "b27",
+      "endBeat": "b31",
+      "ctaLine": "Xem trọn tập Lý Thường Kiệt 1077 ở liên kết!"
+    },
+    {
+      "id": "VH-L06-S06",
+      "targetDay": 6,
+      "title": "Dùng biện sĩ bàn hòa: Vì sao thắng lớn mà Lý Thường Kiệt vẫn mở lối thoát?",
+      "hookBanner": "NƯỚC CỜ NGOẠI GIAO CỨU HÀNG VẠN SINH MẠNG!",
+      "startBeat": "b33",
+      "endBeat": "b37",
+      "ctaLine": "Xem trọn tập Lý Thường Kiệt 1077 ở liên kết!"
+    },
+    {
+      "id": "VH-L06-S07",
+      "targetDay": 7,
+      "title": "3 bài học vượt thời gian từ phòng tuyến sông Như Nguyệt năm 1077",
+      "hookBanner": "BẢN LĨNH ĐẠI VIỆT TỪ LÝ ĐẾN TRẦN!",
+      "startBeat": "b39",
+      "endBeat": "b42",
+      "ctaLine": "Xem trọn tập Lý Thường Kiệt 1077 ở liên kết!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "chapter": "Mở đầu",
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Ở tập trước, Ngô Quyền đã khép lại hơn một nghìn năm Bắc thuộc trên sông Bạch Đằng. Chưa đầy một thế kỷ rưỡi sau, cơn bão lớn gấp bội lại ập xuống Đại Việt. Lần này, đối thủ là đại đế quốc Bắc Tống hùng mạnh ngay sát biên giới.",
+      "lines": [
+        {
+          "text": "Ở tập trước, Ngô Quyền đã khép lại hơn một nghìn năm Bắc thuộc trên sông Bạch Đằng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chưa đầy một thế kỷ rưỡi sau, cơn bão lớn gấp bội lại ập xuống Đại Việt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lần này, đối thủ là đại đế quốc Bắc Tống hùng mạnh ngay sát biên giới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 960,
+          "mood": "determined",
+          "action": "point_up",
+          "prop": "sword",
+          "facing": 1,
+          "scale": 1.18,
+          "talk": true,
+          "seed": 1,
+          "label": "Bóng dáng hào kiệt"
+        }
+      ],
+      "worldStage": "hist_bach_dang_low_tide_stakes",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "river",
+      "foley": [
+        "boom"
+      ],
+      "musicCut": true,
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "idle",
+          "driftX": 24
+        }
+      ],
+      "durationFrames": 496,
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "chapter": "Mở đầu",
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Chắc chắn bạn từng nghe câu thơ bất hủ: Nam quốc sơn hà Nam đế cư, tiệt nhiên định phận tại thiên thư. Sông núi nước Nam vua Nam ở, rành rành định phận tại sách trời. Cho bạn ba giây đoán xem, vị tướng nào đã đánh sang đất Tống rồi đọc bài thơ ấy trong đêm lịch sử?",
+      "lines": [
+        {
+          "text": "Chắc chắn bạn từng nghe câu thơ bất hủ: Nam quốc sơn hà Nam đế cư, tiệt nhiên định phận tại thiên thư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sông núi nước Nam vua Nam ở, rành rành định phận tại sách trời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cho bạn ba giây đoán xem, vị tướng nào đã đánh sang đất Tống rồi đọc bài thơ ấy trong đêm lịch sử?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "silhouette_hero",
+          "x": 950,
+          "mood": "idle",
+          "action": "idle",
+          "prop": "scroll",
+          "facing": 1,
+          "scale": 1.32,
+          "seed": 2,
+          "label": "???"
+        }
+      ],
+      "worldStage": "hist_bronze_drum_sacred_chamber",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "ambience": "crickets_village",
+      "foley": [
+        "gong"
+      ],
+      "peepholeLabel": "ĐOÁN TRONG 3 GIÂY",
+      "durationFrames": 582,
+      "startFrame": 496
+    },
+    {
+      "id": "b03",
+      "chapter": "Mở đầu",
+      "stage": "binh_than_dock",
+      "shot": "closeup_bust",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Đáp án chính là Thái úy Lý Thường Kiệt, danh tướng kiệt xuất của triều Lý. Ông chặn đứng mười vạn đại quân Bắc Tống giữa dòng sông Như Nguyệt. Độc đáo hơn cả, ông còn dám đánh phủ đầu đất địch rồi mở hòa đàm cực kỳ khôn ngoan.",
+      "lines": [
+        {
+          "text": "Đáp án chính là Thái úy Lý Thường Kiệt, danh tướng kiệt xuất của triều Lý.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông chặn đứng mười vạn đại quân Bắc Tống giữa dòng sông Như Nguyệt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Độc đáo hơn cả, ông còn dám đánh phủ đầu đất địch rồi mở hòa đàm cực kỳ khôn ngoan.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 960,
+          "mood": "smug",
+          "action": "raise_flag",
+          "prop": "flag",
+          "flagText": "LÝ THƯỜNG KIỆT",
+          "facing": 1,
+          "scale": 1.48,
+          "showLabel": true,
+          "seed": 3,
+          "label": "Lý Thường Kiệt"
+        }
+      ],
+      "worldStage": "hist_dawn_victory_banner_ridge",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "river_wind",
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -22
+        }
+      ],
+      "durationFrames": 487,
+      "startFrame": 1078
+    },
+    {
+      "id": "b04",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Chào mừng bạn đến với Bò Học Lịch Sử. Hôm nay, tụi mình giải mã chiến dịch năm một nghìn không trăm bảy mươi lăm đến bảy mươi bảy. Từ cú đánh Ung Châu, lũy đất tre dài trăm cây số đến đêm thơ thần dậy sóng.",
+      "lines": [
+        {
+          "text": "Chào mừng bạn đến với Bò Học Lịch Sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay, tụi mình giải mã chiến dịch năm một nghìn không trăm bảy mươi lăm đến bảy mươi bảy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ cú đánh Ung Châu, lũy đất tre dài trăm cây số đến đêm thơ thần dậy sóng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_scholar_bamboo_pavilion",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "chalk"
+      ],
+      "chalkboard": {
+        "title": "HÔM NAY TỤI MÌNH GIẢI MÃ GÌ?",
+        "subtitle": "Lý Thường Kiệt & Phòng Tuyến Như Nguyệt 1077",
+        "bullets": [
+          "1075: Tiên phát chế nhân, đánh thẳng Ung · Khâm · Liêm",
+          "1077: Lũy đất tre dày ~100 km chặn 10 vạn quân Tống",
+          "Đêm Nam Quốc Sơn Hà & nước cờ dùng biện sĩ bàn hòa"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "durationFrames": 458,
+      "startFrame": 1565
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Thế Cờ Nhà Lý",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương một: Cơn bão phương Bắc và thế cờ nhà Lý. Hãy cùng nhìn lại cục diện Đông Á nửa sau thế kỷ mười một để hiểu quyết định táo bạo ấy.",
+      "lines": [
+        {
+          "text": "Chương một: Cơn bão phương Bắc và thế cờ nhà Lý.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hãy cùng nhìn lại cục diện Đông Á nửa sau thế kỷ mười một để hiểu quyết định táo bạo ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_dai_la_citadel_gate",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "LÝ THƯỜNG KIỆT 1077 · BÒ HỌC LỊCH SỬ",
+        "title": "Chương 1: Cơn Bão Phương Bắc & Thế Cờ Nhà Lý",
+        "subtitle": "Thế kỷ XI · Đại Việt trước cuộc thử lửa sinh tử"
+      },
+      "durationFrames": 315,
+      "startFrame": 2023
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Thế Cờ Nhà Lý",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Sau chiến thắng Bạch Đằng năm chín trăm ba mươi tám, đất nước vững bước sang triều Lý. Năm một nghìn không trăm mười, Lý Công Uẩn dời đô về Thăng Long. Đến năm một nghìn không trăm năm mươi tư, quốc hiệu Đại Việt chính thức ra đời.",
+      "lines": [
+        {
+          "text": "Sau chiến thắng Bạch Đằng năm chín trăm ba mươi tám, đất nước vững bước sang triều Lý.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm một nghìn không trăm mười, Lý Công Uẩn dời đô về Thăng Long.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đến năm một nghìn không trăm năm mươi tư, quốc hiệu Đại Việt chính thức ra đời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_lacquer_chronicle_gallery",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "timeline": {
+        "title": "HÀNH TRÌNH TỪ BẠCH ĐẰNG ĐẾN ĐẠI VIỆT 1075",
+        "nodes": [
+          {
+            "year": "938",
+            "label": "Ngô Quyền",
+            "detail": "Chấm dứt Bắc thuộc trên sông Bạch Đằng"
+          },
+          {
+            "year": "1010",
+            "label": "Lý Công Uẩn",
+            "detail": "Dời đô về Thăng Long, mở thế vững bền"
+          },
+          {
+            "year": "1054",
+            "label": "Quốc hiệu Đại Việt",
+            "detail": "Tự chủ ngang hàng phương Bắc",
+            "isHighlight": true
+          },
+          {
+            "year": "1069",
+            "label": "Vương An Thạch",
+            "detail": "Biến pháp Bắc Tống, ráo riết nam chinh"
+          }
+        ]
+      },
+      "durationFrames": 477,
+      "startFrame": 2338
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Thế Cờ Nhà Lý",
+      "stage": "quote_night",
+      "shot": "ots_left",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Ở phương bắc, nhà Tống đang bị Liêu và Tây Hạ chèn ép nặng nề. Tể tướng Vương An Thạch xúi vua Tống Thần Tông đánh Đại Việt để phô trương uy thế. Họ vừa muốn đoạt đất giàu có, vừa muốn dựng thế kẹp ngược lên phương bắc.",
+      "lines": [
+        {
+          "text": "Ở phương bắc, nhà Tống đang bị Liêu và Tây Hạ chèn ép nặng nề.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tể tướng Vương An Thạch xúi vua Tống Thần Tông đánh Đại Việt để phô trương uy thế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Họ vừa muốn đoạt đất giàu có, vừa muốn dựng thế kẹp ngược lên phương bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "vua_nhan_tong",
+          "x": 580,
+          "scale": 1.38,
+          "mood": "thinking",
+          "action": "nod",
+          "prop": "imperial_seal",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 7,
+          "label": "Tống Thần Tông"
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 1240,
+          "scale": 1.35,
+          "mood": "smug",
+          "action": "talk",
+          "prop": "scroll",
+          "facing": -1,
+          "showLabel": true,
+          "seed": 8,
+          "label": "Vương An Thạch"
+        }
+      ],
+      "worldStage": "hist_thang_long_throne_hall",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "driftX": 18
+        },
+        {
+          "act2Action": "talk",
+          "driftX": -18
+        }
+      ],
+      "durationFrames": 477,
+      "startFrame": 2815
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Thế Cờ Nhà Lý",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Nhà Tống ráo riết dựng ba căn cứ hậu cần khổng lồ ngay sát biên giới nước ta. Đó là Ung Châu trên đất liền cùng hai cảng biển Khâm Châu và Liêm Châu. Lương thảo và chiến thuyền chất như núi, chỉ chờ ngày tràn xuống đồng bằng sông Hồng.",
+      "lines": [
+        {
+          "text": "Nhà Tống ráo riết dựng ba căn cứ hậu cần khổng lồ ngay sát biên giới nước ta.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là Ung Châu trên đất liền cùng hai cảng biển Khâm Châu và Liêm Châu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lương thảo và chiến thuyền chất như núi, chỉ chờ ngày tràn xuống đồng bằng sông Hồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_ancient_map_cartography_desk",
+      "sceneVariant": "cin_dream_horizon_vision",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "map": {
+        "region": "vietnam",
+        "titleBadge": "BA CĂN CỨ HẬU CẦN CỦA BẮC TỐNG",
+        "sourceNote": "Bản đồ địa lý minh họa · Chủ quyền Hoàng Sa & Trường Sa",
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "lon": 105.85,
+            "lat": 21.03,
+            "label": "Thăng Long",
+            "color": "#16A34A"
+          },
+          {
+            "lon": 108.32,
+            "lat": 22.82,
+            "label": "Ung Châu",
+            "color": "#C93B2B"
+          },
+          {
+            "lon": 108.62,
+            "lat": 21.98,
+            "label": "Khâm Châu",
+            "color": "#C93B2B"
+          },
+          {
+            "lon": 109.2,
+            "lat": 21.66,
+            "label": "Liêm Châu",
+            "color": "#C93B2B"
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "thinking",
+        "action": "talk",
+        "prop": "pointer",
+        "talk": true
+      },
+      "durationFrames": 496,
+      "startFrame": 3292
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Thế Cờ Nhà Lý",
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Đúng lúc ấy, vua Lý Thánh Tông băng hà khi thái tử Lý Nhân Tông mới bảy tuổi. Thay vì rối loạn, Thái úy Lý Thường Kiệt và Thái sư Lý Đạo Thành lập tức đồng lòng. Một người lo binh quyền, một người giữ yên triều chính để đối phó cơn bão.",
+      "lines": [
+        {
+          "text": "Đúng lúc ấy, vua Lý Thánh Tông băng hà khi thái tử Lý Nhân Tông mới bảy tuổi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thay vì rối loạn, Thái úy Lý Thường Kiệt và Thái sư Lý Đạo Thành lập tức đồng lòng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một người lo binh quyền, một người giữ yên triều chính để đối phó cơn bão.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_imperial_archive_pavilion",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "relationGraph": {
+        "title": "HAI BÊN BÀN CỜ NĂM 1075",
+        "nodes": [
+          {
+            "id": "lnt",
+            "label": "Lý Nhân Tông",
+            "role": "Vua nhỏ tuổi Đại Việt",
+            "x": 0.22,
+            "y": 0.28,
+            "color": "#16A34A",
+            "preset": "vua_thai_tong"
+          },
+          {
+            "id": "ltk",
+            "label": "Lý Thường Kiệt",
+            "role": "Thái úy nắm binh quyền",
+            "x": 0.22,
+            "y": 0.72,
+            "color": "#0284C7",
+            "preset": "tran_quoc_toan"
+          },
+          {
+            "id": "ldt",
+            "label": "Lý Đạo Thành",
+            "role": "Thái sư trấn giữ triều",
+            "x": 0.48,
+            "y": 0.5,
+            "color": "#CA8A04",
+            "preset": "tran_thu_do"
+          },
+          {
+            "id": "tst",
+            "label": "Tống Thần Tông",
+            "role": "Hoàng đế Bắc Tống",
+            "x": 0.78,
+            "y": 0.3,
+            "color": "#B91C1C",
+            "preset": "vua_nhan_tong"
+          },
+          {
+            "id": "tg",
+            "label": "Tô Giám",
+            "role": "Trấn giữ Ung Châu",
+            "x": 0.78,
+            "y": 0.7,
+            "color": "#7F1D1D",
+            "preset": "yuan_soldier"
+          }
+        ],
+        "edges": [
+          {
+            "from": "ltk",
+            "to": "ldt",
+            "label": "Đồng lòng giữ nước",
+            "color": "#16A34A"
+          },
+          {
+            "from": "ltk",
+            "to": "lnt",
+            "label": "Phò tá",
+            "color": "#0284C7"
+          },
+          {
+            "from": "tst",
+            "to": "tg",
+            "label": "Lệnh tích trữ lương",
+            "color": "#B91C1C",
+            "dashed": true
+          }
+        ]
+      },
+      "durationFrames": 515,
+      "startFrame": 3788
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 1: Cơn Bão Phương Bắc & Thế Cờ Nhà Lý",
+      "stage": "quote_night",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "narration": "Ở miền biên viễn, nhà Lý còn có các tù trưởng trung thành sát cánh. Nổi bật nhất là Tông Đản, người am hiểu từng con đường rừng núi vùng Quảng Nguyên. Sức mạnh đoàn kết từ triều đình ra biên ải đã sẵn sàng cho một nước cờ lịch sử.",
+      "lines": [
+        {
+          "text": "Ở miền biên viễn, nhà Lý còn có các tù trưởng trung thành sát cánh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nổi bật nhất là Tông Đản, người am hiểu từng con đường rừng núi vùng Quảng Nguyên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sức mạnh đoàn kết từ triều đình ra biên ải đã sẵn sàng cho một nước cờ lịch sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 540,
+          "scale": 1.32,
+          "mood": "determined",
+          "action": "talk",
+          "prop": "scroll",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 10,
+          "label": "Lý Thường Kiệt"
+        },
+        {
+          "preset": "vua_thai_tong",
+          "x": 960,
+          "scale": 1.3,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "book",
+          "facing": -1,
+          "showLabel": true,
+          "seed": 11,
+          "label": "Lý Đạo Thành"
+        },
+        {
+          "preset": "linh_gac",
+          "x": 1380,
+          "scale": 1.26,
+          "mood": "determined",
+          "action": "salute",
+          "prop": "spear",
+          "facing": -1,
+          "showLabel": true,
+          "seed": 12,
+          "label": "Tông Đản"
+        }
+      ],
+      "worldStage": "hist_golden_palace_courtyard",
+      "sceneVariant": "cin_court_judgment_dais",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "gong"
+      ],
+      "durationFrames": 496,
+      "startFrame": 4303
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2: Năm 1075 — Tiên Phát Chế Nhân, Đánh Phủ Đầu Đất Tống",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "narration": "Chương hai: Năm một nghìn không trăm bảy mươi lăm, tiên phát chế nhân. Thay vì chờ giặc tràn vào nước mình, Lý Thường Kiệt chọn cách đánh thẳng sang tận đất Tống.",
+      "lines": [
+        {
+          "text": "Chương hai: Năm một nghìn không trăm bảy mươi lăm, tiên phát chế nhân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thay vì chờ giặc tràn vào nước mình, Lý Thường Kiệt chọn cách đánh thẳng sang tận đất Tống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_border_mountain_gate",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "foley": [
+        "gong",
+        "boom"
+      ],
+      "chapterCard": {
+        "kicker": "CHIẾN LƯỢC TÁO BẠO CHƯA TỪNG CÓ",
+        "title": "Chương 2: 1075 — Tiên Phát Chế Nhân",
+        "subtitle": "Chủ động vượt biên, đánh thẳng vào kho lương đất Tống"
+      },
+      "durationFrames": 325,
+      "startFrame": 4799
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Năm 1075 — Tiên Phát Chế Nhân, Đánh Phủ Đầu Đất Tống",
+      "stage": "quote_night",
+      "shot": "thought_bubble",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Chính sử ghi lại câu nói bất hủ của Lý Thường Kiệt trước ngày xuất quân. Ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc. Đó là nghệ thuật tấn công phòng vệ để bẻ gãy nanh vuốt đối thủ từ xa.",
+      "lines": [
+        {
+          "text": "Chính sử ghi lại câu nói bất hủ của Lý Thường Kiệt trước ngày xuất quân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngồi yên đợi giặc không bằng đem quân ra trước để chặn mũi nhọn của giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là nghệ thuật tấn công phòng vệ để bẻ gãy nanh vuốt đối thủ từ xa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_war_council_sand_table",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "thought": {
+        "thinker": {
+          "preset": "tran_quoc_toan",
+          "label": "Lý Thường Kiệt",
+          "mood": "determined",
+          "action": "idle",
+          "prop": "sword"
+        },
+        "dreamActor": {
+          "preset": "yuan_soldier",
+          "label": "Kho lương Tống",
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "none"
+        },
+        "bubbleText": "Ngồi yên đợi giặc, sao bằng đánh chặn mũi nhọn!",
+        "bubbleStyle": "thought"
+      },
+      "durationFrames": 477,
+      "startFrame": 5124
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2: Năm 1075 — Tiên Phát Chế Nhân, Đánh Phủ Đầu Đất Tống",
+      "stage": "binh_than_dock",
+      "shot": "split_vs",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Đặt hai lựa chọn lên bàn cân, bạn sẽ thấy sự khác biệt rõ rệt. Nếu thụ động chờ đợi, quân Tống sẽ dồn đủ lương rồi đổ ập xuống đầu ta. Ngược lại, đánh phủ đầu giúp Đại Việt giành thế chủ động và thiêu rụi căn cứ giặc.",
+      "lines": [
+        {
+          "text": "Đặt hai lựa chọn lên bàn cân, bạn sẽ thấy sự khác biệt rõ rệt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu thụ động chờ đợi, quân Tống sẽ dồn đủ lương rồi đổ ập xuống đầu ta.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngược lại, đánh phủ đầu giúp Đại Việt giành thế chủ động và thiêu rụi căn cứ giặc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_royal_edict_courtyard",
+      "sceneVariant": "cin_split_vs_clash",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "foley": [
+        "whoosh"
+      ],
+      "splitVs": {
+        "leftBg": "#3F2323",
+        "rightBg": "#16324F",
+        "leftTitle": "NGỒI YÊN ĐỢI GIẶC",
+        "rightTitle": "TIÊN PHÁT CHẾ NHÂN",
+        "badgeText": "VS",
+        "leftActor": {
+          "preset": "gia_no",
+          "label": "Bị động phòng ngự",
+          "mood": "sweat_panic",
+          "action": "shrug",
+          "prop": "none",
+          "seed": 13
+        },
+        "rightActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Đánh chặn từ xa",
+          "mood": "determined",
+          "action": "raise_flag",
+          "prop": "flag",
+          "flagText": "TIÊN PHÁT",
+          "seed": 14
+        }
+      },
+      "durationFrames": 487,
+      "startFrame": 5601
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Năm 1075 — Tiên Phát Chế Nhân, Đánh Phủ Đầu Đất Tống",
+      "stage": "binh_than_dock",
+      "shot": "crowd_march",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Mùa thu năm một nghìn không trăm bảy mươi lăm, khoảng mười vạn quân Đại Việt chia làm hai mũi. Tông Đản chỉ huy quân bộ luồn rừng núi đánh lên phía bắc. Còn Lý Thường Kiệt dẫn thủy quân vượt biển áp sát duyên hải nhà Tống.",
+      "lines": [
+        {
+          "text": "Mùa thu năm một nghìn không trăm bảy mươi lăm, khoảng mười vạn quân Đại Việt chia làm hai mũi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tông Đản chỉ huy quân bộ luồn rừng núi đánh lên phía bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn Lý Thường Kiệt dẫn thủy quân vượt biển áp sát duyên hải nhà Tống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_ai_chau_training_camp",
+      "sceneVariant": "cin_army_horizon_march",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "river_wind",
+      "foley": [
+        "boom"
+      ],
+      "crowdPreset": {
+        "preset": "linh_gac",
+        "count": 6,
+        "action": "walk",
+        "mood": "determined",
+        "prop": "spear",
+        "facing": 1
+      },
+      "durationFrames": 468,
+      "startFrame": 6088
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2: Năm 1075 — Tiên Phát Chế Nhân, Đánh Phủ Đầu Đất Tống",
+      "stage": "binh_than_dock",
+      "shot": "comic_triptych",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Cú đánh bất ngờ khiến quân Tống trở tay hoàn toàn không kịp. Quân Đại Việt hạ gọn cả Khâm Châu lẫn Liêm Châu chỉ trong chớp mắt. Dọc đường đi, Lý Thường Kiệt cho dán cáo thị, nói rõ sang đây chỉ để phá mưu xâm lược.",
+      "lines": [
+        {
+          "text": "Cú đánh bất ngờ khiến quân Tống trở tay hoàn toàn không kịp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Đại Việt hạ gọn cả Khâm Châu lẫn Liêm Châu chỉ trong chớp mắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dọc đường đi, Lý Thường Kiệt cho dán cáo thị, nói rõ sang đây chỉ để phá mưu xâm lược.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_city_siege_ram_gate",
+      "sceneVariant": "cin_comic_3strip_a",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "foley": [
+        "whoosh",
+        "pop"
+      ],
+      "panels": [
+        {
+          "bgColor": "#1E3A5F",
+          "accentColor": "#F59E0B",
+          "caption": "1. Hạ cảng Khâm Châu",
+          "sfxText": "RẦM!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "determined",
+              "action": "point_up",
+              "prop": "sword",
+              "scale": 1.15,
+              "seed": 15
+            }
+          ]
+        },
+        {
+          "bgColor": "#3B2620",
+          "accentColor": "#EF4444",
+          "caption": "2. Chiếm thành Liêm Châu",
+          "sfxText": "PHÁ!",
+          "actors": [
+            {
+              "preset": "linh_gac",
+              "mood": "angry",
+              "action": "run",
+              "prop": "spear",
+              "scale": 1.12,
+              "seed": 16
+            }
+          ]
+        },
+        {
+          "bgColor": "#2D4739",
+          "accentColor": "#FDE047",
+          "caption": "3. Dán cáo thị an dân",
+          "sfxText": "BỐ CÁO!",
+          "actors": [
+            {
+              "preset": "gia_no",
+              "mood": "happy",
+              "action": "nod",
+              "prop": "scroll",
+              "scale": 1.12,
+              "seed": 17
+            }
+          ]
+        }
+      ],
+      "durationFrames": 468,
+      "startFrame": 6556
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Năm 1075 — Tiên Phát Chế Nhân, Đánh Phủ Đầu Đất Tống",
+      "stage": "binh_than_dock",
+      "shot": "ots_right",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "narration": "Hai mũi tiến công nhanh chóng hợp vây dưới chân thành Ung Châu kiên cố. Tướng Tống là Tô Giám cố thủ bên trong suốt bốn mươi hai ngày đêm dữ dội. Bằng mưu chất bao đất leo thang, quân ta phá vỡ pháo đài vào mùa xuân năm sau.",
+      "lines": [
+        {
+          "text": "Hai mũi tiến công nhanh chóng hợp vây dưới chân thành Ung Châu kiên cố.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tướng Tống là Tô Giám cố thủ bên trong suốt bốn mươi hai ngày đêm dữ dội.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bằng mưu chất bao đất leo thang, quân ta phá vỡ pháo đài vào mùa xuân năm sau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 600,
+          "scale": 1.42,
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 18,
+          "label": "Lý Thường Kiệt"
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 1280,
+          "scale": 1.38,
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "shield",
+          "facing": -1,
+          "showLabel": true,
+          "seed": 19,
+          "label": "Tô Giám"
+        }
+      ],
+      "worldStage": "hist_xuong_giang_fortress_wall",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "river_wind",
+      "foley": [
+        "boom"
+      ],
+      "durationFrames": 487,
+      "startFrame": 7024
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 2: Năm 1075 — Tiên Phát Chế Nhân, Đánh Phủ Đầu Đất Tống",
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "narration": "Mục tiêu tối thượng không phải là giữ đất địch. Sau khi đốt sạch kho lương thảo và chiến thuyền cả ba châu, quân ta chủ động rút về. Kế hoạch xâm lược của Bắc Tống lập tức bị chậm lại hơn một năm trời.",
+      "lines": [
+        {
+          "text": "Mục tiêu tối thượng không phải là giữ đất địch.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sau khi đốt sạch kho lương thảo và chiến thuyền cả ba châu, quân ta chủ động rút về.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Kế hoạch xâm lược của Bắc Tống lập tức bị chậm lại hơn một năm trời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_granary_supply_depot",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "tvNews": {
+        "anchor": {
+          "preset": "su_gia_host",
+          "label": "Bò Thời Sự",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        },
+        "headline": "UNG · KHÂM · LIÊM THẤT THỦ, KHO LƯƠNG BẮC TỐNG BỐC CHÁY!",
+        "ticker": "Quân Đại Việt hoàn tất mục tiêu phá hậu cần rồi chủ động rút về chuẩn bị phòng tuyến sông Như Nguyệt..."
+      },
+      "durationFrames": 439,
+      "startFrame": 7511
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 3: Năm 1077 — Phòng Tuyến Thép Trên Sông Như Nguyệt",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương ba: Năm một nghìn không trăm bảy mươi bảy, bức tường thép trên sông Như Nguyệt. Triều đình Bắc Tống nổi giận, dồn một đạo đại quân khổng lồ kéo thẳng xuống phía nam.",
+      "lines": [
+        {
+          "text": "Chương ba: Năm một nghìn không trăm bảy mươi bảy, bức tường thép trên sông Như Nguyệt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Triều đình Bắc Tống nổi giận, dồn một đạo đại quân khổng lồ kéo thẳng xuống phía nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_tam_diep_mountain_pass",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "CUỘC ĐỐI ĐẦU SINH TỬ 1077",
+        "title": "Chương 3: Phòng Tuyến Sông Như Nguyệt",
+        "subtitle": "100 km lũy đất tre chặn đứng 10 vạn quân Bắc Tống"
+      },
+      "durationFrames": 344,
+      "startFrame": 7950
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3: Năm 1077 — Phòng Tuyến Thép Trên Sông Như Nguyệt",
+      "stage": "binh_than_dock",
+      "shot": "side_scroll_chase",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Đầu năm bảy mươi bảy, lão tướng Quách Quỳ cùng Triệu Tiết thống lĩnh đại quân nam hạ. Bọn chúng mang khoảng mười vạn tinh binh và hai mươi vạn dân phu tải lương. Cả đoàn quân rầm rộ vượt cửa ải, nhắm thẳng về kinh thành Thăng Long.",
+      "lines": [
+        {
+          "text": "Đầu năm bảy mươi bảy, lão tướng Quách Quỳ cùng Triệu Tiết thống lĩnh đại quân nam hạ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bọn chúng mang khoảng mười vạn tinh binh và hai mươi vạn dân phu tải lương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cả đoàn quân rầm rộ vượt cửa ải, nhắm thẳng về kinh thành Thăng Long.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_nghe_an_citadel_march",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "foley": [
+        "whoosh"
+      ],
+      "chase": {
+        "chaser": {
+          "preset": "yuan_soldier",
+          "label": "Quách Quỳ (10 vạn)",
+          "mood": "angry",
+          "action": "run",
+          "prop": "spear"
+        },
+        "runner": {
+          "preset": "linh_gac",
+          "label": "Tiền tiêu Đại Việt",
+          "mood": "determined",
+          "action": "run",
+          "prop": "flag"
+        },
+        "bannerText": "QUÂN TỐNG TRÀN XUỐNG PHÍA NAM"
+      },
+      "durationFrames": 477,
+      "startFrame": 8294
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Năm 1077 — Phòng Tuyến Thép Trên Sông Như Nguyệt",
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Nhưng vừa chạm bờ bắc sông Như Nguyệt, tức sông Cầu ngày nay, quân Tống khựng lại sững sờ. Trước mặt họ là phòng tuyến dài gần một trăm cây số chạy suốt bờ nam. Lũy đất cao vút đan xen hàng tre dày đặc biến bờ sông thành pháo đài bất khả xâm phạm.",
+      "lines": [
+        {
+          "text": "Nhưng vừa chạm bờ bắc sông Như Nguyệt, tức sông Cầu ngày nay, quân Tống khựng lại sững sờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trước mặt họ là phòng tuyến dài gần một trăm cây số chạy suốt bờ nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lũy đất cao vút đan xen hàng tre dày đặc biến bờ sông thành pháo đài bất khả xâm phạm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 680,
+          "scale": 1.38,
+          "mood": "determined",
+          "action": "point_up",
+          "prop": "sword",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 20,
+          "label": "Lý Thường Kiệt"
+        },
+        {
+          "preset": "gia_no",
+          "x": 1180,
+          "scale": 1.24,
+          "mood": "determined",
+          "action": "walk",
+          "prop": "hoe",
+          "facing": -1,
+          "showLabel": true,
+          "seed": 21,
+          "label": "Dân binh đắp lũy"
+        }
+      ],
+      "worldStage": "hist_bamboo_village_palisade",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "river",
+      "foley": [
+        "gong"
+      ],
+      "durationFrames": 534,
+      "startFrame": 8771
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Năm 1077 — Phòng Tuyến Thép Trên Sông Như Nguyệt",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Hệ thống phòng thủ của Lý Thường Kiệt chặt chẽ như bốn ổ khóa liên hoàn. Rừng núi biên ải bào mòn sức hành quân, rồi sông sâu cắt đứt kỵ binh địch. Phía sau là lũy tre chắn bộ binh và thủy quân khóa kín đường biển.",
+      "lines": [
+        {
+          "text": "Hệ thống phòng thủ của Lý Thường Kiệt chặt chẽ như bốn ổ khóa liên hoàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Rừng núi biên ải bào mòn sức hành quân, rồi sông sâu cắt đứt kỵ binh địch.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phía sau là lũy tre chắn bộ binh và thủy quân khóa kín đường biển.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_river_pontoon_bridge",
+      "sceneVariant": "edu_domino_chain_cascade",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "chartHost": {
+        "title": "BỐN TẦNG KHÓA CHẶT ĐẠO QUÂN QUÁCH QUỲ",
+        "subtitle": "Hệ thống phòng thủ chiều sâu từ biên giới về Thăng Long",
+        "bars": [
+          {
+            "label": "1. Rừng núi biên ải",
+            "value": 40,
+            "display": "Tiêu hao hành quân",
+            "color": "#546E7A"
+          },
+          {
+            "label": "2. Dòng sông Như Nguyệt",
+            "value": 72,
+            "display": "Cắt đứt kỵ binh",
+            "color": "#0284C7"
+          },
+          {
+            "label": "3. Lũy đất + tre dày",
+            "value": 95,
+            "display": "Chặn đứng bộ binh",
+            "color": "#B91C1C",
+            "highlight": true
+          },
+          {
+            "label": "4. Thủy quân Đông Kênh",
+            "value": 88,
+            "display": "Khóa đường tiếp tế",
+            "color": "#16A34A"
+          }
+        ]
+      },
+      "durationFrames": 468,
+      "startFrame": 9305
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Năm 1077 — Phòng Tuyến Thép Trên Sông Như Nguyệt",
+      "stage": "binh_than_dock",
+      "shot": "closeup_bust",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Quách Quỳ nóng lòng trông đợi thủy quân nhà Tống chở thuyền và lương thảo vào phối hợp. Nhưng ở cửa biển Đông Kênh, tướng Lý Kế Nguyên đã giăng sẵn trận địa chặn đánh. Thủy binh Tống bị khóa chặt ngoài biển, hoàn toàn không thể hội quân với Quách Quỳ.",
+      "lines": [
+        {
+          "text": "Quách Quỳ nóng lòng trông đợi thủy quân nhà Tống chở thuyền và lương thảo vào phối hợp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng ở cửa biển Đông Kênh, tướng Lý Kế Nguyên đã giăng sẵn trận địa chặn đánh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thủy binh Tống bị khóa chặt ngoài biển, hoàn toàn không thể hội quân với Quách Quỳ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 960,
+          "scale": 1.5,
+          "mood": "determined",
+          "action": "raise_flag",
+          "prop": "flag",
+          "flagText": "ĐÔNG KÊNH",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 22,
+          "label": "Tướng Lý Kế Nguyên"
+        }
+      ],
+      "worldStage": "hist_coastal_estuary_watch",
+      "sceneVariant": "cin_boat_prow_glide",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "river_wind",
+      "foley": [
+        "boom"
+      ],
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "driftX": 26
+        }
+      ],
+      "durationFrames": 506,
+      "startFrame": 9773
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Năm 1077 — Phòng Tuyến Thép Trên Sông Như Nguyệt",
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Mất thủy quân tiếp ứng chẳng khác nào bị chặt mất một cánh tay giữa chiến trường. Quách Quỳ thiếu thuyền lớn để vượt sông, lại chẳng còn nguồn lương chở bằng đường biển. Mười vạn quân Tống mắc kẹt cứng bên bờ bắc, thấy Thăng Long mà chẳng thể tiến.",
+      "lines": [
+        {
+          "text": "Mất thủy quân tiếp ứng chẳng khác nào bị chặt mất một cánh tay giữa chiến trường.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quách Quỳ thiếu thuyền lớn để vượt sông, lại chẳng còn nguồn lương chở bằng đường biển.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mười vạn quân Tống mắc kẹt cứng bên bờ bắc, thấy Thăng Long mà chẳng thể tiến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_monsoon_crossing_ford",
+      "sceneVariant": "edu_balance_scale_tilt",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "scaleMetaphor": {
+        "title": "THẾ CỜ MẮC KẸT BÊN BỜ BẮC SÔNG CẦU",
+        "leftLabel": "Đại Việt: Lũy vững + chủ động đường thủy",
+        "rightLabel": "Quân Tống: Mất thủy binh + cạn lương thực",
+        "tilt": -16
+      },
+      "durationFrames": 496,
+      "startFrame": 10279
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 3: Năm 1077 — Phòng Tuyến Thép Trên Sông Như Nguyệt",
+      "stage": "binh_than_dock",
+      "shot": "split_vs",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "narration": "Quách Quỳ liều mạng đóng bè, hai lần thúc quân vượt sông đánh thẳng vào lũy tre. Toán tiên phong vừa lên bờ nam liền bị quân Đại Việt đánh bật xuống dòng nước xiết. Thua đau, Quách Quỳ phải ra lệnh: ai bàn chuyện vượt sông nữa sẽ bị chém đầu.",
+      "lines": [
+        {
+          "text": "Quách Quỳ liều mạng đóng bè, hai lần thúc quân vượt sông đánh thẳng vào lũy tre.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Toán tiên phong vừa lên bờ nam liền bị quân Đại Việt đánh bật xuống dòng nước xiết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thua đau, Quách Quỳ phải ra lệnh: ai bàn chuyện vượt sông nữa sẽ bị chém đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_tay_ket_river_camp",
+      "sceneVariant": "cin_stealth_ambush_reveal",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "river",
+      "foley": [
+        "whoosh",
+        "boom"
+      ],
+      "splitVs": {
+        "leftBg": "#2A1F1F",
+        "rightBg": "#1B3A2D",
+        "leftTitle": "QUÁCH QUỲ VƯỢT SÔNG",
+        "rightTitle": "PHÒNG TUYẾN BỜ NAM",
+        "badgeText": "CHẶN",
+        "leftActor": {
+          "preset": "yuan_soldier",
+          "label": "Bè gỗ vượt nước xiết",
+          "mood": "sweat_panic",
+          "action": "panic_wave",
+          "prop": "spear",
+          "seed": 24
+        },
+        "rightActor": {
+          "preset": "tran_quoc_toan",
+          "label": "Phản kích khóa chặt",
+          "mood": "angry",
+          "action": "point_up",
+          "prop": "sword",
+          "seed": 25
+        }
+      },
+      "durationFrames": 506,
+      "startFrame": 10775
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "mystery",
+      "narration": "Chương bốn: Đói khát, dịch bệnh và đêm sông Như Nguyệt dậy sóng. Giữa lúc thế trận giằng co nghẹt thở, Lý Thường Kiệt tung đòn đánh thẳng vào tâm lý kẻ thù.",
+      "lines": [
+        {
+          "text": "Chương bốn: Đói khát, dịch bệnh và đêm sông Như Nguyệt dậy sóng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giữa lúc thế trận giằng co nghẹt thở, Lý Thường Kiệt tung đòn đánh thẳng vào tâm lý kẻ thù.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_moonlit_camp_tents",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "ĐÒN TÂM LÝ CHIẾN ĐỈNH CAO",
+        "title": "Chương 4: Đêm Sông Như Nguyệt",
+        "subtitle": "Tiếng thơ thần trong sương mù đánh gục ý chí xâm lược"
+      },
+      "durationFrames": 325,
+      "startFrame": 11281
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng",
+      "stage": "quote_night",
+      "shot": "flashback_sepia",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "narration": "Càng kéo dài, doanh trại bờ bắc càng chìm sâu vào cơn ác mộng. Khí hậu nóng ẩm cùng nguồn nước bẩn khiến dịch bệnh càn quét binh lính nhà Tống. Lương thực vơi cạn từng ngày, nỗi sợ hãi lan rộng khắp cả phòng tuyến đối phương.",
+      "lines": [
+        {
+          "text": "Càng kéo dài, doanh trại bờ bắc càng chìm sâu vào cơn ác mộng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khí hậu nóng ẩm cùng nguồn nước bẩn khiến dịch bệnh càn quét binh lính nhà Tống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lương thực vơi cạn từng ngày, nỗi sợ hãi lan rộng khắp cả phòng tuyến đối phương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "yuan_soldier",
+          "x": 760,
+          "scale": 1.32,
+          "mood": "sweat_panic",
+          "action": "shrug",
+          "prop": "none",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 26,
+          "label": "Binh sĩ Tống kiệt sức"
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 1160,
+          "scale": 1.35,
+          "mood": "angry",
+          "action": "idle",
+          "prop": "scroll",
+          "facing": -1,
+          "showLabel": true,
+          "seed": 27,
+          "label": "Quách Quỳ lo âu"
+        }
+      ],
+      "worldStage": "hist_tot_dong_rain_mud_trap",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "ambience": "crickets_village",
+      "foley": [
+        "page_flip"
+      ],
+      "durationFrames": 468,
+      "startFrame": 11606
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng",
+      "stage": "quote_night",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "mystery",
+      "narration": "Một đêm tối tĩnh mịch, sương mù phủ kín mặt sông Như Nguyệt lạnh lẽo. Chiến lũy bờ nam im phăng phắc, chỉ le lói ánh đèn từ ngôi đền cổ ven sông. Lý Thường Kiệt đang âm thầm chuẩn bị một kế sách xoay chuyển cả cục diện.",
+      "lines": [
+        {
+          "text": "Một đêm tối tĩnh mịch, sương mù phủ kín mặt sông Như Nguyệt lạnh lẽo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chiến lũy bờ nam im phăng phắc, chỉ le lói ánh đèn từ ngôi đền cổ ven sông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lý Thường Kiệt đang âm thầm chuẩn bị một kế sách xoay chuyển cả cục diện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 920,
+          "scale": 1.34,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "scroll",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 28,
+          "label": "Lý Thường Kiệt"
+        }
+      ],
+      "worldStage": "hist_dong_bo_dau_night_wharf",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "river",
+      "foley": [
+        "whoosh"
+      ],
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "driftX": 30
+        }
+      ],
+      "durationFrames": 477,
+      "startFrame": 12074
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng",
+      "stage": "quote_night",
+      "shot": "peephole_pov",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "narration": "Bỗng từ trong đền thờ hai vị thần Trương Hống và Trương Hát, tiếng ngâm vang lên trầm hùng. Âm thanh rền vang xuyên qua lớp sương dày khiến cả hai bờ đều sững sờ. Quân sĩ tin rằng thần linh sông núi nước Nam vừa cất lời phán quyết giữa đêm.",
+      "lines": [
+        {
+          "text": "Bỗng từ trong đền thờ hai vị thần Trương Hống và Trương Hát, tiếng ngâm vang lên trầm hùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Âm thanh rền vang xuyên qua lớp sương dày khiến cả hai bờ đều sững sờ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân sĩ tin rằng thần linh sông núi nước Nam vừa cất lời phán quyết giữa đêm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "linh_gac",
+          "x": 960,
+          "scale": 1.38,
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "torch",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 29,
+          "label": "Người đọc thơ trong đền"
+        }
+      ],
+      "worldStage": "hist_ancestral_temple_incense",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "crickets_village",
+      "foley": [
+        "gong"
+      ],
+      "peepholeLabel": "ĐỀN TRƯƠNG HỐNG · TRƯƠNG HÁT",
+      "durationFrames": 506,
+      "startFrame": 12551
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng",
+      "stage": "quote_night",
+      "shot": "spotlight_stage",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "narration": "Nam quốc sơn hà Nam đế cư, tiệt nhiên định phận tại thiên thư. Như hà nghịch lỗ lai xâm phạm, nhữ đẳng hành khan thủ bại hư. Cớ sao lũ giặc sang xâm phạm, chúng bay sẽ bị đánh tơi bời!",
+      "lines": [
+        {
+          "text": "Nam quốc sơn hà Nam đế cư, tiệt nhiên định phận tại thiên thư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Như hà nghịch lỗ lai xâm phạm, nhữ đẳng hành khan thủ bại hư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cớ sao lũ giặc sang xâm phạm, chúng bay sẽ bị đánh tơi bời!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 960,
+          "scale": 1.44,
+          "mood": "determined",
+          "action": "raise_flag",
+          "prop": "scroll",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 30,
+          "label": "Bản tuyên ngôn đầu tiên"
+        }
+      ],
+      "worldStage": "hist_candlelit_scroll_table",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "ambience": "river_wind",
+      "foley": [
+        "gong",
+        "boom"
+      ],
+      "musicCut": true,
+      "durationFrames": 410,
+      "startFrame": 13057
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng",
+      "stage": "binh_than_dock",
+      "shot": "ots_left",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "narration": "Đòn tâm lý nổ tung ngay giữa đêm tối trên đôi bờ sông Cầu. Bên bờ nam, quân Đại Việt reo hò, sĩ khí bùng cháy ngút trời vì tin trời giúp ta. Bên bờ bắc, quân Tống hoảng loạn, tưởng mình đang chống lại thần linh đất Việt.",
+      "lines": [
+        {
+          "text": "Đòn tâm lý nổ tung ngay giữa đêm tối trên đôi bờ sông Cầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bên bờ nam, quân Đại Việt reo hò, sĩ khí bùng cháy ngút trời vì tin trời giúp ta.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bên bờ bắc, quân Tống hoảng loạn, tưởng mình đang chống lại thần linh đất Việt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_thu_do",
+          "x": 580,
+          "scale": 1.38,
+          "mood": "shocked",
+          "action": "panic_wave",
+          "prop": "none",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 31,
+          "label": "Quách Quỳ hoảng loạn"
+        },
+        {
+          "preset": "yuan_soldier",
+          "x": 1260,
+          "scale": 1.34,
+          "mood": "sweat_panic",
+          "action": "shrug",
+          "prop": "spear",
+          "facing": -1,
+          "showLabel": true,
+          "seed": 32,
+          "label": "Quân Tống rã rời"
+        }
+      ],
+      "worldStage": "hist_watchtower_beacon_fire",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "river_wind",
+      "foley": [
+        "boom"
+      ],
+      "durationFrames": 477,
+      "startFrame": 13467
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng",
+      "stage": "binh_than_dock",
+      "shot": "comic_triptych",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "narration": "Chớp thời cơ địch rúng động, Lý Thường Kiệt tung quân vượt sông đánh úp trong đêm. Chiến thuyền Đại Việt lướt trong sương, ập thẳng vào trại Triệu Tiết bên bờ bắc. Lửa cháy rực trời, đội hình quân Tống tan vỡ và thiệt hại quá nửa binh lực.",
+      "lines": [
+        {
+          "text": "Chớp thời cơ địch rúng động, Lý Thường Kiệt tung quân vượt sông đánh úp trong đêm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chiến thuyền Đại Việt lướt trong sương, ập thẳng vào trại Triệu Tiết bên bờ bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lửa cháy rực trời, đội hình quân Tống tan vỡ và thiệt hại quá nửa binh lực.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_river_torch_armada",
+      "sceneVariant": "cin_comic_3strip_b",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "foley": [
+        "boom",
+        "whoosh"
+      ],
+      "panels": [
+        {
+          "bgColor": "#0F172A",
+          "accentColor": "#38BDF8",
+          "caption": "1. Vượt sông trong sương",
+          "sfxText": "RẼ SÓNG!",
+          "actors": [
+            {
+              "preset": "tran_quoc_toan",
+              "mood": "determined",
+              "action": "point_up",
+              "prop": "sword",
+              "scale": 1.15,
+              "seed": 33
+            }
+          ]
+        },
+        {
+          "bgColor": "#450A0A",
+          "accentColor": "#F97316",
+          "caption": "2. Đột kích doanh trại",
+          "sfxText": "BÙNG!",
+          "actors": [
+            {
+              "preset": "linh_gac",
+              "mood": "angry",
+              "action": "run",
+              "prop": "torch",
+              "scale": 1.14,
+              "seed": 34
+            }
+          ]
+        },
+        {
+          "bgColor": "#1F2937",
+          "accentColor": "#EF4444",
+          "caption": "3. Quân Tống tan vỡ",
+          "sfxText": "CHẠY!",
+          "actors": [
+            {
+              "preset": "yuan_soldier",
+              "mood": "sweat_panic",
+              "action": "panic_wave",
+              "prop": "none",
+              "scale": 1.12,
+              "seed": 35
+            }
+          ]
+        }
+      ],
+      "durationFrames": 487,
+      "startFrame": 13944
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng",
+      "stage": "atlas_studio",
+      "shot": "relation_graph",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "narration": "Thoạt nhìn, nhiều người tưởng trận Như Nguyệt thắng nhờ vài dòng thơ huyền bí. Nhưng gốc rễ nằm ở chuỗi tính toán lạnh lùng của bậc kỳ tài. Phá kho lương trước, khóa chặt thủy bộ, đợi địch kiệt quệ rồi mới chốt hạ bằng tâm lý.",
+      "lines": [
+        {
+          "text": "Thoạt nhìn, nhiều người tưởng trận Như Nguyệt thắng nhờ vài dòng thơ huyền bí.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng gốc rễ nằm ở chuỗi tính toán lạnh lùng của bậc kỳ tài.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phá kho lương trước, khóa chặt thủy bộ, đợi địch kiệt quệ rồi mới chốt hạ bằng tâm lý.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_morning_mist_pine_valley",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "relationGraph": {
+        "title": "BỀ NỔI VÀ GỐC RỄ CHIẾN THẮNG NHƯ NGUYỆT",
+        "nodes": [
+          {
+            "id": "n1",
+            "label": "Bài thơ Nam Quốc Sơn Hà",
+            "role": "Cú chốt hạ tinh thần",
+            "x": 0.5,
+            "y": 0.25,
+            "color": "#F59E0B",
+            "preset": "tran_quoc_toan"
+          },
+          {
+            "id": "n2",
+            "label": "Phá kho lương năm 1075",
+            "role": "Làm chậm và suy yếu giặc",
+            "x": 0.25,
+            "y": 0.65,
+            "color": "#0284C7",
+            "preset": "linh_gac"
+          },
+          {
+            "id": "n3",
+            "label": "Lũy đất tre dài ~100 km",
+            "role": "Bức tường không thể vượt",
+            "x": 0.5,
+            "y": 0.72,
+            "color": "#16A34A",
+            "preset": "gia_no"
+          },
+          {
+            "id": "n4",
+            "label": "Thủy quân khóa Đông Kênh",
+            "role": "Cô lập hoàn toàn Quách Quỳ",
+            "x": 0.75,
+            "y": 0.65,
+            "color": "#B91C1C",
+            "preset": "su_gia_host"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n2",
+            "to": "n1",
+            "label": "Chuẩn bị thế",
+            "color": "#0284C7"
+          },
+          {
+            "from": "n3",
+            "to": "n1",
+            "label": "Bào mòn lực",
+            "color": "#16A34A"
+          },
+          {
+            "from": "n4",
+            "to": "n1",
+            "label": "Cắt tiếp tế",
+            "color": "#B91C1C"
+          }
+        ]
+      },
+      "durationFrames": 468,
+      "startFrame": 14431
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 5: Dùng Biện Sĩ Bàn Hòa — Nước Cờ Ngoại Giao Đỉnh Cao",
+      "stage": "quote_night",
+      "shot": "chapter_card",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Chương năm: Dùng biện sĩ bàn hòa, nước cờ ngoại giao đỉnh cao. Khi nắm trọn ưu thế chiến trường, Lý Thường Kiệt lại chủ động mở ra cánh cửa hòa bình.",
+      "lines": [
+        {
+          "text": "Chương năm: Dùng biện sĩ bàn hòa, nước cờ ngoại giao đỉnh cao.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi nắm trọn ưu thế chiến trường, Lý Thường Kiệt lại chủ động mở ra cánh cửa hòa bình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_truc_lam_yen_tu_pagoda",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "foley": [
+        "gong"
+      ],
+      "chapterCard": {
+        "kicker": "KẾT THÚC CHIẾN TRANH TRONG DANH DỰ",
+        "title": "Chương 5: Dùng Biện Sĩ Bàn Hòa",
+        "subtitle": "Nước cờ cứu sống hàng vạn sinh mạng cả hai bên"
+      },
+      "durationFrames": 315,
+      "startFrame": 14899
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 5: Dùng Biện Sĩ Bàn Hòa — Nước Cờ Ngoại Giao Đỉnh Cao",
+      "stage": "quote_night",
+      "shot": "thought_bubble",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "narration": "Vì sao thắng lớn rồi mà ông không dốc sức tiêu diệt sạch quân Tống? Bởi chiến tranh kéo dài thì chính muôn dân Đại Việt cũng kiệt sức vì máu xương. Ép đại đế quốc Tống vào chân tường bẽ mặt chỉ chuốc lấy cuộc phục thù khốc liệt hơn.",
+      "lines": [
+        {
+          "text": "Vì sao thắng lớn rồi mà ông không dốc sức tiêu diệt sạch quân Tống?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bởi chiến tranh kéo dài thì chính muôn dân Đại Việt cũng kiệt sức vì máu xương.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ép đại đế quốc Tống vào chân tường bẽ mặt chỉ chuốc lấy cuộc phục thù khốc liệt hơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_thang_long_empty_streets",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "thought": {
+        "thinker": {
+          "preset": "tran_quoc_toan",
+          "label": "Lý Thường Kiệt",
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "fan"
+        },
+        "dreamActor": {
+          "preset": "gia_no",
+          "label": "Muôn dân Đại Việt",
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none"
+        },
+        "bubbleText": "Đuổi giặc mà giữ được hòa bình lâu dài mới là thượng sách!",
+        "bubbleStyle": "thought"
+      },
+      "durationFrames": 496,
+      "startFrame": 15214
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 5: Dùng Biện Sĩ Bàn Hòa — Nước Cờ Ngoại Giao Đỉnh Cao",
+      "stage": "binh_than_dock",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Lý Thường Kiệt cử một biện sĩ khéo léo sang doanh trại Quách Quỳ bàn chuyện giảng hòa. Đại Việt hứa không truy kích và giữ trọn thể diện nếu quân Tống lập tức rút về. Chính sử gọi đó là thượng sách dùng biện sĩ bàn hòa, không nhọc tướng mà đỡ tốn máu.",
+      "lines": [
+        {
+          "text": "Lý Thường Kiệt cử một biện sĩ khéo léo sang doanh trại Quách Quỳ bàn chuyện giảng hòa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đại Việt hứa không truy kích và giữ trọn thể diện nếu quân Tống lập tức rút về.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính sử gọi đó là thượng sách dùng biện sĩ bàn hòa, không nhọc tướng mà đỡ tốn máu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "vua_thai_tong",
+          "x": 650,
+          "scale": 1.38,
+          "mood": "happy",
+          "action": "bow",
+          "prop": "scroll",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 36,
+          "label": "Biện sĩ Đại Việt"
+        },
+        {
+          "preset": "tran_thu_do",
+          "x": 1240,
+          "scale": 1.38,
+          "mood": "sweat_panic",
+          "action": "nod",
+          "prop": "imperial_seal",
+          "facing": -1,
+          "showLabel": true,
+          "seed": 37,
+          "label": "Quách Quỳ"
+        }
+      ],
+      "worldStage": "hist_dong_quan_oath_pavilion",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "river_wind",
+      "foley": [
+        "page_flip"
+      ],
+      "durationFrames": 534,
+      "startFrame": 15710
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 5: Dùng Biện Sĩ Bàn Hòa — Nước Cờ Ngoại Giao Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "metaphor_scale",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Quách Quỳ mừng rỡ đồng ý ngay lập tức như người sắp chết đuối vớ được phao. Quân Tống lúc ấy tiến không xong, lui thì sợ bị đánh úp giữa đường rừng. Chỉ trong đêm, đại quân Bắc Tống vội vã cuốn cờ rút về phương bắc trong ê chề.",
+      "lines": [
+        {
+          "text": "Quách Quỳ mừng rỡ đồng ý ngay lập tức như người sắp chết đuối vớ được phao.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân Tống lúc ấy tiến không xong, lui thì sợ bị đánh úp giữa đường rừng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ trong đêm, đại quân Bắc Tống vội vã cuốn cờ rút về phương bắc trong ê chề.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_chi_lang_limestone_gorge",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "scaleMetaphor": {
+        "title": "VÌ SAO QUÁCH QUỲ ĐỒNG Ý RÚT QUÂN NGAY?",
+        "leftLabel": "Lý Thường Kiệt: Mở lối thoát giữ thể diện",
+        "rightLabel": "Quách Quỳ: Hết lương, dịch bệnh, sợ bị diệt",
+        "tilt": -12
+      },
+      "durationFrames": 496,
+      "startFrame": 16244
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 5: Dùng Biện Sĩ Bàn Hòa — Nước Cờ Ngoại Giao Đỉnh Cao",
+      "stage": "quote_night",
+      "shot": "court_tribunal",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Không chỉ thắng trên sông, ngoại giao nhà Lý còn đòi lại trọn vẹn đất đai biên ải. Trong đó có cả vùng châu Quảng Nguyên giàu mỏ vàng ở miền núi phía bắc. Quân sự mở đường, ngoại giao khóa sổ: đó mới là toàn thắng thực sự.",
+      "lines": [
+        {
+          "text": "Không chỉ thắng trên sông, ngoại giao nhà Lý còn đòi lại trọn vẹn đất đai biên ải.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trong đó có cả vùng châu Quảng Nguyên giàu mỏ vàng ở miền núi phía bắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Quân sự mở đường, ngoại giao khóa sổ: đó mới là toàn thắng thực sự.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_stone_stele_turtle_courtyard",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "stamp_slam"
+      ],
+      "tribunal": {
+        "judge": {
+          "preset": "su_gia_host",
+          "label": "Chính Sử Ghi Nhận",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "book"
+        },
+        "accused": {
+          "preset": "tran_quoc_toan",
+          "label": "Lý Thường Kiệt",
+          "mood": "happy",
+          "action": "bow",
+          "prop": "scroll"
+        },
+        "headline": "THƯỢNG SÁCH TRONG BINH PHÁP ĐẠI VIỆT",
+        "verdictBadge": "TOÀN THẮNG VẸN TOÀN"
+      },
+      "durationFrames": 477,
+      "startFrame": 16740
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5: Dùng Biện Sĩ Bàn Hòa — Nước Cờ Ngoại Giao Đỉnh Cao",
+      "stage": "atlas_studio",
+      "shot": "map_pip",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "narration": "Trên bản đồ, biên cương phía bắc Đại Việt giữ yên ổn suốt hơn hai trăm năm sau đó. Từ Thăng Long lên Cao Bằng, Lạng Sơn và dọc bờ biển đều trở lại thái bình. Hàng vạn sinh mạng của cả hai dân tộc được cứu sống nhờ quyết định sáng suốt này.",
+      "lines": [
+        {
+          "text": "Trên bản đồ, biên cương phía bắc Đại Việt giữ yên ổn suốt hơn hai trăm năm sau đó.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ Thăng Long lên Cao Bằng, Lạng Sơn và dọc bờ biển đều trở lại thái bình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hàng vạn sinh mạng của cả hai dân tộc được cứu sống nhờ quyết định sáng suốt này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_imperial_canal_bridge",
+      "sceneVariant": "cin_split_before_after",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "map": {
+        "region": "vietnam",
+        "titleBadge": "ĐẤT NƯỚC THÁI BÌNH HƠN 200 NĂM",
+        "sourceNote": "Bản đồ địa lý minh họa · Chủ quyền Hoàng Sa & Trường Sa",
+        "showVietnamIslands": true,
+        "pins": [
+          {
+            "lon": 105.85,
+            "lat": 21.03,
+            "label": "Thăng Long",
+            "color": "#16A34A"
+          },
+          {
+            "lon": 106.07,
+            "lat": 21.19,
+            "label": "Sông Như Nguyệt",
+            "color": "#0284C7"
+          },
+          {
+            "lon": 106.26,
+            "lat": 22.66,
+            "label": "Quảng Nguyên (Cao Bằng)",
+            "color": "#F59E0B"
+          }
+        ]
+      },
+      "pipHost": {
+        "preset": "su_gia_host",
+        "label": "Bò Sử Gia",
+        "mood": "happy",
+        "action": "nod",
+        "prop": "pointer",
+        "talk": true
+      },
+      "durationFrames": 525,
+      "startFrame": 17217
+    },
+    {
+      "id": "b39",
+      "chapter": "Kết luận",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "narration": "Chiến dịch này để lại ba bài học chiến lược vượt thời gian. Một là chủ động chuẩn bị trước thay vì bị động chờ bão ập đến. Hai là tận dụng địa thế kết hợp tâm lý, ba là biết dừng đúng lúc để giữ hòa bình.",
+      "lines": [
+        {
+          "text": "Chiến dịch này để lại ba bài học chiến lược vượt thời gian.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một là chủ động chuẩn bị trước thay vì bị động chờ bão ập đến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai là tận dụng địa thế kết hợp tâm lý, ba là biết dừng đúng lúc để giữ hòa bình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_binh_ngo_proclamation_platform",
+      "sceneVariant": "edu_three_pillars_temple",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "chalk"
+      ],
+      "chalkboard": {
+        "title": "BA BÀI HỌC VƯỢT THỜI GIAN",
+        "subtitle": "Từ chiến dịch 1075 – 1077 của Thái úy Lý Thường Kiệt",
+        "bullets": [
+          "Chủ động chuẩn bị và đón đầu khủng hoảng từ sớm",
+          "Kết hợp địa thế, hậu cần và sức mạnh tinh thần",
+          "Biết kết thúc xung đột đúng lúc để giữ hòa bình"
+        ],
+        "host": {
+          "preset": "su_gia_host",
+          "label": "Bò Sử Gia",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "durationFrames": 468,
+      "startFrame": 17742
+    },
+    {
+      "id": "b40",
+      "chapter": "Kết luận",
+      "stage": "atlas_studio",
+      "shot": "timeline_scroll",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "narration": "Gần hai trăm năm sau sông Như Nguyệt, triều Trần đối mặt cơn bão còn lớn hơn gấp bội. Đó chính là đế chế Nguyên Mông từng chinh phạt khắp Á Âu. Hãy đón xem cách cha ông viết tiếp hào khí ấy ở các tập sau của Bò Học Lịch Sử.",
+      "lines": [
+        {
+          "text": "Gần hai trăm năm sau sông Như Nguyệt, triều Trần đối mặt cơn bão còn lớn hơn gấp bội.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó chính là đế chế Nguyên Mông từng chinh phạt khắp Á Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hãy đón xem cách cha ông viết tiếp hào khí ấy ở các tập sau của Bò Học Lịch Sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [],
+      "worldStage": "hist_dien_hong_elder_hall",
+      "sceneVariant": "edu_vertical_dynasty_ladder",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "timeline": {
+        "title": "NHỮNG CỘT MỐC BẢO VỆ NƯỚC NHÀ",
+        "nodes": [
+          {
+            "year": "938",
+            "label": "Bạch Đằng — Ngô Quyền",
+            "detail": "Khai sinh kỷ nguyên độc lập"
+          },
+          {
+            "year": "1077",
+            "label": "Như Nguyệt — Lý Thường Kiệt",
+            "detail": "Đánh bại Bắc Tống, vang bài thơ thần",
+            "isHighlight": true
+          },
+          {
+            "year": "1288",
+            "label": "Bạch Đằng — Nhà Trần",
+            "detail": "Ba lần quét sạch giặc Nguyên Mông"
+          },
+          {
+            "year": "1427",
+            "label": "Lam Sơn — Lê Lợi",
+            "detail": "Đánh tan nhà Minh, bình định non sông"
+          }
+        ]
+      },
+      "durationFrames": 506,
+      "startFrame": 18210
+    },
+    {
+      "id": "b41",
+      "chapter": "Kết luận",
+      "stage": "sunset_memorial",
+      "shot": "closeup_bust",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "narration": "Hơn chín trăm năm trôi qua, dòng sông Cầu vẫn lặng lẽ chảy qua mảnh đất Bắc Ninh. Bốn câu thơ Nam quốc sơn hà vẫn sống mãi như bản tuyên ngôn độc lập đầu tiên. Đó là di sản vô giá Lý Thường Kiệt khắc tạc vào trái tim dân tộc.",
+      "lines": [
+        {
+          "text": "Hơn chín trăm năm trôi qua, dòng sông Cầu vẫn lặng lẽ chảy qua mảnh đất Bắc Ninh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bốn câu thơ Nam quốc sơn hà vẫn sống mãi như bản tuyên ngôn độc lập đầu tiên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là di sản vô giá Lý Thường Kiệt khắc tạc vào trái tim dân tộc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "tran_quoc_toan",
+          "x": 960,
+          "scale": 1.46,
+          "mood": "happy",
+          "action": "bow",
+          "prop": "scroll",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 41,
+          "label": "Thái úy Lý Thường Kiệt"
+        }
+      ],
+      "worldStage": "hist_sunset_memorial_altar",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "ambience": "river",
+      "foley": [
+        "gong"
+      ],
+      "durationFrames": 506,
+      "startFrame": 18716
+    },
+    {
+      "id": "b42",
+      "chapter": "Kết luận",
+      "stage": "binh_than_dock",
+      "shot": "spotlight_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "narration": "Cảm ơn bạn đã đi cùng Bò Học Lịch Sử qua đêm sông Như Nguyệt đầy hào khí. Nếu thích tập này, hãy thả tim và nhấn đăng ký kênh để đón tập mới mỗi tuần. Đừng quên bình luận phía dưới khoảnh khắc Lý Thường Kiệt khiến bạn ấn tượng nhất nha!",
+      "lines": [
+        {
+          "text": "Cảm ơn bạn đã đi cùng Bò Học Lịch Sử qua đêm sông Như Nguyệt đầy hào khí.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu thích tập này, hãy thả tim và nhấn đăng ký kênh để đón tập mới mỗi tuần.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đừng quên bình luận phía dưới khoảnh khắc Lý Thường Kiệt khiến bạn ấn tượng nhất nha!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "preset": "su_gia_host",
+          "x": 960,
+          "scale": 1.56,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "flag",
+          "flagText": "BÒ SỬ",
+          "facing": 1,
+          "showLabel": true,
+          "seed": 42,
+          "label": "Bò Sử Gia"
+        }
+      ],
+      "worldStage": "hist_harvest_victory_feast",
+      "sceneVariant": "cin_outro_1",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "ambience": "study_room",
+      "foley": [
+        "pop",
+        "gong"
+      ],
+      "ctaButtons": true,
+      "actorArcs": [
+        {
+          "act2Action": "point_up",
+          "act3Action": "talk",
+          "driftX": -24
+        }
+      ],
+      "durationFrames": 515,
+      "startFrame": 19222
+    }
+  ]
+}

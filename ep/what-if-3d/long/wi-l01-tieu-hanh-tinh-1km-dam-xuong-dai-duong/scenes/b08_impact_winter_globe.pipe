@@ -1,0 +1,27 @@
+# WI-L01 Beat 08: Impact winter — NASA Earth partially enveloped by swirling dark RGBA stratospheric ash shroud (-15 °C)
+smooth(180)
+world(top="#010309", horizon="#050e1c", bottom="#010207", strength=0.42)
+u = frame / max(1, frames)
+
+# Crisp starfield background
+_star = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+inst(_star, name="stars", at=[((rand(i, 13) - 0.5) * 34, 11 + rand(i, 19) * 14, (rand(i, 29) - 0.5) * 22) for i in range(80)])
+
+# Real NASA Earth globe slowly cooling & rotating beneath ash layer
+spin = lerp(-28, 18, u)
+earth = load("earth_sphere.obj") | scale(1.22) | rot(16, -8, spin) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.72, clearcoat=0.05)
+
+# Slightly larger UV sphere shell enveloped in swirling dark stratospheric ash shroud RGBA
+ash = load("ash_shell.obj") | scale(1.22) | rot(12, 6, spin * 1.45 + 25) | mat("snow", texture="earth_ash_shroud_rgba.png", roughness=0.88)
+
+# True silhouette pale icy atmospheric limb halo perpendicular to camera ray!
+frost_rim = torus(1.53, 0.022, segs=80) | rot(90, 0, 0) | move(0.0, 0.16, 0.0) | mat("neon", color="#93c5fd", emission=1.5)
+
+# Subtle cold drifting high-altitude ice-dust wisps
+_dust = sphere(0.026, segs=8, rings=6) | mat("neon", color="#bae6fd", emission=1.0)
+inst(_dust, name="dust", at=[((rand(i, 5) - 0.5) * 6.5, -1.2 + rand(i, 7) * 3.8, (rand(i, 9) - 0.5) * 4.0) for i in range(28)])
+
+camera((lerp(-0.2, 0.2, u), lerp(-4.95, -4.55, u), lerp(0.45, 0.30, u)), (0, 0, 0.0), fov=42)
+light("sun", dir=(0.62, 0.58, -0.45), power=4.6, color="#dbeafe")
+light("sun", dir=(-0.60, 0.55, 0.25), power=1.8, color="#60a5fa")
+render(ground=false, tonemap="aces", bloom=0.28, lens=0.12, spp=12, bounces=5)

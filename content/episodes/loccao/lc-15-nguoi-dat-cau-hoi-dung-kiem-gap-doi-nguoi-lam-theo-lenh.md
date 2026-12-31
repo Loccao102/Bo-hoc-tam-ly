@@ -104,7 +104,7 @@ pause_after: 0.36
 scene: WikiEvidenceBoard
 media: office_meeting_room
 sourceBadge: "HARVARD BUSINESS REVIEW · PROBLEM FRAMING"
-title: "60% thời gian lãng phí trong doanh nghiệp đến từ việc giải cực tốt... sai bài toán"
+title: "Phần lớn thời gian lãng phí ở công sở đến từ việc giải cực tốt... sai bài toán"
 year: "2025"
 quote: "Quản lý bận rộn thường giao vội một đầu việc ('Làm cho anh slide 30 trang này'). Người giỏi không cắm đầu làm ngay — họ hỏi lại để tìm mục tiêu kinh doanh đằng sau yêu cầu đó."
 highlightText: "giải cực tốt... sai bài toán"
@@ -170,7 +170,7 @@ promptLines:
 outputTitle: "CÂU TRẢ LỜI KHIẾN SẾP ĐÁNH GIÁ BẠN Ở TẦM SENIOR"
 outputLines:
   - "✓ Lịch sự, chủ động, không hề mang cảm giác cãi lại sếp"
-  - "✓ Giảm 70% cảnh làm xong bị bắt sửa lại từ đầu"
+  - "✓ Hạn chế tối đa cảnh làm xong bị bắt sửa lại từ đầu"
 source: "Dùng AI làm trợ lý tư duy giúp bạn luôn đi trước 1 bước trong mọi buổi họp!"
 ```
 Nếu chưa quen hỏi ngược sếp sao cho khéo, || cứ dán nguyên tin nhắn giao việc vào câu Prompt này. || Trong ba mươi giây, AI sẽ chỉ ra chỗ mơ hồ và soạn sẵn ba câu hỏi cực kỳ lịch sự để bạn chốt lại trước khi làm.
@@ -179,15 +179,15 @@ Nếu chưa quen hỏi ngược sếp sao cho khéo, || cứ dán nguyên tin nh
 headline: LƯU LẠI ĐỔI CÁCH LÀM VIỆC VỚI SẾP TỪ NGÀY MAI
 kicker: LOC CAO · MÙA 3 · TẬP 15
 pause_after: 0.42
-say_tts: Tôi là Bao. || Lưu tập này lại áp dụng ngay cho buổi nhận việc ngày mai, || hoặc bình luận chữ hỏi để mình gửi mẫu <en>Prompt</en> soi lỗ hổng <en>Brief</en> trong ba mươi giây nhé.
+say_tts: Tôi là Bao. || Thả tim để lưu ba câu hỏi này dùng ngay ngày mai, || bình luận chữ hỏi để mình gửi mẫu <en>Prompt</en> soi lỗ hổng <en>Brief</en> trong ba mươi giây, || và nhấn đăng ký kênh để đón xem tập tiếp theo nhé.
 ```visual
 scene: BaoStoryStage
 media: office_notes_desk
 kicker: "LOC CAO · MÙA 3 · TẬP 15"
 headline: "LƯU NGAY 3 CÂU HỎI QUYỀN LỰC"
-subline: "Bình luận chữ HỎI để nhận Prompt soi lỗ hổng yêu cầu trước khi làm!"
-badge: "SAVE · COMMENT: HỎI"
+subline: "Thả tim · Bình luận chữ HỎI nhận Prompt · Follow kênh nhé!"
+badge: "LIKE · COMMENT: HỎI · FOLLOW"
 widget: ping
 widgetLabel: "NHẬN PROMPT HỎI"
 ```
-Tôi là Bao. Lưu tập này lại áp dụng ngay cho buổi nhận việc ngày mai, hoặc bình luận chữ HỎI để mình gửi mẫu Prompt soi lỗ hổng Brief trong 30 giây nhé.
+Tôi là Bao. Thả tim để lưu 3 câu hỏi này dùng ngay ngày mai, bình luận chữ HỎI để mình gửi mẫu Prompt soi lỗ hổng Brief trong 30 giây, và nhấn đăng ký kênh để đón xem tập tiếp theo nhé.

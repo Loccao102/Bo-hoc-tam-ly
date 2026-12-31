@@ -16,7 +16,9 @@ type LightingMood =
   | "candle_interior"
   | "study_parchment"
   | "cave_fire"
-  | "spring_blossom";
+  | "spring_blossom"
+  | "stadium_floodlight"
+  | "spotlight_gold";
 
 type ArchKind =
   | "none"
@@ -41,7 +43,11 @@ type ArchKind =
   | "forge_shed"
   | "granary"
   | "communal_dinh"
-  | "scholar_pavilion";
+  | "scholar_pavilion"
+  | "stadium_stands"
+  | "goalpost_net"
+  | "trophy_podium"
+  | "locker_room";
 
 type HorizonKind =
   | "karst"
@@ -54,7 +60,8 @@ type HorizonKind =
   | "city_roofs"
   | "banana_bank"
   | "flat_courtyard"
-  | "interior_wall";
+  | "interior_wall"
+  | "stadium_bowl";
 
 type AmbientKind =
   | "rain"
@@ -100,6 +107,14 @@ type PropCluster =
   | "baskets_gossip"
   | "weapon_rack"
   | "wooden_desk"
+  | "floodlights"
+  | "football_pitch_lines"
+  | "confetti_burst"
+  | "score_board"
+  | "press_backdrop"
+  | "gym_weights"
+  | "cafe_table"
+  | "museum_pedestals"
   | "none";
 
 export interface WorldStageRecipe {
@@ -132,6 +147,8 @@ const SKY_GRADIENTS: Record<LightingMood, [string, string, string]> = {
   study_parchment: ["#F7F1E3", "#EDE0C4", "#DFCEAA"],
   cave_fire: ["#140C09", "#2D1810", "#6B2D14"],
   spring_blossom: ["#FCE7F3", "#FDE68A", "#DBEAFE"],
+  stadium_floodlight: ["#090F1E", "#13293D", "#1E3A5F"],
+  spotlight_gold: ["#0F0D0A", "#292014", "#78350F"],
 };
 
 const M = (
@@ -345,6 +362,62 @@ export const WORLD_STAGE_RECIPES: Record<string, WorldStageRecipe> = {
   geo_hai_phong_japan_korea_route: M("dusk_indigo", "ocean_waves", "citadel_wall", "war_junk", "stars", "#1E2D3D", "#2E465E", 355, 0, "#0EA5E9"),
   geo_global_web_five_nodes_night: M("moonlit_night", "ocean_waves", "none", "sand_table", "stars", "#141D2E", "#22314A", 356, 0, "#38BDF8"),
   geo_outro_vietnam_horizon_gold: M("sunset_crimson", "karst", "altar_terrace", "wooden_banners", "lanterns", "#4A3124", "#6E4A36", 357, 0, "#F59E0B"),
+
+  // === SPORTS: Ronaldo Biography (VS-L02 — 26 distinct stages) ===
+  sport_madeira_hill_alley: M("afternoon_amber", "city_roofs", "thatch_hut", "football_pitch_lines", "birds", "#9C7A58", "#BE9972", 401, -0.25, "#DC2626"),
+  sport_madeira_street_pitch: M("noon_warm", "city_roofs", "goalpost_net", "football_pitch_lines", "leaves", "#7B7F85", "#9CA3AF", 402, 0.2, "#EF4444"),
+  sport_funchal_harbor_dawn: M("dawn_mist", "ocean_waves", "none", "dock_posts", "mist", "#364D59", "#4E6E7F", 403, 0, "#F59E0B"),
+  sport_lisbon_academy_gate: M("morning_gold", "city_roofs", "village_gate", "wooden_banners", "birds", "#557A46", "#739E61", 404, -0.15, "#16A34A"),
+  sport_lisbon_dorm_night: M("moonlit_night", "interior_wall", "library_shelves", "wooden_desk", "stars", "#232A38", "#374259", 405, 0.25, "#16A34A"),
+  sport_lisbon_heart_clinic: M("study_parchment", "interior_wall", "locker_room", "abacus_books", "mist", "#DCE6EE", "#EEF4F8", 406, -0.1, "#0284C7"),
+  sport_sporting_alvalade_turf: M("stadium_floodlight", "stadium_bowl", "goalpost_net", "football_pitch_lines", "stars", "#1E6B3A", "#288A4C", 407, 0, "#16A34A"),
+  sport_old_trafford_tunnel: M("candle_interior", "interior_wall", "stadium_stands", "torches", "embers", "#2B1416", "#7F1D1D", 408, 0, "#DC2626"),
+  sport_old_trafford_floodlights: M("stadium_floodlight", "stadium_bowl", "stadium_stands", "floodlights", "rain", "#1B5E2E", "#277D40", 409, -0.2, "#DC2626"),
+  sport_carrington_rain_drill: M("storm_rain", "pine_ridge", "goalpost_net", "football_pitch_lines", "rain", "#244F31", "#326E44", 410, 0.3, "#EF4444"),
+  sport_moscow_2008_rain_pitch: M("storm_rain", "stadium_bowl", "stadium_stands", "floodlights", "rain", "#16422A", "#1E5C3A", 411, 0, "#F8FAFC"),
+  sport_moscow_penalty_spot: M("dusk_indigo", "stadium_bowl", "goalpost_net", "football_pitch_lines", "rain", "#18472D", "#246641", 412, -0.15, "#DC2626"),
+  sport_ballon_dor_gala_2008: M("spotlight_gold", "interior_wall", "trophy_podium", "confetti_burst", "embers", "#1C150E", "#3B2B1C", 413, 0, "#FACC15"),
+  sport_bernabeu_unveiling_white: M("noon_warm", "stadium_bowl", "stadium_stands", "confetti_burst", "petals", "#2A7D43", "#389E56", 414, 0, "#F8FAFC"),
+  sport_el_clasico_night_clash: M("stadium_floodlight", "stadium_bowl", "stadium_stands", "score_board", "stars", "#195930", "#247842", 415, 0.15, "#F59E0B"),
+  sport_madrid_midnight_gym: M("moonlit_night", "interior_wall", "locker_room", "gym_weights", "mist", "#1F242D", "#333C4A", 416, -0.2, "#38BDF8"),
+  sport_madrid_tactical_board: M("study_parchment", "interior_wall", "locker_room", "sand_table", "leaves", "#D4CFC4", "#E8E3D8", 417, 0.2, "#0F172A"),
+  sport_lisbon_decima_2014: M("sunset_crimson", "stadium_bowl", "trophy_podium", "confetti_burst", "embers", "#1E5C33", "#2C7D47", 418, 0, "#FACC15"),
+  sport_paris_euro2016_sideline: M("dusk_indigo", "stadium_bowl", "stadium_stands", "wooden_banners", "fireflies", "#1B5230", "#287344", 419, 0.25, "#15803D"),
+  sport_cardiff_2017_purple_final: M("dusk_indigo", "stadium_bowl", "goalpost_net", "floodlights", "embers", "#2D1B4E", "#5B21B6", 420, -0.1, "#FDE047"),
+  sport_turin_2018_bicycle_stage: M("stadium_floodlight", "stadium_bowl", "goalpost_net", "football_pitch_lines", "stars", "#1B5C35", "#267D49", 421, 0.1, "#FFFFFF"),
+  sport_portugal_red_tunnel: M("lantern_night", "interior_wall", "stadium_stands", "torches", "lanterns", "#3D1214", "#991B1B", 422, 0, "#15803D"),
+  sport_press_conference_flash: M("spotlight_gold", "interior_wall", "locker_room", "press_backdrop", "stars", "#1A2233", "#2C3A57", 423, 0, "#F59E0B"),
+  sport_trophy_museum_gold: M("spotlight_gold", "interior_wall", "trophy_podium", "museum_pedestals", "embers", "#261D12", "#453420", 424, -0.1, "#FACC15"),
+  sport_saudi_desert_stadium: M("noon_scorching", "mountain_gorge", "stadium_stands", "floodlights", "mist", "#C99E5C", "#E3BA78", 425, 0.2, "#FACC15"),
+  sport_legacy_sunset_pitch: M("sunset_crimson", "stadium_bowl", "goalpost_net", "football_pitch_lines", "birds", "#244F2E", "#357043", 426, 0, "#F59E0B"),
+
+  // === SPORTS: Messi Biography (VS-L03 — 26 distinct stages) ===
+  sport_rosario_brick_street: M("afternoon_amber", "city_roofs", "thatch_hut", "football_pitch_lines", "leaves", "#9E6248", "#C27E60", 427, 0.2, "#38BDF8"),
+  sport_grandma_courtyard_warm: M("morning_gold", "banana_bank", "thatch_hut", "cafe_table", "birds", "#B08E6B", "#CFAF8C", 428, -0.25, "#7C3AED"),
+  sport_newells_dirt_pitch: M("noon_scorching", "flat_courtyard", "goalpost_net", "football_pitch_lines", "mist", "#A87B54", "#C9986E", 429, 0.15, "#DC2626"),
+  sport_rosario_hormone_clinic: M("study_parchment", "interior_wall", "locker_room", "wooden_desk", "mist", "#DDE6ED", "#EEF4F7", 430, 0.1, "#0EA5E9"),
+  sport_argentina_crisis_dusk: M("dusk_indigo", "city_roofs", "village_gate", "brazier_smoke", "smoke", "#35323B", "#4F4A59", 431, -0.15, "#94A3B8"),
+  sport_barcelona_napkin_cafe: M("candle_interior", "interior_wall", "market_stalls", "cafe_table", "lanterns", "#5C3B28", "#80543B", 432, -0.2, "#FDE68A"),
+  sport_lamasia_dorm_window: M("moonlit_night", "city_roofs", "scholar_pavilion", "wooden_desk", "stars", "#1E263B", "#303E61", 433, 0.25, "#1D4ED8"),
+  sport_camp_nou_golden_turf: M("morning_gold", "stadium_bowl", "stadium_stands", "football_pitch_lines", "birds", "#1F753D", "#2E9953", 434, 0, "#991B1B"),
+  sport_camp_nou_corner_flag: M("afternoon_amber", "stadium_bowl", "goalpost_net", "wooden_banners", "leaves", "#237841", "#329E58", 435, -0.3, "#1D4ED8"),
+  sport_barca_locker_tactics: M("candle_interior", "interior_wall", "locker_room", "sand_table", "embers", "#1B263B", "#991B1B", 436, 0, "#1D4ED8"),
+  sport_pep_chalkboard_room: M("study_parchment", "interior_wall", "printing_desk", "sand_table", "mist", "#C9C3B4", "#E0DBCE", 437, -0.1, "#38BDF8"),
+  sport_wembley_2011_night: M("stadium_floodlight", "stadium_bowl", "stadium_stands", "floodlights", "stars", "#185730", "#247844", 438, 0.1, "#1D4ED8"),
+  sport_91_goals_scoreboard: M("spotlight_gold", "stadium_bowl", "trophy_podium", "score_board", "embers", "#152238", "#21375C", 439, 0, "#FACC15"),
+  sport_berlin_2015_confetti: M("stadium_floodlight", "stadium_bowl", "trophy_podium", "confetti_burst", "petals", "#1C5934", "#297D4A", 440, 0, "#38BDF8"),
+  sport_maracana_2014_rain: M("storm_rain", "stadium_bowl", "goalpost_net", "floodlights", "rain", "#143B25", "#1D5234", 441, -0.2, "#94A3B8"),
+  sport_metlife_2016_tears: M("moonlit_night", "stadium_bowl", "goalpost_net", "football_pitch_lines", "rain", "#162B30", "#22424A", 442, 0.15, "#38BDF8"),
+  sport_argentina_training_dawn: M("dawn_mist", "paddy_fields", "goalpost_net", "football_pitch_lines", "mist", "#2F6341", "#43855A", 443, -0.1, "#38BDF8"),
+  sport_maracana_2021_copa: M("lantern_night", "stadium_bowl", "trophy_podium", "confetti_burst", "lanterns", "#1B5932", "#287A47", 444, 0, "#38BDF8"),
+  sport_lusail_golden_exterior: M("sunset_crimson", "mountain_gorge", "stadium_stands", "floodlights", "embers", "#5E4627", "#9C7338", 445, 0, "#FACC15"),
+  sport_lusail_kickoff_lights: M("stadium_floodlight", "stadium_bowl", "stadium_stands", "score_board", "stars", "#195C31", "#268046", 446, 0.2, "#38BDF8"),
+  sport_lusail_penalty_drama: M("dusk_indigo", "stadium_bowl", "goalpost_net", "football_pitch_lines", "embers", "#174D2A", "#246E3E", 447, -0.15, "#FACC15"),
+  sport_lusail_gold_confetti: M("spotlight_gold", "stadium_bowl", "trophy_podium", "confetti_burst", "petals", "#1B5430", "#2B7A48", 448, 0, "#FDE047"),
+  sport_buenos_aires_parade: M("noon_warm", "city_roofs", "altar_terrace", "confetti_burst", "birds", "#5B87A6", "#7DAEC9", 449, 0.1, "#38BDF8"),
+  sport_miami_pink_palms: M("spring_blossom", "ocean_waves", "stadium_stands", "floodlights", "petals", "#2A6E57", "#3D9678", 450, -0.2, "#EC4899"),
+  sport_eight_ballons_hall: M("spotlight_gold", "interior_wall", "trophy_podium", "museum_pedestals", "stars", "#1A171C", "#362D3B", 451, 0, "#FDE047"),
+  sport_messi_horizon_twilight: M("dusk_indigo", "stadium_bowl", "goalpost_net", "football_pitch_lines", "fireflies", "#1B4A38", "#2B6E54", 452, 0, "#38BDF8"),
 };
 
 export function hasWorldStage(stageId?: string): boolean {
@@ -434,6 +507,37 @@ const renderHorizon = (kind: HorizonKind, width: number, floorY: number, isDark:
             </g>
           );
         })}
+      </g>
+    );
+  }
+  if (kind === "stadium_bowl") {
+    return (
+      <g>
+        <path
+          d={`M -220 ${floorY} L -220 ${floorY - 260} Q ${width * 0.5 + shift * 0.4} ${floorY - 370} ${width + 220} ${floorY - 260} L ${width + 220} ${floorY} Z`}
+          fill={isDark ? "#131C2B" : "#475569"}
+          stroke={INK}
+          strokeWidth={5}
+        />
+        {[0, 1, 2, 3].map((row) => (
+          <path
+            key={row}
+            d={`M -200 ${floorY - 62 - row * 50} Q ${width * 0.5 + shift * 0.4} ${floorY - 118 - row * 52} ${width + 200} ${floorY - 62 - row * 50}`}
+            fill="none"
+            stroke={isDark ? "#2A3A54" : "#94A3B8"}
+            strokeWidth={6}
+            strokeDasharray="16 10"
+            opacity={0.78}
+          />
+        ))}
+        {/* Roof rim glow */}
+        <path
+          d={`M -220 ${floorY - 260} Q ${width * 0.5 + shift * 0.4} ${floorY - 370} ${width + 220} ${floorY - 260}`}
+          fill="none"
+          stroke={isDark ? "#FEF08A" : "#E2E8F0"}
+          strokeWidth={5}
+          opacity={0.45}
+        />
       </g>
     );
   }
@@ -587,6 +691,64 @@ const renderArch = (kind: ArchKind, x: number, floorY: number, accent: string, i
           <line x1={120} y1={-195} x2={120} y2={0} stroke="#5C3A21" strokeWidth={12} />
         </g>
       );
+    case "stadium_stands":
+      return (
+        <g transform={`translate(${x}, ${floorY})`}>
+          <rect x={-320} y={-230} width={640} height={230} fill={isDark ? "#1E293B" : "#64748B"} stroke={INK} strokeWidth={6} />
+          {[0, 1, 2, 3].map((tier) => (
+            <g key={tier}>
+              <rect x={-306} y={-50 - tier * 46} width={612} height={32} fill={tier % 2 === 0 ? accent : isDark ? "#0F172A" : "#475569"} opacity={tier % 2 === 0 ? 0.55 : 0.85} />
+              <line x1={-316} y1={-52 - tier * 46} x2={316} y2={-52 - tier * 46} stroke={INK} strokeWidth={3.5} />
+            </g>
+          ))}
+          <path d="M -360 -226 L 0 -298 L 360 -226 Z" fill={isDark ? "#0F172A" : "#334155"} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        </g>
+      );
+    case "goalpost_net":
+      return (
+        <g transform={`translate(${x}, ${floorY - 8})`}>
+          {/* Back net mesh */}
+          <rect x={-210} y={-190} width={420} height={190} fill="rgba(255,255,255,0.08)" stroke="#E2E8F0" strokeWidth={2.5} />
+          {Array.from({ length: 11 }).map((_, i) => (
+            <line key={`nv-${i}`} x1={-190 + i * 38} y1={-190} x2={-190 + i * 38} y2={0} stroke="#E2E8F0" strokeWidth={1.6} opacity={0.48} />
+          ))}
+          {Array.from({ length: 6 }).map((_, i) => (
+            <line key={`nh-${i}`} x1={-210} y1={-160 + i * 32} x2={210} y2={-160 + i * 32} stroke="#E2E8F0" strokeWidth={1.6} opacity={0.48} />
+          ))}
+          {/* Outer frame posts */}
+          <path d="M -220 0 L -220 -202 L 220 -202 L 220 0" fill="none" stroke={INK} strokeWidth={22} strokeLinejoin="round" strokeLinecap="round" />
+          <path d="M -220 0 L -220 -202 L 220 -202 L 220 0" fill="none" stroke="#F8FAFC" strokeWidth={13} strokeLinejoin="round" strokeLinecap="round" />
+        </g>
+      );
+    case "trophy_podium":
+      return (
+        <g transform={`translate(${x}, ${floorY - 6})`}>
+          {/* Stage arch backdrop */}
+          <path d="M -220 0 L -220 -220 Q 0 -310 220 -220 L 220 0 Z" fill={isDark ? "#1C1917" : "#334155"} stroke={accent} strokeWidth={6} />
+          {/* Three-step podium */}
+          <rect x={-190} y={-56} width={116} height={56} fill={isDark ? "#292524" : "#64748B"} stroke={INK} strokeWidth={5} />
+          <rect x={-74} y={-96} width={148} height={96} fill={accent} stroke={INK} strokeWidth={5} />
+          <rect x={74} y={-44} width={116} height={44} fill={isDark ? "#292524" : "#64748B"} stroke={INK} strokeWidth={5} />
+          {/* Trophy silhouette center */}
+          <path d="M -24 -96 L -12 -140 L -34 -176 L 34 -176 L 12 -140 L 24 -96 Z" fill="#FACC15" stroke={INK} strokeWidth={4.5} strokeLinejoin="round" />
+          <circle cx={0} cy={-186} r={14} fill="#FEF08A" stroke={INK} strokeWidth={3.5} />
+        </g>
+      );
+    case "locker_room":
+      return (
+        <g transform={`translate(${x}, ${floorY})`}>
+          <rect x={-280} y={-320} width={560} height={320} fill={isDark ? "#1E293B" : "#CBD5E1"} stroke={INK} strokeWidth={6} />
+          {Array.from({ length: 5 }).map((_, i) => (
+            <g key={i} transform={`translate(${-250 + i * 104}, -290)`}>
+              <rect x={0} y={0} width={88} height={270} rx={6} fill={isDark ? "#0F172A" : "#E2E8F0"} stroke={INK} strokeWidth={4} />
+              <rect x={12} y={24} width={64} height={92} rx={4} fill={accent} opacity={0.72} stroke={INK} strokeWidth={3} />
+              <line x1={18} y1={142} x2={70} y2={142} stroke={INK} strokeWidth={3} />
+              <line x1={18} y1={158} x2={70} y2={158} stroke={INK} strokeWidth={3} />
+            </g>
+          ))}
+          <rect x={-292} y={-52} width={584} height={22} rx={4} fill="#78350F" stroke={INK} strokeWidth={4} />
+        </g>
+      );
     default:
       return null;
   }
@@ -716,6 +878,122 @@ const renderProps = (kind: PropCluster, width: number, floorY: number, frame: nu
           ))}
         </g>
       );
+    case "floodlights":
+      return (
+        <g>
+          {[width * 0.12, width * 0.88].map((fx, i) => (
+            <g key={i} transform={`translate(${fx}, ${floorY - 8})`}>
+              <line x1={0} y1={0} x2={i === 0 ? 18 : -18} y2={-420} stroke={INK} strokeWidth={14} />
+              <line x1={0} y1={0} x2={i === 0 ? 18 : -18} y2={-420} stroke="#475569" strokeWidth={8} />
+              <rect x={(i === 0 ? 18 : -18) - 42} y={-448} width={84} height={42} rx={6} fill="#1E293B" stroke={INK} strokeWidth={4} />
+              {[0, 1, 2].map((b) => (
+                <circle key={b} cx={(i === 0 ? 18 : -18) - 24 + b * 24} cy={-427} r={9} fill="#FEF9C3" />
+              ))}
+              <polygon
+                points={`${(i === 0 ? 18 : -18) - 36},-406 ${(i === 0 ? 18 : -18) + 36},-406 ${i === 0 ? 290 : 120},0 ${i === 0 ? -100 : -290},0`}
+                fill="#FEF9C3"
+                opacity={0.07}
+              />
+            </g>
+          ))}
+        </g>
+      );
+    case "football_pitch_lines":
+      return (
+        <g opacity={0.85}>
+          <line x1={-120} y1={floorY + 18} x2={width + 120} y2={floorY + 18} stroke="#FFFFFF" strokeWidth={5} />
+          <ellipse cx={width * 0.5} cy={floorY + 62} rx={170} ry={34} fill="none" stroke="#FFFFFF" strokeWidth={5} />
+          <circle cx={width * 0.5} cy={floorY + 62} r={8} fill="#FFFFFF" />
+        </g>
+      );
+    case "confetti_burst":
+      return (
+        <g>
+          {Array.from({ length: 24 }).map((_, i) => {
+            const cx = ((i * 83 + seed * 29) % (width - 80)) + 40;
+            const cy = ((frame * (2.6 + (i % 3) * 0.8) + i * 71) % (floorY + 60));
+            const colors = ["#FACC15", "#FFFFFF", "#38BDF8", "#F97316", "#EC4899"];
+            return (
+              <rect
+                key={i}
+                x={cx}
+                y={cy}
+                width={12}
+                height={6}
+                rx={1.5}
+                fill={colors[i % colors.length]}
+                transform={`rotate(${frame * 3 + i * 32} ${cx + 6} ${cy + 3})`}
+                opacity={0.88}
+              />
+            );
+          })}
+        </g>
+      );
+    case "score_board":
+      return (
+        <g transform={`translate(${width * 0.5}, ${floorY - 310})`}>
+          <rect x={-165} y={-52} width={330} height={104} rx={12} fill="#0F172A" stroke="#FACC15" strokeWidth={6} />
+          <rect x={-145} y={-32} width={290} height={64} rx={6} fill="#1E293B" />
+          <line x1={0} y1={-32} x2={0} y2={32} stroke="#FACC15" strokeWidth={3} strokeDasharray="6 6" />
+          <circle cx={-72} cy={0} r={18} fill="#38BDF8" opacity={0.4} />
+          <circle cx={72} cy={0} r={18} fill="#EF4444" opacity={0.4} />
+        </g>
+      );
+    case "press_backdrop":
+      return (
+        <g transform={`translate(${width * 0.5}, ${floorY - 12})`}>
+          <rect x={-260} y={-250} width={520} height={250} fill="#1E293B" stroke={INK} strokeWidth={5} />
+          {[0, 1, 2].map((r) =>
+            [0, 1, 2, 3].map((c) => (
+              <rect
+                key={`${r}-${c}`}
+                x={-228 + c * 122}
+                y={-220 + r * 72}
+                width={90}
+                height={42}
+                rx={6}
+                fill={(r + c) % 2 === 0 ? "#F59E0B" : "#38BDF8"}
+                opacity={0.28}
+              />
+            ))
+          )}
+        </g>
+      );
+    case "gym_weights":
+      return (
+        <g>
+          {[width * 0.2, width * 0.8].map((gx, i) => (
+            <g key={i} transform={`translate(${gx}, ${floorY - 10})`}>
+              <line x1={-66} y1={-28} x2={66} y2={-28} stroke="#94A3B8" strokeWidth={8} />
+              <circle cx={-56} cy={-28} r={28} fill="#18181B" stroke={INK} strokeWidth={4} />
+              <circle cx={56} cy={-28} r={28} fill="#18181B" stroke={INK} strokeWidth={4} />
+              <circle cx={-56} cy={-28} r={10} fill="#475569" />
+              <circle cx={56} cy={-28} r={10} fill="#475569" />
+            </g>
+          ))}
+        </g>
+      );
+    case "cafe_table":
+      return (
+        <g transform={`translate(${width * 0.24}, ${floorY - 6})`}>
+          <rect x={-70} y={-78} width={140} height={14} rx={4} fill="#FEF3C7" stroke={INK} strokeWidth={4} />
+          <line x1={0} y1={-64} x2={0} y2={0} stroke="#451A03" strokeWidth={12} />
+          <ellipse cx={0} cy={0} rx={44} ry={8} fill="#292524" stroke={INK} strokeWidth={3} />
+          <rect x={-32} y={-98} width={22} height={20} rx={3} fill="#FFFFFF" stroke={INK} strokeWidth={3} />
+        </g>
+      );
+    case "museum_pedestals":
+      return (
+        <g>
+          {[width * 0.19, width * 0.81].map((px, i) => (
+            <g key={i} transform={`translate(${px}, ${floorY - 8})`}>
+              <rect x={-42} y={-110} width={84} height={110} fill="#292524" stroke="#FACC15" strokeWidth={4} />
+              <circle cx={0} cy={-142} r={22} fill="#FACC15" stroke={INK} strokeWidth={4} />
+              <rect x={-52} y={-180} width={104} height={70} rx={6} fill="rgba(255,255,255,0.12)" stroke="#E2E8F0" strokeWidth={2.5} />
+            </g>
+          ))}
+        </g>
+      );
     default:
       return null;
   }
@@ -801,7 +1079,9 @@ export const ToonWorldStage: React.FC<{
     recipe.mood === "cave_fire" ||
     recipe.mood === "dusk_indigo" ||
     recipe.mood === "sunset_crimson" ||
-    recipe.mood === "dawn_mist";
+    recipe.mood === "dawn_mist" ||
+    recipe.mood === "stadium_floodlight" ||
+    recipe.mood === "spotlight_gold";
   const accent = recipe.accentHex || "#F59E0B";
   const gradId = `tws-${recipe.seed}`;
   const prog = Math.min(1, localFrame / Math.max(1, durationFrames));

@@ -1,0 +1,43 @@
+# WI-L02 Beat 05: Snow-covered frozen skyscraper canyon at -73 °C with icy frost fog & blowing snow
+smooth(36)
+world(top="#0a1628", horizon="#2a4663", bottom="#0b1729", strength=1.12, fog=0.022, fog_height=18, fog_color="#1e3a54")
+snow(amount=1.6, size=1.0, wind=(6.5, 0.8, -0.8), gust=0.45, drift=0.9)
+u = frame / max(1, frames)
+
+# Snow-blanketed frozen avenue & deep snowdrifts piled along sidewalks
+ground_ice = box(80, 16, 0.25, at=(10, 0, -0.10)) | mat("snow", color="#cde4f5", subsurface=0.45, sss_radius=0.08, roughness=0.42)
+drift_n = box(80, 5.2, 0.72, at=(10, 8.8, 0.18)) | bevel(top_rim, 0.35, segs=3) | mat("snow", color="#dbeafe", subsurface=0.48, roughness=0.52)
+drift_s = box(80, 5.2, 0.68, at=(10, -8.8, 0.16)) | bevel(top_rim, 0.32, segs=3) | mat("snow", color="#d0e5f7", subsurface=0.48, roughness=0.52)
+ice_patch = box(14, 7.5, 0.04, at=[(2, 0, 0.04), (16, 0.5, 0.04)]) | mat("plastic", color="#38bdf8", roughness=0.08, clearcoat=0.95)
+
+# Frost-encrusted skyscrapers with only a handful of dying warm emergency windows
+def _ftower(name, x, y, w, d, h, lit_p) = [
+  inst(box(w, d, h, z0=0) | mat("windows", scale=1/2.8, bay=0.82, lit=lit_p, color="#5f7e99", color2="#e0f2fe", wear=0.55, grime=0.65), at=(x, y, 0), name=name + "_w"),
+  inst(box(w + 0.32, d + 0.32, 0.58, z0=h - 0.05) | bevel(top_rim, 0.14, segs=2) | mat("snow", color="#e0f2fe", subsurface=0.45, roughness=0.55), at=(x, y, 0), name=name + "_cap")
+]
+
+_ftower("fn1", -12, 15.5, 7.4, 6.4, 21, 0.08)
+_ftower("fn2", -2, 15.0, 8.0, 6.8, 28, 0.12)
+_ftower("fn3", 8.5, 15.5, 7.6, 6.5, 24, 0.06)
+_ftower("fn4", 19, 15.0, 8.4, 7.0, 32, 0.14)
+_ftower("fn5", 30, 15.5, 7.8, 6.6, 26, 0.05)
+_ftower("fs1", -10, -15.5, 7.2, 6.2, 20, 0.06)
+_ftower("fs2", 2, -16.0, 8.0, 6.6, 24, 0.09)
+_ftower("fb1", 10, 34, 12.0, 9.5, 36, 0.10)
+_ftower("fb2", -6, 35, 11.0, 9.0, 30, 0.07)
+
+# Frosted streetlamps with pale cyan emergency glow
+_lamp = join(cyl(0.08, 6.4, z0=0, segs=10), box(0.32, 1.4, 0.14, at=(0, -0.65, 6.4))) | mat("steel", color="#64748b", roughness=0.5)
+_bulb = box(0.28, 0.65, 0.06, at=(0, -1.0, 6.32)) | mat("neon", color="#bae6fd", emission=3.4)
+_lpts = [(-10 + i * 10, 7.2, 0.25) for i in range(5)]
+inst(_lamp, name="flamp", at=_lpts)
+inst(_bulb, name="fbulb", at=_lpts)
+
+# Snow-buried abandoned cars along the frozen canyon
+_fcar = join(box(3.8, 1.75, 0.72, z0=0.35), box(2.0, 1.55, 0.60, at=(-0.2, 0, 1.0))) | bevel(top_rim, 0.18, segs=2) | mat("snow", color="#d8ebfa", subsurface=0.42, roughness=0.55)
+inst(_fcar, name="fcars", at=[(-6.5, -2.6, 0.0), (3.5, 2.8, 0.0), (12.0, -2.9, 0.0)])
+
+camera((lerp(-13.5, -9.8, u), lerp(-5.5, -4.4, u), lerp(2.6, 3.3, u)), (9.0, 8.5, 6.8), fov=50)
+light("sun", dir=(0.45, 0.70, -0.52), power=4.6, color="#bae6fd")
+light("area", at=(-4.0, -10.0, 9.0), look=(6.0, 8.0, 4.0), size=8.0, power=1600, color="#7dd3fc")
+render(ground=false, tonemap="aces", bloom=0.26, lens=0.14, spp=10, bounces=5)

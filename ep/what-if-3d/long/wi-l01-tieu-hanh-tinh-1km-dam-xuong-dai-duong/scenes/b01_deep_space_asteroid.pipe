@@ -1,0 +1,32 @@
+# WI-L01 Beat 01: Craggy 1 km carbonaceous asteroid hurtling toward photorealistic NASA Blue Marble Earth in deep space
+smooth(180)
+world(top="#01030a", horizon="#040b18", bottom="#010207", strength=0.45)
+u = frame / max(1, frames)
+
+# Crisp multi-layered deep space starfield
+_star_s = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+_star_w = sphere(0.052, segs=8, rings=6) | mat("neon", color="#fef3c7")
+inst(_star_s, name="stars_c", at=[((rand(i, 11) - 0.5) * 38, 12 + rand(i, 17) * 16, (rand(i, 23) - 0.5) * 24) for i in range(85)])
+inst(_star_w, name="stars_w", at=[((rand(i, 31) - 0.5) * 36, 14 + rand(i, 37) * 14, (rand(i, 41) - 0.5) * 22) for i in range(28)])
+
+# Photorealistic NASA Blue Marble Earth on right-midground with true silhouette atmospheric limb halo
+earth = load("earth_sphere.obj") | scale(1.55) | rot(18, -12, lerp(-40, 12, u)) | move(2.25, 3.2, -0.15) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.68, clearcoat=0.06)
+atmos = torus(1.94, 0.026, segs=80) | rot(90, 0, -20) | move(2.25, 3.32, -0.15) | mat("neon", color="#38bdf8", emission=2.1)
+
+# Craggy cratered 1 km asteroid framed cleanly inside left-foreground, tumbling toward Earth
+ast_pos = (lerp(-1.55, -0.35, ease(u, "in")), lerp(-0.95, 0.45, ease(u, "in")), lerp(0.32, 0.08, ease(u, "in")))
+asteroid = load("asteroid_1km.obj") | scale(1.12) | rot(lerp(12, 48, u), lerp(-18, 32, u), lerp(8, 76, u)) | move(ast_pos[0], ast_pos[1], ast_pos[2]) | mat("plastic", texture="asteroid_albedo.jpg", bump_tex="asteroid_bump.jpg", bump=0.55, roughness=0.88)
+
+# Trailing micro-boulders accompanying the asteroid
+_debris = sphere(0.055, segs=10, rings=8) | mat("plastic", texture="asteroid_albedo.jpg", roughness=0.92)
+inst(_debris, name="rocklets", at=[(ast_pos[0] - 0.85 - rand(i, 5) * 1.1, ast_pos[1] - 0.35 + (rand(i, 7) - 0.5) * 1.0, ast_pos[2] + 0.14 + (rand(i, 9) - 0.5) * 0.75) for i in range(14)])
+
+# Subtle orange incoming trajectory dotted curve
+_traj = sphere(0.026, segs=8, rings=6) | mat("neon", color="#fb923c", emission=2.6)
+inst(_traj, name="traj", at=[(lerp(ast_pos[0] + 0.62, 1.05, i / 9.0), lerp(ast_pos[1] + 0.32, 2.05, i / 9.0), lerp(ast_pos[2] - 0.04, -0.10, i / 9.0)) for i in range(10)])
+
+camera((lerp(-0.25, 0.0, u), lerp(-6.6, -5.9, u), lerp(0.45, 0.28, u)), (0.30, 1.15, 0.04), fov=45)
+light("sun", dir=(0.68, 0.56, -0.42), power=7.0, color="#fff7e6")
+light("sun", dir=(-0.62, 0.50, 0.28), power=1.9, color="#60a5fa")
+light("point", at=(-2.6, -2.8, 1.6), power=300, color="#fed7aa")
+render(ground=false, tonemap="aces", bloom=0.30, lens=0.10, spp=12, bounces=5)

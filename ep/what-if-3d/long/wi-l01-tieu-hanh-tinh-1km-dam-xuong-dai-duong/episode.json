@@ -1,0 +1,120 @@
+{
+  "id": "WI-L01",
+  "channel": "what-if-3d",
+  "format": "long",
+  "brand": "What If 3D",
+  "voice": "Hải Đăng",
+  "voice_speed": 1.08,
+  "title": "Điều Gì Xảy Ra Nếu Tiểu Hành Tinh Rộng 1 Km Đâm Thẳng Xuống Đại Dương?",
+  "next_hook": "Bình luận kịch bản thảm họa vũ trụ bạn muốn tụi mình giả lập 3D ở tập tiếp theo!",
+  "beats": [
+    {
+      "id": "b01",
+      "kicker": "GIÂY 0 · TIẾP CẬN TỪ KHÔNG GIAN SÂU",
+      "headline": "Khối Đá Carbon Rộng 1 Km Lao Thẳng Về Trái Đất",
+      "stat": "VẬN TỐC 72.000 KM/H",
+      "sfx_cue": "space_pulse",
+      "narration": "Một tiểu hành tinh rộng một cây số nghe có vẻ nhỏ bé giữa đại dương bao la. Nhưng khi khối đá nặng hơn một nghìn tỷ tấn này lao về phía Trái Đất với vận tốc bảy mươi hai nghìn cây số mỗi giờ, nó mang nguồn năng lượng gấp hàng chục nghìn lần quả bom mạnh nhất lịch sử.",
+      "bob_script": "scenes/b01_deep_space_asteroid.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b02",
+      "kicker": "GIÂY 3 · XÉ TOẠC BẦU KHÍ QUYỂN",
+      "headline": "Sóng Xung Kích Plasma Nung Chảy Cả Tầng Mây",
+      "stat": "NHIỆT ĐỘ 15.000 °C",
+      "sfx_cue": "firestorm_wind",
+      "narration": "Chỉ ba giây sau khi chạm đỉnh khí quyển, lớp không khí phía trước bị nén cực đại đến mức phát sáng như một mặt trời thu nhỏ. Nhiệt độ vọt lên mười lăm nghìn độ C, kéo theo vệt khói và hơi nước bốc cháy rực đỏ ngang bầu trời đại dương.",
+      "bob_script": "scenes/b02_plasma_reentry.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b03",
+      "kicker": "GIÂY 0.5 SAU VA CHẠM · HỐ SÔI KHỔNG LỒ",
+      "headline": "Đại Dương Bị Khoét Trống Một Miệng Hố Rộng 8 Km",
+      "stat": "HỐ NƯỚC SÂU 4 KM",
+      "sfx_cue": "asteroid_rumble",
+      "narration": "Ngay khoảnh khắc chạm mặt nước, toàn bộ khối nước biển sâu bốn cây số tại điểm rơi bị bốc hơi trong chớp mắt. Sóng xung kích thổi văng hàng tỷ tấn nước sang hai bên, mở ra một miệng hố sôi sục rộng tới tám cây số giữa lòng đại dương.",
+      "bob_script": "scenes/b03_ocean_impact_crater.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b04",
+      "kicker": "GIÂY 2 · VỠ TOẠC ĐÁY BIỂN",
+      "headline": "Sóng Chấn Động Xuyên Thủng Lớp Vỏ Bazan Đại Dương",
+      "stat": "ĐỘNG ĐẤT 8.5 ĐỘ",
+      "sfx_cue": "asteroid_rumble",
+      "narration": "Không chỉ mặt nước gánh chịu cú sốc, năng lượng va chạm còn đâm xuyên thẳng xuống lớp vỏ bazan dưới đáy biển. Những mảng đá khổng lồ bị hất tung lên như mảnh kính vỡ, kích hoạt một trận động đất cực mạnh lan khắp thềm lục địa.",
+      "bob_script": "scenes/b04_seabed_crust_shatter.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b05",
+      "kicker": "PHÚT THỨ 15 · LAN TRUYỀN TRÊN BIỂN SÂU",
+      "headline": "Những Vòng Siêu Sóng Thần Đua Nhau Ra Bốn Phương",
+      "stat": "TỐC ĐỘ 800 KM/H",
+      "sfx_cue": "ocean_roar",
+      "narration": "Khi thành hố nước đổ sập ngược vào trong, hàng loạt vòng sóng thần đồng tâm bùng nổ và phóng đi khắp đại dương với vận tốc ngang máy bay phản lực. Ngoài khơi sóng còn thấp, nhưng khi tiến vào vùng nước nông gần bờ, năng lượng dồn nén khiến chúng dựng đứng thành bức tường nước.",
+      "bob_script": "scenes/b05_megatsunami_open_sea.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b06",
+      "kicker": "GIỜ THỨ 2 · BỜ BIỂN THẤT THỦ",
+      "headline": "Siêu Sóng Thần Cao Hàng Chục Mét Nhấn Chìm Đô Thị",
+      "stat": "SÓNG CAO 40-100 M",
+      "sfx_cue": "ocean_roar",
+      "narration": "Hai giờ sau cú va chạm, siêu sóng thần ập thẳng vào các siêu đô thị ven biển trong cơn mưa xối xả. Cầu treo, đê chắn sóng và những tòa tháp cao tầng lập tức chìm trong làn nước đục cuộn xoáy cùng bọt trắng mù mịt.",
+      "bob_script": "scenes/b06_coastal_city_tsunami.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b07",
+      "kicker": "GIỜ THỨ 4 · MƯA THIÊN THẠCH NGƯỢC",
+      "headline": "Đá Nóng Chảy Bắn Lên Quỹ Đạo Rồi Rơi Trở Lại",
+      "stat": "MƯA ĐÁ 1.200 °C",
+      "sfx_cue": "firestorm_wind",
+      "narration": "Tưởng thế đã hết, nhưng hàng triệu mảnh đất đá nóng chảy bị hất tung lên rìa không gian nay bắt đầu rơi ngược xuống bầu khí quyển. Cả bầu trời đêm rực sáng như mưa lửa, biến những dãy núi và tuyến đường ven bờ thành biển nhiệt.",
+      "bob_script": "scenes/b07_ejecta_fire_sky.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b08",
+      "kicker": "MÙA ĐÔNG VA CHẠM · NĂM THỨ 1",
+      "headline": "Màn Tro Bụi Tầng Bình Lưu Chặn Đứng Ánh Mặt Trời",
+      "stat": "NHIỆT ĐỘ -15 °C",
+      "sfx_cue": "ice_crack",
+      "narration": "Trong những tháng tiếp theo, hơi nước muối và bụi mịn bị đẩy lên tận tầng bình lưu, cuốn thành màn mây đen bao trùm toàn cầu. Ánh nắng mặt trời suy giảm nghiêm trọng, khiến nhiệt độ trung bình Trái Đất lao dốc và mùa màng toàn thế giới đứng trước bờ vực đóng băng.",
+      "bob_script": "scenes/b08_impact_winter_globe.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b09",
+      "kicker": "LÁ CHẮN PHÒNG THỦ HÀNH TINH",
+      "headline": "Con Người Đã Có Thể Đẩy Lệch Quỹ Đạo Tiểu Hành Tinh",
+      "stat": "SỨ MỆNH DART",
+      "sfx_cue": "space_pulse",
+      "narration": "Tin vui là kịch bản này hoàn toàn có thể ngăn chặn nếu chúng ta phát hiện sớm. Những tàu vũ trụ va chạm động năng như sứ mệnh DART chỉ cần đẩy lệch nhẹ vài mi li mét mỗi giây từ cách xa hàng triệu cây số cũng đủ cứu cả hành tinh. Hãy nhấn thích, bình luận ý tưởng tiếp theo và đăng ký kênh nhé!",
+      "bob_script": "scenes/b09_planetary_defense_dart.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    }
+  ]
+}

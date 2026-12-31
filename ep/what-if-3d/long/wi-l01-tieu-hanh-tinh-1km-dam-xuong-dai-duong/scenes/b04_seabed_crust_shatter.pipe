@@ -1,0 +1,38 @@
+# WI-L01 Beat 04: Real drop() physics fracturing dark basalt seabed crust blocks upward over glowing shock fissure
+smooth(28)
+world(top="#040d18", horizon="#0c2238", bottom="#030812", strength=0.90, fog=0.022, fog_height=12, fog_color="#0b243b")
+u = frame / max(1, frames)
+
+# Dark abyssal oceanic basalt bedrock floor + glowing incandescent magma shock fissure
+floor = box(26, 26, 0.5, at=(0, 0, -0.25)) | mat("plastic", texture="seabed_basalt_tex.jpg", roughness=0.78)
+magma_core = cyl(2.65, 0.14, at=(0, 0, 0.04), segs=36) | mat("neon", color="#ff6b1a", emission=5.2)
+magma_center = cyl(1.35, 0.18, at=(0, 0, 0.05), segs=28) | mat("neon", color="#fef08a", emission=7.0)
+
+# Glowing underwater shockwave pressure ring expanding across the crust
+shock_r = lerp(2.2, 6.2, ease(u, "out"))
+shock = torus(shock_r, 0.075, segs=64) | move(0, 0, 0.18) | mat("neon", color="#38bdf8", emission=2.8)
+
+# Surrounding intact fractured seabed shelf ridges for strong depth framing
+_shelf = box(3.2, 2.4, 0.85) | bevel(all, 0.12) | mat("plastic", texture="seabed_basalt_tex.jpg", roughness=0.82)
+inst(_shelf, name="shelf", at=[(-7.2, 4.5, 0.35), (7.0, 5.2, 0.45), (-8.5, -1.5, 0.30), (8.2, -2.2, 0.35), (0.5, 7.8, 0.55)])
+
+# 88 fractured dark basalt crust blocks erupting via real drop() physics!
+_slab_a = box(0.68, 0.56, 0.34) | bevel(all, 0.04) | mat("plastic", texture="seabed_basalt_tex.jpg", roughness=0.80, vary=0.35)
+_pts_inner = [((1.45 + 0.65 * (i % 2)) * cos(radians(i * 15)), (1.45 + 0.65 * (i % 2)) * sin(radians(i * 15)), 0.24 + 0.38 * int(i / 24)) for i in range(48)]
+_pts_outer = [((2.85 + 0.72 * (i % 3)) * cos(radians(i * 9 + 6)), (2.85 + 0.72 * (i % 3)) * sin(radians(i * 9 + 6)), 0.22 + 0.36 * (i % 2)) for i in range(40)]
+inst(_slab_a, name="basalt_a", at=_pts_inner)
+inst(_slab_a, name="basalt_b", at=_pts_outer)
+
+# Subtle glowing molten droplets & rising bubbles
+_spark = sphere(0.08, segs=10, rings=8) | mat("neon", color="#fb923c", emission=3.8)
+inst(_spark, name="embers", at=[(cos(radians(i * 30)) * (1.2 + rand(i, 3) * 2.4), sin(radians(i * 30)) * (1.2 + rand(i, 5) * 2.4), 0.7 + rand(i, 7) * 2.8) for i in range(18)])
+
+drop("basalt_a", density=2700, speed=(0.0, 0.0, 5.8), spin=(1.6, 1.4, 0.9), bounce=0.22, friction=0.62)
+drop("basalt_b", density=2700, speed=(0.0, 0.0, 3.6), spin=(1.1, 1.8, 1.2), bounce=0.20, friction=0.65)
+
+cam_a = lerp(-26, 22, u)
+camera((8.2 * sin(radians(cam_a)), -8.2 * cos(radians(cam_a)), lerp(3.1, 4.0, u)), (0, 0, 1.05), fov=46)
+light("point", at=(0, 0, 1.6), power=2400, color="#fb923c", radius=0.6)
+light("sun", dir=(0.35, 0.55, -0.72), power=3.2, color="#38bdf8")
+light("area", at=(-5.5, -6.5, 6.2), look=(0, 0, 0.8), size=5.0, power=950, color="#7dd3fc")
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.14, spp=10, bounces=5)

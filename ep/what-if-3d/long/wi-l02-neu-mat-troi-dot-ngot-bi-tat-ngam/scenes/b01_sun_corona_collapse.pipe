@@ -1,0 +1,27 @@
+# WI-L02 Beat 01: Blazing turbulent UV-textured solar photosphere & organic corona glow dimming/collapsing
+smooth(180)
+world(top="#010207", horizon="#090610", bottom="#010206", strength=0.34)
+u = frame / max(1, frames)
+
+# Deep space starfield
+_star = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+inst(_star, name="stars", at=[((rand(i, 11) - 0.5) * 38, 12 + rand(i, 17) * 16, (rand(i, 23) - 0.5) * 24) for i in range(95)])
+
+# Turbulent solar photosphere sphere (slowly cooling & contracting slightly over animation)
+sun_s = lerp(1.18, 0.94, ease(u, "in"))
+sun_em = lerp(3.4, 1.35, ease(u, "in"))
+sun_body = load("sun_sphere.obj") | scale(sun_s) | rot(10, -14, lerp(0, 48, u)) | mat("plastic", texture="sun_photosphere_tex.jpg", emissive="#ff8c2a", emission=sun_em, roughness=0.45)
+
+# Dramatic arched magnetic solar flare prominence loops erupting cleanly off the limb
+flare_a = arc_tube((0, 0, 0), 0.62, 0.48, start=-10, end=190, r=0.052) | rot(90, 12, 18) | move(1.50 * sun_s, -0.15, 0.42) | mat("neon", color="#fb923c", emission=lerp(4.4, 1.1, u))
+flare_b = arc_tube((0, 0, 0), 0.56, 0.42, start=-10, end=190, r=0.044) | rot(90, -16, -155) | move(-1.42 * sun_s, -0.10, -0.35) | mat("neon", color="#fde047", emission=lerp(3.6, 0.8, u))
+flare_c = arc_tube((0, 0, 0), 0.50, 0.38, start=-10, end=190, r=0.036) | rot(90, 68, 45) | move(0.32 * sun_s, -0.10, 1.48 * sun_s) | mat("neon", color="#f97316", emission=lerp(3.2, 0.7, u))
+
+# Sparse drifting solar plasma embers fading outward
+_ember = sphere(0.032, segs=8, rings=6) | mat("neon", color="#fb923c", emission=2.2)
+inst(_ember, name="embers", at=[(cos(radians(i * 15)) * (2.15 + rand(i, 3) * 1.1), -0.3 + (rand(i, 5) - 0.5) * 1.2, sin(radians(i * 15)) * (2.05 + rand(i, 7) * 0.9)) for i in range(24)])
+
+camera((lerp(-0.35, 0.4, u), lerp(-6.8, -6.0, u), lerp(0.45, 0.22, u)), (0, 0, 0), fov=44)
+light("point", at=(0, -3.2, 1.2), power=1200, color="#ffb86c", radius=0.9)
+light("sun", dir=(0.45, 0.72, -0.35), power=2.2, color="#fed7aa")
+render(ground=false, tonemap="aces", bloom=0.46, lens=0.12, spp=12, bounces=5)

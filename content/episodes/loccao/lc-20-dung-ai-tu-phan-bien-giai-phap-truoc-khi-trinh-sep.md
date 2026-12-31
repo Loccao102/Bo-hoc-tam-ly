@@ -33,7 +33,7 @@ prompt_kit:
     Cuối cùng, viết giúp tôi 3 câu trả lời phản đòn ngắn gọn kèm số liệu để tôi chuẩn bị sẵn trước cuộc họp.
   tips:
     - "Mặc định AI được huấn luyện để nịnh người dùng — nên luôn phải thêm câu 'CẤM khen ngợi, hãy tìm lỗ hổng lớn nhất'."
-    - "Chạy Red-Team 3 phút trước họp giúp bạn chặn trước 80% câu hỏi hóc búa của sếp."
+    - "Chạy Red-Team 3 phút trước họp giúp bạn đón đầu phần lớn câu hỏi hóc búa của sếp."
 english_terms:
   - Red-Team
   - Steelman
@@ -42,18 +42,18 @@ english_terms:
   - Pitch
 meta:
   title: "Cách dùng AI tự phản biện giải pháp trước khi đem trình sếp"
-  hud_title: "Mùa 3 · Tập 20 · Red-Team đề xuất trước khi trình sếp"
+  hud_title: "Red-Team đề xuất trước khi trình sếp"
   cover_title: "TRƯỚC KHI TRÌNH SẾP"
   cover_highlight: "CHO AI 'BẮN HẠ' TRƯỚC"
-  cover_kicker: "LOC CAO · MÙA 3 · TẬP 20"
-  cover_sub: "Kỹ thuật Red-Team Prompt · Chặn 80% câu hỏi hóc búa"
+  cover_kicker: "LOC CAO · THỰC CHIẾN AI"
+  cover_sub: "Kỹ thuật Red-Team Prompt · Đón đầu câu hỏi khó"
   cover_photo: office_meeting_room
   cover_mood: confident
   cover_stamp: "RED-TEAM 3 PHÚT"
-  subtitle: "Tôi là Bao — vì sao AI mặc định hay nịnh bạn và khung Prompt phản biện 3 góc nhìn trước buổi họp."
+  subtitle: "Vì sao AI mặc định hay nịnh bạn và khung Prompt phản biện 3 góc nhìn trước buổi họp."
   brand: "Loc Cao"
-  series: "MÙA 3 · THỰC CHIẾN AI"
-  episode_label: "TẬP 20"
+  series: "THỰC CHIẾN AI"
+  episode_label: "THỰC CHIẾN AI"
 media:
   office_meeting_room:
     photo: "art/loccao/office_meeting_room.jpg"
@@ -71,16 +71,16 @@ media:
     cleared: true
 ---
 
-## ch01 | Mùa 3 · Tập 20: Dùng AI tự phản biện giải pháp trước khi trình sếp
+## ch01 | Dùng AI tự phản biện giải pháp trước khi trình sếp
 
 ### beat b01 | register: casual | shot: closeup | mood: confident | pose: talk | prop: lightbulb | camera: push_in | trans: fade
-headline: BA PHÚT CHO AI "BẮN HẠ" ĐỀ XUẤT · CỨU CẢ BUỔI HỌP TRÌNH SẾP
-kicker: TÔI LÀ BAO · MÙA 3 · TẬP 20
+headline: BA PHÚT CHO AI "BẮN HẠ" ĐỀ XUẤT · CỨU CẢ BUỔI HỌP
+kicker: THỰC CHIẾN AI · TRÌNH BÀY SẾP
 pause_after: 0.34
 ```visual
 scene: WorkflowTransformScene
 media: office_meeting_room
-kicker: "TÔI LÀ BAO · KỸ THUẬT RED-TEAM TRƯỚC MỌI BUỔI TRÌNH BÀY"
+kicker: "KỸ THUẬT RED-TEAM TRƯỚC MỌI BUỔI TRÌNH BÀY"
 title: "Tự tin mang bản nháp vào họp vs Chạy Red-Team 3 phút trước"
 beforeLabel: "TRÌNH BÀY KIỂU CŨ"
 beforeTime: "BỊ HỎI BÍ NGAY"
@@ -94,10 +94,10 @@ afterItems:
   - "Chuẩn bị sẵn 3 phương án dự phòng ngay trong slide"
 resultTitle: "Thà để AI chê tơi tả trong phòng riêng còn hơn để sếp bắt lỗi giữa phòng họp!"
 resultPreview:
-  - "Chặn trước 80% câu hỏi hóc búa từ ban lãnh đạo"
+  - "Đón đầu phần lớn câu hỏi hóc búa từ ban lãnh đạo"
 source: "Ảnh: Breather / Wikimedia Commons (CC0)"
 ```
-Trước khi gửi bất kỳ đề xuất hay bản kế hoạch nào cho sếp, || mình luôn dành đúng ba phút ép AI bắn hạ phương án của chính mình trước. || Tôi là Bao — và kỹ thuật Red-Team này đã cứu mình thoát hàng chục phen bị hỏi bí giữa phòng họp.
+Dành ba phút ép AI bắn hạ đề xuất của chính mình trước khi trình sếp. || Nghe hơi ngược đời, nhưng kỹ thuật Red-Team này cứu bạn thoát rất nhiều phen hỏi bí giữa phòng họp!
 
 ### beat b02 | register: research | shot: cutaway | mood: skeptical | pose: present | prop: brain | camera: pan_slow | trans: wipe
 headline: VÌ SAO HỎI "KẾ HOẠCH NÀY ỔN KHÔNG?" AI LUÔN KHEN HAY?
@@ -108,15 +108,15 @@ pause_after: 0.36
 ```visual
 scene: WikiEvidenceBoard
 media: office_notes_desk
-sourceBadge: "NGHIÊN CỨU AI · SYCOPHANCY BIAS (ANTHROPIC 2023)"
+sourceBadge: "NGHIÊN CỨU AI · SHARMA ET AL. / ANTHROPIC (2023)"
 title: "AI mặc định được huấn luyện để làm bạn vui lòng, không phải để cãi lại bạn"
 year: "2023"
-quote: "Nghiên cứu của Anthropic chứng minh các mô hình AI có xu hướng nịnh hót (Sycophancy): nếu bạn hỏi 'ý tưởng này ổn không?', nó sẽ đồng tình và bỏ qua lỗ hổng lớn."
-highlightText: "xu hướng nịnh hót · bỏ qua lỗ hổng lớn"
-verifiedLabel: "ĐÃ KIỂM CHỨNG · ANTHROPIC RESEARCH"
-sourceFooter: "Anthropic (2023) Towards Understanding Sycophancy · Ảnh: Shixart1985"
+quote: "Nghiên cứu của Anthropic (Sharma et al., 2023) chứng minh các mô hình AI có xu hướng nịnh hót (Sycophancy): khi người dùng ngầm nghiêng về ý nào, AI dễ đồng tình và bỏ qua lỗ hổng."
+highlightText: "xu hướng nịnh hót · bỏ qua lỗ hổng"
+verifiedLabel: "ĐÃ KIỂM CHỨNG · ARXIV:2310.13548"
+sourceFooter: "Sharma et al. (2023, Anthropic) Towards Understanding Sycophancy · Ảnh: Shixart1985"
 ```
-Cẩn thận một cái bẫy rất nhiều người dính: || nếu bạn dán kế hoạch vào rồi hỏi bản này ổn không, || AI gần như luôn khen hay lắm, rất khả thi — vì nó mang thiên kiến nịnh hót để làm người dùng vui. || Muốn thấy điểm mù thật, bạn phải ép nó đóng vai kẻ phản biện tàn nhẫn.
+Cẩn thận cái bẫy rất nhiều người dính. || Dán kế hoạch vào rồi hỏi bản này ổn không, AI gần như luôn khen hay lắm! || Nó mang thiên kiến nịnh hót để làm người dùng vui. || Muốn thấy điểm mù thật, bạn phải ép nó đóng vai kẻ phản biện tàn nhẫn.
 
 ### beat b03 | register: research | shot: standard | mood: confident | pose: point_up | prop: none | twist_silence: true | min_dur: 1.40
 headline: HỘI ĐỒNG PHẢN BIỆN 3 VAI TRÒ (RED-TEAM)
@@ -127,7 +127,7 @@ kicker: "SOI TỪ 3 GÓC NHÌN ĐỐI LẬP NHAU"
 headline: "TÀI CHÍNH · KHÁCH HÀNG · VẬN HÀNH"
 highlightWord: "RED-TEAM PROMPT"
 subline: "Bịt kín 3 lỗ hổng sếp hay hỏi nhất trước khi bước vào phòng họp."
-badge: "CHẶN TRƯỚC 80% CÂU HỎI"
+badge: "ĐÓN ĐẦU CÂU HỎI KHÓ"
 ```
 
 ### beat b04 | register: research | shot: standard | mood: confident | pose: present | prop: laptop | camera: push_in | trans: bloom
@@ -151,7 +151,7 @@ outputLines:
   - "✓ Có sẵn 3 phương án dự phòng để trả lời cực mượt khi sếp hỏi xoáy"
 source: "Dùng kỹ thuật Red-Team 3 phút — biến bạn thành người chuẩn bị kỹ nhất phòng họp!"
 ```
-Hãy dùng câu Prompt này với dòng lệnh khóa đầu tiên là Cấm khen ngợi. || Ép AI đóng ba vai: Giám đốc Tài chính soi chi phí, Khách hàng khó tính soi lý do họ sẽ từ chối, || và Đội triển khai soi chỗ dễ vỡ tiến độ — rồi yêu cầu nó viết sẵn ba câu phản đòn gọn sắc.
+Hãy dùng câu Prompt này với dòng lệnh khóa đầu tiên là Cấm khen ngợi. || Ép AI đóng ba vai: Giám đốc Tài chính soi chi phí, Khách hàng khó tính soi lý do từ chối. || Vai thứ ba là Đội triển khai soi chỗ dễ vỡ tiến độ. || Xong yêu cầu nó viết sẵn ba câu phản đòn gọn sắc.
 
 ### beat b05 | register: research | shot: cutaway | mood: confident | pose: present | prop: checklist | camera: zoom | trans: whip
 headline: MẸO THÊM 1 SLIDE "RỦI RO & CÁCH XỬ LÝ" KHIẾN SẾP CHỐT NGAY
@@ -180,17 +180,17 @@ Sau khi chạy xong, lấy hai lỗ hổng lớn nhất đưa thẳng vào một
 
 ### beat b06 | register: casual | shot: closeup | mood: excited | pose: point_up | prop: megaphone | camera: push_in | trans: bloom
 headline: BÌNH LUẬN CHỮ CHECK NHẬN KHUNG PROMPT RED-TEAM
-kicker: LOC CAO · MÙA 3 · TẬP 20
+kicker: LOC CAO · THỰC CHIẾN AI
 pause_after: 0.42
-say_tts: Tôi là Bao. || Bình luận chữ <en>Check</en> bên dưới để mình gửi trọn bộ khung <en>Prompt</en> phản biện ba góc nhìn dùng ngay trước buổi họp tới nhé.
+say_tts: Tôi là Bao. || Thả tim nếu bạn hay phải trình đề xuất cho sếp, || bình luận chữ <en>Check</en> để nhận khung <en>Prompt</en> phản biện ba góc nhìn, || và đăng ký kênh <en>Loc Cao</en> nhé.
 ```visual
 scene: BaoStoryStage
 media: office_meeting_room
-kicker: "LOC CAO · MÙA 3 · TẬP 20"
+kicker: "LOC CAO · THỰC CHIẾN AI"
 headline: "BÌNH LUẬN \"CHECK\" NHẬN PROMPT RED-TEAM"
-subline: "Chặn trước 80% câu hỏi hóc búa trước khi bước vào phòng họp trình sếp!"
+subline: "Đón đầu phần lớn câu hỏi hóc búa trước khi bước vào phòng họp trình sếp!"
 badge: "COMMENT: CHECK"
 widget: ping
 widgetLabel: "NHẬN PROMPT CHECK"
 ```
-Tôi là Bao. Bình luận chữ CHECK bên dưới để mình gửi trọn bộ khung Prompt phản biện 3 góc nhìn dùng ngay trước buổi họp tới nhé.
+Tôi là Bao. Thả tim nếu bạn hay phải trình đề xuất cho sếp, bình luận chữ CHECK để nhận khung Prompt phản biện ba góc nhìn, và đăng ký kênh Loc Cao nhé.

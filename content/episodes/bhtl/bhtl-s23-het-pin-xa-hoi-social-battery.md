@@ -23,10 +23,10 @@ english_terms:
   - Check
 meta:
   title: "\"Hết pin xã hội\" (Social Battery): Tại sao đi cà phê với đúng hội bạn thân mà về phòng vẫn sập nguồn?"
-  hud_title: "BHTL-S23 · Hết Pin Xã Hội"
+  hud_title: "Hết Pin Xã Hội"
   cover_title: "ĐI CHƠI VỚI BẠN THÂN RÕ VUI · SAO VỀ PHÒNG VẪN SẬP NGUỒN?"
   cover_highlight: "HẾT PIN XÃ HỘI!"
-  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S23"
+  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   cover_sub: "Leikas & Ilmarinen (2017, N = 48 · 2.328 lượt đo · Journal of Personality)"
   cover_photo: coffee_friends
   cover_photo_caption: "Buổi cà phê vui hết nấc cùng bạn thân — nhưng 3 tiếng sau não vẫn bất ngờ sập nguồn · Wikimedia Commons"
@@ -35,7 +35,7 @@ meta:
   subtitle: "Nghiên cứu 2.328 lượt đo chứng minh: Người hướng ngoại cũng sập nguồn đúng 3 giờ sau!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
-  episode_label: "BHTL-S23"
+  episode_label: "TẬP NGẮN"
 media:
   coffee_friends:
     photo: "art/experiments/coffee_friends.jpg"
@@ -64,7 +64,7 @@ media:
 
 ### beat b01 | register: casual | shot: closeup | mood: exhausted | pose: exhausted | prop: none | camera: push_in | trans: fade
 headline: QUẨY HẾT MÌNH VỚI BẠN THÂN · VỀ TỚI PHÒNG CHỈ MUỐN TẮT NGUỒN?
-kicker: CẢNH QUEN CỦA HỘI SẬP PIN · BHTL-S23
+kicker: CẢNH QUEN CỦA HỘI SẬP PIN
 ```visual
 scene: HostStage
 media: coffee_friends
@@ -151,8 +151,8 @@ Muốn xin về sớm hay cần một tối im lặng nằm dài nghe nhạc ch�
 
 ### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
 headline: CỤC PIN XÃ HỘI CỦA BẠN TRỤ ĐƯỢC MẤY TIẾNG LÀ ĐÒI ĐI VỀ?
-kicker: BÒ HỌC TÂM LÝ · TẬP S23
+kicker: BÒ HỌC TÂM LÝ · TẬP NGẮN
 ```visual
 scene: HostStage
 ```
-Bình luận thật lòng bên dưới xem cục pin xã hội của bạn trụ được bao nhiêu tiếng: một tiếng, ba tiếng, hay vừa bước vô quán đã thấy báo pin yếu rồi? Tag nhẹ đứa bạn hay rủ đi tăng hai vào cho nó hiểu nỗi lòng nha!
+Cục pin xã hội của bạn trụ được bao nhiêu tiếng: một tiếng, ba tiếng, hay vừa bước vô quán đã báo pin yếu rồi? Thả tim nếu bạn cùng hội, bình luận con số thật lòng kèm tag đứa bạn hay rủ đi tăng hai, và nhớ đăng ký Bò Học Tâm Lý để không bỏ lỡ tập tới nha!

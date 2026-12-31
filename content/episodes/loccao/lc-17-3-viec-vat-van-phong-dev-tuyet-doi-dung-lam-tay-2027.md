@@ -16,7 +16,7 @@ story_arc: result_first_demo
 tone: builder_direct
 cta_mode: save_prompt
 packaging:
-  title_yt: "3 việc vặt văn phòng & Dev tuyệt đối đừng làm bằng tay năm 2027 (Tiết kiệm 5 giờ/tuần)"
+  title_yt: "3 việc vặt văn phòng & Dev tuyệt đối đừng làm bằng tay năm 2027 (Tiết kiệm tới 5 giờ/tuần)"
   title_tiktok: "2027 rồi đừng làm tay 3 việc vặt này nữa — giao máy chạy mất đúng 60 giây ⚡"
   pin_comment: "Lưu tập này lại áp dụng ngay tuần này — bình luận chữ SKIP để Bao gửi 3 câu Prompt tự động hóa 3 việc này nhé 👇"
   next_episode_hook: "Tập sau: Phỏng vấn 2027 không còn hỏi lý thuyết suông nữa — họ test cái gì?"
@@ -41,18 +41,18 @@ english_terms:
   - Edge Case
 meta:
   title: "3 việc vặt văn phòng/dev tuyệt đối đừng làm tay năm 2027"
-  hud_title: "Mùa 3 · Tập 17 · 3 việc vặt cấm làm tay 2027"
+  hud_title: "3 việc vặt cấm làm tay 2027"
   cover_title: "3 VIỆC VẶT 2027"
   cover_highlight: "TUYỆT ĐỐI ĐỪNG LÀM TAY"
-  cover_kicker: "LOC CAO · MÙA 3 · TẬP 17"
-  cover_sub: "Tiết kiệm 5 giờ/tuần cho cả dân Văn phòng lẫn Dev"
+  cover_kicker: "LOC CAO · THỰC CHIẾN AI"
+  cover_sub: "Ước tính tiết kiệm 3–5 giờ/tuần cho dân Văn phòng & Dev"
   cover_photo: coding_laptop
   cover_mood: confident
-  cover_stamp: "TIẾT KIỆM 5H/TUẦN"
-  subtitle: "Tôi là Bao — 3 việc vặt đang đốt 5 tiếng mỗi tuần và cách giao máy xử lý sạch trong 60 giây."
+  cover_stamp: "TIẾT KIỆM HÀNG GIỜ"
+  subtitle: "3 việc vặt đang đốt vài tiếng mỗi tuần và cách giao máy xử lý sạch trong 60 giây."
   brand: "Loc Cao"
-  series: "MÙA 3 · THỰC CHIẾN AI"
-  episode_label: "TẬP 17"
+  series: "THỰC CHIẾN AI"
+  episode_label: "THỰC CHIẾN AI"
 media:
   coding_laptop:
     photo: "art/loccao/coding_laptop.jpg"
@@ -70,46 +70,46 @@ media:
     cleared: true
 ---
 
-## ch01 | Mùa 3 · Tập 17: 3 việc vặt tuyệt đối đừng làm tay năm 2027
+## ch01 | 3 việc vặt tuyệt đối đừng làm tay năm 2027
 
 ### beat b01 | register: casual | shot: closeup | mood: confident | pose: talk | prop: stopwatch | camera: push_in | trans: fade
-headline: NĂM TIẾNG MỖI TUẦN ĐANG BỐC HƠI VÀO 3 VIỆC VẶT NÀY
-kicker: TÔI LÀ BAO · MÙA 3 · TẬP 17
+headline: ĐỪNG GÕ TAY 3 VIỆC VẶT ĐỐT HÀNG GIỜ MỖI TUẦN NÀY
+kicker: THỰC CHIẾN AI · VĂN PHÒNG & DEV
 pause_after: 0.34
 ```visual
 scene: WorkflowTransformScene
 media: coding_laptop
-kicker: "TÔI LÀ BAO · TIẾT KIỆM 5 GIỜ MỖI TUẦN CHO VĂN PHÒNG & DEV"
-title: "Làm thủ công từng dòng vs Giao máy chạy trong 60 giây"
+kicker: "THỰC CHIẾN AI · VĂN PHÒNG & DEV"
+title: "Làm thủ công từng dòng vs Giao máy chạy nhanh hơn hẳn"
 beforeLabel: "LÀM BẰNG TAY"
-beforeTime: "5 GIỜ / TUẦN"
+beforeTime: "ƯỚC TÍNH 3–5H/TUẦN"
 beforeItems:
   - "Gõ lại từng con số từ ảnh chụp / PDF vào Excel"
   - "Gộp tay 10 file báo cáo & lọc dòng trùng lặp"
   - "Ngồi viết tay tài liệu hướng dẫn & bộ ca kiểm thử"
 afterLabel: "CHẠY SCRIPT + AI"
-afterTime: "60 GIÂY"
+afterTime: "VÀI PHÚT"
 afterItems:
   - "Kéo thả ảnh/PDF trích thẳng sang bảng CSV sạch"
-  - "1 đoạn Apps Script gộp sạch 10 file trong 3 giây"
+  - "1 đoạn Apps Script gộp sạch 10 file trong vài giây"
   - "Tự sinh bộ ca kiểm thử biên & tài liệu 1 trang"
-resultTitle: "1 năm có 52 tuần — tiết kiệm 5 giờ/tuần là bạn lấy lại trọn 1 tháng làm việc!"
+resultTitle: "Tiết kiệm vài giờ mỗi tuần là bạn lấy lại cả chục ngày làm việc mỗi năm!"
 resultPreview:
   - "Dân không biết code vẫn chạy được nhờ Google Apps Script"
 source: "Ảnh: Crew / Wikimedia Commons (CC0)"
 ```
-Năm tiếng mỗi tuần — || tương đương trọn một tháng làm việc mỗi năm — || đang bốc hơi chỉ vì bạn vẫn làm bằng tay đúng ba việc vặt này. || Tôi là Bao — và bước sang năm hai nghìn không trăm hai bảy, tuyệt đối đừng gõ tay ba thứ sau nữa.
+Đừng làm bằng tay ba việc vặt này nữa. || Bạn có thể đang đốt ba đến năm tiếng mỗi tuần chỉ vì lặp lại thao tác cũ. || Bước sang năm hai nghìn không trăm hai bảy, giao ngay ba thứ này cho máy chạy.
 
 ### beat b02 | register: research | shot: standard | mood: confident | pose: present | prop: checklist | camera: pan_slow | trans: wipe
 headline: 3 VIỆC VẶT PHẢI GIAO HẲN CHO MÁY CHẠY NGAY TUẦN NÀY
 kicker: DANH SÁCH 3 VIỆC CẤM LÀM TAY
-stamp: "CẮT 90% THỜI GIAN"
+stamp: "TIẾT KIỆM HÀNG GIỜ"
 stamp_tone: teal
 pause_after: 0.36
 ```visual
 scene: ActionChecklistMotion
 kicker: "ÁP DỤNG CHO CẢ DÂN VĂN PHÒNG, KẾ TOÁN LẪN LẬP TRÌNH VIÊN"
-title: "3 việc vặt giao máy làm nhanh gấp 50 lần"
+title: "3 việc vặt giao máy làm gọn trong vài phút"
 items:
   - step: "01"
     title: "Gõ lại số từ ảnh chụp hóa đơn / PDF vào Excel"
@@ -125,7 +125,7 @@ items:
     badge: "TEST & DOCS"
 footerNote: "Nguyên tắc: Bất cứ việc gì có quy luật rõ ràng và lặp quá 2 lần — hãy viết 1 script dùng mãi mãi!"
 ```
-Việc một: gõ tay từng dòng số từ ảnh chụp hóa đơn hay file PDF sang Excel — || thả thẳng vào AI xuất sang bảng CSV rồi kiểm tra lại đúng dòng tổng cộng, xong trong ba mươi giây. || Việc hai: dọn dữ liệu bẩn và gộp hàng chục file báo cáo tuần — || nhờ AI viết một đoạn Google Apps Script chạy một chạm. || Việc ba: viết tay tài liệu hướng dẫn và các ca kiểm thử lặp lại.
+Việc một: đừng gõ lại số từ ảnh hóa đơn hay file PDF sang Excel. || Thả thẳng vào AI xuất bảng CSV, rồi kiểm tra lại đúng dòng tổng cộng. || Việc hai: dọn dữ liệu bẩn và gộp file báo cáo tuần. || Nhờ AI viết một đoạn Google Apps Script chạy một chạm là sạch gọn. || Việc ba: đưa code hoặc quy trình cho AI sinh sẵn tài liệu và ca kiểm thử mẫu.
 
 ### beat b03 | register: research | shot: standard | mood: confident | pose: point_up | prop: none | twist_silence: true | min_dur: 1.40
 headline: KHÔNG BIẾT CODE VẪN CHẠY ĐƯỢC SCRIPT TRONG 2 PHÚT
@@ -167,7 +167,7 @@ nodes:
 outputSummary: "Từ tuần sau trở đi, việc từng tốn 2 tiếng thứ Sáu chỉ còn đúng 1 cú bấm chuột!"
 source: "Google Workspace Apps Script · Ảnh: Pixel.la / Wikimedia Commons (CC0)"
 ```
-Kể cả bạn chưa từng viết một dòng code nào, || chỉ cần nhân bản một file Google Sheets dự phòng, || mô tả bằng tiếng Việt tên cột cần dọn và gộp để AI viết đoạn Google Apps Script, || rồi dán vào mục Tiện ích mở rộng bấm Chạy là xong.
+Kể cả chưa từng viết một dòng code nào, bạn vẫn làm được trong hai phút. || Nhân bản một file Google Sheets dự phòng trước cho an toàn. || Mô tả bằng tiếng Việt tên cột cần lọc và gộp để AI viết đoạn Google Apps Script. || Dán vào mục Tiện ích mở rộng, bấm Chạy là xong.
 
 ### beat b05 | register: research | shot: standard | mood: confident | pose: present | prop: checklist | camera: zoom | trans: wipe
 headline: MẪU PROMPT NHỜ AI VIẾT SCRIPT DỌN FILE AN TOÀN
@@ -190,21 +190,21 @@ outputLines:
   - "✓ Chạy lặp lại mỗi tuần chỉ tốn đúng 3 giây"
 source: "Mẹo nhỏ: Nếu chạy báo lỗi đỏ, chụp màn hình lỗi dán ngược lại cho AI sửa trong 10 giây!"
 ```
-Lưu lại câu Prompt này: || chỉ cần điền tên các trang và tên cột trong bảng của bạn, || yêu cầu AI viết đoạn Apps Script kèm hướng dẫn từng nút bấm cho người mới. || Nếu báo lỗi đỏ, cứ copy dòng lỗi dán ngược lại là nó tự sửa trong mười giây.
+Lưu ngay câu Prompt này. || Điền tên các trang và tên cột trong bảng của bạn. || AI sẽ viết đoạn Apps Script kèm hướng dẫn từng nút bấm cho người mới. || Nếu báo lỗi đỏ, cứ copy dòng lỗi dán ngược lại là nó tự sửa trong mười giây.
 
 ### beat b06 | register: casual | shot: closeup | mood: excited | pose: point_up | prop: megaphone | camera: push_in | trans: bloom
-headline: LƯU LẠI ÁP DỤNG NGAY TUẦN NÀY ĐỂ LẤY LẠI 5 GIỜ
-kicker: LOC CAO · MÙA 3 · TẬP 17
+headline: LƯU LẠI ÁP DỤNG NGAY ĐỂ BỚT VIỆC VẶT
+kicker: LOC CAO · THỰC CHIẾN AI
 pause_after: 0.42
-say_tts: Tôi là Bao. || Lưu tập này lại áp dụng ngay tuần này, || hoặc bình luận chữ <en>Skip</en> nếu bạn muốn nhận trọn bộ ba câu <en>Prompt</en> bỏ tay khỏi việc vặt nhé.
+say_tts: Tôi là Bao. || Thả tim nếu bạn từng tốn giờ vào việc vặt này. || Bình luận chữ <en>Skip</en> để nhận bộ ba câu <en>Prompt</en> tự động hóa. || Nhớ đăng ký kênh <en>Loc Cao</en> để xem tiếp mẹo thực chiến nhé.
 ```visual
 scene: BaoStoryStage
 media: coding_laptop
-kicker: "LOC CAO · MÙA 3 · TẬP 17"
-headline: "LƯU NGAY ĐỂ LẤY LẠI 5 GIỜ/TUẦN"
+kicker: "LOC CAO · THỰC CHIẾN AI"
+headline: "LƯU NGAY ĐỂ LẤY LẠI VÀI GIỜ/TUẦN"
 subline: "Bình luận chữ SKIP để nhận trọn bộ 3 Prompt tự động hóa việc vặt 2027!"
 badge: "SAVE · COMMENT: SKIP"
 widget: ping
 widgetLabel: "NHẬN BỘ SKIP"
 ```
-Tôi là Bao. Lưu tập này lại áp dụng ngay tuần này, hoặc bình luận chữ SKIP nếu bạn muốn nhận trọn bộ 3 câu Prompt bỏ tay khỏi việc vặt nhé.
+Tôi là Bao. Thả tim nếu bạn từng tốn giờ vào việc vặt này. Bình luận chữ SKIP để nhận bộ ba câu Prompt tự động hóa. Nhớ đăng ký kênh Loc Cao để xem tiếp mẹo thực chiến nhé.

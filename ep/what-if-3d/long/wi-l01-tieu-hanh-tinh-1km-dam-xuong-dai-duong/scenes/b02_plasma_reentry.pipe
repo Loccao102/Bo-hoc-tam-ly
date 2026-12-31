@@ -1,0 +1,31 @@
+# WI-L01 Beat 02: Blazing plasma atmospheric reentry over stratocumulus ocean cloud deck
+smooth(180)
+world(top="#071226", horizon="#2a4366", bottom="#182740", strength=1.25, fog=0.011, fog_height=14, fog_color="#223857", glow=(0.68, 0.28, 0.10))
+u = frame / max(1, frames)
+
+# Sunlit turbulent ocean cloud deck below reflecting intense orange bow-shock light
+clouds = load("cloud_deck.obj") | move(0, 1.8, -1.85) | mat("snow", texture="reentry_cloud_deck.jpg", roughness=0.72, subsurface=0.25)
+
+# Plunging superheated asteroid clearly visible behind the fiery leading bow-shock cap
+ax = lerp(-1.2, 1.15, ease(u, "in"))
+ay = lerp(0.5, -0.35, ease(u, "in"))
+az = lerp(1.95, 0.85, ease(u, "in"))
+asteroid = load("asteroid_1km.obj") | scale(0.95) | rot(24 + 55 * u, -30 + 40 * u, 18 + 60 * u) | move(ax, ay, az) | mat("plastic", texture="asteroid_albedo.jpg", bump_tex="asteroid_bump.jpg", bump=0.55, roughness=0.76)
+
+# Tight crescent incandescent bow-shock plasma cap hugging ONLY the front-lower nose (asteroid stays legible!)
+bow_core = sphere(0.56, segs=28, rings=18) | scale(1.02, 0.48, 0.88) | rot(18, 22, -25) | move(ax + 0.42, ay - 0.18, az - 0.22) | mat("neon", color="#fff7ed", emission=5.2)
+bow_halo = sphere(0.84, segs=28, rings=18) | scale(1.08, 0.60, 0.96) | rot(18, 22, -25) | move(ax + 0.26, ay - 0.10, az - 0.12) | mat("neon", color="#f97316", emission=2.1, alpha=0.40)
+
+# Layered RGBA smoky incandescent wake trailing seamlessly back along upper-left trajectory
+wake = load("plasma_wake.obj") | rot(12, 18, -118) | move(ax - 0.18, ay + 0.12, az + 0.14) | mat("snow", texture="plasma_wake_rgba.png", emissive="#ff7b29", emission=1.35, roughness=0.68)
+wake_outer = load("plasma_wake.obj") | scale(1.36, 1.15, 1.36) | rot(14, 18, -118) | move(ax - 0.35, ay + 0.22, az + 0.24) | mat("snow", texture="plasma_wake_rgba.png", roughness=0.80)
+
+# Tightly aligned molten sparks inside the fiery wake
+_sp = cyl(0.022, 0.95, axis=x, segs=8) | rot(0, 14, -22) | mat("neon", color="#fde047", emission=3.6)
+inst(_sp, name="sparks", at=[(ax - 0.8 - rand(i, 3) * 3.8, ay + 0.42 + (rand(i, 5) - 0.5) * 0.65, az + 0.38 + rand(i, 7) * 0.95) for i in range(14)])
+
+camera((lerp(-0.2, 0.5, u), lerp(-8.0, -7.1, u), lerp(1.65, 1.35, u)), (lerp(-0.2, 0.5, u), 0.5, lerp(0.95, 0.65, u)), fov=46)
+light("point", at=(ax + 0.5, ay - 0.6, az - 0.2), power=2600, color="#ff9d42", radius=0.65)
+light("sun", dir=(0.40, 0.72, -0.52), power=4.4, color="#bfdbfe")
+light("area", at=(-3.0, -5.0, 4.5), look=(-0.5, 1.0, -1.0), size=7.0, power=1600, color="#93c5fd")
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.12, spp=12, bounces=6)

@@ -84,7 +84,7 @@ badge: "BÚT ĐỎ SỬA CV"
 widget: ping
 widgetLabel: "XÓA NGAY 3 CÂU"
 ```
-Có bao giờ bạn mở CV của mình lên đọc thấy rất chỉn chu, || nhưng gửi đi cả tháng chẳng ai hồi âm không? || Tôi là Bao. || Sau khi đọc hàng trăm bản CV thật gửi về nhờ góp ý, || mình phát hiện tám mươi phần trăm dính đúng ba câu sáo rỗng khiến nhà tuyển dụng đóng file ngay lập tức.
+Mình vừa đọc hàng trăm bản CV thật — || tám mươi phần trăm dính đúng ba câu sáo rỗng khiến nhà tuyển dụng đóng file ngay ở giây thứ năm. || Tôi là Bao. || Không phải bạn kém năng lực, mà ba câu này làm hồ sơ của bạn giống hệt hai trăm ứng viên khác.
 
 ### beat b02 | register: research | shot: standard | mood: skeptical | pose: present | prop: lightbulb | camera: pan_slow | trans: wipe
 headline: BÚT ĐỎ GẠCH THẲNG 3 CÂU SÁO RỖNG PHỔ BIẾN NHẤT
@@ -169,7 +169,7 @@ items:
     title: "Thay 'Thành thạo công cụ' → 'Dùng [Công cụ] cắt giảm X giờ'"
     detail: "Luôn gắn công cụ với kết quả thực tế nó tạo ra cho team."
     badge: "KẾT QUẢ"
-footerNote: "Chỉ cần xóa 3 câu sáo rỗng này, CV của bạn đã sắc hơn 80% ứng viên cùng đợt!"
+footerNote: "Chỉ cần xóa 3 câu sáo rỗng này, CV của bạn đã sắc nét hơn hẳn đa số ứng viên cùng đợt!"
 ```
 Chỉ cần đổi chữ hỗ trợ thành trực tiếp xây dựng, || đổi chịu áp lực thành hoàn thành đúng hạn dưới khối lượng cụ thể, || và gắn tên công cụ với số giờ bạn tiết kiệm được — || bản CV của bạn sẽ khác hẳn ngay lập tức.
 
@@ -177,15 +177,15 @@ Chỉ cần đổi chữ hỗ trợ thành trực tiếp xây dựng, || đổi 
 headline: BÌNH LUẬN CHỮ CV NHẬN DANH SÁCH 15 TỪ CẦN XÓA
 kicker: LOC CAO · MÙA 3 · TẬP 16
 pause_after: 0.42
-say_tts: Tôi là Bao. || Bình luận chữ CV bên dưới để mình gửi danh sách mười lăm cụm từ sáo rỗng cần xóa cùng mẫu <en>Prompt</en> sửa CV trong một phút nhé.
+say_tts: Tôi là Bao. || Thả tim để lưu lại sửa CV tối nay, || bình luận chữ CV bên dưới để mình gửi danh sách mười lăm cụm từ sáo rỗng cần xóa cùng mẫu <en>Prompt</en> sửa CV trong một phút, || và nhấn đăng ký kênh để nhận thêm mẹo sự nghiệp thực chiến nhé.
 ```visual
 scene: BaoStoryStage
 media: email_smartphone_desk
 kicker: "LOC CAO · MÙA 3 · TẬP 16"
 headline: "BÌNH LUẬN \"CV\" NHẬN BẢNG 15 TỪ CẦN XÓA"
-subline: "Xóa sạch từ sáo rỗng — nâng cấp ngay sức nặng từng dòng CV!"
-badge: "COMMENT: CV"
+subline: "Thả tim · Bình luận CV nhận bảng từ · Follow kênh nhé!"
+badge: "LIKE · COMMENT: CV · FOLLOW"
 widget: ping
 widgetLabel: "NHẬN BẢNG TỪ CV"
 ```
-Tôi là Bao. Bình luận chữ CV bên dưới để mình gửi danh sách 15 cụm từ sáo rỗng cần xóa cùng mẫu Prompt sửa CV trong 1 phút nhé.
+Tôi là Bao. Thả tim để lưu lại sửa CV tối nay, bình luận chữ CV bên dưới để mình gửi danh sách 15 cụm từ sáo rỗng cần xóa cùng mẫu Prompt sửa CV trong 1 phút, và nhấn đăng ký kênh để nhận thêm mẹo sự nghiệp thực chiến nhé.

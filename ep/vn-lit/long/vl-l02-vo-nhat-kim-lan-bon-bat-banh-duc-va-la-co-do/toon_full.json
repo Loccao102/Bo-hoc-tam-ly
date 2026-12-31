@@ -1,0 +1,2470 @@
+{
+  "id": "VL-L02",
+  "channel": "vn-lit",
+  "format": "long",
+  "era": "vu_dai_1940",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Vợ Nhặt",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 18436,
+  "title": "Vợ Nhặt (Kim Lân): Bốn Bát Bánh Đúc, Bữa Cơm Ngày Đói Và Ngọn Cờ Đỏ Cuối Truyện",
+  "sourceCredit": "Nguyên tác: Vợ Nhặt — Kim Lân (in tập Con chó xấu xí, 1962) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VL-L02-S01",
+      "targetDay": 1,
+      "title": "Nạn đói năm 1945 trong trang văn Kim Lân ám ảnh đến mức nào?",
+      "hookBanner": "XÓM NGỤ CƯ NĂM ẤT DẬU 1945",
+      "startBeat": "b06",
+      "endBeat": "b10",
+      "ctaLine": "Xem tập full Vợ Nhặt ở liên kết!"
+    },
+    {
+      "id": "VL-L02-S02",
+      "targetDay": 2,
+      "title": "Câu đùa đẩy xe bò và 4 bát bánh đúc đổi lấy một cuộc đời",
+      "hookBanner": "4 BÁT BÁNH ĐÚC ĐỔI LẤY MỘT CUỘC ĐỜI",
+      "startBeat": "b11",
+      "endBeat": "b15",
+      "ctaLine": "Xem tập full Vợ Nhặt ở liên kết!"
+    },
+    {
+      "id": "VL-L02-S03",
+      "targetDay": 3,
+      "title": "Thị trong Vợ Nhặt không hề dễ dãi: sự thật tâm lý đằng sau",
+      "hookBanner": "THỊ KHÔNG HỀ DỄ DÃI!",
+      "startBeat": "b15",
+      "endBeat": "b18",
+      "ctaLine": "Xem tập full Vợ Nhặt ở liên kết!"
+    },
+    {
+      "id": "VL-L02-S04",
+      "targetDay": 4,
+      "title": "Khoảnh khắc bà cụ Tứ sững sờ khi con trai nghèo dắt vợ về nhà",
+      "hookBanner": "MẸ ƠI, NHÀ TÔI ĐẤY!",
+      "startBeat": "b19",
+      "endBeat": "b23",
+      "ctaLine": "Xem tập full Vợ Nhặt ở liên kết!"
+    },
+    {
+      "id": "VL-L02-S05",
+      "targetDay": 5,
+      "title": "So sánh bà cô Thị Nở với bà cụ Tứ: định kiến và lòng bao dung",
+      "hookBanner": "BÀ CÔ THỊ NỞ VS BÀ CỤ TỨ",
+      "startBeat": "b23",
+      "endBeat": "b26",
+      "ctaLine": "Xem tập full Vợ Nhặt ở liên kết!"
+    },
+    {
+      "id": "VL-L02-S06",
+      "targetDay": 6,
+      "title": "Buổi sáng tân hôn và nồi chè khoán cám đắng chát nước mắt",
+      "hookBanner": "NỒI CHÈ KHOÁN ĐẮNG CHÁT NƯỚC MẮT",
+      "startBeat": "b27",
+      "endBeat": "b32",
+      "ctaLine": "Xem tập full Vợ Nhặt ở liên kết!"
+    },
+    {
+      "id": "VL-L02-S07",
+      "targetDay": 7,
+      "title": "Vì sao Kim Lân kết thúc Vợ Nhặt bằng lá cờ đỏ bay phấp phới?",
+      "hookBanner": "LÁ CỜ ĐỎ CUỐI TRUYỆN VỢ NHẶT",
+      "startBeat": "b34",
+      "endBeat": "b39",
+      "ctaLine": "Xem tập full Vợ Nhặt ở liên kết!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "chapter": "Mở đầu",
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "ambience": "village",
+      "foley": [
+        "boom"
+      ],
+      "musicCut": true,
+      "worldStage": "lit_dusty_district_road",
+      "sceneVariant": "cin_low_angle_heroic",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Nếu ở tập trước chúng ta đã thấy bi kịch của Chí Phèo khi bị cả làng xua đuổi khỏi phần người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thì ở kiệt tác hôm nay, cả một xóm nghèo lại cận kề cái chết trong nạn đói kinh hoàng năm một nghìn chín trăm bốn mươi lăm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng giữa cảnh đói khát ấy, một người đàn ông nghèo bỗng nhặt được một cô vợ chỉ sau vài câu đùa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "trang_vo_nhat",
+          "x": 960,
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.16,
+          "talk": true,
+          "seed": 11,
+          "showLabel": true,
+          "label": "Tràng giữa năm đói"
+        }
+      ],
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "nod",
+          "driftX": 24
+        }
+      ],
+      "narration": "Nếu ở tập trước chúng ta đã thấy bi kịch của Chí Phèo khi bị cả làng xua đuổi khỏi phần người. Thì ở kiệt tác hôm nay, cả một xóm nghèo lại cận kề cái chết trong nạn đói kinh hoàng năm một nghìn chín trăm bốn mươi lăm. Nhưng giữa cảnh đói khát ấy, một người đàn ông nghèo bỗng nhặt được một cô vợ chỉ sau vài câu đùa.",
+      "startFrame": 0,
+      "durationFrames": 435
+    },
+    {
+      "id": "b02",
+      "chapter": "Mở đầu",
+      "stage": "quote_night",
+      "shot": "closeup_bust",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "ambience": "night_wind",
+      "foley": [
+        "boom"
+      ],
+      "burstColors": {
+        "bg": "#3B1F16",
+        "ray": "#F59E0B"
+      },
+      "worldStage": "lit_midnight_alley_lantern",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "camera": {
+        "mode": "close",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Bạn còn nhớ câu văn ám ảnh nhất này không?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ăn thật! Cắm đầu ăn một chặp bốn bát bánh đúc chẳng chuyện trò gì.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bạn có ba giây để đoán tên tác phẩm kinh điển này của nhà văn Kim Lân!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "thi_vo_nhat",
+          "x": 960,
+          "mood": "sweat_panic",
+          "action": "talk",
+          "prop": "bowl",
+          "facing": -1,
+          "scale": 1.24,
+          "talk": true,
+          "seed": 12,
+          "showLabel": true,
+          "label": "Thị (4 bát bánh đúc)"
+        }
+      ],
+      "narration": "Bạn còn nhớ câu văn ám ảnh nhất này không? Ăn thật! Cắm đầu ăn một chặp bốn bát bánh đúc chẳng chuyện trò gì. Bạn có ba giây để đoán tên tác phẩm kinh điển này của nhà văn Kim Lân!",
+      "startFrame": 435,
+      "durationFrames": 435
+    },
+    {
+      "id": "b03",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "foley": [
+        "chalk"
+      ],
+      "worldStage": "lit_school_blackboard_1940",
+      "sceneVariant": "edu_chalkboard_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "lines": [
+        {
+          "text": "Đáp án chính là Vợ Nhặt, viên ngọc nhân đạo sáng nhất văn học Việt Nam hiện đại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay, Bò Học Văn sẽ cùng bạn đi trọn ba lớp nghĩa sâu sắc của câu chuyện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ bối cảnh nạn đói, bốn bát bánh đúc, đến nước mắt bà cụ Tứ và lá cờ đỏ cuối truyện.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chalkboard": {
+        "title": "HÔM NAY TỤI MÌNH GIẢI MÃ GÌ?",
+        "subtitle": "Trọn bộ Vợ Nhặt (Kim Lân) · Dễ thấm hơn hồi cấp 3",
+        "bullets": [
+          "Nạn đói năm Ất Dậu & cuộc gặp giữa hai người xa lạ",
+          "Bốn bát bánh đúc và nước mắt bao dung của bà cụ Tứ",
+          "Nồi chè khoán đắng chát & lá cờ đỏ cuối truyện"
+        ],
+        "host": {
+          "preset": "bo_van_host",
+          "label": "Bò Học Văn",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "narration": "Đáp án chính là Vợ Nhặt, viên ngọc nhân đạo sáng nhất văn học Việt Nam hiện đại. Hôm nay, Bò Học Văn sẽ cùng bạn đi trọn ba lớp nghĩa sâu sắc của câu chuyện. Từ bối cảnh nạn đói, bốn bát bánh đúc, đến nước mắt bà cụ Tứ và lá cờ đỏ cuối truyện.",
+      "startFrame": 870,
+      "durationFrames": 435
+    },
+    {
+      "id": "b04",
+      "chapter": "Mở đầu",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip",
+        "stamp_slam"
+      ],
+      "worldStage": "lit_namcao_writer_desk_1941",
+      "sceneVariant": "arch_unfolding_woodblock_folio",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Ít ai biết tiền thân của Vợ Nhặt là tiểu thuyết Xóm ngụ cư, viết ngay sau năm một nghìn chín trăm bốn mươi lăm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Kim Lân từng bị thất lạc bản thảo trong chiến tranh, mãi gần mười năm sau ông mới viết lại thành truyện ngắn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tác phẩm được in trong tập Con chó xấu xí, xuất bản năm một nghìn chín trăm sáu mươi hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/fountain_pen_manuscript.jpg",
+        "photoTitle": "Từ bản thảo Xóm ngụ cư đến Vợ Nhặt",
+        "sourceLabel": "Tư liệu văn học · Wikimedia Commons",
+        "stampText": "NGUYÊN TÁC",
+        "noteText": "Tiền thân Xóm ngụ cư (1945) → Truyện ngắn Vợ Nhặt (in tập Con chó xấu xí, 1962).",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "book",
+          "talk": true
+        }
+      },
+      "narration": "Ít ai biết tiền thân của Vợ Nhặt là tiểu thuyết Xóm ngụ cư, viết ngay sau năm một nghìn chín trăm bốn mươi lăm. Kim Lân từng bị thất lạc bản thảo trong chiến tranh, mãi gần mười năm sau ông mới viết lại thành truyện ngắn. Tác phẩm được in trong tập Con chó xấu xí, xuất bản năm một nghìn chín trăm sáu mươi hai.",
+      "startFrame": 1305,
+      "durationFrames": 435
+    },
+    {
+      "id": "b05",
+      "chapter": "Mở đầu",
+      "stage": "vu_dai_village",
+      "shot": "timeline_scroll",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "whoosh"
+      ],
+      "worldStage": "lit_bamboo_scroll_study",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "lines": [
+        {
+          "text": "Hành trình của tác phẩm gói gọn đúng một buổi chiều tối đến sáng hôm sau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ tiếng hò đẩy xe ngoài chợ tỉnh, bữa cơm cám đắng ngắt, đến tiếng trống thúc thuế vang xa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và chính khoảnh khắc ngắn ngủi ấy lại phơi bày toàn bộ sức sống kỳ diệu của con người Việt Nam.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "timeline": {
+        "title": "Dòng Thời Gian Ngắn Ngủi Của Vợ Nhặt",
+        "nodes": [
+          {
+            "year": "Chiều tà",
+            "label": "Gặp ở chợ tỉnh",
+            "detail": "Đẩy xe thóc & 4 bát bánh đúc",
+            "isHighlight": true
+          },
+          {
+            "year": "Chập tối",
+            "label": "Về xóm ngụ cư",
+            "detail": "Dân xóm ngơ ngác bàn tán"
+          },
+          {
+            "year": "Đêm khuya",
+            "label": "Bà cụ Tứ về",
+            "detail": "Sững sờ, rơi lệ, rồi dang tay đón"
+          },
+          {
+            "year": "Sáng mai",
+            "label": "Bữa chè khoán",
+            "detail": "Tiếng trống thuế & hình ảnh cờ đỏ"
+          }
+        ],
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "thinking",
+          "action": "walk",
+          "prop": "pointer"
+        }
+      },
+      "narration": "Hành trình của tác phẩm gói gọn đúng một buổi chiều tối đến sáng hôm sau. Từ tiếng hò đẩy xe ngoài chợ tỉnh, bữa cơm cám đắng ngắt, đến tiếng trống thúc thuế vang xa. Và chính khoảnh khắc ngắn ngủi ấy lại phơi bày toàn bộ sức sống kỳ diệu của con người Việt Nam.",
+      "startFrame": 1740,
+      "durationFrames": 435
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1: Nạn đói 1945",
+      "stage": "vu_dai_village",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "foley": [
+        "gong"
+      ],
+      "worldStage": "lit_faded_ink_library",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Chương một: Xóm ngụ cư năm Ất Dậu, nơi cái chết phủ bóng lên từng mái lá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "VỢ NHẶT · KIM LÂN",
+        "title": "Chương 1: Xóm Ngụ Cư Năm Ất Dậu",
+        "subtitle": "Nơi cái đói rình rập từng bước chân"
+      },
+      "narration": "Chương một: Xóm ngụ cư năm Ất Dậu, nơi cái chết phủ bóng lên từng mái lá.",
+      "startFrame": 2175,
+      "durationFrames": 228
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1: Nạn đói 1945",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "ambience": "wind_empty",
+      "foley": [
+        "page_flip"
+      ],
+      "worldStage": "lit_rain_soaked_rice_barn",
+      "sceneVariant": "arch_fullbleed_kenburns_loupe",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Đầu năm một nghìn chín trăm bốn mươi lăm, gần hai triệu đồng bào miền Bắc đã ngã xuống vì nạn đói.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cái đói đến từ chính sách bắt nhổ lúa trồng đay, thu gom thóc của phát xít Nhật cùng ách bóc lột thực dân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mất mùa liên miên cộng thêm sưu thuế nghiệt ngã đẩy cả nông thôn vào thảm kịch chưa từng có.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/famine_1945.jpg",
+        "photoTitle": "Tư liệu nạn đói năm Ất Dậu (1945)",
+        "sourceLabel": "Wikimedia Commons · Public Domain",
+        "stampText": "LỊCH SỬ",
+        "noteText": "Ước tính gần 2 triệu người miền Bắc thiệt mạng trong nạn đói cuối năm 1944 đầu 1945.",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "sad",
+          "action": "talk",
+          "prop": "book",
+          "talk": true
+        }
+      },
+      "narration": "Đầu năm một nghìn chín trăm bốn mươi lăm, gần hai triệu đồng bào miền Bắc đã ngã xuống vì nạn đói. Cái đói đến từ chính sách bắt nhổ lúa trồng đay, thu gom thóc của phát xít Nhật cùng ách bóc lột thực dân. Mất mùa liên miên cộng thêm sưu thuế nghiệt ngã đẩy cả nông thôn vào thảm kịch chưa từng có.",
+      "startFrame": 2403,
+      "durationFrames": 435
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 1: Nạn đói 1945",
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "ambience": "village",
+      "foley": [
+        "none"
+      ],
+      "worldStage": "lit_empty_dusk_ferry",
+      "sceneVariant": "cin_high_angle_isolated",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "lines": [
+        {
+          "text": "Trong trang văn Kim Lân, cái đói hiện ra qua cả thị giác, khứu giác lẫn thính giác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người chết như ngả rạ, tiếng quạ kêu từng hồi thê thiết trên những cây gạo cao ngoài bãi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người lạnh lẽo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "dan_lang",
+          "x": 560,
+          "mood": "sad",
+          "action": "bow",
+          "prop": "none",
+          "facing": 1,
+          "scale": 0.96,
+          "talk": false,
+          "seed": 18,
+          "showLabel": true,
+          "label": "Dân xóm ngụ cư"
+        },
+        {
+          "preset": "dan_lang",
+          "x": 1360,
+          "mood": "sad",
+          "action": "idle",
+          "prop": "none",
+          "facing": -1,
+          "scale": 0.94,
+          "talk": false,
+          "seed": 19,
+          "showLabel": true,
+          "label": "Người tha hương"
+        }
+      ],
+      "narration": "Trong trang văn Kim Lân, cái đói hiện ra qua cả thị giác, khứu giác lẫn thính giác. Người chết như ngả rạ, tiếng quạ kêu từng hồi thê thiết trên những cây gạo cao ngoài bãi. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người lạnh lẽo.",
+      "startFrame": 2838,
+      "durationFrames": 435
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 1: Nạn đói 1945",
+      "stage": "vu_dai_village",
+      "shot": "metaphor_scale",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "pop"
+      ],
+      "worldStage": "lit_courtyard_shadow_wall",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Lúc đó, sống còn mong manh như ngọn đèn dầu trước cơn gió bấc mùa đông.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu lấy vợ thời bình đã là chuyện đại sự trăm năm của cả một gia đình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thì giữa năm bốn mươi lăm, giữ nổi mạng sống qua ngày mai còn khó hơn lên trời.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "Nghịch Lý Năm Đói Ất Dậu",
+        "leftLabel": "Miếng ăn qua ngày",
+        "rightLabel": "Lễ cưới trăm năm",
+        "tilt": -0.78
+      },
+      "narration": "Lúc đó, sống còn mong manh như ngọn đèn dầu trước cơn gió bấc mùa đông. Nếu lấy vợ thời bình đã là chuyện đại sự trăm năm của cả một gia đình. Thì giữa năm bốn mươi lăm, giữ nổi mạng sống qua ngày mai còn khó hơn lên trời.",
+      "startFrame": 3273,
+      "durationFrames": 435
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 1: Nạn đói 1945",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "village",
+      "foley": [
+        "page_flip"
+      ],
+      "worldStage": "lit_riverbank_reed_dawn",
+      "sceneVariant": "arch_pinned_evidence_string",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Giữa bức tranh xám xịt ấy, nhân vật chính tên là Tràng bước ra.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tràng là dân ngụ cư, sống cùng mẹ già trong căn nhà rách nát bên rìa xóm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngoại hình anh thô kệch, mặt vênh vênh, hai mắt nhỏ gà gà, lưng rộng bè như lưng gấu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/northern_village_dawn.jpg",
+        "photoTitle": "Làng quê Bắc Bộ đầu thế kỷ 20",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "BỐI CẢNH",
+        "noteText": "Xóm ngụ cư: nơi những người nghèo từ nơi khác đến tá túc, luôn bị coi là tầng lớp dưới cùng.",
+        "host": {
+          "preset": "trang_vo_nhat",
+          "mood": "idle",
+          "action": "walk",
+          "prop": "none",
+          "talk": true
+        }
+      },
+      "narration": "Giữa bức tranh xám xịt ấy, nhân vật chính tên là Tràng bước ra. Tràng là dân ngụ cư, sống cùng mẹ già trong căn nhà rách nát bên rìa xóm. Ngoại hình anh thô kệch, mặt vênh vênh, hai mắt nhỏ gà gà, lưng rộng bè như lưng gấu.",
+      "startFrame": 3708,
+      "durationFrames": 435
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 1: Nạn đói 1945",
+      "stage": "vu_dai_village",
+      "shot": "thought_bubble",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "ambience": "village",
+      "foley": [
+        "pop"
+      ],
+      "worldStage": "lit_stone_mill_yard",
+      "sceneVariant": "cin_thought_cloud_left",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "lines": [
+        {
+          "text": "Nghề nghiệp duy nhất của Tràng là kéo xe thóc liên tỉnh thuê, sức trâu làm quần quật suốt ngày.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bản tính anh lại thật thà, dễ thương và hay đùa tếu với mấy cô gái ngồi nhặt hạt rơi cửa kho thóc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh buông một câu hò bông đùa: muốn ăn cơm trắng mấy giò thì ra đây đẩy xe bò với anh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "trang_vo_nhat",
+          "mood": "happy",
+          "action": "talk"
+        },
+        "dreamActor": {
+          "preset": "thi_vo_nhat",
+          "mood": "happy",
+          "action": "walk",
+          "prop": "bowl"
+        },
+        "bubbleText": "Muốn ăn cơm trắng mấy giò, lại đây đẩy xe bò với anh!",
+        "bubbleStyle": "dream"
+      },
+      "narration": "Nghề nghiệp duy nhất của Tràng là kéo xe thóc liên tỉnh thuê, sức trâu làm quần quật suốt ngày. Bản tính anh lại thật thà, dễ thương và hay đùa tếu với mấy cô gái ngồi nhặt hạt rơi cửa kho thóc. Anh buông một câu hò bông đùa: muốn ăn cơm trắng mấy giò thì ra đây đẩy xe bò với anh.",
+      "startFrame": 4143,
+      "durationFrames": 435
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2: Bốn bát bánh đúc",
+      "stage": "vu_dai_village",
+      "shot": "chapter_card",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "foley": [
+        "gong"
+      ],
+      "worldStage": "lit_woodblock_print_table",
+      "sceneVariant": "chap_parting_palace_doors",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Chương hai: Bốn bát bánh đúc và cái giá xót xa của một lời đồng ý.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "BƯỚC NGOẶT CỦA CÂU CHUYỆN",
+        "title": "Chương 2: Bốn Bát Bánh Đúc",
+        "subtitle": "Khi một câu đùa hóa thành duyên vợ chồng"
+      },
+      "narration": "Chương hai: Bốn bát bánh đúc và cái giá xót xa của một lời đồng ý.",
+      "startFrame": 4578,
+      "durationFrames": 217
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2: Bốn bát bánh đúc",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "ambience": "village",
+      "foley": [
+        "page_flip"
+      ],
+      "worldStage": "lit_scorching_village_lane",
+      "sceneVariant": "arch_dual_contact_strip",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Lần gặp thứ hai, Tràng suýt không nhận ra người đàn bà đứng trước cổng chợ tỉnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chị ta gầy rạc đến mức Tràng chỉ thấy quần áo rách như tổ đỉa và khuôn mặt lưỡi cày xám xịt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cái đói đã bào mòn sạch nét duyên con gái, chỉ còn đôi mắt trũng hoáy nhìn chằm chằm về phía trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/tonkin_road_1930s.jpg",
+        "photoTitle": "Con đường chợ tỉnh Bắc Bộ xưa",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CHỢ TỈNH",
+        "noteText": "Lần gặp thứ hai ngoài cổng chợ: cái đói đã biến đổi hoàn toàn dáng vóc người phụ nữ vô danh.",
+        "host": {
+          "preset": "thi_vo_nhat",
+          "mood": "sad",
+          "action": "idle",
+          "prop": "none",
+          "talk": true
+        }
+      },
+      "narration": "Lần gặp thứ hai, Tràng suýt không nhận ra người đàn bà đứng trước cổng chợ tỉnh. Chị ta gầy rạc đến mức Tràng chỉ thấy quần áo rách như tổ đỉa và khuôn mặt lưỡi cày xám xịt. Cái đói đã bào mòn sạch nét duyên con gái, chỉ còn đôi mắt trũng hoáy nhìn chằm chằm về phía trước.",
+      "startFrame": 4795,
+      "durationFrames": 435
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 2: Bốn bát bánh đúc",
+      "stage": "vu_dai_village",
+      "shot": "comic_triptych",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "foley": [
+        "pop"
+      ],
+      "worldStage": "lit_market_wine_stall",
+      "sceneVariant": "cin_ots_right_counter",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "lines": [
+        {
+          "text": "Thị cong cớn trách Tràng nói dối rồi đòi anh bao một bữa ăn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và ngay tại quán hàng xén tồi tàn, bốn bát bánh đúc được dọn ra.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thị cắm đầu ăn liền một chặp bốn bát, chẳng chuyện trò gì, xong quệt miệng thở hắt ra một tiếng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#451A03",
+          "caption": "1. Tràng mời ăn",
+          "sfxText": "Mời!",
+          "sfxColor": "#FDE047",
+          "actors": [
+            {
+              "preset": "trang_vo_nhat",
+              "x": 300,
+              "mood": "happy",
+              "action": "point_up",
+              "prop": "bowl",
+              "facing": 1,
+              "scale": 1.24,
+              "talk": true,
+              "seed": 21,
+              "showLabel": true
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "2. Ăn liền bốn bát",
+          "sfxText": "Sụt!",
+          "sfxColor": "#FCA5A5",
+          "actors": [
+            {
+              "preset": "thi_vo_nhat",
+              "x": 300,
+              "mood": "sweat_panic",
+              "action": "talk",
+              "prop": "bowl",
+              "facing": -1,
+              "scale": 1.26,
+              "talk": true,
+              "seed": 22,
+              "showLabel": true
+            }
+          ]
+        },
+        {
+          "bgColor": "#1E293B",
+          "caption": "3. Quệt miệng đứng dậy",
+          "sfxText": "Hà!",
+          "sfxColor": "#93C5FD",
+          "actors": [
+            {
+              "preset": "thi_vo_nhat",
+              "x": 300,
+              "mood": "idle",
+              "action": "nod",
+              "prop": "none",
+              "facing": -1,
+              "scale": 1.22,
+              "talk": false,
+              "seed": 23,
+              "showLabel": true
+            }
+          ]
+        }
+      ],
+      "narration": "Thị cong cớn trách Tràng nói dối rồi đòi anh bao một bữa ăn. Và ngay tại quán hàng xén tồi tàn, bốn bát bánh đúc được dọn ra. Thị cắm đầu ăn liền một chặp bốn bát, chẳng chuyện trò gì, xong quệt miệng thở hắt ra một tiếng.",
+      "startFrame": 5230,
+      "durationFrames": 435
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 2: Bốn bát bánh đúc",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "ambience": "market",
+      "foley": [
+        "stamp_slam"
+      ],
+      "worldStage": "lit_market_gossip_baskets",
+      "sceneVariant": "arch_museum_pedestal_dolly",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Với người trẻ thời nay, cảnh một cô gái theo không người lạ dễ bị hiểu nhầm là thiếu tự trọng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng hãy nhìn thẳng sự thật: đó là bản năng sinh tồn trần trụi trước ngưỡng cửa cái chết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bốn bát bánh đúc không phải sự xa xỉ, đó là chiếc phao cứu sinh cuối cùng giữa cơn lũ đói.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/banh_duc.jpg",
+        "photoTitle": "Bốn bát bánh đúc dân dã miền Bắc",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "BIỂU TƯỢNG",
+        "noteText": "Chi tiết đắt giá nhất tác phẩm: rẻ rúng đến đau lòng, nhưng là ranh giới mong manh giữa sống và chết.",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "narration": "Với người trẻ thời nay, cảnh một cô gái theo không người lạ dễ bị hiểu nhầm là thiếu tự trọng. Nhưng hãy nhìn thẳng sự thật: đó là bản năng sinh tồn trần trụi trước ngưỡng cửa cái chết. Bốn bát bánh đúc không phải sự xa xỉ, đó là chiếc phao cứu sinh cuối cùng giữa cơn lũ đói.",
+      "startFrame": 5665,
+      "durationFrames": 435
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 2: Bốn bát bánh đúc",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "foley": [
+        "chalk"
+      ],
+      "worldStage": "lit_red_seal_archive_room",
+      "sceneVariant": "edu_myth_vs_truth_stamp",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Hiểu lầm phổ biến: nhiều người bảo Thị chanh chua, trơ trẽn và quá dễ dãi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Sự thật nhân bản hơn nhiều: vừa bước về nhà Tràng, Thị bỗng rén hẳn lại, đi rón rén, mặt ngượng nghịu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cái vẻ chao chát ngoài chợ chỉ là lớp vỏ phòng vệ của một người phụ nữ bị dồn đến bước đường cùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chalkboard": {
+        "title": "HIỂU LẦM VS SỰ THẬT VỀ THỊ",
+        "subtitle": "Góc nhìn tâm lý học hiện đại",
+        "bullets": [
+          "Hiểu lầm: Chanh chua, trơ trẽn, theo không dễ dãi",
+          "Sự thật: Đói đến đường cùng, phải bấu víu để sống",
+          "Bản chất: Khi về nhà Tràng, lập tức hiền lành, e thẹn"
+        ],
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "smug",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "narration": "Hiểu lầm phổ biến: nhiều người bảo Thị chanh chua, trơ trẽn và quá dễ dãi. Sự thật nhân bản hơn nhiều: vừa bước về nhà Tràng, Thị bỗng rén hẳn lại, đi rón rén, mặt ngượng nghịu. Cái vẻ chao chát ngoài chợ chỉ là lớp vỏ phòng vệ của một người phụ nữ bị dồn đến bước đường cùng.",
+      "startFrame": 6100,
+      "durationFrames": 435
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 2: Bốn bát bánh đúc",
+      "stage": "vu_dai_village",
+      "shot": "split_vs",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "foley": [
+        "pop"
+      ],
+      "worldStage": "lit_baba_silk_veranda",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "lines": [
+        {
+          "text": "Và chi tiết khiến mình xúc động nhất chính là cách Tràng đối xử với người phụ nữ ấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dù nghèo rớt mồng tơi, anh vẫn ghé chợ mua cho Thị cái thúng con đựng đồ vặt và hai hào dầu thắp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tràng muốn cuộc gặp gỡ kỳ lạ này có chút trang trọng, như thể đang đón một cô dâu thật sự.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#3F6212",
+        "rightBg": "#78350F",
+        "leftTitle": "NGOÀI CHỢ ĐÓI KHÁT",
+        "rightTitle": "TRÊN ĐƯỜNG VỀ NHÀ",
+        "badgeText": "→",
+        "leftActor": {
+          "preset": "thi_vo_nhat",
+          "label": "Đứng chờ cửa kho",
+          "mood": "sweat_panic",
+          "action": "idle",
+          "prop": "bowl",
+          "talk": false,
+          "seed": 31
+        },
+        "rightActor": {
+          "preset": "trang_vo_nhat",
+          "label": "Tràng mua dầu & thúng",
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none",
+          "talk": true,
+          "seed": 32
+        }
+      },
+      "narration": "Và chi tiết khiến mình xúc động nhất chính là cách Tràng đối xử với người phụ nữ ấy. Dù nghèo rớt mồng tơi, anh vẫn ghé chợ mua cho Thị cái thúng con đựng đồ vặt và hai hào dầu thắp. Tràng muốn cuộc gặp gỡ kỳ lạ này có chút trang trọng, như thể đang đón một cô dâu thật sự.",
+      "startFrame": 6535,
+      "durationFrames": 435
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 2: Bốn bát bánh đúc",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "ambience": "village",
+      "foley": [
+        "page_flip"
+      ],
+      "worldStage": "lit_autumn_bamboo_alley",
+      "sceneVariant": "arch_split_photo_vs_toon",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Khi hai người đi dọc con ngõ xóm ngụ cư trong ráng chiều nhạt nắng, lũ trẻ ríu rít chạy theo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người lớn đứng nép sau phên nứa xì xào ngạc nhiên: quái, thằng Tràng hôm nay kiếm đâu ra vợ thế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giữa tiếng thở dài thường ngày của xóm đói, bước chân đôi vợ chồng mới nhóm lên một đốm sáng rất lạ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/village_gate_archival.jpg",
+        "photoTitle": "Ngõ làng xóm ngụ cư lúc chiều muộn",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "XÓM NGỤ CƯ",
+        "noteText": "Dân xóm ngạc nhiên khi thấy người đàn ông nghèo nhất xóm bỗng dẫn về một người vợ.",
+        "host": {
+          "preset": "dan_lang",
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "none",
+          "talk": true
+        }
+      },
+      "narration": "Khi hai người đi dọc con ngõ xóm ngụ cư trong ráng chiều nhạt nắng, lũ trẻ ríu rít chạy theo. Người lớn đứng nép sau phên nứa xì xào ngạc nhiên: quái, thằng Tràng hôm nay kiếm đâu ra vợ thế. Giữa tiếng thở dài thường ngày của xóm đói, bước chân đôi vợ chồng mới nhóm lên một đốm sáng rất lạ.",
+      "startFrame": 6970,
+      "durationFrames": 435
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3: Nước mắt bà cụ Tứ",
+      "stage": "vu_dai_village",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "foley": [
+        "gong"
+      ],
+      "worldStage": "lit_candle_library_night",
+      "sceneVariant": "chap_turning_folio_page",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Chương ba: Nước mắt và lòng bao dung vĩ đại của bà cụ Tứ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "LINH HỒN NHÂN ĐẠO CỦA TÁC PHẨM",
+        "title": "Chương 3: Bà Cụ Tứ",
+        "subtitle": "Khi tình mẫu tử vượt lên trên cái đói"
+      },
+      "narration": "Chương ba: Nước mắt và lòng bao dung vĩ đại của bà cụ Tứ.",
+      "startFrame": 7405,
+      "durationFrames": 193
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3: Nước mắt bà cụ Tứ",
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "mystery",
+      "ambience": "crickets_village",
+      "foley": [
+        "none"
+      ],
+      "worldStage": "lit_peasant_debt_hut",
+      "sceneVariant": "cin_torchlight_whisper",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "lines": [
+        {
+          "text": "Tràng thấp thỏm ngồi chờ mẹ giữa căn nhà vắng vẻ, còn Thị e dè ngồi mép giường tre.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chập tối, bà cụ Tứ lọng khọng đi từ ngoài ngõ vào, vừa đi vừa lẩm bẩm ho húng hắng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bước qua cánh cửa xiêu vẹo, bà bỗng đứng sững lại giữa sân vì thấy bóng dáng người đàn bà lạ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "ba_cu_tu",
+          "x": 430,
+          "mood": "shocked",
+          "action": "idle",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.06,
+          "talk": false,
+          "seed": 41,
+          "showLabel": true,
+          "label": "Bà cụ Tứ"
+        },
+        {
+          "preset": "trang_vo_nhat",
+          "x": 960,
+          "mood": "sweat_panic",
+          "action": "talk",
+          "prop": "none",
+          "facing": -1,
+          "scale": 1.08,
+          "talk": true,
+          "seed": 42,
+          "showLabel": true,
+          "label": "Tràng thấp thỏm"
+        },
+        {
+          "preset": "thi_vo_nhat",
+          "x": 1420,
+          "mood": "sad",
+          "action": "bow",
+          "prop": "none",
+          "facing": -1,
+          "scale": 1.02,
+          "talk": false,
+          "seed": 43,
+          "showLabel": true,
+          "label": "Thị nép bên giường"
+        }
+      ],
+      "narration": "Tràng thấp thỏm ngồi chờ mẹ giữa căn nhà vắng vẻ, còn Thị e dè ngồi mép giường tre. Chập tối, bà cụ Tứ lọng khọng đi từ ngoài ngõ vào, vừa đi vừa lẩm bẩm ho húng hắng. Bước qua cánh cửa xiêu vẹo, bà bỗng đứng sững lại giữa sân vì thấy bóng dáng người đàn bà lạ.",
+      "startFrame": 7598,
+      "durationFrames": 749
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3: Nước mắt bà cụ Tứ",
+      "stage": "vu_dai_village",
+      "shot": "court_tribunal",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "foley": [
+        "whoosh"
+      ],
+      "worldStage": "lit_widow_hut_bamboo",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Bà tự hỏi trong đầu: quái, sao lại có người đàn bà nào ở trong nhà mình thế này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người ta đứng ở đầu giường con trai mình, lại gọi mình một tiếng u thật lễ phép.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tràng phải gãi đầu giải thích ngượng nghịu: nhà tôi đấy, chúng tôi mới về với nhau chiều nay.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "ba_cu_tu",
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "none",
+          "talk": true
+        },
+        "accused": {
+          "preset": "trang_vo_nhat",
+          "mood": "sweat_panic",
+          "action": "shrug",
+          "talk": true
+        },
+        "headline": "Phút Sững Sờ Giữa Gian Nhà Rách",
+        "verdictBadge": "MẸ ƠI, NHÀ TÔI ĐẤY!"
+      },
+      "narration": "Bà tự hỏi trong đầu: quái, sao lại có người đàn bà nào ở trong nhà mình thế này. Người ta đứng ở đầu giường con trai mình, lại gọi mình một tiếng u thật lễ phép. Tràng phải gãi đầu giải thích ngượng nghịu: nhà tôi đấy, chúng tôi mới về với nhau chiều nay.",
+      "startFrame": 8347,
+      "durationFrames": 435
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3: Nước mắt bà cụ Tứ",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "ambience": "night_wind",
+      "foley": [
+        "page_flip"
+      ],
+      "worldStage": "lit_rainy_veranda_eaves",
+      "sceneVariant": "arch_overhead_candle_table",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Dưới ánh đèn dầu leo lét, tâm trạng người mẹ già chuyển biến cực kỳ tinh tế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ban đầu là ngạc nhiên, rồi hiểu ra cơ sự, bà cúi đầu nín lặng vì thương con trai mình quá đỗi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Lòng người mẹ đau nhói khi nghĩ: người ta gặp bước đói khổ mới lấy đến con mình, mà mình có nuôi nổi con đâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/kerosene_lamp_night.jpg",
+        "photoTitle": "Ngọn đèn dầu hai hào trong đêm xóm nghèo",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "TÂM LÝ",
+        "noteText": "Trong ánh đèn le lói, bà cụ Tứ khóc thầm vì thương con, thương dâu và tủi phận nghèo.",
+        "host": {
+          "preset": "ba_cu_tu",
+          "mood": "sad",
+          "action": "bow",
+          "prop": "none",
+          "talk": true
+        }
+      },
+      "narration": "Dưới ánh đèn dầu leo lét, tâm trạng người mẹ già chuyển biến cực kỳ tinh tế. Ban đầu là ngạc nhiên, rồi hiểu ra cơ sự, bà cúi đầu nín lặng vì thương con trai mình quá đỗi. Lòng người mẹ đau nhói khi nghĩ: người ta gặp bước đói khổ mới lấy đến con mình, mà mình có nuôi nổi con đâu.",
+      "startFrame": 8782,
+      "durationFrames": 435
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 3: Nước mắt bà cụ Tứ",
+      "stage": "atlas_studio",
+      "shot": "animated_chart_host",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "foley": [
+        "pop"
+      ],
+      "worldStage": "lit_quiet_tea_veranda",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "lines": [
+        {
+          "text": "Thử đặt vào vị trí một người mẹ nghèo năm bốn mươi lăm, phản ứng thông thường sẽ là sợ hãi hoặc gắt gỏng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng bà cụ Tứ lại chọn cách cao thượng nhất: bà nuốt nước mắt vào trong, gật đầu đón nhận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bà bảo hai con: thôi thì chúng mày đã phải duyên phải kiếp với nhau, u cũng mừng lòng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chartHost": {
+        "title": "Nấc Thang Cảm Xúc Của Bà Cụ Tứ",
+        "subtitle": "CHUYỂN BIẾN TÂM LÝ TRONG MỘT BUỔI TỐI",
+        "bars": [
+          {
+            "label": "1. Ngạc nhiên, sững sờ",
+            "value": 35,
+            "display": "Ngỡ ngàng"
+          },
+          {
+            "label": "2. Thấu hiểu & xót xa",
+            "value": 60,
+            "display": "Rơi lệ"
+          },
+          {
+            "label": "3. Lo lắng cho ngày mai",
+            "value": 72,
+            "display": "Tủi phận"
+          },
+          {
+            "label": "4. Mở lòng đón con dâu",
+            "value": 96,
+            "display": "Mừng lòng",
+            "highlight": true
+          }
+        ],
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "happy",
+          "action": "nod",
+          "prop": "book",
+          "talk": true
+        }
+      },
+      "narration": "Thử đặt vào vị trí một người mẹ nghèo năm bốn mươi lăm, phản ứng thông thường sẽ là sợ hãi hoặc gắt gỏng. Nhưng bà cụ Tứ lại chọn cách cao thượng nhất: bà nuốt nước mắt vào trong, gật đầu đón nhận. Bà bảo hai con: thôi thì chúng mày đã phải duyên phải kiếp với nhau, u cũng mừng lòng.",
+      "startFrame": 9217,
+      "durationFrames": 435
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 3: Nước mắt bà cụ Tứ",
+      "stage": "vu_dai_village",
+      "shot": "closeup_bust",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "ambience": "crickets_village",
+      "foley": [
+        "none"
+      ],
+      "burstColors": {
+        "bg": "#1E293B",
+        "ray": "#FDE68A"
+      },
+      "worldStage": "lit_moonlit_well_courtyard",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "camera": {
+        "mode": "close",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Từng lời bà cụ Tứ dặn dò nghe vừa mộc mạc vừa chứa chan triết lý sống của người bình dân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bà nói: ai giàu ba họ, ai khó ba đời, rồi ra con cháu mình sẽ khá lên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Không một lời trách móc nàng dâu lạ mặt, chỉ có vòng tay ấm áp giữa đêm dài lạnh giá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "ba_cu_tu",
+          "x": 960,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.2,
+          "talk": true,
+          "seed": 44,
+          "showLabel": true,
+          "label": "Bà cụ Tứ dặn con"
+        }
+      ],
+      "narration": "Từng lời bà cụ Tứ dặn dò nghe vừa mộc mạc vừa chứa chan triết lý sống của người bình dân. Bà nói: ai giàu ba họ, ai khó ba đời, rồi ra con cháu mình sẽ khá lên. Không một lời trách móc nàng dâu lạ mặt, chỉ có vòng tay ấm áp giữa đêm dài lạnh giá.",
+      "startFrame": 9652,
+      "durationFrames": 435
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 3: Nước mắt bà cụ Tứ",
+      "stage": "vu_dai_village",
+      "shot": "relation_graph",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "foley": [
+        "whoosh"
+      ],
+      "worldStage": "lit_aunt_betel_doorway",
+      "sceneVariant": "edu_radial_faction_web",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Bạn hãy để ý sự đối lập này giữa Chí Phèo và Vợ Nhặt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở làng Vũ Đại, bà cô Thị Nở dùng định kiến để cắt đứt cơ hội làm người của Chí Phèo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn ở xóm ngụ cư, bà cụ Tứ dùng tình thương để cưu mang một cô gái không nhà không cửa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "relationGraph": {
+        "title": "Tam Giác Tình Thương Trong Gian Nhà Rách",
+        "nodes": [
+          {
+            "id": "ct",
+            "label": "Bà cụ Tứ",
+            "role": "Tình mẫu tử & Bao dung",
+            "x": 0.5,
+            "y": 0.24,
+            "color": "#FEF3C7",
+            "preset": "ba_cu_tu"
+          },
+          {
+            "id": "tr",
+            "label": "Tràng",
+            "role": "Trách nhiệm & Chân thành",
+            "x": 0.22,
+            "y": 0.72,
+            "color": "#DBEAFE",
+            "preset": "trang_vo_nhat"
+          },
+          {
+            "id": "th",
+            "label": "Thị",
+            "role": "Ý thức & Khao khát sống",
+            "x": 0.78,
+            "y": 0.72,
+            "color": "#FCE7F3",
+            "preset": "thi_vo_nhat"
+          }
+        ],
+        "edges": [
+          {
+            "from": "ct",
+            "to": "tr",
+            "label": "Thương con"
+          },
+          {
+            "from": "ct",
+            "to": "th",
+            "label": "Đón nhận"
+          },
+          {
+            "from": "tr",
+            "to": "th",
+            "label": "Duyên mới"
+          }
+        ]
+      },
+      "narration": "Bạn hãy để ý sự đối lập này giữa Chí Phèo và Vợ Nhặt. Ở làng Vũ Đại, bà cô Thị Nở dùng định kiến để cắt đứt cơ hội làm người của Chí Phèo. Còn ở xóm ngụ cư, bà cụ Tứ dùng tình thương để cưu mang một cô gái không nhà không cửa.",
+      "startFrame": 10087,
+      "durationFrames": 435
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 3: Nước mắt bà cụ Tứ",
+      "stage": "atlas_studio",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "foley": [
+        "chalk"
+      ],
+      "worldStage": "lit_bamboo_bridge_creek",
+      "sceneVariant": "edu_three_pillars_temple",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "lines": [
+        {
+          "text": "Ba trụ cột giúp căn nhà nhỏ đứng vững giữa nạn đói chính là lòng tốt, sự tôn trọng và trách nhiệm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ cần thiếu một trong ba điều đó, cuộc hôn nhân nhặt về ấy đã sụp đổ ngay trong đêm đầu tiên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là lý do vì sao đọc xong đoạn này, bao thế hệ học trò vẫn nghẹn giọng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chalkboard": {
+        "title": "BA TRỤ CỘT GIỮ PHẦN NGƯỜI",
+        "subtitle": "Sức mạnh vô hình giữa năm đói 1945",
+        "bullets": [
+          "Lòng tốt: Tràng san sẻ bữa ăn dù chính mình cũng đói",
+          "Sự tôn trọng: Không ai coi thường quá khứ của Thị",
+          "Trách nhiệm: Cùng nhau dọn nhà, vun vén cho ngày mai"
+        ],
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "narration": "Ba trụ cột giúp căn nhà nhỏ đứng vững giữa nạn đói chính là lòng tốt, sự tôn trọng và trách nhiệm. Chỉ cần thiếu một trong ba điều đó, cuộc hôn nhân nhặt về ấy đã sụp đổ ngay trong đêm đầu tiên. Đó là lý do vì sao đọc xong đoạn này, bao thế hệ học trò vẫn nghẹn giọng.",
+      "startFrame": 10522,
+      "durationFrames": 435
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4: Nồi chè khoán buổi sáng",
+      "stage": "vu_dai_village",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "foley": [
+        "gong"
+      ],
+      "worldStage": "lit_lotus_pond_pavilion",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Chương bốn: Buổi sáng tân hôn và nồi chè khoán đắng chát nước mắt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "KHOẢNH KHẮC ĐẸP NHẤT TÁC PHẨM",
+        "title": "Chương 4: Nồi Chè Khoán",
+        "subtitle": "Khi cái đẹp nảy mầm từ sự thiếu thốn"
+      },
+      "narration": "Chương bốn: Buổi sáng tân hôn và nồi chè khoán đắng chát nước mắt.",
+      "startFrame": 10957,
+      "durationFrames": 193
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4: Nồi chè khoán buổi sáng",
+      "stage": "vu_dai_village",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "ambience": "morning_birds",
+      "foley": [
+        "none"
+      ],
+      "worldStage": "lit_morning_sun_thatch_hut",
+      "sceneVariant": "cin_silhouette_ridge",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Sáng hôm sau, Tràng tỉnh dậy và cảm thấy trong lòng có một niềm vui êm ái khó tả.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cái sân đất mọi ngày đầy rác rưởi bỗng được quét tước sạch sẽ, quang đãng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bà cụ Tứ và Thị đang lom khom dọn dẹp, quần áo gọn gàng, cả căn nhà như vừa thay một luồng sinh khí mới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "trang_vo_nhat",
+          "x": 640,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.08,
+          "talk": false,
+          "seed": 51,
+          "showLabel": true,
+          "label": "Tràng thức giấc"
+        },
+        {
+          "preset": "thi_vo_nhat",
+          "x": 1220,
+          "mood": "happy",
+          "action": "walk",
+          "prop": "hoe",
+          "facing": -1,
+          "scale": 1.04,
+          "talk": false,
+          "seed": 52,
+          "showLabel": true,
+          "label": "Thị quét sân"
+        }
+      ],
+      "narration": "Sáng hôm sau, Tràng tỉnh dậy và cảm thấy trong lòng có một niềm vui êm ái khó tả. Cái sân đất mọi ngày đầy rác rưởi bỗng được quét tước sạch sẽ, quang đãng. Bà cụ Tứ và Thị đang lom khom dọn dẹp, quần áo gọn gàng, cả căn nhà như vừa thay một luồng sinh khí mới.",
+      "startFrame": 11150,
+      "durationFrames": 749
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 4: Nồi chè khoán buổi sáng",
+      "stage": "vu_dai_village",
+      "shot": "flashback_sepia",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "village",
+      "foley": [
+        "whoosh"
+      ],
+      "flashbackYear": "THAY ĐỔI TỪ BÊN TRONG",
+      "worldStage": "lit_kiln_dawn_mist",
+      "sceneVariant": "edu_domino_chain_cascade",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "lines": [
+        {
+          "text": "Có một chi tiết nhỏ mà ai lớn lên đi làm rồi đọc lại cũng thấm vô cùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tràng bỗng thấy mình thương yêu, gắn bó với căn nhà này lạ lùng và tự thấy mình đã lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hóa ra, trách nhiệm với một người thân có thể khiến cả một con người trưởng thành chỉ sau một đêm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "trang_vo_nhat",
+          "x": 960,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.1,
+          "talk": true,
+          "seed": 53,
+          "showLabel": true,
+          "label": "Niềm tự hào làm chủ"
+        }
+      ],
+      "narration": "Có một chi tiết nhỏ mà ai lớn lên đi làm rồi đọc lại cũng thấm vô cùng. Tràng bỗng thấy mình thương yêu, gắn bó với căn nhà này lạ lùng và tự thấy mình đã lớn. Hóa ra, trách nhiệm với một người thân có thể khiến cả một con người trưởng thành chỉ sau một đêm.",
+      "startFrame": 11899,
+      "durationFrames": 435
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 4: Nồi chè khoán buổi sáng",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "page_flip"
+      ],
+      "worldStage": "lit_thino_kitchen_hearth",
+      "sceneVariant": "arch_lantern_projector_beam",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Rồi bữa cơm đón dâu mới bắt đầu trên chiếc mẹt cũ đặt giữa nhà.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giữa mâm chẳng có thịt cá hay xôi gà, chỉ có một lùm rau chuối thái rối, một đĩa muối và nồi cháo cám.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bà cụ Tứ cố gọi nó bằng cái tên thật sang là chè khoán, để con dâu bớt tủi thân ngày đầu về làm dâu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s02-vo-nhat-kim-lan-bon-bat-banh-duc/rice_congee_bowl.jpg",
+        "photoTitle": "Bữa cơm ngày đói: bát cháo cám (chè khoán)",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "CHÈ KHOÁN",
+        "noteText": "Không có gạo, chỉ có cám trộn chát xít — nhưng bà cụ Tứ gọi là 'chè khoán' để giữ thể diện cho con dâu.",
+        "host": {
+          "preset": "ba_cu_tu",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "bowl",
+          "talk": true
+        }
+      },
+      "narration": "Rồi bữa cơm đón dâu mới bắt đầu trên chiếc mẹt cũ đặt giữa nhà. Giữa mâm chẳng có thịt cá hay xôi gà, chỉ có một lùm rau chuối thái rối, một đĩa muối và nồi cháo cám. Bà cụ Tứ cố gọi nó bằng cái tên thật sang là chè khoán, để con dâu bớt tủi thân ngày đầu về làm dâu.",
+      "startFrame": 12334,
+      "durationFrames": 435
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 4: Nồi chè khoán buổi sáng",
+      "stage": "vu_dai_village",
+      "shot": "closeup_bust",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "ambience": "village",
+      "foley": [
+        "none"
+      ],
+      "burstColors": {
+        "bg": "#451A03",
+        "ray": "#F59E0B"
+      },
+      "worldStage": "lit_warm_congee_dawn",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "camera": {
+        "mode": "close",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Kim Lân không hề tô hồng hiện thực nghèo khổ để ru ngủ người đọc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Miếng cháo cám vừa đưa vào miệng đã đắng chát và nghẹn ứ ngay nơi cổ họng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng bên dưới vị đắng ấy là một tảng băng niềm tin ấm áp: người mẹ vẫn bàn chuyện mua gà nuôi sinh sôi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "thi_vo_nhat",
+          "x": 960,
+          "mood": "sad",
+          "action": "nod",
+          "prop": "bowl",
+          "facing": -1,
+          "scale": 1.18,
+          "talk": false,
+          "seed": 54,
+          "showLabel": true,
+          "label": "Thị nếm chè khoán"
+        }
+      ],
+      "narration": "Kim Lân không hề tô hồng hiện thực nghèo khổ để ru ngủ người đọc. Miếng cháo cám vừa đưa vào miệng đã đắng chát và nghẹn ứ ngay nơi cổ họng. Nhưng bên dưới vị đắng ấy là một tảng băng niềm tin ấm áp: người mẹ vẫn bàn chuyện mua gà nuôi sinh sôi.",
+      "startFrame": 12769,
+      "durationFrames": 435
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 4: Nồi chè khoán buổi sáng",
+      "stage": "atlas_studio",
+      "shot": "retro_tv_news",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "foley": [
+        "whoosh"
+      ],
+      "worldStage": "lit_1941_newspaper_press",
+      "sceneVariant": "edu_vertical_dynasty_ladder",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "lines": [
+        {
+          "text": "Cũng chính trên mâm cơm đạm bạc ấy, chi tiết bà cụ Tứ cười hiền hậu là nét bút bậc thầy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cái cười xua tan đi tiếng quạ kêu, xua bớt nỗi ám ảnh chết chóc ngoài ngõ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Văn học lớn luôn biết đặt ánh sáng ngay chỗ tối nhất để người đọc không tuyệt vọng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "bo_van_host",
+          "mood": "smug",
+          "action": "talk"
+        },
+        "headline": "GÓC NHÌN VĂN CHƯƠNG: Vì Sao 'Chè Khoán' Gây Ám Ảnh Hơn Cả Tiệc Cưới?",
+        "ticker": "HIỆN THỰC TRẦN TRỤI • NGỌN LỬA NHÂN ĐẠO • BỮA CƠM NGÀY ĐÓI 1945"
+      },
+      "narration": "Cũng chính trên mâm cơm đạm bạc ấy, chi tiết bà cụ Tứ cười hiền hậu là nét bút bậc thầy. Cái cười xua tan đi tiếng quạ kêu, xua bớt nỗi ám ảnh chết chóc ngoài ngõ. Văn học lớn luôn biết đặt ánh sáng ngay chỗ tối nhất để người đọc không tuyệt vọng.",
+      "startFrame": 13204,
+      "durationFrames": 435
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 4: Nồi chè khoán buổi sáng",
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "worldStage": "lit_paper_notebook_desk",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Nếu tóm tắt cả chương bốn trong một câu, đó là câu nói này.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đói có thể làm người ta mất nhà, mất gạo, mất đi vẻ ngoài đẹp đẽ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng chừng nào còn thương nhau và còn biết giữ nụ cười tử tế, con người vẫn chưa thua.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 960,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "book",
+          "facing": 1,
+          "scale": 1.15,
+          "talk": true,
+          "seed": 55,
+          "showLabel": true,
+          "label": "Bò Học Văn"
+        }
+      ],
+      "narration": "Nếu tóm tắt cả chương bốn trong một câu, đó là câu nói này. Đói có thể làm người ta mất nhà, mất gạo, mất đi vẻ ngoài đẹp đẽ. Nhưng chừng nào còn thương nhau và còn biết giữ nụ cười tử tế, con người vẫn chưa thua.",
+      "startFrame": 13639,
+      "durationFrames": 435
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 5: Lá cờ đỏ cuối truyện",
+      "stage": "vu_dai_village",
+      "shot": "chapter_card",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "foley": [
+        "gong"
+      ],
+      "worldStage": "lit_village_banyan_drum",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Chương năm: Tiếng trống thúc thuế dồn dập và lá cờ đỏ mở ra chân trời mới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "ĐOẠN KẾT MỞ ĐẦY ÁNH SÁNG",
+        "title": "Chương 5: Lá Cờ Đỏ Cuối Truyện",
+        "subtitle": "Khi nỗi đau hóa thành niềm tin đổi đời"
+      },
+      "narration": "Chương năm: Tiếng trống thúc thuế dồn dập và lá cờ đỏ mở ra chân trời mới.",
+      "startFrame": 14074,
+      "durationFrames": 228
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 5: Lá cờ đỏ cuối truyện",
+      "stage": "vu_dai_village",
+      "shot": "flashback_sepia",
+      "flashbackYear": "1945 · SƯU THUẾ",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "ambience": "village",
+      "foley": [
+        "boom"
+      ],
+      "worldStage": "lit_night_watch_drum",
+      "sceneVariant": "arch_vintage_press_frontpage",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "lines": [
+        {
+          "text": "Đang lúc cả nhà gượng cười nói chuyện tương lai, tiếng trống thúc thuế từ đình làng bỗng dội lại liên hồi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Âm thanh ấy kéo thực tại nghiệt ngã quay trở về gian nhà rách chỉ trong tích tắc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người dân vẫn đang bị bóp nghẹt giữa nạn đói, sưu thuế và bóng ma chiến tranh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s07-tat-den-ngo-tat-to-suu-thue-2-dong-7/tonkin_farmers.jpg",
+        "photoTitle": "Nông dân Bắc Bộ dưới gánh nặng sưu thuế",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "SƯU THUẾ",
+        "noteText": "Tiếng trống thúc thuế cắt ngang bữa cơm ấm áp đầu tiên, nhắc lại áp bức vẫn đè nặng.",
+        "host": {
+          "preset": "bo_van_host",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true
+        }
+      },
+      "narration": "Đang lúc cả nhà gượng cười nói chuyện tương lai, tiếng trống thúc thuế từ đình làng bỗng dội lại liên hồi. Âm thanh ấy kéo thực tại nghiệt ngã quay trở về gian nhà rách chỉ trong tích tắc. Người dân vẫn đang bị bóp nghẹt giữa nạn đói, sưu thuế và bóng ma chiến tranh.",
+      "startFrame": 14302,
+      "durationFrames": 435
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 5: Lá cờ đỏ cuối truyện",
+      "stage": "vu_dai_village",
+      "shot": "archive_desk",
+      "transition": "whip_right",
+      "bgmMood": "mystery",
+      "ambience": "wind_empty",
+      "foley": [
+        "page_flip"
+      ],
+      "worldStage": "lit_golden_harvest_edge",
+      "sceneVariant": "arch_map_photo_callout",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Nhưng đúng lúc tiếng trống vang lên, Thị buông một câu chuyện nghe thoảng qua mà chấn động cả trang giấy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thị bảo ở trên Thái Nguyên, Bắc Giang người ta không chịu đóng thuế nữa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đoàn người còn kéo nhau đi phá kho thóc Nhật để chia cho dân nghèo khỏi chết đói.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "archiveDesk": {
+        "imageSrc": "art/vl-s01-chi-pheo-nam-cao-ho-so-nan-nhan/tonkin_road_archival.jpg",
+        "photoTitle": "Con đường đê Bắc Bộ năm 1945",
+        "sourceLabel": "Wikimedia Commons",
+        "stampText": "PHÁ KHO THÓC",
+        "noteText": "Phong trào phá kho thóc Nhật ở Thái Nguyên, Bắc Giang mở ra bước ngoặt lịch sử trước Cách mạng tháng Tám.",
+        "host": {
+          "preset": "thi_vo_nhat",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "none",
+          "talk": true
+        }
+      },
+      "narration": "Nhưng đúng lúc tiếng trống vang lên, Thị buông một câu chuyện nghe thoảng qua mà chấn động cả trang giấy. Thị bảo ở trên Thái Nguyên, Bắc Giang người ta không chịu đóng thuế nữa. Đoàn người còn kéo nhau đi phá kho thóc Nhật để chia cho dân nghèo khỏi chết đói.",
+      "startFrame": 14737,
+      "durationFrames": 435
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 5: Lá cờ đỏ cuối truyện",
+      "stage": "vu_dai_village",
+      "shot": "side_scroll_chase",
+      "transition": "pop_zoom",
+      "bgmMood": "heroic",
+      "ambience": "village",
+      "foley": [
+        "whoosh"
+      ],
+      "worldStage": "lit_crimson_horizon_walk",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "lines": [
+        {
+          "text": "Trong óc Tràng bỗng vụt hiện lại đám người đói lũ lượt kéo đi trên đê Sộp ngày hôm trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và đi đầu đoàn người ấy là một lá cờ đỏ bay phấp phới giữa bầu trời xám xịt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Người đàn ông từng chỉ biết kéo xe thóc thuê lần đầu tiên nhìn thấy một con đường thoát khỏi đói nghèo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "trang_vo_nhat",
+          "x": 620,
+          "mood": "happy",
+          "action": "walk",
+          "prop": "flag",
+          "facing": 1,
+          "scale": 1.12,
+          "talk": false,
+          "seed": 61,
+          "showLabel": true,
+          "label": "Tràng nhớ lá cờ đỏ"
+        },
+        {
+          "preset": "dan_lang",
+          "x": 1180,
+          "mood": "happy",
+          "action": "run",
+          "prop": "none",
+          "facing": 1,
+          "scale": 1.0,
+          "talk": false,
+          "seed": 62,
+          "showLabel": true,
+          "label": "Đoàn người trên đê"
+        }
+      ],
+      "chase": {
+        "chaser": {
+          "preset": "trang_vo_nhat",
+          "label": "Tràng",
+          "mood": "happy",
+          "prop": "flag"
+        },
+        "runner": {
+          "preset": "dan_lang",
+          "label": "Đoàn người",
+          "mood": "happy",
+          "prop": "none"
+        },
+        "bannerText": "LÁ CỜ ĐỎ BAY PHẤP PHỚI TRÊN ĐÊ SỘP!"
+      },
+      "narration": "Trong óc Tràng bỗng vụt hiện lại đám người đói lũ lượt kéo đi trên đê Sộp ngày hôm trước. Và đi đầu đoàn người ấy là một lá cờ đỏ bay phấp phới giữa bầu trời xám xịt. Người đàn ông từng chỉ biết kéo xe thóc thuê lần đầu tiên nhìn thấy một con đường thoát khỏi đói nghèo.",
+      "startFrame": 15172,
+      "durationFrames": 435
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 5: Lá cờ đỏ cuối truyện",
+      "stage": "vu_dai_village",
+      "shot": "spotlight_stage",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "foley": [
+        "pop"
+      ],
+      "worldStage": "lit_temple_bell_dusk",
+      "sceneVariant": "edu_circular_sundial_clock",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Thử so sánh cái kết của Chí Phèo với cái kết của Vợ Nhặt, bạn sẽ thấy cả một bước tiến thời đại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chí Phèo khép lại bằng cái lò gạch cũ bỏ không, vòng lặp bế tắc của xã hội trước cách mạng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn Vợ Nhặt khép lại bằng hình ảnh lá cờ đỏ bay, ánh sáng hướng thẳng về tương lai phía trước.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [
+        {
+          "preset": "chi_pheo_young",
+          "x": 600,
+          "mood": "sad",
+          "action": "idle",
+          "prop": "bowl",
+          "facing": 1,
+          "scale": 1.04,
+          "talk": false,
+          "seed": 63,
+          "showLabel": true,
+          "label": "Chí Phèo: vòng lặp"
+        },
+        {
+          "preset": "trang_vo_nhat",
+          "x": 1320,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "flag",
+          "facing": -1,
+          "scale": 1.08,
+          "talk": false,
+          "seed": 64,
+          "showLabel": true,
+          "label": "Vợ Nhặt: ánh sáng"
+        }
+      ],
+      "narration": "Thử so sánh cái kết của Chí Phèo với cái kết của Vợ Nhặt, bạn sẽ thấy cả một bước tiến thời đại. Chí Phèo khép lại bằng cái lò gạch cũ bỏ không, vòng lặp bế tắc của xã hội trước cách mạng. Còn Vợ Nhặt khép lại bằng hình ảnh lá cờ đỏ bay, ánh sáng hướng thẳng về tương lai phía trước.",
+      "startFrame": 15607,
+      "durationFrames": 435
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 5: Lá cờ đỏ cuối truyện",
+      "stage": "quote_night",
+      "shot": "thought_bubble",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "ambience": "night_wind",
+      "foley": [
+        "none"
+      ],
+      "worldStage": "lit_indigo_starfield_contemplation",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Kim Lân không cần viết thêm một chương nữa về cảnh Tràng cầm vũ khí đi theo cách mạng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ một hình ảnh lá cờ đỏ thấp thoáng trong đầu đã đủ làm bật dậy niềm tin của cả một thế hệ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nghệ thuật bậc thầy là biết dừng đúng lúc để trí tưởng tượng người đọc tự ngân vang.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "trang_vo_nhat",
+          "mood": "happy",
+          "action": "point_up"
+        },
+        "dreamActor": {
+          "preset": "bo_van_host",
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "flag"
+        },
+        "bubbleText": "Trong óc Tràng vẫn thấy đám người đói và lá cờ đỏ bay phấp phới...",
+        "bubbleStyle": "dream"
+      },
+      "narration": "Kim Lân không cần viết thêm một chương nữa về cảnh Tràng cầm vũ khí đi theo cách mạng. Chỉ một hình ảnh lá cờ đỏ thấp thoáng trong đầu đã đủ làm bật dậy niềm tin của cả một thế hệ. Nghệ thuật bậc thầy là biết dừng đúng lúc để trí tưởng tượng người đọc tự ngân vang.",
+      "startFrame": 16042,
+      "durationFrames": 435
+    },
+    {
+      "id": "b40",
+      "chapter": "Kết luận",
+      "stage": "atlas_studio",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "foley": [
+        "gong"
+      ],
+      "worldStage": "lit_old_banyan_shrine",
+      "sceneVariant": "chap_torch_lantern_illumination",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "lines": [
+        {
+          "text": "Ba bài học mang theo rời khỏi xóm ngụ cư dành cho bạn ở tuổi trưởng thành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "chapterCard": {
+        "kicker": "ĐÚC KẾT · BÒ HỌC VĂN",
+        "title": "3 Bài Học Tuổi 22+",
+        "subtitle": "Thấm hơn rất nhiều so với hồi học cấp 3"
+      },
+      "narration": "Ba bài học mang theo rời khỏi xóm ngụ cư dành cho bạn ở tuổi trưởng thành.",
+      "startFrame": 16477,
+      "durationFrames": 228
+    },
+    {
+      "id": "b41",
+      "chapter": "Kết luận",
+      "stage": "vu_dai_village",
+      "shot": "metaphor_scale",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "ambience": "study_room",
+      "foley": [
+        "pop"
+      ],
+      "worldStage": "lit_quiet_village_crossroad",
+      "sceneVariant": "edu_balance_scale_tilt",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "lines": [
+        {
+          "text": "Thứ nhất, đừng bao giờ vội phán xét lựa chọn của một người khi bạn chưa từng sống trong hoàn cảnh của họ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thứ hai, sự tử tế không đòi hỏi bạn phải giàu có, chỉ cần một trái tim biết thương đúng lúc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thứ ba, dù hiện tại tối tăm đến đâu, hãy giữ lấy niềm tin vào một ngày mai sáng hơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.4
+        }
+      ],
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "Cán Cân Nhân Phẩm Tuổi Trưởng Thành",
+        "leftLabel": "Định kiến vội vàng",
+        "rightLabel": "Thấu cảm & Niềm tin",
+        "tilt": 0.88
+      },
+      "narration": "Thứ nhất, đừng bao giờ vội phán xét lựa chọn của một người khi bạn chưa từng sống trong hoàn cảnh của họ. Thứ hai, sự tử tế không đòi hỏi bạn phải giàu có, chỉ cần một trái tim biết thương đúng lúc. Thứ ba, dù hiện tại tối tăm đến đâu, hãy giữ lấy niềm tin vào một ngày mai sáng hơn.",
+      "startFrame": 16705,
+      "durationFrames": 435
+    },
+    {
+      "id": "b42",
+      "chapter": "Kết luận",
+      "stage": "sunset_memorial",
+      "shot": "wide_stage",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "ambience": "crickets_village",
+      "foley": [
+        "gong"
+      ],
+      "ctaButtons": true,
+      "worldStage": "lit_golden_memorial_sunset",
+      "sceneVariant": "cin_outro_split_finale",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "lines": [
+        {
+          "text": "Tổng kết lại, Vợ Nhặt không phải chuyện cười ra nước mắt về bốn bát bánh đúc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là bản anh hùng ca lặng lẽ về lòng bao dung và khát vọng sống bất diệt của người Việt.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở tập tiếp theo, tụi mình sẽ giải mã Tắt Đèn của Ngô Tất Tố và bi kịch sưu thuế thời xưa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu thấy câu chuyện hôm nay thấm hơn hồi cấp ba, hãy thả tim và chia sẻ cho bạn bè cùng xem.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bấm đăng ký kênh để đón xem tập mới, và bình luận tác phẩm văn học bạn muốn tụi mình kể tiếp nhé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.52
+        }
+      ],
+      "actors": [
+        {
+          "preset": "bo_van_host",
+          "x": 540,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "book",
+          "facing": 1,
+          "scale": 1.48,
+          "talk": true,
+          "seed": 71,
+          "showLabel": true,
+          "label": "Bò Học Văn"
+        },
+        {
+          "preset": "trang_vo_nhat",
+          "x": 980,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "flag",
+          "facing": 1,
+          "scale": 1.44,
+          "talk": false,
+          "seed": 72,
+          "showLabel": true,
+          "label": "Tràng"
+        },
+        {
+          "preset": "thi_vo_nhat",
+          "x": 1380,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "bowl",
+          "facing": -1,
+          "scale": 1.4,
+          "talk": false,
+          "seed": 73,
+          "showLabel": true,
+          "label": "Thị"
+        }
+      ],
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 22
+        },
+        {
+          "act2Action": "nod",
+          "act3Action": "raise_flag",
+          "driftX": 14
+        },
+        {
+          "act2Action": "bow",
+          "act3Action": "nod",
+          "driftX": -22
+        }
+      ],
+      "narration": "Tổng kết lại, Vợ Nhặt không phải chuyện cười ra nước mắt về bốn bát bánh đúc. Đó là bản anh hùng ca lặng lẽ về lòng bao dung và khát vọng sống bất diệt của người Việt. Ở tập tiếp theo, tụi mình sẽ giải mã Tắt Đèn của Ngô Tất Tố và bi kịch sưu thuế thời xưa. Nếu thấy câu chuyện hôm nay thấm hơn hồi cấp ba, hãy thả tim và chia sẻ cho bạn bè cùng xem. Bấm đăng ký kênh để đón xem tập mới, và bình luận tác phẩm văn học bạn muốn tụi mình kể tiếp nhé!",
+      "startFrame": 17140,
+      "durationFrames": 1296
+    }
+  ]
+}

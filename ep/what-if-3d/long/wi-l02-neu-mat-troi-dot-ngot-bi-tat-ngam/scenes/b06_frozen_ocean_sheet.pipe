@@ -1,0 +1,28 @@
+# WI-L02 Beat 06: Cracked Atlantic sea-ice sheet with jagged pressure ridges & dark ocean rift under arctic night glow
+smooth(180)
+world(top="#040d1c", horizon="#183e5e", bottom="#050e1d", strength=1.18, fog=0.014, fog_height=12, fog_color="#123654", glow=(0.06, 0.34, 0.46))
+snow(amount=0.85, size=0.85, wind=(4.5, 0, -0.6), drift=0.5)
+u = frame / max(1, frames)
+
+# Dark freezing Atlantic ocean water glimpsed inside deep ice fissures
+abyss_water = box(36, 36, 0.25, at=(0, 0, -0.52)) | mat("water", color="#052236", depth=2.8, shader="ripple", scale=2.4, bump=8)
+
+# Cracked displaced sea-ice sheet with textured pressure ridges & bump
+ice_sheet = load("frozen_ice_sheet.obj") | move(0, 0, 0.0) | mat("plastic", texture="sea_ice_tex.jpg", bump_tex="sea_ice_bump.jpg", bump=1.25, roughness=0.20, clearcoat=0.78)
+
+# Voronoi cracked glowing cyan sub-surface glacier slab rising along the foreground rift
+rift_slab = box(18.0, 2.2, 0.48, at=(0, -3.5, -0.18)) | rot(8, -4, -18) | mat("plastic", color="#0c4a6e", color2="#7dd3fc", shader="voronoi", scale=0.85, roughness=0.14, clearcoat=0.88)
+
+# Organic irregular pressure-ridge ice blocks thrust upward along the collision seam (no uniform cones!)
+_ridge_pts = [(-6.2 + i * 1.45 + (rand(i, 2) - 0.5) * 0.6, -1.6 + sin(i * 1.7) * 2.1, 0.38 + rand(i, 3) * 0.48) for i in range(10)]
+_ridge_slab = box(1.35, 0.46, 1.35) | bevel(all, 0.09) | mat("glass", color="#bae6fd", roughness=0.14, transmission=0.58)
+inst(_ridge_slab, name="ridges", at=_ridge_pts, rot=[(28 + rand(i, 5) * 24, -18 + rand(i, 7) * 36, i * 43) for i in range(10)])
+
+# Crisp polar night sky stars faintly gleaming through blowing snow horizon
+_star = sphere(0.045, segs=6, rings=5) | mat("neon", color="#e0f2fe", emission=2.4)
+inst(_star, name="stars", at=[(-14 + rand(i, 9) * 28, 18 + rand(i, 11) * 8, 5.2 + rand(i, 13) * 5.0) for i in range(28)])
+
+camera((lerp(-2.5, 1.8, u), lerp(-12.2, -10.6, u), lerp(3.4, 2.8, u)), (0.0, 1.5, 0.72), fov=48)
+light("sun", dir=(0.50, 0.68, -0.46), power=5.4, color="#bae6fd")
+light("area", at=(-5.0, -9.0, 5.5), look=(0.0, 0.0, 0.4), size=6.0, power=1500, color="#7dd3fc")
+render(ground=false, tonemap="aces", bloom=0.32, lens=0.12, spp=12, bounces=6)

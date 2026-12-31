@@ -1,0 +1,35 @@
+# WI-L02 Beat 09: Lone pale-blue frosted rogue Earth drifting past distant glowing Milky Way star ribbons
+smooth(180)
+world(top="#010207", horizon="#040814", bottom="#010206", strength=0.38)
+u = frame / max(1, frames)
+
+# Wide curved Milky Way ribbon backdrop shimmering softly behind the drifting planet
+mw_plane = sheet(
+  rows=[[(-16 + i * 4.0, 12.0 + 0.25 * abs(-4 + i), -8.5 + j * 4.25) for i in range(9)] for j in range(5)],
+  t=0.0
+) | mat("plastic", texture="milkyway_ribbon.jpg", emissive="#7dd3fc", emission=0.85, roughness=0.92)
+
+# Foreground crisp parallax starfield dots
+_star = sphere(0.032, segs=8, rings=6) | mat("neon", color="#f0f9ff", emission=3.5)
+inst(_star, name="stars", at=[((rand(i, 11) - 0.5) * 26, -1.0 + rand(i, 13) * 11, (rand(i, 19) - 0.5) * 14) for i in range(55)])
+
+# Lone pale-blue frosted rogue Earth drifting slowly across the vast galaxy
+ex = lerp(-0.55, 0.35, u)
+ey = lerp(0.4, 0.85, u)
+ez = lerp(0.18, -0.05, u)
+earth = load("earth_sphere.obj") | scale(1.12) | rot(18, -10, lerp(-25, 22, u)) | move(ex, ey, ez) | mat("plastic", texture="earth_frozen_tex.jpg", roughness=0.58, clearcoat=0.22)
+
+# True silhouette pale icy frozen-atmosphere limb halo perpendicular to camera ray!
+frost_halo = torus(1.40, 0.022, segs=80) | rot(90, 0, 0) | move(ex, ey + 0.14, ez) | mat("neon", color="#7dd3fc", emission=2.0)
+
+# Tiny distant dying Moon trailing far in the upper-right shadow
+moon = sphere(0.24, segs=22, rings=16, at=(ex + 3.25, ey + 2.4, ez + 0.85)) | mat("plastic", color="#94a3b8", roughness=0.90)
+
+# Subtle drifting icy comet/snow dust ribbon trailing behind rogue Earth
+_dust = sphere(0.024, segs=8, rings=6) | mat("neon", color="#bae6fd", emission=1.4)
+inst(_dust, name="trail", at=[(ex - 1.6 - i * 0.28, ey + (rand(i, 5) - 0.5) * 0.8, ez + (rand(i, 7) - 0.5) * 0.7) for i in range(18)])
+
+camera((lerp(-0.2, 0.25, u), lerp(-5.6, -5.2, u), lerp(0.45, 0.32, u)), (0.15, 1.2, 0.08), fov=44)
+light("sun", dir=(0.72, 0.45, -0.42), power=5.2, color="#bae6fd")
+light("sun", dir=(-0.65, 0.55, 0.25), power=2.0, color="#6366f1")
+render(ground=false, tonemap="aces", bloom=0.32, lens=0.10, spp=12, bounces=5)

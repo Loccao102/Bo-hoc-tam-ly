@@ -1,0 +1,28 @@
+# WI-L01 Beat 05: Concentric displaced 3D deep-ocean megatsunami rings racing across continental shelf toward coastline
+smooth(180)
+world(top="#0d233d", horizon="#4b7294", bottom="#07192d", strength=1.20, fog=0.010, fog_height=18, fog_color="#3e6282")
+u = frame / max(1, frames)
+
+# Vast deep-ocean water base beneath the expanding concentric wave train
+ocean_base = box(72, 72, 0.3, at=(0, 0, -0.18)) | mat("water", color="#072e47", depth=2.6, shader="ripple", scale=2.2, bump=8)
+
+# Concentric 3D displaced megatsunami rings racing outward
+ring_s = lerp(0.92, 1.18, u)
+rings = load("megatsunami_rings.obj") | scale(ring_s, ring_s, 1.08) | move(-2.0, -1.5, 0.0) | mat("plastic", texture="open_ocean_tex.jpg", bump_tex="ocean_tsunami_bump.jpg", bump=0.9, roughness=0.16, clearcoat=0.86)
+
+# Swirling whitewater boiling hub where the cavity collapsed
+hub_foam = cyl(2.3, 0.10, at=(-2.0, -1.5, 0.04), segs=40) | mat("water", color="#0c4a6e", depth=1.6, shader="ripple", scale=4.5, bump=14)
+
+# Distant continental coastline & coastal mountain ridge along the right/back horizon
+coast = terrain(28, 16, 4.2, res=52, seed=44, octaves=5, ridged=true, falloff=0.22) | move(12.5, 11.0, -0.15) | mat("alpine", color="#2f4f38", color2="#475569", snow=3.4, roughness=0.85)
+beach_strip = box(28, 2.2, 0.32, at=(12.5, 3.2, 0.04)) | mat("concrete", color="#8a7c65", roughness=0.9)
+
+# Small coastal town lights/buildings along the shelf for epic scale contrast
+_town = box(0.65, 0.55, 0.95) | mat("windows", scale=2.8, bay=0.8, lit=0.85, color="#334155", color2="#fde68a")
+inst(_town, name="town", at=[(8.5 + i * 1.15, 3.8 + (i % 2) * 0.85, 0.45) for i in range(8)])
+
+# High-altitude aerial documentary camera sweeping over the racing concentric rings toward land
+camera((lerp(-9.5, -6.2, u), lerp(-17.8, -15.2, u), lerp(9.2, 7.6, u)), (lerp(0.8, 2.2, u), lerp(1.0, 2.4, u), 0.35), fov=48)
+light("sun", dir=(0.48, 0.72, -0.45), power=5.8, color="#e6f2ff")
+light("area", at=(-4.0, -12.0, 12.0), look=(1.0, 2.0, 0.2), size=9.0, power=2400, color="#93c5fd")
+render(ground=false, tonemap="aces", bloom=0.18, lens=0.10, spp=10, bounces=5)

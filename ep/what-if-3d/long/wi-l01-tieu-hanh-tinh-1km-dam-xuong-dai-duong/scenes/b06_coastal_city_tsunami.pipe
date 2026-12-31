@@ -1,0 +1,48 @@
+# WI-L01 Beat 06: 16:9 Coastal metropolis slammed by solid breaking mega-tsunami wall + lacy RGBA spray + rain & wet reflections
+smooth(180)
+world(top="#101f2e", horizon="#466078", bottom="#0b1622", strength=1.18, fog=0.0085, fog_height=16, fog_color="#344c61")
+rain(amount=0.95, size=0.72, wind=(9.0, 0, -2.5), wet=0.88)
+u = frame / max(1, frames)
+
+# Wet dark concrete coastal boulevard, seawall & foreground harbor water
+shore = box(26, 34, 0.6, at=(11.0, 0, -0.3)) | mat("concrete", color="#2d3540", grime=0.85, dirt=0.7, roughness=0.14)
+seawall = box(0.8, 34, 1.15, at=(-1.2, 0, 0.28)) | mat("concrete", color="#47515c", grime=0.85, dirt=0.75, roughness=0.28)
+harbor = box(38, 38, 0.25, at=(-16.5, 0, -0.14)) | mat("water", color="#062c42", depth=2.0, shader="ripple", scale=3.2, bump=11)
+
+# Coastal metropolis towers with warm glowing windows
+def _ctower(name, x, y, w, d, h, lit_p, wc) = [
+  inst(box(w, d, h, z0=0) | mat("windows", scale=1/0.75, bay=0.85, lit=lit_p, color=wc, color2="#122638", wear=0.35, grime=0.6), at=(x, y, 0), name=name + "_w"),
+  inst(join(box(w + 0.16, d + 0.16, 0.20, z0=h), box(w * 0.45, d * 0.45, 0.6, z0=h + 0.18), cyl(0.035, 1.3, z0=h + 0.7, segs=8)) | mat("concrete", color="#3f4a56", grime=0.8, dirt=0.6), at=(x, y, 0), name=name + "_r")
+]
+
+_ctower("c1", 2.0, -4.0, 1.6, 1.5, 4.4, 0.78, "#525b66")
+_ctower("c2", 4.6, -2.0, 1.9, 1.8, 6.2, 0.85, "#404954")
+_ctower("c3", 2.5, 0.9, 1.7, 1.7, 5.2, 0.75, "#5c6672")
+_ctower("c4", 5.4, 1.8, 2.2, 2.0, 7.6, 0.88, "#333d47")
+_ctower("c5", 1.9, 4.2, 1.5, 1.6, 4.0, 0.70, "#4b5563")
+_ctower("c6", 5.8, -4.8, 2.0, 1.9, 5.8, 0.76, "#46505c")
+_ctower("c7", 9.0, -1.2, 2.5, 2.4, 9.0, 0.82, "#2f3842")
+_ctower("c8", 9.2, 3.4, 2.3, 2.2, 7.8, 0.74, "#404954")
+_ctower("c9", 10.6, -4.8, 2.2, 2.0, 6.8, 0.80, "#3b4450")
+
+# Grounded harbor suspension bridge spanning into coastal avenue
+bridge_deck = box(18.5, 1.0, 0.22, at=(-1.5, -6.2, 1.35)) | mat("asphalt", color="#262c33", roughness=0.22)
+bridge_piers = box(0.45, 0.9, 1.4, at=[(-5.5, -6.2, 0.65), (1.8, -6.2, 0.65), (5.5, -6.2, 0.65)]) | mat("concrete", color="#475569", grime=0.75)
+bridge_pylon = join(
+  box(0.24, 0.24, 4.8, at=(-2.2, -6.75, 2.4)),
+  box(0.24, 0.24, 4.8, at=(-2.2, -5.65, 2.4)),
+  box(0.20, 1.2, 0.22, at=[(-2.2, -6.2, 2.8), (-2.2, -6.2, 4.4)])
+) | mat("paint", color="#8c1d1d", roughness=0.42, grime=0.65, dirt=0.5)
+bridge_cables = join([tube([(-2.2, s, 4.5), (-2.2 + dx, s, 1.44)], 0.024, segs=6) for s in (-6.7, -5.7) for dx in (-3.2, -2.0, -1.0, 1.0, 2.0, 3.2)]) | mat("steel", color="#94a3b8")
+
+# Solid breaking deep-ocean mega-tsunami wall + lacy RGBA sea-spray + churning surge
+wx = lerp(-4.8, -0.5, ease(u, "in"))
+wz_scale = lerp(0.88, 1.08, ease(u, "out"))
+tsunami = load("tsunami_solid.obj") | scale(1.0, 1.12, wz_scale) | move(wx, 0, -0.08) | mat("plastic", texture="ocean_tsunami_tex.jpg", bump_tex="ocean_tsunami_bump.jpg", bump=1.15, roughness=0.12, clearcoat=0.92)
+spray_veil = load("tsunami_spray.obj") | scale(1.0, 1.12, wz_scale) | move(wx + 0.12 * sin(u * 10), 0, -0.04) | mat("snow", texture="ocean_spray_rgba.png", roughness=0.55)
+surge = load("tsunami_surge.obj") | scale(1.0, 1.12, lerp(0.75, 1.15, u)) | move(wx + 2.25, 0, 0.0) | mat("snow", texture="ocean_foam_rgba.png", roughness=0.48)
+
+camera((lerp(6.4, 8.2, u), lerp(-15.6, -13.8, u), lerp(3.4, 4.4, u)), (lerp(0.6, 1.8, u), 0.2, lerp(3.1, 3.9, u)), fov=48)
+light("sun", dir=(0.40, 0.78, -0.46), power=6.2, color="#dceefa")
+light("area", at=(4.5, -12.0, 7.5), look=(-1.5, 0, 4.2), size=7.0, power=1950, color="#8cc8e6")
+render(ground=false, tonemap="aces", bloom=0.14, lens=0.12, spp=12, bounces=6)

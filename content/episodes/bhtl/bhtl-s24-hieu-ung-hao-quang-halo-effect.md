@@ -32,10 +32,10 @@ english_terms:
   - red flag
 meta:
   title: "Hiệu ứng hào quang (Halo Effect): Tại sao người có ngoại hình sáng dễ được tin tưởng hơn?"
-  hud_title: "BHTL-S24 · Hiệu Ứng Hào Quang"
+  hud_title: "Hiệu Ứng Hào Quang"
   cover_title: "NGOẠI HÌNH SÁNG · NÓI CHUYỆN CÓ GU = AUTO ĐÁNG TIN? BẪY NÃO CỰC NGUY HIỂM!"
   cover_highlight: "HALO EFFECT!"
-  cover_kicker: "TÂM LÝ XÃ HỘI KINH ĐIỂN · BHTL-S24"
+  cover_kicker: "TÂM LÝ XÃ HỘI KINH ĐIỂN"
   cover_sub: "Edward Thorndike (1920) · Nisbett & Wilson (1977, JPSP · N = 118)"
   cover_photo: theater_auditorium
   cover_photo_caption: "Ánh đèn sân khấu và vẻ ngoài cuốn hút dễ làm bộ não tự động cộng điểm cho cả nhân cách lẫn năng lực · Wikimedia Commons"
@@ -44,7 +44,7 @@ meta:
   subtitle: "Não bộ tự động suy diễn 1 ưu điểm nổi bật sang toàn bộ nhân cách — kể cả khi bạn thề mình rất khách quan!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI KINH ĐIỂN"
-  episode_label: "BHTL-S24"
+  episode_label: "TẬP NGẮN"
 media:
   theater_auditorium:
     photo: "art/experiments/theater_auditorium.jpg"
@@ -73,7 +73,7 @@ media:
 
 ### beat b01 | register: casual | pause_after: 0.36 | shot: closeup | mood: skeptical | pose: point_up | prop: none | camera: push_in | trans: fade
 headline: BÀI TEST 3 GIÂY: HAI CHUYÊN GIA NÓI Y HỆT NHAU — BẠN TIN AI HƠN?
-kicker: THỬ THÁCH PHẢN XẠ NÃO · BHTL-S24
+kicker: THỬ THÁCH PHẢN XẠ NÃO
 ```visual
 scene: HostStage
 media: theater_auditorium
@@ -94,14 +94,14 @@ statSuffix: "%"
 statUnit: "LẬT NGƯỢC ĐÁNH GIÁ NGOẠI HÌNH & GIỌNG NÓI"
 ringPct: 75
 tone: red
-subLabel: "Cùng 1 giảng viên nói giọng Pháp-Bỉ: khi đóng vai thân thiện, ~70% khen ngoại hình & chất giọng cuốn hút — khi đóng vai lạnh lùng, ~70% chê chính ngoại hình & giọng nói đó khó chịu!"
+subLabel: "Cùng 1 giảng viên nói giọng Pháp-Bỉ: khi đóng vai thân thiện, ~70% khen ngoại hình cuốn hút — khi đóng vai lạnh lùng, đa số lập tức chê chính ngoại hình & giọng nói đó khó chịu!"
 bullets:
   - "Edward Thorndike (1920): đặt tên 'Halo Effect' khi sĩ quan quân đội đánh giá lính đẹp dáng là tự động thông minh & trung thực hơn."
   - "Nisbett & Wilson (1977): quay 2 băng hình của ĐÚNG 1 giảng viên cho 118 sinh viên Đại học Michigan."
   - "Sốc nhất: khi hỏi thẳng, sinh viên thề chắc nịch thái độ KHÔNG hề ảnh hưởng tới cách họ chấm ngoại hình!"
 source: "Thorndike (1920), J. Applied Psychology · Nisbett & Wilson (1977), JPSP, 35(4), 250–256"
 ```
-Khái niệm này được nhà tâm lý học Edward Thorndike gọi tên từ năm một nghìn chín trăm hai mươi, || nhưng bằng chứng sắc lẹm nhất đến từ Richard Nisbett và Timothy Wilson năm một nghìn chín trăm bảy mươi bảy trên một trăm mười tám sinh viên Đại học Michigan. || Hai nhóm cùng xem băng phỏng vấn của đúng một giảng viên nói giọng Bỉ. || Ở bản một, ông tỏ ra ấm áp thân thiện; ở bản hai, ông cố tình lạnh lùng xa cách. || Kết quả: khoảng bảy mươi phần trăm sinh viên nhóm ấm áp khen từ ngoại hình, cử chỉ cho tới chất giọng của ông rất dễ nghe — || còn ở nhóm lạnh lùng, khoảng bảy mươi phần trăm lại chê chính gương mặt và chất giọng y hệt đó là khó ưa! || Đáng sợ nhất là gì? Khi bị hỏi trực tiếp, cả hai nhóm đều khăng khăng: "Làm gì có chuyện tôi bị cảm tính chi phối!"
+Khái niệm này được nhà tâm lý học Edward Thorndike gọi tên từ năm một nghìn chín trăm hai mươi, || nhưng bằng chứng sắc lẹm nhất đến từ Richard Nisbett và Timothy Wilson năm một nghìn chín trăm bảy mươi bảy trên một trăm mười tám sinh viên Đại học Michigan. || Hai nhóm cùng xem băng phỏng vấn của đúng một giảng viên nói giọng Bỉ. || Ở bản một, ông tỏ ra ấm áp thân thiện; ở bản hai, ông cố tình lạnh lùng xa cách. || Kết quả: khoảng bảy mươi phần trăm sinh viên nhóm ấm áp khen ngoại hình của ông rất dễ mến — || còn ở nhóm lạnh lùng, đa số lại chê chính gương mặt và chất giọng y hệt đó là khó ưa! || Đáng sợ nhất là gì? Khi bị hỏi trực tiếp, cả hai nhóm đều khăng khăng: "Làm gì có chuyện tôi bị cảm tính chi phối!"
 
 ### beat b03 | register: casual | pause_after: 0.46 | shot: standard | mood: worried | pose: present | prop: magnifying_glass | camera: pan_slow | trans: bloom
 headline: 3 CÁI BẪY "HÀO QUANG" ĐẮT GIÁ NHẤT Ở ĐỜI SỐNG VIỆT NAM!
@@ -167,9 +167,9 @@ Lần tới đứng trước một quyết định quan trọng — từ tuyển
 
 ### beat b07 | register: casual | pause_after: 0.45 | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
 headline: AI LÀ ĐỨA BẠN HAY "MÊ GIAO DIỆN" NHẤT TRONG HỘI BẠN THÂN CỦA BẠN?
-kicker: BÒ HỌC TÂM LÝ · TẬP S24
+kicker: BÒ HỌC TÂM LÝ · TẬP NGẮN
 ```visual
 scene: HostStage
 media: couple_cafe_talk
 ```
-Gửi ngay video này cho đúng cái đứa bạn cứ thấy ai mặc đẹp nói ngọt là auto tin sái cổ — || coi như nhắc nhẹ nó bật chế độ "tắt hình đọc chữ" trước khi xuống tiền hay rung động nha!
+Thả tim nếu bạn từng sập bẫy giao diện đẹp, bình luận tag ngay đứa bạn hay "auto tin người mặc vest nói ngọt" để nhắc nó bật chế độ tắt hình đọc chữ, và đăng ký Bò Học Tâm Lý để tránh thêm nhiều bẫy tâm lý đắt giá nữa nha!

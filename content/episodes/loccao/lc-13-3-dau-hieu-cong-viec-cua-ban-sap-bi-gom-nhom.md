@@ -82,7 +82,7 @@ media: office_meeting_room
 kicker: "XU HƯỚNG TINH GỌN TỔ CHỨC 2025–2027 (MICROSOFT WORK TREND INDEX)"
 statValue: "82"
 statUnit: "%"
-statLabel: "Lãnh đạo doanh nghiệp xác định 2025–2027 là giai đoạn tái cấu trúc đội ngũ gọn nhẹ kết hợp AI"
+statLabel: "Lãnh đạo doanh nghiệp xem giai đoạn 2025–2027 là bước ngoặt phải tư duy lại chiến lược và vận hành với AI"
 deltaBadge: "GỘP 3 VỊ TRÍ RỜI RẠC → 1 NGƯỜI ĐA NHIỆM + AI"
 bars:
   - label: "1 người làm 1 khâu hẹp trung gian"
@@ -95,7 +95,7 @@ bars:
     accent: "emerald"
 source: "Microsoft Work Trend Index (2025): The Frontier Firm"
 ```
-Tám mươi hai phần trăm lãnh đạo doanh nghiệp đang tái cấu trúc đội ngũ theo hướng tinh gọn kèm AI. || Tôi là Bao. || Nguy cơ lớn nhất năm hai nghìn không trăm hai bảy không phải robot thay thế bạn, || mà là công ty gộp ba vị trí làm ba khâu nhỏ thành một người duy nhất.
+Tám mươi hai phần trăm lãnh đạo doanh nghiệp xem đây là bước ngoặt phải tư duy lại chiến lược và vận hành cùng AI. || Tôi là Bao. || Nguy cơ lớn nhất năm hai nghìn không trăm hai bảy không phải robot thay thế bạn, || mà là công ty gộp ba vị trí làm ba khâu nhỏ thành một người duy nhất.
 
 ### beat b02 | register: research | shot: cutaway | mood: skeptical | pose: present | prop: lightbulb | camera: pan_slow | trans: wipe
 headline: 3 DẤU HIỆU ĐỎ CẢNH BÁO VỊ TRÍ CỦA BẠN ĐANG TRONG TẦM NGẮM
@@ -188,15 +188,15 @@ Tối nay hãy dán năm đầu việc chính của bạn vào câu Prompt đón
 headline: LƯU LẠI TỰ CHẤM ĐIỂM RỦI RO NGHỀ NGHIỆP TỐI NAY
 kicker: LOC CAO · MÙA 3 · TẬP 13
 pause_after: 0.42
-say_tts: Tôi là Bao. || Lưu tập này lại tự chấm điểm ba dấu hiệu tối nay, || hoặc bình luận chữ <en>Risk</en> để mình gửi mẫu <en>Prompt</en> kiểm tra rủi ro nghề nghiệp nhé.
+say_tts: Tôi là Bao. || Thả tim để lưu tập này tự chấm điểm ba dấu hiệu tối nay, || bình luận chữ <en>Risk</en> để mình gửi mẫu <en>Prompt</en> kiểm tra rủi ro nghề nghiệp, || và nhấn đăng ký để không bỏ lỡ mẹo AI thực chiến mỗi tuần nhé.
 ```visual
 scene: BaoStoryStage
 media: corporate_office_floor
 kicker: "LOC CAO · MÙA 3 · TẬP 13"
 headline: "LƯU NGAY ĐỂ TỰ CHẤM ĐIỂM RỦI RO"
-subline: "Bình luận chữ RISK để nhận Prompt chấm điểm nghề nghiệp 2027!"
-badge: "SAVE · COMMENT: RISK"
+subline: "Thả tim · Bình luận chữ RISK nhận Prompt · Follow kênh nhé!"
+badge: "LIKE · COMMENT: RISK · FOLLOW"
 widget: ping
 widgetLabel: "NHẬN PROMPT RISK"
 ```
-Tôi là Bao. Lưu tập này lại tự chấm điểm 3 dấu hiệu tối nay, hoặc bình luận chữ RISK để mình gửi mẫu Prompt kiểm tra rủi ro nghề nghiệp nhé.
+Tôi là Bao. Thả tim để lưu tập này tự chấm điểm 3 dấu hiệu tối nay, bình luận chữ RISK để mình gửi mẫu Prompt kiểm tra rủi ro nghề nghiệp, và nhấn đăng ký để không bỏ lỡ mẹo AI thực chiến mỗi tuần nhé.
