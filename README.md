@@ -1,10 +1,10 @@
 # Media Factory — Multi-Machine Distributed Video Studio (v10)
 
-Hệ thống sản xuất video khép kín, phân tán đa máy cho **9 kênh đang hoạt động**:
-- **Nhóm cốt lõi (Paper Zine v3 / Dark Editorial):** *Bò Học Tâm Lý* (`bhtl`), *MindBull* (`mindbull`), *Loc Cao · Mùa 3* (`loccao`).
-- **Nhóm kể chuyện & tài liệu (ToonEngine v5 / Sleep Mode v2 / Showrunner v4–v5):** *Bò Học Lịch Sử* (`vn-history`), *Bò Học Văn* (`vn-lit`), *Bò Học Địa Lý* (`vn-geo`), *Sa Bàn 90 Phút* (`vn-sport`), *Chronos & Crown* (`global-history`), *Atlas & Ash* (`global-geo`).
+Hệ thống sản xuất video khép kín, phân tán đa máy cho **6 kênh đang hoạt động** (100% tiếng Việt):
+- **Nhóm cốt lõi (Paper Zine v3 / Dark Editorial):** *Bò Học Tâm Lý* (`bhtl`), *Loc Cao · Mùa 3* (`loccao`).
+- **Nhóm kể chuyện, thể thao & giả lập 3D (ToonEngine v5 / Sleep Mode v2 / Showrunner v5 / Bob v1.4 3D):** *Bò Học Lịch Sử* (`vn-history`), *Bò Học Văn* (`vn-lit`), *Sa Bàn 90 Phút* (`vn-sport`), *What If 3D* (`what-if-3d`).
 
-*(Hai kênh `vn-teardown` / Bò Bóc Giá và `global-biz` / Ledger & Lore đã được dừng và loại bỏ khỏi pipeline sản xuất.)*
+*(Đã dừng & gỡ bỏ hoàn toàn khỏi hệ thống: `mindbull`, `global-history` / Chronos & Crown, `global-geo` / Atlas & Ash, `global-biz` / Ledger & Lore, `vn-teardown` / Bò Bóc Giá, và chuyển đổi `vn-geo` / Bò Học Địa Lý sang **What If 3D**.)*
 
 Xem danh mục đầy đủ **152 video đã xuất & kiểm định (`0` lỗi stream, `0` rò rỉ mã nội bộ, `11/11` tập Sleep >= 15 phút)** tại [docs/QA_CATALOG.md](docs/QA_CATALOG.md).
 
@@ -50,15 +50,12 @@ python pipeline/run_episode.py content/episodes/<channel>/<file>.md --mode full_
 
 | Kênh | Mã | Ngôn ngữ | Giọng khóa |
 |---|---|---|---|
-| **Bò Học Lịch Sử** | `vn-history` | VI | VieNeu **Minh Đức** (`--cinema-eq`, `0.94x` Sleep / `1.04x` Showrunner) |
-| **Bò Học Văn** | `vn-lit` | VI | VieNeu clone **Bò Học Tâm Lý** (`1.05x` / calm Sleep) |
-| **Bò Học Địa Lý** | `vn-geo` | VI | VieNeu clone **Bò Học Tâm Lý** (`0.91x` Sleep / `1.12x` Short) |
-| **Sa Bàn 90 Phút** | `vn-sport` | VI | VieNeu **Hải Đăng** (`1.10x`, pitch `1.02`) |
 | **Bò Học Tâm Lý** | `bhtl` | VI | VieNeu clone **Bò Học Tâm Lý** (`0.91x` Sleep / `1.00x` Zine) |
 | **Loc Cao · Mùa 3** | `loccao` | VI | VieNeu **Hải Đăng** / clone `loc_cao_ref.wav` |
-| **MindBull** | `mindbull` | EN | Kokoro-82M `bm_george` (Zine) / Edge `en-US-AndrewMultilingualNeural` (Sleep) |
-| **Chronos & Crown** | `global-history` | EN | Edge `en-GB-RyanNeural` (Kokoro `bm_lewis` fallback) |
-| **Atlas & Ash** | `global-geo` | EN | Edge `en-US-AndrewMultilingualNeural` (Kokoro `bm_george` fallback) |
+| **Bò Học Lịch Sử** | `vn-history` | VI | VieNeu **Hải Đăng** (Toon) / **Minh Đức** (`0.94x` Sleep / `1.04x` Showrunner) |
+| **Bò Học Văn** | `vn-lit` | VI | VieNeu **Hải Đăng** (Toon) / clone **Bò Học Tâm Lý** (Sleep) |
+| **Sa Bàn 90 Phút** | `vn-sport` | VI | VieNeu **Hải Đăng** (`1.10x`, pitch `1.02`) |
+| **What If 3D** | `what-if-3d` | VI | VieNeu **Hải Đăng** (`1.10x`) + **Bob v1.4 3D Physics Engine** |
 
 ---
 

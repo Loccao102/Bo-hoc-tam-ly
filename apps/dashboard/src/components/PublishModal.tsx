@@ -564,7 +564,7 @@ export const PublishModal: React.FC<PublishModalProps> = ({
             /* Config Tab */
             <div className="space-y-4">
               <div className="flex flex-wrap gap-1.5">
-                {ALL_CHANNELS.filter((ch) => ch.id !== "mindbull").map((ch) => (
+                {ALL_CHANNELS.map((ch) => (
                   <button
                     key={ch.id}
                     onClick={() => setCfgChannel(ch.id)}

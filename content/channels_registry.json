@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "4.0",
   "channels": [
     {
       "id": "bhtl",
@@ -65,129 +65,6 @@
       "schedule_file": "content/schedule_loccao.json"
     },
     {
-      "id": "mindbull",
-      "name": "MindBull",
-      "handle": "@MindBullEN",
-      "group": "core",
-      "status": "archived",
-      "status_note": "Đã loại bỏ khỏi quy trình sản xuất & đăng (28/12/2026 — giữ file lịch sử).",
-      "engine_group": "ENGINE_A_PAPER_ZINE",
-      "lang": "en",
-      "default_mode": "DUAL",
-      "tts_engine": "Kokoro-82M",
-      "mascot": "BullHost",
-      "dot_color": "bg-violet-500",
-      "palette": {
-        "bg": "#F6F0E4",
-        "ink": "#1E1D1B",
-        "accent": "#6D28D9",
-        "secondary": "#F59E0B"
-      },
-      "yt_category_id": "27",
-      "tags": [
-        "MindBull",
-        "psychology",
-        "cognitive bias",
-        "brain science",
-        "human behavior"
-      ],
-      "hashtag_short": "#Psychology #HumanBehavior #BrainScience #Mindbull #Shorts",
-      "hashtag_long": "#Psychology #HumanBehavior #BrainScience #Mindbull",
-      "drive_parent_id": "1IJbXLEyz9j42UQGcoDQka00Ovf0ePQMX",
-      "schedule_file": "content/schedule_mindbull.json"
-    },
-    {
-      "id": "global-biz",
-      "name": "Ledger & Lore",
-      "handle": "@LedgerAndLore",
-      "group": "expansion",
-      "engine_group": "ENGINE_E_BIZ_SPORT_TEARDOWN",
-      "lang": "en",
-      "default_mode": "DUAL",
-      "tts_engine": "Kokoro-82M",
-      "mascot": null,
-      "dot_color": "bg-amber-400",
-      "palette": {
-        "bg": "#0D1117",
-        "accent": "#F59E0B",
-        "danger": "#EF4444"
-      },
-      "yt_category_id": "27",
-      "tags": [
-        "Ledger and Lore",
-        "business history",
-        "corporate breakdown",
-        "finance documentary",
-        "economics"
-      ],
-      "hashtag_short": "#LedgerAndLore #BusinessHistory #Finance #Economics #Shorts",
-      "hashtag_long": "#LedgerAndLore #BusinessHistory #FinanceDocumentary #CorporateStrategy #Economics",
-      "drive_parent_id": null,
-      "schedule_file": "content/schedule_global-biz.json"
-    },
-    {
-      "id": "global-geo",
-      "name": "Atlas & Ash",
-      "handle": "@AtlasAndAsh",
-      "group": "expansion",
-      "engine_group": "ENGINE_C_GEO_CARTOGRAPHY",
-      "lang": "en",
-      "default_mode": "DUAL",
-      "tts_engine": "Kokoro-82M",
-      "mascot": null,
-      "dot_color": "bg-red-600",
-      "palette": {
-        "bg": "#141210",
-        "surface": "#E8E1D5",
-        "accent": "#DC2626"
-      },
-      "yt_category_id": "27",
-      "tags": [
-        "Atlas and Ash",
-        "geopolitics",
-        "world history",
-        "borders explained",
-        "military strategy",
-        "cartography"
-      ],
-      "hashtag_short": "#AtlasAndAsh #Geopolitics #History #Maps #Shorts",
-      "hashtag_long": "#AtlasAndAsh #Geopolitics #WorldHistory #MapsExplained #Strategy",
-      "drive_parent_id": null,
-      "schedule_file": "content/schedule_global-geo.json"
-    },
-    {
-      "id": "vn-geo",
-      "name": "Bò Học Địa Lý",
-      "handle": "@BoHocDiaLy",
-      "group": "expansion-v5",
-      "engine_group": "ENGINE_C_GEO_CARTOGRAPHY",
-      "lang": "vi",
-      "default_mode": "LONG_FIRST",
-      "engine_version": "toon_v5_360",
-      "tts_engine": "VieNeu-TTS (Hải Đăng · storyteller)",
-      "mascot": "BullHost",
-      "dot_color": "bg-sky-400",
-      "palette": {
-        "bg": "#0B1622",
-        "surface": "#E2E8F0",
-        "accent": "#0EA5E9",
-        "secondary": "#F59E0B"
-      },
-      "yt_category_id": "27",
-      "tags": [
-        "Bò Học Địa Lý",
-        "địa chính trị",
-        "bản đồ thế giới",
-        "địa lý Việt Nam",
-        "Biển Đông",
-        "eo biển Malacca"
-      ],
-      "hashtag_short": "#BoHocDiaLy #DiaChinhTri #BanDo #DiaLy #Shorts",
-      "hashtag_long": "#BoHocDiaLy #DiaChinhTri #BanDoTheGioi #DiaLyVietNam",
-      "drive_parent_id": null,
-      "schedule_file": "content/schedule_vn-geo.json"
-    },
-    {
       "id": "vn-history",
       "name": "Bò Học Lịch Sử",
       "handle": "@BoHocLichSu",
@@ -219,34 +96,36 @@
       "schedule_file": "content/schedule_vn-history.json"
     },
     {
-      "id": "global-history",
-      "name": "Chronos & Crown",
-      "handle": "@ChronosAndCrown",
-      "group": "expansion-v5",
-      "engine_group": "ENGINE_D_HISTORY_WAR_ROOM",
-      "lang": "en",
-      "default_mode": "DUAL",
-      "tts_engine": "Kokoro-82M",
-      "mascot": null,
-      "dot_color": "bg-yellow-500",
+      "id": "vn-lit",
+      "name": "Bò Học Văn",
+      "handle": "@BoHocVan",
+      "group": "expansion",
+      "engine_group": "ENGINE_F_LITERARY_EDITORIAL",
+      "lang": "vi",
+      "default_mode": "LONG_FIRST",
+      "engine_version": "toon_v5_360",
+      "tts_engine": "VieNeu-TTS (Hải Đăng · storyteller)",
+      "mascot": "BullHost",
+      "dot_color": "bg-rose-700",
       "palette": {
-        "bg": "#0F1014",
-        "text": "#F5F0E6",
-        "accent": "#D4AF37",
-        "danger": "#B91C1C"
+        "bg": "#F5EFE2",
+        "surface": "#EAE0CC",
+        "ink": "#172554",
+        "accent": "#881337",
+        "gold": "#B45309"
       },
       "yt_category_id": "27",
       "tags": [
-        "Chronos and Crown",
-        "military history",
-        "ancient battles",
-        "empires explained",
-        "battle tactics"
+        "Bò Học Văn",
+        "văn học Việt Nam",
+        "phân tích văn học",
+        "đọc lại kinh điển",
+        "hồ sơ tuổi 22"
       ],
-      "hashtag_short": "#ChronosAndCrown #MilitaryHistory #Battles #History #Shorts",
-      "hashtag_long": "#ChronosAndCrown #MilitaryHistory #HistoryDocumentary #AncientBattles",
+      "hashtag_short": "#BoHocVan #VanHocVietNam #PhanTichVanHoc #DocLaiKinhDien #Shorts",
+      "hashtag_long": "#BoHocVan #VanHocVietNam #PhanTichVanHoc #DocLaiKinhDien",
       "drive_parent_id": null,
-      "schedule_file": "content/schedule_global-history.json"
+      "schedule_file": "content/schedule_vn-lit.json"
     },
     {
       "id": "vn-sport",
@@ -277,65 +156,36 @@
       "schedule_file": "content/schedule_vn-sport.json"
     },
     {
-      "id": "vn-teardown",
-      "name": "Bò Bóc Giá",
-      "handle": "@BoBocGia",
+      "id": "what-if-3d",
+      "name": "What If 3D",
+      "handle": "@WhatIf3DVN",
       "group": "expansion",
-      "engine_group": "ENGINE_E_BIZ_SPORT_TEARDOWN",
+      "engine_group": "ENGINE_G_BOB_3D_SIMULATION",
       "lang": "vi",
       "default_mode": "SHORT",
-      "tts_engine": "VieNeu-TTS",
-      "mascot": "BullHost",
-      "dot_color": "bg-cyan-500",
+      "engine_version": "bob_v1.4",
+      "tts_engine": "VieNeu-TTS (Hải Đăng · 1.10x)",
+      "mascot": null,
+      "dot_color": "bg-cyan-400",
       "palette": {
-        "bg": "#F8FAFC",
-        "ink": "#0F172A",
-        "accent": "#06B6D4"
+        "bg": "#0A0F1C",
+        "surface": "#111827",
+        "ink": "#F8FAFC",
+        "accent": "#06B6D4",
+        "secondary": "#F97316"
       },
       "yt_category_id": "28",
       "tags": [
-        "Bò Bóc Giá",
-        "bóc giá sản phẩm",
-        "giá vốn",
-        "teardown",
-        "chuỗi cung ứng"
+        "What If 3D",
+        "giả lập 3D",
+        "vật lý 3D",
+        "khoa học thú vị",
+        "điều gì sẽ xảy ra"
       ],
-      "hashtag_short": "#BoBocGia #BocGia #GiaVon #Teardown #KinhTe #Shorts",
-      "hashtag_long": "#BoBocGia #BocGia #GiaVon #ChuoiCungUng #Teardown",
+      "hashtag_short": "#WhatIf3D #GiaLap3D #KhoaHocThuVi #DieuGiSeXayRa #Shorts",
+      "hashtag_long": "#WhatIf3D #GiaLap3D #KhoaHocThuVi #MoPhongVatLy",
       "drive_parent_id": null,
-      "schedule_file": "content/schedule_vn-teardown.json"
-    },
-    {
-      "id": "vn-lit",
-      "name": "Bò Học Văn",
-      "handle": "@BoHocVan",
-      "group": "expansion-v6",
-      "engine_group": "ENGINE_F_LITERARY_EDITORIAL",
-      "lang": "vi",
-      "default_mode": "LONG_FIRST",
-      "engine_version": "toon_v5_360",
-      "tts_engine": "VieNeu-TTS (Hải Đăng · storyteller)",
-      "mascot": "BullHost",
-      "dot_color": "bg-rose-700",
-      "palette": {
-        "bg": "#F5EFE2",
-        "surface": "#EAE0CC",
-        "ink": "#172554",
-        "accent": "#881337",
-        "gold": "#B45309"
-      },
-      "yt_category_id": "27",
-      "tags": [
-        "Bò Học Văn",
-        "văn học Việt Nam",
-        "phân tích văn học",
-        "đọc lại kinh điển",
-        "hồ sơ tuổi 22"
-      ],
-      "hashtag_short": "#BoHocVan #VanHocVietNam #PhanTichVanHoc #DocLaiKinhDien #Shorts",
-      "hashtag_long": "#BoHocVan #VanHocVietNam #PhanTichVanHoc #DocLaiKinhDien",
-      "drive_parent_id": null,
-      "schedule_file": "content/schedule_vn-lit.json"
+      "schedule_file": "content/schedule_what-if-3d.json"
     }
   ]
 }

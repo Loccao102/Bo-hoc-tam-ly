@@ -1,15 +1,10 @@
 export type ChannelId =
   | "bhtl"
-  | "mindbull"
   | "loccao"
-  | "global-biz"
-  | "global-geo"
-  | "global-history"
-  | "vn-geo"
-  | "vn-sport"
   | "vn-history"
   | "vn-lit"
-  | "vn-teardown";
+  | "vn-sport"
+  | "what-if-3d";
 
 export interface ChannelInfo {
   id: ChannelId;
@@ -30,78 +25,18 @@ export const ALL_CHANNELS: ChannelInfo[] = [
     group: "core",
     lang: "Tiếng Việt · 16:9 & 9:16",
     mode: "DUAL",
-    subtitle: "Giọng Giáo sư VieNeu + Paper Zine 1C",
+    subtitle: "Giọng Giáo sư VieNeu + Paper Zine 1C + Sleep Mode",
     dotColor: "bg-amber-500",
-  },
-  {
-    id: "mindbull",
-    name: "MindBull EN",
-    handle: "@mindbullen",
-    group: "core",
-    lang: "English · Tạm dừng",
-    mode: "DUAL",
-    subtitle: "Đã dừng sản xuất kịch bản mới (giữ nguyên file cũ)",
-    dotColor: "bg-slate-500",
   },
   {
     id: "loccao",
     name: "Loc Cao",
     handle: "@loccao",
     group: "core",
-    lang: "Tiếng Việt · 16:9 & 9:16",
-    mode: "DUAL",
-    subtitle: "Giọng thật Loc Cao · Bao Motion + Prompt Kit",
-    dotColor: "bg-violet-600",
-  },
-  {
-    id: "global-biz",
-    name: "Ledger & Lore",
-    handle: "@ledgerandlore",
-    group: "expansion",
-    lang: "English · 16:9 & 9:16",
-    mode: "DUAL",
-    subtitle: "Kokoro-82M · Business & Corporate Autopsy",
-    dotColor: "bg-amber-400",
-  },
-  {
-    id: "global-geo",
-    name: "Atlas & Ash",
-    handle: "@atlasandash",
-    group: "expansion",
-    lang: "English · 16:9 & 9:16",
-    mode: "DUAL",
-    subtitle: "Kokoro-82M · Geopolitics & History",
-    dotColor: "bg-red-600",
-  },
-  {
-    id: "global-history",
-    name: "Chronos & Crown",
-    handle: "@chronosandcrown",
-    group: "expansion",
-    lang: "English · 16:9 & 9:16",
-    mode: "DUAL",
-    subtitle: "Kokoro-82M · Military History & Empires",
-    dotColor: "bg-yellow-500",
-  },
-  {
-    id: "vn-geo",
-    name: "Bò Học Địa Lý",
-    handle: "@bohocdialy",
-    group: "expansion",
-    lang: "Tiếng Việt · Long-First (16:9 → 20/60/20)",
-    mode: "DUAL",
-    subtitle: "ToonEngine v5 · Hải Đăng storyteller · Địa chính trị",
-    dotColor: "bg-sky-400",
-  },
-  {
-    id: "vn-sport",
-    name: "Sa Bàn 90'",
-    handle: "@saban90",
-    group: "expansion",
     lang: "Tiếng Việt · 9:16",
     mode: "SHORT",
-    subtitle: "VieNeu-TTS · Chiến Thuật Bóng Đá",
-    dotColor: "bg-lime-500",
+    subtitle: "Giọng thật Loc Cao · Bao Motion + Prompt Kit",
+    dotColor: "bg-violet-600",
   },
   {
     id: "vn-history",
@@ -110,7 +45,7 @@ export const ALL_CHANNELS: ChannelInfo[] = [
     group: "expansion",
     lang: "Tiếng Việt · Long-First (16:9 → 20/60/20)",
     mode: "DUAL",
-    subtitle: "ToonEngine v5 · Hải Đăng storyteller · Sử Việt & Thế Giới",
+    subtitle: "ToonEngine v5 Zero-Repeat · Hải Đăng · Sleep Mode",
     dotColor: "bg-red-800",
   },
   {
@@ -120,18 +55,28 @@ export const ALL_CHANNELS: ChannelInfo[] = [
     group: "expansion",
     lang: "Tiếng Việt · Long-First (16:9 → 20/60/20)",
     mode: "DUAL",
-    subtitle: "ToonEngine v5 · Hải Đăng storyteller · Văn học Việt Nam",
+    subtitle: "ToonEngine v5 Zero-Repeat · Hải Đăng · Sleep Mode",
     dotColor: "bg-rose-700",
   },
   {
-    id: "vn-teardown",
-    name: "Bò Bóc Giá",
-    handle: "@bobocgia",
+    id: "vn-sport",
+    name: "Sa Bàn 90'",
+    handle: "@saban90",
     group: "expansion",
     lang: "Tiếng Việt · 9:16",
     mode: "SHORT",
-    subtitle: "VieNeu-TTS + BullHost · Giải Mã Giá Cả",
-    dotColor: "bg-cyan-500",
+    subtitle: "VieNeu-TTS · Chiến Thuật Bóng Đá & Toon Sport",
+    dotColor: "bg-lime-500",
+  },
+  {
+    id: "what-if-3d",
+    name: "What If 3D",
+    handle: "@WhatIf3DVN",
+    group: "expansion",
+    lang: "Tiếng Việt · 9:16 & 16:9 (3D Physics)",
+    mode: "DUAL",
+    subtitle: "Bob v1.4 3D Simulation · Giả Lập Vật Lý & Khoa Học",
+    dotColor: "bg-cyan-400",
   },
 ];
 
