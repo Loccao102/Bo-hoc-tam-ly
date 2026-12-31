@@ -1,0 +1,78 @@
+{
+  "episode_id": "VS-L02",
+  "channel": "vn-sport",
+  "format": "long",
+  "duration_sec": 436.11,
+  "duration_minutes_rounded": 7,
+  "default_title": "Cristiano Ronaldo: Từ Cậu Bé Nghèo Phải Mổ Tim Ở Đảo Madeira Đến Đỉnh Cao 5 Quả Bóng Vàng",
+  "hot_title_variants": [
+    "Cristiano Ronaldo: Từ Cậu Bé Nghèo Phải Mổ Tim Ở Đảo Madeira Đến Đỉnh Cao 5 Quả Bóng Vàng",
+    "Đọc lại Cristiano Ronaldo ở tuổi 22+: Hóa ra hồi đi học mình hiểu sai hết!",
+    "Nạn nhân hay kẻ ác? Giải mã trọn bộ Cristiano Ronaldo trong 7 phút",
+    "Bò mặc áo bà ba về tận nơi xem lại Cristiano Ronaldo theo đúng nguyên tác!"
+  ],
+  "pinned_comment": "Chi tiết nào trong Cristiano Ronaldo khiến bạn ám ảnh hoặc bất ngờ nhất khi đọc lại? Bình luận ngay nhé!",
+  "source_credit": "Hồ sơ bóng đá quốc tế · UEFA & FIFA · Sa Bàn 90'",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Mở đầu"
+    },
+    {
+      "time": "00:38",
+      "seconds": 38.1,
+      "label": "Đảo Núi Madeira"
+    },
+    {
+      "time": "00:41",
+      "seconds": 41.43,
+      "label": "Chương 1 · Madeira"
+    },
+    {
+      "time": "01:37",
+      "seconds": 97.1,
+      "label": "Nước Mắt & Ca Mổ Tim"
+    },
+    {
+      "time": "01:41",
+      "seconds": 101.43,
+      "label": "Chương 2 · Ca mổ tim"
+    },
+    {
+      "time": "02:37",
+      "seconds": 156.9,
+      "label": "Chiếc Áo Số 7 & Moscow"
+    },
+    {
+      "time": "02:41",
+      "seconds": 160.53,
+      "label": "Chương 3 · Man United"
+    },
+    {
+      "time": "03:48",
+      "seconds": 227.57,
+      "label": "Bernabéu & Cuộc Đua Với Messi"
+    },
+    {
+      "time": "03:52",
+      "seconds": 231.8,
+      "label": "Chương 4 · Real Madrid"
+    },
+    {
+      "time": "05:30",
+      "seconds": 330.37,
+      "label": "Bồ Đào Nha & Hơn 900 Bàn"
+    },
+    {
+      "time": "05:34",
+      "seconds": 334.47,
+      "label": "Chương 5 · Di sản"
+    },
+    {
+      "time": "06:56",
+      "seconds": 415.97,
+      "label": "Kết thúc"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "long_hub_id": "VS-L02",
+  "long_hub_title": "Cristiano Ronaldo: Từ Cậu Bé Nghèo Phải Mổ Tim Ở Đảo Madeira Đến Đỉnh Cao 5 Quả Bóng Vàng",
+  "channel": "vn-sport",
+  "rollout_strategy": "Day 1: Long 16:9 + Short #1; Days 2-7: 1 Short/day driving viewers to Long Hub",
+  "total_shorts": 7,
+  "total_days": 7,
+  "days": [
+    {
+      "day": 1,
+      "items": [
+        {
+          "day": 1,
+          "slot": "primary",
+          "type": "long",
+          "format": "16:9",
+          "composition": "ToonLong-16x9",
+          "id": "VS-L02",
+          "title": "Cristiano Ronaldo: Từ Cậu Bé Nghèo Phải Mổ Tim Ở Đảo Madeira Đến Đỉnh Cao 5 Quả Bóng Vàng",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\toon_full.json",
+          "role": "Hub video dài (nguồn traffic chính từ toàn bộ Shorts)"
+        },
+        {
+          "day": 1,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L02-S01",
+          "slice_id": "VS-L02-S01",
+          "title": "Từ Cậu Bé Nghèo Đảo Madeira Đến Tư Duy Bóng Đá Đường Phố",
+          "hook_banner": "ĐỨA TRẺ NGHÈO KHÔNG CHỊU THUA",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S01\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S01\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 83.23,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L02"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "items": [
+        {
+          "day": 2,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L02-S02",
+          "slice_id": "VS-L02-S02",
+          "title": "Ca Mổ Tim Tuổi 15 Suýt Cướp Đi Sự Nghiệp Của Ronaldo",
+          "hook_banner": "SUÝT PHẢI GIẢI NGHỆ Ở TUỔI 15",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S02\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S02\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 60.36,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L02"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "items": [
+        {
+          "day": 3,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L02-S03",
+          "slice_id": "VS-L02-S03",
+          "title": "Chiếc Áo Số 7 Nặng Ký & Đêm Mưa Nước Mắt Moscow 2008",
+          "hook_banner": "ĐÊM MƯA MOSCOW & QUẢ BÓNG VÀNG ĐẦU TIÊN",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S03\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S03\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 71.97,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L02"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "items": [
+        {
+          "day": 4,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L02-S04",
+          "slice_id": "VS-L02-S04",
+          "title": "Cuộc Đua Siêu Nhân Ronaldo vs Messi Tại Real Madrid",
+          "hook_banner": "KHI HAI QUÁI VẬT ĐẨY NHAU LÊN ĐỈNH",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S04\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S04\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 50.43,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L02"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "items": [
+        {
+          "day": 5,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L02-S05",
+          "slice_id": "VS-L02-S05",
+          "title": "Chấn Thương Gối Tuổi 30 & Cú Lột Xác Chiến Thuật Đỉnh Cao",
+          "hook_banner": "TỪ TIỀN VỆ BIÊN THÀNH SÁT THỦ VÒNG CẤM",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S05\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S05\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 46.52,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L02"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "items": [
+        {
+          "day": 6,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L02-S06",
+          "slice_id": "VS-L02-S06",
+          "title": "Cú Xe Đạp Chổng Ngược Turin & Khoảnh Khắc Vô Địch Euro",
+          "hook_banner": "CẢ KHÁN ĐÀI ĐỐI THỦ PHẢI VỖ TAY",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S06\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S06\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 40.43,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L02"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "items": [
+        {
+          "day": 7,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L02-S07",
+          "slice_id": "VS-L02-S07",
+          "title": "Hơn 900 Bàn Thắng & Lời Hẹn Với Cuộc Đời Lionel Messi",
+          "hook_banner": "KỶ LUẬT ĐÁNH BẠI THỜI GIAN",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S07\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l02-cristiano-ronaldo-tu-cau-be-madeira-den-5-qua-bong-vang\\shorts\\VS-L02-S07\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 66.43,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L02"
+        }
+      ]
+    }
+  ]
+}

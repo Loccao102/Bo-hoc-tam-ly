@@ -197,6 +197,16 @@ export const SpotlightOverlay: React.FC<{
   );
 };
 
+const readableLabelColor = (hex: string): string => {
+  const m = hex.trim().match(/^#?([0-9a-f]{6})$/i);
+  if (!m) return INK;
+  const r = parseInt(m[1].slice(0, 2), 16);
+  const g = parseInt(m[1].slice(2, 4), 16);
+  const b = parseInt(m[1].slice(4, 6), 16);
+  const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+  return lum > 0.62 ? INK : hex;
+};
+
 /** Diagonal comic-panel split-screen VS showdown */
 export const DiagonalSplitVs: React.FC<{
   spec: SplitVsSpec;
@@ -316,7 +326,7 @@ export const DiagonalSplitVs: React.FC<{
           padding: "10px 24px",
           fontSize: 28,
           fontWeight: 900,
-          color: leftBg,
+          color: readableLabelColor(leftBg),
           boxShadow: "0 8px 0 rgba(26,20,17,0.35)",
           maxWidth: isLong ? 460 : 420,
           textAlign: isLong ? "left" : "right",
@@ -336,7 +346,7 @@ export const DiagonalSplitVs: React.FC<{
           padding: "10px 24px",
           fontSize: 28,
           fontWeight: 900,
-          color: rightBg,
+          color: readableLabelColor(rightBg),
           boxShadow: "0 8px 0 rgba(26,20,17,0.35)",
           maxWidth: isLong ? 460 : 420,
           textAlign: isLong ? "right" : "left",

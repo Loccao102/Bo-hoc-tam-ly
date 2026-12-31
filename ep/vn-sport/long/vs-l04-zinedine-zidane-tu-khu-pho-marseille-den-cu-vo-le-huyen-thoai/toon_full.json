@@ -1,0 +1,2707 @@
+{
+  "id": "VS-L04",
+  "channel": "vn-sport",
+  "format": "long",
+  "era": "modern_sport",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Zinedine Zidane",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 16750,
+  "title": "Zinedine Zidane: Từ Khu Phố Nghèo Marseille Đến Cú Vô Lê Glasgow Và Cú Húc Đầu World Cup",
+  "sourceCredit": "Hồ sơ bóng đá quốc tế · FIFA & UEFA · Sa Bàn 90'",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VS-L04-S01",
+      "targetDay": 1,
+      "title": "Từ Khu Phố Nghèo Marseille Đến Nghệ Thuật Giữ Bóng Đường Phố",
+      "hookBanner": "LỚN LÊN TRÊN SÂN BÊ TÔNG LA CASTELLANE",
+      "startBeat": "b01",
+      "endBeat": "b07",
+      "ctaLine": "Xem trọn hành trình Zinedine Zidane ở liên kết!"
+    },
+    {
+      "id": "VS-L04-S02",
+      "targetDay": 2,
+      "title": "Thương Vụ Hụt Của Blackburn & Năm Năm Lò Rèn Thép Juventus",
+      "hookBanner": "SAO CẦN ZIDANE KHI ĐÃ CÓ TIM SHERWOOD?",
+      "startBeat": "b08",
+      "endBeat": "b13",
+      "ctaLine": "Xem trọn hành trình Zinedine Zidane ở liên kết!"
+    },
+    {
+      "id": "VS-L04-S03",
+      "targetDay": 3,
+      "title": "Từ Thẻ Đỏ Vòng Bảng Đến Hai Cú Đánh Đầu Chung Kết 1998",
+      "hookBanner": "ĐÊM PARIS & QUẢ BÓNG VÀNG ĐẦU TIÊN",
+      "startBeat": "b14",
+      "endBeat": "b18",
+      "ctaLine": "Xem trọn hành trình Zinedine Zidane ở liên kết!"
+    },
+    {
+      "id": "VS-L04-S04",
+      "targetDay": 4,
+      "title": "Thế Hệ Vàng Pháp & Cú Đúp Lịch Sử World Cup – Euro 2000",
+      "hookBanner": "KHI PHÁP THỐNG TRỊ CẢ THẾ GIỚI",
+      "startBeat": "b19",
+      "endBeat": "b22",
+      "ctaLine": "Xem trọn hành trình Zinedine Zidane ở liên kết!"
+    },
+    {
+      "id": "VS-L04-S05",
+      "targetDay": 5,
+      "title": "Bản Hợp Đồng Kỷ Lục Real Madrid & Cú Vô Lê Glasgow 2002",
+      "hookBanner": "BÀN THẮNG ĐẸP NHẤT LỊCH SỬ CHAMPIONS LEAGUE",
+      "startBeat": "b23",
+      "endBeat": "b28",
+      "ctaLine": "Xem trọn hành trình Zinedine Zidane ở liên kết!"
+    },
+    {
+      "id": "VS-L04-S06",
+      "targetDay": 6,
+      "title": "Đêm Berlin 2006: Cú Panenka, Thẻ Đỏ & Bước Qua Cúp Vàng",
+      "hookBanner": "VINH QUANG & BI KỊCH PHÚT 110",
+      "startBeat": "b29",
+      "endBeat": "b34",
+      "ctaLine": "Xem trọn hành trình Zinedine Zidane ở liên kết!"
+    },
+    {
+      "id": "VS-L04-S07",
+      "targetDay": 7,
+      "title": "HLV Zidane & Kỷ Lục 3 Champions League Liên Tiếp Real Madrid",
+      "hookBanner": "ĐỈNH CAO Ở CẢ VAI TRÒ CẦU THỦ LẪN HLV",
+      "startBeat": "b35",
+      "endBeat": "b42",
+      "ctaLine": "Xem trọn hành trình Zinedine Zidane ở liên kết!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "chapter": "Mở đầu",
+      "stage": "quote_night",
+      "worldStage": "sport_trophy_museum_gold",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "sfx": "boom",
+      "narration": "Mọi thứ tôi biết về bóng đá đều đến từ những trận cầu đường phố. Thử đoán nhanh trong ba giây nhé. Câu nói ấy thuộc về một chàng trai lớn lên giữa khu chung cư bê tông nghèo ở miền nam nước Pháp. Vậy mà anh lại khiến cả thế giới nín thở vì những pha chạm bóng mềm như nhung.",
+      "lines": [
+        {
+          "text": "Mọi thứ tôi biết về bóng đá đều đến từ những trận cầu đường phố.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thử đoán nhanh trong ba giây nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Câu nói ấy thuộc về một chàng trai lớn lên giữa khu chung cư bê tông nghèo ở miền nam nước Pháp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà anh lại khiến cả thế giới nín thở vì những pha chạm bóng mềm như nhung.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 530,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "coach_host_sport",
+          "x": 960,
+          "scale": 1.48,
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "whistle",
+          "talk": true,
+          "showLabel": true,
+          "seed": 401,
+          "label": "Sa Bàn 90'"
+        }
+      ],
+      "musicCut": true,
+      "card": {
+        "type": "quote_quiz",
+        "kicker": "ĐOÁN NHANH 3 GIÂY",
+        "title": "\"Mọi thứ tôi biết về bóng đá đều đến từ đường phố.\"",
+        "body": "Sân bê tông Marseille → Huyền thoại số 10 & HLV vĩ đại",
+        "badge": "AI ĐÂY?"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "talk",
+          "act3Action": "nod",
+          "driftX": 24
+        }
+      ],
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "worldStage": "sport_bernabeu_unveiling_white",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "narration": "Đúng rồi, đó chính là Zinedine Zidane, nghệ sĩ mang biệt danh Zizou! Anh vô địch World Cup năm một nghìn chín trăm chín mươi tám, Euro hai nghìn và giành Quả Bóng Vàng. Anh ghi cú vô lê Glasgow để đời và lập kỷ lục ba Champions League liên tiếp trên ghế huấn luyện viên!",
+      "lines": [
+        {
+          "text": "Đúng rồi, đó chính là Zinedine Zidane, nghệ sĩ mang biệt danh Zizou!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh vô địch World Cup năm một nghìn chín trăm chín mươi tám, Euro hai nghìn và giành Quả Bóng Vàng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh ghi cú vô lê Glasgow để đời và lập kỷ lục ba Champions League liên tiếp trên ghế huấn luyện viên!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 475,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.84,
+          "mood": "smug",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "talk": false,
+          "showLabel": true,
+          "seed": 402,
+          "label": "Zinedine Zidane"
+        }
+      ],
+      "sportHero": {
+        "heroText": "ZIZOU!",
+        "eraTag": "WORLD CUP 1998 · EURO 2000 · QBV 1998",
+        "subTag": "CÚ VÔ LÊ 2002 & 3 CHAMPIONS LEAGUE LIÊN TIẾP TRÊN GHẾ HLV",
+        "accentColor": "#FDE047",
+        "secondaryColor": "#38BDF8",
+        "crowdFlash": true
+      },
+      "startFrame": 530
+    },
+    {
+      "id": "b03",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madrid_tactical_board",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Tập trước, tụi mình vừa đi hết hành trình cổ tích của Lionel Messi ở World Cup. Hôm nay, Sa Bàn chín mươi phút ngược dòng về với bậc thầy số mười người Pháp. Từ sân bê tông Marseille, cú vô lê Glasgow, đêm Berlin đến triều đại Real Madrid bất tử.",
+      "lines": [
+        {
+          "text": "Tập trước, tụi mình vừa đi hết hành trình cổ tích của Lionel Messi ở World Cup.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay, Sa Bàn chín mươi phút ngược dòng về với bậc thầy số mười người Pháp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ sân bê tông Marseille, cú vô lê Glasgow, đêm Berlin đến triều đại Real Madrid bất tử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 443,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "chalkboard": {
+        "title": "HÀNH TRÌNH ZINEDINE ZIDANE: 6 CHẶNG ĐỜI",
+        "subtitle": "Sa Bàn 90' · Nối tiếp hành trình huyền thoại sau Lionel Messi",
+        "bullets": [
+          "Chương 1: La Castellane, Marseille & gốc gác Algeria",
+          "Chương 2: Cannes, Bordeaux & lò rèn chiến thuật Juventus",
+          "Chương 3: Đêm Paris 1998 & Thế hệ vàng Euro 2000",
+          "Chương 4: Cú vô lê Glasgow 2002 cùng Real Madrid",
+          "Chương 5: Chung kết Berlin 2006: Panenka & thẻ đỏ",
+          "Chương 6: Triều đại HLV 3 cúp Champions League liên tiếp"
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 403
+        }
+      },
+      "startFrame": 1005
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1 · Marseille",
+      "stage": "quote_night",
+      "worldStage": "sport_funchal_harbor_dawn",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Chương một: Khu phố nghèo La Castellane ở Marseille và gốc gác Algeria.",
+      "lines": [
+        {
+          "text": "Chương một: Khu phố nghèo La Castellane ở Marseille và gốc gác Algeria.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 128,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 1 · 1972–1987",
+        "title": "Sân Bê Tông Marseille",
+        "subtitle": "Những khối nhà cũ, gia đình nhập cư Algeria & nghệ thuật giữ bóng đường phố"
+      },
+      "startFrame": 1448
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1 · Marseille",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madeira_hill_alley",
+      "sceneVariant": "cin_high_angle_isolated",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "sfx": "whoosh",
+      "narration": "Ngày hai mươi ba tháng sáu năm một nghìn chín trăm bảy mươi hai, Zidane chào đời tại Marseille. Cậu là con út gia đình nhập cư Algeria sống ở khu La Castellane. Khu phố ấy khắc nghiệt, thiếu thốn và chẳng có nổi một bãi cỏ xanh đúng nghĩa.",
+      "lines": [
+        {
+          "text": "Ngày hai mươi ba tháng sáu năm một nghìn chín trăm bảy mươi hai, Zidane chào đời tại Marseille.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cậu là con út gia đình nhập cư Algeria sống ở khu La Castellane.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khu phố ấy khắc nghiệt, thiếu thốn và chẳng có nổi một bãi cỏ xanh đúng nghĩa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 427,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 920,
+          "scale": 1.38,
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 405,
+          "label": "Zidane (Marseille)"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "LA CASTELLANE · MARSEILLE · 1972",
+        "title": "Con Út Gia Đình Nhập Cư Algeria",
+        "body": "Cha làm kho đêm · Mẹ chăm 5 người con giữa khu phố bê tông nghèo"
+      },
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "point_up",
+          "driftX": 30
+        }
+      ],
+      "startFrame": 1576
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1 · Marseille",
+      "stage": "atlas_studio",
+      "worldStage": "sport_rosario_brick_street",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "shot": "flashback_sepia",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Ở La Castellane, tụi trẻ đá bóng ngay trên nền bê tông xám giữa các tòa nhà cao. Mặt sân nhỏ đến mức đỡ bóng lỗi một nhịp là mất ngay quyền kiểm soát. Chính không gian chật hẹp đó rèn cho Zidane cú chạm bóng đầu tiên mềm mại đến kỳ lạ.",
+      "lines": [
+        {
+          "text": "Ở La Castellane, tụi trẻ đá bóng ngay trên nền bê tông xám giữa các tòa nhà cao.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mặt sân nhỏ đến mức đỡ bóng lỗi một nhịp là mất ngay quyền kiểm soát.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chính không gian chật hẹp đó rèn cho Zidane cú chạm bóng đầu tiên mềm mại đến kỳ lạ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 451,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [
+        {
+          "preset": "mother_dolores",
+          "x": 740,
+          "scale": 1.4,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 406,
+          "label": "Mẹ Malika"
+        },
+        {
+          "preset": "zidane_coach_suit",
+          "x": 1180,
+          "scale": 1.32,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 407,
+          "label": "Cậu bé Zizou"
+        }
+      ],
+      "flashbackYear": "1981",
+      "actorArcs": [
+        {
+          "act2Action": "nod",
+          "act3Action": "idle",
+          "driftX": 14
+        },
+        {
+          "act2Action": "point_up",
+          "act3Action": "jump",
+          "driftX": -18
+        }
+      ],
+      "startFrame": 2003
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1 · Marseille",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madeira_street_pitch",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "whistle_short",
+      "narration": "Zidane thừa hưởng niềm kiêu hãnh rất riêng từ gốc gác Kabyle của gia đình. Cậu hiền lành ngoài đời nhưng không để ai bắt nạt trên sân đấu. Cú xoay roulette điệu nghệ đã sớm lọt vào mắt tuyển trạch viên Cannes.",
+      "lines": [
+        {
+          "text": "Zidane thừa hưởng niềm kiêu hãnh rất riêng từ gốc gác Kabyle của gia đình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cậu hiền lành ngoài đời nhưng không để ai bắt nạt trên sân đấu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cú xoay roulette điệu nghệ đã sớm lọt vào mắt tuyển trạch viên Cannes.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 371,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "chase": {
+        "runner": {
+          "preset": "zidane_coach_suit",
+          "label": "Zidane trẻ",
+          "mood": "smug",
+          "action": "run",
+          "prop": "football",
+          "seed": 408
+        },
+        "chaser": {
+          "preset": "scout_notebook",
+          "label": "Đám bạn lớn",
+          "mood": "sweat_panic",
+          "action": "run",
+          "prop": "none",
+          "seed": 409
+        },
+        "bannerText": "KỸ THUẬT ROULETTE TỪ SÂN BÊ TÔNG"
+      },
+      "startFrame": 2454
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 2 · Trưởng thành",
+      "stage": "quote_night",
+      "worldStage": "sport_lisbon_academy_gate",
+      "sceneVariant": "chap_parting_palace_doors",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Chương hai: Từ Cannes, Bordeaux đến lò rèn chiến thuật mang tên Juventus.",
+      "lines": [
+        {
+          "text": "Chương hai: Từ Cannes, Bordeaux đến lò rèn chiến thuật mang tên Juventus.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 128,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 2 · 1988–2001",
+        "title": "Bước Ra Ánh Sáng",
+        "subtitle": "Cannes, Bordeaux & năm năm tôi luyện thép tại Turin cùng Juventus"
+      },
+      "startFrame": 2825
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 2 · Trưởng thành",
+      "stage": "atlas_studio",
+      "worldStage": "sport_grandma_courtyard_warm",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "shot": "closeup_bust",
+      "transition": "whip_right",
+      "bgmMood": "solemn",
+      "sfx": "whoosh",
+      "narration": "Năm mười bốn tuổi, Zidane rời gia đình để đến học viện Cannes đầy cô đơn. Cậu nhớ nhà và từng bị phạt vì nóng nảy trước những pha châm chọc. Nhưng khi bóng đến chân, cậu biến hóa thành vũ công điềm tĩnh và ra mắt ở tuổi mười sáu.",
+      "lines": [
+        {
+          "text": "Năm mười bốn tuổi, Zidane rời gia đình để đến học viện Cannes đầy cô đơn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cậu nhớ nhà và từng bị phạt vì nóng nảy trước những pha châm chọc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng khi bóng đến chân, cậu biến hóa thành vũ công điềm tĩnh và ra mắt ở tuổi mười sáu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.62,
+          "mood": "sad",
+          "action": "walk",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 410,
+          "label": "Zidane (Cannes)"
+        }
+      ],
+      "startFrame": 2953
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 2 · Trưởng thành",
+      "stage": "atlas_studio",
+      "worldStage": "sport_sporting_alvalade_turf",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "shot": "ots_left",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Năm một nghìn chín trăm chín mươi hai, Zidane chuyển sang Bordeaux và tỏa sáng rực rỡ. Tại đây, huấn luyện viên trao anh chiếc chìa khóa trung tuyến với biệt danh Zizou. Mùa chín mươi lăm chín mươi sáu, anh đưa Bordeaux vào chung kết cúp châu Âu.",
+      "lines": [
+        {
+          "text": "Năm một nghìn chín trăm chín mươi hai, Zidane chuyển sang Bordeaux và tỏa sáng rực rỡ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tại đây, huấn luyện viên trao anh chiếc chìa khóa trung tuyến với biệt danh Zizou.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mùa chín mươi lăm chín mươi sáu, anh đưa Bordeaux vào chung kết cúp châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 419,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "scout_notebook",
+          "x": 620,
+          "scale": 1.44,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "tactics_board",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 411,
+          "label": "HLV Bordeaux"
+        },
+        {
+          "preset": "zidane_coach_suit",
+          "x": 1240,
+          "scale": 1.46,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 412,
+          "label": "Zizou (Bordeaux)"
+        }
+      ],
+      "startFrame": 3388
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2 · Trưởng thành",
+      "stage": "atlas_studio",
+      "worldStage": "sport_press_conference_flash",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "shot": "retro_tv_news",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "breaking_whoosh",
+      "narration": "Có một giai thoại khó quên vào mùa hè năm một nghìn chín trăm chín mươi lăm ở Anh. Chủ tịch Blackburn từ chối ký với Zidane vì hỏi: sao cần anh khi đã có Tim Sherwood? Chỉ một năm sau, gã khổng lồ Juventus đã lập tức đưa Zizou về thành Turin!",
+      "lines": [
+        {
+          "text": "Có một giai thoại khó quên vào mùa hè năm một nghìn chín trăm chín mươi lăm ở Anh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chủ tịch Blackburn từ chối ký với Zidane vì hỏi: sao cần anh khi đã có Tim Sherwood?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ một năm sau, gã khổng lồ Juventus đã lập tức đưa Zizou về thành Turin!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 451,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "journalist_mic",
+          "label": "Bình luận viên 1995",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "none",
+          "seed": 413
+        },
+        "headline": "THƯƠNG VỤ HỤT GÂY TIẾC NUỐI NHẤT NƯỚC ANH",
+        "ticker": "Blackburn từ chối Zidane năm 1995 — Juventus nhanh tay chiêu mộ ngôi sao người Pháp hè 1996..."
+      },
+      "startFrame": 3807
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2 · Trưởng thành",
+      "stage": "atlas_studio",
+      "worldStage": "sport_carrington_rain_drill",
+      "sceneVariant": "cin_low_angle_heroic",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "whoosh",
+      "narration": "Những tháng đầu ở nước Ý lạnh giá, Zidane kiệt sức trước những pha vào bóng rát. Nhờ huấn luyện viên Marcello Lippi tin tưởng, anh rèn thể lực điên cuồng. Từ nghệ sĩ ngẫu hứng, Zidane lột xác thành bộ não số mười toàn diện nhất hành tinh.",
+      "lines": [
+        {
+          "text": "Những tháng đầu ở nước Ý lạnh giá, Zidane kiệt sức trước những pha vào bóng rát.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhờ huấn luyện viên Marcello Lippi tin tưởng, anh rèn thể lực điên cuồng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ nghệ sĩ ngẫu hứng, Zidane lột xác thành bộ não số mười toàn diện nhất hành tinh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 419,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "sir_alex_ferguson",
+          "x": 680,
+          "scale": 1.46,
+          "mood": "thinking",
+          "action": "coach_tactic",
+          "prop": "tactics_board",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 414,
+          "label": "HLV Marcello Lippi"
+        },
+        {
+          "preset": "zidane_coach_suit",
+          "x": 1220,
+          "scale": 1.5,
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 415,
+          "label": "Zidane (Juventus)"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "JUVENTUS · SERIE A · 1996–2001",
+        "title": "Lò Rèn Thép Thành Turin",
+        "body": "2 chức vô địch Serie A · 2 lần vào chung kết Champions League"
+      },
+      "startFrame": 4258
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2 · Trưởng thành",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madrid_midnight_gym",
+      "sceneVariant": "cin_army_horizon_march",
+      "shot": "relation_graph",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Ở Turin, Zidane học ba bài học xương máu định hình cả sự nghiệp. Chịu đựng va chạm rắn, đi trước đối thủ hai nhịp chuyền và gánh trách nhiệm đội lớn. Dù hai lần lỡ hẹn cúp Champions League, bản lĩnh thép của anh đã thực sự hình thành.",
+      "lines": [
+        {
+          "text": "Ở Turin, Zidane học ba bài học xương máu định hình cả sự nghiệp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chịu đựng va chạm rắn, đi trước đối thủ hai nhịp chuyền và gánh trách nhiệm đội lớn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dù hai lần lỡ hẹn cúp Champions League, bản lĩnh thép của anh đã thực sự hình thành.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 427,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "relationGraph": {
+        "title": "CÔNG THỨC SỐ 10 TOÀN DIỆN TẠI JUVENTUS",
+        "nodes": [
+          {
+            "id": "zz",
+            "label": "Zidane",
+            "role": "Bộ não số 10",
+            "x": 0.5,
+            "y": 0.52,
+            "color": "#1E293B",
+            "preset": "zidane_coach_suit"
+          },
+          {
+            "id": "lippi",
+            "label": "HLV Lippi",
+            "role": "Kỷ luật chiến thuật",
+            "x": 0.2,
+            "y": 0.26,
+            "color": "#0284C7",
+            "preset": "sir_alex_ferguson"
+          },
+          {
+            "id": "seriea",
+            "label": "Serie A",
+            "role": "Va chạm thép",
+            "x": 0.8,
+            "y": 0.26,
+            "color": "#DC2626"
+          },
+          {
+            "id": "tempo",
+            "label": "Nhịp Điệu",
+            "role": "Đi trước 2 nhịp",
+            "x": 0.2,
+            "y": 0.78,
+            "color": "#7C3AED"
+          },
+          {
+            "id": "grit",
+            "label": "Bản Lĩnh",
+            "role": "Thua 2 chung kết",
+            "x": 0.8,
+            "y": 0.78,
+            "color": "#D97706"
+          }
+        ],
+        "edges": [
+          {
+            "from": "lippi",
+            "to": "zz",
+            "label": "Tin tưởng",
+            "color": "#0284C7"
+          },
+          {
+            "from": "seriea",
+            "to": "zz",
+            "label": "Rèn thể lực",
+            "color": "#DC2626"
+          },
+          {
+            "from": "tempo",
+            "to": "zz",
+            "label": "Điều tiết",
+            "color": "#7C3AED"
+          },
+          {
+            "from": "zz",
+            "to": "grit",
+            "label": "Khát khao UCL",
+            "color": "#D97706"
+          }
+        ]
+      },
+      "startFrame": 4677
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "quote_night",
+      "worldStage": "sport_old_trafford_tunnel",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "sfx": "gong",
+      "narration": "Chương ba: Đêm Paris một nghìn chín trăm chín mươi tám và thế hệ vàng Euro hai nghìn.",
+      "lines": [
+        {
+          "text": "Chương ba: Đêm Paris một nghìn chín trăm chín mươi tám và thế hệ vàng Euro hai nghìn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 168,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 3 · 1998–2000",
+        "title": "Đêm Paris Huyền Thoại",
+        "subtitle": "Hai cú đánh đầu vào lưới Brazil & đỉnh cao thống trị châu Âu cùng tuyển Pháp"
+      },
+      "startFrame": 5104
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "atlas_studio",
+      "worldStage": "sport_portugal_red_tunnel",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "shot": "peephole_pov",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "boom",
+      "narration": "Trước khi thành người hùng, Zidane từng đẩy tuyển Pháp vào nỗi lo nghẹt thở. Ở trận thứ hai vòng bảng World Cup chín mươi tám gặp Ả Rập Xê Út, anh nhận thẻ đỏ. Án treo giò hai trận gây bão chỉ trích, nhưng đồng đội vẫn giữ đội sống sót chờ anh!",
+      "lines": [
+        {
+          "text": "Trước khi thành người hùng, Zidane từng đẩy tuyển Pháp vào nỗi lo nghẹt thở.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở trận thứ hai vòng bảng World Cup chín mươi tám gặp Ả Rập Xê Út, anh nhận thẻ đỏ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Án treo giò hai trận gây bão chỉ trích, nhưng đồng đội vẫn giữ đội sống sót chờ anh!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 459,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.48,
+          "mood": "angry",
+          "action": "shrug",
+          "prop": "none",
+          "talk": false,
+          "showLabel": true,
+          "seed": 416,
+          "label": "Án treo giò 2 trận"
+        }
+      ],
+      "peepholeLabel": "BIẾN CỐ VÒNG BẢNG 1998",
+      "startFrame": 5272
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "atlas_studio",
+      "worldStage": "sport_old_trafford_floodlights",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "shot": "closeup_bust",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Ngày mười hai tháng bảy năm chín mươi tám, sân Stade de France rung chuyển. Đối thủ chung kết là đương kim vô địch Brazil với siêu sao Ronaldo Nazario. Chưa từng vô địch thế giới, cả nước Pháp đặt trọn niềm tin lên người con Marseille!",
+      "lines": [
+        {
+          "text": "Ngày mười hai tháng bảy năm chín mươi tám, sân Stade de France rung chuyển.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đối thủ chung kết là đương kim vô địch Brazil với siêu sao Ronaldo Nazario.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chưa từng vô địch thế giới, cả nước Pháp đặt trọn niềm tin lên người con Marseille!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 403,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.78,
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 417,
+          "label": "Chung kết World Cup 1998"
+        }
+      ],
+      "startFrame": 5731
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "atlas_studio",
+      "worldStage": "sport_el_clasico_night_clash",
+      "sceneVariant": "cin_comic_3strip_a",
+      "shot": "comic_triptych",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "narration": "Phút hai mươi bảy, từ quả phạt góc cánh phải, Zidane bật cao đánh đầu xé lưới Brazil! Phút bù giờ hiệp một, lại một quả phạt góc nữa và anh đánh đầu tung lưới lần hai. Pháp thắng ba không, lần đầu bước lên đỉnh cao bóng đá thế giới!",
+      "lines": [
+        {
+          "text": "Phút hai mươi bảy, từ quả phạt góc cánh phải, Zidane bật cao đánh đầu xé lưới Brazil!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phút bù giờ hiệp một, lại một quả phạt góc nữa và anh đánh đầu tung lưới lần hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Pháp thắng ba không, lần đầu bước lên đỉnh cao bóng đá thế giới!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#1E3A8A",
+          "caption": "Phút 27 · Đánh đầu mở tỷ số",
+          "actors": [
+            {
+              "preset": "zidane_coach_suit",
+              "label": "Zidane",
+              "mood": "happy",
+              "action": "jump",
+              "prop": "football",
+              "seed": 418
+            }
+          ]
+        },
+        {
+          "bgColor": "#0F172A",
+          "caption": "Phút 45+1 · Cú đúp phạt góc",
+          "actors": [
+            {
+              "preset": "zidane_coach_suit",
+              "label": "Zizou",
+              "mood": "smug",
+              "action": "jump",
+              "prop": "football",
+              "seed": 419
+            }
+          ]
+        },
+        {
+          "bgColor": "#15803D",
+          "caption": "Pháp 3–0 Brazil · Vô địch!",
+          "actors": [
+            {
+              "preset": "zidane_coach_suit",
+              "label": "Vô địch 1998",
+              "mood": "happy",
+              "action": "trophy_lift",
+              "prop": "ucl_trophy",
+              "seed": 420
+            }
+          ]
+        }
+      ],
+      "startFrame": 6134
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "atlas_studio",
+      "worldStage": "sport_ballon_dor_gala_2008",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Đêm ấy, chân dung Zidane được chiếu rực sáng lên Khải Hoàn Môn tại Paris. Cậu bé gốc Algeria trở thành biểu tượng đoàn kết của cả nước Pháp. Cuối năm đó, anh giành trọn Quả Bóng Vàng danh giá đầu tiên trong sự nghiệp!",
+      "lines": [
+        {
+          "text": "Đêm ấy, chân dung Zidane được chiếu rực sáng lên Khải Hoàn Môn tại Paris.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cậu bé gốc Algeria trở thành biểu tượng đoàn kết của cả nước Pháp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cuối năm đó, anh giành trọn Quả Bóng Vàng danh giá đầu tiên trong sự nghiệp!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 387,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.84,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "golden_ball",
+          "talk": false,
+          "showLabel": true,
+          "seed": 421,
+          "label": "Quả Bóng Vàng 1998"
+        }
+      ],
+      "sportHero": {
+        "heroText": "1998!",
+        "eraTag": "PHÁP 3–0 BRAZIL · STADE DE FRANCE",
+        "subTag": "2 CÚ ĐÁNH ĐẦU LỊCH SỬ & QUẢ BÓNG VÀNG CHÂU ÂU",
+        "accentColor": "#FACC15",
+        "secondaryColor": "#60A5FA",
+        "crowdFlash": true
+      },
+      "startFrame": 6569
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "atlas_studio",
+      "worldStage": "sport_buenos_aires_parade",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "shot": "timeline_scroll",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Tại Euro năm hai nghìn, Zidane bước vào giai đoạn chín muồi nhất sự nghiệp. Đá phạt tung lưới Tây Ban Nha và ghi bàn thắng vàng trước Bồ Đào Nha ở bán kết. Chung kết, Pháp lội ngược dòng hạ Ý hai một để hoàn tất cú đúp lịch sử!",
+      "lines": [
+        {
+          "text": "Tại Euro năm hai nghìn, Zidane bước vào giai đoạn chín muồi nhất sự nghiệp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đá phạt tung lưới Tây Ban Nha và ghi bàn thắng vàng trước Bồ Đào Nha ở bán kết.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chung kết, Pháp lội ngược dòng hạ Ý hai một để hoàn tất cú đúp lịch sử!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "timeline": {
+        "title": "HÀNH TRÌNH THẾ HỆ VÀNG EURO 2000",
+        "nodes": [
+          {
+            "year": "Tứ kết",
+            "label": "vs Tây Ban Nha",
+            "detail": "Đá phạt siêu phẩm 2–1"
+          },
+          {
+            "year": "Bán kết",
+            "label": "vs Bồ Đào Nha",
+            "detail": "Bàn thắng vàng phạt đền"
+          },
+          {
+            "year": "Chung kết",
+            "label": "vs Ý",
+            "detail": "Lội ngược dòng 2–1"
+          },
+          {
+            "year": "MVP",
+            "label": "Cầu thủ hay nhất",
+            "detail": "Đỉnh cao tuyệt đối Zizou",
+            "isHighlight": true
+          }
+        ],
+        "host": {
+          "preset": "zidane_coach_suit",
+          "label": "Đội Pháp 2000",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "football",
+          "seed": 422
+        }
+      },
+      "startFrame": 6956
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "atlas_studio",
+      "worldStage": "sport_argentina_training_dawn",
+      "sceneVariant": "edu_three_pillars_temple",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "whoosh",
+      "narration": "Những năm chín mươi tám đến hai nghìn là bản giao hưởng đẹp nhất của tuyển Pháp. Bên cạnh hàng tiền vệ cơ bắp, Zidane là bộ não giữ nhịp không thể thay thế. Cả đội luôn tìm đến áo số mười mỗi khi cần một khoảnh khắc thiên tài!",
+      "lines": [
+        {
+          "text": "Những năm chín mươi tám đến hai nghìn là bản giao hưởng đẹp nhất của tuyển Pháp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bên cạnh hàng tiền vệ cơ bắp, Zidane là bộ não giữ nhịp không thể thay thế.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cả đội luôn tìm đến áo số mười mỗi khi cần một khoảnh khắc thiên tài!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 427,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 760,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 423,
+          "label": "Nhạc trưởng Zidane"
+        },
+        {
+          "preset": "mbappe_france_10",
+          "x": 1160,
+          "scale": 1.42,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "flag",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 424,
+          "label": "Di sản số 10 Pháp"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "THẾ HỆ VÀNG LES BLEUS",
+        "title": "World Cup 1998 + Euro 2000",
+        "body": "Đội tuyển đầu tiên vô địch World Cup rồi tiếp nối ngay bằng Euro"
+      },
+      "startFrame": 7391
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "atlas_studio",
+      "worldStage": "sport_wembley_2011_night",
+      "sceneVariant": "cin_thought_cloud_left",
+      "shot": "thought_bubble",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Nhưng trong tủ cúp đồ sộ của Zidane vẫn thiếu duy nhất chiếc cúp Champions League. Khát khao ấy dẫn anh tới bản hợp đồng chấn động mùa hè năm hai nghìn linh một. Thánh địa Bernabeu của Real Madrid đang trải thảm đỏ chờ đợi nghệ sĩ người Pháp!",
+      "lines": [
+        {
+          "text": "Nhưng trong tủ cúp đồ sộ của Zidane vẫn thiếu duy nhất chiếc cúp Champions League.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khát khao ấy dẫn anh tới bản hợp đồng chấn động mùa hè năm hai nghìn linh một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thánh địa Bernabeu của Real Madrid đang trải thảm đỏ chờ đợi nghệ sĩ người Pháp!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 427,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "zidane_coach_suit",
+          "label": "Zidane (2001)",
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "football",
+          "seed": 425
+        },
+        "dreamActor": {
+          "preset": "zidane_coach_suit",
+          "label": "Cúp C1 châu Âu",
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "seed": 426
+        },
+        "bubbleText": "Vẫn còn thiếu chiếc cúp Champions League!",
+        "bubbleStyle": "dream"
+      },
+      "startFrame": 7818
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3 · Pháp 1998–2000",
+      "stage": "atlas_studio",
+      "worldStage": "sport_camp_nou_corner_flag",
+      "sceneVariant": "edu_circular_sundial_clock",
+      "shot": "split_vs",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "whoosh",
+      "narration": "Juventus cho Zidane bản lĩnh thép, còn Real Madrid trao cho anh sân khấu. Một bên là bóng đá kỷ luật của nước Ý, một bên là dải ngân hà Galacticos. Và người được chọn làm trái tim của sân khấu ấy chính là Zinedine Zidane!",
+      "lines": [
+        {
+          "text": "Juventus cho Zidane bản lĩnh thép, còn Real Madrid trao cho anh sân khấu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Một bên là bóng đá kỷ luật của nước Ý, một bên là dải ngân hà Galacticos.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và người được chọn làm trái tim của sân khấu ấy chính là Zinedine Zidane!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 395,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#E2E8F0",
+        "rightBg": "#FEF3C7",
+        "leftTitle": "JUVENTUS · LÒ RÈN THÉP",
+        "rightTitle": "REAL MADRID · DẢI NGÂN HÀ",
+        "badgeText": "2001",
+        "leftActor": {
+          "preset": "zidane_coach_suit",
+          "label": "Turin",
+          "mood": "thinking",
+          "action": "nod",
+          "prop": "tactics_board",
+          "seed": 427
+        },
+        "rightActor": {
+          "preset": "zidane_coach_suit",
+          "label": "Bernabéu",
+          "mood": "smug",
+          "action": "raise_flag",
+          "prop": "golden_ball",
+          "seed": 428
+        }
+      },
+      "startFrame": 8245
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 4 · Cú vô lê 2002",
+      "stage": "quote_night",
+      "worldStage": "sport_lisbon_decima_2014",
+      "sceneVariant": "chap_turning_folio_page",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "tense",
+      "sfx": "gong",
+      "narration": "Chương bốn: Bản hợp đồng kỷ lục và cú vô lê bất tử tại Glasgow.",
+      "lines": [
+        {
+          "text": "Chương bốn: Bản hợp đồng kỷ lục và cú vô lê bất tử tại Glasgow.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 144,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 4 · 2001–2005",
+        "title": "Cú Vô Lê Glasgow",
+        "subtitle": "Áp lực kỷ lục thế giới & khoảnh khắc chân trái biến bóng đá thành nghệ thuật"
+      },
+      "startFrame": 8640
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 4 · Cú vô lê 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_barcelona_napkin_cafe",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Chủ tịch Florentino Perez từng viết lời mời Zidane lên chính chiếc khăn ăn. Hè hai nghìn linh một, Real Madrid chi hơn bảy mươi bảy triệu euro phá kỷ lục thế giới. Áp lực đè nặng khi những tháng đầu chuệch choạc khiến nhiều người bắt đầu nghi ngờ anh.",
+      "lines": [
+        {
+          "text": "Chủ tịch Florentino Perez từng viết lời mời Zidane lên chính chiếc khăn ăn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hè hai nghìn linh một, Real Madrid chi hơn bảy mươi bảy triệu euro phá kỷ lục thế giới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Áp lực đè nặng khi những tháng đầu chuệch choạc khiến nhiều người bắt đầu nghi ngờ anh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.48,
+          "mood": "thinking",
+          "action": "talk",
+          "prop": "book",
+          "talk": false,
+          "showLabel": true,
+          "seed": 429,
+          "label": "Kỷ lục 77,5 triệu euro"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "REAL MADRID · 2001",
+        "title": "Thương Vụ Kỷ Lục Thế Giới",
+        "body": "Từ mảnh giấy ăn trong bữa tiệc đến chiếc áo số 5 huyền thoại"
+      },
+      "startFrame": 8784
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 4 · Cú vô lê 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_camp_nou_golden_turf",
+      "sceneVariant": "cin_ots_right_counter",
+      "shot": "ots_right",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "sfx": "whoosh",
+      "narration": "Nhưng những nghệ sĩ lớn không để hoài nghi kéo dài quá một mùa giải. Bên cạnh Figo, Raul và Roberto Carlos, Zidane đứng đúng nơi ánh đèn cần nhất. Và chung kết Champions League hai nghìn linh hai ở Glasgow đã trao anh tuyệt tác!",
+      "lines": [
+        {
+          "text": "Nhưng những nghệ sĩ lớn không để hoài nghi kéo dài quá một mùa giải.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bên cạnh Figo, Raul và Roberto Carlos, Zidane đứng đúng nơi ánh đèn cần nhất.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và chung kết Champions League hai nghìn linh hai ở Glasgow đã trao anh tuyệt tác!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 395,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [
+        {
+          "preset": "ronaldo_2014_real",
+          "x": 620,
+          "scale": 1.42,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 430,
+          "label": "Đồng đội Hoàng gia"
+        },
+        {
+          "preset": "zidane_coach_suit",
+          "x": 1240,
+          "scale": 1.48,
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 431,
+          "label": "Zidane (Real 2002)"
+        }
+      ],
+      "startFrame": 9219
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 4 · Cú vô lê 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_turin_2018_bicycle_stage",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "shot": "closeup_bust",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "sfx": "none",
+      "narration": "Ngày mười lăm tháng năm năm hai nghìn linh hai, Real Madrid hòa Leverkusen một đều. Phút bốn mươi lăm, Roberto Carlos tạt bổng quả bóng cao vút từ biên trái. Zidane lùi nửa bước, mắt khóa chặt đường rơi, hít sâu rồi vung chân trái!",
+      "lines": [
+        {
+          "text": "Ngày mười lăm tháng năm năm hai nghìn linh hai, Real Madrid hòa Leverkusen một đều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phút bốn mươi lăm, Roberto Carlos tạt bổng quả bóng cao vút từ biên trái.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Zidane lùi nửa bước, mắt khóa chặt đường rơi, hít sâu rồi vung chân trái!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 395,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.66,
+          "mood": "shocked",
+          "action": "freekick_stance",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 432,
+          "label": "Phút 45 · Glasgow"
+        }
+      ],
+      "propHint": "⚽",
+      "startFrame": 9614
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4 · Cú vô lê 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_cardiff_2017_purple_final",
+      "sceneVariant": "cin_outro_1",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "narration": "Cú vô lê chân trái đi thẳng vào góc cao khiến cả sân Hampden Park sững sờ! Real Madrid thắng hai một, nâng cúp Champions League thứ chín trong lịch sử. Zidane cuối cùng đã lấp đầy mảnh ghép duy nhất còn thiếu trên đỉnh châu Âu!",
+      "lines": [
+        {
+          "text": "Cú vô lê chân trái đi thẳng vào góc cao khiến cả sân Hampden Park sững sờ!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Real Madrid thắng hai một, nâng cúp Champions League thứ chín trong lịch sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Zidane cuối cùng đã lấp đầy mảnh ghép duy nhất còn thiếu trên đỉnh châu Âu!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 403,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.88,
+          "mood": "happy",
+          "action": "bicycle_kick",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 433,
+          "label": "Cú vô lê Glasgow 2002"
+        }
+      ],
+      "sportHero": {
+        "heroText": "VÔ LÊ!",
+        "eraTag": "CHUNG KẾT CHAMPIONS LEAGUE · GLASGOW 2002",
+        "subTag": "CHÂN TRÁI BẤT TỬ · REAL MADRID 2–1 BAYER LEVERKUSEN",
+        "accentColor": "#FDE047",
+        "secondaryColor": "#A855F7",
+        "crowdFlash": true
+      },
+      "startFrame": 10009
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4 · Cú vô lê 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_barca_locker_tactics",
+      "sceneVariant": "edu_myth_vs_truth_stamp",
+      "shot": "metaphor_scale",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Nhiều người nghĩ cú sút ấy chỉ là khoảnh khắc ăn may của ngôi sao thiên phú. Nhưng đồng đội kể Zidane thường ở lại tập sút bóng sống sau mỗi buổi chiều. Thiên tài nghĩ ra cú sút đó, còn tập luyện mới biến nó thành bàn thắng!",
+      "lines": [
+        {
+          "text": "Nhiều người nghĩ cú sút ấy chỉ là khoảnh khắc ăn may của ngôi sao thiên phú.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng đồng đội kể Zidane thường ở lại tập sút bóng sống sau mỗi buổi chiều.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thiên tài nghĩ ra cú sút đó, còn tập luyện mới biến nó thành bàn thắng!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 419,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "GIẢI MÃ CÚ VÔ LÊ ĐẸP NHẤT LỊCH SỬ C1",
+        "leftLabel": "Khoảnh khắc ngẫu hứng 1 giây",
+        "rightLabel": "Cân bằng & tập luyện cả thập kỷ",
+        "tilt": -16
+      },
+      "startFrame": 10412
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 5 · Đêm Berlin 2006",
+      "stage": "quote_night",
+      "worldStage": "sport_maracana_2014_rain",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "solemn",
+      "sfx": "gong",
+      "narration": "Chương năm: Đêm chung kết Berlin năm hai nghìn linh sáu, cú Panenka và chiếc thẻ đỏ.",
+      "lines": [
+        {
+          "text": "Chương năm: Đêm chung kết Berlin năm hai nghìn linh sáu, cú Panenka và chiếc thẻ đỏ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.35
+        }
+      ],
+      "durationFrames": 160,
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 5 · 2006",
+        "title": "Vinh Quang & Bi Kịch",
+        "subtitle": "Cú bấm bóng nghẹt thở, cú húc đầu định mệnh & bước chân qua chiếc cúp vàng"
+      },
+      "startFrame": 10831
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 5 · Đêm Berlin 2006",
+      "stage": "atlas_studio",
+      "worldStage": "sport_argentina_crisis_dusk",
+      "sceneVariant": "cin_torchlight_whisper",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "whoosh",
+      "narration": "Trước World Cup hai nghìn linh sáu, Zidane thực ra đã giã từ đội tuyển Pháp. Khi đội gặp khó, anh trở lại mang băng đội trưởng ở tuổi ba mươi tư. Anh hủy diệt Tây Ban Nha, làm lu mờ Brazil rồi vượt qua Bồ Đào Nha tới chung kết!",
+      "lines": [
+        {
+          "text": "Trước World Cup hai nghìn linh sáu, Zidane thực ra đã giã từ đội tuyển Pháp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khi đội gặp khó, anh trở lại mang băng đội trưởng ở tuổi ba mươi tư.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh hủy diệt Tây Ban Nha, làm lu mờ Brazil rồi vượt qua Bồ Đào Nha tới chung kết!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.5,
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "flag",
+          "talk": false,
+          "showLabel": true,
+          "seed": 434,
+          "label": "Đội trưởng Pháp 2006"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "WORLD CUP 2006 · ĐỨC",
+        "title": "Vũ Điệu Cuối Cùng Tuổi 34",
+        "body": "Hạ Tây Ban Nha · Đè bẹp Brazil · Vượt Bồ Đào Nha tới Berlin"
+      },
+      "startFrame": 10991
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 5 · Đêm Berlin 2006",
+      "stage": "atlas_studio",
+      "worldStage": "sport_moscow_penalty_spot",
+      "sceneVariant": "cin_split_vs_clash",
+      "shot": "spotlight_stage",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "boom",
+      "narration": "Đêm Berlin mùng chín tháng bảy, phút thứ bảy, Pháp hưởng phạt đền trước thủ thành Buffon. Giữa sức ép hàng tỷ ánh mắt, Zidane dám bấm cú Panenka ngay giữa khung thành! Bóng chạm xà ngang bật qua vạch vôi rồi dội ra, mở tỷ số táo bạo đến nghẹt thở!",
+      "lines": [
+        {
+          "text": "Đêm Berlin mùng chín tháng bảy, phút thứ bảy, Pháp hưởng phạt đền trước thủ thành Buffon.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giữa sức ép hàng tỷ ánh mắt, Zidane dám bấm cú Panenka ngay giữa khung thành!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bóng chạm xà ngang bật qua vạch vôi rồi dội ra, mở tỷ số táo bạo đến nghẹt thở!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 443,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.66,
+          "mood": "smug",
+          "action": "freekick_stance",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 435,
+          "label": "Panenka phút thứ 7"
+        }
+      ],
+      "card": {
+        "type": "stat_vs",
+        "kicker": "CHUNG KẾT BERLIN · 09/07/2006",
+        "title": "ĐẤU TRÍ TRÊN CHẤM 11 MÉT",
+        "leftStat": {
+          "value": "7'",
+          "label": "Cú Panenka vs Buffon"
+        },
+        "rightStat": {
+          "value": "1–0",
+          "label": "Chạm xà ngang vào lưới"
+        }
+      },
+      "startFrame": 11426
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 5 · Đêm Berlin 2006",
+      "stage": "atlas_studio",
+      "worldStage": "sport_moscow_2008_rain_pitch",
+      "sceneVariant": "cin_comic_3strip_b",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "sfx": "boom",
+      "narration": "Hiệp một khép lại một đều sau cú đánh đầu gỡ hòa của trung vệ Materazzi. Phút một trăm mười hiệp phụ, Materazzi buông lời xúc phạm đến chị gái của Zidane. Cả hành tinh chết lặng khi anh quay lại húc thẳng vào ngực đối thủ rồi nhận thẻ đỏ!",
+      "lines": [
+        {
+          "text": "Hiệp một khép lại một đều sau cú đánh đầu gỡ hòa của trung vệ Materazzi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phút một trăm mười hiệp phụ, Materazzi buông lời xúc phạm đến chị gái của Zidane.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cả hành tinh chết lặng khi anh quay lại húc thẳng vào ngực đối thủ rồi nhận thẻ đỏ!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#1E293B",
+          "caption": "Phút 110 · Lời khiêu khích",
+          "actors": [
+            {
+              "preset": "journalist_mic",
+              "label": "Materazzi",
+              "mood": "smug",
+              "action": "talk",
+              "prop": "none",
+              "seed": 436
+            }
+          ]
+        },
+        {
+          "bgColor": "#7F1D1D",
+          "caption": "Cú húc đầu chấn động thế giới",
+          "actors": [
+            {
+              "preset": "zidane_coach_suit",
+              "label": "Zidane",
+              "mood": "angry",
+              "action": "squeeze",
+              "prop": "none",
+              "seed": 437
+            }
+          ]
+        },
+        {
+          "bgColor": "#991B1B",
+          "caption": "Chiếc thẻ đỏ cuối sự nghiệp",
+          "actors": [
+            {
+              "preset": "zidane_coach_suit",
+              "label": "Rời sân",
+              "mood": "sad",
+              "action": "walk",
+              "prop": "none",
+              "seed": 438
+            }
+          ]
+        }
+      ],
+      "startFrame": 11869
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 5 · Đêm Berlin 2006",
+      "stage": "atlas_studio",
+      "worldStage": "sport_metlife_2016_tears",
+      "sceneVariant": "cin_silhouette_ridge",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Bức ảnh Zidane cúi đầu đi qua chiếc cúp vàng World Cup trở thành biểu tượng bất hủ. Ít phút sau, tuyển Pháp thua Ý năm ba trên chấm luân lưu đầy nghiệt ngã. Thiên thần và cơn giận dữ của đứa trẻ Marseille cùng tồn tại trong một con người.",
+      "lines": [
+        {
+          "text": "Bức ảnh Zidane cúi đầu đi qua chiếc cúp vàng World Cup trở thành biểu tượng bất hủ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ít phút sau, tuyển Pháp thua Ý năm ba trên chấm luân lưu đầy nghiệt ngã.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thiên thần và cơn giận dữ của đứa trẻ Marseille cùng tồn tại trong một con người.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 960,
+          "scale": 1.46,
+          "mood": "sad",
+          "action": "walk",
+          "prop": "none",
+          "talk": false,
+          "showLabel": true,
+          "seed": 439,
+          "label": "Bước qua cúp vàng"
+        }
+      ],
+      "card": {
+        "type": "memorial",
+        "kicker": "BERLIN · 2006",
+        "title": "Khoảnh Khắc Chia Tay Đầy Bi Kịch",
+        "body": "Vẫn giành Quả Bóng Vàng World Cup 2006 nhưng lỡ hẹn chiếc cúp thứ hai"
+      },
+      "startFrame": 12304
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 5 · Đêm Berlin 2006",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lusail_penalty_drama",
+      "sceneVariant": "cin_court_judgment_dais",
+      "shot": "court_tribunal",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "sfx": "whoosh",
+      "narration": "Với luật bóng đá, hành động mất bình tĩnh ấy là một sai lầm không thể biện hộ. Nhưng người hâm mộ vẫn bầu Zidane là Cầu thủ xuất sắc nhất World Cup năm đó. Bởi anh không phải pho tượng vô cảm, mà là một con người trọn vẹn!",
+      "lines": [
+        {
+          "text": "Với luật bóng đá, hành động mất bình tĩnh ấy là một sai lầm không thể biện hộ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng người hâm mộ vẫn bầu Zidane là Cầu thủ xuất sắc nhất World Cup năm đó.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Bởi anh không phải pho tượng vô cảm, mà là một con người trọn vẹn!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 427,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "coach_host_sport",
+          "label": "Lịch sử bóng đá",
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "whistle",
+          "seed": 440
+        },
+        "accused": {
+          "preset": "zidane_coach_suit",
+          "label": "Zidane 2006",
+          "mood": "sad",
+          "action": "bow",
+          "prop": "golden_ball",
+          "seed": 441
+        },
+        "headline": "PHÁN QUYẾT CHO ĐÊM BERLIN 2006",
+        "verdictBadge": "QUẢ BÓNG VÀNG WC"
+      },
+      "startFrame": 12739
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 6 · HLV & Di sản",
+      "stage": "quote_night",
+      "worldStage": "sport_paris_euro2016_sideline",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "shot": "timeline_scroll",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "narration": "Tưởng chừng đêm Berlin là đoạn kết buồn, nhưng chương hai còn rực rỡ hơn thế! Tháng một năm hai nghìn linh mười sáu, Zidane ngồi vào ghế huấn luyện viên Real Madrid. Ba mùa giải tiếp theo đã khiến cả lịch sử Champions League phải viết lại!",
+      "lines": [
+        {
+          "text": "Tưởng chừng đêm Berlin là đoạn kết buồn, nhưng chương hai còn rực rỡ hơn thế!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tháng một năm hai nghìn linh mười sáu, Zidane ngồi vào ghế huấn luyện viên Real Madrid.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ba mùa giải tiếp theo đã khiến cả lịch sử Champions League phải viết lại!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 411,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [],
+      "timeline": {
+        "title": "KỶ LỤC VÔ TIỀN KHOÁNG HẬU TRÊN GHẾ HLV",
+        "nodes": [
+          {
+            "year": "01/2016",
+            "label": "Nhận ghế nóng",
+            "detail": "Thay thế ở giữa mùa"
+          },
+          {
+            "year": "05/2016",
+            "label": "Milan 2016",
+            "detail": "Cúp C1 thứ nhất"
+          },
+          {
+            "year": "06/2017",
+            "label": "Cardiff 2017",
+            "detail": "Thắng Juventus 4–1"
+          },
+          {
+            "year": "05/2018",
+            "label": "Kyiv 2018",
+            "detail": "3 Champions League liên tiếp!",
+            "isHighlight": true
+          }
+        ],
+        "host": {
+          "preset": "zidane_coach_suit",
+          "label": "HLV Zidane",
+          "mood": "smug",
+          "action": "coach_tactic",
+          "prop": "tactics_board",
+          "seed": 442
+        }
+      },
+      "startFrame": 13166
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 6 · HLV & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_pep_chalkboard_room",
+      "sceneVariant": "edu_horizontal_bar_race",
+      "shot": "animated_chart_host",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "sfx": "pop",
+      "narration": "Từ khi giải đổi tên năm chín mươi hai, chưa ai bảo vệ nổi ngai vàng Champions League. Vậy mà Zidane làm điều không tưởng ấy tới ba mùa giải liên tiếp cùng Real Madrid! Qua hai nhiệm kỳ, ông còn giành thêm hai chức vô địch La Liga đầy thuyết phục!",
+      "lines": [
+        {
+          "text": "Từ khi giải đổi tên năm chín mươi hai, chưa ai bảo vệ nổi ngai vàng Champions League.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà Zidane làm điều không tưởng ấy tới ba mùa giải liên tiếp cùng Real Madrid!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Qua hai nhiệm kỳ, ông còn giành thêm hai chức vô địch La Liga đầy thuyết phục!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 443,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "chartHost": {
+        "title": "KỶ LỤC VÔ ĐỊCH CHAMPIONS LEAGUE LIÊN TIẾP (HLV)",
+        "subtitle": "Kỷ nguyên Champions League hiện đại từ năm 1992",
+        "bars": [
+          {
+            "label": "Zidane (Real Madrid)",
+            "value": 3,
+            "display": "3 lần liên tiếp",
+            "color": "#F59E0B",
+            "highlight": true
+          },
+          {
+            "label": "Guardiola (Barca)",
+            "value": 1,
+            "display": "1 lần/đợt",
+            "color": "#2563EB"
+          },
+          {
+            "label": "Ancelotti (Milan/Real)",
+            "value": 1,
+            "display": "1 lần/đợt",
+            "color": "#10B981"
+          },
+          {
+            "label": "Ferguson (Man United)",
+            "value": 1,
+            "display": "1 lần/đợt",
+            "color": "#DC2626"
+          }
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "Thống kê UEFA",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "pointer",
+          "talk": true,
+          "seed": 443
+        }
+      },
+      "startFrame": 13577
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 6 · HLV & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lisbon_dorm_night",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "shot": "ots_left",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "narration": "Bí quyết của Zidane là lắng nghe và thuyết phục những siêu sao lớn nhất phòng thay đồ. Ông để Ronaldo nghỉ những trận nhỏ nhằm bung hết sức ở vòng loại trực tiếp. Nhờ xoay vòng dũng cảm ấy, Real Madrid luôn sung sức nhất vào tháng năm!",
+      "lines": [
+        {
+          "text": "Bí quyết của Zidane là lắng nghe và thuyết phục những siêu sao lớn nhất phòng thay đồ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông để Ronaldo nghỉ những trận nhỏ nhằm bung hết sức ở vòng loại trực tiếp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhờ xoay vòng dũng cảm ấy, Real Madrid luôn sung sức nhất vào tháng năm!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 419,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 660,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "talk",
+          "prop": "tactics_board",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 444,
+          "label": "HLV Zidane"
+        },
+        {
+          "preset": "ronaldo_2017_noodle",
+          "x": 1220,
+          "scale": 1.5,
+          "mood": "smug",
+          "action": "nod",
+          "prop": "golden_ball",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 445,
+          "label": "Ronaldo (2017)"
+        }
+      ],
+      "startFrame": 14020
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 6 · HLV & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_newells_dirt_pitch",
+      "sceneVariant": "cin_map_expedition_b",
+      "shot": "sport_tactical_pitch",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "narration": "Trên sa bàn bốn ba một hai, bộ ba Kroos, Casemiro và Modric kiểm soát hoàn toàn trung tuyến. Isco di chuyển tự do giữa hai tuyến, kéo giãn hậu vệ mở biên cho Marcelo dâng cao. Còn Ronaldo bó vào vòng cấm đón bóng sớm để kết liễu trận đấu!",
+      "lines": [
+        {
+          "text": "Trên sa bàn bốn ba một hai, bộ ba Kroos, Casemiro và Modric kiểm soát hoàn toàn trung tuyến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Isco di chuyển tự do giữa hai tuyến, kéo giãn hậu vệ mở biên cho Marcelo dâng cao.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Còn Ronaldo bó vào vòng cấm đón bóng sớm để kết liễu trận đấu!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [],
+      "sportPitch": {
+        "title": "SA BÀN 4-3-1-2 CỦA ZIDANE TẠI REAL MADRID",
+        "formation": "REAL 4-3-1-2",
+        "kicker": "BÍ MẬT 3 CHAMPIONS LEAGUE LIÊN TIẾP",
+        "takeaway": "Trung tuyến kiểm soát + biên dâng cao + Ronaldo sát thủ vòng cấm!",
+        "statBig": "3-PEAT",
+        "homeColor": "#F8FAFC",
+        "awayColor": "#DC2626",
+        "zones": [
+          {
+            "x": 38,
+            "y": 28,
+            "w": 24,
+            "h": 44,
+            "label": "KIỂM SOÁT",
+            "color": "#38BDF8"
+          },
+          {
+            "x": 74,
+            "y": 24,
+            "w": 24,
+            "h": 52,
+            "label": "KẾT LIỄU",
+            "color": "#FACC15"
+          }
+        ],
+        "players": [
+          {
+            "number": "7",
+            "label": "Ronaldo",
+            "team": "home",
+            "from": [
+              66,
+              30
+            ],
+            "to": [
+              86,
+              44
+            ],
+            "highlight": true
+          },
+          {
+            "number": "9",
+            "label": "Benzema",
+            "team": "home",
+            "from": [
+              72,
+              62
+            ],
+            "to": [
+              78,
+              70
+            ]
+          },
+          {
+            "number": "22",
+            "label": "Isco",
+            "team": "home",
+            "from": [
+              54,
+              48
+            ],
+            "to": [
+              66,
+              46
+            ]
+          },
+          {
+            "number": "10",
+            "label": "Modric",
+            "team": "home",
+            "from": [
+              42,
+              62
+            ],
+            "to": [
+              52,
+              58
+            ]
+          },
+          {
+            "number": "8",
+            "label": "Kroos",
+            "team": "home",
+            "from": [
+              42,
+              34
+            ],
+            "to": [
+              52,
+              36
+            ]
+          },
+          {
+            "number": "12",
+            "label": "Marcelo",
+            "team": "home",
+            "from": [
+              42,
+              14
+            ],
+            "to": [
+              68,
+              14
+            ]
+          },
+          {
+            "number": "4",
+            "label": "CB1",
+            "team": "away",
+            "from": [
+              82,
+              40
+            ],
+            "to": [
+              80,
+              56
+            ]
+          },
+          {
+            "number": "5",
+            "label": "CB2",
+            "team": "away",
+            "from": [
+              84,
+              62
+            ],
+            "to": [
+              85,
+              68
+            ]
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              54,
+              48
+            ],
+            "to": [
+              68,
+              30
+            ],
+            "curve": -16,
+            "color": "#38BDF8",
+            "label": "Hút người mở biên"
+          },
+          {
+            "from": [
+              68,
+              14
+            ],
+            "to": [
+              85,
+              42
+            ],
+            "curve": -22,
+            "color": "#FDE047",
+            "dashed": true,
+            "label": "Tạt bóng sớm"
+          }
+        ],
+        "ball": {
+          "from": [
+            68,
+            14
+          ],
+          "to": [
+            86,
+            44
+          ]
+        },
+        "coach": {
+          "preset": "zidane_coach_suit",
+          "label": "HLV Zidane",
+          "mood": "smug",
+          "action": "coach_tactic",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 446
+        }
+      },
+      "startFrame": 14439
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 6 · HLV & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_eight_ballons_hall",
+      "sceneVariant": "edu_domino_chain_cascade",
+      "shot": "split_vs",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "narration": "Rất hiếm huyền thoại nào đỉnh cao ở cả hai vai trò cầu thủ lẫn huấn luyện viên. Nhiều siêu sao lẫy lừng từng thử cầm quân rồi thất bại vì khó truyền đạt cảm giác. Riêng Zidane làm được tất cả: đỉnh cao khi xỏ giày, vẫn là vua khi đứng bên đường biên!",
+      "lines": [
+        {
+          "text": "Rất hiếm huyền thoại nào đỉnh cao ở cả hai vai trò cầu thủ lẫn huấn luyện viên.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhiều siêu sao lẫy lừng từng thử cầm quân rồi thất bại vì khó truyền đạt cảm giác.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Riêng Zidane làm được tất cả: đỉnh cao khi xỏ giày, vẫn là vua khi đứng bên đường biên!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 467,
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#DBEAFE",
+        "rightBg": "#FEF3C7",
+        "leftTitle": "CẦU THỦ · 1998–2006",
+        "rightTitle": "HUẤN LUYỆN VIÊN · 2016–2021",
+        "badgeText": "2 ĐỈNH",
+        "leftActor": {
+          "preset": "zidane_coach_suit",
+          "label": "Số 10 & 5",
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "golden_ball",
+          "seed": 447
+        },
+        "rightActor": {
+          "preset": "zidane_coach_suit",
+          "label": "HLV 3-Peat",
+          "mood": "smug",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "seed": 448
+        }
+      },
+      "startFrame": 14874
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 6 · HLV & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lusail_golden_exterior",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "none",
+      "narration": "Nếu đúc kết cả đời Zidane thành một bài học, đó là nghệ thuật giữ bình tĩnh. Giữa những trận chung kết áp lực nhất, ông luôn làm chủ nhịp điệu trước mọi hỗn loạn. Và chính cú vấp Berlin cũng nhắc ta rằng chiến thắng khó nhất là thắng chính mình.",
+      "lines": [
+        {
+          "text": "Nếu đúc kết cả đời Zidane thành một bài học, đó là nghệ thuật giữ bình tĩnh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Giữa những trận chung kết áp lực nhất, ông luôn làm chủ nhịp điệu trước mọi hỗn loạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và chính cú vấp Berlin cũng nhắc ta rằng chiến thắng khó nhất là thắng chính mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 443,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "actors": [
+        {
+          "preset": "pep_guardiola",
+          "x": 660,
+          "scale": 1.44,
+          "mood": "thinking",
+          "action": "nod",
+          "prop": "tactics_board",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 449,
+          "label": "Kỷ nguyên HLV đỉnh cao"
+        },
+        {
+          "preset": "zidane_coach_suit",
+          "x": 1220,
+          "scale": 1.52,
+          "mood": "happy",
+          "action": "bow",
+          "prop": "ucl_trophy",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 450,
+          "label": "Zidane · Huyền thoại"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "BÀI HỌC LỚN NHẤT",
+        "title": "Đỉnh Cao Là Khi Làm Chủ Cảm Xúc",
+        "body": "Giữ nhịp giữa hỗn loạn · Biến áp lực thành nghệ thuật"
+      },
+      "startFrame": 15341
+    },
+    {
+      "id": "b41",
+      "chapter": "Chương 6 · HLV & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_messi_horizon_twilight",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "shot": "ots_right",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "narration": "Từ Messi ma thuật đến Zidane thanh lịch, mỗi huyền thoại đều có màu sắc riêng. Ở tập tiếp theo, tụi mình kể về đối thủ của Zidane đêm chung kết chín mươi tám. Đó là người ngoài hành tinh Ronaldo Nazario, thiên tài mang hai ca mổ gối lịch sử!",
+      "lines": [
+        {
+          "text": "Từ Messi ma thuật đến Zidane thanh lịch, mỗi huyền thoại đều có màu sắc riêng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ở tập tiếp theo, tụi mình kể về đối thủ của Zidane đêm chung kết chín mươi tám.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đó là người ngoài hành tinh Ronaldo Nazario, thiên tài mang hai ca mổ gối lịch sử!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 435,
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "actors": [
+        {
+          "preset": "messi_2022_arg",
+          "x": 620,
+          "scale": 1.4,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "golden_ball",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 451,
+          "label": "Lionel Messi"
+        },
+        {
+          "preset": "zidane_coach_suit",
+          "x": 1240,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 452,
+          "label": "Zinedine Zidane"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "TẬP TIẾP THEO · SA BÀN 90'",
+        "title": "Từ Zidane Đến Ronaldo Nazario",
+        "body": "Hai tượng đài từng đối đầu ở chung kết World Cup 1998"
+      },
+      "startFrame": 15784
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 6 · HLV & Di sản",
+      "stage": "sunset_memorial",
+      "worldStage": "sport_legacy_sunset_pitch",
+      "sceneVariant": "cin_outro_split_finale",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "narration": "Cảm ơn bạn đã đồng hành cùng Sa Bàn chín mươi phút suốt hành trình của nghệ sĩ Zinedine Zidane. Nếu câu chuyện này khiến bạn nhớ lại những đêm hè bóng đá rực lửa, hãy thả tim và đăng ký kênh nhé. Và đừng quên bình luận cho tụi mình biết khoảnh khắc nào của Zidane làm bạn nổi da gà nhất!",
+      "lines": [
+        {
+          "text": "Cảm ơn bạn đã đồng hành cùng Sa Bàn chín mươi phút suốt hành trình của nghệ sĩ Zinedine Zidane.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu câu chuyện này khiến bạn nhớ lại những đêm hè bóng đá rực lửa, hãy thả tim và đăng ký kênh nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và đừng quên bình luận cho tụi mình biết khoảnh khắc nào của Zidane làm bạn nổi da gà nhất!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 531,
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "actors": [
+        {
+          "preset": "coach_host_sport",
+          "x": 760,
+          "scale": 1.44,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "whistle",
+          "talk": true,
+          "showLabel": true,
+          "seed": 453,
+          "label": "Sa Bàn 90'"
+        },
+        {
+          "preset": "zidane_coach_suit",
+          "x": 1160,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "talk": false,
+          "showLabel": true,
+          "seed": 454,
+          "label": "Zinedine Zidane"
+        }
+      ],
+      "card": {
+        "type": "memorial",
+        "kicker": "HẸN GẶP LẠI Ở SA BÀN 90'",
+        "title": "Thả Tim · Đăng Ký · Bình Luận",
+        "body": "Cú vô lê Glasgow 2002 hay 2 cú đánh đầu Paris 1998?"
+      },
+      "startFrame": 16219
+    }
+  ]
+}

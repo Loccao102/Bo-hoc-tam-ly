@@ -250,7 +250,17 @@
             "label": "Hải trình 5/6 – 6/7/1911",
             "color": "#E59824"
           }
-        ]
+        ],
+        "reliefMap": {
+          "src": "maps/vh-s13-ben-nha-rong-1911-nguyen-tat-thanh/b06_relief.jpg",
+          "bounds": [
+            0.0,
+            -40.9799,
+            135.0,
+            66.51326
+          ],
+          "zoom": 4
+        }
       },
       "startFrame": 1050
     },

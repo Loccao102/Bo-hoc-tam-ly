@@ -501,6 +501,6 @@ kicker: BÒ HỌC TÂM LÝ · TẬP 02
 pause_after: 0.48
 ```visual
 scene: HostStage
-ctaText: "BÌNH LUẬN CON SỐ 1→4 ĐỂ BÒ BIẾT BẪY NÀO MÓC TÚI BẠN ĐAU NHẤT NHÉ!"
+ctaText: "THẢ TIM · BÌNH LUẬN SỐ 1→4 · ĐĂNG KÝ BÒ HỌC TÂM LÝ NHÉ!"
 ```
-Giữa bốn cơ chế vừa bóc tách — tiêu bạo tiền thưởng, quét mã QR mất cảm giác đau ví, cố gồng theo chi phí chìm hay mua một món kéo theo cả bộ sưu tập — bạn thấy mình hay bị móc túi bởi cơ chế số mấy nhất? Bình luận con số và món đồ "tự thưởng" gần nhất của bạn ở bên dưới để Bò cùng đọc nhé!
+Giữa bốn cơ chế vừa bóc tách — tiêu bạo tiền thưởng, quét mã QR mất cảm giác đau ví, cố gồng theo chi phí chìm hay mua một món kéo theo cả bộ sưu tập — bạn thấy mình hay bị móc túi bởi cơ chế số mấy nhất? Nếu thấy đúng tim đen, nhớ thả tim, bình luận con số cùng món đồ "tự thưởng" gần nhất ở bên dưới, và đăng ký Bò Học Tâm Lý để cùng giải mã tiếp những cái bẫy của bộ não nhé!

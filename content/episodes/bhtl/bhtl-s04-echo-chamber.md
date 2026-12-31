@@ -26,7 +26,7 @@ meta:
   hud_title: "Buồng Vang Thuật Toán"
   cover_title: "2 NGƯỜI CẠNH NHAU · 2 VŨ TRỤ MẠNG!"
   cover_highlight: "CÁI BẪY BUỒNG VANG"
-  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S04"
+  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   cover_sub: "Cinelli (2021, PNAS) · Bakshy (2015, Science) · Pennycook (2018)"
   cover_photo: social_media_screen
   cover_mood: curious
@@ -34,7 +34,7 @@ meta:
   subtitle: "100 triệu bài đăng · 10,1 triệu người dùng"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
-  episode_label: "BHTL-S04"
+  episode_label: "Bò Học Tâm Lý"
 media:
   social_media_screen:
     photo: "art/experiments/social_media_screen.jpg"
@@ -63,7 +63,7 @@ media:
 
 ### beat b01 | register: casual | shot: closeup | mood: curious | pose: point_up | prop: none | camera: push_in | trans: fade
 headline: CÙNG 1 VỤ DRAMA · SAO 2 BẢNG TIN KHÁC HẲN?
-kicker: NGHỊCH LÝ MẠNG XÃ HỘI · BHTL-S04
+kicker: NGHỊCH LÝ MẠNG XÃ HỘI
 pause_after: 0.28
 ```visual
 scene: HostStage
@@ -285,13 +285,13 @@ scene: QuoteCard
 quote: "Nguy hiểm nhất của buồng vang không phải là bạn bị sai — mà là bạn sai trong cảm giác cực kỳ chắc chắn rằng cả thế giới đang đứng về phía mình."
 highlight: "sai trong cảm giác cực kỳ chắc chắn"
 author: "Bò Học Tâm Lý · Tâm lý xã hội hiện đại"
-journal: "Series 2026–2027 · BHTL-S04"
+journal: "Series 2026–2027"
 ```
 Vì nguy hiểm nhất của buồng vang không phải là bạn bị sai, mà là bạn sai trong cảm giác cực kỳ chắc chắn rằng cả thế giới đang đứng về phía mình.
 
 ### beat b14 | register: casual | shot: closeup | mood: excited | pose: present | prop: coffee | camera: push_in | trans: fade
 headline: BẠN TỪNG "VỠ LẼ" CHUYỆN GÌ TRÊN MẠNG?
-kicker: BÒ HỌC TÂM LÝ · TẬP S04
+kicker: BÒ HỌC TÂM LÝ · GÓC SUY NGẪM
 pause_after: 0.45
 ```visual
 scene: HostStage
