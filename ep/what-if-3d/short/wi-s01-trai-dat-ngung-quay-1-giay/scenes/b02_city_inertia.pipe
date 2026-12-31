@@ -1,31 +1,71 @@
-# Beat 02: 3D City Street suddenly jolted — camera tracks cars & debris launching eastward via drop() physics!
-world(top="#0f1f38", horizon="#27476e", bottom="#0b1322", strength=1.15)
+# Beat 02 (Cinema 3D): Golden-hour sunset metropolis boulevard — detailed lit skyscrapers, lofted 3D cars, streetlamps & real drop() inertia physics!
+smooth(36)
+world(physical=3.4, sun=(-0.82, 0.45, 0.09), fog=0.014, fog_height=26, glow=(0.50, 0.28, 0.16))
 
-# Wide asphalt boulevard + bright lane markings
-road = box(28, 10, 0.14, at=(4, 0, -0.07)) | mat("concrete", color="#1e293b")
-stripe = box(1.3, 0.16, 0.02, at=[(-6.0 + i * 2.5, 0, 0.01) for i in range(9)]) | mat("plastic", color="#facc15")
+# Textured asphalt boulevard, sidewalks with curbs, yellow double-centerline & lane dashes
+road = box(80, 14, 0.16, at=(10, 0, -0.08)) | mat("asphalt", color="#2d333b", color2="#1c2128", shader="noise", scale=0.8, roughness=0.82)
+walk_n = box(80, 4.5, 0.22, at=(10, 9.0, 0.03)) | mat("concrete", color="#8c887e", grime=0.6, dirt=0.5)
+walk_s = box(80, 4.5, 0.22, at=(10, -9.0, 0.03)) | mat("concrete", color="#8c887e", grime=0.6, dirt=0.5)
+lines = box(80, 0.12, 0.012, at=[(10, -0.18, 0.01), (10, 0.18, 0.01)]) | mat("plastic", color="#f59e0b", roughness=0.7)
+dashes = box(2.4, 0.10, 0.012, at=[(-16 + i * 6.0, y, 0.01) for i in range(11) for y in (-3.6, 3.6)]) | mat("plastic", color="#cbd5e1", roughness=0.75)
 
-# Anchored skyline towers lining the back of the boulevard
-t1 = box(1.6, 1.6, 5.2, at=(-5.5, 3.2, 0), z0=0) | mat("steel", color="#64748b")
-t2 = box(1.9, 1.7, 7.2, at=(-2.6, 3.4, 0), z0=0) | mat("plastic", color="#0284c7", roughness=0.28)
-t3 = box(1.7, 1.6, 4.8, at=(0.4, 3.3, 0), z0=0) | mat("steel", color="#94a3b8")
-t4 = box(2.0, 1.7, 6.6, at=(3.4, 3.4, 0), z0=0) | mat("plastic", color="#0ea5e9", roughness=0.28)
-t5 = box(1.8, 1.6, 5.6, at=(6.6, 3.2, 0), z0=0) | mat("steel", color="#64748b")
-t6 = box(1.9, 1.7, 6.2, at=(9.6, 3.4, 0), z0=0) | mat("plastic", color="#38bdf8", roughness=0.3)
+# Architectural skyscraper helper: structural concrete frame + glowing office windows + roof crown + HVAC & antenna
+def _tower(name, x, y, w, d, h, lit_p, wall_c, glass_c) = [
+  inst(box(w, d, h, z0=0) | mat("windows", scale=1/3.2, bay=0.85, lit=lit_p, color=wall_c, color2=glass_c, wear=0.35, grime=0.5), at=(x, y, 0), name=name + "_win"),
+  inst(join(
+    box(w + 0.35, d + 0.35, 0.55, z0=h - 0.1),
+    box(w * 0.45, d * 0.45, 1.8, z0=h + 0.4, at=(0.4, 0.3, 0)),
+    cyl(0.08, 3.8, z0=h + 2.1, at=(0.4, 0.3, 0), segs=10)
+  ) | mat("concrete", color="#525760", grime=0.7, dirt=0.5), at=(x, y, 0), name=name + "_top"),
+  inst(sphere(0.18, segs=10, rings=8, at=(0.4, 0.3, h + 5.95)) | mat("neon", color="#ef4444"), at=(x, y, 0), name=name + "_bcn")
+]
 
-# Dense convoy of bright cars & orange cargo crates launched eastward and staying in camera view!
-_car = box(1.1, 0.56, 0.42) | bevel(all, 0.06) | mat("plastic", color="#ef4444", roughness=0.3)
-inst(_car, name="car", at=[(-7.2 + i * 1.45, -1.1 + (i % 3) * 1.05, 0.24) for i in range(10)])
+# North & distant skyline canyon creating strong foreground-to-background depth
+_tower("n1", -12, 16, 7.5, 6.5, 22, 0.65, "#475569", "#1e3a5f")
+_tower("n2", -2, 15.5, 8.2, 7.0, 29, 0.72, "#334155", "#0c4a6e")
+_tower("n3", 8.5, 16, 7.8, 6.8, 25, 0.60, "#64748b", "#1e293b")
+_tower("n4", 19, 15.5, 8.5, 7.2, 33, 0.78, "#3f4a5c", "#0f3d5e")
+_tower("n5", 30, 16.5, 8.0, 7.0, 27, 0.65, "#475569", "#172554")
+_tower("bg1", 5, 34, 13, 10, 44, 0.55, "#334155", "#0f2942")
+_tower("bg2", 24, 36, 14, 11, 50, 0.62, "#293548", "#0c3556")
+_tower("bg3", -14, 35, 12, 10, 38, 0.50, "#3b4252", "#1e293b")
 
-_crate = box(0.54, 0.54, 0.54) | bevel(all, 0.04) | mat("plastic", color="#f97316", roughness=0.4)
-inst(_crate, name="crate", at=[(-6.4 + i * 1.15, 0.65 - (i % 2) * 1.3, 0.30 + (i % 3) * 0.58) for i in range(12)])
+# Curved streetlamps lining both curbs with glowing warm bulbs
+_lamp = join(cyl(0.09, 6.8, z0=0, segs=10), tube([(0, 0, 6.8), (0, -0.5, 7.3), (0, -2.0, 7.4)], 0.055, segs=8), box(0.28, 0.65, 0.12, at=(0, -2.1, 7.35))) | mat("steel", color="#4b5563", roughness=0.55)
+_bulb = box(0.24, 0.56, 0.06, at=(0, -2.1, 7.27)) | mat("neon", color="#fde68a")
+_lamp_pts = [(-12 + i * 11, 7.2, 0.14) for i in range(5)]
+inst(_lamp, name="lamp_n", at=_lamp_pts)
+inst(_bulb, name="bulb_n", at=_lamp_pts)
+inst(_lamp, name="lamp_s", at=[(-8 + i * 12, -7.2, 0.14) for i in range(4)], rot=(0, 0, 180))
 
-drop("car", density=1400, speed=(2.6, 0.15, 1.5), spin=(0.8, 2.0, 1.2), bounce=0.42)
-drop("crate", density=1050, speed=(3.1, -0.2, 2.1), spin=(2.2, 1.8, 2.0), bounce=0.38)
+# Sculpted 3D Sedan Car (lofted rounded body + cabin + roof + wheel wells — real car silhouette!)
+def _sec(x, w, z, h) = [(x, w * (1 if cos(k * pi / 6) > 0 else -1) * abs(cos(k * pi / 6)) ** 0.5, z + h * (1 if sin(k * pi / 6) > 0 else -1) * abs(sin(k * pi / 6)) ** 0.5) for k in range(12)]
+def _cab(z, l, w, x) = [(x + l * (1 if cos(k * pi / 6) > 0 else -1) * abs(cos(k * pi / 6)) ** 0.45, w * (1 if sin(k * pi / 6) > 0 else -1) * abs(sin(k * pi / 6)) ** 0.45, z) for k in range(12)]
+_car_shell = join(
+  loft([_sec(-1.85, 0.64, 0.48, 0.18), _sec(-1.72, 0.78, 0.52, 0.29), _sec(-0.9, 0.84, 0.54, 0.32), _sec(0.8, 0.84, 0.52, 0.30), _sec(1.68, 0.74, 0.46, 0.22), _sec(1.85, 0.58, 0.42, 0.14)]),
+  loft([_cab(0.76, 1.18, 0.68, -0.22), _cab(1.22, 0.72, 0.54, -0.28)]),
+  cyl(0.28, 0.22, axis=y, at=[(x, y, 0.28) for x in (-1.12, 1.12) for y in (-0.76, 0.76)], segs=14)
+)
+_car_red = _car_shell | mat("paint", color="#dc2626", metallic=0.35, roughness=0.28, clearcoat=0.85)
+_car_sil = _car_shell | mat("paint", color="#e2e8f0", metallic=0.45, roughness=0.25, clearcoat=0.85)
+_car_yel = _car_shell | mat("paint", color="#eab308", metallic=0.30, roughness=0.30, clearcoat=0.80)
 
-# Wide tracking camera following the tumbling debris convoy across the skyline
+inst(_car_red, name="car_r", at=[(-13, -2.5, 0.12), (-5.5, 2.2, 0.12), (2.0, -3.0, 0.12), (-9.0, 3.2, 0.12)])
+inst(_car_sil, name="car_s", at=[(-10.5, 1.8, 0.12), (-2.0, -2.2, 0.12), (5.0, 2.6, 0.12)])
+inst(_car_yel, name="car_y", at=[(-7.5, -3.2, 0.12), (0.5, 2.8, 0.12), (8.0, -1.8, 0.12)])
+
+# Street shipping containers & concrete barriers tumbling alongside the cars
+_box_cargo = box(1.8, 0.95, 0.95) | bevel(all, 0.05) | mat("paint", color="#ea580c", roughness=0.45, grime=0.6)
+inst(_box_cargo, name="cargo", at=[(-11, 5.2, 0.55), (-4.0, 5.4, 0.55), (3.5, 5.2, 0.55), (-7.5, -5.0, 0.55), (1.0, -5.1, 0.55)])
+
+drop("car_r", density=1400, speed=(4.6, 0.2, 2.1), spin=(0.7, 1.8, 1.1), bounce=0.38)
+drop("car_s", density=1400, speed=(5.2, -0.3, 2.6), spin=(1.2, 1.5, 0.9), bounce=0.36)
+drop("car_y", density=1400, speed=(4.9, 0.35, 2.3), spin=(0.9, 2.1, 1.4), bounce=0.40)
+drop("cargo", density=1100, speed=(4.2, -0.25, 2.8), spin=(1.8, 1.6, 1.9), bounce=0.32)
+
+# Dramatic low-angle tracking camera down the skyscraper canyon
 u = frame / max(1, frames)
-track_x = lerp(-2.0, 6.2, u)
-camera((track_x - 1.5, -11.2, lerp(3.6, 4.6, u)), (track_x + 1.2, 0.6, 1.6), fov=45)
-light("sun", dir=(-0.4, 0.7, -0.6), power=4.6, color="#fff3d6")
-light("point", at=(track_x, -6.5, 5.5), power=520, color="#bae6fd")
+tx = lerp(-5.0, 14.5, u)
+camera((tx - 6.5, -13.5, lerp(2.8, 4.4, u)), (tx + 5.5, 3.8, lerp(3.2, 4.2, u)), fov=48)
+light("point", at=[(-12 + i * 11, 5.2, 7.0) for i in range(5)], color="#ffdca8", power=580, radius=0.2)
+render(tonemap="aces", bloom=0.32, lens=0.16, shutter=0.32)

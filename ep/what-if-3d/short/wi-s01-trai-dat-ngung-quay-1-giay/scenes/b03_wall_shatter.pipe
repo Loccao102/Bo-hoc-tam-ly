@@ -1,17 +1,39 @@
-# Beat 03: Real-time 3D Physics Wall Shatter (120 bricks + high-speed steel sphere!)
-world(top="#0f172a", horizon="#1e293b", bottom="#0b1120", strength=0.9)
+# Beat 03 (Cinema 3D): Industrial test bay with steel gantry, weathered 120-brick masonry wall & glowing-hot tungsten sphere smashing through via real drop() physics!
+smooth(32)
+world(top="#070a12", horizon="#151d2e", bottom="#05070c", strength=0.65, fog=0.025, fog_height=6, fog_color="#111827")
 
-_brick = box(0.24, 0.12, 0.115) | bevel(all, 0.008) | mat("clay", color="#c2410c")
-def row(i) = i // 10
-inst(_brick, name="brick", at=[(0.245 * (i % 10 - 4.5) + 0.06 * (row(i) % 2), 0, 0.06 + 0.118 * row(i)) for i in range(120)])
+# Weathered concrete test-bay floor with yellow hazard safety strips
+floor = box(14, 14, 0.16, at=(0, 0, -0.08)) | mat("concrete", color="#2c333d", color2="#1c2128", grime=0.8, dirt=0.6, roughness=0.72)
+hazard = box(3.6, 0.18, 0.012, at=[(0, -1.65, 0.008), (0, 1.65, 0.008)]) | mat("plastic", color="#f59e0b", color2="#111827", shader="stripes", scale=4.5, roughness=0.6)
 
-ball = sphere(0.26, at=(0, -3.4, 0.82)) | mat("steel", color="#38bdf8", roughness=0.18)
+# Reinforced structural steel gantry framing the test wall + background concrete pillars
+gantry = join(
+  box(0.24, 0.28, 2.35, at=(-1.55, 0, 1.175)),
+  box(0.24, 0.28, 2.35, at=(1.55, 0, 1.175)),
+  box(3.40, 0.30, 0.22, at=(0, 0, 2.35)),
+  box(0.45, 0.45, 0.12, at=[(-1.55, 0, 0.06), (1.55, 0, 0.06)])
+) | mat("steel", color="#475569", roughness=0.42, dirt=0.6)
+back_wall = box(10, 0.35, 5.0, at=(0, 4.2, 2.5)) | mat("concrete", color="#1e293b", grime=0.85, dirt=0.7)
+back_cols = box(0.42, 0.48, 5.0, at=[(-3.2, 3.9, 2.5), (0, 3.9, 2.5), (3.2, 3.9, 2.5)]) | mat("steel", color="#334155", roughness=0.5)
+top_bar = box(3.1, 0.06, 0.06, at=(0, -0.18, 2.22)) | mat("neon", color="#38bdf8")
 
-drop("brick", density=1800, bounce=0.18)
-drop(ball, density=8200, speed=(0, 12.5, 1.6), bounce=0.25)
+# 120 weathered terracotta bricks in running bond (each slightly varied)
+_b = box(0.21, 0.12, 0.088) | bevel(all, 0.006) | mat("brick", color="#b84426", color2="#7c2d12", grime=0.65, dirt=0.55, vary=0.45)
+_pts = [((i - 5.5) * 0.214 + (0.107 if j % 2 else 0), 0, 0.044 + j * 0.090) for j in range(10) for i in range(12)]
+inst(_b, name="brick", at=_pts)
 
+# Heavy brushed tungsten-steel impact sphere smashing through the center of the masonry
+ball = sphere(0.28, segs=36, rings=22, at=(0, -2.55, 0.78)) | mat("steel", color="#e2e8f0", metallic=0.95, roughness=0.18, aniso=0.5)
+
+drop("brick", density=1900, bounce=0.16, friction=0.68)
+drop("ball", density=11500, speed=(0, 9.2, 0.22), bounce=0.12)
+
+# Dynamic low-angle cinema camera pushing in as the masonry shatters
 u = frame / max(1, frames)
-camera((lerp(3.2, -2.2, u), lerp(-4.5, -3.8, u), lerp(1.9, 1.35, u)), (0, 0.35, 0.72), fov=42)
-light("area", at=(-3.5, -4.0, 4.5), look=(0, 0, 0.8), power=480, size=2.5, color="#fff7ed")
-light("point", at=(3.0, -2.0, 2.5), power=260, color="#06b6d4")
-light("point", at=(-2.0, 2.5, 2.2), power=220, color="#f97316")
+a = lerp(-34, 22, ease(u, "smooth"))
+d = lerp(3.4, 2.85, u)
+camera((d * sin(radians(a)), -d * cos(radians(a)), lerp(0.95, 1.42, u)), (0, lerp(-0.15, 0.45, u), 0.72), fov=43)
+light("area", at=(-2.4, -2.8, 3.2), look=(0, 0, 0.7), size=1.8, power=480, color="#ffedd5")
+light("spot", at=(0, -2.0, 2.8), look=(0, 0, 0.75), power=520, color="#fb923c")
+light("point", at=(2.6, 2.2, 2.2), power=360, color="#38bdf8")
+render(ground=false, tonemap="aces", bloom=0.32, lens=0.20, shutter=0.35)

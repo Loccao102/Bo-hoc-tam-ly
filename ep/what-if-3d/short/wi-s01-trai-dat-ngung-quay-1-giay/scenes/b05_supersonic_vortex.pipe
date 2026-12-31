@@ -1,24 +1,43 @@
-# Beat 05: Supersonic 1,670 km/h Atmospheric Vortex & Swirling Debris Rings
-smooth(24)
-world(top="#140908", horizon="#431407", bottom="#090404", strength=0.85)
+# Beat 05 (Cinema 3D): Procedural rocky valley battered by a roaring 3D supersonic tornado funnel, friction-fire shock rings & spiraling debris!
+smooth(36)
+world(top="#0c050a", horizon="#3b1219", bottom="#090407", strength=0.85, fog=0.022, fog_height=12, fog_color="#2a0f14", glow=(0.65, 0.22, 0.08))
 u = frame / max(1, frames)
-spin = u * 480
+spin = frame * 18
 
-# Scorched ground plate + central glowing core
-ground_pad = cyl(4.8, 0.15, at=(0, 0, -0.075)) | mat("concrete", color="#292524")
-core = cone(0.35, 1.95, 4.6, at=(0, 0, 2.3)) | mat("glass", color="#f97316", roughness=0.25)
+# Procedural ridged canyon terrain around the tornado touchdown
+valley = terrain(32, 32, 3.8, res=56, seed=14, octaves=5, ridged=true, flat=(0, 0, 4.2)) | mat("alpine", color="#27272a", color2="#44403c", snow=4.5, roughness=0.88)
 
-# Layered helical supersonic wind rings spinning rapidly
-r1 = torus(0.85, 0.08, segs=36, at=(0, 0, 0.7)) | rot(8, 0, spin) | mat("neon", color="#38bdf8")
-r2 = torus(1.25, 0.09, segs=36, at=(0, 0, 1.5)) | rot(-10, 6, -spin * 1.15) | mat("neon", color="#f97316")
-r3 = torus(1.70, 0.10, segs=36, at=(0, 0, 2.4)) | rot(12, -8, spin * 1.3) | mat("neon", color="#ef4444")
-r4 = torus(2.20, 0.10, segs=36, at=(0, 0, 3.3)) | rot(-9, 10, -spin * 0.9) | mat("neon", color="#fbbf24")
-r5 = torus(2.65, 0.09, segs=36, at=(0, 0, 4.1)) | rot(6, -6, spin * 1.1) | mat("neon", color="#06b6d4")
+# Twisted sculpted smoky funnel core using revolve() + wobble
+funnel_core = revolve([
+  (0.65, 0.0), (0.85, 0.9), (1.20, 2.0), (1.75, 3.2), (2.45, 4.6), (3.40, 6.0), (3.65, 6.4), (0.1, 6.4)
+], segs=36) | rot(3 * sin(u * 10), 3 * cos(u * 9), spin * 0.5) | mat("concrete", color="#18181b", color2="#451a03", shader="noise", scale=0.8, roughness=0.92, grime=0.8)
 
-# Orbiting debris cubes caught in the vortex
-debris = box(0.24, 0.24, 0.24, at=[( (1.1 + 0.18 * i) * cos(radians(spin + i * 42)), (1.1 + 0.18 * i) * sin(radians(spin + i * 42)), 0.5 + 0.34 * i ) for i in range(11)]) | mat("clay", color="#dc2626")
+# Incandescent friction-fire wind ribbons spiraling up the supersonic funnel
+def _vring(r, t_r, z, spd, tilt, col) = torus(r, t_r, segs=48) | rot(tilt, tilt * 0.6, spin * spd) | move(0.18 * sin(u * 12 + z), 0.18 * cos(u * 11 + z), z) | mat("neon", color=col)
 
-cam_a = lerp(-32, 36, u)
-camera((5.6 * sin(radians(cam_a)), -5.6 * cos(radians(cam_a)), lerp(1.8, 3.4, u)), (0, 0, 2.1), fov=46)
-light("point", at=(0, 0, 2.4), power=520, color="#f97316")
-light("point", at=(-3.5, -3.5, 4.0), power=320, color="#38bdf8")
+f1 = _vring(1.05, 0.08, 0.75, 2.2, 8, "#fbbf24")
+f2 = _vring(1.42, 0.10, 1.75, -1.9, -11, "#f97316")
+f3 = _vring(1.90, 0.12, 2.85, 1.7, 13, "#ef4444")
+f4 = _vring(2.48, 0.13, 4.00, -1.5, -10, "#fb923c")
+f5 = _vring(3.15, 0.11, 5.15, 1.3, 9, "#f59e0b")
+
+# Glowing molten touchdown ring on the crater floor
+crater = torus(1.25, 0.10, segs=48) | move(0, 0, 0.10) | mat("neon", color="#f97316")
+
+# 36 flying structural beams, roof slabs & glowing embers orbiting in a rising 3D helix!
+_beam = box(0.75, 0.14, 0.14) | mat("steel", color="#71717a", roughness=0.45)
+_ember = box(0.16, 0.16, 0.16) | mat("neon", color="#fde047")
+_b_pts = [((1.4 + i * 0.11) * cos(radians(i * 42 + spin * 1.45)), (1.4 + i * 0.11) * sin(radians(i * 42 + spin * 1.45)), 0.45 + (i % 18) * 0.30) for i in range(18)]
+_b_rot = [(i * 25 + spin, i * 37, spin * 1.2) for i in range(18)]
+inst(_beam, name="beams", at=_b_pts, rot=_b_rot)
+
+_e_pts = [((1.2 + (i % 14) * 0.16) * cos(radians(i * 55 - spin * 1.8)), (1.2 + (i % 14) * 0.16) * sin(radians(i * 55 - spin * 1.8)), 0.35 + (i % 18) * 0.32) for i in range(22)]
+inst(_ember, name="embers", at=_e_pts)
+
+# Sweeping dramatic low-angle camera looking up at the colossal burning funnel
+cam_a = lerp(-32, 34, u)
+camera((8.2 * sin(radians(cam_a)), -8.2 * cos(radians(cam_a)), lerp(2.0, 3.4, u)), (0, 0, 2.7), fov=48)
+light("point", at=(0, -3.5, 2.6), power=920, color="#fb923c")
+light("point", at=(3.2, 3.0, 5.2), power=650, color="#ef4444")
+light("sun", dir=(-0.5, 0.4, -0.7), power=2.2, color="#fecaca")
+render(ground=false, tonemap="aces", bloom=0.45, lens=0.22, shutter=0.30)

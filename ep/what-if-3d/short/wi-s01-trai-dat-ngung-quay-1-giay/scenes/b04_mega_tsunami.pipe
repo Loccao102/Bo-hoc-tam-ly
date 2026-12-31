@@ -1,26 +1,64 @@
-# Beat 04: Towering bright sapphire 3D Mega-Tsunami sweeping toward a coastal city skyline
-world(top="#0c1c30", horizon="#335c81", bottom="#08121f", strength=1.15)
+# Beat 04 (Cinema 3D): Stormy coastal metropolis with lit skyscraper windows, suspension bridge, rain & sculpted breaking barrel mega-tsunami!
+smooth(36)
+world(physical=4.2, sun=(-0.75, 0.55, 0.05), fog=0.015, fog_height=20, glow=(0.20, 0.28, 0.38))
 u = frame / max(1, frames)
 
-# Coastal terrain & glowing ocean floor
-shore = box(14, 12, 0.3, at=(3.0, 0, -0.15)) | mat("concrete", color="#64748b")
-sea_bed = box(16, 12, 0.12, at=(-6.0, 0, -0.06)) | mat("plastic", color="#0c4a6e", roughness=0.35)
+# Concrete coastal harbor seawall, avenue & dark rippled sea floor
+shore = box(22, 28, 0.6, at=(9.5, 0, -0.3)) | mat("concrete", color="#475569", grime=0.7, dirt=0.6)
+seawall = box(0.7, 28, 1.1, at=(-1.2, 0, 0.25)) | mat("concrete", color="#64748b", grime=0.8, dirt=0.6)
+sea_bed = box(30, 32, 0.2, at=(-14, 0, -0.1)) | mat("plastic", color="#073252", color2="#0e5a8a", shader="ripple", scale=1.8, bump=5, roughness=0.22, clearcoat=0.6)
 
-# Coastal skyscrapers on the right (bright concrete & sunlit blue glass)
-b1 = box(0.95, 0.95, 2.3, at=(2.2, -1.7, 0), z0=0) | mat("concrete", color="#e2e8f0")
-b2 = box(1.1, 1.0, 3.4, at=(3.5, -0.4, 0), z0=0) | mat("plastic", color="#93c5fd", roughness=0.25)
-b3 = box(1.0, 1.1, 2.8, at=(2.5, 1.3, 0), z0=0) | mat("steel", color="#cbd5e1")
-b4 = box(1.2, 1.0, 3.9, at=(4.4, 1.4, 0), z0=0) | mat("plastic", color="#60a5fa", roughness=0.25)
-b5 = box(0.85, 0.85, 1.8, at=(1.5, 0.2, 0), z0=0) | mat("concrete", color="#f1f5f9")
+# Coastal skyline with glowing lit interior office windows + roof crowns
+def _ctower(name, x, y, w, d, h, lit_p, wc) = [
+  inst(box(w, d, h, z0=0) | mat("windows", scale=1/1.4, bay=0.85, lit=lit_p, color=wc, color2="#1e3a5f", wear=0.3), at=(x, y, 0), name=name + "_w"),
+  inst(join(box(w + 0.16, d + 0.16, 0.22, z0=h), cyl(0.04, 1.4, z0=h + 0.2, segs=8)) | mat("steel", color="#64748b", roughness=0.5), at=(x, y, 0), name=name + "_r")
+]
 
-# Advancing vibrant sapphire 3D mega-wave wall + sculpted turquoise curling crest + fine sea-foam spray
-wave_x = lerp(-4.4, 1.1, ease(u, "in"))
-wave_h = lerp(2.5, 4.7, ease(u, "out"))
-wave_body = box(4.2, 9.2, wave_h, at=(wave_x - 2.0, 0, wave_h * 0.5)) | bevel(top_rim, 0.55, segs=4) | mat("plastic", color="#0284c7", roughness=0.22)
-wave_curl = cyl(0.54, 9.2, axis=y, at=(wave_x + 0.1, 0, wave_h - 0.18)) | mat("plastic", color="#38bdf8", roughness=0.18)
-foam = sphere(0.20, segs=14, rings=10, at=[(wave_x + 0.42 + 0.12 * cos(i * 1.3), -3.8 + i * 0.46, wave_h - 0.08 + 0.14 * sin(i * 1.7 + u * 9)) for i in range(17)]) | mat("plastic", color="#f8fafc", roughness=0.25)
+_ctower("c1", 2.0, -3.6, 1.6, 1.5, 4.4, 0.78, "#64748b")
+_ctower("c2", 4.4, -1.8, 1.9, 1.8, 6.2, 0.82, "#475569")
+_ctower("c3", 2.4, 0.8, 1.7, 1.7, 5.2, 0.74, "#94a3b8")
+_ctower("c4", 5.2, 1.6, 2.2, 2.0, 7.6, 0.85, "#334155")
+_ctower("c5", 1.8, 3.8, 1.5, 1.6, 4.0, 0.70, "#64748b")
+_ctower("c6", 5.6, -4.4, 2.0, 1.9, 5.8, 0.76, "#475569")
+_ctower("c7", 8.6, -1.0, 2.5, 2.4, 9.2, 0.80, "#334155")
+_ctower("c8", 8.8, 3.2, 2.3, 2.2, 8.0, 0.72, "#475569")
 
-# Wide dramatic diorama camera framing both the towering wave & threatened skyscrapers
-camera((lerp(5.2, 6.8, u), lerp(-9.6, -8.2, u), lerp(4.1, 5.1, u)), (lerp(0.2, 1.4, u), 0, 1.9), fov=46)
-light("sun", dir=(-0.3, 0.65, -0.7), power=4.8, color="#f0f9ff")
-light("point", at=(wave_x + 2.0, -5.0, 5.5), power=540, color="#38bdf8")
+# Harbor suspension bridge pylon in foreground-left for dramatic scale contrast
+bridge_deck = box(10.0, 0.9, 0.18, at=(-2.5, -5.8, 1.35)) | mat("asphalt", color="#334155", roughness=0.75)
+bridge_pylon = join(
+  box(0.24, 0.24, 4.8, at=(-2.2, -6.35, 2.4)),
+  box(0.24, 0.24, 4.8, at=(-2.2, -5.25, 2.4)),
+  box(0.20, 1.2, 0.22, at=[(-2.2, -5.8, 2.8), (-2.2, -5.8, 4.4)])
+) | mat("paint", color="#dc2626", roughness=0.45, grime=0.4)
+bridge_cables = join([tube([(-2.2, s, 4.5), (-2.2 + dx, s, 1.42)], 0.025, segs=6) for s in (-6.3, -5.3) for dx in (-3.2, -2.0, -1.0, 1.0, 2.0, 3.2)]) | mat("steel", color="#cbd5e1")
+
+# Sculpted curling 3D Mega-Tsunami Barrel Wave using parametric curved sheet()!
+wx = lerp(-7.8, -0.4, ease(u, "in"))
+wh = lerp(5.2, 9.6, ease(u, "out"))
+_ys = [-11.0 + j * 1.1 for j in range(21)]
+_prof = [
+  (-7.5, 0.0), (-5.2, 0.16), (-3.2, 0.36), (-1.6, 0.60), (-0.45, 0.82),
+  (0.45, 0.96), (1.35, 1.02), (2.15, 0.94), (2.55, 0.78)
+]
+wave_sheet = sheet(
+  rows=[[(wx + px + 0.28 * sin(y * 0.55 + u * 7.0), y, max(0.05, pz * wh + 0.22 * cos(y * 0.7 + u * 6.0))) for y in _ys] for px, pz in _prof],
+  t=0.55
+) | mat("plastic", color="#0369a1", color2="#38bdf8", shader="wave", scale=1.4, roughness=0.18, clearcoat=0.85)
+
+# Continuous sculpted roaring whitewater foam crest ribbon along the curling wave lip (zero polka-dots!)
+foam_crest = tube(
+  [(wx + 2.42 + 0.28 * sin(y * 0.55 + u * 7.0), y, max(0.2, 0.80 * wh + 0.24 * cos(y * 0.7 + u * 6.0))) for y in _ys],
+  [0.24 + 0.08 * abs(sin(j * 0.9 + u * 8.0)) for j in range(21)],
+  segs=12
+) | mat("snow", color="#f8fafc", subsurface=0.45, roughness=0.35)
+foam_mist = tube(
+  [(wx + 2.68 + 0.30 * sin(y * 0.65 + u * 8.0), y, max(0.2, 0.74 * wh + 0.26 * sin(y * 0.8 + u * 7.0))) for y in _ys],
+  [0.14 + 0.06 * abs(cos(j * 1.1 + u * 9.0)) for j in range(21)],
+  segs=10
+) | mat("plastic", color="#e0f2fe", roughness=0.32, alpha=0.82)
+
+# Hero low-to-mid coastal camera framing the bridge, glowing towers & towering curling wave wall
+camera((lerp(5.8, 8.2, u), lerp(-14.2, -12.6, u), lerp(3.4, 5.2, u)), (lerp(-0.8, 2.0, u), 0.2, lerp(3.2, 4.4, u)), fov=48)
+light("sun", dir=(-0.45, 0.55, -0.65), power=4.8, color="#bae6fd")
+light("point", at=(wx + 3.5, -6.5, wh + 2.0), power=950, color="#7dd3fc")
+render(tonemap="aces", bloom=0.35, lens=0.18, shutter=0.25)
