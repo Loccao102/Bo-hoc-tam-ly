@@ -20,7 +20,8 @@ Xem danh mục đầy đủ **152 video đã xuất & kiểm định (`0` lỗi 
 | `pipeline/title_sanitizer.py` & `pipeline/sanitize_viewer_titles.py` | Khóa sạch **100% mã tập nội bộ** (`VH-L05`, `MB-S01`, `BHTL-L01`, `GG-S04`, …) khỏi tiêu đề, tên file, HUD, ảnh bìa, thẻ outro, `publish_meta.json` và `visualProps`. |
 | `pipeline/render_sleep_v1.py` | **Sleep Mode v2.1:** Tự xuất tập dài 16:9 **`>= 15 phút`** (giọng trầm ấm, mưa stereo + piano/cello nhẹ, quỹ đạo máy quay góc vàng 2D không lặp, icon vector không lỗi tofu `▯`) + **3 Shorts 9:16 ăn theo (Zero re-TTS)**. |
 | `pipeline/render_toon.py` & `pipeline/slice_long_to_shorts.py` | **ToonEngine v5.1:** 1 tập dài 16:9 (`ToonLong-16x9`, 100% zero-repeat với `120+` `ToonWorldStages` & `64+` `ToonUniqueCompositions` + diễn xuất 3 hồi trong từng beat) tự cắt & xuất **7 Shorts 9:16 ăn theo** + `schedule_plan.json`. |
-| `pipeline/render_v5.py` | **Showrunner v4/v5:** Render `vn-sport`, `global-history`, `global-geo`, `vn-history`, `vn-geo` với camera góc vàng 2D không lặp (`BoHocLichSuV5.tsx`), tiêu đề sạch, `publish_meta.json`, High-CTR cover, trộn SFX/BGM `-14 LUFS`, tự dọn WAV staging. |
+| `pipeline/render_whatif_3d.py` | **What If 3D Engine (Bob v1.4):** Render mô phỏng vật lý & hình khối 3D bằng `bndrwe/bob v1.4` (`--fast` hoặc raytrace) + VieNeu-TTS **Hải Đăng** + phụ đề đồng bộ từng câu + âm thanh `-14 LUFS` + Outro 3D & check-in Supabase tự động. |
+| `pipeline/render_v5.py` | **Showrunner v4/v5:** Render `vn-sport` & `vn-history` với camera góc vàng 2D không lặp (`BoHocLichSuV5.tsx`), tiêu đề sạch, `publish_meta.json`, High-CTR cover, trộn SFX/BGM `-14 LUFS`, tự dọn WAV staging. |
 | `pipeline/run_episode.py` & `pipeline/import_episode_dsl.py` | **Media Factory v3:** Tự định tuyến Sleep/Toon hoặc render Paper Zine v3 (BHTL/MindBull 16:9 Long + 3 Shorts ăn theo, Loc Cao 9:16 Shorts). |
 | `studio/src/v5/UnifiedBoOutroCard.tsx` & `LikeSubscribeCtaV6.tsx` | **Hệ thống Outro / CTA đồng bộ không che nhân vật:** Split-stage (Toon 16:9), upper-sky (Toon 9:16), Candlelight card (Sleep 16:9/9:16), và footer dock gọn `bottom: 30px` (Showrunner 9:16 nằm dưới phụ đề & trên thanh tiến trình). |
 | `studio/src/toon/` | Bộ nhân vật Chubby Ink 360°, `ToonWorldStages.tsx` (**177+** bối cảnh parallax 3 lớp: 55 Văn + 65 Sử + 57 Địa Lý), `ToonUniqueCompositions.tsx` (66+ bố cục không lặp gồm cả `arch_nautical_brass_frame` & `arch_dual_contact_strip`), `VlL01LoGachKetSuong` (`episodes/VlL01CustomScenes.tsx`). |
@@ -37,10 +38,13 @@ python pipeline/render_sleep_v1.py <slug>
 # ToonEngine v5 (16:9 Long + 7 Shorts ăn theo)
 python pipeline/render_toon.py ep/<channel>/long/<slug>/toon_full.json --precision int8 --concurrency 3
 
-# Showrunner v4/v5 (Sa Bàn 90', Chronos & Crown, Atlas & Ash, VN Geo/History)
+# What If 3D (Bob v1.4 3D Physics Engine, 9:16 Short hoặc 16:9 Long)
+python pipeline/render_whatif_3d.py ep/what-if-3d/short/<slug>/episode.json --fps 20 --render-scale 0.5 --precision int8
+
+# Showrunner v4/v5 (Sa Bàn 90', Bò Học Lịch Sử)
 python pipeline/render_v5.py <slug> --mode short9x16 --concurrency 3
 
-# Paper Zine v3 / Dark Editorial (BHTL, MindBull, Loc Cao)
+# Paper Zine v3 / Dark Editorial (BHTL, Loc Cao)
 python pipeline/run_episode.py content/episodes/<channel>/<file>.md --mode full_pipeline --concurrency 3
 ```
 

@@ -1,0 +1,17 @@
+# Beat 03: Real-time 3D Physics Wall Shatter (120 bricks + high-speed steel sphere!)
+world(top="#0f172a", horizon="#1e293b", bottom="#0b1120", strength=0.9)
+
+_brick = box(0.24, 0.12, 0.115) | bevel(all, 0.008) | mat("clay", color="#c2410c")
+def row(i) = i // 10
+inst(_brick, name="brick", at=[(0.245 * (i % 10 - 4.5) + 0.06 * (row(i) % 2), 0, 0.06 + 0.118 * row(i)) for i in range(120)])
+
+ball = sphere(0.26, at=(0, -3.4, 0.82)) | mat("steel", color="#38bdf8", roughness=0.18)
+
+drop("brick", density=1800, bounce=0.18)
+drop(ball, density=8200, speed=(0, 12.5, 1.6), bounce=0.25)
+
+u = frame / max(1, frames)
+camera((lerp(3.2, -2.2, u), lerp(-4.5, -3.8, u), lerp(1.9, 1.35, u)), (0, 0.35, 0.72), fov=42)
+light("area", at=(-3.5, -4.0, 4.5), look=(0, 0, 0.8), power=480, size=2.5, color="#fff7ed")
+light("point", at=(3.0, -2.0, 2.5), power=260, color="#06b6d4")
+light("point", at=(-2.0, 2.5, 2.2), power=220, color="#f97316")

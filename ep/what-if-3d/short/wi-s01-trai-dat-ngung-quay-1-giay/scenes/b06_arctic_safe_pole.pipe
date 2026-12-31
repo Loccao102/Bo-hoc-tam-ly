@@ -1,0 +1,24 @@
+# Beat 06: Serene 3D Arctic North Pole Safe Zone — 0 km/h rotation axis!
+smooth(30)
+world(physical=1.6, sun=(-0.4, 0.7, 0.32))
+u = frame / max(1, frames)
+
+# Snowy Arctic ice cap platform + sculpted icebergs
+ice_cap = cyl(4.2, 0.25, at=(0, 0, -0.125)) | mat("plastic", color="#f1f5f9", roughness=0.45)
+berg1 = cone(1.1, 0.25, 1.8, at=(-2.1, 1.6, 0.9)) | mat("plastic", color="#e0f2fe", roughness=0.35)
+berg2 = cone(0.95, 0.18, 1.5, at=(2.2, 1.4, 0.75)) | mat("plastic", color="#bae6fd", roughness=0.35)
+berg3 = cone(0.75, 0.2, 1.1, at=(-1.5, -1.9, 0.55)) | mat("plastic", color="#e0f2fe", roughness=0.35)
+
+# Arctic Research Dome right at the North Pole axis
+dome = sphere(0.95, segs=32, rings=16, at=(0, 0, 0.05)) | mat("glass", color="#e0f2fe", roughness=0.2)
+dome_ring = torus(0.95, 0.08, segs=36, at=(0, 0, 0.08)) | mat("steel", color="#334155")
+beacon = cyl(0.05, 2.6, at=(0, 0, 1.3)) | mat("gold")
+beacon_tip = sphere(0.14, at=(0, 0, 2.65)) | mat("neon", color="#06b6d4")
+
+# Gentle slow-motion cyan axis halo showing 0 km/h pivot
+halo = torus(1.45, 0.04, segs=48, at=(0, 0, 0.12)) | rot(0, 0, u * 45) | mat("neon", color="#38bdf8")
+
+cam_a = lerp(-30, 30, u)
+camera((4.8 * sin(radians(cam_a)), -4.8 * cos(radians(cam_a)), lerp(2.1, 2.7, u)), (0, 0, 0.85), fov=42)
+light("sun", dir=(0.4, -0.7, -0.5), power=3.6, color="#fef3c7")
+light("point", at=(0, 0, 3.0), power=180, color="#38bdf8")

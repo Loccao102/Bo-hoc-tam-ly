@@ -1,0 +1,24 @@
+# Beat 05: Supersonic 1,670 km/h Atmospheric Vortex & Swirling Debris Rings
+smooth(24)
+world(top="#140908", horizon="#431407", bottom="#090404", strength=0.85)
+u = frame / max(1, frames)
+spin = u * 480
+
+# Scorched ground plate + central glowing core
+ground_pad = cyl(4.8, 0.15, at=(0, 0, -0.075)) | mat("concrete", color="#292524")
+core = cone(0.35, 1.95, 4.6, at=(0, 0, 2.3)) | mat("glass", color="#f97316", roughness=0.25)
+
+# Layered helical supersonic wind rings spinning rapidly
+r1 = torus(0.85, 0.08, segs=36, at=(0, 0, 0.7)) | rot(8, 0, spin) | mat("neon", color="#38bdf8")
+r2 = torus(1.25, 0.09, segs=36, at=(0, 0, 1.5)) | rot(-10, 6, -spin * 1.15) | mat("neon", color="#f97316")
+r3 = torus(1.70, 0.10, segs=36, at=(0, 0, 2.4)) | rot(12, -8, spin * 1.3) | mat("neon", color="#ef4444")
+r4 = torus(2.20, 0.10, segs=36, at=(0, 0, 3.3)) | rot(-9, 10, -spin * 0.9) | mat("neon", color="#fbbf24")
+r5 = torus(2.65, 0.09, segs=36, at=(0, 0, 4.1)) | rot(6, -6, spin * 1.1) | mat("neon", color="#06b6d4")
+
+# Orbiting debris cubes caught in the vortex
+debris = box(0.24, 0.24, 0.24, at=[( (1.1 + 0.18 * i) * cos(radians(spin + i * 42)), (1.1 + 0.18 * i) * sin(radians(spin + i * 42)), 0.5 + 0.34 * i ) for i in range(11)]) | mat("clay", color="#dc2626")
+
+cam_a = lerp(-32, 36, u)
+camera((5.6 * sin(radians(cam_a)), -5.6 * cos(radians(cam_a)), lerp(1.8, 3.4, u)), (0, 0, 2.1), fov=46)
+light("point", at=(0, 0, 2.4), power=520, color="#f97316")
+light("point", at=(-3.5, -3.5, 4.0), power=320, color="#38bdf8")

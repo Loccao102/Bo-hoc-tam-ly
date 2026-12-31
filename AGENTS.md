@@ -24,8 +24,8 @@ MEDIA_MACHINE_NAME=PC-Main   # hoặc PC-Laptop / PC-2
    ```powershell
    python pipeline/production_ledger.py release <EPISODE_ID> --action script --status scripted
    ```
-2. **Khi render video (`run_episode.py`, `render_toon.py`, `render_v5.py`, `render_sleep_v1.py`):**
-   - Cổng check-in **`production_guard()` được bật tự động** trong cả 4 script render.
+2. **Khi render video (`run_episode.py`, `render_toon.py`, `render_v5.py`, `render_sleep_v1.py`, `render_whatif_3d.py`):**
+   - Cổng check-in **`production_guard()` được bật tự động** trong cả 5 script render.
    - Nếu máy kia đang khóa tập đó (`locked_by_other`) hoặc tập đó đã `published`, script sẽ **tự chặn ngay lập tức** (exit code `2`) để tránh render trùng.
    - Chỉ dùng `--force` khi cố ý render lại bản mới sau khi đã xác nhận với người dùng; không dùng `--no-ledger` trừ trường hợp chạy offline khẩn cấp.
 3. **Khi lên lịch / đăng video (`publish_dispatcher.py`, `run_schedule_bhtl.py`):**

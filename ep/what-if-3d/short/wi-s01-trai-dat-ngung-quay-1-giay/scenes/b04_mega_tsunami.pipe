@@ -1,0 +1,26 @@
+# Beat 04: Towering bright sapphire 3D Mega-Tsunami sweeping toward a coastal city skyline
+world(top="#0c1c30", horizon="#335c81", bottom="#08121f", strength=1.15)
+u = frame / max(1, frames)
+
+# Coastal terrain & glowing ocean floor
+shore = box(14, 12, 0.3, at=(3.0, 0, -0.15)) | mat("concrete", color="#64748b")
+sea_bed = box(16, 12, 0.12, at=(-6.0, 0, -0.06)) | mat("plastic", color="#0c4a6e", roughness=0.35)
+
+# Coastal skyscrapers on the right (bright concrete & sunlit blue glass)
+b1 = box(0.95, 0.95, 2.3, at=(2.2, -1.7, 0), z0=0) | mat("concrete", color="#e2e8f0")
+b2 = box(1.1, 1.0, 3.4, at=(3.5, -0.4, 0), z0=0) | mat("plastic", color="#93c5fd", roughness=0.25)
+b3 = box(1.0, 1.1, 2.8, at=(2.5, 1.3, 0), z0=0) | mat("steel", color="#cbd5e1")
+b4 = box(1.2, 1.0, 3.9, at=(4.4, 1.4, 0), z0=0) | mat("plastic", color="#60a5fa", roughness=0.25)
+b5 = box(0.85, 0.85, 1.8, at=(1.5, 0.2, 0), z0=0) | mat("concrete", color="#f1f5f9")
+
+# Advancing vibrant sapphire 3D mega-wave wall + sculpted turquoise curling crest + fine sea-foam spray
+wave_x = lerp(-4.4, 1.1, ease(u, "in"))
+wave_h = lerp(2.5, 4.7, ease(u, "out"))
+wave_body = box(4.2, 9.2, wave_h, at=(wave_x - 2.0, 0, wave_h * 0.5)) | bevel(top_rim, 0.55, segs=4) | mat("plastic", color="#0284c7", roughness=0.22)
+wave_curl = cyl(0.54, 9.2, axis=y, at=(wave_x + 0.1, 0, wave_h - 0.18)) | mat("plastic", color="#38bdf8", roughness=0.18)
+foam = sphere(0.20, segs=14, rings=10, at=[(wave_x + 0.42 + 0.12 * cos(i * 1.3), -3.8 + i * 0.46, wave_h - 0.08 + 0.14 * sin(i * 1.7 + u * 9)) for i in range(17)]) | mat("plastic", color="#f8fafc", roughness=0.25)
+
+# Wide dramatic diorama camera framing both the towering wave & threatened skyscrapers
+camera((lerp(5.2, 6.8, u), lerp(-9.6, -8.2, u), lerp(4.1, 5.1, u)), (lerp(0.2, 1.4, u), 0, 1.9), fov=46)
+light("sun", dir=(-0.3, 0.65, -0.7), power=4.8, color="#f0f9ff")
+light("point", at=(wave_x + 2.0, -5.0, 5.5), power=540, color="#38bdf8")

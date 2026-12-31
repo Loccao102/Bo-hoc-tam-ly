@@ -1,0 +1,60 @@
+{
+  "id": "WI-S01",
+  "channel": "what-if-3d",
+  "format": "short",
+  "brand": "What If 3D",
+  "voice": "Hải Đăng",
+  "voice_speed": 1.12,
+  "title": "Điều Gì Xảy Ra Nếu Trái Đất Đột Ngột Ngừng Quay Trong 1 Giây?",
+  "next_hook": "Tập tiếp theo: Điều gì xảy ra nếu trọng lực tăng gấp 5 lần?",
+  "beats": [
+    {
+      "id": "b01",
+      "kicker": "GIẢ LẬP 3D · KỊCH BẢN PHANH GẤP",
+      "headline": "Nếu Trái Đất Đột Ngột Ngừng Quay Trong 1 Giây?",
+      "stat": "1.670 KM/H",
+      "narration": "Ngay lúc này bạn đang đứng yên, nhưng thực ra bạn đang lao đi hơn một nghìn sáu trăm cây số mỗi giờ cùng Trái Đất. Điều gì xảy ra nếu hành tinh này đột ngột phanh gấp chỉ trong một giây?",
+      "bob_script": "scenes/b01_earth_freeze.pipe"
+    },
+    {
+      "id": "b02",
+      "kicker": "GIÂY 0.1 · QUÁN TÍNH KHỦNG KHIẾP",
+      "headline": "Mọi Thứ Không Gắn Chặt Đều Bị Hất Tung Về Phía Đông",
+      "stat": "QUÁN TÍNH 465 M/S",
+      "narration": "Ở xích đạo, mặt đất dừng lại tức thì nhưng mọi thứ bên trên vẫn giữ vận tốc cũ. Xe cộ, nhà cửa và cả con người lập tức bị hất văng ngang về phía đông nhanh hơn cả tốc độ âm thanh.",
+      "bob_script": "scenes/b02_city_inertia.pipe"
+    },
+    {
+      "id": "b03",
+      "kicker": "GIÂY 0.5 · VA CHẠM VẬT LÝ",
+      "headline": "Sức Công Phá Như Hàng Nghìn Quả Cầu Thép Khổng Lồ",
+      "stat": "XÉ TOẠC BÊ TÔNG",
+      "narration": "Hãy nhìn mô phỏng vật lý ba chiều này: chỉ cần một khối vật chất đập vào tường gạch ở vận tốc quán tính đó, các công trình kiên cố nhất cũng vỡ vụn trong chớp mắt.",
+      "bob_script": "scenes/b03_wall_shatter.pipe"
+    },
+    {
+      "id": "b04",
+      "kicker": "PHÚT ĐẦU TIÊN · ĐẠI HỒNG THỦY",
+      "headline": "Siêu Sóng Thần Từ Đại Dương Quét Sạch Bờ Biển",
+      "stat": "SÓNG CAO > 1 KM",
+      "narration": "Chưa dừng lại ở đó, toàn bộ đại dương vẫn tiếp tục trượt đi theo quán tính. Những bức tường nước khổng lồ tràn vào đất liền, nhấn chìm hàng loạt thành phố ven biển chỉ trong vài phút.",
+      "bob_script": "scenes/b04_mega_tsunami.pipe"
+    },
+    {
+      "id": "b05",
+      "kicker": "PHÚT THỨ 5 · BÃO SIÊU THANH",
+      "headline": "Bầu Khí Quyển Tạo Thành Cơn Lốc Nhanh Gấp 5 Lần Bão Cấp 17",
+      "stat": "GIÓ 1.670 KM/H",
+      "narration": "Bầu khí quyển cũng không chịu dừng theo vỏ Trái Đất. Gió siêu thanh xoáy rít khắp bề mặt hành tinh, thổi bay rừng cây, đất đá và tạo ra những cơn bão lửa do ma sát dữ dội.",
+      "bob_script": "scenes/b05_supersonic_vortex.pipe"
+    },
+    {
+      "id": "b06",
+      "kicker": "GÓC AN TOÀN DUY NHẤT",
+      "headline": "Chỉ Hai Cực Trái Đất Mới Thoát Khỏi Cú Hất Quán Tính",
+      "stat": "BẮC CỰC: 0 KM/H",
+      "narration": "Bất ngờ là nếu đúng lúc đó bạn đang đứng ngay tại Bắc Cực hoặc Nam Cực, tốc độ quay gần như bằng không nên bạn chỉ thấy hơi chao nhẹ. Nhưng sau đó cả đại dương sẽ dồn về hai cực. Bạn muốn tụi mình giả lập kịch bản nào tiếp theo?",
+      "bob_script": "scenes/b06_arctic_safe_pole.pipe"
+    }
+  ]
+}

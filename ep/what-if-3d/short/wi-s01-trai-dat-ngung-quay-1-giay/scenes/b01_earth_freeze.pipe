@@ -1,0 +1,32 @@
+# Beat 01: Vivid 3D Spinning Earth suddenly freezing with cyan->orange shockwave ring
+smooth(30)
+world(top="#071226", horizon="#132c52", bottom="#040a17", strength=0.95)
+
+# Fast spin for first 52% of beat, then sudden brake!
+spin_u = min(1.0, frame / max(1, frames * 0.52))
+spin_deg = 240 * ease(spin_u, "out")
+shock_u = max(0.0, (frame - frames * 0.48) / max(1, frames * 0.52))
+
+# Keep ocean & continents separate (no boolean union) so every material stays vivid!
+ocean = sphere(1.22, segs=44, rings=26) | rot(16, 0, spin_deg) | mat("plastic", color="#1a6ed8", roughness=0.38)
+c1 = sphere(0.56, segs=24, rings=16, at=(0.76, -0.44, 0.30)) | scale(1.12, 0.72, 0.92) | rot(16, 0, spin_deg) | mat("plastic", color="#22c55e", roughness=0.58)
+c2 = sphere(0.52, segs=24, rings=16, at=(-0.72, -0.56, -0.22)) | scale(0.95, 1.0, 0.85) | rot(16, 0, spin_deg) | mat("plastic", color="#16a34a", roughness=0.58)
+c3 = sphere(0.46, segs=24, rings=16, at=(0.14, 0.86, 0.38)) | scale(1.18, 0.82, 0.74) | rot(16, 0, spin_deg) | mat("plastic", color="#4ade80", roughness=0.55)
+c4 = sphere(0.38, segs=20, rings=14, at=(0.25, -0.92, -0.48)) | scale(1.0, 0.7, 0.8) | rot(16, 0, spin_deg) | mat("plastic", color="#22c55e", roughness=0.6)
+cap_n = cyl(0.50, 0.14, at=(0, 0, 1.15)) | rot(16, 0, spin_deg) | mat("plastic", color="#f1f5f9", roughness=0.35)
+
+# Equator velocity ring -> turns orange-red shockwave on brake!
+ring_r = lerp(1.52, 2.35, ease(shock_u, "out"))
+ring_t = lerp(0.045, 0.085, shock_u)
+shock_ring = torus(ring_r, ring_t, segs=48) | rot(16, 0, 0) | mat("neon", color=keys(shock_u, [(0, "#22d3ee"), (0.35, "#f97316"), (1.0, "#ef4444")]))
+
+# Orbiting golden satellite marker
+sat = box(0.18, 0.08, 0.08, at=(1.78, 0, 0.42)) | rot(0, 0, spin_deg * 1.45) | mat("gold")
+
+cam_a = lerp(-20, 24, frame / max(1, frames))
+cam_d = lerp(5.4, 4.7, ease(frame / max(1, frames)))
+camera((cam_d * sin(radians(cam_a)), -cam_d * cos(radians(cam_a)), lerp(1.15, 0.72, shock_u)), (0, 0, 0), fov=42)
+light("sun", dir=(0.45, 0.75, -0.45), power=5.2, color="#fff8e8")
+light("point", at=(-2.8, -4.5, 2.8), power=420, color="#bae6fd")
+light("point", at=(3.4, -3.2, -1.2), power=260, color="#fb923c")
+render(ground=false)
