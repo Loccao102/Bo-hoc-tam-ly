@@ -104,6 +104,35 @@ def read_wav_duration(path: Path) -> float:
         return wf.getnframes() / float(wf.getframerate())
 
 
+def split_clean_vi_chunks(text: str, max_chars: int = 128) -> list[str]:
+    """Split Vietnamese narration only at natural sentence/comma boundaries; never mid-phrase or leaving 1-2 word orphans."""
+    sents = [s.strip() for s in re.split(r"(?<=[.!?…])\s+", text.strip()) if s.strip()]
+    out: list[str] = []
+    for s in sents:
+        if len(s) <= max_chars:
+            out.append(s)
+            continue
+        # Try splitting at comma/semicolon/colon near the middle
+        clauses = [c.strip() for c in re.split(r"(?<=[,;:])\s+", s) if c.strip()]
+        if len(clauses) > 1:
+            buf = ""
+            for c in clauses:
+                cand = f"{buf} {c}".strip() if buf else c
+                if len(cand) <= max_chars or not buf:
+                    buf = cand
+                else:
+                    out.append(buf)
+                    buf = c
+            if buf:
+                if len(buf.split()) <= 3 and out:
+                    out[-1] = f"{out[-1]} {buf}"
+                else:
+                    out.append(buf)
+        else:
+            out.append(s)
+    return out or [text.strip()]
+
+
 def synthesize_beats_vieneu(
     beats: list[dict[str, Any]],
     audio_dir: Path,
@@ -129,11 +158,19 @@ def synthesize_beats_vieneu(
         for b in beats:
             wp = audio_dir / f"{b['id']}.wav"
             mp = audio_dir / f"{b['id']}.meta.json"
-            beat_wavs.append(wp)
-            beat_durs.append(read_wav_duration(wp))
-            beat_subs.append(json.loads(mp.read_text(encoding="utf-8")).get("subs") or [])
-        print(f"[what-if-3d] Reusing {len(beat_wavs)} cached beat WAVs ({sum(beat_durs):.1f}s)", flush=True)
-        return beat_wavs, beat_durs, beat_subs
+            meta = json.loads(mp.read_text(encoding="utf-8"))
+            if meta.get("narration") == str(b.get("narration") or "").strip():
+                beat_wavs.append(wp)
+                beat_durs.append(read_wav_duration(wp))
+                beat_subs.append(meta.get("subs") or [])
+            else:
+                beat_wavs.clear()
+                beat_durs.clear()
+                beat_subs.clear()
+                break
+        if len(beat_wavs) == len(beats):
+            print(f"[what-if-3d] Reusing {len(beat_wavs)} cached beat WAVs ({sum(beat_durs):.1f}s)", flush=True)
+            return beat_wavs, beat_durs, beat_subs
 
     from vieneu import Vieneu
 
@@ -152,11 +189,21 @@ def synthesize_beats_vieneu(
         text = str(b.get("narration") or "").strip()
         out_wav = audio_dir / f"{bid}.wav"
         meta_json = audio_dir / f"{bid}.meta.json"
+        if skip_tts and out_wav.is_file() and meta_json.is_file():
+            try:
+                old_m = json.loads(meta_json.read_text(encoding="utf-8"))
+                if old_m.get("narration") == text or (old_m.get("narration") is None and bid != "b02"):
+                    dur = read_wav_duration(out_wav)
+                    beat_wavs.append(out_wav)
+                    beat_durs.append(dur)
+                    beat_subs.append(old_m.get("subs") or [])
+                    print(f"  [{idx:02d}/{len(beats):02d}] {bid}: REUSED {dur:.2f}s", flush=True)
+                    continue
+            except Exception:
+                pass
 
-        # Split into crisp natural subtitle/voice chunks (~90 chars max so 2-line caption never truncates)
-        raw_chunks = [c[0].strip() for c in tv.split_natural_sentences(text, max_chars=96) if c[0].strip()]
-        if not raw_chunks:
-            raw_chunks = [text]
+        # Split only at natural sentence/comma boundaries so compound words like "âm thanh" NEVER split
+        raw_chunks = split_clean_vi_chunks(text, max_chars=128)
 
         lead_pad = 0.12
         tail_pad = 0.28
@@ -210,7 +257,10 @@ def synthesize_beats_vieneu(
         if subs:
             subs[0]["start"] = 0.0
             subs[-1]["end"] = round(dur, 3)
-        meta_json.write_text(json.dumps({"duration": round(dur, 3), "subs": subs}, ensure_ascii=False, indent=2), encoding="utf-8")
+        meta_json.write_text(
+            json.dumps({"duration": round(dur, 3), "narration": text, "subs": subs}, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
 
         beat_wavs.append(out_wav)
         beat_durs.append(dur)
@@ -477,7 +527,7 @@ def render_bob_beat_clip(
     cmd.append(str(pipe_path))
 
     t0 = time.time()
-    subprocess.run(cmd, check=True)
+    subprocess.run(cmd, check=True, cwd=str(pipe_path.parent))
     t_bob = time.time() - t0
 
     # Build FFmpeg filtergraph with synced kinetic subtitle overlays
@@ -571,6 +621,7 @@ def main() -> int:
                 [str(bob_exe), "eval", "-q", "--fast", "--render", str(tmp_chk), "--size", "160x284", "--frames", "2", "--fps", "20", str(pp)],
                 capture_output=True,
                 text=True,
+                cwd=str(pp.parent),
             )
             if chk.returncode != 0:
                 raise RuntimeError(f"Bob syntax check failed for {pp.name}:\n{chk.stderr}\n{chk.stdout}")
@@ -613,7 +664,9 @@ def main() -> int:
                 timed_ovs.append((s0, s1, ov_png))
             cur_t += dur
             clip_mp4 = gen_dir / f"clip_{b['id']}.mp4"
-            if args.reuse_clips and clip_mp4.is_file() and clip_mp4.stat().st_mtime >= pp.stat().st_mtime:
+            audio_wav = audio_dir / f"{b['id']}.wav"
+            latest_src = max(pp.stat().st_mtime, audio_wav.stat().st_mtime if audio_wav.is_file() else 0.0)
+            if args.reuse_clips and clip_mp4.is_file() and clip_mp4.stat().st_mtime >= latest_src:
                 print(f"    [bob-3d] Reusing up-to-date {clip_mp4.name}", flush=True)
             else:
                 render_bob_beat_clip(
