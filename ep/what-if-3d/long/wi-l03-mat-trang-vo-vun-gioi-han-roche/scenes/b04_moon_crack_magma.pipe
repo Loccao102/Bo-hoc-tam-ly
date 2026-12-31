@@ -1,0 +1,33 @@
+# WI-L03 Beat 04 (16:9): Close-up cratered Moon splitting open with glowing orange volcanic tidal fissures across its crust!
+smooth(180)
+world(top="#010207", horizon="#07050a", bottom="#010206", strength=0.35)
+u = frame / max(1, frames)
+
+# Deep starfield backdrop
+_star = sphere(0.038, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+inst(_star, name="stars", at=[((rand(i, 13) - 0.5) * 38, 12 + rand(i, 19) * 16, (rand(i, 29) - 0.5) * 22) for i in range(85)])
+
+# Close-up hero cratered Moon scorched dark + glowing magma fissure network shell!
+spin = lerp(-18, 14, u)
+moon_rock = load("moon_sphere.obj") | scale(1.42) | rot(10, -8, spin) | mat("plastic", texture="moon_cracked_tex.jpg", bump_tex="moon_bump.jpg", bump=1.15, roughness=0.88)
+fissure_shell = load("moon_fissure_shell.obj") | scale(1.425) | rot(10, -8, spin) | mat("neon", texture="moon_fissure_rgba.png", emissive="#ff6b1a", emission=5.4)
+
+# Glowing molten core halo peeking from the central equatorial tidal split!
+core_glow = torus(1.76, 0.032, segs=72) | rot(76, 18, -12) | mat("neon", color="#ff7a18", emission=4.2)
+
+# Ejecting hot ember rock chunks splitting outward off the fractured lunar crust
+_chunk = load("asteroid_1km.obj") | scale(0.14) | mat("plastic", texture="asteroid_albedo.jpg", bump_tex="asteroid_bump.jpg", bump=0.7, roughness=0.9)
+_cpts = [(cos(radians(i * 22)) * (2.05 + rand(i, 3) * 0.85 + u * 0.35), (rand(i, 5) - 0.5) * 1.4, sin(radians(i * 22)) * (1.85 + rand(i, 7) * 0.75)) for i in range(18)]
+inst(_chunk, name="ejecta", at=_cpts, rot=[(i * 27 + u * 90, i * 19, i * 41) for i in range(18)])
+
+_sparks = sphere(0.038, segs=8, rings=6) | mat("neon", color="#fef08a", emission=5.5)
+inst(_sparks, name="sparks", at=[(cos(radians(i * 15 + 7)) * (1.92 + rand(i, 11) * 1.15), -0.8 + rand(i, 13) * 1.6, sin(radians(i * 15 + 7)) * (1.85 + rand(i, 17) * 0.95)) for i in range(28)])
+
+# Distant blue crescent Earth rim hint behind left edge for scale!
+earth_bg = load("earth_sphere.obj") | scale(0.55) | move(-4.6, 5.2, 1.4) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.68)
+
+camera((lerp(-0.4, 0.25, u), lerp(-4.95, -4.35, u), lerp(0.22, -0.05, u)), (0.0, 0.0, 0.0), fov=45)
+light("sun", dir=(0.68, 0.55, -0.35), power=5.4, color="#fff7e6")
+light("point", at=(0.0, -2.1, 0.4), power=850, color="#fb923c", radius=0.45)
+light("sun", dir=(-0.65, 0.50, 0.30), power=1.6, color="#60a5fa")
+render(ground=false, tonemap="aces", bloom=0.44, lens=0.14, spp=10, bounces=5)

@@ -1,0 +1,40 @@
+# WI-L03 Beat 08 (16:9): Golden meteor streaks burning through Earth's upper atmosphere over illuminated curved cloud deck!
+smooth(180)
+world(top="#01040c", horizon="#091f3d", bottom="#040c1a", strength=0.50)
+u = frame / max(1, frames)
+
+# Crisp starfield above curved orbital limb
+_star = sphere(0.055, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+inst(_star, name="stars", at=[((rand(i, 7) - 0.5) * 48, 18 + rand(i, 13) * 16, 4 + rand(i, 19) * 20) for i in range(90)])
+
+# Giant curved NASA Blue Marble Earth horizon filling lower half of frame!
+earth = load("earth_sphere.obj") | scale(7.2) | rot(18, 0, lerp(-18, -6, u)) | move(0.0, 6.2, -8.35) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.68, clearcoat=0.06)
+
+# Bright glowing upper-atmosphere blue-gold scattering limb hugging Earth's curvature!
+limb_blue = torus(9.02, 0.14, segs=128) | rot(90, 0, 0) | move(0.0, 6.2, -8.35) | mat("neon", color="#38bdf8", emission=2.8)
+limb_cyan = torus(9.18, 0.08, segs=128) | rot(90, 0, 0) | move(0.0, 6.2, -8.35) | mat("neon", color="#7dd3fc", emission=1.8)
+
+# Subtle faint distant icy lunar ring streak angled gently high in the upper-right starfield (NO giant pole arch!)
+bg_ring = torus(16.0, 0.14, segs=128) | rot(80, 14, -22) | move(8.0, 16.5, -1.8) | mat("neon", color="#cbd5e1", emission=0.75)
+
+# Dozens of golden-orange incandescent meteor streaks burning diagonally across the upper atmosphere!
+_head = sphere(0.075, segs=10, rings=8) | mat("neon", color="#fef9c3", emission=7.0)
+def _meteor(name, x, y, z, length, dx, dz) = [
+  inst(tube([(x, y, z), (x - dx * length, y + 0.35 * length, z - dz * length)], [0.055, 0.008], segs=8) | mat("neon", color="#f59e0b", emission=5.4), at=(0, 0, 0), name=name + "_t"),
+  inst(sphere(0.072, segs=10, rings=8, at=(x, y, z)) | mat("neon", color="#fef08a", emission=7.2), at=(0, 0, 0), name=name + "_h")
+]
+
+shift = u * 2.2
+_meteor("m1", -2.6 + shift * 0.9, 1.5, 2.25 - shift * 0.38, 2.4, 0.92, -0.38)
+_meteor("m2", -0.2 + shift * 1.1, 2.2, 2.85 - shift * 0.44, 3.0, 0.92, -0.40)
+_meteor("m3", 1.8 + shift * 0.8, 1.8, 1.95 - shift * 0.35, 2.1, 0.90, -0.36)
+_meteor("m4", 0.6 + shift * 1.0, 3.0, 3.65 - shift * 0.42, 2.8, 0.93, -0.39)
+_meteor("m5", -1.4 + shift * 0.95, 2.8, 1.45 - shift * 0.32, 1.8, 0.90, -0.36)
+_meteor("m6", 3.2 + shift * 0.85, 2.6, 2.65 - shift * 0.38, 2.5, 0.92, -0.38)
+_meteor("m7", -3.8 + shift * 0.75, 3.2, 3.25 - shift * 0.40, 2.2, 0.91, -0.38)
+_meteor("m8", 2.4 + shift * 1.0, 3.6, 3.95 - shift * 0.42, 2.6, 0.92, -0.40)
+
+camera((lerp(-0.4, 0.4, u), lerp(-7.2, -6.6, u), lerp(1.55, 1.85, u)), (0.0, 4.0, 1.15), fov=48)
+light("sun", dir=(0.68, 0.56, -0.42), power=6.8, color="#fff7e6")
+light("point", at=(0.5, 0.5, 2.8), power=680, color="#fb923c", radius=0.8)
+render(ground=false, tonemap="aces", bloom=0.44, lens=0.14, spp=10, bounces=5)

@@ -1,0 +1,69 @@
+# WI-S02 Beat 02 (9:16): Minimalist concrete test bay showing 70 kg mannequin buckling under bent 350 kg barbell & red 5G force arrows
+smooth(36)
+world(top="#070a12", horizon="#18202c", bottom="#05070c", strength=0.68, fog=0.024, fog_height=8, fog_color="#111827")
+u = frame / max(1, frames)
+
+# Cracked concrete gym/lab bay floor + warning yellow strip + concrete walls & steel pillars
+floor = box(14, 14, 0.24, at=(0, 0, -0.12)) | mat("plastic", texture="cracked_concrete_tex.jpg", bump_tex="cracked_concrete_bump.jpg", bump=0.8, roughness=0.72)
+mat_pad = box(3.8, 2.6, 0.05, at=(0, 0, 0.025)) | mat("rubber", color="#181b20", roughness=0.82)
+hazard = box(4.2, 0.16, 0.015, at=[(0, -1.42, 0.008), (0, 1.42, 0.008)]) | mat("plastic", color="#f59e0b", color2="#111827", shader="stripes", scale=4.5, roughness=0.55)
+back_wall = box(12, 0.3, 8.0, at=(0, 3.8, 4.0)) | mat("concrete", color="#242c38", grime=0.8, dirt=0.65)
+cols = box(0.38, 0.44, 8.0, at=[(-2.8, 3.55, 4.0), (2.8, 3.55, 4.0)]) | mat("steel", color="#334155", roughness=0.45)
+overhead = box(5.8, 0.22, 0.14, at=(0, 2.6, 5.2)) | mat("neon", color="#e0f2fe", emission=2.6)
+
+# Minimalist steel power-rack safety uprights behind the mannequin
+rack_l = join(box(0.11, 0.11, 3.1, at=(-0.92, 0.62, 1.55)), box(0.12, 0.95, 0.08, at=(-0.92, 0.2, 0.09))) | mat("steel", color="#475569", roughness=0.38)
+rack_r = join(box(0.11, 0.11, 3.1, at=(0.92, 0.62, 1.55)), box(0.12, 0.95, 0.08, at=(0.92, 0.2, 0.09))) | mat("steel", color="#475569", roughness=0.38)
+rack_top = box(1.95, 0.10, 0.10, at=(0, 0.62, 3.05)) | mat("steel", color="#334155", roughness=0.40)
+
+# Buckling articulated 70 kg crash-test mannequin (knees deeply bent, torso pitched forward under 350 kg!)
+squat = lerp(0.0, 0.18, ease(u, "out"))
+z_hip = 0.86 - squat
+z_sh = 1.44 - squat * 1.25
+pelvis = box(0.34, 0.20, 0.16, at=(0, 0, z_hip)) | bevel(all, 0.04) | mat("plastic", color="#cbd5e1", roughness=0.38)
+torso = box(0.38, 0.22, 0.56) | bevel(all, 0.06) | rot(18 + squat * 28, 0, 0) | move(0, -0.06, z_hip + 0.32) | mat("plastic", color="#e2e8f0", roughness=0.35)
+head = sphere(0.14, segs=22, rings=16, at=(0, -0.18 - squat * 0.25, z_sh + 0.20)) | mat("plastic", color="#f1f5f9", roughness=0.32)
+visor = box(0.18, 0.06, 0.055, at=(0, -0.30 - squat * 0.25, z_sh + 0.22)) | mat("neon", color="#ef4444", emission=2.6)
+
+# Bent knees & planted feet carrying crushing load
+thigh_l = cyl(0.082, 0.48, axis=z, segs=14) | rot(46, 0, 8) | move(-0.14, -0.16, z_hip - 0.18) | mat("plastic", color="#94a3b8", roughness=0.4)
+thigh_r = cyl(0.082, 0.48, axis=z, segs=14) | rot(46, 0, -8) | move(0.14, -0.16, z_hip - 0.18) | mat("plastic", color="#94a3b8", roughness=0.4)
+shin_l = cyl(0.068, 0.46, axis=z, segs=14) | rot(-18, 0, 0) | move(-0.16, -0.26, 0.28) | mat("plastic", color="#cbd5e1", roughness=0.38)
+shin_r = cyl(0.068, 0.46, axis=z, segs=14) | rot(-18, 0, 0) | move(0.16, -0.26, 0.28) | mat("plastic", color="#cbd5e1", roughness=0.38)
+feet = box(0.14, 0.28, 0.08, at=[(-0.16, -0.24, 0.09), (0.16, -0.24, 0.09)]) | bevel(all, 0.02) | mat("rubber", color="#1e293b", roughness=0.7)
+
+# Arms braced upward holding the sagging steel shaft
+arm_l = cyl(0.052, 0.42, segs=12) | rot(-26, -34, 0) | move(-0.34, -0.06, z_sh - 0.02) | mat("plastic", color="#cbd5e1", roughness=0.38)
+arm_r = cyl(0.052, 0.42, segs=12) | rot(-26, 34, 0) | move(0.34, -0.06, z_sh - 0.02) | mat("plastic", color="#cbd5e1", roughness=0.38)
+
+# Smoothly bowed heavy steel barbell shaft bending sharply downward under 350 kg red-rimmed cast iron plates!
+bar_z = z_sh + 0.08
+barbell = load("bent_barbell_bar.obj") | move(0, 0.02, bar_z) | mat("chrome", roughness=0.20, metallic=0.95)
+_plate_big = cyl(0.46, 0.09, axis=x, segs=32) | mat("rubber", color="#1f242b", roughness=0.65)
+_plate_red = cyl(0.41, 0.08, axis=x, segs=32) | mat("paint", color="#dc2626", roughness=0.38, grime=0.3)
+_plate_sm = cyl(0.33, 0.07, axis=x, segs=28) | mat("steel", color="#64748b", roughness=0.36)
+inst(_plate_big, name="pb_l", at=(-1.24, 0.02, bar_z - 0.17), rot=(0, -14, 0))
+inst(_plate_red, name="pr_l", at=(-1.38, 0.02, bar_z - 0.21), rot=(0, -16, 0))
+inst(_plate_red, name="pr2_l", at=(-1.49, 0.02, bar_z - 0.25), rot=(0, -18, 0))
+inst(_plate_sm, name="ps_l", at=(-1.59, 0.02, bar_z - 0.29), rot=(0, -19, 0))
+inst(_plate_big, name="pb_r", at=(1.24, 0.02, bar_z - 0.17), rot=(0, 14, 0))
+inst(_plate_red, name="pr_r", at=(1.38, 0.02, bar_z - 0.21), rot=(0, 16, 0))
+inst(_plate_red, name="pr2_r", at=(1.49, 0.02, bar_z - 0.25), rot=(0, 18, 0))
+inst(_plate_sm, name="ps_r", at=(1.59, 0.02, bar_z - 0.29), rot=(0, 19, 0))
+
+# Glowing red downward 5G force arrows pressing vertically onto the plates and shoulders!
+arrow_bob = lerp(0.0, -0.22, u)
+as0 = cyl(0.046, 0.72, segs=12, at=(-1.38, 0.02, 2.90 + arrow_bob)) | mat("neon", color="#ef4444", emission=3.8)
+ah0 = cone(0.135, 0.008, 0.34, segs=12, at=(-1.38, 0.02, 2.38 + arrow_bob)) | rot(180, 0, 0) | mat("neon", color="#ef4444", emission=4.2)
+as1 = cyl(0.046, 0.72, segs=12, at=(1.38, 0.02, 2.90 + arrow_bob)) | mat("neon", color="#ef4444", emission=3.8)
+ah1 = cone(0.135, 0.008, 0.34, segs=12, at=(1.38, 0.02, 2.38 + arrow_bob)) | rot(180, 0, 0) | mat("neon", color="#ef4444", emission=4.2)
+as2 = cyl(0.056, 0.85, segs=12, at=(0.0, -0.08, 3.42 + arrow_bob)) | mat("neon", color="#ff3b30", emission=4.2)
+ah2 = cone(0.16, 0.01, 0.40, segs=12, at=(0.0, -0.08, 2.82 + arrow_bob)) | rot(180, 0, 0) | mat("neon", color="#ff3b30", emission=4.6)
+
+# Also remove redundant hb_dummy style - everything clean!
+camera((lerp(-0.95, 0.55, u), lerp(-6.65, -6.10, u), lerp(1.65, 1.95, u)), (0.0, 0.0, 1.68), fov=52)
+light("area", at=(-2.2, -3.5, 4.4), look=(0, 0, 1.3), size=2.4, power=680, color="#fff7ed")
+light("spot", at=(0.0, -1.8, 5.0), look=(0, 0, 1.2), power=920, color="#fde68a")
+light("point", at=(2.6, 2.0, 2.8), power=420, color="#38bdf8")
+light("point", at=(0.0, -1.6, 3.2), power=360, color="#ef4444")
+render(ground=false, tonemap="aces", bloom=0.36, lens=0.14, spp=10, bounces=5)

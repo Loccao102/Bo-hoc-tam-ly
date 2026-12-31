@@ -87,9 +87,9 @@ leftItems:
   - "Cắt bỏ sạch toàn bộ cảnh sửa lỗi phía sau"
 rightLabel: "KHI VẬN HÀNH THẬT"
 rightItems:
-  - "Chạy 10 lần thì ít nhất 2 lần dính lỗi ngoại lệ"
+  - "Luôn có rủi ro dính lỗi ngoại lệ nếu thiếu kiểm soát"
   - "Thả tự động gửi khách không kiểm duyệt là ăn phốt ngay"
-  - "Sức mạnh thật là CẮT 70% công, không phải 100% bỏ mặc"
+  - "Sức mạnh thật là giảm mạnh công thô, không phải bỏ mặc 100%"
 verdict: "AI LÀ ĐỘNG CƠ TĂNG TỐC — KHÔNG PHẢI CÁI MÁY ĐỂ BẠN TẮT NÃO NẰM HƯỞNG!"
 source: "Kinh nghiệm vận hành thực tế hệ thống tự động hóa 2025–2026"
 ```
@@ -136,7 +136,7 @@ badge: "CHẠY BỀN LÂU DÀI"
 
 ### beat b04 | register: research | shot: standard | mood: confident | pose: present | prop: laptop | camera: push_in | trans: bloom
 headline: GẮN NGAY PROMPT TỰ KIỂM LỖI (SELF-AUDIT) Ở BƯỚC CUỐI
-kicker: MẸO KỸ THUẬT GIẢM 90% LỖI NGỚ NGẨN
+kicker: MẸO KỸ THUẬT BẮT SẠCH PHẦN LỚN LỖI NGỚ NGẨN
 stamp: "LƯU NGAY PROMPT"
 stamp_tone: teal
 pause_after: 0.36
@@ -149,7 +149,7 @@ promptLines:
   - "Đóng vai bộ phận QA soi lại đầu ra này: [Dán kết quả vừa tạo] so với [Dữ liệu gốc]."
   - "1. Đánh dấu [CẢNH BÁO BỊA] cho mọi con số, tên người, ngày tháng không có trong nguồn."
   - "2. Kiểm tra định dạng có bị thiếu cột hay cắt cụt không. Chốt: [PASS] hoặc [FAIL]."
-outputTitle: "HỆ THỐNG CHẠY ÊM & AN TOÀN HƠN GẤP 10 LẦN"
+outputTitle: "HỆ THỐNG CHẠY ÊM & AN TOÀN HƠN HẲN"
 outputLines:
   - "✓ Bắt sạch lỗi bịa số trước khi tới mắt sếp hoặc khách hàng"
   - "✓ Bạn chỉ cần rà đúng những dòng bị đánh dấu cảnh báo trong 2 phút"
@@ -161,15 +161,15 @@ Cách người làm thật vận hành bền vững là nguyên tắc tám mươ
 headline: BẠN TỪNG GẶP PHA LỖI AI KHÓ ĐỠ NHẤT NÀO CHƯA?
 kicker: LOC CAO · MÙA 3 · TẬP 24
 pause_after: 0.42
-say_tts: Tôi là Bao. || Bạn từng gặp pha AI bịa chuyện hoặc làm hỏng việc khó đỡ nhất nào chưa? || Bình luận kể bên dưới để mọi người cùng né bẫy nhé.
+say_tts: Tôi là Bao. || Bạn từng gặp pha AI bịa chuyện hoặc làm hỏng việc khó đỡ nhất nào chưa? || Nhớ thả tim, đăng ký kênh và bình luận kể bên dưới để mọi người cùng né bẫy nhé.
 ```visual
 scene: BaoStoryStage
 media: video_editing_desk
 kicker: "LOC CAO · MÙA 3 · TẬP 24"
 headline: "PHA LỖI AI KHÓ ĐỠ NHẤT BẠN TỪNG GẶP?"
-subline: "Kể bên dưới để cả cộng đồng biết cách né — bình luận QA nếu muốn lấy Prompt tự kiểm lỗi!"
+subline: "Thả tim, đăng ký kênh & kể bên dưới — bình luận QA nếu muốn lấy Prompt tự kiểm lỗi!"
 badge: "POLL · COMMENT: QA"
 widget: wave
 widgetLabel: "CHIA SẺ PHA LỖI AI"
 ```
-Tôi là Bao. Bạn từng gặp pha AI bịa chuyện hoặc làm hỏng việc khó đỡ nhất nào chưa? Bình luận kể bên dưới để mọi người cùng né bẫy nhé.
+Tôi là Bao. Bạn từng gặp pha AI bịa chuyện hoặc làm hỏng việc khó đỡ nhất nào chưa? Nhớ thả tim, đăng ký kênh và bình luận kể bên dưới để mọi người cùng né bẫy nhé.

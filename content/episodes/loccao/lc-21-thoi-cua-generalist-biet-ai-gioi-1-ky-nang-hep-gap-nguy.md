@@ -172,7 +172,7 @@ outputTitle: "BẢN ĐỒ PHÁT TRIỂN RÕ RÀNG TRONG 30 GIÂY"
 outputLines:
   - "✓ Không còn học lan man theo trào lưu mạng xã hội"
   - "✓ Có ngay 1 dự án thật để áp dụng tuần sau và nâng giá trị cá nhân"
-source: "Học qua 1 dự án thật luôn nhớ nhanh hơn gấp 5 lần xem khóa học lý thuyết!"
+source: "Học qua 1 dự án thật luôn hiệu quả hơn nhiều so với chỉ xem khóa học lý thuyết!"
 ```
 Tối nay chỉ cần điền đúng nghề gốc của bạn vào câu Prompt này — || bạn sẽ có ngay bản đồ hai nhánh kỹ năng lân cận đáng học nhất và một dự án nhỏ ba mươi ngày để áp dụng luôn vào công việc tuần sau.
 
@@ -180,15 +180,15 @@ Tối nay chỉ cần điền đúng nghề gốc của bạn vào câu Prompt n
 headline: LƯU LẠI VẼ BẢN ĐỒ KỸ NĂNG CÁ NHÂN CHO NĂM 2027
 kicker: LOC CAO · MÙA 3 · TẬP 21
 pause_after: 0.42
-say_tts: Tôi là Bao. || Lưu tập này lại vẽ bản đồ kỹ năng chữ T cho riêng bạn, || hoặc bình luận chữ <en>Map</en> để mình gửi trọn bộ <en>Prompt</en> thiết kế lộ trình ba mươi ngày nhé.
+say_tts: Tôi là Bao. || Nhớ thả tim, đăng ký kênh và lưu tập này lại vẽ bản đồ kỹ năng chữ T cho riêng bạn, || hoặc bình luận chữ <en>Map</en> để mình gửi trọn bộ <en>Prompt</en> thiết kế lộ trình ba mươi ngày nhé.
 ```visual
 scene: BaoStoryStage
 media: corporate_office_floor
 kicker: "LOC CAO · MÙA 3 · TẬP 21"
 headline: "LƯU NGAY ĐỂ VẼ BẢN ĐỒ CHỮ T 2027"
-subline: "Bình luận chữ MAP để nhận Prompt thiết kế combo 3 kỹ năng + dự án 30 ngày!"
+subline: "Thả tim, đăng ký kênh & bình luận chữ MAP để nhận Prompt thiết kế combo 3 kỹ năng + dự án 30 ngày!"
 badge: "SAVE · COMMENT: MAP"
 widget: ping
 widgetLabel: "NHẬN PROMPT MAP"
 ```
-Tôi là Bao. Lưu tập này lại vẽ bản đồ kỹ năng chữ T cho riêng bạn, hoặc bình luận chữ MAP để mình gửi trọn bộ Prompt thiết kế lộ trình 30 ngày nhé.
+Tôi là Bao. Nhớ thả tim, đăng ký kênh và lưu tập này lại vẽ bản đồ kỹ năng chữ T cho riêng bạn, hoặc bình luận chữ MAP để mình gửi trọn bộ Prompt thiết kế lộ trình 30 ngày nhé.

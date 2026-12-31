@@ -29,7 +29,7 @@ prompt_kit:
     Thay vì bán lẻ từng bài viết hay tính giờ, hãy giúp tôi đóng gói thành 1 "Gói Giải Pháp Trọn Gói" bán kết quả cho khách hàng doanh nghiệp nhỏ:
     1. Đặt tên gói đánh thẳng vào kết quả đo được (không dùng tên dịch vụ chung chung).
     2. Liệt kê đúng 3 đầu ra cụ thể khách nhận được trong 7 ngày + mốc bàn giao.
-    3. Gợi ý cách dùng AI rút 60% thời gian sản xuất để tăng biên lợi nhuận mà vẫn giữ chất lượng cao.
+    3. Gợi ý cách dùng AI rút ngắn tối đa thời gian sản xuất để tăng biên lợi nhuận mà vẫn giữ chất lượng cao.
   tips:
     - "Khách hàng không muốn mua '10 bài viết' hay '5 giờ code' — họ muốn mua 'hệ thống ra khách đều mỗi tuần'."
     - "Đặt giá cố định theo gói giải pháp giúp bạn không bị phạt vì làm nhanh nhờ AI."
@@ -95,9 +95,9 @@ bars:
     value: 88
     max: 100
     accent: "emerald"
-source: "Nghiên cứu thị trường Freelance toàn cầu (Upwork Research & Brookings)"
+source: "Nghiên cứu thị trường Freelance toàn cầu (Hui, Reshef & Zhou, 2023 · Imperial College / Upwork)"
 ```
-Các đầu việc Freelance đơn lẻ như viết nháp, dịch thô, hay cắt ảnh giá rẻ đã giảm mạnh trên mọi nền tảng lớn. || Tôi là Bao. || Nhưng nghịch lý là nhóm Freelancer biết đóng gói dịch vụ thành giải pháp trọn gói lại đang nhận mức giá cao hơn trước gấp đôi.
+Các đầu việc Freelance đơn lẻ như viết nháp, dịch thô, hay cắt ảnh giá rẻ đã giảm mạnh trên mọi nền tảng lớn. || Tôi là Bao. || Nhưng nghịch lý là nhóm Freelancer biết đóng gói dịch vụ thành giải pháp trọn gói lại đang giữ được mức giá cao hơn hẳn.
 
 ### beat b02 | register: research | shot: cutaway | mood: thinking | pose: present | prop: clipboard | camera: pan_slow | trans: wipe
 headline: BÁN GIỜ LÀM VIỆC = TỰ PHẠT CHÍNH MÌNH KHI DÙNG AI
@@ -107,7 +107,7 @@ stamp_tone: gold
 pause_after: 0.36
 ```visual
 scene: SplitVsMotion
-kicker: "CÙNG 1 KỸ NĂNG · TẠI SAO NGƯỜI B THU GẤP 4 LẦN NGƯỜI A?"
+kicker: "CÙNG 1 KỸ NĂNG · TẠI SAO NGƯỜI B THU CAO HƠN HẲN NGƯỜI A?"
 title: "Bán lẻ đầu việc vs Bán gói giải pháp (Productized)"
 leftLabel: "BÁN LẺ TÍNH GIỜ (ĐANG CHẾT)"
 leftItems:
@@ -177,7 +177,7 @@ toolBadge: "CHATGPT / CLAUDE / GEMINI"
 promptLines:
   - "Kỹ năng Freelance của tôi là: [Viết content / Thiết kế / Dựng video / Code]."
   - "Đóng gói thành 1 [Gói Giải Pháp 7 ngày] bán cho chủ doanh nghiệp nhỏ (cấm tính theo giờ)."
-  - "Ghi rõ: [Tên gói đánh vào kết quả] · [3 đầu ra bàn giao] · [Cách dùng AI cắt 60% giờ làm]."
+  - "Ghi rõ: [Tên gói đánh vào kết quả] · [3 đầu ra bàn giao] · [Cách dùng AI rút ngắn thời gian làm]."
 outputTitle: "BẢNG BÁO GIÁ MỚI ĐẲNG CẤP HẲN"
 outputLines:
   - "✓ Thoát cảnh cạnh tranh phá giá với hàng trăm người nhận việc lẻ"
@@ -190,15 +190,15 @@ Tối nay thử nhập kỹ năng bạn đang làm thêm vào câu Prompt này �
 headline: LƯU LẠI NẾU BẠN ĐANG LÀM FREELANCE HOẶC LÀM THÊM NGOÀI GIỜ
 kicker: LOC CAO · MÙA 3 · TẬP 23
 pause_after: 0.42
-say_tts: Tôi là Bao. || Lưu tập này lại nếu bạn đang làm thêm ngoài giờ, || hoặc bình luận chữ gói để mình gửi trọn bộ <en>Prompt</en> đóng gói dịch vụ <en>Freelance</en> trọn gói nhé.
+say_tts: Tôi là Bao. || Nhớ thả tim, đăng ký kênh và lưu tập này lại nếu bạn đang làm thêm ngoài giờ, || hoặc bình luận chữ gói để mình gửi trọn bộ <en>Prompt</en> đóng gói dịch vụ <en>Freelance</en> trọn gói nhé.
 ```visual
 scene: BaoStoryStage
 media: coding_laptop
 kicker: "LOC CAO · MÙA 3 · TẬP 23"
 headline: "LƯU NGAY ĐỂ ĐỔI CÁCH BÁO GIÁ FREELANCE"
-subline: "Bình luận chữ GÓI để nhận Prompt đóng gói dịch vụ bán kết quả!"
+subline: "Thả tim, đăng ký kênh & bình luận chữ GÓI để nhận Prompt đóng gói dịch vụ bán kết quả!"
 badge: "SAVE · COMMENT: GÓI"
 widget: ping
 widgetLabel: "NHẬN PROMPT GÓI"
 ```
-Tôi là Bao. Lưu tập này lại nếu bạn đang làm thêm ngoài giờ, hoặc bình luận chữ GÓI để mình gửi trọn bộ Prompt đóng gói dịch vụ Freelance trọn gói nhé.
+Tôi là Bao. Nhớ thả tim, đăng ký kênh và lưu tập này lại nếu bạn đang làm thêm ngoài giờ, hoặc bình luận chữ GÓI để mình gửi trọn bộ Prompt đóng gói dịch vụ Freelance trọn gói nhé.

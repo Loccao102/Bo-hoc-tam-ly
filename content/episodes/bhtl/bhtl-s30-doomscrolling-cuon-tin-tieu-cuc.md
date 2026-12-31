@@ -23,10 +23,10 @@ english_terms:
   - Clip
 meta:
   title: "Doomscrolling: Tại sao 1 giờ sáng càng hóng drama và đọc tin tiêu cực bạn càng không dừng lướt được?"
-  hud_title: "BHTL-S30 · Tâm Lý Doomscrolling"
+  hud_title: "Tâm Lý Doomscrolling"
   cover_title: "1 GIỜ SÁNG HÓNG DRAMA & TIN XẤU · RÕ MỆT MÀ KHÔNG TẮT MÁY ĐƯỢC?"
   cover_highlight: "BẪY DOOMSCROLLING!"
-  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S30"
+  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   cover_sub: "Soroka et al. (2019, PNAS · N = 1.156 · 17 Quốc gia) · Satıcı et al. (2022)"
   cover_photo: empty_street_night
   cover_photo_caption: "Lúc nửa đêm, càng đọc tin khủng hoảng và drama, não càng bật chế độ cảnh giác không chịu ngủ · Wikimedia Commons"
@@ -35,7 +35,7 @@ meta:
   subtitle: "Não tưởng đọc thêm tin xấu là đang tự bảo vệ — nhưng thực ra chỉ đang tự bơm lo âu!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
-  episode_label: "BHTL-S30"
+  episode_label: "TẬP MỚI"
 media:
   empty_street_night:
     photo: "art/experiments/empty_street_night.jpg"
@@ -64,7 +64,7 @@ media:
 
 ### beat b01 | register: casual | shot: closeup | mood: exhausted | pose: exhausted | prop: none | camera: push_in | trans: fade
 headline: 1 GIỜ SÁNG TRÙM CHĂN HÓNG BIẾN, ĐỌC TIN XẤU · MỆT RŨ MÀ KHÔNG DỪNG ĐƯỢC?
-kicker: BỆNH CÚ ĐÊM THỜI SỐ · BHTL-S30
+kicker: BỆNH CÚ ĐÊM THỜI SỐ
 ```visual
 scene: HostStage
 media: empty_street_night
@@ -158,8 +158,8 @@ Cập nhật tin tức để hiểu thời cuộc là tốt, nhưng biến cái 
 
 ### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
 headline: BẠN CÓ HAY "NỐT CLIP NÀY THÔI" RỒI THỨC TỚI 2 GIỜ SÁNG KHÔNG?
-kicker: BÒ HỌC TÂM LÝ · TẬP S30
+kicker: BÒ HỌC TÂM LÝ
 ```visual
 scene: HostStage
 ```
-Thế giới ngoài kia vẫn đầy chuyện dễ thương, chỉ là tin vui ít khi được thuật toán đẩy mạnh bằng tin gây sốc thôi! Bạn hay bị dính bẫy hóng drama tới mấy giờ sáng? Thú nhận bên dưới rồi tối nay nhớ đi ngủ sớm nha!
+Thế giới ngoài kia vẫn đầy chuyện dễ thương, chỉ là tin vui ít khi được thuật toán đẩy mạnh bằng tin gây sốc thôi! Bạn hay dính bẫy hóng drama tới mấy giờ sáng? Nhớ thả tim, đăng ký kênh và bình luận thú nhận bên dưới rồi tối nay đi ngủ sớm nha!

@@ -24,10 +24,10 @@ english_terms:
   - Labubu
 meta:
   title: "Hiệu ứng FOMO: Tại sao cứ thấy cả mạng săn trend, check-in là bụng bạn cồn cào dù chẳng thật sự thích?"
-  hud_title: "BHTL-S29 · Hiệu Ứng FOMO"
+  hud_title: "Hiệu Ứng FOMO"
   cover_title: "SĂN TREND XẾP HÀNG 2 TIẾNG · CHỈ VÌ SỢ BỊ TỐI CỔ?"
   cover_highlight: "HIỆU ỨNG FOMO!"
-  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI · BHTL-S29"
+  cover_kicker: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
   cover_sub: "Andrew Przybylski et al. (2013 · 3 Nghiên cứu, N = 3.179 · CHB)"
   cover_photo: concert_crowd
   cover_photo_caption: "Biển người giơ tay trong đêm nhạc — nỗi sợ 'mọi người đang có trải nghiệm tuyệt vời còn mình thì không' · Wikimedia Commons"
@@ -36,7 +36,7 @@ meta:
   subtitle: "Không phải bạn thật sự thích món đồ đó — bạn chỉ sợ bị đứng ngoài bộ lạc!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI HIỆN ĐẠI"
-  episode_label: "BHTL-S29"
+  episode_label: "TẬP MỚI"
 media:
   concert_crowd:
     photo: "art/experiments/concert_crowd.jpg"
@@ -65,7 +65,7 @@ media:
 
 ### beat b01 | register: casual | shot: closeup | mood: worried | pose: shrug | prop: none | camera: push_in | trans: fade
 headline: KHÔNG MÊ ĐÁM ĐÔNG · SAO THẤY CẢ MẠNG ĐU TREND LẠI BỒN CHỒN KHÔNG YÊN?
-kicker: CĂN BỆNH SỢ "TỐI CỔ" · BHTL-S29
+kicker: CĂN BỆNH SỢ "TỐI CỔ"
 ```visual
 scene: HostStage
 media: concert_crowd
@@ -149,8 +149,8 @@ Tâm lý học gọi trạng thái đối lập với FOMO là JOMO — niềm v
 
 ### beat b07 | register: casual | shot: closeup | mood: confident | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
 headline: MÓN TREND HAY KÈO HẸN NÀO BẠN BỎ QUA MÀ THẤY NHẸ NHÕM NHẤT?
-kicker: BÒ HỌC TÂM LÝ · TẬP S29
+kicker: BÒ HỌC TÂM LÝ
 ```visual
 scene: HostStage
 ```
-Tối cuối tuần ở nhà đắp chăn xem bộ phim mình mê không phải là "tối cổ" — đôi khi đó mới là thứ xa xỉ nhất! Kể bên dưới một trào lưu bạn đã né thành công mà thấy cực kỳ sáng suốt nha!
+Tối cuối tuần ở nhà đắp chăn xem bộ phim mình mê không phải là "tối cổ" — đôi khi đó mới là thứ xa xỉ nhất! Nhớ thả tim, đăng ký kênh và bình luận kể một trào lưu bạn đã né thành công mà thấy cực kỳ sáng suốt nha!

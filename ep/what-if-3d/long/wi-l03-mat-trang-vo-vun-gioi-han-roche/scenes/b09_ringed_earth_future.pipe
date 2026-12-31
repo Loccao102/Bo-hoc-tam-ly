@@ -1,0 +1,31 @@
+# WI-L03 Beat 09 (16:9): Majestic final orbital shot of ringed NASA Earth casting crisp Cassini-style ring shadows across blue oceans!
+smooth(180)
+world(top="#01030a", horizon="#040b18", bottom="#010207", strength=0.38)
+u = frame / max(1, frames)
+
+# Deep crisp multi-layered starfield
+_star_c = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+_star_w = sphere(0.052, segs=8, rings=6) | mat("neon", color="#fef3c7")
+inst(_star_c, name="stars_c", at=[((rand(i, 11) - 0.5) * 44, 14 + rand(i, 17) * 18, (rand(i, 23) - 0.5) * 26) for i in range(95)])
+inst(_star_w, name="stars_w", at=[((rand(i, 31) - 0.5) * 40, 16 + rand(i, 37) * 16, (rand(i, 41) - 0.5) * 24) for i in range(32)])
+
+# Hero NASA Blue Marble Earth centered with crisp sunlight casting REAL ring shadows onto ocean surface!
+spin = lerp(-24, 18, u)
+earth = load("earth_sphere.obj") | scale(1.06) | rot(20, -14, spin) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.64, clearcoat=0.08)
+atmos = torus(1.33, 0.022, segs=96) | rot(90, 0, -12) | move(0, 0.14, 0) | mat("neon", color="#38bdf8", emission=2.6)
+
+# Sweeping luminous Saturn-like lunar ring disk with crisp Cassini-style divisions!
+rings = load("lunar_ring_disk.obj") | scale(1.12) | rot(16, -18, 0) | mat("snow", texture="lunar_ring_rgba.png", roughness=0.62)
+
+# Subtle fine dust sparkle glints along the sunlit right side of the rings
+_glint = sphere(0.024, segs=8, rings=6) | mat("neon", color="#f8fafc", emission=3.8)
+inst(_glint, name="glints", at=[(cos(radians(-60 + i * 9)) * (2.05 + rand(i, 5) * 1.55), sin(radians(-60 + i * 9)) * (2.05 + rand(i, 5) * 1.55) * 0.92, -cos(radians(-60 + i * 9)) * 0.65) for i in range(28)])
+
+# Tiny newborn shepherd moonlet gliding smoothly near outer ring gap
+moonlet = load("moon_sphere.obj") | scale(0.085) | move(lerp(3.2, 3.65, u), -1.15, -0.78) | mat("plastic", texture="moon_tex.jpg", bump_tex="moon_bump.jpg", bump=0.7, roughness=0.9)
+
+camera((lerp(-0.85, 0.35, u), lerp(-7.1, -6.35, u), lerp(2.25, 1.85, u)), (0.0, 0.0, 0.0), fov=46)
+# Strong angled sun casts authentic crisp shadow bands from the translucent lunar rings right across Earth!
+light("sun", dir=(0.72, 0.38, -0.58), power=8.4, color="#fffaf0")
+light("sun", dir=(-0.55, 0.55, 0.25), power=1.5, color="#60a5fa")
+render(ground=false, tonemap="aces", bloom=0.32, lens=0.10, spp=10, bounces=6)

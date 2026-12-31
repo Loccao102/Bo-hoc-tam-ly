@@ -178,15 +178,15 @@ Mỗi tối Chủ nhật bạn chỉ cần chạy câu Prompt này một lần d
 headline: BÌNH LUẬN CHỮ NOTE NHẬN CẤU TRÚC 4 THƯ MỤC P.A.R.A
 kicker: LOC CAO · MÙA 3 · TẬP 22
 pause_after: 0.42
-say_tts: Tôi là Bao. || Bình luận chữ <en>Note</en> bên dưới để mình gửi mẫu cấu trúc bốn thư mục và câu <en>Prompt</en> dọn ghi chú cuối tuần trong mười phút nhé.
+say_tts: Tôi là Bao. || Nhớ thả tim, đăng ký kênh và bình luận chữ <en>Note</en> bên dưới để mình gửi mẫu cấu trúc bốn thư mục và câu <en>Prompt</en> dọn ghi chú cuối tuần trong mười phút nhé.
 ```visual
 scene: BaoStoryStage
 media: corporate_office_floor
 kicker: "LOC CAO · MÙA 3 · TẬP 22"
 headline: "BÌNH LUẬN \"NOTE\" NHẬN MẪU 4 THƯ MỤC"
-subline: "Xây bộ não thứ hai tối giản — không bao giờ quên 1 ý tưởng hay nào nữa!"
+subline: "Thả tim, đăng ký kênh & xây bộ não thứ hai tối giản — không quên 1 ý tưởng hay nào!"
 badge: "COMMENT: NOTE"
 widget: ping
 widgetLabel: "NHẬN MẪU NOTE"
 ```
-Tôi là Bao. Bình luận chữ NOTE bên dưới để mình gửi mẫu cấu trúc 4 thư mục và câu Prompt dọn ghi chú cuối tuần trong 10 phút nhé.
+Tôi là Bao. Nhớ thả tim, đăng ký kênh và bình luận chữ NOTE bên dưới để mình gửi mẫu cấu trúc 4 thư mục và câu Prompt dọn ghi chú cuối tuần trong 10 phút nhé.

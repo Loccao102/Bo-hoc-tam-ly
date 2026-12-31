@@ -1,0 +1,45 @@
+# WI-L03 Beat 07 (16:9): Photorealistic night metropolis skyscrapers looking up at massive sweeping Saturn-like lunar rings diagonally across the sky!
+smooth(32)
+world(top="#01040c", horizon="#0d1930", bottom="#02050b", strength=0.42, fog=0.008, fog_height=26, fog_color="#0e1b30")
+u = frame / max(1, frames)
+
+# Crisp starfield high over the city skyline
+_star = sphere(0.14, segs=8, rings=6) | mat("neon", color="#e0f2fe", emission=3.8)
+inst(_star, name="stars", at=[(-42 + rand(i, 11) * 84, 52 + rand(i, 17) * 20, 14 + rand(i, 23) * 34) for i in range(95)])
+
+# Giant planetary-scale sweeping icy-white Saturn-like lunar rings arching DIAGONALLY high across the upper sky!
+ring_disk = load("lunar_ring_disk.obj") | scale(46.0) | rot(58, -28, 12) | move(42.0, 108.0, 16.0) | mat("snow", texture="lunar_ring_rgba.png", emissive="#dbeafe", emission=1.12, roughness=0.65)
+r_band1 = torus(116.0, 0.90, segs=128) | rot(58, -28, 12) | move(42.0, 108.0, 16.0) | mat("neon", color="#e2e8f0", emission=1.10)
+r_band2 = torus(132.0, 1.25, segs=128) | rot(58, -28, 12) | move(42.0, 108.0, 16.0) | mat("neon", color="#bae6fd", emission=1.00)
+
+# Wide reflective asphalt boulevard + lane markings
+road = box(96, 15, 0.20, at=(12, 0, -0.10)) | mat("asphalt", color="#181e28", roughness=0.18, clearcoat=0.62)
+walk_n = box(96, 4.5, 0.24, at=(12, 9.5, 0.04)) | mat("concrete", color="#334155", grime=0.6)
+walk_s = box(96, 4.5, 0.24, at=(12, -9.5, 0.04)) | mat("concrete", color="#334155", grime=0.6)
+
+# Warmly lit skyscrapers framing a wide canyon view directly up into the sweeping diagonal lunar rings!
+def _mtower(name, x, y, w, d, h, lit_p) = [
+  inst(box(w, d, h, z0=0) | mat("windows", scale=1/2.6, bay=0.82, lit=lit_p, color="#1e293b", color2="#fde68a", wear=0.28, grime=0.45), at=(x, y, 0), name=name + "_w"),
+  inst(join(box(w + 0.25, d + 0.25, 0.45, z0=h - 0.1), box(w * 0.42, d * 0.42, 1.4, z0=h + 0.35)) | mat("concrete", color="#27303f", grime=0.6), at=(x, y, 0), name=name + "_r"),
+  inst(sphere(0.18, segs=8, rings=6, at=(0, 0, h + 1.95)) | mat("neon", color="#ef4444", emission=3.0), at=(x, y, 0), name=name + "_b")
+]
+_mtower("l1", -13, 18.0, 6.8, 6.0, 16, 0.88)
+_mtower("l2", -14, 31.0, 7.2, 6.4, 20, 0.90)
+_mtower("r1", 13, 19.0, 6.8, 6.2, 17, 0.86)
+_mtower("r2", 14, 32.0, 7.4, 6.4, 21, 0.92)
+_mtower("fl", -20, 7.5, 6.2, 5.8, 14, 0.84)
+_mtower("fr", 20, 8.5, 6.4, 5.8, 15, 0.84)
+
+# Warm glowing boulevard streetlamps lining both sidewalks
+_lbulb = sphere(0.22, segs=8, rings=6) | mat("neon", color="#fde68a", emission=5.2)
+inst(_lbulb, name="lamps_l", at=[(-6.5, -2 + i * 9.0, 5.8) for i in range(5)])
+inst(_lbulb, name="lamps_r", at=[(6.5, -2 + i * 9.0, 5.8) for i in range(5)])
+_lpole = cyl(0.08, 5.8, z0=0, segs=8) | mat("steel", color="#334155")
+inst(_lpole, name="poles_l", at=[(-6.5, -2 + i * 9.0, 0.0) for i in range(5)])
+inst(_lpole, name="poles_r", at=[(6.5, -2 + i * 9.0, 0.0) for i in range(5)])
+
+camera((lerp(-1.2, 1.0, u), lerp(-14.0, -10.5, u), lerp(2.0, 2.5, u)), (0.0, 44.0, 21.0), fov=60)
+light("sun", dir=(0.25, 0.72, -0.62), power=1.8, color="#dbeafe")
+light("point", at=[(-5.5, 2 + i * 10, 5.4) for i in range(3)], color="#fde68a", power=850, radius=0.4)
+light("point", at=[(5.5, 2 + i * 10, 5.4) for i in range(3)], color="#fde68a", power=850, radius=0.4)
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.14, spp=10, bounces=5)

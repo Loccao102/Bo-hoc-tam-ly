@@ -127,7 +127,7 @@ source: "Holt-Lunstad, Smith & Layton (2010), PLoS Medicine, 7(7), e1000316"
 
 ## ch01 | Con số Dunbar 150: Giới hạn phần cứng của não người
 
-<!-- SHORT_START id="BHTL-S20" title="Con số Dunbar 150 - Não người chỉ chứa tối đa 150 mối quan hệ thật" cover_title="NÃO BẠN CHỈ CHỨA TỐI ĐA 150 NGƯỜI!" cover_highlight="CON SỐ DUNBAR 150" subtitle="Robin Dunbar (1992) · Đại học Oxford" cover_photo="robin_dunbar" episode_label="BHTL-S20" -->
+<!-- SHORT_START id="BHTL-S20" title="Con số Dunbar 150 - Não người chỉ chứa tối đa 150 mối quan hệ thật" cover_title="NÃO BẠN CHỈ CHỨA TỐI ĐA 150 NGƯỜI!" cover_highlight="CON SỐ DUNBAR 150" subtitle="Robin Dunbar (1992) · Đại học Oxford" cover_photo="robin_dunbar" episode_label="CON SỐ DUNBAR 150" -->
 
 ### beat c1-01 | register: casual | shot: closeup | mood: curious | pose: point_up | prop: magnifying_glass | camera: push_in
 headline: BẠN CÓ 2.000 BẠN FACEBOOK · NÃO BẠN ĐANG QUÁ TẢI!
@@ -168,7 +168,7 @@ nodes:
     sub: "Những người bạn có thể gọi lúc 2 giờ sáng khi gặp biến cố lớn"
     tone: mint
   - label: "15 bạn thân (Vòng chia sẻ cảm xúc sâu)"
-    sub: "Chiếm tới hơn 60% tổng thời gian & năng lượng cảm xúc của bạn"
+    sub: "Chiếm tới khoảng 60% tổng thời gian & năng lượng xã hội của bạn"
     tone: gold
   - label: "50 bạn tốt → 150 người quen có ý nghĩa"
     sub: "Vượt quá 150, não tự chuyển tất cả phần còn lại thành 'khuôn mặt lướt qua'"
@@ -180,7 +180,7 @@ Càng đi sâu vào lõi, con số càng nhỏ đến bất ngờ: năm người
 
 ## ch02 | Nghịch lý "Cô đơn cùng nhau" của Sherry Turkle (MIT)
 
-<!-- SHORT_START id="BHTL-S21" title="Nghịch lý Cô đơn cùng nhau - Tại sao nhắn tin cả ngày vẫn không đỡ cô đơn?" cover_title="NHẮN TIN CẢ NGÀY · VẪN THẤY TRỐNG RỖNG?" cover_highlight="CÔ ĐƠN CÙNG NHAU" subtitle="Sherry Turkle (MIT) · Alone Together (2011)" cover_photo="sherry_turkle" episode_label="BHTL-S21" -->
+<!-- SHORT_START id="BHTL-S21" title="Nghịch lý Cô đơn cùng nhau - Tại sao nhắn tin cả ngày vẫn không đỡ cô đơn?" cover_title="NHẮN TIN CẢ NGÀY · VẪN THẤY TRỐNG RỖNG?" cover_highlight="CÔ ĐƠN CÙNG NHAU" subtitle="Sherry Turkle (MIT) · Alone Together (2011)" cover_photo="sherry_turkle" episode_label="CÔ ĐƠN CÙNG NHAU" -->
 
 ### beat c2-01 | register: casual | shot: closeup | mood: skeptical | pose: shrug | prop: none | camera: push_in
 headline: "NHẮN TIN CẢ NGÀY MÀ SAO VẪN ĐÓI CẢM XÚC?"
@@ -266,7 +266,7 @@ nodes:
     sub: "Nghe thấy giọng cười thật giúp hệ thần kinh nạp oxytocin gấp nhiều lần thả reaction"
     tone: gold
   - label: "3. Đặt điện thoại úp xuống hoặc cất vào túi khi đi cà phê"
-    sub: "Chỉ cần không nhìn thấy màn hình trên bàn, chất lượng trò chuyện và sự thấu hiểu tăng vọt ngay lập tức"
+    sub: "Chỉ cần không nhìn thấy màn hình trên bàn, chất lượng trò chuyện và sự thấu hiểu rõ rệt hơn hẳn"
     tone: mint
 ```
 Vì vậy, tuần này đừng vội đi kết thêm trăm người bạn mới. Thứ nhất, hãy điểm mặt lại vòng lõi năm đến mười lăm người thực sự quan trọng với đời mình và chủ động nhắn rủ họ một buổi cà phê thật. Thứ hai, thay vì nhắn mười dòng tin nhắn cụt ngủn, hãy thử gọi thoại năm phút để nghe rõ giọng nhau. Và thứ ba, khi đã ngồi trước mặt người thương hay bạn thân, hãy úp hẳn điện thoại cất vào túi để tặng họ một thứ xa xỉ nhất thời đại này: sự hiện diện trọn vẹn.
@@ -279,4 +279,4 @@ pause_after: 0.50
 scene: HostStage
 media: harvard_yard
 ```
-Nghe xong tập này, trong đầu bạn vừa hiện lên gương mặt của ai đầu tiên? Nếu người đó đã lâu chưa được bạn hỏi thăm, tối nay hãy nhắn cho họ một câu thật lòng nhé. Kể cho Bò nghe cảm nhận của bạn ở phần bình luận bên dưới, và chúc bạn luôn có những kết nối thật sự ấm áp.
+Nghe xong tập này, trong đầu bạn vừa hiện lên gương mặt của ai đầu tiên? Nếu người đó đã lâu chưa được bạn hỏi thăm, tối nay hãy nhắn cho họ một câu thật lòng nhé. Nhớ thả tim, đăng ký kênh và bình luận kể cho Bò nghe cảm nhận của bạn ở bên dưới — chúc bạn luôn có những kết nối thật sự ấm áp.

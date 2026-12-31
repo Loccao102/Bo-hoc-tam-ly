@@ -1,0 +1,34 @@
+# WI-L03 Beat 06 (16:9): Orbiting instanced rocky moon fragments stretching into a glowing Saturn-like ring around NASA Earth!
+smooth(180)
+world(top="#01030a", horizon="#040b18", bottom="#010207", strength=0.40)
+u = frame / max(1, frames)
+
+# Deep crisp starfield
+_star = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+inst(_star, name="stars", at=[((rand(i, 11) - 0.5) * 44, 14 + rand(i, 17) * 18, (rand(i, 23) - 0.5) * 26) for i in range(95)])
+
+# Photorealistic NASA Blue Marble Earth centered at origin with subtle atmospheric limb
+earth = load("earth_sphere.obj") | scale(0.95) | rot(22, -10, lerp(-30, 20, u)) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.66, clearcoat=0.06)
+atmos = torus(1.20, 0.018, segs=80) | rot(90, 0, 0) | move(0, 0.12, 0) | mat("neon", color="#38bdf8", emission=2.3)
+
+# Translucent forming dust ring disk tilted in equatorial plane
+dust_ring = load("lunar_ring_disk.obj") | scale(1.06) | rot(18, -12, 0) | mat("snow", texture="lunar_ring_rgba.png", roughness=0.68)
+
+# Helper function for tilted orbital coordinates (pure expression, ZERO for-blocks!)
+def _rx(i, r0, r1, spd) = (r0 + rand(i, 5) * (r1 - r0)) * cos(radians(i * spd + u * 26.0 + rand(i, 3) * 12.0))
+def _ry(i, r0, r1, spd) = (r0 + rand(i, 5) * (r1 - r0)) * sin(radians(i * spd + u * 26.0 + rand(i, 3) * 12.0)) * cos(radians(18))
+def _rz(i, r0, r1, spd) = (r0 + rand(i, 5) * (r1 - r0)) * sin(radians(i * spd + u * 26.0 + rand(i, 3) * 12.0)) * sin(radians(18)) + _rx(i, r0, r1, spd) * sin(radians(12)) + (rand(i, 7) - 0.5) * 0.10
+
+_rock_a = icosphere(0.056, subdiv=1) | mat("plastic", texture="moon_tex.jpg", roughness=0.88, vary=0.45)
+_rock_b = icosphere(0.028, subdiv=1) | mat("plastic", color="#cbd5e1", roughness=0.78, vary=0.35)
+
+_pts_a = [(_rx(i, 1.66, 3.68, 2.57), _ry(i, 1.66, 3.68, 2.57), _rz(i, 1.66, 3.68, 2.57)) for i in range(140)]
+_pts_b = [(_rx(i, 1.62, 3.82, 1.63), _ry(i, 1.62, 3.82, 1.63), _rz(i, 1.62, 3.82, 1.63)) for i in range(220)]
+
+inst(_rock_a, name="rocks_a", at=_pts_a, rot=[(i * 23, i * 41, i * 17) for i in range(140)])
+inst(_rock_b, name="rocks_b", at=_pts_b)
+
+camera((lerp(-0.9, 0.7, u), lerp(-7.4, -6.7, u), lerp(2.6, 2.0, u)), (0.0, 0.0, 0.0), fov=48)
+light("sun", dir=(0.66, 0.45, -0.52), power=7.6, color="#fff9ee")
+light("sun", dir=(-0.60, 0.50, 0.25), power=1.7, color="#60a5fa")
+render(ground=false, tonemap="aces", bloom=0.30, lens=0.10, spp=10, bounces=5)

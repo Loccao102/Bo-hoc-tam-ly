@@ -1,0 +1,29 @@
+# WI-L03 Beat 01 (16:9): Huge cratered Moon looming perilously close behind NASA Earth's blue atmospheric limb
+smooth(180)
+world(top="#01030a", horizon="#040b18", bottom="#010207", strength=0.40)
+u = frame / max(1, frames)
+
+# Deep crisp multi-layered starfield
+_star_c = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+_star_w = sphere(0.052, segs=8, rings=6) | mat("neon", color="#fef3c7")
+inst(_star_c, name="stars_c", at=[((rand(i, 11) - 0.5) * 42, 12 + rand(i, 17) * 18, (rand(i, 23) - 0.5) * 24) for i in range(95)])
+inst(_star_w, name="stars_w", at=[((rand(i, 31) - 0.5) * 38, 14 + rand(i, 37) * 16, (rand(i, 41) - 0.5) * 22) for i in range(32)])
+
+# Huge richly cratered Moon looming closely in upper-right midground!
+m_x = lerp(2.15, 1.55, u)
+m_y = lerp(3.45, 2.55, u)
+moon = load("moon_sphere.obj") | scale(1.22) | rot(14, -18, lerp(-35, 12, u)) | move(m_x, m_y, 0.72) | mat("plastic", texture="moon_tex.jpg", bump_tex="moon_bump.jpg", bump=0.95, roughness=0.92)
+
+# NASA Blue Marble Earth dominating lower-left foreground with glowing silhouette blue atmospheric limb
+earth = load("earth_sphere.obj") | scale(1.92) | rot(18, -10, lerp(-45, 5, u)) | move(-2.05, -0.35, -0.82) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.68, clearcoat=0.06)
+atmos = torus(2.41, 0.034, segs=96) | rot(90, 0, -14) | move(-2.05, -0.18, -0.82) | mat("neon", color="#38bdf8", emission=2.6)
+
+# Subtle cyan distance indicator arc between Moon and Earth
+_dots = sphere(0.032, segs=8, rings=6) | mat("neon", color="#38bdf8", emission=2.4)
+inst(_dots, name="dist_dots", at=[(lerp(-0.15, m_x - 1.1, i / 7.0), lerp(0.55, m_y - 0.7, i / 7.0), lerp(-0.15, 0.45, i / 7.0)) for i in range(8)])
+
+camera((lerp(-0.6, 0.0, u), lerp(-7.2, -6.5, u), lerp(0.35, 0.18, u)), (0.25, 1.25, 0.10), fov=46)
+light("sun", dir=(0.68, 0.56, -0.40), power=7.2, color="#fff9ee")
+light("sun", dir=(-0.55, 0.48, 0.25), power=1.7, color="#60a5fa")
+light("point", at=(-1.2, -3.6, 1.8), power=260, color="#7dd3fc", radius=0.6)
+render(ground=false, tonemap="aces", bloom=0.32, lens=0.10, spp=10, bounces=5)

@@ -1,0 +1,120 @@
+{
+  "id": "WI-L03",
+  "channel": "what-if-3d",
+  "format": "long",
+  "brand": "What If 3D",
+  "voice": "Hải Đăng",
+  "voice_speed": 1.08,
+  "title": "Điều Gì Xảy Ra Nếu Mặt Trăng Vỡ Vụn Khi Tiến Quá Gần Giới Hạn Roche?",
+  "next_hook": "Bình luận kịch bản thảm họa thiên văn bạn muốn tụi mình giả lập 3D tiếp theo nhé!",
+  "beats": [
+    {
+      "id": "b01",
+      "kicker": "GIẢ LẬP 3D · KHOẢNG CÁCH TỬ THẦN",
+      "headline": "Chuyện Gì Xảy Ra Nếu Mặt Trăng Lao Sát Trái Đất?",
+      "stat": "CÁCH 384.400 KM → 18.470 KM",
+      "sfx_cue": "space_pulse",
+      "narration": "Hiện nay Mặt Trăng nằm cách chúng ta gần ba trăm tám mươi lăm nghìn cây số, đủ xa để chỉ nhẹ nhàng kéo thủy triều mỗi ngày. Nhưng nếu quỹ đạo của nó dần sụp xuống và lao sát về phía Trái Đất, một thảm họa vũ trụ ngoạn mục sẽ bắt đầu.",
+      "bob_script": "scenes/b01_moon_approaching_earth.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b02",
+      "kicker": "GIỚI HẠN ROCHE · 18.470 KM",
+      "headline": "Ranh Giới Vô Hình Nơi Lực Thủy Triều Xé Toạc Thiên Thể",
+      "stat": "ROCHE: 18.470 KM",
+      "sfx_cue": "space_pulse",
+      "narration": "Trong thiên văn học tồn tại một ranh giới gọi là giới hạn Roche, nằm cách tâm Trái Đất khoảng mười tám nghìn bốn trăm bảy mươi cây số đối với Mặt Trăng. Khi vượt qua đường biên này, lực hấp dẫn chênh lệch giữa hai mặt sẽ mạnh hơn cả lực tự hút giữ lấy nó.",
+      "bob_script": "scenes/b02_roche_limit_ring.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b03",
+      "kicker": "PHÚT CUỐI TRÊN MẶT ĐẤT · SIÊU THỦY TRIỀU",
+      "headline": "Đại Dương Dâng Cao Ngút Trời Dưới Bóng Mặt Trăng Khổng Lồ",
+      "stat": "SÓNG TRIỀU > 1 KM",
+      "sfx_cue": "ocean_roar",
+      "narration": "Trước khi Mặt Trăng kịp vỡ vụn, bầu trời đêm sẽ bị choán ngợp bởi quả cầu đầy miệng hố lớn gấp hàng chục lần bình thường. Lực kéo cực đại dựng đứng những bức tường nước biển khổng lồ, tràn sâu vào hàng loạt thành phố ven biển.",
+      "bob_script": "scenes/b03_tidal_bulge_earth.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b04",
+      "kicker": "VỠ NỨT VỎ MẶT TRĂNG · NHIỆT THỦY TRIỀU",
+      "headline": "Lớp Vỏ Đá Nứt Toác, Dung Nham Cam Rực Trào Ra Khỏi Lõi",
+      "stat": "MA SÁT NUNG CHẢY",
+      "sfx_cue": "asteroid_rumble",
+      "narration": "Bên trong Mặt Trăng, lực thủy triều nhào nặn đá liên tục sinh ra lượng nhiệt khổng lồ. Hàng loạt khe nứt sâu hàng trăm cây số xé toạc bề mặt xám lạnh, để lộ những dòng dung nham đỏ cam rực sáng xuyên thẳng ra ngoài khoảng không.",
+      "bob_script": "scenes/b04_moon_crack_magma.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b05",
+      "kicker": "SỤP ĐỔ HOÀN TOÀN · VỠ VỤN",
+      "headline": "Mặt Trăng Tan Rã Thành Hàng Tỷ Mảnh Đá Bazan",
+      "stat": "7,3 × 10²² KG ĐÁ",
+      "sfx_cue": "asteroid_rumble",
+      "narration": "Và rồi khoảnh khắc không thể đảo ngược cũng đến. Toàn bộ hơn bảy mươi tỷ tỷ tấn đá bazan và bụi khoáng sản vỡ tung ra mọi hướng, không còn một thiên thể tròn trịa nào nữa mà chỉ là đám mây mảnh vỡ khổng lồ lơ lửng quanh hành tinh.",
+      "bob_script": "scenes/b05_lunar_shatter_drop.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b06",
+      "kicker": "VÀI TUẦN SAU · HÌNH THÀNH VÀNH ĐAI",
+      "headline": "Các Mảnh Vỡ Kéo Dài Thành Vành Đai Giống Sao Thổ",
+      "stat": "RỘNG > 30.000 KM",
+      "sfx_cue": "space_pulse",
+      "narration": "Trong vài tuần đến vài tháng, chuyển động quay và lực hấp dẫn Trái Đất dàn phẳng đám mây hỗn loạn thành một đĩa vật chất mỏng dính quanh xích đạo. Hàng triệu tảng đá va chạm nhau liên tục, mài mịn thành dải vành đai rực sáng như Sao Thổ.",
+      "bob_script": "scenes/b06_debris_ring_forming.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b07",
+      "kicker": "CẢNH TƯỢNG TỪ MẶT ĐẤT · BẦU TRỜI MỚI",
+      "headline": "Cả Nhân Loại Ngước Nhìn Dải Vành Đai Bạc Vắt Ngang Đô Thị",
+      "stat": "SÁNG GẤP 10 TRĂNG RẰM",
+      "sfx_cue": "ice_crack",
+      "narration": "Nếu đứng dưới những tòa nhà chọc trời vào ban đêm, bạn sẽ chứng kiến dải vành đai băng đá trắng bạc khổng lồ uốn cong ngang bầu trời. Ánh nắng mặt trời phản chiếu từ hàng tỷ mảnh bụi khiến đêm tối sáng rực hơn cả chục đêm trăng rằm.",
+      "bob_script": "scenes/b07_city_ring_sky.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b08",
+      "kicker": "MƯA THIÊN THẠCH KÉO DÀI HÀNG TRIỆU NĂM",
+      "headline": "Những Vệt Sao Băng Vàng Rực Bốc Cháy Trên Tầng Khí Quyển",
+      "stat": "HÀNG NGHÌN VỆT/GIỜ",
+      "sfx_cue": "firestorm_wind",
+      "narration": "Vẻ đẹp ấy đi kèm cái giá không hề nhỏ. Nhiều mảnh đá ở rìa trong liên tục mất vận tốc và lao vào bầu khí quyển, thắp sáng tầng mây bằng những cơn mưa sao băng vàng rực suốt hàng triệu năm sau đó.",
+      "bob_script": "scenes/b08_meteor_rain_atmosphere.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b09",
+      "kicker": "TRÁI ĐẤT CÓ VÀNH ĐAI · TƯƠNG LAI XA",
+      "headline": "Một Hành Tinh Xanh Mang Vành Đai Tuyệt Mỹ Giữa Vũ Trụ",
+      "stat": "BÓNG ĐỔ LÊN ĐẠI DƯƠNG",
+      "sfx_cue": "space_pulse",
+      "narration": "Cuối cùng, Trái Đất sẽ trở thành một hành tinh có vành đai kỳ vĩ nhất hệ Mặt Trời. Chiếc bóng mảnh của dải đá phủ ngang đại dương xanh thẳm sẽ làm thay đổi mùa màng và khí hậu mãi mãi. Hãy nhấn thích, bình luận kịch bản tiếp theo và đăng ký kênh nhé!",
+      "bob_script": "scenes/b09_ringed_earth_future.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    }
+  ]
+}

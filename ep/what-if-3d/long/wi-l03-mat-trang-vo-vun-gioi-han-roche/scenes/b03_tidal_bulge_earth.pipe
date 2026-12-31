@@ -1,0 +1,44 @@
+# WI-L03 Beat 03 (16:9): Real curling mega-tsunami tidal bulge slamming toward glowing coastal city under colossal cratered Moon!
+smooth(180)
+world(top="#061124", horizon="#1d3252", bottom="#040a16", strength=0.86, fog=0.008, fog_height=18, fog_color="#162944")
+u = frame / max(1, frames)
+
+# Crisp starlit night sky above horizon
+_star = sphere(0.11, segs=8, rings=6) | mat("neon", color="#e0f2fe", emission=3.4)
+inst(_star, name="stars", at=[((rand(i, 11) - 0.5) * 65, 34 + rand(i, 17) * 18, 8 + rand(i, 23) * 24) for i in range(65)])
+
+# COLOSSAL cratered Moon filling the upper sky right over the ocean horizon!
+moon = load("moon_sphere.obj") | scale(7.6) | rot(8, -16, -24 + u * 8) | move(1.5, 31.0, 13.0) | mat("plastic", texture="moon_tex.jpg", bump_tex="moon_bump.jpg", bump=0.95, roughness=0.90)
+
+# Harbor ocean + seawall + real curling breaking mega-tidal wave OBJs!
+sea = box(60, 52, 0.35, at=(-8.0, 6.0, -0.18)) | mat("water", color="#072c47", depth=2.0, shader="ripple", scale=3.0, bump=11)
+wx = lerp(-4.8, -1.2, ease(u, "in"))
+wz_sc = lerp(0.95, 1.15, u)
+tsunami = load("tsunami_solid.obj") | scale(1.05, 1.35, wz_sc) | move(wx, 0.0, -0.08) | mat("plastic", texture="ocean_tsunami_tex.jpg", bump_tex="ocean_tsunami_bump.jpg", bump=1.15, roughness=0.14, clearcoat=0.92)
+spray_veil = load("tsunami_spray.obj") | scale(1.05, 1.35, wz_sc) | move(wx + 0.12 * sin(u * 8), 0.0, -0.04) | mat("snow", texture="ocean_spray_rgba.png", roughness=0.55)
+surge = load("tsunami_surge.obj") | scale(1.05, 1.35, lerp(0.8, 1.15, u)) | move(wx + 2.25, 0.0, 0.0) | mat("snow", texture="ocean_foam_rgba.png", roughness=0.50)
+
+# Glowing coastal concrete boulevard & warmly illuminated skyline on right!
+shore = box(18, 30, 0.65, at=(11.5, 0, -0.15)) | mat("concrete", color="#2d3540", grime=0.8, roughness=0.22)
+seawall = box(0.8, 30, 1.1, at=(2.6, 0, 0.25)) | mat("concrete", color="#47515c", grime=0.85, roughness=0.30)
+def _ctower(name, x, y, w, d, h, lit_p) = [
+  inst(box(w, d, h, z0=0) | mat("windows", scale=1/1.0, bay=0.82, lit=lit_p, color="#1f2937", color2="#fde68a", wear=0.30, grime=0.55), at=(x, y, 0.2), name=name + "_w"),
+  inst(box(w + 0.2, d + 0.2, 0.30, z0=h + 0.15) | mat("concrete", color="#334155", grime=0.7), at=(x, y, 0.0), name=name + "_r"),
+  inst(sphere(0.14, segs=8, rings=6, at=(0, 0, h + 0.65)) | mat("neon", color="#ef4444", emission=3.0), at=(x, y, 0.0), name=name + "_b")
+]
+_ctower("t1", 5.8, -4.6, 1.9, 1.8, 4.8, 0.85)
+_ctower("t2", 7.8, -1.8, 2.2, 2.0, 6.8, 0.90)
+_ctower("t3", 6.2, 2.2, 1.8, 1.8, 5.4, 0.82)
+_ctower("t4", 9.6, 1.6, 2.6, 2.4, 8.6, 0.88)
+_ctower("t5", 10.4, 5.2, 2.2, 2.2, 6.2, 0.78)
+_ctower("t6", 10.2, -4.8, 2.4, 2.2, 6.0, 0.80)
+
+# Glowing harbor promenade lamps reflecting off the dark wet tidal waters
+_lamps = sphere(0.14, segs=8, rings=6) | mat("neon", color="#fde68a", emission=4.8)
+inst(_lamps, name="prom_lights", at=[(3.3, -5.5 + i * 2.5, 1.15) for i in range(6)])
+
+camera((lerp(4.6, 6.2, u), lerp(-14.6, -12.8, u), lerp(2.8, 3.5, u)), (lerp(1.2, 1.8, u), 2.5, lerp(4.4, 4.9, u)), fov=52)
+light("sun", dir=(0.35, 0.82, -0.45), power=5.2, color="#dbeafe")
+light("area", at=(3.5, -10.0, 12.0), look=(-1.5, 0.0, 3.2), size=9.0, power=2400, color="#93c5fd")
+light("point", at=(6.5, -2.5, 5.0), power=1100, color="#fde68a", radius=1.0)
+render(ground=false, tonemap="aces", bloom=0.26, lens=0.14, spp=10, bounces=5)

@@ -1,0 +1,37 @@
+# WI-S02 Beat 01 (9:16): NASA Earth + compressed swirling cloud layer + glowing orange gravity compression rings squeezing inward
+smooth(180)
+world(top="#01030a", horizon="#060f22", bottom="#010207", strength=0.45)
+u = frame / max(1, frames)
+
+# Deep crisp starfield across tall 9:16 frame
+_star_c = sphere(0.036, segs=8, rings=6) | mat("neon", color="#e0f2fe")
+_star_w = sphere(0.050, segs=8, rings=6) | mat("neon", color="#fef3c7")
+inst(_star_c, name="stars_c", at=[((rand(i, 11) - 0.5) * 18, 10 + rand(i, 17) * 12, (rand(i, 23) - 0.5) * 30) for i in range(75)])
+inst(_star_w, name="stars_w", at=[((rand(i, 31) - 0.5) * 16, 12 + rand(i, 37) * 10, (rand(i, 41) - 0.5) * 28) for i in range(25)])
+
+# Photorealistic NASA Blue Marble Earth + cleanly separated compressed cloud shell (no z-fighting!)
+spin = lerp(-28, 32, u)
+earth = load("earth_sphere.obj") | scale(1.04) | rot(18, -8, spin) | mat("plastic", texture="earth_bluemarble.jpg", roughness=0.68, clearcoat=0.06)
+clouds = load("earth_cloud_shell.obj") | scale(1.06) | rot(14, 6, spin * 1.3 + 22) | mat("snow", texture="cloud_compressed_rgba.png", roughness=0.78)
+
+# Thin squeezed pale-blue atmospheric limb halo
+atmos = torus(1.40, 0.020, segs=88) | rot(90, 0, 0) | move(0, 0.14, 0) | mat("neon", color="#38bdf8", emission=2.4)
+
+# Three glowing orange-amber gravity field compression rings squeezing inward toward Earth!
+r1 = lerp(2.15, 1.56, ease(u, "in"))
+r2 = lerp(2.45, 1.82, ease(u, "in"))
+r3 = lerp(2.75, 2.08, ease(u, "in"))
+grav_1 = torus(r1, 0.026, segs=80) | rot(18, 8, 0) | mat("neon", color="#fb923c", emission=3.4)
+grav_2 = torus(r2, 0.018, segs=80) | rot(-24, -12, 18) | mat("neon", color="#f97316", emission=2.8)
+grav_3 = torus(r3, 0.014, segs=80) | rot(58, -10, 12) | mat("neon", color="#ef4444", emission=2.5)
+
+# Inward radial orange gravity force chevrons pointing at Earth's core
+_arr_shaft = cone(0.055, 0.012, 0.24, segs=10) | mat("neon", color="#fb923c", emission=3.6)
+inst(_arr_shaft, name="arrows_n", at=[(sin(radians(i * 45)) * 1.88, 0.0, cos(radians(i * 45)) * 1.88) for i in range(8)], rot=[(0, i * 45 + 180, 0) for i in range(8)])
+
+# Slight inward compression pull on camera for cinematic tension
+camera((lerp(-0.22, 0.16, u), lerp(-6.2, -5.45, u), lerp(0.52, 0.28, u)), (0.0, 0.0, 0.0), fov=46)
+light("sun", dir=(0.62, 0.58, -0.44), power=6.8, color="#fff7e6")
+light("sun", dir=(-0.58, 0.52, 0.26), power=1.9, color="#60a5fa")
+light("point", at=(0, -3.2, 2.2), power=380, color="#fb923c", radius=0.5)
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.10, spp=10, bounces=5)

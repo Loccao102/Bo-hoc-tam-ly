@@ -1,0 +1,56 @@
+# WI-S02 Beat 03 (9:16): Wide canyon view of fractured suspension bridge collapsing under 5G gravity (real drop() physics!)
+smooth(28)
+world(top="#182230", horizon="#4c5c6e", bottom="#0b121c", strength=1.08, fog=0.012, fog_height=22, fog_color="#3b4c5e")
+u = frame / max(1, frames)
+
+# Dark rocky canyon river far below the collapsed span
+river = box(46, 46, 0.3, at=(0, 0, -0.15)) | mat("water", color="#0c2a3a", depth=2.0, shader="ripple", scale=2.6, bump=9)
+bank_l = box(10, 34, 4.4, at=(-10.8, 0, 2.0)) | mat("plastic", texture="cracked_concrete_tex.jpg", bump_tex="cracked_concrete_bump.jpg", bump=0.9, roughness=0.88)
+bank_r = box(10, 34, 4.4, at=(10.8, 0, 2.0)) | mat("plastic", texture="cracked_concrete_tex.jpg", bump_tex="cracked_concrete_bump.jpg", bump=0.9, roughness=0.88)
+
+# Massive weathered concrete bridge piers & red steel suspension pylons framing the vertical shot
+pier_l = box(1.3, 3.6, 5.2, at=(-3.9, 0, 2.5)) | bevel(all, 0.08) | mat("plastic", texture="cracked_concrete_tex.jpg", bump_tex="cracked_concrete_bump.jpg", bump=0.75, roughness=0.78)
+pier_r = box(1.3, 3.6, 5.2, at=(3.9, 0, 2.5)) | bevel(all, 0.08) | mat("plastic", texture="cracked_concrete_tex.jpg", bump_tex="cracked_concrete_bump.jpg", bump=0.75, roughness=0.78)
+pylon_l = join(box(0.55, 0.55, 6.8, at=(-3.9, -1.6, 7.8)), box(0.55, 0.55, 6.8, at=(-3.9, 1.6, 7.8)), box(0.45, 3.8, 0.48, at=(-3.9, 0, 9.6)), box(0.42, 3.8, 0.42, at=(-3.9, 0, 6.8))) | mat("paint", color="#991b1b", roughness=0.45, grime=0.7)
+pylon_r = join(box(0.55, 0.55, 6.8, at=(3.9, -1.6, 7.8)), box(0.55, 0.55, 6.8, at=(3.9, 1.6, 7.8)), box(0.45, 3.8, 0.48, at=(3.9, 0, 9.6)), box(0.42, 3.8, 0.42, at=(3.9, 0, 6.8))) | mat("paint", color="#991b1b", roughness=0.45, grime=0.7)
+
+# Snapping suspension cables whipping downward from the twin pylons
+cables_l = join([tube([(-3.9, s, 10.6), (-3.9 + dx, s, 4.9 - abs(dx) * 0.55)], 0.05, segs=6) for s in (-1.55, 1.55) for dx in (-2.5, -1.3, 1.0, 2.1)]) | mat("steel", color="#94a3b8")
+cables_r = join([tube([(3.9, s, 10.6), (3.9 + dx, s, 4.9 - abs(dx) * 0.55)], 0.05, segs=6) for s in (-1.55, 1.55) for dx in (-2.1, -1.0, 1.3, 2.5)]) | mat("steel", color="#94a3b8")
+
+# Intact roadway approach decks + dramatically buckled dangling cantilevers (stays visible on frame 1 too!)
+appr_l = box(4.8, 3.4, 0.52, at=(-6.8, 0, 4.78)) | mat("asphalt", color="#262c34", roughness=0.45)
+appr_r = box(4.8, 3.4, 0.52, at=(6.8, 0, 4.78)) | mat("asphalt", color="#262c34", roughness=0.45)
+hinge_l = box(2.55, 3.35, 0.48) | rot(0, 24, 0) | move(-2.45, 0, 4.25) | mat("plastic", texture="cracked_concrete_tex.jpg", bump_tex="cracked_concrete_bump.jpg", bump=0.9, roughness=0.78)
+hinge_r = box(2.55, 3.35, 0.48) | rot(0, -28, 0) | move(2.45, 0, 4.18) | mat("plastic", texture="cracked_concrete_tex.jpg", bump_tex="cracked_concrete_bump.jpg", bump=0.9, roughness=0.78)
+
+# Fractured mid-span deck slabs & boulders falling via real 5G drop(gravity=49.05)!
+_deck_seg = box(1.45, 3.2, 0.46) | bevel(all, 0.04) | mat("plastic", texture="cracked_concrete_tex.jpg", bump_tex="cracked_concrete_bump.jpg", bump=0.9, roughness=0.75, vary=0.35)
+inst(_deck_seg, name="deck", at=[(-0.78, 0, 2.85), (0.78, 0, 2.55)], rot=[(2, 28, -5), (-4, -32, 6)])
+_chunk = box(0.65, 0.55, 0.42) | bevel(all, 0.05) | mat("concrete", color="#475569", grime=0.8, dirt=0.6, vary=0.4)
+inst(_chunk, name="rubble", at=[(-1.4, -0.7, 2.1), (-0.3, 0.6, 1.9), (0.8, -0.6, 1.8), (1.4, 0.7, 2.2), (-0.6, 1.0, 2.5), (0.3, -1.1, 2.3)])
+
+# Detailed cars with dark cabin glass & glowing headlights sliding down the buckled span!
+_car_r = join(box(1.9, 0.88, 0.36, z0=0.18), box(1.0, 0.78, 0.34, at=(-0.1, 0, 0.52)), cyl(0.16, 0.14, axis=y, at=[(x, y, 0.16) for x in (-0.58, 0.58) for y in (-0.42, 0.42)], segs=10)) | mat("paint", color="#dc2626", metallic=0.35, roughness=0.28, clearcoat=0.7)
+_car_y = join(box(1.9, 0.88, 0.36, z0=0.18), box(1.0, 0.78, 0.34, at=(-0.1, 0, 0.52)), cyl(0.16, 0.14, axis=y, at=[(x, y, 0.16) for x in (-0.58, 0.58) for y in (-0.42, 0.42)], segs=10)) | mat("paint", color="#f59e0b", metallic=0.35, roughness=0.28, clearcoat=0.7)
+_car_w = join(box(1.9, 0.88, 0.36, z0=0.18), box(1.0, 0.78, 0.34, at=(-0.1, 0, 0.52)), cyl(0.16, 0.14, axis=y, at=[(x, y, 0.16) for x in (-0.58, 0.58) for y in (-0.42, 0.42)], segs=10)) | mat("paint", color="#e2e8f0", metallic=0.25, roughness=0.26, clearcoat=0.75)
+car_hl_l = box(0.08, 0.55, 0.10) | rot(0, 24, 0) | move(-1.35, -0.5, 4.30) | mat("neon", color="#fef9c3", emission=4.2)
+inst(_car_r, name="car_r", at=(-2.15, -0.45, 4.65), rot=(0, 24, 0))
+inst(_car_y, name="car_y", at=(2.25, 0.45, 4.58), rot=(0, -28, 0))
+inst(_car_w, name="car_w", at=(0.15, -0.25, 1.35), rot=(14, -22, 18))
+
+# Glowing orange downward 5G gravity force arrows flanking the collapsing bridge
+_gs = cyl(0.10, 1.35, segs=12) | mat("neon", color="#fb923c", emission=3.4)
+_gh = cone(0.28, 0.02, 0.65, segs=12) | mat("neon", color="#ef4444", emission=4.0)
+inst(_gs, name="gshaft", at=[(-1.85, -1.75, 8.65), (0.0, -1.75, 9.25), (1.85, -1.75, 8.55)])
+inst(_gh, name="ghead", at=[(-1.85, -1.75, 7.68), (0.0, -1.75, 8.28), (1.85, -1.75, 7.58)], rot=(180, 0, 0))
+
+# Real 5G gravity (49.05 m/s^2)!
+drop("deck", density=2400, gravity=49.05, spin=(0.3, 0.8, 0.2), bounce=0.10, friction=0.75)
+drop("rubble", density=2300, gravity=49.05, spin=(1.8, 2.2, 1.4), bounce=0.14, friction=0.70)
+drop("car_w", density=1400, gravity=49.05, spin=(1.0, -1.4, 0.6), bounce=0.18)
+
+camera((lerp(-3.4, -1.2, u), lerp(-18.2, -16.4, u), lerp(4.8, 5.4, u)), (0.0, 0.0, 4.9), fov=48)
+light("sun", dir=(0.45, 0.72, -0.52), power=6.2, color="#ffedd5")
+light("area", at=(-5.5, -11.0, 11.0), look=(0, 0, 4.2), size=6.0, power=1600, color="#93c5fd")
+render(ground=false, tonemap="aces", bloom=0.26, lens=0.12, spp=10, bounces=5)

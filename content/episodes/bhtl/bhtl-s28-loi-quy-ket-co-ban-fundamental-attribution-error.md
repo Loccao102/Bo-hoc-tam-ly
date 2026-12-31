@@ -33,10 +33,10 @@ english_terms:
   - inbox
 meta:
   title: "Lỗi quy kết cơ bản: Tại sao người khác đi trễ là do vô kỷ luật, còn mình là do kẹt xe?"
-  hud_title: "BHTL-S28 · Lỗi Quy Kết Cơ Bản"
+  hud_title: "Lỗi Quy Kết Cơ Bản"
   cover_title: "NGƯỜI KHÁC ĐI TRỄ = VÔ KỶ LUẬT · MÌNH ĐI TRỄ = DO KẸT XE?"
   cover_highlight: "TIÊU CHUẨN KÉP NÃO BỘ!"
-  cover_kicker: "TÂM LÝ XÃ HỘI KINH ĐIỂN · BHTL-S28"
+  cover_kicker: "TÂM LÝ XÃ HỘI KINH ĐIỂN"
   cover_sub: "Lee Ross (1977) · Ross, Amabile & Steinmetz (1977, JPSP · Stanford)"
   cover_photo: vintage_clock_desk
   cover_photo_caption: "Chiếc đồng hồ trễ 15 phút — nơi tiêu chuẩn kép của bộ não bộc lộ rõ mồn một nhất · Wikimedia Commons"
@@ -45,7 +45,7 @@ meta:
   subtitle: "Ta chấm điểm người khác bằng TÍNH CÁCH, nhưng luôn tự chấm mình bằng HOÀN CẢNH!"
   brand: "Bò Học Tâm Lý"
   series: "TÂM LÝ XÃ HỘI KINH ĐIỂN"
-  episode_label: "BHTL-S28"
+  episode_label: "TẬP MỚI"
 media:
   vintage_clock_desk:
     photo: "art/experiments/vintage_clock_desk.jpg"
@@ -74,12 +74,12 @@ media:
 
 ### beat b01 | register: casual | pause_after: 0.36 | shot: closeup | mood: skeptical | pose: shrug | prop: none | camera: push_in | trans: fade
 headline: NGƯỜI TA TẠT ĐẦU XE = "VÔ Ý THỨC" · MÌNH TẠT NHẸ = "ĐANG VỘI HỌP GẤP"?
-kicker: CẢNH ĐỜI THƯỜNG VIỆT NAM · BHTL-S28
+kicker: CẢNH ĐỜI THƯỜNG VIỆT NAM
 ```visual
 scene: HostStage
 media: vintage_clock_desk
 ```
-Hôm nay cho giáo sư Bò tự thú trước bình minh luôn nè: || sáng thứ hai đi làm, thấy đồng nghiệp tới trễ mười lăm phút là trong đầu tự bật loa phán xét: "Ôi sao người này vô kỷ luật, chẳng tôn trọng giờ giấc ai hết!" || Nhưng đúng chiều hôm sau tới lượt mình đi họp trễ đúng mười lăm phút, || trong đầu lập tức có hẳn một bộ phim biện minh dài ba tập: || "Tại ngã tư kẹt xe kinh khủng, tại mưa đột ngột, tại cái đèn đỏ lâu bất thường!" || Sao cùng một lỗi mà tiêu chuẩn kép dữ vậy? Chúc mừng bạn vừa chạm mặt Lỗi quy kết cơ bản — Fundamental Attribution Error!
+Cùng một lỗi đi trễ mười lăm phút: đồng nghiệp trễ là do vô kỷ luật, còn mình trễ là tại ngã tư kẹt xe? || Hôm nay giáo sư Bò tự thú trước bình minh luôn nè: || sáng thứ hai thấy người khác tới muộn là não tự bật loa phán xét chẳng tôn trọng giờ giấc! || Nhưng chiều hôm sau tới lượt mình đi họp trễ đúng mười lăm phút, || trong đầu lập tức chạy nguyên bộ phim biện minh ba tập: tại mưa đột ngột, tại đèn đỏ lâu bất thường! || Sao cùng một lỗi mà tiêu chuẩn kép dữ vậy? Chúc mừng bạn vừa chạm mặt Lỗi quy kết cơ bản — Fundamental Attribution Error!
 
 ### beat b02 | register: research | pause_after: 0.48 | shot: cutaway | mood: curious | pose: present | prop: magnifying_glass | camera: push_in | trans: whip
 headline: THÍ NGHIỆM "NGƯỜI ĐỐ VUI" TẠI STANFORD (ROSS, AMABILE & STEINMETZ, 1977)
@@ -126,7 +126,7 @@ mode: gauge
 gaugePct: 78
 leftLabel: "BÌNH TĨNH · ĐỂ Ý NGỮ CẢNH"
 rightLabel: "CĂNG THẲNG · VỘI PHÁN XÉT"
-gaugeLabel: "MỨC ĐỘ BẬT LỖI QUY KẾT KHI ÁP LỰC"
+gaugeLabel: "MỨC ĐỘ BẬT LỖI QUY KẾT KHI ÁP LỰC (MINH HỌA)"
 callout: "Choi, Nisbett & Norenzayan (1999) chứng minh văn hóa Á Đông nhạy với hoàn cảnh hơn phương Tây — NHƯNG khi vội, mệt hoặc lướt drama mạng, bộ lọc cảm thông tắt ngóm ngay!"
 ```
 Một cập nhật khoa học rất thú vị cho khán giả Việt Nam nè: || nghiên cứu nổi tiếng của Incheol Choi và Richard Nisbett năm một nghìn chín trăm chín mươi chín phát hiện người thuộc văn hóa Á Đông vốn để ý tới hoàn cảnh và bối cảnh xã hội tốt hơn người phương Tây một chút. || Tuy nhiên, ngay khi chúng ta bị áp lực deadline, mệt mỏi ngoài đường kẹt xe hay đọc một bài bóc phốt cắt khúc trên mạng xã hội, || cái công tắc thông cảm đó tắt cái rụp — và Lỗi quy kết cơ bản vẫn bùng lên y chang!
@@ -156,9 +156,9 @@ Lần tới đồng nghiệp quên trả lời inbox, người phục vụ hơi 
 
 ### beat b07 | register: casual | pause_after: 0.45 | shot: closeup | mood: excited | pose: hold_prop | prop: coffee | camera: push_in | trans: fade
 headline: TÌNH HUỐNG NÀO DỄ LÀM BẠN BẬT "TIÊU CHUẨN KÉP" NHẤT?
-kicker: BÒ HỌC TÂM LÝ · TẬP S28
+kicker: BÒ HỌC TÂM LÝ
 ```visual
 scene: HostStage
 media: coffee_friends
 ```
-Thử chọn phe thật lòng dưới bình luận nha: || bạn dễ nổi quạu nhất khi người khác đi trễ mười lăm phút, || hay khi họ xem tin nhắn xong lặn mất tăm không trả lời?
+Nhớ thả tim, đăng ký kênh và bình luận chọn phe thật lòng nha: || bạn dễ nổi quạu nhất khi người khác đi trễ mười lăm phút, || hay khi họ xem tin nhắn xong lặn mất tăm không trả lời?
