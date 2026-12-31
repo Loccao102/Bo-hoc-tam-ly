@@ -1,64 +1,52 @@
-# Beat 04 (Cinema 3D): Stormy coastal metropolis with lit skyscraper windows, suspension bridge, rain & sculpted breaking barrel mega-tsunami!
-smooth(36)
-world(physical=4.2, sun=(-0.75, 0.55, 0.05), fog=0.015, fog_height=20, glow=(0.20, 0.28, 0.38))
+# Beat 04 (Photorealistic Raytraced 3D): Stormy coastal metropolis hit by a solid turbulent deep-ocean breaking mega-tsunami + lacy RGBA whitewater spray + rain & wet reflections!
+smooth(180)
+world(top="#122130", horizon="#4a6378", bottom="#0b1622", strength=1.15, fog=0.009, fog_height=15, fog_color="#354d61")
+rain(amount=1.0, size=0.75, wind=(9.0, 0, -2.5), wet=0.88)
 u = frame / max(1, frames)
 
-# Concrete coastal harbor seawall, avenue & dark rippled sea floor
-shore = box(22, 28, 0.6, at=(9.5, 0, -0.3)) | mat("concrete", color="#475569", grime=0.7, dirt=0.6)
-seawall = box(0.7, 28, 1.1, at=(-1.2, 0, 0.25)) | mat("concrete", color="#64748b", grime=0.8, dirt=0.6)
-sea_bed = box(30, 32, 0.2, at=(-14, 0, -0.1)) | mat("plastic", color="#073252", color2="#0e5a8a", shader="ripple", scale=1.8, bump=5, roughness=0.22, clearcoat=0.6)
+# Wet dark concrete coastal boulevard, seawall & choppy foreground harbor water
+shore = box(24, 30, 0.6, at=(10.5, 0, -0.3)) | mat("concrete", color="#2d3540", grime=0.85, dirt=0.7, roughness=0.14)
+seawall = box(0.8, 30, 1.15, at=(-1.2, 0, 0.28)) | mat("concrete", color="#47515c", grime=0.85, dirt=0.75, roughness=0.28)
+harbor = box(36, 36, 0.25, at=(-16, 0, -0.14)) | mat("water", color="#062c42", depth=2.0, shader="ripple", scale=3.2, bump=11)
 
-# Coastal skyline with glowing lit interior office windows + roof crowns
+# Coastal skyline with realistic weathered concrete & warm glowing office windows
 def _ctower(name, x, y, w, d, h, lit_p, wc) = [
-  inst(box(w, d, h, z0=0) | mat("windows", scale=1/1.4, bay=0.85, lit=lit_p, color=wc, color2="#1e3a5f", wear=0.3), at=(x, y, 0), name=name + "_w"),
-  inst(join(box(w + 0.16, d + 0.16, 0.22, z0=h), cyl(0.04, 1.4, z0=h + 0.2, segs=8)) | mat("steel", color="#64748b", roughness=0.5), at=(x, y, 0), name=name + "_r")
+  inst(box(w, d, h, z0=0) | mat("windows", scale=1/0.75, bay=0.85, lit=lit_p, color=wc, color2="#122638", wear=0.35, grime=0.6), at=(x, y, 0), name=name + "_w"),
+  inst(join(box(w + 0.16, d + 0.16, 0.20, z0=h), box(w * 0.45, d * 0.45, 0.6, z0=h + 0.18), cyl(0.035, 1.3, z0=h + 0.7, segs=8)) | mat("concrete", color="#3f4a56", grime=0.8, dirt=0.6), at=(x, y, 0), name=name + "_r")
 ]
 
-_ctower("c1", 2.0, -3.6, 1.6, 1.5, 4.4, 0.78, "#64748b")
-_ctower("c2", 4.4, -1.8, 1.9, 1.8, 6.2, 0.82, "#475569")
-_ctower("c3", 2.4, 0.8, 1.7, 1.7, 5.2, 0.74, "#94a3b8")
-_ctower("c4", 5.2, 1.6, 2.2, 2.0, 7.6, 0.85, "#334155")
-_ctower("c5", 1.8, 3.8, 1.5, 1.6, 4.0, 0.70, "#64748b")
-_ctower("c6", 5.6, -4.4, 2.0, 1.9, 5.8, 0.76, "#475569")
-_ctower("c7", 8.6, -1.0, 2.5, 2.4, 9.2, 0.80, "#334155")
-_ctower("c8", 8.8, 3.2, 2.3, 2.2, 8.0, 0.72, "#475569")
+_ctower("c1", 2.0, -3.6, 1.6, 1.5, 4.4, 0.78, "#525b66")
+_ctower("c2", 4.4, -1.8, 1.9, 1.8, 6.2, 0.85, "#404954")
+_ctower("c3", 2.4, 0.8, 1.7, 1.7, 5.2, 0.75, "#5c6672")
+_ctower("c4", 5.2, 1.6, 2.2, 2.0, 7.6, 0.88, "#333d47")
+_ctower("c5", 1.8, 3.8, 1.5, 1.6, 4.0, 0.70, "#4b5563")
+_ctower("c6", 5.6, -4.4, 2.0, 1.9, 5.8, 0.76, "#46505c")
+_ctower("c7", 8.6, -1.0, 2.5, 2.4, 9.2, 0.82, "#2f3842")
+_ctower("c8", 8.8, 3.2, 2.3, 2.2, 8.0, 0.74, "#404954")
 
-# Harbor suspension bridge pylon in foreground-left for dramatic scale contrast
-bridge_deck = box(10.0, 0.9, 0.18, at=(-2.5, -5.8, 1.35)) | mat("asphalt", color="#334155", roughness=0.75)
+# Grounded harbor suspension bridge spanning cleanly into the coastal avenue
+bridge_deck = box(18.0, 1.0, 0.22, at=(-1.5, -6.2, 1.35)) | mat("asphalt", color="#262c33", roughness=0.22)
+bridge_piers = box(0.45, 0.9, 1.4, at=[(-5.5, -6.2, 0.65), (1.8, -6.2, 0.65), (5.5, -6.2, 0.65)]) | mat("concrete", color="#475569", grime=0.75)
 bridge_pylon = join(
-  box(0.24, 0.24, 4.8, at=(-2.2, -6.35, 2.4)),
-  box(0.24, 0.24, 4.8, at=(-2.2, -5.25, 2.4)),
-  box(0.20, 1.2, 0.22, at=[(-2.2, -5.8, 2.8), (-2.2, -5.8, 4.4)])
-) | mat("paint", color="#dc2626", roughness=0.45, grime=0.4)
-bridge_cables = join([tube([(-2.2, s, 4.5), (-2.2 + dx, s, 1.42)], 0.025, segs=6) for s in (-6.3, -5.3) for dx in (-3.2, -2.0, -1.0, 1.0, 2.0, 3.2)]) | mat("steel", color="#cbd5e1")
+  box(0.24, 0.24, 4.8, at=(-2.2, -6.75, 2.4)),
+  box(0.24, 0.24, 4.8, at=(-2.2, -5.65, 2.4)),
+  box(0.20, 1.2, 0.22, at=[(-2.2, -6.2, 2.8), (-2.2, -6.2, 4.4)])
+) | mat("paint", color="#8c1d1d", roughness=0.42, grime=0.65, dirt=0.5)
+bridge_cables = join([tube([(-2.2, s, 4.5), (-2.2 + dx, s, 1.44)], 0.024, segs=6) for s in (-6.7, -5.7) for dx in (-3.2, -2.0, -1.0, 1.0, 2.0, 3.2)]) | mat("steel", color="#94a3b8")
 
-# Sculpted curling 3D Mega-Tsunami Barrel Wave using parametric curved sheet()!
-wx = lerp(-7.8, -0.4, ease(u, "in"))
-wh = lerp(5.2, 9.6, ease(u, "out"))
-_ys = [-11.0 + j * 1.1 for j in range(21)]
-_prof = [
-  (-7.5, 0.0), (-5.2, 0.16), (-3.2, 0.36), (-1.6, 0.60), (-0.45, 0.82),
-  (0.45, 0.96), (1.35, 1.02), (2.15, 0.94), (2.55, 0.78)
-]
-wave_sheet = sheet(
-  rows=[[(wx + px + 0.28 * sin(y * 0.55 + u * 7.0), y, max(0.05, pz * wh + 0.22 * cos(y * 0.7 + u * 6.0))) for y in _ys] for px, pz in _prof],
-  t=0.55
-) | mat("plastic", color="#0369a1", color2="#38bdf8", shader="wave", scale=1.4, roughness=0.18, clearcoat=0.85)
+# SOLID closed deep-ocean mega-tsunami wall (thick glossy water body + dramatic dark teal-to-emerald-to-foam photo texture + heavy wave bump!)
+wx = lerp(-4.8, -0.3, ease(u, "in"))
+wz_scale = lerp(0.86, 1.08, ease(u, "out"))
+tsunami = load("tsunami_solid.obj") | scale(1.0, 1.0, wz_scale) | move(wx, 0, -0.08) | mat("plastic", texture="ocean_tsunami_tex.jpg", bump_tex="ocean_tsunami_bump.jpg", bump=1.15, roughness=0.12, clearcoat=0.92)
 
-# Continuous sculpted roaring whitewater foam crest ribbon along the curling wave lip (zero polka-dots!)
-foam_crest = tube(
-  [(wx + 2.42 + 0.28 * sin(y * 0.55 + u * 7.0), y, max(0.2, 0.80 * wh + 0.24 * cos(y * 0.7 + u * 6.0))) for y in _ys],
-  [0.24 + 0.08 * abs(sin(j * 0.9 + u * 8.0)) for j in range(21)],
-  segs=12
-) | mat("snow", color="#f8fafc", subsurface=0.45, roughness=0.35)
-foam_mist = tube(
-  [(wx + 2.68 + 0.30 * sin(y * 0.65 + u * 8.0), y, max(0.2, 0.74 * wh + 0.26 * sin(y * 0.8 + u * 7.0))) for y in _ys],
-  [0.14 + 0.06 * abs(cos(j * 1.1 + u * 9.0)) for j in range(21)],
-  segs=10
-) | mat("plastic", color="#e0f2fe", roughness=0.32, alpha=0.82)
+# Separate RGBA lacy whitewater sea-spray & foaming crest veil erupting off the breaking barrel lip!
+spray_veil = load("tsunami_spray.obj") | scale(1.0, 1.0, wz_scale) | move(wx + 0.12 * sin(u * 10), 0, -0.04) | mat("snow", texture="ocean_spray_rgba.png", roughness=0.55)
 
-# Hero low-to-mid coastal camera framing the bridge, glowing towers & towering curling wave wall
-camera((lerp(5.8, 8.2, u), lerp(-14.2, -12.6, u), lerp(3.4, 5.2, u)), (lerp(-0.8, 2.0, u), 0.2, lerp(3.2, 4.4, u)), fov=48)
-light("sun", dir=(-0.45, 0.55, -0.65), power=4.8, color="#bae6fd")
-light("point", at=(wx + 3.5, -6.5, wh + 2.0), power=950, color="#7dd3fc")
-render(tonemap="aces", bloom=0.35, lens=0.18, shutter=0.25)
+# Turbulent churning whitewater surge rolling across the harbor floor ahead of the wave
+surge = load("tsunami_surge.obj") | scale(1.0, 1.0, lerp(0.75, 1.15, u)) | move(wx + 2.25, 0, 0.0) | mat("snow", texture="ocean_foam_rgba.png", roughness=0.48)
+
+# Hero coastal camera framing wet reflections, bridge, glowing towers & colossal Atlantic mega-tsunami
+camera((lerp(6.8, 8.6, u), lerp(-14.6, -12.8, u), lerp(3.4, 4.6, u)), (lerp(-0.9, 1.4, u), 0.2, lerp(3.2, 4.2, u)), fov=48)
+light("sun", dir=(0.40, 0.78, -0.46), power=6.2, color="#dceefa")
+light("area", at=(4.5, -12.0, 7.5), look=(-1.5, 0, 4.2), size=7.0, power=1800, color="#8cc8e6")
+render(tonemap="aces", bloom=0.14, lens=0.12, spp=12, bounces=6)

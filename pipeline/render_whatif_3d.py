@@ -838,9 +838,9 @@ def main() -> int:
             chunks = subs or [{"start": 0.0, "end": dur, "text": str(b.get("narration") or "")}]
             timed_ovs: list[tuple[float, float, Path]] = []
             for ci, ch in enumerate(chunks):
-                s0 = float(ch["start"])
-                s1 = float(ch["end"])
-                prog = (cur_t + min(dur, (s0 + s1) * 0.5)) / max(1.0, total_body_dur)
+                s0 = 0.0 if ci == 0 else float(chunks[ci - 1]["end"])
+                s1 = (dur + 1.0) if ci == len(chunks) - 1 else float(ch["end"])
+                prog = (cur_t + min(dur, (s0 + min(s1, dur)) * 0.5)) / max(1.0, total_body_dur)
                 ov_png = gen_dir / f"hud_{b['id']}_{ci:02d}.png"
                 render_hud_overlay_png(
                     ov_png,

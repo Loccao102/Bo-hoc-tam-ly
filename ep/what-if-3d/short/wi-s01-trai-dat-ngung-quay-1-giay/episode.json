@@ -38,7 +38,10 @@
       "headline": "Siêu Sóng Thần Từ Đại Dương Quét Sạch Bờ Biển",
       "stat": "SÓNG CAO > 1 KM",
       "narration": "Chưa dừng lại ở đó, toàn bộ đại dương vẫn tiếp tục trượt đi theo quán tính. Những bức tường nước khổng lồ tràn vào đất liền, nhấn chìm hàng loạt thành phố ven biển chỉ trong vài phút.",
-      "bob_script": "scenes/b04_mega_tsunami.pipe"
+      "bob_script": "scenes/b04_mega_tsunami.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
     },
     {
       "id": "b05",
@@ -46,7 +49,10 @@
       "headline": "Bầu Khí Quyển Tạo Thành Cơn Lốc Nhanh Gấp 5 Lần Bão Cấp 17",
       "stat": "GIÓ 1.670 KM/H",
       "narration": "Bầu khí quyển cũng không chịu dừng theo vỏ Trái Đất. Gió siêu thanh xoáy rít khắp bề mặt hành tinh, thổi bay rừng cây, đất đá và tạo ra những cơn bão lửa do ma sát dữ dội.",
-      "bob_script": "scenes/b05_supersonic_vortex.pipe"
+      "bob_script": "scenes/b05_supersonic_vortex.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
     },
     {
       "id": "b06",

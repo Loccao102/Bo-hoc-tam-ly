@@ -1,43 +1,59 @@
-# Beat 05 (Cinema 3D): Procedural rocky valley battered by a roaring 3D supersonic tornado funnel, friction-fire shock rings & spiraling debris!
-smooth(36)
-world(top="#0c050a", horizon="#3b1219", bottom="#090407", strength=0.85, fog=0.022, fog_height=12, fog_color="#2a0f14", glow=(0.65, 0.22, 0.08))
+# Beat 05 (Photorealistic Raytraced 3D): Apocalyptic supercell tornado — volumetric RGBA wispy cloud funnel, billowing dark storm-dust base, steel power pylons, wet highway & lightning!
+smooth(180)
+world(top="#0b1218", horizon="#394847", bottom="#151917", strength=1.0, fog=0.011, fog_height=14, fog_color="#2a3433", glow=(0.16, 0.21, 0.21))
+rain(amount=0.70, size=0.72, wind=(11.5, 0, -2.2), wet=0.72)
 u = frame / max(1, frames)
-spin = frame * 18
+spin = frame * 16
 
-# Procedural ridged canyon terrain around the tornado touchdown
-valley = terrain(32, 32, 3.8, res=56, seed=14, octaves=5, ridged=true, flat=(0, 0, 4.2)) | mat("alpine", color="#27272a", color2="#44403c", snow=4.5, roughness=0.88)
+# Storm-swept prairie plain with distant ridged mountains + wet reflective rural highway
+valley = terrain(58, 58, 5.6, res=64, seed=14, octaves=6, ridged=true, flat=(0, 0, 18.0)) | mat("alpine", color="#272d26", color2="#1c1e1b", snow=8.0, roughness=0.88)
+hwy = box(3.4, 28.0, 0.08, at=(0.4, -9.5, 0.01)) | mat("asphalt", color="#1e2228", roughness=0.16)
+hwy_line = box(0.08, 1.4, 0.01, at=[(0.4, -15.0 + i * 2.8, 0.06) for i in range(6)]) | mat("plastic", color="#f59e0b", roughness=0.55)
 
-# Twisted sculpted smoky funnel core using revolve() + wobble
-funnel_core = revolve([
-  (0.65, 0.0), (0.85, 0.9), (1.20, 2.0), (1.75, 3.2), (2.45, 4.6), (3.40, 6.0), (3.65, 6.4), (0.1, 6.4)
-], segs=36) | rot(3 * sin(u * 10), 3 * cos(u * 9), spin * 0.5) | mat("concrete", color="#18181b", color2="#451a03", shader="noise", scale=0.8, roughness=0.92, grime=0.8)
+# Steel high-voltage electrical transmission towers on right for unmistakable mega-scale!
+def _pylon(px, py) = join(
+  tube([(px - 0.55, py - 0.55, 0), (px - 0.12, py - 0.12, 3.8)], 0.036, segs=6),
+  tube([(px + 0.55, py - 0.55, 0), (px + 0.12, py - 0.12, 3.8)], 0.036, segs=6),
+  tube([(px - 0.55, py + 0.55, 0), (px - 0.12, py + 0.12, 3.8)], 0.036, segs=6),
+  tube([(px + 0.55, py + 0.55, 0), (px + 0.12, py + 0.12, 3.8)], 0.036, segs=6),
+  box(1.55, 0.09, 0.09, at=(px, py, 2.75)),
+  box(1.25, 0.09, 0.09, at=(px, py, 3.45)),
+  box(0.55, 0.55, 0.07, at=[(px, py, 1.1), (px, py, 2.0)])
+) | mat("steel", color="#333942", roughness=0.48)
+p1 = _pylon(2.8, -8.5)
+p2 = _pylon(3.8, -3.5)
 
-# Incandescent friction-fire wind ribbons spiraling up the supersonic funnel
-def _vring(r, t_r, z, spd, tilt, col) = torus(r, t_r, segs=48) | rot(tilt, tilt * 0.6, spin * spd) | move(0.18 * sin(u * 12 + z), 0.18 * cos(u * 11 + z), z) | mat("neon", color=col)
+# Overhead brooding dark supercell wall cloud deck
+wall_cloud = load("tornado_wallcloud.obj") | scale(0.92, 0.92, 1.0) | rot(0, 0, spin * 0.18) | move(0, 0, 6.6) | mat("concrete", texture="tornado_cloud_tex.jpg", roughness=0.96)
 
-f1 = _vring(1.05, 0.08, 0.75, 2.2, 8, "#fbbf24")
-f2 = _vring(1.42, 0.10, 1.75, -1.9, -11, "#f97316")
-f3 = _vring(1.90, 0.12, 2.85, 1.7, 13, "#ef4444")
-f4 = _vring(2.48, 0.13, 4.00, -1.5, -10, "#fb923c")
-f5 = _vring(3.15, 0.11, 5.15, 1.3, 9, "#f59e0b")
+# LAYER 1: Inner dark turbulent condensation core (high contrast dark storm shadow & bright silver rim!)
+funnel_core = load("tornado_funnel.obj") | scale(0.86, 0.86, 1.0) | rot(1.2 * sin(u * 8), 1.2 * cos(u * 7), spin * 0.85) | mat("concrete", texture="tornado_cloud_tex.jpg", bump_tex="tornado_cloud_bump.jpg", bump=0.95, roughness=0.95)
 
-# Glowing molten touchdown ring on the crater floor
-crater = torus(1.25, 0.10, segs=48) | move(0, 0, 0.10) | mat("neon", color="#f97316")
+# LAYER 2: Outer wispy RGBA-cutout swirling condensation sheath (organic ragged cloud wisps!)
+funnel_wisp = load("tornado_funnel.obj") | scale(1.08, 1.08, 1.0) | rot(1.2 * sin(u * 8), 1.2 * cos(u * 7), spin * 1.15 + 45) | mat("concrete", texture="tornado_wisp_rgba.png", roughness=0.96)
 
-# 36 flying structural beams, roof slabs & glowing embers orbiting in a rising 3D helix!
-_beam = box(0.75, 0.14, 0.14) | mat("steel", color="#71717a", roughness=0.45)
-_ember = box(0.16, 0.16, 0.16) | mat("neon", color="#fde047")
-_b_pts = [((1.4 + i * 0.11) * cos(radians(i * 42 + spin * 1.45)), (1.4 + i * 0.11) * sin(radians(i * 42 + spin * 1.45)), 0.45 + (i % 18) * 0.30) for i in range(18)]
-_b_rot = [(i * 25 + spin, i * 37, spin * 1.2) for i in range(18)]
-inst(_beam, name="beams", at=_b_pts, rot=_b_rot)
+# High-res billowing isotropic ground dust & debris vortex (NO horizontal banding!)
+skirt = load("tornado_skirt.obj") | scale(1.05, 1.05, 1.05) | rot(0, 0, -spin * 0.72) | mat("concrete", texture="tornado_dust_rgba.png", bump_tex="tornado_cloud_bump.jpg", bump=0.85, roughness=0.98)
 
-_e_pts = [((1.2 + (i % 14) * 0.16) * cos(radians(i * 55 - spin * 1.8)), (1.2 + (i % 14) * 0.16) * sin(radians(i * 55 - spin * 1.8)), 0.35 + (i % 18) * 0.32) for i in range(22)]
-inst(_ember, name="embers", at=_e_pts)
+# Dramatic jagged supercell cloud-to-ground lightning bolt flashing on the left!
+bolt_on = 1.0 if ((frame % 26) < 6) else 0.25
+bolt = tube([(-3.9, 1.8, 6.8), (-3.4, 1.7, 5.2), (-4.1, 1.6, 3.8), (-3.3, 1.5, 2.2), (-3.8, 1.4, 0.8), (-3.5, 1.3, 0.0)], 0.042, segs=6) | mat("neon", color="#e0f2fe")
 
-# Sweeping dramatic low-angle camera looking up at the colossal burning funnel
-cam_a = lerp(-32, 34, u)
-camera((8.2 * sin(radians(cam_a)), -8.2 * cos(radians(cam_a)), lerp(2.0, 3.4, u)), (0, 0, 2.7), fov=48)
-light("point", at=(0, -3.5, 2.6), power=920, color="#fb923c")
-light("point", at=(3.2, 3.0, 5.2), power=650, color="#ef4444")
-light("sun", dir=(-0.5, 0.4, -0.7), power=2.2, color="#fecaca")
-render(ground=false, tonemap="aces", bloom=0.45, lens=0.22, shutter=0.30)
+# Fine realistic storm debris specks (splintered timber & dark torn roof metal — dense, authentic scale!)
+_splinter = box(0.26, 0.048, 0.028) | mat("wood", color="#221a14", roughness=0.92)
+_frag = box(0.17, 0.13, 0.015) | mat("steel", color="#323840", roughness=0.60)
+_d_pts = [((1.35 + (i % 16) * 0.22) * cos(radians(i * 31 + spin * 1.65)), (1.35 + (i % 16) * 0.22) * sin(radians(i * 31 + spin * 1.65)), 0.28 + (i % 22) * 0.28) for i in range(58)]
+_d_rot = [(i * 33 + spin * 2.1, i * 47, spin * 1.5) for i in range(58)]
+inst(_splinter, name="splinters", at=_d_pts, rot=_d_rot)
+
+_f_pts = [((1.65 + (i % 14) * 0.25) * cos(radians(i * 43 + spin * 1.45 + 17)), (1.65 + (i % 14) * 0.25) * sin(radians(i * 43 + spin * 1.45 + 17)), 0.40 + (i % 18) * 0.32) for i in range(44)]
+_f_rot = [(i * 27 + spin * 1.8, i * 53 + spin, spin * 1.2) for i in range(44)]
+inst(_frag, name="frags", at=_f_pts, rot=_f_rot)
+
+# Dramatic storm-chaser road-level camera looking down the wet highway straight at the colossal tornado
+cam_a = lerp(-14, 14, u)
+camera((13.2 * sin(radians(cam_a)) + 0.4, -14.2 * cos(radians(cam_a)), lerp(1.65, 2.35, u)), (0, 0, 3.3), fov=46)
+light("sun", dir=(0.55, 0.72, -0.26), power=5.8, color="#d2e2eb")
+light("area", at=(-5.5, -12.0, 4.5), look=(0, 0, 3.2), size=7.5, power=1600, color="#a8c0cf")
+light("point", at=(-3.7, 1.5, 4.0), power=1600 * bolt_on, color="#bae6fd")
+render(ground=false, tonemap="aces", bloom=0.24, lens=0.16, spp=10, bounces=4)
