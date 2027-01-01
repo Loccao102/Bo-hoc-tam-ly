@@ -1,0 +1,33 @@
+{
+  "episode_id": "VS-L02-S06",
+  "channel": "vn-sport",
+  "format": "short",
+  "duration_sec": 41.28,
+  "duration_minutes_rounded": 1,
+  "default_title": "Cú Xe Đạp Chổng Ngược Turin & Khoảnh Khắc Vô Địch Euro",
+  "hot_title_variants": [
+    "Cú Xe Đạp Chổng Ngược Turin & Khoảnh Khắc Vô Địch Euro",
+    "Đọc lại Cristiano Ronaldo ở tuổi 22+: Hóa ra hồi đi học mình hiểu sai hết!",
+    "Nạn nhân hay kẻ ác? Giải mã trọn bộ Cristiano Ronaldo trong 1 phút",
+    "Bò mặc áo bà ba về tận nơi xem lại Cristiano Ronaldo theo đúng nguyên tác!"
+  ],
+  "pinned_comment": "Chi tiết nào trong Cristiano Ronaldo khiến bạn ám ảnh hoặc bất ngờ nhất khi đọc lại? Bình luận ngay nhé!",
+  "source_credit": "Hồ sơ bóng đá quốc tế · UEFA & FIFA · Sa Bàn 90'",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Chương 4 · Real Madrid"
+    },
+    {
+      "time": "00:12",
+      "seconds": 11.53,
+      "label": "Bồ Đào Nha & Hơn 900 Bàn"
+    },
+    {
+      "time": "00:16",
+      "seconds": 15.6,
+      "label": "Chương 5 · Di sản"
+    }
+  ]
+}

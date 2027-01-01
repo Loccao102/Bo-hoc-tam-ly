@@ -1,0 +1,73 @@
+# WI-S03 Beat 02 (9:16): Photorealistic Carboniferous rainforest with iridescent armored Meganeura dragonfly, compound eyes & sunbeam god-rays
+smooth(36)
+world(top="#183829", horizon="#7ca086", bottom="#122117", strength=1.08, fog=0.020, fog_height=10, fog_color="#6b8f74")
+u = frame / max(1, frames)
+
+# Lush backlit jungle god-ray canopy backdrop
+bg_jungle = load("quad_uv.obj") | scale(14.5, 1.0, 18.0) | move(0, 11.5, 4.6) | mat("neon", texture="jungle_backdrop.jpg", emission=0.82, roughness=1.0)
+
+# Sculpted mossy jungle riverbank + calm reflective forest pond
+bank = terrain(24, 24, 2.4, res=96, seed=17, octaves=5, scale=4.0, flat=(0, 1.5, 4.2)) | move(0, 2.2, -0.55) | mat("alpine", snow=3.8, color="#234722", color2="#332b20", roughness=0.88)
+pond = box(20, 20, 0.3, at=(0, 2.0, -0.18)) | mat("water", color="#103633", depth=1.6, shader="ripple", scale=3.2, bump=4.8)
+
+# Ancient mossy deeply-furrowed tree trunks framing both sides
+_trunk_l = cyl(0.42, 10.5, segs=22) | mat("wood", texture="moss_bark_tex.jpg", bump_tex="moss_bark_bump.jpg", bump=0.95, roughness=0.90)
+_trunk_r = cyl(0.36, 9.6, segs=20) | mat("wood", texture="moss_bark_tex.jpg", bump_tex="moss_bark_bump.jpg", bump=0.95, roughness=0.90)
+inst(_trunk_l, name="trunks_l", at=[(-3.1, 4.2, 4.5), (-4.5, 7.8, 4.7), (-2.1, 10.4, 4.8)], rot=[(3, -4, 0), (-2, 5, 0), (1, -3, 0)])
+inst(_trunk_r, name="trunks_r", at=[(3.0, 4.8, 4.2), (4.5, 8.4, 4.5), (1.9, 10.8, 4.7)], rot=[(-2, 4, 0), (3, -5, 0), (-1, 2, 0)])
+
+# Multi-layered lush UV fern fronds framing foreground & midground
+_fern = load("quad_uv.obj") | scale(1.65, 1.0, 3.1) | mat("leaf", texture="fern_frond_rgba.png", roughness=0.58)
+inst(_fern, name="ferns", at=[(-2.20, -0.2, 1.15), (-1.52, 0.8, 0.92), (-1.85, 2.2, 1.25), (2.25, -0.1, 1.12), (1.60, 1.2, 0.90), (2.15, 2.6, 1.28), (-2.9, 3.8, 1.48), (2.8, 4.1, 1.52)], rot=[(12, 0, -28), (8, 0, -14), (10, 0, -20), (12, 0, 28), (8, 0, 16), (10, 0, 22), (6, 0, -32), (6, 0, 30)])
+
+# Floating mossy lily pads on pond
+_pad = cyl(0.38, 0.03, segs=18) | mat("leaf", color="#2d5724", roughness=0.45)
+inst(_pad, name="pads", at=[(-1.15, 0.9, 0.0), (1.15, 1.6, 0.0), (-0.7, 3.3, 0.0), (1.5, 3.1, 0.0), (0.15, 4.4, 0.0)])
+
+# HERO: Prehistoric giant Meganeura dragonfly — textured iridescent chitin, hexagonal compound eyes, curled legs & 1024px amber-veined wings!
+bob = sin(u * 6.283) * 0.08
+wing_beat = sin(u * 38.0) * 12.0
+df_z = 1.92 + bob
+
+body_core = join(
+    sphere(0.145, segs=22, rings=16) | scale(0.92, 1.55, 0.96),
+    sphere(0.105, segs=18, rings=14, at=(0, -0.26, 0.03)),
+    cyl(0.056, 0.16, axis=y, segs=14, at=(0, 0.27, -0.02)),
+    cyl(0.051, 0.16, axis=y, segs=14, at=(0, 0.44, -0.05)),
+    cyl(0.047, 0.16, axis=y, segs=14, at=(0, 0.61, -0.08)),
+    cyl(0.043, 0.16, axis=y, segs=14, at=(0, 0.78, -0.11)),
+    cyl(0.039, 0.16, axis=y, segs=14, at=(0, 0.95, -0.14)),
+    cyl(0.035, 0.16, axis=y, segs=14, at=(0, 1.12, -0.17)),
+    cyl(0.026, 0.16, axis=y, segs=12, at=(0, 1.28, -0.20))
+) | rot(0, -14, -40) | move(0.05, 0.35, df_z) | mat("paint", texture="chitin_tex.jpg", bump_tex="chitin_bump.jpg", bump=0.72, metallic=0.76, roughness=0.22, clearcoat=0.88)
+
+# Dark segmented chitin collar bands & curled slender legs
+legs = join(
+    cyl(0.012, 0.34) | rot(28, -22, 0) | move(-0.10, -0.06, -0.18),
+    cyl(0.012, 0.34) | rot(28, 22, 0) | move(0.10, -0.06, -0.18),
+    cyl(0.012, 0.38) | rot(18, -28, 0) | move(-0.11, 0.08, -0.19),
+    cyl(0.012, 0.38) | rot(18, 28, 0) | move(0.11, 0.08, -0.19),
+    cyl(0.011, 0.42) | rot(-8, -26, 0) | move(-0.10, 0.22, -0.20),
+    cyl(0.011, 0.42) | rot(-8, 26, 0) | move(0.10, 0.22, -0.20)
+) | rot(0, -14, -40) | move(0.05, 0.35, df_z) | mat("paint", color="#1a1612", metallic=0.45, roughness=0.38)
+
+# Realistic dark amber-bronze hexagonal compound eyes (NOT bright flat orange toys!)
+eyes = join(
+    sphere(0.072, segs=18, rings=14, at=(-0.080, -0.30, 0.05)),
+    sphere(0.072, segs=18, rings=14, at=(0.080, -0.30, 0.05))
+) | rot(0, -14, -40) | move(0.05, 0.35, df_z) | mat("paint", texture="compound_eye_tex.jpg", bump_tex="compound_eye_bump.jpg", bump=0.55, metallic=0.55, roughness=0.18, clearcoat=0.92)
+
+# Four crisp 1024x440 translucent amber-veined wings attached cleanly to thorax
+w_fl = load("quad_xy_uv.obj") | scale(1.66, 0.58, 1.0) | move(-0.84, 0, 0) | rot(26, -16 - wing_beat, -14) | move(0, -0.04, 0.10) | rot(0, -14, -40) | move(0.05, 0.35, df_z) | mat("paint", texture="dragonfly_wing_rgba.png", roughness=0.22, clearcoat=0.82)
+w_fr = load("quad_xy_uv.obj") | scale(1.66, 0.58, 1.0) | move(0.84, 0, 0) | rot(26, 16 + wing_beat, 14) | move(0, -0.04, 0.10) | rot(0, -14, -40) | move(0.05, 0.35, df_z) | mat("paint", texture="dragonfly_wing_rgba.png", roughness=0.22, clearcoat=0.82)
+w_bl = load("quad_xy_uv.obj") | scale(1.48, 0.50, 1.0) | move(-0.75, 0, 0) | rot(22, -8 + wing_beat * 0.85, 10) | move(0, 0.18, 0.06) | rot(0, -14, -40) | move(0.05, 0.35, df_z) | mat("paint", texture="dragonfly_wing_rgba.png", roughness=0.22, clearcoat=0.82)
+w_br = load("quad_xy_uv.obj") | scale(1.48, 0.50, 1.0) | move(0.75, 0, 0) | rot(22, 8 - wing_beat * 0.85, -10) | move(0, 0.18, 0.06) | rot(0, -14, -40) | move(0.05, 0.35, df_z) | mat("paint", texture="dragonfly_wing_rgba.png", roughness=0.22, clearcoat=0.82)
+
+# Delicate golden drifting jungle pollen / sunlit spores
+_spore = sphere(0.015, segs=6, rings=5) | mat("neon", color="#fef08a", emission=2.0)
+inst(_spore, name="spores", at=[((rand(i, 5) - 0.5) * 4.4, -0.8 + rand(i, 8) * 5.0, 0.5 + rand(i, 12) * 3.4 + u * 0.35) for i in range(28)])
+
+camera((lerp(-0.92, -0.35, ease(u, "smooth")), lerp(-3.55, -3.15, ease(u, "smooth")), lerp(2.22, 2.38, ease(u, "smooth"))), (0.05, 0.45, 1.85), fov=49)
+light("sun", dir=(0.48, 0.68, -0.52), power=6.6, color="#fde68a")
+light("area", at=(-2.4, -2.2, 3.6), look=(0, 0.35, 1.9), size=3.4, power=480, color="#a7f3d0")
+render(ground=false, tonemap="aces", bloom=0.20, lens=0.10, spp=10, bounces=5)

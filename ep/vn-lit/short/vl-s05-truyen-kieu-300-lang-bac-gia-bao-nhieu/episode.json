@@ -197,6 +197,11 @@
         "subtitle": "1 LẠNG ≈ 180 KG GẠO → 54 TẤN GẠO",
         "currency": "VND",
         "retailPrice": 972000000,
+        "totalLabel": "300 LẠNG BẠC",
+        "badgeLabel": "QUY ĐỔI",
+        "marginSuffix": "% PHẦN CUỐI",
+        "primarySummaryLabel": "200 LẠNG ĐẦU",
+        "secondarySummaryLabel": "100 LẠNG CUỐI",
         "slices": [
           {
             "label": "Giá trị 100 lạng đầu (18 tấn gạo)",

@@ -1,0 +1,168 @@
+{
+  "long_hub_id": "VS-L03",
+  "long_hub_title": "Lionel Messi: Từ Mũi Tiêm Hormone Ở Rosario Đến Giấc Mơ World Cup 2022 Trọn Vẹn",
+  "channel": "vn-sport",
+  "rollout_strategy": "Day 1: Long 16:9 + Short #1; Days 2-7: 1 Short/day driving viewers to Long Hub",
+  "total_shorts": 7,
+  "total_days": 7,
+  "days": [
+    {
+      "day": 1,
+      "items": [
+        {
+          "day": 1,
+          "slot": "primary",
+          "type": "long",
+          "format": "16:9",
+          "composition": "ToonLong-16x9",
+          "id": "VS-L03",
+          "title": "Lionel Messi: Từ Mũi Tiêm Hormone Ở Rosario Đến Giấc Mơ World Cup 2022 Trọn Vẹn",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\toon_full.json",
+          "role": "Hub video dài (nguồn traffic chính từ toàn bộ Shorts)"
+        },
+        {
+          "day": 1,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L03-S01",
+          "slice_id": "VS-L03-S01",
+          "title": "Câu nói nổi tiếng của Messi: 17 năm cho một đêm tỏa sáng",
+          "hook_banner": "17 NĂM ĐỂ TRỞ THÀNH HIỆN TƯỢNG",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S01\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S01\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 43.97,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L03"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "items": [
+        {
+          "day": 2,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L03-S02",
+          "slice_id": "VS-L03-S02",
+          "title": "Bà ngoại Celia & lý do Messi luôn chỉ hai ngón tay lên trời",
+          "hook_banner": "MỖI BÀN THẮNG LÀ MỘT LỜI CẢM ƠN",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S02\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S02\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 51.46,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L03"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "items": [
+        {
+          "day": 3,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L03-S03",
+          "slice_id": "VS-L03-S03",
+          "title": "Tự tiêm hormone mỗi tối & bản hợp đồng trên chiếc khăn giấy",
+          "hook_banner": "HỢP ĐỒNG KHĂN GIẤY THAY ĐỔI BÓNG ĐÁ",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S03\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S03\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 52.75,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L03"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "items": [
+        {
+          "day": 4,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L03-S04",
+          "slice_id": "VS-L03-S04",
+          "title": "Cách Pep biến Messi thành Số 9 ảo phá nát cả châu Âu",
+          "hook_banner": "SỐ 9 ẢO · 91 BÀN THẮNG NĂM 2012",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S04\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S04\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 52.66,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L03"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "items": [
+        {
+          "day": 5,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L03-S05",
+          "slice_id": "VS-L03-S05",
+          "title": "Đêm MetLife đẫm nước mắt & lời khẩn cầu 'Đừng đi, Leo!'",
+          "hook_banner": "ĐỪNG ĐI LEO · CẢ QUỐC GIA GỌI TÊN",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S05\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S05\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 65.1,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L03"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "items": [
+        {
+          "day": 6,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L03-S06",
+          "slice_id": "VS-L03-S06",
+          "title": "Từ lời nguyền 28 năm đến đêm chung kết Lusail 3-3 điên rồ",
+          "hook_banner": "3–3 · LUÂN LƯU · CÚP VÀNG TRỌN VẸN",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S06\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S06\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 67.59,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L03"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "items": [
+        {
+          "day": 7,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VS-L03-S07",
+          "slice_id": "VS-L03-S07",
+          "title": "8 Quả bóng vàng & bài học lớn nhất cuộc đời Lionel Messi",
+          "hook_banner": "KIÊN NHẪN LÀM NÊN HUYỀN THOẠI",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S07\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-sport\\long\\vs-l03-lionel-messi-tu-mui-tiem-hormone-o-rosario-den-dinh-world-cup-2022\\shorts\\VS-L03-S07\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 55.53,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VS-L03"
+        }
+      ]
+    }
+  ]
+}

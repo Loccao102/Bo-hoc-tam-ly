@@ -1,0 +1,35 @@
+# WI-S03 Beat 06 (9:16): Quiet twilight-blue to golden-peach recovery sunrise over a calm misty mountain lake
+smooth(42)
+world(top="#183254", horizon="#f0b27a", bottom="#1a2736", strength=1.18, fog=0.015, fog_height=14, fog_color="#d9a882")
+u = frame / max(1, frames)
+
+# Mirror-calm mountain lake reflecting the warm sunrise & misty ridges
+lake = box(56, 62, 0.3, at=(0, 18, -0.15)) | mat("water", color="#183548", depth=2.6, shader="ripple", scale=3.8, bump=2.6)
+
+# Layered distant mountain silhouettes framing the golden sunrise gap
+mtn_l = terrain(24, 18, 6.2, res=80, seed=71, octaves=6, ridged=true, scale=5.2) | move(-11.5, 22.0, -0.8) | mat("alpine", snow=4.8, color="#23343b", color2="#3d3632", roughness=0.92)
+mtn_r = terrain(24, 18, 5.6, res=80, seed=88, octaves=6, ridged=true, scale=5.0) | move(11.8, 24.0, -0.8) | mat("alpine", snow=4.6, color="#27363e", color2="#403832", roughness=0.92)
+mtn_far = terrain(38, 16, 4.4, res=72, seed=95, octaves=5, ridged=true, scale=6.2) | move(0.0, 34.0, -0.9) | mat("clay", color="#465066", roughness=0.95)
+
+# Weathered wooden lake pier reaching toward the rising sun
+pier_deck = box(1.55, 7.6, 0.10, at=(-0.15, 0.8, 0.42)) | mat("wood", color="#4f3724", plank=0.22, roughness=0.78)
+_post = cyl(0.075, 1.35, segs=10) | mat("wood", color="#3a281a", roughness=0.88)
+inst(_post, name="posts", at=[(-0.82, -2.0, 0.25), (0.52, -2.0, 0.25), (-0.82, 0.6, 0.25), (0.52, 0.6, 0.25), (-0.82, 3.2, 0.25), (0.52, 3.2, 0.25), (-0.82, 4.4, 0.30), (0.52, 4.4, 0.30)])
+
+# Calm framing pine silhouette on the right shore
+shore_r = terrain(8, 8, 1.1, res=40, seed=12, octaves=4, scale=2.5) | move(4.6, 4.8, -0.35) | mat("alpine", snow=3.0, color="#263b24", color2="#3a3226", roughness=0.9)
+pine_trunk = cyl(0.14, 4.6, segs=12, at=(3.2, 4.6, 2.2)) | mat("wood", color="#221a13", roughness=0.92)
+_pine_c = cone(1.35, 0.08, 2.1, segs=14) | mat("leaf", color="#1a3322", roughness=0.82)
+inst(_pine_c, name="pine_tiers", at=[(3.2, 4.6, 2.6), (3.2, 4.6, 3.65), (3.2, 4.6, 4.55)], rot=[(0, 0, 12), (0, 0, -18), (0, 0, 26)])
+
+# Single clean non-tiling UV mist veils drifting softly over the calm water
+mist1 = load("quad_uv.obj") | scale(18.0, 1.0, 2.8) | move(-1.2 + u * 0.6, 12.0, 0.95) | mat("snow", texture="mist_veil_rgba.png", color="#fed7aa", roughness=0.96)
+mist2 = load("quad_uv.obj") | scale(22.0, 1.0, 3.2) | move(1.0 - u * 0.5, 19.5, 1.35) | mat("snow", texture="mist_veil_rgba.png", color="#fde68a", roughness=0.96)
+
+# Warm glowing horizon sun orb just cresting the distant saddle
+sun_orb = sphere(1.85, segs=28, rings=20, at=(0.25, 36.0, 3.25 + u * 0.35)) | mat("neon", color="#fff1d6", emission=5.4)
+
+camera((lerp(-0.28, 0.16, ease(u, "smooth")), lerp(-5.8, -5.0, ease(u, "smooth")), lerp(1.52, 1.64, ease(u, "smooth"))), (0.05, 14.0, 1.55), fov=48)
+light("sun", dir=(0.06, 0.96, -0.18), power=6.4, color="#ffd8a8")
+light("area", at=(-3.5, -2.0, 5.5), look=(0.0, 6.0, 1.0), size=6.0, power=720, color="#93c5fd")
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.08, spp=10, bounces=5)

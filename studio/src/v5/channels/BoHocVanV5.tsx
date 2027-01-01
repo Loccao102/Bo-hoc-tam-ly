@@ -555,6 +555,12 @@ const renderLiteraryModule = (beat: ShowrunnerBeat, beatIndex: number, compact: 
             retailPrice={vp.retailPrice}
             slices={vp.slices}
             compact={compact}
+            unitLabel={vp.unitLabel}
+            totalLabel={vp.totalLabel}
+            badgeLabel={vp.badgeLabel}
+            marginSuffix={vp.marginSuffix}
+            primarySummaryLabel={vp.primarySummaryLabel}
+            secondarySummaryLabel={vp.secondarySummaryLabel}
           />
         </div>
       );

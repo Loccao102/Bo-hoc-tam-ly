@@ -1,0 +1,45 @@
+# WI-S03 Beat 04 (9:16): Macro medical-microscopy visualization of hyperoxia — clean deep-navy studio backdrop, organic crimson capillary alveoli clusters & crystal oxygen bubbles
+smooth(48)
+world(top="#04111c", horizon="#0b2d42", bottom="#020810", strength=0.88, fog=0.018, fog_height=12, fog_color="#072233")
+u = frame / max(1, frames)
+
+# Clean silky deep-navy to cerulean medical-microscopy studio backdrop (NO jagged alpha halo!)
+bg_med = load("quad_uv.obj") | scale(10.8, 1.0, 19.2) | move(0, 6.2, 0.45) | mat("neon", texture="med_backdrop_tex.jpg", emission=1.10, roughness=1.0)
+
+# Sculpted organic glass bronchial airway tree (translucent cartilaginous blue-white sheen)
+trachea = tube([(0, 0, 2.45), (0, 0, 1.55), (0, 0, 0.85)], r=0.16, segs=22) | mat("glass", color="#bae6fd", ior=1.38, roughness=0.16)
+bronch_l = tube([(0, 0, 0.90), (-0.42, 0.04, 0.50), (-0.86, 0.06, 0.08), (-1.08, -0.05, -0.42)], r=[0.118, 0.092, 0.066, 0.042], segs=18) | mat("glass", color="#7dd3fc", ior=1.38, roughness=0.18)
+bronch_r = tube([(0, 0, 0.90), (0.42, -0.04, 0.50), (0.86, 0.02, 0.08), (1.08, 0.06, -0.42)], r=[0.118, 0.092, 0.066, 0.042], segs=18) | mat("glass", color="#7dd3fc", ior=1.38, roughness=0.18)
+twig_l1 = tube([(-0.46, 0.04, 0.45), (-0.70, -0.18, 0.25), (-0.94, -0.24, 0.02)], r=[0.062, 0.044, 0.030], segs=14) | mat("glass", color="#bae6fd", ior=1.38, roughness=0.18)
+twig_r1 = tube([(0.46, -0.04, 0.45), (0.72, 0.16, 0.28), (0.96, 0.22, 0.04)], r=[0.062, 0.044, 0.030], segs=14) | mat("glass", color="#bae6fd", ior=1.38, roughness=0.18)
+twig_l2 = tube([(-0.76, 0.05, 0.16), (-0.58, 0.22, -0.26)], r=[0.052, 0.032], segs=14) | mat("glass", color="#bae6fd", ior=1.38, roughness=0.18)
+twig_r2 = tube([(0.76, 0.02, 0.16), (0.56, -0.22, -0.26)], r=[0.052, 0.032], segs=14) | mat("glass", color="#bae6fd", ior=1.38, roughness=0.18)
+
+# ORGANIC clustered deep-crimson translucent capillary alveoli sacs (NOT big pink ping-pong balls!)
+pulse = 1.0 + sin(u * 12.56) * 0.05
+_sac_a = sphere(0.095 * pulse, segs=16, rings=12) | mat("paint", texture="alveoli_tissue_tex.jpg", bump_tex="alveoli_tissue_bump.jpg", bump=0.65, subsurface=0.58, sss_radius=0.12, roughness=0.42, clearcoat=0.35)
+_sac_b = sphere(0.072 * pulse, segs=14, rings=10) | mat("paint", texture="alveoli_tissue_tex.jpg", bump_tex="alveoli_tissue_bump.jpg", bump=0.65, color="#9f1239", subsurface=0.52, sss_radius=0.10, roughness=0.46, clearcoat=0.28)
+inst(_sac_a, name="alv_cl_l1", at=[(-1.08 + (rand(i, 3) - 0.5) * 0.34, -0.05 + (rand(i, 5) - 0.5) * 0.28, -0.46 + (rand(i, 7) - 0.5) * 0.32) for i in range(18)])
+inst(_sac_a, name="alv_cl_r1", at=[(1.08 + (rand(i, 11) - 0.5) * 0.34, 0.06 + (rand(i, 13) - 0.5) * 0.28, -0.46 + (rand(i, 17) - 0.5) * 0.32) for i in range(18)])
+inst(_sac_b, name="alv_cl_l2", at=[(-0.92 + (rand(i, 21) - 0.5) * 0.28, -0.22 + (rand(i, 23) - 0.5) * 0.24, -0.02 + (rand(i, 29) - 0.5) * 0.26) for i in range(14)])
+inst(_sac_b, name="alv_cl_r2", at=[(0.94 + (rand(i, 31) - 0.5) * 0.28, 0.20 + (rand(i, 37) - 0.5) * 0.24, 0.00 + (rand(i, 41) - 0.5) * 0.26) for i in range(14)])
+inst(_sac_b, name="alv_cl_m", at=[(-0.56 + (rand(i, 43) - 0.5) * 0.24, 0.20 + (rand(i, 47) - 0.5) * 0.22, -0.28 + (rand(i, 53) - 0.5) * 0.24) for i in range(12)] + [(0.56 + (rand(i, 59) - 0.5) * 0.24, -0.20 + (rand(i, 61) - 0.5) * 0.22, -0.28 + (rand(i, 67) - 0.5) * 0.24) for i in range(12)])
+
+# Subtle bioluminescent oxidative-stress reactive oxygen sparks drifting around alveolar beds
+_ros = sphere(0.026, segs=8, rings=6) | mat("neon", color="#fbbf24", emission=4.6)
+inst(_ros, name="ros_sparks", at=[((rand(i, 7) - 0.5) * 2.7, (rand(i, 13) - 0.5) * 1.1, -0.72 + rand(i, 17) * 1.65 + sin(u * 6.28 + i) * 0.08) for i in range(30)])
+
+# Glistening crystal-clear suspended oxygen bubbles rising smoothly across the frame
+_bub_lg = sphere(0.135, segs=22, rings=16) | mat("glass", color="#e0f2fe", ior=1.33, roughness=0.04)
+_bub_md = sphere(0.078, segs=18, rings=14) | mat("glass", color="#bae6fd", ior=1.33, roughness=0.05)
+_bub_sm = sphere(0.038, segs=12, rings=10) | mat("glass", color="#f0f9ff", ior=1.33, roughness=0.05)
+inst(_bub_lg, name="bub_lg", at=[(-1.28, -0.65, -0.8 + u * 0.55), (1.25, 0.45, 0.6 + u * 0.45), (-0.65, 0.85, 1.55 + u * 0.38)])
+inst(_bub_md, name="bub_md", at=[((rand(i, 3) - 0.5) * 3.2, -0.9 + rand(i, 5) * 1.8, -1.2 + ((rand(i, 9) * 3.8 + u * 1.2) % 4.0)) for i in range(18)])
+inst(_bub_sm, name="bub_sm", at=[((rand(i, 21) - 0.5) * 3.6, -1.1 + rand(i, 27) * 2.2, -1.4 + ((rand(i, 31) * 4.4 + u * 1.8) % 4.6)) for i in range(38)])
+
+camera((lerp(-0.42, 0.38, ease(u, "smooth")), lerp(-5.65, -5.15, ease(u, "smooth")), lerp(0.55, 0.40, ease(u, "smooth"))), (0.0, 0.0, 0.42), fov=44)
+light("sun", dir=(0.45, 0.62, -0.58), power=6.2, color="#e0f2fe")
+light("area", at=(-2.8, -2.5, 2.8), look=(0, 0, 0.3), size=2.8, power=680, color="#38bdf8")
+light("point", at=(0.0, -1.4, -0.1), power=460, color="#f43f5e", radius=0.7)
+light("point", at=(2.2, 1.2, 1.8), power=320, color="#fef08a", radius=0.6)
+render(ground=false, tonemap="aces", bloom=0.28, lens=0.08, spp=10, bounces=6)

@@ -1,0 +1,22 @@
+{
+  "b02": {
+    "src": "maps/vh-s14-nu-tuong-bui-thi-xuan-tuong-binh-tay-son/b02_relief.jpg",
+    "bounds": [
+      78.75,
+      -11.1784,
+      135.0,
+      40.9799
+    ],
+    "zoom": 5
+  },
+  "b05": {
+    "src": "maps/vh-s14-nu-tuong-bui-thi-xuan-tuong-binh-tay-son/b05_relief.jpg",
+    "bounds": [
+      95.625,
+      5.61599,
+      118.125,
+      27.05913
+    ],
+    "zoom": 6
+  }
+}

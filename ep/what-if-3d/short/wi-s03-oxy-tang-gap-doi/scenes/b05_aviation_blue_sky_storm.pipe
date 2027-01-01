@@ -1,0 +1,62 @@
+# WI-S03 Beat 05 (9:16): Deep Rayleigh sapphire gradient sky, volumetric displaced cumulus cloud deck & riveted aluminum climbing jet with dark engine intakes
+smooth(42)
+world(top="#061e4c", horizon="#3b82f6", bottom="#1e3a8a", strength=1.18, fog=0.008, fog_height=20, fog_color="#3b82f6")
+u = frame / max(1, frames)
+
+# Smooth Rayleigh zenith-to-horizon cobalt gradient backdrop
+bg_sky = load("quad_uv.obj") | scale(42.0, 1.0, 48.0) | move(3.0, 19.5, 3.8) | mat("neon", texture="sky_rayleigh_bg.jpg", emission=1.15, roughness=1.0)
+
+# Sculpted high-resolution displaced bumpy cumulus cloud decks (ZERO smooth pillow spheres!)
+deck_a = load("cloud_deck_a.obj") | move(0.0, 9.5, -4.6) | mat("snow", color="#f8fafc", subsurface=0.45, sss_radius=0.32, roughness=0.92)
+deck_b = load("cloud_deck_b.obj") | rot(0, 0, 145) | move(2.5, 17.5, -3.9) | mat("snow", color="#e0f2fe", subsurface=0.40, sss_radius=0.28, roughness=0.92)
+
+# Unified riveted aluminum twin-engine commercial jet (rot BEFORE move so every component locks tightly!)
+jx = lerp(-0.25, 0.25, ease(u, "smooth"))
+jy = lerp(1.0, 0.5, ease(u, "smooth"))
+jz = lerp(1.0, 1.55, ease(u, "smooth"))
+rx = 16.0
+ry = -16.0
+rz = -36.0
+
+jet_body = join(
+    cyl(0.27, 3.2, axis=y, segs=28),
+    cone(0.05, 0.27, 0.95, axis=y, segs=28, at=(0, -2.07, 0.0)),
+    cone(0.27, 0.06, 1.05, axis=y, segs=28, at=(0, 2.12, 0.04)),
+    box(2.15, 0.66, 0.06) | rot(0, 0, -24) | move(-1.02, 0.14, -0.06),
+    box(2.15, 0.66, 0.06) | rot(0, 0, 24) | move(1.02, 0.14, -0.06),
+    box(0.88, 0.36, 0.05) | rot(0, 0, -20) | move(-0.46, 2.12, 0.08),
+    box(0.88, 0.36, 0.05) | rot(0, 0, 20) | move(0.46, 2.12, 0.08)
+) | rot(rx, ry, rz) | move(jx, jy, jz) | mat("aluminum", texture="jet_alu_tex.jpg", bump_tex="jet_alu_bump.jpg", bump=0.45, metallic=0.84, roughness=0.20, clearcoat=0.72)
+
+jet_accents = join(
+    box(0.06, 0.72, 0.92) | rot(-22, 0, 0) | move(0, 2.02, 0.48),
+    box(0.045, 0.30, 0.36) | rot(0, -14, -22) | move(-1.96, 0.56, 0.10),
+    box(0.045, 0.30, 0.36) | rot(0, 14, 22) | move(1.96, 0.56, 0.10)
+) | rot(rx, ry, rz) | move(jx, jy, jz) | mat("paint", color="#0284c7", roughness=0.22, clearcoat=0.78)
+
+cockpit = sphere(0.18, segs=18, rings=14) | scale(1.0, 1.75, 0.62) | move(0, -1.70, 0.15) | rot(rx, ry, rz) | move(jx, jy, jz) | mat("glass", color="#090f1a", ior=1.52, roughness=0.05)
+
+# Nacelles with actual dark recessed turbofan intake discs on front face!
+engines = join(
+    cyl(0.16, 0.72, axis=y, segs=22, at=(-0.74, -0.02, -0.22)),
+    cyl(0.16, 0.72, axis=y, segs=22, at=(0.74, -0.02, -0.22))
+) | rot(rx, ry, rz) | move(jx, jy, jz) | mat("chrome", roughness=0.20, metallic=0.92)
+
+intakes = join(
+    cyl(0.132, 0.04, axis=y, segs=20, at=(-0.74, -0.375, -0.22)),
+    cyl(0.132, 0.04, axis=y, segs=20, at=(0.74, -0.375, -0.22))
+) | rot(rx, ry, rz) | move(jx, jy, jz) | mat("rubber", color="#0a0d12", roughness=0.88)
+
+eng_glow = join(
+    sphere(0.10, segs=12, rings=10, at=(-0.74, 0.35, -0.22)),
+    sphere(0.10, segs=12, rings=10, at=(0.74, 0.35, -0.22))
+) | rot(rx, ry, rz) | move(jx, jy, jz) | mat("neon", color="#fde68a", emission=3.8)
+
+# Subtle clean UV mist contrails streaming backward from engines
+trail_l = load("quad_xy_uv.obj") | scale(0.38, 4.8, 1.0) | move(-0.74, 2.75, -0.22) | rot(rx, ry, rz) | move(jx, jy, jz) | mat("snow", texture="mist_veil_rgba.png", roughness=0.95)
+trail_r = load("quad_xy_uv.obj") | scale(0.38, 4.8, 1.0) | move(0.74, 2.75, -0.22) | rot(rx, ry, rz) | move(jx, jy, jz) | mat("snow", texture="mist_veil_rgba.png", roughness=0.95)
+
+camera((lerp(-1.85, -1.05, ease(u, "smooth")), lerp(-7.2, -6.6, ease(u, "smooth")), lerp(0.95, 1.25, ease(u, "smooth"))), (0.0, 0.55, 1.05), fov=48)
+light("sun", dir=(0.62, 0.64, -0.46), power=8.0, color="#fff6df")
+light("area", at=(-3.2, -3.5, 4.2), look=(0, 0.4, 0.8), size=5.0, power=960, color="#93c5fd")
+render(ground=false, tonemap="aces", bloom=0.18, lens=0.06, spp=10, bounces=5)

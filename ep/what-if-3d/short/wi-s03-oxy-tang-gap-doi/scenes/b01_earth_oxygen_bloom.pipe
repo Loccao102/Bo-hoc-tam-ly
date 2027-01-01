@@ -1,0 +1,17 @@
+# WI-S03 Beat 01 (9:16): Photorealistic NASA Blue Marble Earth + opaque silky-smooth Rayleigh oxygen limb backdrop (ZERO jagged alpha cutout or black holes!)
+smooth(180)
+world(top="#01030a", horizon="#041024", bottom="#010206", strength=0.35)
+u = frame / max(1, frames)
+
+# Seamless opaque starfield + ultra-smooth Gaussian Rayleigh sapphire oxygen halo behind Earth
+bg_space = load("quad_uv.obj") | scale(8.8, 1.0, 15.6) | move(0, 6.2, 0.0) | mat("neon", texture="space_earth_halo_bg.jpg", emission=1.18, roughness=1.0)
+
+# Photorealistic NASA Blue Marble Earth with softly integrated atmospheric clouds (no cutout self-shadow dots, no specular point dots!)
+spin = lerp(-24, 28, ease(u, "smooth"))
+earth = load("earth_sphere.obj") | scale(1.06) | rot(16, -6, spin) | mat("clay", texture="earth_bluemarble_oxy.jpg", roughness=0.72)
+
+# Soft directional space illumination — NO close point lights causing glossy dots on oceans
+camera((lerp(-0.18, 0.14, ease(u, "smooth")), lerp(-6.15, -5.45, ease(u, "smooth")), lerp(0.18, 0.04, ease(u, "smooth"))), (0.0, 0.0, 0.0), fov=45)
+light("sun", dir=(0.66, 0.56, -0.34), power=7.6, color="#fff9eb")
+light("sun", dir=(-0.64, 0.42, 0.24), power=2.4, color="#38bdf8")
+render(ground=false, tonemap="aces", bloom=0.22, lens=0.06, spp=10, bounces=5)

@@ -18,6 +18,12 @@ export interface CostBreakdownProps {
   retailPrice?: number;
   slices?: CostSlice[];
   compact?: boolean;
+  unitLabel?: string;
+  totalLabel?: string;
+  badgeLabel?: string;
+  marginSuffix?: string;
+  primarySummaryLabel?: string;
+  secondarySummaryLabel?: string;
 }
 
 const DEFAULT_SLICES: CostSlice[] = [
@@ -27,7 +33,10 @@ const DEFAULT_SLICES: CostSlice[] = [
   { label: "Brand & Retail Markup", amount: 499, color: "#F59E0B", isMarkup: true },
 ];
 
-function formatMoney(amount: number, currency: "USD" | "VND"): string {
+function formatMoney(amount: number, currency: "USD" | "VND", unitLabel?: string): string {
+  if (unitLabel) {
+    return `${Math.round(amount).toLocaleString("vi-VN")}${unitLabel}`;
+  }
   if (currency === "VND") {
     if (amount >= 1_000_000) {
       return `${(amount / 1_000_000).toFixed(1).replace(/\.0$/, "")}tr ₫`;
@@ -48,9 +57,22 @@ export const CostBreakdown: React.FC<CostBreakdownProps> = ({
   retailPrice,
   slices = DEFAULT_SLICES,
   compact = false,
+  unitLabel,
+  totalLabel,
+  badgeLabel,
+  marginSuffix,
+  primarySummaryLabel,
+  secondarySummaryLabel,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+
+  const isVi = currency === "VND" || Boolean(unitLabel);
+  const effectiveTotalLabel = totalLabel ?? (isVi ? "TỔNG QUY ĐỔI" : "RETAIL PRICE");
+  const effectiveBadgeLabel = badgeLabel ?? (isVi ? "TỶ LỆ" : "MARKUP");
+  const effectiveMarginSuffix = marginSuffix ?? (isVi ? "% TỶ TRỌNG" : "% MARGIN");
+  const effectivePrimaryLabel = primarySummaryLabel ?? (isVi ? "PHẦN CHÍNH" : "COGS");
+  const effectiveSecondaryLabel = secondarySummaryLabel ?? (isVi ? "PHẦN CUỐI" : "MARKUP");
 
   const items = slices.length > 0 ? slices : DEFAULT_SLICES;
   const computedTotal = items.reduce((acc, s) => acc + Math.max(0, s.amount), 0);
@@ -124,7 +146,7 @@ export const CostBreakdown: React.FC<CostBreakdownProps> = ({
           }}
         >
           <div style={{ fontSize: 11, fontWeight: 700, color: theme.danger, letterSpacing: 1.3 }}>
-            MARKUP
+            {effectiveBadgeLabel}
           </div>
           <div style={{ fontSize: 22, fontWeight: 800, color: theme.text }}>
             {markupRatio.toFixed(1)}x
@@ -183,13 +205,13 @@ export const CostBreakdown: React.FC<CostBreakdownProps> = ({
             })}
             {/* Center KPI */}
             <text x={170} y={148} textAnchor="middle" fill={theme.textMuted} fontSize={14} fontWeight={700} letterSpacing={1.5}>
-              RETAIL PRICE
+              {effectiveTotalLabel}
             </text>
             <text x={170} y={188} textAnchor="middle" fill={theme.text} fontSize={36} fontWeight={800}>
-              {formatMoney(total * anim, currency)}
+              {formatMoney(total * anim, currency, unitLabel)}
             </text>
             <text x={170} y={214} textAnchor="middle" fill={theme.accent} fontSize={15} fontWeight={700}>
-              {grossMarginPct}% MARGIN
+              {grossMarginPct}{effectiveMarginSuffix}
             </text>
           </svg>
         </div>
@@ -232,7 +254,7 @@ export const CostBreakdown: React.FC<CostBreakdownProps> = ({
                   </div>
                   <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
                     <span style={{ fontSize: 18, fontWeight: 800, color }}>
-                      {formatMoney(slice.amount * barSpring, currency)}
+                      {formatMoney(slice.amount * barSpring, currency, unitLabel)}
                     </span>
                     <span style={{ fontSize: 13, fontWeight: 700, color: theme.textMuted }}>
                       ({pct}%)
@@ -266,10 +288,10 @@ export const CostBreakdown: React.FC<CostBreakdownProps> = ({
       <div style={{ position: "relative", zIndex: 2, marginTop: 16 }}>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 13, fontWeight: 700, marginBottom: 6 }}>
           <span style={{ color: theme.accent }}>
-            COGS: {formatMoney(cogsTotal, currency)} ({100 - grossMarginPct}%)
+            {effectivePrimaryLabel}: {formatMoney(cogsTotal, currency, unitLabel)} ({100 - grossMarginPct}%)
           </span>
           <span style={{ color: theme.danger }}>
-            MARKUP: {formatMoney(markupTotal, currency)} ({grossMarginPct}%)
+            {effectiveSecondaryLabel}: {formatMoney(markupTotal, currency, unitLabel)} ({grossMarginPct}%)
           </span>
         </div>
         <div

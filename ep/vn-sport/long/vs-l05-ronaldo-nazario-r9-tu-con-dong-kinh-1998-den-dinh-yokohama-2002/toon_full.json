@@ -1,0 +1,2569 @@
+{
+  "id": "VS-L05",
+  "channel": "vn-sport",
+  "format": "long",
+  "era": "modern_sport",
+  "voiceMode": "storyteller",
+  "narratorVoice": "Hải Đăng",
+  "shortTopic": "Ronaldo Nazário",
+  "subtitleStyle": "floating",
+  "fps": 30,
+  "totalFrames": 17812,
+  "title": "Ronaldo Nazário: Từ Cơn Co Giật Paris 1998 Đến Đêm Tái Sinh Yokohama 2002",
+  "sourceCredit": "Hồ sơ bóng đá quốc tế · FIFA & UEFA · Sa Bàn 90'",
+  "english_terms": [],
+  "shortSlices": [
+    {
+      "id": "VS-L05-S01",
+      "targetDay": 1,
+      "title": "Tuổi Thơ Bento Ribeiro & Cơn Bão 44 Bàn Ở Cruzeiro",
+      "hookBanner": "TỪ SÂN FUTSAL RIO ĐẾN TUỔI 16 GÂY SỐT",
+      "startBeat": "b01",
+      "endBeat": "b07",
+      "ctaLine": "Xem trọn câu chuyện Ronaldo Nazário ở liên kết!"
+    },
+    {
+      "id": "VS-L05-S02",
+      "targetDay": 2,
+      "title": "PSV Eindhoven & Mùa Giải 47 Bàn Không Tưởng Tại Barcelona",
+      "hookBanner": "SIÊU PHẨM SOLO KHIẾN CẢ CAMP NOU ÔM ĐẦU",
+      "startBeat": "b08",
+      "endBeat": "b13",
+      "ctaLine": "Xem trọn câu chuyện Ronaldo Nazário ở liên kết!"
+    },
+    {
+      "id": "VS-L05-S03",
+      "targetDay": 3,
+      "title": "Inter Milan & Kỷ Lục Quả Bóng Vàng Trẻ Nhất Lịch Sử",
+      "hookBanner": "21 TUỔI ĐÃ THỐNG TRỊ CHÂU ÂU",
+      "startBeat": "b14",
+      "endBeat": "b17",
+      "ctaLine": "Xem trọn câu chuyện Ronaldo Nazário ở liên kết!"
+    },
+    {
+      "id": "VS-L05-S04",
+      "targetDay": 4,
+      "title": "Bí Ẩn Cơn Co Giật Trước Chung Kết Paris 1998",
+      "hookBanner": "TÊN BỊ GẠCH RỒI SỬA VỘI SÁT GIỜ KHAI CUỘC",
+      "startBeat": "b18",
+      "endBeat": "b22",
+      "ctaLine": "Xem trọn câu chuyện Ronaldo Nazário ở liên kết!"
+    },
+    {
+      "id": "VS-L05-S05",
+      "targetDay": 5,
+      "title": "Hai Ca Đứt Gân Bánh Chè & 730 Ngày Chiến Đấu Bóng Tối",
+      "hookBanner": "6 PHÚT TÁI XUẤT ĐỊNH MỆNH TẠI ROME",
+      "startBeat": "b23",
+      "endBeat": "b28",
+      "ctaLine": "Xem trọn câu chuyện Ronaldo Nazário ở liên kết!"
+    },
+    {
+      "id": "VS-L05-S06",
+      "targetDay": 6,
+      "title": "Tóc Cascão & Cú Đúp Hạ Oliver Kahn Ở Yokohama 2002",
+      "hookBanner": "8 BÀN THẮNG & MÀN TÁI SINH VĨ ĐẠI NHẤT",
+      "startBeat": "b29",
+      "endBeat": "b34",
+      "ctaLine": "Xem trọn câu chuyện Ronaldo Nazário ở liên kết!"
+    },
+    {
+      "id": "VS-L05-S07",
+      "targetDay": 7,
+      "title": "Real Madrid Galácticos, Hat-Trick Old Trafford & Di Sản R9",
+      "hookBanner": "TRÀNG PHÁO TAY CỦA CĐV MAN UNITED",
+      "startBeat": "b35",
+      "endBeat": "b42",
+      "ctaLine": "Xem trọn câu chuyện Ronaldo Nazário ở liên kết!"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "chapter": "Mở đầu",
+      "stage": "quote_night",
+      "worldStage": "sport_trophy_museum_gold",
+      "sceneVariant": "cin_hook_spotlight_quiz",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "sfx": "boom",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Đố bạn nhớ ra ngay trong ba giây nhé. Ai từng bị bác sĩ nghi ngờ không thể đi lại bình thường sau hai ca mổ gối kinh hoàng? Vậy mà chỉ hai năm sau, anh lại xé toang mành lưới nước Đức để nâng cúp vàng thế giới!",
+      "actors": [
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 950,
+          "scale": 1.66,
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "golden_ball",
+          "talk": true,
+          "showLabel": true,
+          "seed": 501,
+          "label": "Bí ẩn số 9"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "CÂU ĐỐ 3 GIÂY · SA BÀN 90'",
+        "title": "Ai Là Người Ngoài Hành Tinh?",
+        "body": "Hai lần đứt gân bánh chè · 8 bàn tại World Cup 2002"
+      },
+      "lines": [
+        {
+          "text": "Đố bạn nhớ ra ngay trong ba giây nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ai từng bị bác sĩ nghi ngờ không thể đi lại bình thường sau hai ca mổ gối kinh hoàng?",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Vậy mà chỉ hai năm sau, anh lại xé toang mành lưới nước Đức để nâng cúp vàng thế giới!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 466,
+      "startFrame": 0
+    },
+    {
+      "id": "b02",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lusail_gold_confetti",
+      "sceneVariant": "cin_radial_burst_revelation",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Đó chính là Ronaldo Nazário, chàng tiền đạo số chín mang biệt danh Người Ngoài Hành Tinh. Hôm nay, tụi mình cùng đi qua đỉnh cao điên rồ, cơn ác mộng tại Paris và màn tái sinh vĩ đại nhất lịch sử bóng đá ở Yokohama!",
+      "actors": [
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 960,
+          "scale": 1.84,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "talk": false,
+          "showLabel": true,
+          "seed": 502,
+          "label": "Ronaldo Nazário"
+        }
+      ],
+      "sportHero": {
+        "heroText": "O FENÔMENO!",
+        "eraTag": "WORLD CUP 1994 & 2002 · 2 QUẢ BÓNG VÀNG",
+        "subTag": "47 BÀN TẠI BARCA · 15 BÀN WORLD CUP · VUA PHÁ LƯỚI 2002",
+        "accentColor": "#FACC15",
+        "secondaryColor": "#15803D",
+        "crowdFlash": true
+      },
+      "lines": [
+        {
+          "text": "Đó chính là Ronaldo Nazário, chàng tiền đạo số chín mang biệt danh Người Ngoài Hành Tinh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hôm nay, tụi mình cùng đi qua đỉnh cao điên rồ, cơn ác mộng tại Paris và màn tái sinh vĩ đại nhất lịch sử bóng đá ở Yokohama!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 468,
+      "startFrame": 466
+    },
+    {
+      "id": "b03",
+      "chapter": "Mở đầu",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madrid_tactical_board",
+      "sceneVariant": "cin_dialogue_two_shot",
+      "shot": "chalkboard_sketch",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "narration": "Cuộc đời bóng đá của Ronaldo giống hệt một bộ phim hành động có sáu chương gay cấn. Từ khu phố nghèo Rio de Janeiro, bước lên đỉnh châu Âu, rơi xuống vực thẳm chấn thương rồi bùng nổ rực rỡ trên đất Nhật Bản.",
+      "actors": [],
+      "chalkboard": {
+        "title": "HÀNH TRÌNH RONALDO NAZÁRIO: 6 CHƯƠNG CUỘC ĐỜI",
+        "subtitle": "Sa Bàn 90' · Từ Bento Ribeiro đến huyền thoại Yokohama 2002",
+        "bullets": [
+          "Chương 1: Tuổi thơ Bento Ribeiro & cơn bão Cruzeiro 1993–94",
+          "Chương 2: PSV Eindhoven & mùa giải 47 bàn cùng Barcelona",
+          "Chương 3: Kỷ lục Inter Milan & Quả bóng vàng tuổi 21",
+          "Chương 4: Cơn co giật bí ẩn trước chung kết Paris 1998",
+          "Chương 5: Hai ca đứt gân bánh chè 1999–2000 & 2 năm bóng tối",
+          "Chương 6: Tóc Cascão, Yokohama 2002 & Dải Ngân Hà Real Madrid"
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "HLV Sa Bàn",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 503
+        }
+      },
+      "lines": [
+        {
+          "text": "Cuộc đời bóng đá của Ronaldo giống hệt một bộ phim hành động có sáu chương gay cấn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Từ khu phố nghèo Rio de Janeiro, bước lên đỉnh châu Âu, rơi xuống vực thẳm chấn thương rồi bùng nổ rực rỡ trên đất Nhật Bản.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 453,
+      "startFrame": 934
+    },
+    {
+      "id": "b04",
+      "chapter": "Chương 1 · Bento Ribeiro",
+      "stage": "quote_night",
+      "worldStage": "sport_funchal_harbor_dawn",
+      "sceneVariant": "chap_unrolling_silk_scroll",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "narration": "Chương một. Khu phố nghèo Bento Ribeiro và cậu bé mê sân bóng nhỏ.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 1 · 1976–1994",
+        "title": "Bento Ribeiro & Cruzeiro",
+        "subtitle": "Nơi tốc độ đường phố Brazil rèn ra sát thủ vòng cấm tuổi mười sáu"
+      },
+      "lines": [
+        {
+          "text": "Chương một.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Khu phố nghèo Bento Ribeiro và cậu bé mê sân bóng nhỏ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 132,
+      "startFrame": 1387
+    },
+    {
+      "id": "b05",
+      "chapter": "Chương 1 · Bento Ribeiro",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madeira_hill_alley",
+      "sceneVariant": "cin_high_angle_isolated",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Ronaldo sinh năm một nghìn chín trăm bảy mươi sáu tại vùng ngoại ô lao động Bento Ribeiro, thành phố Rio de Janeiro. Nhà nghèo đến mức anh từng phải nhường suất đi xe buýt để đủ tiền tập luyện ở câu lạc bộ trẻ.",
+      "actors": [
+        {
+          "preset": "r9_kid_rio",
+          "x": 910,
+          "scale": 1.38,
+          "mood": "thinking",
+          "action": "idle",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 505,
+          "label": "Ronaldo nhỏ"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "BENTO RIBEIRO · RIO DE JANEIRO",
+        "title": "Khởi Đầu Không Trải Hoa Hồng",
+        "body": "Sinh ngày 18/09/1976 · Vùng ngoại ô lao động phía Bắc Rio"
+      },
+      "lines": [
+        {
+          "text": "Ronaldo sinh năm một nghìn chín trăm bảy mươi sáu tại vùng ngoại ô lao động Bento Ribeiro, thành phố Rio de Janeiro.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhà nghèo đến mức anh từng phải nhường suất đi xe buýt để đủ tiền tập luyện ở câu lạc bộ trẻ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 457,
+      "startFrame": 1519
+    },
+    {
+      "id": "b06",
+      "chapter": "Chương 1 · Bento Ribeiro",
+      "stage": "atlas_studio",
+      "worldStage": "sport_rosario_brick_street",
+      "sceneVariant": "cin_sepia_memory_vignette",
+      "shot": "flashback_sepia",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "narration": "Thứ làm nên bước chân đảo như rang lạc của anh chính là sân bóng đá trong nhà. Trên mặt sàn nhỏ hẹp của Social Ramos rồi São Cristóvão, cậu bé răng thưa học cách tăng tốc từ số không chỉ trong một nhịp chạm.",
+      "actors": [
+        {
+          "preset": "r9_kid_rio",
+          "x": 760,
+          "scale": 1.36,
+          "mood": "happy",
+          "action": "run",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 506,
+          "label": "Sân futsal Rio"
+        },
+        {
+          "preset": "scout_notebook",
+          "x": 1220,
+          "scale": 1.32,
+          "mood": "shocked",
+          "action": "nod",
+          "prop": "book",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 507,
+          "label": "Tuyển trạch viên"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "BÍ MẬT ĐƯỜNG PHỐ",
+        "title": "Lò Luyện Futsal São Cristóvão",
+        "body": "Chơi trong không gian chật hẹp · Rèn phản xạ bứt tốc 1 nhịp"
+      },
+      "lines": [
+        {
+          "text": "Thứ làm nên bước chân đảo như rang lạc của anh chính là sân bóng đá trong nhà.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Trên mặt sàn nhỏ hẹp của Social Ramos rồi São Cristóvão, cậu bé răng thưa học cách tăng tốc từ số không chỉ trong một nhịp chạm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 451,
+      "startFrame": 1976
+    },
+    {
+      "id": "b07",
+      "chapter": "Chương 1 · Bento Ribeiro",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madeira_street_pitch",
+      "sceneVariant": "cin_pursuit_parallax_run",
+      "shot": "side_scroll_chase",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "whistle_short",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "narration": "Mười sáu tuổi, anh gia nhập Cruzeiro và lập tức gây náo loạn giải Brazil. Chỉ trong hai mùa bóng, cậu thiếu niên ghi bốn mươi bốn bàn sau bốn mươi bảy trận, khiến cả nước gọi anh là người kế thừa Pelé!",
+      "actors": [],
+      "chase": {
+        "runner": {
+          "preset": "r9_cruzeiro_1993",
+          "label": "Ronaldo (Cruzeiro)",
+          "mood": "happy",
+          "action": "run",
+          "prop": "football",
+          "seed": 508
+        },
+        "chaser": {
+          "preset": "journalist_mic",
+          "label": "Hậu vệ Brazil",
+          "mood": "sweat_panic",
+          "action": "run",
+          "prop": "none",
+          "seed": 509
+        },
+        "bannerText": "CRUZEIRO 1993–94: 44 BÀN / 47 TRẬN"
+      },
+      "lines": [
+        {
+          "text": "Mười sáu tuổi, anh gia nhập Cruzeiro và lập tức gây náo loạn giải Brazil.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ trong hai mùa bóng, cậu thiếu niên ghi bốn mươi bốn bàn sau bốn mươi bảy trận, khiến cả nước gọi anh là người kế thừa Pelé!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 439,
+      "startFrame": 2427
+    },
+    {
+      "id": "b08",
+      "chapter": "Chương 2 · PSV & Barcelona",
+      "stage": "quote_night",
+      "worldStage": "sport_lisbon_academy_gate",
+      "sceneVariant": "chap_parting_palace_doors",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "narration": "Chương hai. Cơn bão tuổi đôi mươi quét qua Hà Lan và Barcelona.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 2 · 1994–1997",
+        "title": "PSV & Cơn Bão 47 Bàn",
+        "subtitle": "Chinh phục châu Âu từ Eindhoven đến đêm phép màu Camp Nou"
+      },
+      "lines": [
+        {
+          "text": "Chương hai.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Cơn bão tuổi đôi mươi quét qua Hà Lan và Barcelona.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 132,
+      "startFrame": 2866
+    },
+    {
+      "id": "b09",
+      "chapter": "Chương 2 · PSV & Barcelona",
+      "stage": "atlas_studio",
+      "worldStage": "sport_grandma_courtyard_warm",
+      "sceneVariant": "cin_solitary_departure_walk",
+      "shot": "closeup_bust",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Mùa hè chín mươi bốn, Ronaldo theo chân Brazil lên ngôi vô địch World Cup tại Mỹ khi mới mười bảy tuổi. Dù chưa đá phút nào, việc ngồi cạnh đàn anh Romário và Bebeto đã đốt cháy khát khao bước ra thế giới.",
+      "actors": [
+        {
+          "preset": "r9_cruzeiro_1993",
+          "x": 960,
+          "scale": 1.62,
+          "mood": "thinking",
+          "action": "nod",
+          "prop": "ucl_trophy",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 510,
+          "label": "Tuổi 17 · WC 1994"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "MÙA HÈ NƯỚC MỸ · 1994",
+        "title": "Vô Địch Thế Giới Ở Tuổi 17",
+        "body": "Học hỏi bên cạnh Romário & Bebeto trước khi sang châu Âu"
+      },
+      "lines": [
+        {
+          "text": "Mùa hè chín mươi bốn, Ronaldo theo chân Brazil lên ngôi vô địch World Cup tại Mỹ khi mới mười bảy tuổi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dù chưa đá phút nào, việc ngồi cạnh đàn anh Romário và Bebeto đã đốt cháy khát khao bước ra thế giới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 447,
+      "startFrame": 2998
+    },
+    {
+      "id": "b10",
+      "chapter": "Chương 2 · PSV & Barcelona",
+      "stage": "atlas_studio",
+      "worldStage": "sport_sporting_alvalade_turf",
+      "sceneVariant": "cin_entrance_walk_meet",
+      "shot": "ots_left",
+      "transition": "pop_zoom",
+      "bgmMood": "playful",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Anh chọn PSV Eindhoven, đúng con đường mà Romário từng đi. Tại Hà Lan, hàng thủ đối phương gần như bất lực nhìn chàng trai mười tám tuổi lao đi như tàu cao tốc. Năm mươi bốn bàn sau năm mươi bảy trận là lời chào châu Âu.",
+      "actors": [
+        {
+          "preset": "r9_psv_1995",
+          "x": 740,
+          "scale": 1.44,
+          "mood": "smug",
+          "action": "siuuu",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 511,
+          "label": "PSV Eindhoven"
+        },
+        {
+          "preset": "scout_notebook",
+          "x": 1240,
+          "scale": 1.32,
+          "mood": "shocked",
+          "action": "point_up",
+          "prop": "magnifying_glass",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 512,
+          "label": "Các CLB lớn"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "HÀ LAN · 1994–1996",
+        "title": "54 Bàn Trong 57 Trận Cho PSV",
+        "body": "Vua phá lưới Hà Lan 1994–95 · Cúp Quốc gia Hà Lan 1996"
+      },
+      "lines": [
+        {
+          "text": "Anh chọn PSV Eindhoven, đúng con đường mà Romário từng đi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tại Hà Lan, hàng thủ đối phương gần như bất lực nhìn chàng trai mười tám tuổi lao đi như tàu cao tốc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm mươi bốn bàn sau năm mươi bảy trận là lời chào châu Âu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 486,
+      "startFrame": 3445
+    },
+    {
+      "id": "b11",
+      "chapter": "Chương 2 · PSV & Barcelona",
+      "stage": "atlas_studio",
+      "worldStage": "sport_press_conference_flash",
+      "sceneVariant": "edu_town_crier_proclamation",
+      "shot": "retro_tv_news",
+      "transition": "whip_left",
+      "bgmMood": "playful",
+      "sfx": "breaking_whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "narration": "Hè chín mươi sáu, Barcelona chi mức phí kỷ lục thế giới để mang anh về Camp Nou. Chỉ một mùa duy nhất dưới quyền huấn luyện viên Bobby Robson, Ronaldo tạo ra cơn địa chấn mà giới truyền thông chưa từng chứng kiến.",
+      "actors": [],
+      "tvNews": {
+        "anchor": {
+          "preset": "journalist_mic",
+          "label": "Bản tin La Liga 1996",
+          "mood": "shocked",
+          "action": "talk",
+          "prop": "none",
+          "seed": 513
+        },
+        "headline": "BARCA PHÁ KỶ LỤC THẾ GIỚI VÌ CHÀNG TRAI 19 TUỔI",
+        "ticker": "Mùa 1996–97: Ronaldo bùng nổ với 47 bàn sau 49 trận trên mọi đấu trường cùng Barcelona..."
+      },
+      "lines": [
+        {
+          "text": "Hè chín mươi sáu, Barcelona chi mức phí kỷ lục thế giới để mang anh về Camp Nou.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Chỉ một mùa duy nhất dưới quyền huấn luyện viên Bobby Robson, Ronaldo tạo ra cơn địa chấn mà giới truyền thông chưa từng chứng kiến.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 464,
+      "startFrame": 3931
+    },
+    {
+      "id": "b12",
+      "chapter": "Chương 2 · PSV & Barcelona",
+      "stage": "atlas_studio",
+      "worldStage": "sport_camp_nou_golden_turf",
+      "sceneVariant": "cin_low_angle_heroic",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Khoảnh khắc bất tử nhất diễn ra trước Compostela. Ronaldo cướp bóng từ giữa sân, vượt qua hàng loạt hậu vệ kéo áo xô đẩy rồi dứt điểm lạnh lùng. Ông Bobby Robson đứng bật dậy ôm đầu, thốt lên như đang nhìn thấy Pelé tái thế!",
+      "actors": [
+        {
+          "preset": "r9_barca_1996",
+          "x": 920,
+          "scale": 1.62,
+          "mood": "happy",
+          "action": "knee_slide",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 514,
+          "label": "Compostela 1996"
+        },
+        {
+          "preset": "sir_alex_ferguson",
+          "x": 1340,
+          "scale": 1.38,
+          "mood": "shocked",
+          "action": "panic_wave",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 515,
+          "label": "HLV đối thủ"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "ĐỈNH CAO TUỔI 20 · CAMP NOU",
+        "title": "Siêu Phẩm Solo Vào Lưới Compostela",
+        "body": "Vượt 5 cầu thủ từ giữa sân trong chưa đầy 11 giây"
+      },
+      "lines": [
+        {
+          "text": "Khoảnh khắc bất tử nhất diễn ra trước Compostela.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo cướp bóng từ giữa sân, vượt qua hàng loạt hậu vệ kéo áo xô đẩy rồi dứt điểm lạnh lùng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ông Bobby Robson đứng bật dậy ôm đầu, thốt lên như đang nhìn thấy Pelé tái thế!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 494,
+      "startFrame": 4395
+    },
+    {
+      "id": "b13",
+      "chapter": "Chương 2 · PSV & Barcelona",
+      "stage": "atlas_studio",
+      "worldStage": "sport_91_goals_scoreboard",
+      "sceneVariant": "cin_army_horizon_march",
+      "shot": "relation_graph",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Kết thúc mùa chín mươi sáu chín mươi bảy, anh ghi tới bốn mươi bảy bàn chỉ sau bốn mươi chín trận. Hai mươi tuổi, Ronaldo trở thành cầu thủ trẻ nhất lịch sử nhận danh hiệu Cầu thủ xuất sắc nhất thế giới của FIFA!",
+      "actors": [],
+      "relationGraph": {
+        "title": "MÙA GIẢI ĐIÊN RỒ 1996–97 TẠI BARCELONA",
+        "nodes": [
+          {
+            "id": "r9",
+            "label": "Ronaldo 20 tuổi",
+            "role": "47 bàn / 49 trận",
+            "x": 0.5,
+            "y": 0.5,
+            "color": "#1E3A8A",
+            "preset": "r9_barca_1996"
+          },
+          {
+            "id": "laliga",
+            "label": "Pichichi",
+            "role": "34 bàn La Liga",
+            "x": 0.18,
+            "y": 0.25,
+            "color": "#F59E0B"
+          },
+          {
+            "id": "shoe",
+            "label": "Chiếc Giày Vàng",
+            "role": "Châu Âu 1997",
+            "x": 0.82,
+            "y": 0.25,
+            "color": "#10B981"
+          },
+          {
+            "id": "fifa",
+            "label": "FIFA The Best",
+            "role": "Trẻ nhất lịch sử",
+            "x": 0.2,
+            "y": 0.78,
+            "color": "#DC2626"
+          },
+          {
+            "id": "cup",
+            "label": "Cup Winners' Cup",
+            "role": "Bàn quyết định",
+            "x": 0.8,
+            "y": 0.78,
+            "color": "#7C3AED"
+          }
+        ],
+        "edges": [
+          {
+            "from": "r9",
+            "to": "laliga",
+            "label": "Vua phá lưới"
+          },
+          {
+            "from": "r9",
+            "to": "shoe",
+            "label": "Dẫn đầu"
+          },
+          {
+            "from": "r9",
+            "to": "fifa",
+            "label": "20 tuổi"
+          },
+          {
+            "from": "r9",
+            "to": "cup",
+            "label": "Vô địch"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Kết thúc mùa chín mươi sáu chín mươi bảy, anh ghi tới bốn mươi bảy bàn chỉ sau bốn mươi chín trận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai mươi tuổi, Ronaldo trở thành cầu thủ trẻ nhất lịch sử nhận danh hiệu Cầu thủ xuất sắc nhất thế giới của FIFA!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 462,
+      "startFrame": 4889
+    },
+    {
+      "id": "b14",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "quote_night",
+      "worldStage": "sport_old_trafford_tunnel",
+      "sceneVariant": "chap_bronze_drum_shockwave",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "mystery",
+      "sfx": "gong",
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "narration": "Chương ba. Kỷ lục Inter Milan và cơn co giật bí ẩn trước chung kết Paris.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 3 · 1997–1998",
+        "title": "Inter Milan & Đêm Paris 1998",
+        "subtitle": "Từ Quả bóng vàng tuổi hai mươi mốt đến bi kịch khó hiểu nhất World Cup"
+      },
+      "lines": [
+        {
+          "text": "Chương ba.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Kỷ lục Inter Milan và cơn co giật bí ẩn trước chung kết Paris.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 132,
+      "startFrame": 5351
+    },
+    {
+      "id": "b15",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "atlas_studio",
+      "worldStage": "sport_portugal_red_tunnel",
+      "sceneVariant": "cin_peephole_eavesdrop",
+      "shot": "peephole_pov",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Chỉ sau một mùa giải, bất đồng hợp đồng khiến Ronaldo rời Tây Ban Nha sang Inter Milan với kỷ lục chuyển nhượng mới. Nước Ý lúc đó là pháo đài phòng ngự thép, nơi các hậu vệ sẵn sàng phạm lỗi không chút khoan nhượng.",
+      "actors": [
+        {
+          "preset": "r9_inter_1998",
+          "x": 960,
+          "scale": 1.56,
+          "mood": "smug",
+          "action": "freekick_stance",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 516,
+          "label": "Inter Milan #10"
+        }
+      ],
+      "peepholeLabel": "SERIE A 1997 · ĐẤU TRƯỜNG KHẮC NGHIỆT NHẤT",
+      "lines": [
+        {
+          "text": "Chỉ sau một mùa giải, bất đồng hợp đồng khiến Ronaldo rời Tây Ban Nha sang Inter Milan với kỷ lục chuyển nhượng mới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nước Ý lúc đó là pháo đài phòng ngự thép, nơi các hậu vệ sẵn sàng phạm lỗi không chút khoan nhượng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 470,
+      "startFrame": 5483
+    },
+    {
+      "id": "b16",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "atlas_studio",
+      "worldStage": "sport_ballon_dor_gala_2008",
+      "sceneVariant": "cin_closeup_dramatic_face",
+      "shot": "closeup_bust",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Vậy mà năm chín mươi bảy, ở tuổi hai mươi mốt, Ronaldo vẫn ôm trọn Quả bóng vàng châu Âu, lập kỷ lục trẻ nhất lịch sử chưa ai phá nổi. Nửa năm sau, anh còn nhảy múa qua thủ môn Lazio ở chung kết UEFA Cup ngay tại Paris!",
+      "actors": [
+        {
+          "preset": "r9_inter_1998",
+          "x": 960,
+          "scale": 1.68,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "golden_ball",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 517,
+          "label": "QBV 1997 · 21 tuổi"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "KỶ LỤC BẤT TỬ · 1997",
+        "title": "Quả Bóng Vàng Trẻ Nhất Lịch Sử",
+        "body": "21 tuổi 96 ngày · Vô địch UEFA Cup 1998 tại Paris"
+      },
+      "lines": [
+        {
+          "text": "Vậy mà năm chín mươi bảy, ở tuổi hai mươi mốt, Ronaldo vẫn ôm trọn Quả bóng vàng châu Âu, lập kỷ lục trẻ nhất lịch sử chưa ai phá nổi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nửa năm sau, anh còn nhảy múa qua thủ môn Lazio ở chung kết UEFA Cup ngay tại Paris!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 476,
+      "startFrame": 5953
+    },
+    {
+      "id": "b17",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "atlas_studio",
+      "worldStage": "sport_el_clasico_night_clash",
+      "sceneVariant": "cin_comic_3strip_a",
+      "shot": "comic_triptych",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "narration": "Mùa hè chín mươi tám, cả thế giới chờ Ronaldo đăng quang cùng tuyển Brazil ở Pháp. Anh ghi bốn bàn, kiến tạo rực sáng và đưa đội tuyển áo vàng xanh thẳng tiến đến trận chung kết ngày mười hai tháng bảy.",
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#15803D",
+          "caption": "Vòng bảng · Bùng nổ tốc độ",
+          "actors": [
+            {
+              "preset": "r9_brazil_2002_cascao",
+              "label": "Brazil 1998",
+              "mood": "happy",
+              "action": "run",
+              "prop": "football",
+              "seed": 518
+            }
+          ]
+        },
+        {
+          "bgColor": "#1D4ED8",
+          "caption": "Bán kết vs Hà Lan · Ghi bàn",
+          "actors": [
+            {
+              "preset": "r9_inter_1998",
+              "label": "4 bàn thắng",
+              "mood": "smug",
+              "action": "siuuu",
+              "prop": "football",
+              "seed": 519
+            }
+          ]
+        },
+        {
+          "bgColor": "#0F172A",
+          "caption": "Chung kết · Chờ đợi đối đầu Zidane",
+          "actors": [
+            {
+              "preset": "zagallo_coach",
+              "label": "HLV Zagallo",
+              "mood": "thinking",
+              "action": "nod",
+              "prop": "tactics_board",
+              "seed": 520
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "Mùa hè chín mươi tám, cả thế giới chờ Ronaldo đăng quang cùng tuyển Brazil ở Pháp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh ghi bốn bàn, kiến tạo rực sáng và đưa đội tuyển áo vàng xanh thẳng tiến đến trận chung kết ngày mười hai tháng bảy.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 441,
+      "startFrame": 6429
+    },
+    {
+      "id": "b18",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lisbon_dorm_night",
+      "sceneVariant": "cin_memorial_lantern_tribute",
+      "shot": "wide_stage",
+      "transition": "flash",
+      "bgmMood": "solemn",
+      "sfx": "boom",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Nhưng đúng vài giờ trước giờ bóng lăn, bi kịch ập đến trong phòng nghỉ. Ronaldo bất ngờ lên cơn co giật dữ dội, đồng đội Roberto Carlos hoảng loạn kêu cứu. Mọi người tưởng anh đã không thể ra sân tối hôm đó.",
+      "actors": [
+        {
+          "preset": "r9_inter_1998",
+          "x": 760,
+          "scale": 1.38,
+          "mood": "sweat_panic",
+          "action": "shrug",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 521,
+          "label": "Buổi chiều 12/07"
+        },
+        {
+          "preset": "doctor_specialist",
+          "x": 1180,
+          "scale": 1.44,
+          "mood": "shocked",
+          "action": "panic_wave",
+          "prop": "book",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 522,
+          "label": "Đội y tế Brazil"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "BÍ ẨN PHÒNG KHÁCH SẠN · 1998",
+        "title": "Cơn Co Giật Vài Giờ Trước Trận",
+        "body": "Bác sĩ lập tức đưa đi kiểm tra · Bầu không khí hoảng loạn"
+      },
+      "lines": [
+        {
+          "text": "Nhưng đúng vài giờ trước giờ bóng lăn, bi kịch ập đến trong phòng nghỉ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo bất ngờ lên cơn co giật dữ dội, đồng đội Roberto Carlos hoảng loạn kêu cứu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mọi người tưởng anh đã không thể ra sân tối hôm đó.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 460,
+      "startFrame": 6870
+    },
+    {
+      "id": "b19",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "atlas_studio",
+      "worldStage": "sport_buenos_aires_parade",
+      "sceneVariant": "edu_hanging_wooden_plaques",
+      "shot": "timeline_scroll",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Biên bản đội hình ban đầu thậm chí không có tên Ronaldo. Thế nhưng sát giờ khai cuộc, anh bước thẳng vào phòng thay đồ đòi đá chính. Danh sách được sửa vội, và cả sân vận động nín thở nhìn bóng ma mang áo số chín.",
+      "actors": [],
+      "timeline": {
+        "title": "CHUỖI GIỜ PHÚT HỖN LOẠN NGÀY 12/07/1998",
+        "nodes": [
+          {
+            "year": "14:00",
+            "label": "Cơn co giật",
+            "detail": "Xảy ra tại khách sạn sau bữa trưa"
+          },
+          {
+            "year": "19:45",
+            "label": "Danh sách đầu",
+            "detail": "Tên Ronaldo bị gạch khỏi đội hình"
+          },
+          {
+            "year": "20:15",
+            "label": "Trở lại sân",
+            "detail": "Huấn luyện viên Zagallo điền lại tên",
+            "isHighlight": true
+          },
+          {
+            "year": "21:00",
+            "label": "Khai cuộc",
+            "detail": "Đá chính trong trạng thái rã rời"
+          }
+        ],
+        "host": {
+          "preset": "zagallo_coach",
+          "label": "HLV Zagallo",
+          "mood": "sweat_panic",
+          "action": "point_up",
+          "prop": "whistle",
+          "seed": 523
+        }
+      },
+      "lines": [
+        {
+          "text": "Biên bản đội hình ban đầu thậm chí không có tên Ronaldo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế nhưng sát giờ khai cuộc, anh bước thẳng vào phòng thay đồ đòi đá chính.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Danh sách được sửa vội, và cả sân vận động nín thở nhìn bóng ma mang áo số chín.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 472,
+      "startFrame": 7330
+    },
+    {
+      "id": "b20",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "atlas_studio",
+      "worldStage": "sport_old_trafford_floodlights",
+      "sceneVariant": "edu_three_pillars_temple",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "narration": "Trên sân Stade de France, Pháp thắng giòn giã ba không nhờ cú đúp đánh đầu của Zidane. Ronaldo chơi nhạt nhòa như người mất hồn suốt chín mươi phút, và những tin đồn thuyết âm mưu bùng lên suốt hàng thập kỷ sau.",
+      "actors": [
+        {
+          "preset": "zidane_coach_suit",
+          "x": 660,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 524,
+          "label": "Zidane (Pháp)"
+        },
+        {
+          "preset": "r9_inter_1998",
+          "x": 1220,
+          "scale": 1.42,
+          "mood": "sad",
+          "action": "bow",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 525,
+          "label": "Ronaldo (Brazil)"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "STADE DE FRANCE · 1998",
+        "title": "Pháp 3–0 Brazil Đêm Ác Mộng",
+        "body": "Dù thua chung kết, Ronaldo vẫn nhận Quả bóng vàng WC 1998"
+      },
+      "lines": [
+        {
+          "text": "Trên sân Stade de France, Pháp thắng giòn giã ba không nhờ cú đúp đánh đầu của Zidane.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo chơi nhạt nhòa như người mất hồn suốt chín mươi phút, và những tin đồn thuyết âm mưu bùng lên suốt hàng thập kỷ sau.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 460,
+      "startFrame": 7802
+    },
+    {
+      "id": "b21",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "atlas_studio",
+      "worldStage": "sport_wembley_2011_night",
+      "sceneVariant": "cin_thought_cloud_left",
+      "shot": "thought_bubble",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Khi rời nước Pháp, Ronaldo tự hứa sẽ trở lại đòi lại món nợ với lịch sử. Anh không ngờ rằng ở phía trước, cơn bão tồi tệ nhất đời mình thậm chí còn chưa bắt đầu.",
+      "actors": [],
+      "thought": {
+        "thinker": {
+          "preset": "r9_inter_1998",
+          "label": "Ronaldo (1998)",
+          "mood": "sad",
+          "action": "idle",
+          "prop": "none",
+          "seed": 526
+        },
+        "dreamActor": {
+          "preset": "r9_brazil_2002_cascao",
+          "label": "World Cup 2002",
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "seed": 527
+        },
+        "bubbleText": "Tôi nhất định sẽ trở lại mạnh mẽ hơn vào năm 2002!",
+        "bubbleStyle": "dream"
+      },
+      "lines": [
+        {
+          "text": "Khi rời nước Pháp, Ronaldo tự hứa sẽ trở lại đòi lại món nợ với lịch sử.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh không ngờ rằng ở phía trước, cơn bão tồi tệ nhất đời mình thậm chí còn chưa bắt đầu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 358,
+      "startFrame": 8262
+    },
+    {
+      "id": "b22",
+      "chapter": "Chương 3 · Inter & Paris 1998",
+      "stage": "atlas_studio",
+      "worldStage": "sport_camp_nou_corner_flag",
+      "sceneVariant": "edu_circular_sundial_clock",
+      "shot": "split_vs",
+      "transition": "whip_right",
+      "bgmMood": "tense",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Từ biểu tượng bất khả chiến bại của Barcelona và Inter, cơ thể Ronaldo bỗng bị kéo căng quá giới hạn. Tốc độ siêu nhân tạo ra áp lực khổng lồ lên chính đôi đầu gối của chàng tiền đạo hai mươi ba tuổi.",
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#DBEAFE",
+        "rightBg": "#FEE2E2",
+        "leftTitle": "BARCA · TỐC ĐỘ SIÊU PHÀM",
+        "rightTitle": "INTER · ÁP LỰC ĐẦU GỐI",
+        "badgeText": "1999",
+        "leftActor": {
+          "preset": "r9_barca_1996",
+          "label": "Bứt tốc điên rồ",
+          "mood": "happy",
+          "action": "run",
+          "prop": "football",
+          "seed": 528
+        },
+        "rightActor": {
+          "preset": "r9_inter_1998",
+          "label": "Quá tải gân gối",
+          "mood": "sweat_panic",
+          "action": "shrug",
+          "prop": "none",
+          "seed": 529
+        }
+      },
+      "lines": [
+        {
+          "text": "Từ biểu tượng bất khả chiến bại của Barcelona và Inter, cơ thể Ronaldo bỗng bị kéo căng quá giới hạn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Tốc độ siêu nhân tạo ra áp lực khổng lồ lên chính đôi đầu gối của chàng tiền đạo hai mươi ba tuổi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 437,
+      "startFrame": 8620
+    },
+    {
+      "id": "b23",
+      "chapter": "Chương 4 · Hai Ca Mổ Gối",
+      "stage": "quote_night",
+      "worldStage": "sport_lisbon_heart_clinic",
+      "sceneVariant": "chap_turning_folio_page",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "solemn",
+      "sfx": "gong",
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "narration": "Chương bốn. Hai lần đứt gân bánh chè và hai năm chìm trong bóng tối.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 4 · 1999–2001",
+        "title": "Hai Ca Mổ Gối Định Mệnh",
+        "subtitle": "Sáu phút tái xuất định mệnh tại Rome và cuộc chiến sinh tử với cơ thể"
+      },
+      "lines": [
+        {
+          "text": "Chương bốn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Hai lần đứt gân bánh chè và hai năm chìm trong bóng tối.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 132,
+      "startFrame": 9057
+    },
+    {
+      "id": "b24",
+      "chapter": "Chương 4 · Hai Ca Mổ Gối",
+      "stage": "atlas_studio",
+      "worldStage": "sport_rosario_hormone_clinic",
+      "sceneVariant": "edu_pyramid_hierarchy",
+      "shot": "wide_stage",
+      "transition": "whip_left",
+      "bgmMood": "solemn",
+      "sfx": "boom",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Tháng mười một năm chín mươi chín, trong trận gặp Lecce, Ronaldo rách một phần gân bánh chè đầu gối phải. Phẫu thuật xong, anh kiên trì tập phục hồi suốt năm tháng để chờ ngày trở lại trận chung kết Cúp nước Ý.",
+      "actors": [
+        {
+          "preset": "r9_inter_1998",
+          "x": 700,
+          "scale": 1.4,
+          "mood": "sad",
+          "action": "nod",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 530,
+          "label": "Ca mổ thứ nhất"
+        },
+        {
+          "preset": "doctor_specialist",
+          "x": 1220,
+          "scale": 1.46,
+          "mood": "thinking",
+          "action": "point_up",
+          "prop": "book",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 531,
+          "label": "Bác sĩ Gérard Saillant"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "21/11/1999 · INTER vs LECCE",
+        "title": "Rách Gân Bánh Chè Gối Phải",
+        "body": "Nghỉ thi đấu 5 tháng · Đặt cược mọi hy vọng vào tháng 4/2000"
+      },
+      "lines": [
+        {
+          "text": "Tháng mười một năm chín mươi chín, trong trận gặp Lecce, Ronaldo rách một phần gân bánh chè đầu gối phải.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phẫu thuật xong, anh kiên trì tập phục hồi suốt năm tháng để chờ ngày trở lại trận chung kết Cúp nước Ý.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 457,
+      "startFrame": 9189
+    },
+    {
+      "id": "b25",
+      "chapter": "Chương 4 · Hai Ca Mổ Gối",
+      "stage": "atlas_studio",
+      "worldStage": "sport_maracana_2014_rain",
+      "sceneVariant": "cin_ots_right_counter",
+      "shot": "ots_right",
+      "transition": "pop_zoom",
+      "bgmMood": "solemn",
+      "sfx": "boom",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "narration": "Đêm mười hai tháng tư năm hai nghìn tại sân Olimpico Rome, anh vào sân từ ghế dự bị. Đúng sáu phút sau, trong một pha đảo chân quen thuộc không ai chạm vào, đầu gối phải phát ra tiếng nổ khô khốc rồi gập ngược hoàn toàn.",
+      "actors": [
+        {
+          "preset": "r9_inter_1998",
+          "x": 980,
+          "scale": 1.54,
+          "mood": "sweat_panic",
+          "action": "squeeze",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 532,
+          "label": "Phút thứ 6 · Rome"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "12/04/2000 · ĐỊNH MỆNH OLIMPICO",
+        "title": "Đứt Hoàn Toàn Gân Bánh Chè",
+        "body": "Chỉ 6 phút sau khi vào sân · Cả sân vận động chết lặng"
+      },
+      "lines": [
+        {
+          "text": "Đêm mười hai tháng tư năm hai nghìn tại sân Olimpico Rome, anh vào sân từ ghế dự bị.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đúng sáu phút sau, trong một pha đảo chân quen thuộc không ai chạm vào, đầu gối phải phát ra tiếng nổ khô khốc rồi gập ngược hoàn toàn.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 478,
+      "startFrame": 9646
+    },
+    {
+      "id": "b26",
+      "chapter": "Chương 4 · Hai Ca Mổ Gối",
+      "stage": "atlas_studio",
+      "worldStage": "sport_metlife_2016_tears",
+      "sceneVariant": "cin_foreground_prop_macro",
+      "shot": "closeup_bust",
+      "transition": "cut",
+      "bgmMood": "solemn",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Hình ảnh Ronaldo ôm mặt khóc nức nở trên cáng cứu thương ám ảnh cả thế giới bóng đá. Ngay cả các bác sĩ hàng đầu cũng bi quan, thì thầm rằng phép màu lắm thì anh chỉ có thể đi dạo bình thường cùng gia đình.",
+      "actors": [
+        {
+          "preset": "r9_inter_1998",
+          "x": 940,
+          "scale": 1.66,
+          "mood": "sad",
+          "action": "bow",
+          "prop": "none",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 533,
+          "label": "Nước mắt năm 2000"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "PHẪU THUẬT LẦN HAI · PARIS",
+        "title": "Nỗi Sợ Không Bao Giờ Chạy Lại",
+        "body": "Mất gần 2 năm rời xa sân cỏ · Sự nghiệp treo sợi tóc"
+      },
+      "lines": [
+        {
+          "text": "Hình ảnh Ronaldo ôm mặt khóc nức nở trên cáng cứu thương ám ảnh cả thế giới bóng đá.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngay cả các bác sĩ hàng đầu cũng bi quan, thì thầm rằng phép màu lắm thì anh chỉ có thể đi dạo bình thường cùng gia đình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 449,
+      "startFrame": 10124
+    },
+    {
+      "id": "b27",
+      "chapter": "Chương 4 · Hai Ca Mổ Gối",
+      "stage": "atlas_studio",
+      "worldStage": "sport_carrington_rain_drill",
+      "sceneVariant": "cin_outro_1",
+      "shot": "sport_hero_stage",
+      "transition": "flash",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Suốt hai năm trời, Ronaldo tập vật lý trị liệu tám tiếng mỗi ngày, nhiều lần đau đến mức muốn bỏ cuộc. Nhưng rồi anh tự tập đi lại từng bước nhỏ, biến đôi chân chắp vá thành cỗ máy sẵn sàng cho canh bạc cuối cùng!",
+      "actors": [
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 960,
+          "scale": 1.76,
+          "mood": "angry",
+          "action": "freekick_stance",
+          "prop": "football",
+          "talk": false,
+          "showLabel": true,
+          "seed": 534,
+          "label": "Ý chí thép"
+        }
+      ],
+      "sportHero": {
+        "heroText": "KHÔNG BỎ CUỘC!",
+        "eraTag": "730 NGÀY PHỤC HỒI · 2000–2002",
+        "subTag": "CHẤP NHẬN TỪ BỎ MỘT PHẦN TỐC ĐỘ ĐỂ LẤY LẠI ĐỈNH CAO",
+        "accentColor": "#38BDF8",
+        "secondaryColor": "#FACC15",
+        "crowdFlash": false
+      },
+      "lines": [
+        {
+          "text": "Suốt hai năm trời, Ronaldo tập vật lý trị liệu tám tiếng mỗi ngày, nhiều lần đau đến mức muốn bỏ cuộc.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nhưng rồi anh tự tập đi lại từng bước nhỏ, biến đôi chân chắp vá thành cỗ máy sẵn sàng cho canh bạc cuối cùng!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 464,
+      "startFrame": 10573
+    },
+    {
+      "id": "b28",
+      "chapter": "Chương 4 · Hai Ca Mổ Gối",
+      "stage": "atlas_studio",
+      "worldStage": "sport_barca_locker_tactics",
+      "sceneVariant": "edu_myth_vs_truth_stamp",
+      "shot": "metaphor_scale",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "narration": "Nhiều người tưởng World Cup hai nghìn lẻ hai có lại Ronaldo của thời Barcelona. Thực tế hoàn toàn khác: anh nặng hơn, ít chạy bứt tốc dài hơn, nhưng lại đọc khoảng trống và dứt điểm sắc bén như một bác sĩ phẫu thuật.",
+      "actors": [],
+      "scaleMetaphor": {
+        "title": "SỰ TIẾN HÓA CỦA RONALDO SAU 2 CA MỔ",
+        "leftLabel": "Tốc độ hoang dã tuổi 20",
+        "rightLabel": "Bản năng sát thủ lạnh lùng 2002",
+        "tilt": -14
+      },
+      "lines": [
+        {
+          "text": "Nhiều người tưởng World Cup hai nghìn lẻ hai có lại Ronaldo của thời Barcelona.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thực tế hoàn toàn khác: anh nặng hơn, ít chạy bứt tốc dài hơn, nhưng lại đọc khoảng trống và dứt điểm sắc bén như một bác sĩ phẫu thuật.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 470,
+      "startFrame": 11037
+    },
+    {
+      "id": "b29",
+      "chapter": "Chương 5 · Đỉnh Yokohama 2002",
+      "stage": "quote_night",
+      "worldStage": "sport_lusail_golden_exterior",
+      "sceneVariant": "chap_parting_mountain_mist",
+      "shot": "chapter_card",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "gong",
+      "camera": {
+        "mode": "wide",
+        "dolly": "none"
+      },
+      "narration": "Chương năm. Kiểu tóc kỳ dị Cascão và đêm chung kết rực cháy tại Yokohama.",
+      "actors": [],
+      "chapterCard": {
+        "kicker": "CHƯƠNG 5 · WORLD CUP 2002",
+        "title": "Đêm Yokohama Bất Tử",
+        "subtitle": "Tám bàn thắng, mái tóc hình tam giác và hai nhát kiếm hạ gục Oliver Kahn"
+      },
+      "lines": [
+        {
+          "text": "Chương năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Kiểu tóc kỳ dị Cascão và đêm chung kết rực cháy tại Yokohama.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 132,
+      "startFrame": 11507
+    },
+    {
+      "id": "b30",
+      "chapter": "Chương 5 · Đỉnh Yokohama 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_argentina_training_dawn",
+      "sceneVariant": "cin_torchlight_whisper",
+      "shot": "wide_stage",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Trước giải đấu trên đất Hàn Quốc và Nhật Bản, huấn luyện viên Scolari đặt trọn niềm tin vào bộ ba chữ R huyền thoại. Ronaldo đá cao nhất, phía sau có Rivaldo và chàng trai trẻ Ronaldinho tiếp đạn không ngừng.",
+      "actors": [
+        {
+          "preset": "scolari_coach",
+          "x": 580,
+          "scale": 1.38,
+          "mood": "smug",
+          "action": "coach_tactic",
+          "prop": "tactics_board",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 535,
+          "label": "HLV Scolari"
+        },
+        {
+          "preset": "ronaldinho_barca",
+          "x": 960,
+          "scale": 1.38,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 536,
+          "label": "Ronaldinho"
+        },
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 1340,
+          "scale": 1.46,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "football",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 537,
+          "label": "Ronaldo R9"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "BỘ BA 3R · BRAZIL 2002",
+        "title": "Ronaldo · Rivaldo · Ronaldinho",
+        "body": "Thắng cả 7 trận · Ghi tổng cộng 18 bàn tại World Cup 2002"
+      },
+      "lines": [
+        {
+          "text": "Trước giải đấu trên đất Hàn Quốc và Nhật Bản, huấn luyện viên Scolari đặt trọn niềm tin vào bộ ba chữ R huyền thoại.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo đá cao nhất, phía sau có Rivaldo và chàng trai trẻ Ronaldinho tiếp đạn không ngừng.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 453,
+      "startFrame": 11639
+    },
+    {
+      "id": "b31",
+      "chapter": "Chương 5 · Đỉnh Yokohama 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lusail_kickoff_lights",
+      "sceneVariant": "cin_split_vs_clash",
+      "shot": "spotlight_stage",
+      "transition": "flash",
+      "bgmMood": "playful",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Trước trận bán kết gặp Thổ Nhĩ Kỳ, báo chí đồng loạt soi chấn thương háng của Ronaldo. Thế là anh cạo trọc đầu, chỉ chừa đúng mảng tóc tam giác phía trước kiểu Cascão. Ngay lập tức, cả thế giới quên mất chấn thương mà chỉ bàn về quả đầu quái dị!",
+      "actors": [
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 960,
+          "scale": 1.72,
+          "mood": "smug",
+          "action": "shrug",
+          "prop": "football",
+          "facing": 1,
+          "talk": true,
+          "showLabel": true,
+          "seed": 538,
+          "label": "Tóc Cascão 2002"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "CHIÊU TÂM LÝ THIÊN TÀI",
+        "title": "Tại Sao Anh Cạo Kiểu Tóc Cascão?",
+        "body": "Đánh lạc hướng báo chí khỏi chấn thương háng & để con dễ nhận ra trên TV"
+      },
+      "lines": [
+        {
+          "text": "Trước trận bán kết gặp Thổ Nhĩ Kỳ, báo chí đồng loạt soi chấn thương háng của Ronaldo.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Thế là anh cạo trọc đầu, chỉ chừa đúng mảng tóc tam giác phía trước kiểu Cascão.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ngay lập tức, cả thế giới quên mất chấn thương mà chỉ bàn về quả đầu quái dị!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 537,
+      "startFrame": 12092
+    },
+    {
+      "id": "b32",
+      "chapter": "Chương 5 · Đỉnh Yokohama 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_moscow_2008_rain_pitch",
+      "sceneVariant": "cin_comic_3strip_b",
+      "shot": "comic_triptych",
+      "transition": "whip_left",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "narration": "Đêm ba mươi tháng sáu năm hai nghìn lẻ hai tại Yokohama, trận chung kết trong mơ diễn ra. Đối diện Ronaldo là Oliver Kahn, bức tường thép mới lọt lưới đúng một bàn suốt cả giải đấu.",
+      "actors": [],
+      "panels": [
+        {
+          "bgColor": "#1E293B",
+          "caption": "Oliver Kahn · Mới thua đúng 1 bàn",
+          "actors": [
+            {
+              "preset": "oliver_kahn_2002",
+              "label": "Thủ môn Kahn",
+              "mood": "angry",
+              "action": "idle",
+              "prop": "football",
+              "seed": 539
+            }
+          ]
+        },
+        {
+          "bgColor": "#15803D",
+          "caption": "Phút 67 · Đá bồi mở tỷ số 1–0",
+          "actors": [
+            {
+              "preset": "r9_brazil_2002_cascao",
+              "label": "Ronaldo R9",
+              "mood": "happy",
+              "action": "run",
+              "prop": "football",
+              "seed": 540
+            }
+          ]
+        },
+        {
+          "bgColor": "#CA8A04",
+          "caption": "Phút 79 · Cứa lòng 2–0 hạ gục Đức",
+          "actors": [
+            {
+              "preset": "r9_brazil_2002_cascao",
+              "label": "Cú đúp lịch sử",
+              "mood": "smug",
+              "action": "siuuu",
+              "prop": "football",
+              "seed": 541
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "text": "Đêm ba mươi tháng sáu năm hai nghìn lẻ hai tại Yokohama, trận chung kết trong mơ diễn ra.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Đối diện Ronaldo là Oliver Kahn, bức tường thép mới lọt lưới đúng một bàn suốt cả giải đấu.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 399,
+      "startFrame": 12629
+    },
+    {
+      "id": "b33",
+      "chapter": "Chương 5 · Đỉnh Yokohama 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_moscow_penalty_spot",
+      "sceneVariant": "cin_silhouette_ridge",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "tense",
+      "sfx": "boom",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Phút sáu mươi bảy, cú sút của Rivaldo khiến Kahn ói bóng, Ronaldo ập vào sút tung nóc lưới. Mười hai phút sau, chính anh cứa lòng hiểm hóc ấn định chiến thắng hai không, xóa sạch bóng ma đêm Paris bốn năm trước!",
+      "actors": [
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 720,
+          "scale": 1.54,
+          "mood": "happy",
+          "action": "knee_slide",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 542,
+          "label": "Số 9 · 2 bàn thắng"
+        },
+        {
+          "preset": "oliver_kahn_2002",
+          "x": 1240,
+          "scale": 1.48,
+          "mood": "sad",
+          "action": "bow",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 543,
+          "label": "Oliver Kahn"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "30/06/2002 · YOKOHAMA",
+        "title": "Brazil 2–0 Đức · Pentacampeão",
+        "body": "Vua phá lưới với 8 bàn — kỷ lục cao nhất kể từ Gerd Müller 1970"
+      },
+      "lines": [
+        {
+          "text": "Phút sáu mươi bảy, cú sút của Rivaldo khiến Kahn ói bóng, Ronaldo ập vào sút tung nóc lưới.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Mười hai phút sau, chính anh cứa lòng hiểm hóc ấn định chiến thắng hai không, xóa sạch bóng ma đêm Paris bốn năm trước!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 460,
+      "startFrame": 13028
+    },
+    {
+      "id": "b34",
+      "chapter": "Chương 5 · Đỉnh Yokohama 2002",
+      "stage": "atlas_studio",
+      "worldStage": "sport_lusail_penalty_drama",
+      "sceneVariant": "cin_court_judgment_dais",
+      "shot": "court_tribunal",
+      "transition": "pop_zoom",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Kết thúc giải, Ronaldo đoạt Chiếc giày vàng với tám bàn thắng, cùng Brazil lên ngôi vô địch thế giới lần thứ năm. Phán quyết của lịch sử quá rõ ràng: không có màn tái sinh nào vĩ đại hơn Yokohama hai nghìn lẻ hai!",
+      "actors": [],
+      "tribunal": {
+        "judge": {
+          "preset": "coach_host_sport",
+          "label": "Lịch sử World Cup",
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "whistle",
+          "seed": 544
+        },
+        "accused": {
+          "preset": "r9_brazil_2002_cascao",
+          "label": "Ronaldo 2002",
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "ucl_trophy",
+          "seed": 545
+        },
+        "headline": "MÀN TÁI SINH VĨ ĐẠI NHẤT BÓNG ĐÁ THẾ GIỚI",
+        "verdictBadge": "8 BÀN · VÔ ĐỊCH WC"
+      },
+      "lines": [
+        {
+          "text": "Kết thúc giải, Ronaldo đoạt Chiếc giày vàng với tám bàn thắng, cùng Brazil lên ngôi vô địch thế giới lần thứ năm.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Phán quyết của lịch sử quá rõ ràng: không có màn tái sinh nào vĩ đại hơn Yokohama hai nghìn lẻ hai!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 464,
+      "startFrame": 13488
+    },
+    {
+      "id": "b35",
+      "chapter": "Chương 6 · Real Madrid & Di sản",
+      "stage": "quote_night",
+      "worldStage": "sport_bernabeu_unveiling_white",
+      "sceneVariant": "cin_ots_left_confrontation",
+      "shot": "timeline_scroll",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "narration": "Ngay sau đỉnh cao Nhật Bản, Real Madrid đưa anh về ghép cùng Zidane, Figo và Beckham thành Dải Ngân Hà. Năm năm ở Bernabéu, anh vô địch La Liga và ghi tròn một trăm lẻ bốn bàn sau một trăm bảy mươi bảy trận.",
+      "actors": [],
+      "timeline": {
+        "title": "HÀNH TRÌNH DẢI NGÂN HÀ REAL MADRID (2002–2007)",
+        "nodes": [
+          {
+            "year": "2002",
+            "label": "QBV thứ hai",
+            "detail": "Chính thức gia nhập Real Madrid"
+          },
+          {
+            "year": "2003",
+            "label": "Old Trafford",
+            "detail": "Hat-trick được CĐV MU vỗ tay",
+            "isHighlight": true
+          },
+          {
+            "year": "2003",
+            "label": "La Liga",
+            "detail": "Vô địch Tây Ban Nha đầu tiên"
+          },
+          {
+            "year": "2007",
+            "label": "104 bàn",
+            "detail": "Khép lại 177 trận áo trắng"
+          }
+        ],
+        "host": {
+          "preset": "r9_real_madrid_2003",
+          "label": "Galácticos #9",
+          "mood": "smug",
+          "action": "point_up",
+          "prop": "golden_ball",
+          "seed": 546
+        }
+      },
+      "lines": [
+        {
+          "text": "Ngay sau đỉnh cao Nhật Bản, Real Madrid đưa anh về ghép cùng Zidane, Figo và Beckham thành Dải Ngân Hà.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Năm năm ở Bernabéu, anh vô địch La Liga và ghi tròn một trăm lẻ bốn bàn sau một trăm bảy mươi bảy trận.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 451,
+      "startFrame": 13952
+    },
+    {
+      "id": "b36",
+      "chapter": "Chương 6 · Real Madrid & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_pep_chalkboard_room",
+      "sceneVariant": "edu_horizontal_bar_race",
+      "shot": "animated_chart_host",
+      "transition": "whip_right",
+      "bgmMood": "playful",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Nhìn lại những con số ghi bàn ở các câu lạc bộ thời đỉnh cao, bạn sẽ thấy sự đáng sợ của Người Ngoài Hành Tinh. Dù luôn chiến đấu với chấn thương, hiệu suất của anh ở Cruzeiro, PSV và Barca gần như đạt mốc một bàn mỗi trận!",
+      "actors": [],
+      "chartHost": {
+        "title": "SỐ BÀN THẮNG CỦA RONALDO TẠI CÁC CÂU LẠC BỘ LỚN",
+        "subtitle": "Tổng hợp mọi đấu trường chính thức trong sự nghiệp đỉnh cao",
+        "bars": [
+          {
+            "label": "Real Madrid (177 trận)",
+            "value": 104,
+            "display": "104 bàn",
+            "color": "#F59E0B",
+            "highlight": true
+          },
+          {
+            "label": "Inter Milan (99 trận)",
+            "value": 59,
+            "display": "59 bàn",
+            "color": "#2563EB"
+          },
+          {
+            "label": "PSV Eindhoven (57 trận)",
+            "value": 54,
+            "display": "54 bàn",
+            "color": "#DC2626"
+          },
+          {
+            "label": "Barcelona (49 trận)",
+            "value": 47,
+            "display": "47 bàn",
+            "color": "#7C3AED"
+          },
+          {
+            "label": "Cruzeiro (47 trận)",
+            "value": 44,
+            "display": "44 bàn",
+            "color": "#0EA5E9"
+          }
+        ],
+        "host": {
+          "preset": "coach_host_sport",
+          "label": "Thống kê R9",
+          "mood": "happy",
+          "action": "talk",
+          "prop": "tactics_board",
+          "talk": true,
+          "seed": 547
+        }
+      },
+      "lines": [
+        {
+          "text": "Nhìn lại những con số ghi bàn ở các câu lạc bộ thời đỉnh cao, bạn sẽ thấy sự đáng sợ của Người Ngoài Hành Tinh.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Dù luôn chiến đấu với chấn thương, hiệu suất của anh ở Cruzeiro, PSV và Barca gần như đạt mốc một bàn mỗi trận!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 484,
+      "startFrame": 14403
+    },
+    {
+      "id": "b37",
+      "chapter": "Chương 6 · Real Madrid & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_madrid_midnight_gym",
+      "sceneVariant": "edu_iceberg_surface_vs_root",
+      "shot": "ots_left",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Một trong những đêm tôn vinh đẹp nhất sự nghiệp diễn ra tại Old Trafford năm hai nghìn lẻ ba. Ronaldo lập hat-trick nhấn chìm Manchester United, và cả sân vận động đối thủ đứng dậy vỗ tay tiễn anh rời sân.",
+      "actors": [
+        {
+          "preset": "r9_real_madrid_2003",
+          "x": 680,
+          "scale": 1.48,
+          "mood": "happy",
+          "action": "nod",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 548,
+          "label": "Hat-trick 2003"
+        },
+        {
+          "preset": "sir_alex_ferguson",
+          "x": 1240,
+          "scale": 1.42,
+          "mood": "thinking",
+          "action": "raise_flag",
+          "prop": "none",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 549,
+          "label": "CĐV Old Trafford"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "23/04/2003 · CHAMPIONS LEAGUE",
+        "title": "Tràng Pháo Tay Tại Old Trafford",
+        "body": "Khán giả Man United đứng dậy vỗ tay cho hat-trick của đối thủ"
+      },
+      "lines": [
+        {
+          "text": "Một trong những đêm tôn vinh đẹp nhất sự nghiệp diễn ra tại Old Trafford năm hai nghìn lẻ ba.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Ronaldo lập hat-trick nhấn chìm Manchester United, và cả sân vận động đối thủ đứng dậy vỗ tay tiễn anh rời sân.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 447,
+      "startFrame": 14887
+    },
+    {
+      "id": "b38",
+      "chapter": "Chương 6 · Real Madrid & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_newells_dirt_pitch",
+      "sceneVariant": "cin_map_expedition_b",
+      "shot": "sport_tactical_pitch",
+      "transition": "pop_zoom",
+      "bgmMood": "tense",
+      "sfx": "stadium_swell",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Điểm độc nhất của Ronaldo trên sa bàn là khả năng xuyên phá trung lộ không cần đồng đội hỗ trợ. Anh kéo lệch trung vệ sang biên, đảo chân nhử thủ môn ngồi xuống đất rồi nhẹ nhàng đưa bóng vào lưới trống.",
+      "actors": [],
+      "sportPitch": {
+        "title": "VŨ KHÍ PHÁ VỠ TRUNG LỘ CỦA SỐ 9 RONALDO",
+        "formation": "REAL 4-2-3-1",
+        "kicker": "BÍ MẬT ĐẢO CHÂN QUA THỦ MÔN",
+        "takeaway": "Zidane chọc khe trung lộ — Ronaldo bứt tốc xé toang cặp trung vệ!",
+        "statBig": "R9 SOLO",
+        "homeColor": "#F8FAFC",
+        "awayColor": "#DC2626",
+        "zones": [
+          {
+            "x": 42,
+            "y": 30,
+            "w": 24,
+            "h": 40,
+            "label": "KHOẢNG TRỐNG",
+            "color": "#38BDF8"
+          },
+          {
+            "x": 76,
+            "y": 26,
+            "w": 22,
+            "h": 48,
+            "label": "ĐẢO CHÂN",
+            "color": "#FACC15"
+          }
+        ],
+        "players": [
+          {
+            "number": "9",
+            "label": "Ronaldo",
+            "team": "home",
+            "from": [
+              58,
+              48
+            ],
+            "to": [
+              88,
+              48
+            ],
+            "highlight": true
+          },
+          {
+            "number": "5",
+            "label": "Zidane",
+            "team": "home",
+            "from": [
+              44,
+              52
+            ],
+            "to": [
+              56,
+              46
+            ]
+          },
+          {
+            "number": "10",
+            "label": "Figo",
+            "team": "home",
+            "from": [
+              58,
+              22
+            ],
+            "to": [
+              74,
+              24
+            ]
+          },
+          {
+            "number": "4",
+            "label": "Trung vệ",
+            "team": "away",
+            "from": [
+              72,
+              40
+            ],
+            "to": [
+              76,
+              58
+            ]
+          },
+          {
+            "number": "1",
+            "label": "Thủ môn",
+            "team": "away",
+            "from": [
+              92,
+              50
+            ],
+            "to": [
+              88,
+              56
+            ]
+          }
+        ],
+        "arrows": [
+          {
+            "from": [
+              46,
+              52
+            ],
+            "to": [
+              66,
+              48
+            ],
+            "color": "#38BDF8",
+            "style": "pass"
+          },
+          {
+            "from": [
+              66,
+              48
+            ],
+            "to": [
+              88,
+              48
+            ],
+            "color": "#FACC15",
+            "style": "run"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "text": "Điểm độc nhất của Ronaldo trên sa bàn là khả năng xuyên phá trung lộ không cần đồng đội hỗ trợ.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh kéo lệch trung vệ sang biên, đảo chân nhử thủ môn ngồi xuống đất rồi nhẹ nhàng đưa bóng vào lưới trống.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 443,
+      "startFrame": 15334
+    },
+    {
+      "id": "b39",
+      "chapter": "Chương 6 · Real Madrid & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_eight_ballons_hall",
+      "sceneVariant": "edu_domino_chain_cascade",
+      "shot": "split_vs",
+      "transition": "whip_right",
+      "bgmMood": "warm",
+      "sfx": "pop",
+      "camera": {
+        "mode": "wide",
+        "dolly": "out"
+      },
+      "narration": "Dù chưa từng chạm tay vào cúp Champions League và từng dính thêm chấn thương gối trái ở AC Milan, di sản của Ronaldo vẫn đứng riêng một cõi. Anh khiến cả một thế hệ tiền đạo sau này phải học theo từng cú đảo chân của mình.",
+      "actors": [],
+      "splitVs": {
+        "leftBg": "#FEF3C7",
+        "rightBg": "#E0F2FE",
+        "leftTitle": "NHỮNG GÌ ANH ĐÃ CHINH PHỤC",
+        "rightTitle": "ĐIỀU DUY NHẤT CÒN THIẾU",
+        "badgeText": "DI SẢN",
+        "leftActor": {
+          "preset": "r9_brazil_2002_cascao",
+          "label": "2 World Cup · 2 QBV",
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "golden_ball",
+          "seed": 550
+        },
+        "rightActor": {
+          "preset": "r9_real_madrid_2003",
+          "label": "Chưa có cúp C1",
+          "mood": "thinking",
+          "action": "shrug",
+          "prop": "none",
+          "seed": 551
+        }
+      },
+      "lines": [
+        {
+          "text": "Dù chưa từng chạm tay vào cúp Champions League và từng dính thêm chấn thương gối trái ở AC Milan, di sản của Ronaldo vẫn đứng riêng một cõi.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Anh khiến cả một thế hệ tiền đạo sau này phải học theo từng cú đảo chân của mình.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 482,
+      "startFrame": 15777
+    },
+    {
+      "id": "b40",
+      "chapter": "Chương 6 · Real Madrid & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_berlin_2015_confetti",
+      "sceneVariant": "edu_tug_of_war_forces",
+      "shot": "wide_stage",
+      "transition": "cut",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_left"
+      },
+      "narration": "Năm hai nghìn lẻ mười một, anh giải nghệ trong màu áo Corinthians với sáu mươi hai bàn cho tuyển Brazil và mười lăm bàn ở các kỳ World Cup. Rất nhiều ngôi sao giành danh hiệu hơn anh, nhưng cảm xúc bùng nổ thuần khiết thì hiếm ai sánh kịp.",
+      "actors": [
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 960,
+          "scale": 1.56,
+          "mood": "happy",
+          "action": "bow",
+          "prop": "golden_ball",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 552,
+          "label": "62 bàn tuyển Brazil"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "NGÀY CHIA TAY · 14/02/2011",
+        "title": "62 Bàn Cho Brazil · 15 Bàn World Cup",
+        "body": "Kỷ lục gia ghi bàn World Cup suốt 8 năm (2006–2014)"
+      },
+      "lines": [
+        {
+          "text": "Năm hai nghìn lẻ mười một, anh giải nghệ trong màu áo Corinthians với sáu mươi hai bàn cho tuyển Brazil và mười lăm bàn ở các kỳ World Cup.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Rất nhiều ngôi sao giành danh hiệu hơn anh, nhưng cảm xúc bùng nổ thuần khiết thì hiếm ai sánh kịp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 516,
+      "startFrame": 16259
+    },
+    {
+      "id": "b41",
+      "chapter": "Chương 6 · Real Madrid & Di sản",
+      "stage": "atlas_studio",
+      "worldStage": "sport_messi_horizon_twilight",
+      "sceneVariant": "edu_horizontal_road_timeline",
+      "shot": "ots_right",
+      "transition": "whip_left",
+      "bgmMood": "warm",
+      "sfx": "whoosh",
+      "camera": {
+        "mode": "wide",
+        "dolly": "pan_right"
+      },
+      "narration": "Bài học lớn nhất từ cuộc đời Ronaldo không nằm ở đôi chân nhanh như chớp. Nó nằm ở việc khi mọi bác sĩ nói bạn đã hết thời, bạn vẫn có thể tự vẽ lại cách chơi của mình để bước lên đỉnh thế giới thêm một lần nữa.",
+      "actors": [
+        {
+          "preset": "r9_kid_rio",
+          "x": 640,
+          "scale": 1.38,
+          "mood": "happy",
+          "action": "run",
+          "prop": "football",
+          "facing": 1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 553,
+          "label": "Cậu bé Rio"
+        },
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 1240,
+          "scale": 1.5,
+          "mood": "happy",
+          "action": "point_up",
+          "prop": "ucl_trophy",
+          "facing": -1,
+          "talk": false,
+          "showLabel": true,
+          "seed": 554,
+          "label": "Huyền thoại Yokohama"
+        }
+      ],
+      "card": {
+        "type": "chronicle",
+        "kicker": "BÀI HỌC LỚN NHẤT · SA BÀN 90'",
+        "title": "Đỉnh Cao Là Dám Đứng Dậy Từ Tro Tàn",
+        "body": "Chấn thương có thể lấy đi tốc độ · Không thể lấy đi bản lĩnh"
+      },
+      "lines": [
+        {
+          "text": "Bài học lớn nhất từ cuộc đời Ronaldo không nằm ở đôi chân nhanh như chớp.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nó nằm ở việc khi mọi bác sĩ nói bạn đã hết thời, bạn vẫn có thể tự vẽ lại cách chơi của mình để bước lên đỉnh thế giới thêm một lần nữa.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 460,
+      "startFrame": 16775
+    },
+    {
+      "id": "b42",
+      "chapter": "Chương 6 · Real Madrid & Di sản",
+      "stage": "sunset_memorial",
+      "worldStage": "sport_legacy_sunset_pitch",
+      "sceneVariant": "cin_outro_split_finale",
+      "shot": "spotlight_stage",
+      "transition": "iris",
+      "bgmMood": "warm",
+      "sfx": "stadium_swell",
+      "camera": {
+        "mode": "wide",
+        "dolly": "in"
+      },
+      "narration": "Cảm ơn bạn đã đi cùng Sa Bàn chín mươi phút qua câu chuyện khó tin của Ronaldo Nazário. Nếu bạn cũng mê những pha đảo chân huyền thoại của số chín, hãy thả tim và đăng ký kênh nhé. Và hãy bình luận khoảnh khắc R chín bạn nhớ nhất, là mùa Barcelona hay đêm Yokohama!",
+      "actors": [
+        {
+          "preset": "coach_host_sport",
+          "x": 740,
+          "scale": 1.44,
+          "mood": "happy",
+          "action": "raise_flag",
+          "prop": "whistle",
+          "talk": true,
+          "showLabel": true,
+          "seed": 555,
+          "label": "Sa Bàn 90'"
+        },
+        {
+          "preset": "r9_brazil_2002_cascao",
+          "x": 1180,
+          "scale": 1.5,
+          "mood": "happy",
+          "action": "trophy_lift",
+          "prop": "golden_ball",
+          "talk": false,
+          "showLabel": true,
+          "seed": 556,
+          "label": "Ronaldo R9"
+        }
+      ],
+      "card": {
+        "type": "memorial",
+        "kicker": "HẸN GẶP LẠI Ở SA BÀN 90'",
+        "title": "Thả Tim · Đăng Ký · Bình Luận",
+        "body": "Barca 1996–97 hay đêm Yokohama 2002 — bạn chọn đỉnh cao nào?"
+      },
+      "lines": [
+        {
+          "text": "Cảm ơn bạn đã đi cùng Sa Bàn chín mươi phút qua câu chuyện khó tin của Ronaldo Nazário.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Nếu bạn cũng mê những pha đảo chân huyền thoại của số chín, hãy thả tim và đăng ký kênh nhé.",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.24
+        },
+        {
+          "text": "Và hãy bình luận khoảnh khắc R chín bạn nhớ nhất, là mùa Barcelona hay đêm Yokohama!",
+          "voice": "Hải Đăng",
+          "pauseAfter": 0.42
+        }
+      ],
+      "durationFrames": 577,
+      "startFrame": 17235
+    }
+  ]
+}

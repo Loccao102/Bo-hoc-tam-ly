@@ -191,6 +191,12 @@
         "subtitle": "BÁN TẤT CẢ VẪN CHƯA ĐỦ SUẤT SƯU",
         "currency": "VND",
         "retailPrice": 270,
+        "unitLabel": " xu",
+        "totalLabel": "SUẤT SƯU THÂN",
+        "badgeLabel": "TỶ LỆ GOM",
+        "marginSuffix": "% CÒN THIẾU",
+        "primarySummaryLabel": "ĐÃ BÁN CON & KHOAI",
+        "secondarySummaryLabel": "CÒN THIẾU",
         "slices": [
           {
             "label": "Bán bé Tý (7 tuổi) + ổ chó non",

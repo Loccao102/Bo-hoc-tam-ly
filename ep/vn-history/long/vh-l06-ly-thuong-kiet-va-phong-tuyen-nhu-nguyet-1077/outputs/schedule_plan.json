@@ -1,0 +1,168 @@
+{
+  "long_hub_id": "VH-L06",
+  "long_hub_title": "Lý Thường Kiệt 1077: Cú Đánh Phủ Đầu Sang Tận Đất Tống Và Đêm Sông Như Nguyệt Lịch Sử",
+  "channel": "vn-history",
+  "rollout_strategy": "Day 1: Long 16:9 + Short #1; Days 2-7: 1 Short/day driving viewers to Long Hub",
+  "total_shorts": 7,
+  "total_days": 7,
+  "days": [
+    {
+      "day": 1,
+      "items": [
+        {
+          "day": 1,
+          "slot": "primary",
+          "type": "long",
+          "format": "16:9",
+          "composition": "ToonLong-16x9",
+          "id": "VH-L06",
+          "title": "Lý Thường Kiệt 1077: Cú Đánh Phủ Đầu Sang Tận Đất Tống Và Đêm Sông Như Nguyệt Lịch Sử",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\toon_full.json",
+          "role": "Hub video dài (nguồn traffic chính từ toàn bộ Shorts)"
+        },
+        {
+          "day": 1,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L06-S01",
+          "slice_id": "VH-L06-S01",
+          "title": "Đoán trong 3 giây: Vị tướng nào đọc Nam Quốc Sơn Hà giữa đêm sương?",
+          "hook_banner": "SÔNG NÚI NƯỚC NAM VUA NAM Ở!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S01\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S01\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 48.19,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L06"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "items": [
+        {
+          "day": 2,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L06-S02",
+          "slice_id": "VH-L06-S02",
+          "title": "Vì sao Lý Thường Kiệt dám đánh phủ đầu thẳng sang tận đất Tống năm 1075?",
+          "hook_banner": "NGỒI YÊN ĐỢI GIẶC HAY ĐÁNH CHẶN TRƯỚC?",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S02\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S02\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 42.3,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L06"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "items": [
+        {
+          "day": 3,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L06-S03",
+          "slice_id": "VH-L06-S03",
+          "title": "42 ngày vây hãm Ung Châu và cú đốt sạch kho lương làm Tống chậm 1 năm",
+          "hook_banner": "BẺ GÃY HẬU CẦN GIẶC NGAY TRÊN ĐẤT GIẶC!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S03\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S03\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 34.98,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L06"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "items": [
+        {
+          "day": 4,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L06-S04",
+          "slice_id": "VH-L06-S04",
+          "title": "Phòng tuyến sông Như Nguyệt: Lũy đất tre 100 km chặn đứng 10 vạn quân Tống",
+          "hook_banner": "BỨC TƯỜNG THÉP TRƯỚC CỬA NGÕ THĂNG LONG!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S04\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S04\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 70.33,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L06"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "items": [
+        {
+          "day": 5,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L06-S05",
+          "slice_id": "VH-L06-S05",
+          "title": "Đêm sông Như Nguyệt: Bài thơ thần xé toạc sương mù đánh gục quân Tống",
+          "hook_banner": "ĐÒN TÂM LÝ CHIẾN ĐỈNH CAO NĂM 1077!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S05\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S05\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 57.24,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L06"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "items": [
+        {
+          "day": 6,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L06-S06",
+          "slice_id": "VH-L06-S06",
+          "title": "Dùng biện sĩ bàn hòa: Vì sao thắng lớn mà Lý Thường Kiệt vẫn mở lối thoát?",
+          "hook_banner": "NƯỚC CỜ NGOẠI GIAO CỨU HÀNG VẠN SINH MẠNG!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S06\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S06\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 56.18,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L06"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "items": [
+        {
+          "day": 7,
+          "slot": "funnel_short",
+          "type": "short",
+          "format": "9:16",
+          "composition": "ToonShort-9x16",
+          "id": "VH-L06-S07",
+          "slice_id": "VH-L06-S07",
+          "title": "3 bài học vượt thời gian từ phòng tuyến sông Như Nguyệt năm 1077",
+          "hook_banner": "BẢN LĨNH ĐẠI VIỆT TỪ LÝ ĐẾN TRẦN!",
+          "toon_json": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S07\\toon.json",
+          "publish_meta": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\bo-hoc-tam-ly\\ep\\vn-history\\long\\vh-l06-ly-thuong-kiet-va-phong-tuyen-nhu-nguyet-1077\\shorts\\VH-L06-S07\\outputs\\publish_meta.json",
+          "estimated_duration_sec": 47.02,
+          "audio_mode": "sliced_from_long",
+          "links_to_long_id": "VH-L06"
+        }
+      ]
+    }
+  ]
+}

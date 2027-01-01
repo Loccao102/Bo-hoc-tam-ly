@@ -1,0 +1,73 @@
+{
+  "episode_id": "VH-L06",
+  "channel": "vn-history",
+  "format": "long",
+  "duration_sec": 429.65,
+  "duration_minutes_rounded": 7,
+  "default_title": "Lý Thường Kiệt 1077: Cú Đánh Phủ Đầu Sang Tận Đất Tống Và Đêm Sông Như Nguyệt Lịch Sử",
+  "hot_title_variants": [
+    "Lý Thường Kiệt 1077: Cú Đánh Phủ Đầu Sang Tận Đất Tống Và Đêm Sông Như Nguyệt Lịch Sử",
+    "Giải oan lịch sử: Sự thật ít ai kể về Lý Thường Kiệt 1077 (7 phút)",
+    "Vì sao sách giáo khoa chỉ kể một nửa về Lý Thường Kiệt 1077?",
+    "Bò xuyên không về chứng kiến toàn bộ Lý Thường Kiệt 1077 trong 7 phút!"
+  ],
+  "pinned_comment": "Nếu là bạn sống ở thời Lý Thường Kiệt 1077, bạn sẽ chọn phương án nào? Bình luận bên dưới cho Bò biết nhé!",
+  "source_credit": "Chính sử: Đại Việt Sử Ký Toàn Thư · Bò Học Lịch Sử",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Mở đầu"
+    },
+    {
+      "time": "00:44",
+      "seconds": 43.5,
+      "label": "Chương 1: Cơn Bão Phương Bắc & Thế Cờ Nhà Lý"
+    },
+    {
+      "time": "01:43",
+      "seconds": 103.3,
+      "label": "Chương 2: 1075 — Tiên Phát Chế Nhân"
+    },
+    {
+      "time": "01:51",
+      "seconds": 110.77,
+      "label": "Chương 2: Năm 1075 — Tiên Phát Chế Nhân, Đánh Phủ Đầu Đất Tống"
+    },
+    {
+      "time": "02:51",
+      "seconds": 171.13,
+      "label": "Chương 3: Phòng Tuyến Sông Như Nguyệt"
+    },
+    {
+      "time": "02:58",
+      "seconds": 178.4,
+      "label": "Chương 3: Năm 1077 — Phòng Tuyến Thép Trên Sông Như Nguyệt"
+    },
+    {
+      "time": "04:04",
+      "seconds": 244.0,
+      "label": "Chương 4: Đêm Sông Như Nguyệt"
+    },
+    {
+      "time": "04:11",
+      "seconds": 251.3,
+      "label": "Chương 4: Đói Khát, Dịch Bệnh & Đêm Sông Như Nguyệt Dậy Sóng"
+    },
+    {
+      "time": "05:24",
+      "seconds": 323.83,
+      "label": "Chương 5: Dùng Biện Sĩ Bàn Hòa"
+    },
+    {
+      "time": "05:31",
+      "seconds": 331.1,
+      "label": "Chương 5: Dùng Biện Sĩ Bàn Hòa — Nước Cờ Ngoại Giao Đỉnh Cao"
+    },
+    {
+      "time": "06:27",
+      "seconds": 386.6,
+      "label": "Kết luận"
+    }
+  ]
+}

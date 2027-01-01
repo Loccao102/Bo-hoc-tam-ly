@@ -1,0 +1,84 @@
+{
+  "id": "WI-S03",
+  "channel": "what-if-3d",
+  "format": "short",
+  "brand": "What If 3D",
+  "voice": "Hải Đăng",
+  "voice_speed": 1.12,
+  "title": "Điều Gì Xảy Ra Nếu Oxy Trên Trái Đất Tăng Gấp Đôi Trong 60 Giây?",
+  "next_hook": "Tập tiếp theo: Điều gì xảy ra nếu Mặt Trăng tiến sát Trái Đất gấp năm lần?",
+  "beats": [
+    {
+      "id": "b01",
+      "kicker": "GIẢ LẬP 3D · OXY 42%",
+      "headline": "Nếu Oxy Trái Đất Đột Ngột Tăng Gấp Đôi Trong 60 Giây?",
+      "stat": "21% → 42% O₂",
+      "sfx_cue": "space_pulse",
+      "narration": "Điều gì xảy ra nếu ngay lúc này, lượng oxy trong khí quyển đột ngột tăng gấp đôi lên bốn mươi hai phần trăm? Không khí nặng hơn hẳn, tầng ôzôn dày lên nhanh chóng, và cả hành tinh xanh lập tức sáng rực khác thường.",
+      "bob_script": "scenes/b01_earth_oxygen_bloom.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b02",
+      "kicker": "GIÂY 5 · KỶ THAN ĐÁ TRỞ LẠI",
+      "headline": "Côn Trùng Khổng Lồ Như Chim Săn Mồi Sẽ Tiến Hóa Lại",
+      "stat": "SẢI CÁNH 70 CM",
+      "sfx_cue": "wind_rush",
+      "narration": "Vào kỷ Than Đá cách đây ba trăm triệu năm, oxy chỉ ở mức ba mươi lăm phần trăm thôi mà chuồn chuồn cổ đại đã sải cánh bằng con diều hâu. Với bốn mươi hai phần trăm oxy, côn trùng thở qua ống khí sẽ bùng nổ kích thước khổng lồ.",
+      "bob_script": "scenes/b02_carboniferous_dragonfly.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b03",
+      "kicker": "GIÂY 15 · HỎA HOẠN KHÔNG THỂ DẬP",
+      "headline": "Cành Cây Ẩm Cũng Bốc Cháy Như Xăng",
+      "stat": "CHÁY BÙNG × 3",
+      "sfx_cue": "asteroid_rumble",
+      "narration": "Đáng sợ nhất chính là lửa. Khi oxy vượt bốn mươi phần trăm, cả gỗ ẩm lẫn cỏ xanh cũng trở nên cực kỳ dễ bắt lửa. Chỉ một tia sét nhỏ có thể thổi bùng những đám cháy rừng dữ dội, đến cả nước dập lửa cũng gần như bất lực.",
+      "bob_script": "scenes/b03_wildfire_ignition.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b04",
+      "kicker": "GIÂY 30 · NGỘ ĐỘC OXY",
+      "headline": "Thứ Cứu Sống Bạn Bỗng Trở Thành Chất Độc",
+      "stat": "HYPEROXIA",
+      "sfx_cue": "space_pulse",
+      "narration": "Oxy nuôi sống con người, nhưng quá nhiều lại hóa thành thuốc độc. Áp suất oxy cao sinh ra hàng loạt gốc tự do phá hủy màng tế bào phổi và hệ thần kinh, gây chóng mặt, co giật và tổn thương hô hấp chỉ sau vài giờ hít thở.",
+      "bob_script": "scenes/b04_hyperoxia_oxygen_bubbles.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b05",
+      "kicker": "GIÂY 45 · BẦU TRỜI & HÀNG KHÔNG",
+      "headline": "Trời Xanh Thẳm Hơn, Máy Bay Cất Cánh Nhanh Hơn",
+      "stat": "MẬT ĐỘ KHÍ TĂNG",
+      "sfx_cue": "wind_rush",
+      "narration": "Trên cao, phân tử oxy nặng hơn nitơ nên không khí đặc hơn, giúp cánh máy bay tạo lực nâng lớn hơn và cất cánh ngắn hơn. Ánh sáng tán xạ Rayleigh cũng khiến bầu trời rực xanh hơn hẳn, còn động cơ xăng lại nóng rát nguy hiểm.",
+      "bob_script": "scenes/b05_aviation_blue_sky_storm.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b06",
+      "kicker": "GIÂY 60 · TRÁI ĐẤT DỊU LẠI",
+      "headline": "Bình Minh Yên Ả Khi Oxy Trở Về Mốc 21%",
+      "stat": "21% CÂN BẰNG",
+      "sfx_cue": "ocean_roar",
+      "narration": "Khi sáu mươi giây khép lại và oxy hạ về hai mươi mốt phần trăm, mặt đất lại dịu yên dưới ánh bình minh. Sự sống tồn tại được nhờ một sự cân bằng mong manh đến khó tin. Nếu thấy thú vị, hãy thả tim, đăng ký kênh và bình luận kịch bản bạn muốn tụi mình giả lập tiếp theo nhé!",
+      "bob_script": "scenes/b06_sunrise_recovery_earth.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    }
+  ]
+}

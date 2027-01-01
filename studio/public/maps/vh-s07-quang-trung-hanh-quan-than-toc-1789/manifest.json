@@ -1,0 +1,22 @@
+{
+  "b02": {
+    "src": "maps/vh-s07-quang-trung-hanh-quan-than-toc-1789/b02_relief.jpg",
+    "bounds": [
+      78.75,
+      0.0,
+      135.0,
+      40.9799
+    ],
+    "zoom": 5
+  },
+  "b05": {
+    "src": "maps/vh-s07-quang-trung-hanh-quan-than-toc-1789/b05_relief.jpg",
+    "bounds": [
+      98.4375,
+      13.9234,
+      112.5,
+      27.05913
+    ],
+    "zoom": 7
+  }
+}

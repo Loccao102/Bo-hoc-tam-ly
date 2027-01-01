@@ -1,0 +1,42 @@
+# WI-S03 Beat 03 (9:16): Raging forest wildfire — 3 DISTINCT asymmetric flame plumes, cracked charred bark logs, billowing dark smoke & warm ground firelight
+smooth(28)
+world(top="#0f0c12", horizon="#7a2409", bottom="#160502", strength=1.05, fog=0.022, fog_height=18, fog_color="#4d1a08")
+u = frame / max(1, frames)
+
+# Opaque billowing crimson-amber smoke-choked wildfire sky behind ridge
+bg_sky = load("quad_uv.obj") | scale(18.0, 1.0, 22.0) | move(0, 13.5, 5.2) | mat("neon", texture="wildfire_sky_bg.jpg", emission=0.95, roughness=1.0)
+
+# Scorched glowing forest floor with procedural ember fissures & bump
+ground_mesh = terrain(28, 28, 2.4, res=96, seed=42, octaves=5, scale=5.0, flat=(0, 1.5, 4.0)) | move(0, 3.0, -0.45) | mat("plastic", texture="charred_soil_tex.jpg", bump_tex="charred_soil_bump.jpg", bump=0.95, roughness=0.84)
+
+# Blackened cracked alligator-char pine trunks & gnarled limbs (ZERO plain brown cylinders!)
+_trunk = cyl(0.24, 10.2, segs=16) | mat("wood", texture="charred_bark_tex.jpg", bump_tex="charred_bark_bump.jpg", bump=1.0, roughness=0.92)
+inst(_trunk, name="pines_fg", at=[(-2.6, 0.6, 4.4), (2.7, 1.1, 4.5), (-3.8, 3.9, 4.6), (3.5, 4.4, 4.5), (-1.7, 6.8, 4.9), (1.9, 7.2, 4.8)])
+_branch = cyl(0.075, 2.6, axis=x, segs=10) | mat("wood", texture="charred_bark_tex.jpg", bump_tex="charred_bark_bump.jpg", bump=0.95, roughness=0.92)
+inst(_branch, name="branches", at=[(-1.8, 0.6, 3.8), (1.9, 1.1, 4.2), (-2.9, 3.9, 5.1), (2.7, 4.4, 4.8)], rot=[(0, -22, 12), (0, 24, -10), (0, -26, 8), (0, 19, -14)])
+
+# Fallen charred alligator-bark logs glowing inside deep ember cracks!
+_log = cyl(0.21, 3.1, axis=x, segs=16) | mat("wood", texture="charred_bark_tex.jpg", bump_tex="charred_bark_bump.jpg", bump=1.0, roughness=0.90)
+inst(_log, name="logs", at=[(-1.15, 0.65, 0.16), (1.25, 1.85, 0.19)], rot=[(0, 7, -26), (0, -5, 22)])
+
+# THREE COMPLETELY DISTINCT asymmetric volumetric flame plumes at varied widths, heights, lean & depths!
+flick = sin(u * 18.0) * 0.16
+f_a = load("quad_uv.obj") | scale(5.4, 1.0, 5.8) | rot(0, -10, -8) | move(-0.95, 2.4, 2.35 + flick) | mat("neon", texture="wildfire_flame_a_rgba.png", emission=4.2, roughness=1.0)
+f_b = load("quad_uv.obj") | scale(3.9, 1.0, 7.2) | rot(0, 14, 12) | move(0.95, 3.1, 3.05 - flick * 0.8) | mat("neon", texture="wildfire_flame_b_rgba.png", emission=4.6, roughness=1.0)
+f_c = load("quad_uv.obj") | scale(6.8, 1.0, 3.8) | rot(0, 4, -2) | move(0.15, 1.5, 1.55 + flick * 0.5) | mat("neon", texture="wildfire_flame_c_rgba.png", emission=3.8, roughness=1.0)
+f_far = load("quad_uv.obj") | scale(7.4, 1.0, 6.8) | rot(0, -4, 6) | move(-0.3, 5.6, 3.65) | mat("neon", texture="wildfire_flame_a_rgba.png", emission=2.6, roughness=1.0)
+
+# Towering rolling dark soot smoke plumes billowing overhead backlit by fire
+s1 = load("quad_uv.obj") | scale(8.2, 1.0, 5.8) | rot(0, 0, 5) | move(-0.7, 5.8, 6.1 + u * 0.5) | mat("clay", texture="wildfire_smoke_rgba.png", roughness=0.98)
+s2 = load("quad_uv.obj") | scale(7.8, 1.0, 5.4) | rot(0, 0, -9) | move(1.0, 7.2, 7.2 + u * 0.65) | mat("clay", texture="wildfire_smoke_rgba.png", roughness=0.98)
+
+# Rising incandescent ember sparks whipping upward in thermal updraft
+_ember = sphere(0.028, segs=6, rings=5) | mat("neon", color="#fde047", emission=5.8)
+inst(_ember, name="embers", at=[((rand(i, 19) - 0.5) * 4.8, -0.8 + rand(i, 23) * 5.2, ((rand(i, 29) * 5.8 + u * 2.8) % 6.4) + 0.3) for i in range(68)])
+
+camera((lerp(-0.48, 0.42, ease(u, "smooth")), lerp(-5.55, -4.85, ease(u, "smooth")), lerp(1.52, 1.85, ease(u, "smooth"))), (0.0, 2.8, 2.65), fov=48)
+light("sun", dir=(0.25, 0.72, -0.45), power=2.2, color="#fdba74")
+light("point", at=(0.0, 1.8, 1.6), power=1900, color="#ff6a1a", radius=1.4)
+light("point", at=(-1.6, 0.8, 1.0), power=1000, color="#fb923c", radius=1.1)
+light("point", at=(1.5, 1.4, 2.6), power=1100, color="#ef4444", radius=1.2)
+render(ground=false, tonemap="aces", bloom=0.38, lens=0.14, spp=10, bounces=5)

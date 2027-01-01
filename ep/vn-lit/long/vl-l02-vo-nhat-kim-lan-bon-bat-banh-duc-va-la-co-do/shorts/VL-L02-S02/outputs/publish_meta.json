@@ -1,0 +1,33 @@
+{
+  "episode_id": "VL-L02-S02",
+  "channel": "vn-lit",
+  "format": "short",
+  "duration_sec": 57.81,
+  "duration_minutes_rounded": 1,
+  "default_title": "Câu đùa đẩy xe bò và 4 bát bánh đúc đổi lấy một cuộc đời",
+  "hot_title_variants": [
+    "Câu đùa đẩy xe bò và 4 bát bánh đúc đổi lấy một cuộc đời",
+    "Đọc lại Vợ Nhặt ở tuổi 22+: Hóa ra hồi đi học mình hiểu sai hết!",
+    "Nạn nhân hay kẻ ác? Giải mã trọn bộ Vợ Nhặt trong 1 phút",
+    "Bò mặc áo bà ba về tận nơi xem lại Vợ Nhặt theo đúng nguyên tác!"
+  ],
+  "pinned_comment": "Chi tiết nào trong Vợ Nhặt khiến bạn ám ảnh hoặc bất ngờ nhất khi đọc lại? Bình luận ngay nhé!",
+  "source_credit": "Nguyên tác: Vợ Nhặt — Kim Lân (in tập Con chó xấu xí, 1962) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Chương 1: Nạn đói 1945"
+    },
+    {
+      "time": "00:13",
+      "seconds": 13.17,
+      "label": "Chương 2: Bốn Bát Bánh Đúc"
+    },
+    {
+      "time": "00:17",
+      "seconds": 16.67,
+      "label": "Chương 2: Bốn bát bánh đúc"
+    }
+  ]
+}

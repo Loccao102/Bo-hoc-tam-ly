@@ -1,0 +1,83 @@
+{
+  "episode_id": "VL-L02",
+  "channel": "vn-lit",
+  "format": "long",
+  "duration_sec": 469.09,
+  "duration_minutes_rounded": 8,
+  "default_title": "Vợ Nhặt (Kim Lân): Bốn Bát Bánh Đúc, Bữa Cơm Ngày Đói Và Ngọn Cờ Đỏ Cuối Truyện",
+  "hot_title_variants": [
+    "Vợ Nhặt (Kim Lân): Bốn Bát Bánh Đúc, Bữa Cơm Ngày Đói Và Ngọn Cờ Đỏ Cuối Truyện",
+    "Đọc lại Vợ Nhặt ở tuổi 22+: Hóa ra hồi đi học mình hiểu sai hết!",
+    "Nạn nhân hay kẻ ác? Giải mã trọn bộ Vợ Nhặt trong 8 phút",
+    "Bò mặc áo bà ba về tận nơi xem lại Vợ Nhặt theo đúng nguyên tác!"
+  ],
+  "pinned_comment": "Chi tiết nào trong Vợ Nhặt khiến bạn ám ảnh hoặc bất ngờ nhất khi đọc lại? Bình luận ngay nhé!",
+  "source_credit": "Nguyên tác: Vợ Nhặt — Kim Lân (in tập Con chó xấu xí, 1962) · Tư liệu: Wikimedia Commons · Bò Học Văn",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Mở đầu"
+    },
+    {
+      "time": "00:59",
+      "seconds": 59.17,
+      "label": "Chương 1: Xóm Ngụ Cư Năm Ất Dậu"
+    },
+    {
+      "time": "01:03",
+      "seconds": 63.07,
+      "label": "Chương 1: Nạn đói 1945"
+    },
+    {
+      "time": "02:03",
+      "seconds": 123.23,
+      "label": "Chương 2: Bốn Bát Bánh Đúc"
+    },
+    {
+      "time": "02:07",
+      "seconds": 126.73,
+      "label": "Chương 2: Bốn bát bánh đúc"
+    },
+    {
+      "time": "03:21",
+      "seconds": 201.17,
+      "label": "Chương 3: Bà Cụ Tứ"
+    },
+    {
+      "time": "03:24",
+      "seconds": 204.0,
+      "label": "Chương 3: Nước mắt bà cụ Tứ"
+    },
+    {
+      "time": "04:51",
+      "seconds": 290.77,
+      "label": "Chương 4: Nồi Chè Khoán"
+    },
+    {
+      "time": "04:54",
+      "seconds": 294.0,
+      "label": "Chương 4: Nồi chè khoán buổi sáng"
+    },
+    {
+      "time": "06:06",
+      "seconds": 365.67,
+      "label": "Chương 5: Lá Cờ Đỏ Cuối Truyện"
+    },
+    {
+      "time": "06:10",
+      "seconds": 369.7,
+      "label": "Chương 5: Lá cờ đỏ cuối truyện"
+    },
+    {
+      "time": "07:10",
+      "seconds": 429.7,
+      "label": "3 Bài Học Tuổi 22+"
+    },
+    {
+      "time": "07:13",
+      "seconds": 433.47,
+      "label": "Kết luận"
+    }
+  ]
+}

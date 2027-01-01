@@ -1,0 +1,22 @@
+{
+  "b03": {
+    "src": "maps/vh-s15-hoi-nghi-dien-hong-1284-tieng-ho-danh/b03_relief.jpg",
+    "bounds": [
+      78.75,
+      0.0,
+      135.0,
+      40.9799
+    ],
+    "zoom": 5
+  },
+  "b06": {
+    "src": "maps/vh-s15-hoi-nghi-dien-hong-1284-tieng-ho-danh/b06_relief.jpg",
+    "bounds": [
+      95.625,
+      11.1784,
+      118.125,
+      31.95216
+    ],
+    "zoom": 6
+  }
+}
