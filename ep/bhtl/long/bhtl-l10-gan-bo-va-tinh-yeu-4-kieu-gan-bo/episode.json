@@ -769,7 +769,7 @@
       "headline": "THỜI THƠ ẤU KHÔNG PHẢI BẢN ÁN CHUNG THÂN!",
       "kicker": "CHƯƠNG 04 · CHRIS FRALEY (2002) & EARNED SECURITY",
       "stamp": "CÓ THỂ ĐỔI!",
-      "stampTone": "sage",
+      "stampTone": "teal",
       "mood": "confident",
       "pose": "talk",
       "prop": "lightbulb",
@@ -851,7 +851,7 @@
     {
       "id": "c4-03",
       "chapterId": "ch04",
-      "scene": "SummaryBoardV3",
+      "scene": "ConceptDiagram",
       "layout": "boxed_card",
       "bull": "auto",
       "bg": "default",

@@ -1,0 +1,18 @@
+# WI-L04 Beat 08 (16:9): Reshaped Earth from orbit showcasing flooded +66m SE Asia, Mekong Delta, China & ice-free coastlines + smooth Rayleigh limb
+smooth(180)
+world(top="#01030a", horizon="#031020", bottom="#010206", strength=0.08)
+u = frame / max(1, frames)
+t_mv = ease(u, "smooth")
+
+# Extra-wide seamless opaque 16:9 starfield + silky Gaussian Rayleigh turquoise-sapphire atmospheric limb glow
+bg_space = load("quad_uv.obj") | scale(34.0, 1.0, 19.12) | move(0.0, 16.0, 0.0) | mat("neon", texture="space_earth_reshaped_bg.jpg", emission=1.18, roughness=1.0)
+
+# Flooded +66m Earth texture centered cleanly on SE Asia / Vietnam / China / India / Australia (+105E -> rz = 90 - 105 = -15 deg!)
+spin = lerp(-18.0, -10.0, t_mv)
+earth = load("earth_sphere.obj") | scale(1.16) | rot(16.0, -4.0, spin) | mat("clay", texture="earth_flooded_66m.jpg", roughness=0.68)
+
+# High-fill front-side illumination: ~72% sunlit reshaped globe AND shadow flies off-screen right!
+camera((lerp(0.16, -0.14, t_mv), lerp(-5.50, -5.05, t_mv), lerp(0.22, 0.10, t_mv)), (0.0, 0.0, 0.0), fov=44)
+light("sun", dir=(0.76, 0.56, -0.18), power=7.8, color="#fff9eb")
+light("sun", dir=(-0.82, 0.28, 0.14), power=3.8, color="#38bdf8")
+render(ground=false, tonemap="aces", bloom=0.22, lens=0.05, spp=10, bounces=5)

@@ -1,0 +1,52 @@
+# WI-L04 Beat 09 (16:9): Serene golden-hour sunrise over calm vast ocean with a sleek timber research pier, oceanographic buoy & distant misty island ridge
+smooth(32)
+world(top="#21426b", horizon="#f4b678", bottom="#28384c", strength=1.18, fog=0.013, fog_height=14, fog_color="#e0a97e")
+u = frame / max(1, frames)
+t_mv = ease(u, "smooth")
+
+# Poetic golden-hour dawn sky backdrop (extra wide, zero edge seams!)
+sky_bg = load("quad_uv.obj") | scale(134.0, 1.0, 56.0) | move(0.0, 44.0, 16.5) | mat("neon", texture="sky_golden_sunrise_16x9.jpg", emission=1.14, roughness=1.0)
+
+# Mirror-calm vast rippled ocean reflecting the radiant sunrise & misty ridge
+sea = box(98.0, 88.0, 0.45, at=(0.0, 20.0, -0.22)) | mat("water", color="#16354a", depth=2.8, shader="ripple", scale=4.0, bump=2.8)
+
+# Distant misty volcanic island ridge framing the rising golden sun
+ridge_l = terrain(28, 16, 5.2, res=64, seed=91, octaves=5, ridged=true, scale=5.4) | move(-13.5, 31.0, -0.95) | mat("alpine", snow=6.0, color="#2e3f46", color2="#46454b", roughness=0.94)
+ridge_r = terrain(24, 14, 3.8, res=64, seed=97, octaves=5, ridged=true, scale=5.2) | move(14.8, 35.0, -0.95) | mat("clay", color="#4e5868", roughness=0.95)
+
+# Sleek weathered timber research pier extending cleanly from lower-left foreground
+pier_deck = box(1.95, 9.6, 0.14, at=(-1.95, 1.8, 0.52)) | rot(0, 0, -14) | mat("wood", color="#614229", plank=0.22, roughness=0.78)
+_post = cyl(0.09, 1.65, z0=-0.35, segs=12) | mat("wood", color="#422d1c", roughness=0.88)
+inst(_post, name="posts", at=[
+    (-3.75, -1.8, 0.0), (-2.05, -2.2, 0.0),
+    (-3.05, 1.0, 0.0), (-1.35, 0.6, 0.0),
+    (-2.35, 3.8, 0.0), (-0.65, 3.4, 0.0),
+    (-1.65, 6.2, 0.0), (0.05, 5.8, 0.0)
+])
+# Sleek steel handrail along left side of pier + glowing warm pier lantern bollard
+rail_l = box(0.07, 9.2, 0.06, at=(-2.75, 1.9, 1.38)) | rot(0, 0, -14) | mat("steel", color="#cbd5e1", roughness=0.32)
+lantern_post = cyl(0.09, 0.92, z0=0.58, segs=12, at=(-0.18, 5.65, 0.0)) | mat("steel", color="#334155", roughness=0.40)
+lantern_glow = sphere(0.16, segs=12, rings=10, at=(-0.18, 5.65, 1.56)) | mat("neon", color="#fde68a", emission=5.4)
+case_box = box(0.62, 0.44, 0.30) | rot(0, 0, -28) | move(-2.05, 3.65, 0.74) | mat("paint", color="#d97706", roughness=0.42)
+
+# Modern white-and-amber oceanographic monitoring buoy gently bobbing in midground
+bz = 0.05 * sin(u * 6.28)
+br = 3.2 * sin(u * 6.28 + 0.8)
+buoy_base = cyl(0.68, 0.42, z0=-0.10, segs=22) | rot(br, 0, 0) | move(3.2, 9.6, bz) | mat("paint", color="#ea580c", roughness=0.38)
+buoy_ring = torus(0.70, 0.12, segs=22) | rot(br, 0, 0) | move(3.2, 9.6, bz + 0.24) | mat("paint", color="#f8fafc", roughness=0.32)
+buoy_mast = cyl(0.06, 1.85, z0=0.28, segs=12) | rot(br, 0, 0) | move(3.2, 9.6, bz) | mat("steel", color="#e2e8f0", roughness=0.30)
+buoy_solar = box(0.62, 0.42, 0.04) | rot(br + 24, 0, 12) | move(3.2, 9.6, bz + 1.48) | mat("glass", texture="solar_panel_tex.jpg", roughness=0.14, clearcoat=0.85)
+buoy_beacon = sphere(0.11, segs=10, rings=8, at=(0, 0, 2.20)) | rot(br, 0, 0) | move(3.2, 9.6, bz) | mat("neon", color="#fef08a", emission=5.8)
+
+# Soft glowing sunrise orb cresting the calm ocean horizon
+sun_orb = sphere(2.4, segs=28, rings=20, at=(3.2, 41.5, 4.1 + t_mv * 0.45)) | mat("neon", color="#fff1d6", emission=5.6)
+
+# Delicate golden dawn mist veils drifting softly over the water
+mist1 = load("quad_uv.obj") | scale(28.0, 1.0, 3.6) | move(-2.0 + t_mv * 1.2, 22.0, 1.2) | mat("snow", texture="mist_veil_rgba.png", color="#fed7aa", roughness=0.96)
+mist2 = load("quad_uv.obj") | scale(34.0, 1.0, 4.2) | move(2.2 - t_mv * 1.0, 30.0, 1.8) | mat("snow", texture="mist_veil_rgba.png", color="#fde68a", roughness=0.96)
+
+camera((lerp(-0.9, 0.2, t_mv), lerp(-5.8, -4.8, t_mv), lerp(1.62, 1.78, t_mv)), (1.1, 18.0, 1.85), fov=50)
+light("sun", dir=(0.14, 0.94, -0.20), power=6.8, color="#ffd8a8")
+light("area", at=(-5.0, -3.0, 7.0), look=(0.5, 10.0, 1.2), size=8.0, power=920, color="#93c5fd")
+light("point", at=(-0.18, 5.65, 1.56), power=360, color="#fde68a", radius=0.35)
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.06, spp=10, bounces=5)

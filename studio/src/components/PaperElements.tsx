@@ -538,7 +538,7 @@ export const RubberStamp: React.FC<{
   });
   const scale = interpolate(slam, [0, 1], [2.1, 1.0]);
   const opacity = interpolate(localF, [0, 3], [0, 1], { extrapolateRight: "clamp" });
-  const c = STAMP_COLORS[tone];
+  const c = STAMP_COLORS[tone] ?? STAMP_COLORS.teal ?? STAMP_COLORS.red;
 
   return (
     <div

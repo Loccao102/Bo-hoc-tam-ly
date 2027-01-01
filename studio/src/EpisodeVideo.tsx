@@ -288,7 +288,8 @@ export const EpisodeVideo: React.FC<{
   const usesLegacyV3Cards =
     !hasDirectorFraming &&
     props.bundle.schemaVersion === "3.0" &&
-    props.bundle.beats.some((b) => String(b.scene || "").endsWith("V3"));
+    props.bundle.beats.filter((b) => String(b.scene || "").endsWith("V3")).length >
+      props.bundle.beats.length / 2;
   if (usesLegacyV3Cards) {
     return <PortraitVideoV3 bundle={props.bundle} noMusic={props.noMusic} />;
   }

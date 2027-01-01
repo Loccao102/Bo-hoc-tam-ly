@@ -276,7 +276,8 @@ export const LongformVideo: React.FC<{ bundle: LongformBundle; noMusic?: boolean
     );
   }
   if (b.schemaVersion === "3.0") {
-    const usesLegacyV3Cards = b.beats.some((bt) => String(bt.scene || "").endsWith("V3"));
+    const usesLegacyV3Cards =
+      b.beats.filter((bt) => String(bt.scene || "").endsWith("V3")).length > b.beats.length / 2;
     if (usesLegacyV3Cards) {
       return (
         <AbsoluteFill>

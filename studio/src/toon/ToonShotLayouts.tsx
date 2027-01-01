@@ -34,7 +34,9 @@ export type ToonShotType =
   // Geo & Sport Embedded Pro Shots (v6)
   | "geo_real_map"
   | "sport_tactical_pitch"
-  | "sport_hero_stage";
+  | "sport_hero_stage"
+  // First-Person Legend Animated Action Cinema (v7)
+  | "football_action";
 
 export type ToonTransitionType = "cut" | "whip_left" | "whip_right" | "pop_zoom" | "flash" | "iris";
 

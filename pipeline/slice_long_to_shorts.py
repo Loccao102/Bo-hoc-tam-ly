@@ -166,6 +166,8 @@ def _channel_hashtags(channel: str) -> list[str]:
         return ["#lichsu", "#bohoclichsu", "#lichsuvietnam", "#shorts", "#hoathinh"]
     if channel == "vn-geo":
         return ["#dialy", "#bohocdialy", "#bandothegioi", "#shorts", "#hoathinh"]
+    if channel == "vn-sport":
+        return ["#bongda", "#saban90", "#huyenthoaibongda", "#shorts", "#hoathinh"]
     return ["#vanhoc", "#bohocvan", "#vanhocvietnam", "#shorts", "#hoathinh"]
 
 
@@ -462,11 +464,13 @@ def main() -> None:
         host_preset = (
             "su_gia_host" if long_bundle.get("channel") == "vn-history"
             else "bo_dia_ly" if long_bundle.get("channel") == "vn-geo"
+            else "saban_host_presenter" if long_bundle.get("channel") == "vn-sport"
             else "bo_van_host"
         )
         outro_stage = (
             "binh_than_dock" if long_bundle.get("channel") == "vn-history"
             else "atlas_studio" if long_bundle.get("channel") == "vn-geo"
+            else "quote_night" if long_bundle.get("channel") == "vn-sport"
             else "vu_dai_village"
         )
         outro_frames = int(round(4.4 * FPS))
@@ -479,6 +483,7 @@ def main() -> None:
             "startFrame": frame_cursor,
             "durationFrames": outro_frames,
             "stage": outro_stage,
+            **({"worldStage": "sport_legacy_sunset_pitch"} if long_bundle.get("channel") == "vn-sport" else {}),
             "shot": outro_shot,
             "transition": "iris",
             "bgmMood": "warm",
@@ -617,12 +622,24 @@ def main() -> None:
             if sid.upper().startswith(long_id.upper())
             else f"{long_id}-{sid.upper()}"
         )
+        is_legend = bool(long_bundle.get("legendMode"))
+        legend_name = str(long_bundle.get("legendName") or "").strip()
+        slice_title = str(sl.get("title") or "").strip()
+        derived_topic = (
+            f"Tự sự {legend_name} · {slice_title}"
+            if is_legend and legend_name and f"tự sự {legend_name.lower()}" not in slice_title.lower()
+            else long_bundle.get("shortTopic")
+        )
         short_bundle = {
             "id": short_ep_id,
             "channel": long_bundle.get("channel"),
             "format": "short",
             "era": long_bundle.get("era"),
-            "shortTopic": long_bundle.get("shortTopic"),
+            "legendMode": bool(long_bundle.get("legendMode")),
+            "legendName": long_bundle.get("legendName"),
+            "voiceMode": long_bundle.get("voiceMode"),
+            "defaultVoice": long_bundle.get("defaultVoice"),
+            "shortTopic": derived_topic,
             "title": str(sl.get("title") or "").strip(),
             "hookBanner": hook_banner,
             "longHubId": long_id,

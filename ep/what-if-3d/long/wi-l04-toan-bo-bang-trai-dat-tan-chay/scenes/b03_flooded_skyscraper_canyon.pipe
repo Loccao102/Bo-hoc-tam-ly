@@ -1,0 +1,63 @@
+# WI-L04 Beat 03 (16:9): Deep flooded glass skyscraper canyon with crisp architectural windows, emerald sea reflections & sleek rescue boat
+smooth(18)
+world(top="#102530", horizon="#648c8f", bottom="#0b1d24", strength=1.08, fog=0.014, fog_height=22, fog_color="#4c7073")
+u = frame / max(1, frames)
+t_mv = ease(u, "smooth")
+
+# Overcast misty teal-emerald dusk sky framing the canyon opening
+sky_bg = load("quad_uv.obj") | scale(122.0, 1.0, 56.0) | move(0.0, 44.0, 17.5) | mat("neon", texture="sky_dusk_emerald.jpg", emission=1.12, roughness=1.0)
+
+# Deep flooded emerald-teal ocean flooding the entire avenue canyon
+sea = box(96.0, 92.0, 0.6, at=(0.0, 18.0, -0.30)) | mat("water", color="#09383c", depth=3.6, shader="ripple", scale=3.8, bump=5.2)
+
+# Razor-sharp architectural glass skyscrapers using Bob native volumetric windows shader!
+def _gtower(name, x, y, w, d, h, lit_p) = [
+  inst(box(w, d, h, z0=-0.4) | mat("windows", scale=1/1.85, bay=0.82, lit=lit_p, color="#1b2b34", color2="#fde68a", wear=0.22, grime=0.52), at=(x, y, 0.0), name=name + "_m"),
+  inst(box(w * 0.70, d * 0.70, 2.2, z0=h - 0.5) | mat("steel", color="#24313d", roughness=0.35), at=(x, y, 0.0), name=name + "_p"),
+  inst(box(w + 0.25, d + 0.25, 0.42, z0=h - 0.5) | mat("concrete", color="#334155", roughness=0.55), at=(x, y, 0.0), name=name + "_r"),
+  inst(cyl(0.07, 3.0, z0=h + 1.6, segs=8) | mat("steel", color="#475569"), at=(x, y, 0.0), name=name + "_a"),
+  inst(sphere(0.16, segs=8, rings=6, at=(0, 0, h + 4.7)) | mat("neon", color="#fb7185", emission=4.2), at=(x, y, 0.0), name=name + "_b")
+]
+
+_gtower("l1", -10.8, 7.5, 6.6, 6.4, 19.0, 0.34)
+_gtower("l2", -11.4, 17.8, 7.2, 6.8, 25.5, 0.28)
+_gtower("l3", -10.2, 28.5, 6.4, 6.2, 16.5, 0.32)
+_gtower("r1", 10.6, 8.2, 6.8, 6.2, 17.8, 0.30)
+_gtower("r2", 11.6, 18.8, 7.4, 7.0, 27.0, 0.38)
+_gtower("r3", 10.0, 29.8, 6.2, 6.0, 18.5, 0.26)
+_gtower("far_l", -4.8, 39.0, 6.0, 5.5, 13.5, 0.22)
+_gtower("far_r", 5.6, 40.5, 6.2, 5.5, 15.2, 0.25)
+
+# Sleek sculpted rescue patrol skiff bobbing gently on emerald water (rot BEFORE move!)
+bx = lerp(-1.4, -0.5, t_mv)
+by = lerp(2.2, 3.4, t_mv)
+bz = 0.14 + 0.04 * sin(u * 6.28)
+br = 2.0 * sin(u * 6.28 + 0.5)
+boat_hull = join(
+    box(1.58, 3.1, 0.44, z0=0.04) | bevel(all, 0.08, segs=2),
+    cone(0.92, 0.10, 1.55, axis=y, segs=4, at=(0, 2.22, 0.28)) | rot(0, 45, 0) | scale(1.18, 1.0, 0.55)
+) | rot(br, 0, -22) | move(bx, by, bz) | mat("paint", color="#cbd5e1", roughness=0.26, clearcoat=0.78)
+boat_stripe = box(1.66, 2.9, 0.13, at=(0, 0.02, 0.34)) | rot(br, 0, -22) | move(bx, by, bz) | mat("paint", color="#c2410c", roughness=0.38)
+boat_cabin = join(
+    box(1.10, 1.32, 0.68, at=(0, -0.18, 0.78)) | bevel(top_rim, 0.08, segs=2),
+    box(1.22, 1.44, 0.08, at=(0, -0.18, 1.14))
+) | rot(br, 0, -22) | move(bx, by, bz) | mat("paint", color="#e2e8f0", roughness=0.32)
+boat_win = box(0.96, 1.08, 0.30, at=(0, -0.14, 0.86)) | rot(br, 0, -22) | move(bx, by, bz) | mat("glass", color="#07131a", roughness=0.06, ior=1.5)
+boat_mast = cyl(0.035, 0.85, z0=1.18, segs=8, at=(0, -0.35, 0.0)) | rot(br, 0, -22) | move(bx, by, bz) | mat("steel", color="#94a3b8")
+boat_lamp = sphere(0.09, segs=10, rings=8, at=(0, -0.35, 2.06)) | rot(br, 0, -22) | move(bx, by, bz) | mat("neon", color="#fde68a", emission=5.4)
+boat_motor = box(0.36, 0.42, 0.56, at=(0, -1.70, 0.32)) | rot(br, 0, -22) | move(bx, by, bz) | mat("steel", color="#1e293b", roughness=0.35)
+
+# Drifting weathered wooden debris planks & muted rescue ring buoy
+plank1 = box(0.28, 1.9, 0.06) | rot(0, 0, 32) | move(2.3, 1.8, 0.03) | mat("wood", color="#4f3724", roughness=0.84)
+plank2 = box(0.22, 1.4, 0.05) | rot(0, 0, -48) | move(3.1, 3.2, 0.02) | mat("wood", color="#432e1e", roughness=0.86)
+buoy = torus(0.28, 0.085, segs=22) | move(1.75, 0.65, 0.05) | mat("paint", color="#c2410c", roughness=0.52)
+
+# Low atmospheric sea mist drifting softly through the flooded canyon
+mist1 = load("quad_uv.obj") | scale(22.0, 1.0, 5.2) | move(0.0, 24.0, 2.5) | mat("snow", texture="mist_veil_rgba.png", color="#a7f3d0", roughness=0.96)
+mist2 = load("quad_uv.obj") | scale(26.0, 1.0, 6.0) | move(1.2, 34.0, 3.4) | mat("snow", texture="mist_veil_rgba.png", color="#99f6e4", roughness=0.96)
+
+camera((lerp(0.6, 1.4, t_mv), lerp(-6.6, -5.2, t_mv), lerp(2.15, 2.55, t_mv)), (0.0, 20.0, 5.8), fov=56)
+light("sun", dir=(0.22, 0.85, -0.45), power=5.4, color="#ffe8cc")
+light("area", at=(-4.0, -4.0, 12.0), look=(0.0, 14.0, 4.0), size=12.0, power=2400, color="#67e8f9")
+light("point", at=(bx, by - 0.3, bz + 2.1), power=420, color="#fde68a", radius=0.35)
+render(ground=false, tonemap="aces", bloom=0.26, lens=0.08, spp=10, bounces=5)

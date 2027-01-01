@@ -49,7 +49,14 @@ def _validate_toon_long(bundle: dict[str, Any]) -> list[str]:
 
     for i, b in enumerate(beats):
         bid = str(b.get("id") or f"b{i + 1:02d}")
-        comp = str(b.get("sceneVariant") or b.get("customScene") or b.get("shot") or "wide_stage").strip()
+        fa = b.get("footballAction")
+        sp = b.get("sportPitch")
+        if isinstance(fa, dict) and fa.get("mode"):
+            comp = f"football_action:{fa.get('mode')}"
+        elif isinstance(sp, dict) and sp.get("title"):
+            comp = f"sport_tactical_pitch:{sp.get('formation') or ''}:{sp.get('title')}"
+        else:
+            comp = str(b.get("sceneVariant") or b.get("customScene") or b.get("shot") or "wide_stage").strip()
         stage = str(b.get("worldStage") or b.get("customScene") or b.get("stage") or "default").strip()
         comp_keys.append((bid, comp))
         stage_keys.append((bid, stage))
@@ -96,6 +103,20 @@ def _validate_toon_long(bundle: dict[str, Any]) -> list[str]:
     _check_dups(stage_keys, "worldStage/environment")
     _check_dups(img_keys, "imageSrc")
     _check_dups(blocking_keys, "actor blocking signature")
+
+    if str(bundle.get("channel") or "") == "vn-sport" and bool(bundle.get("legendMode")):
+        if len(beats) < 52:
+            errors.append(f"vn-sport legendMode Long requires >= 52 beats (got {len(beats)}).")
+        spoken_words = sum(len(str(b.get("narration") or "").split()) for b in beats)
+        if spoken_words < 2550:
+            errors.append(f"vn-sport legendMode Long requires >= 2550 spoken words for >11m runtime (got {spoken_words}).")
+        banned_links = ("tập trước", "tập sau", "kỳ trước", "video trước")
+        for i, b in enumerate(beats):
+            bid = str(b.get("id") or f"b{i + 1:02d}")
+            low = str(b.get("narration") or "").lower()
+            for phrase in banned_links:
+                if phrase in low:
+                    errors.append(f"[{bid}] Forbidden cross-episode link phrase '{phrase}' in standalone legendMode episode.")
     return errors
 
 

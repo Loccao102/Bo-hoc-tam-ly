@@ -1,0 +1,20 @@
+# WI-L04 Beat 04 (16:9): Photorealistic NASA Blue Marble Earth centered on North Atlantic with baked silky glowing warm-amber Gulf Stream & cold-cyan AMOC ribbons — ZERO stick shadows!
+smooth(180)
+world(top="#01030a", horizon="#041022", bottom="#010206", strength=0.08)
+u = frame / max(1, frames)
+t_mv = ease(u, "smooth")
+
+# Extra-wide seamless opaque 16:9 starfield + silky Gaussian Rayleigh blue atmospheric limb halo (NO shadow oval, NO edge sliver!)
+bg_space = load("quad_uv.obj") | scale(34.0, 1.0, 19.12) | move(0.0, 16.0, 0.0) | mat("neon", texture="space_earth_amoc_bg.jpg", emission=1.18, roughness=1.0)
+
+# Photorealistic NASA Earth centered cleanly on the North Atlantic (-40W -> rz = 90 - (-40) = 130 deg!)
+# Silky glowing Gulf Stream & AMOC conveyor ribbons are baked flush onto earth_amoc_tex.jpg -> ZERO floating tube shadows!
+# Negative rx tilts the Northern Hemisphere (North Atlantic, Greenland, US East Coast, Europe) right into center frame!
+spin = lerp(128.0, 134.0, t_mv)
+earth = load("earth_sphere.obj") | scale(1.16) | rot(-28.0, -4.0, spin) | mat("clay", texture="earth_amoc_tex.jpg", roughness=0.68)
+
+# High-fill front-side directional illumination: ~75% sunlit North Atlantic globe AND shadow flies completely off-screen right!
+camera((lerp(-0.18, 0.12, t_mv), lerp(-5.55, -5.15, t_mv), lerp(0.28, 0.14, t_mv)), (0.0, 0.0, 0.06), fov=44)
+light("sun", dir=(0.76, 0.56, -0.18), power=7.8, color="#fff8ea")
+light("sun", dir=(-0.82, 0.28, 0.14), power=3.8, color="#60a5fa")
+render(ground=false, tonemap="aces", bloom=0.26, lens=0.05, spp=10, bounces=5)

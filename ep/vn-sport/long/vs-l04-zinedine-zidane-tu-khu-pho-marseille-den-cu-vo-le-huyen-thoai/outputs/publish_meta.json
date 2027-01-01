@@ -1,0 +1,78 @@
+{
+  "episode_id": "VS-L04",
+  "channel": "vn-sport",
+  "format": "long",
+  "duration_sec": 410.8,
+  "duration_minutes_rounded": 7,
+  "default_title": "Zinedine Zidane: Từ Khu Phố Nghèo Marseille Đến Cú Vô Lê Glasgow Và Cú Húc Đầu World Cup",
+  "hot_title_variants": [
+    "Zinedine Zidane: Từ Khu Phố Nghèo Marseille Đến Cú Vô Lê Glasgow Và Cú Húc Đầu World Cup",
+    "Đọc lại Zinedine Zidane ở tuổi 22+: Hóa ra hồi đi học mình hiểu sai hết!",
+    "Nạn nhân hay kẻ ác? Giải mã trọn bộ Zinedine Zidane trong 7 phút",
+    "Bò mặc áo bà ba về tận nơi xem lại Zinedine Zidane theo đúng nguyên tác!"
+  ],
+  "pinned_comment": "Chi tiết nào trong Zinedine Zidane khiến bạn ám ảnh hoặc bất ngờ nhất khi đọc lại? Bình luận ngay nhé!",
+  "source_credit": "Hồ sơ bóng đá quốc tế · FIFA & UEFA · Sa Bàn 90'",
+  "chapters": [
+    {
+      "time": "00:00",
+      "seconds": 0.0,
+      "label": "Mở đầu"
+    },
+    {
+      "time": "00:35",
+      "seconds": 35.3,
+      "label": "Sân Bê Tông Marseille"
+    },
+    {
+      "time": "00:39",
+      "seconds": 38.97,
+      "label": "Chương 1 · Marseille"
+    },
+    {
+      "time": "01:09",
+      "seconds": 69.37,
+      "label": "Bước Ra Ánh Sáng"
+    },
+    {
+      "time": "01:13",
+      "seconds": 72.87,
+      "label": "Chương 2 · Trưởng thành"
+    },
+    {
+      "time": "02:05",
+      "seconds": 125.43,
+      "label": "Đêm Paris Huyền Thoại"
+    },
+    {
+      "time": "02:09",
+      "seconds": 129.1,
+      "label": "Chương 3 · Pháp 1998–2000"
+    },
+    {
+      "time": "03:31",
+      "seconds": 210.9,
+      "label": "Cú Vô Lê Glasgow"
+    },
+    {
+      "time": "03:34",
+      "seconds": 214.27,
+      "label": "Chương 4 · Cú vô lê 2002"
+    },
+    {
+      "time": "04:25",
+      "seconds": 265.47,
+      "label": "Vinh Quang & Bi Kịch"
+    },
+    {
+      "time": "04:29",
+      "seconds": 269.37,
+      "label": "Chương 5 · Đêm Berlin 2006"
+    },
+    {
+      "time": "05:21",
+      "seconds": 321.47,
+      "label": "Chương 6 · HLV & Di sản"
+    }
+  ]
+}

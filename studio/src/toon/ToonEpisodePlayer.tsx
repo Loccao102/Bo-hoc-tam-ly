@@ -53,6 +53,7 @@ import {
   ToonSportPitchShot,
   ToonSportPitchSpec,
 } from "./ToonGeoSportShots";
+import { FootballActionSpec, ToonFootballAction } from "./ToonFootballAction";
 
 loadBeVietnam("normal", { weights: ["600", "700", "800", "900"], subsets: ["latin", "vietnamese"] });
 loadNotoSerif("normal", { weights: ["700", "900"], subsets: ["latin", "vietnamese"] });
@@ -157,6 +158,9 @@ export interface ToonBeatSpec {
   geoRealMap?: ToonGeoRealMapSpec;
   sportPitch?: ToonSportPitchSpec;
   sportHero?: ToonSportHeroStageSpec;
+  /** V7 First-Person Legend Animated Action Cinema */
+  footballAction?: FootballActionSpec;
+  locationStamp?: string;
   /** V4 Era Wardrobe & Peeking Cow Cameo ("Bò xuyên không nhòm chuyện") */
   era?: ToonEraId;
   cameoPeek?: {
@@ -210,6 +214,10 @@ export interface ToonEpisodeBundle {
   era?: ToonEraId;
   longHubId?: string;
   sourceCredit?: string;
+  legendMode?: boolean;
+  legendName?: string;
+  voiceMode?: "storyteller" | "multi";
+  defaultVoice?: string;
   subtitleStyle?: "floating" | "bar";
   fps?: number;
   totalFrames?: number;
@@ -523,6 +531,20 @@ export const ToonEpisodePlayer: React.FC<{
         />
       );
     }
+    if (shot === "football_action" && beat.footballAction) {
+      return (
+        <ToonFootballAction
+          spec={beat.footballAction}
+          worldStageId={beat.worldStage || "sport_stadium_night"}
+          localFrame={localFrame}
+          durationFrames={beat.durationFrames}
+          width={width}
+          height={height}
+          floorY={floorY}
+          computeViseme={computeViseme}
+        />
+      );
+    }
 
     // === V3 Edutainment Shots ===
     if (shot === "chalkboard_sketch" && beat.chalkboard) {
@@ -759,11 +781,12 @@ export const ToonEpisodePlayer: React.FC<{
     "geo_real_map",
     "sport_tactical_pitch",
     "sport_hero_stage",
+    "football_action",
   ]);
 
   const renderCard = () => {
     const c = beat.card;
-    if (!c || beat.map || skipCardShots.has(shot)) return null;
+    if (!c || beat.map || skipCardShots.has(shot) || bundle.legendMode) return null;
     if (beat.sceneVariant && (beat.sceneVariant.startsWith("chap_") || beat.sceneVariant.startsWith("arch_") || beat.sceneVariant.startsWith("edu_"))) {
       return null;
     }
@@ -837,6 +860,7 @@ export const ToonEpisodePlayer: React.FC<{
       "geo_real_map",
       "sport_tactical_pitch",
       "sport_hero_stage",
+      "football_action",
     ]).has(shot) ||
     beat.customScene === "vl_l01_lo_gach_cu" ||
     beat.customScene === "vl_l01_lo_gach_ket_suong" ||
@@ -951,10 +975,27 @@ export const ToonEpisodePlayer: React.FC<{
         </>
       )}
 
-      {/* Channel Header Pill (16:9 only — 9:16 now displays channel branding inside the top 20% editorial band!) */}
-      {!isChapterCard && isLong && (
+      {/* Channel Header Pill (16:9 standard) OR Minimalist Documentary Stamp (legendMode!) */}
+      {!isChapterCard && isLong && !bundle.legendMode && (
         <div style={{ position: "absolute", top: 30, left: "50%", transform: "translateX(-50%)", backgroundColor: theme.badgeBg, color: "#FEF3C7", padding: "9px 28px", borderRadius: 99, border: `4px solid ${theme.accent}`, fontSize: 22, fontWeight: 900, letterSpacing: 1.5, whiteSpace: "nowrap", boxShadow: "0 8px 0 rgba(26,20,17,0.22)", zIndex: 14 }}>
           {theme.name} · {theme.handle}
+        </div>
+      )}
+      {!isChapterCard && isLong && bundle.legendMode && (
+        <>
+          {beat.locationStamp && (
+            <div style={{ position: "absolute", top: 28, left: 36, backgroundColor: "rgba(15,23,42,0.78)", color: "#F8FAFC", padding: "8px 20px", borderRadius: 12, borderLeft: `5px solid ${theme.accent}`, fontSize: 20, fontWeight: 800, letterSpacing: 0.6, whiteSpace: "nowrap", boxShadow: "0 6px 18px rgba(0,0,0,0.35)", zIndex: 14 }}>
+              {beat.locationStamp}
+            </div>
+          )}
+          <div style={{ position: "absolute", top: 30, right: 36, color: "#F8FAFC", opacity: 0.68, fontSize: 18, fontWeight: 800, letterSpacing: 1.1, textShadow: "0 2px 8px rgba(0,0,0,0.8)", zIndex: 14 }}>
+            {theme.handle}
+          </div>
+        </>
+      )}
+      {!isChapterCard && !isLong && bundle.legendMode && beat.locationStamp && (
+        <div style={{ position: "absolute", top: 406, left: 36, backgroundColor: "rgba(15,23,42,0.82)", color: "#F8FAFC", padding: "6px 16px", borderRadius: 10, borderLeft: `4px solid ${theme.accent}`, fontSize: 17, fontWeight: 800, letterSpacing: 0.5, zIndex: 14 }}>
+          {beat.locationStamp}
         </div>
       )}
 

@@ -1,0 +1,120 @@
+{
+  "id": "WI-L04",
+  "channel": "what-if-3d",
+  "format": "long",
+  "brand": "What If 3D",
+  "voice": "Hải Đăng",
+  "voice_speed": 1.08,
+  "title": "Điều Gì Xảy Ra Nếu Toàn Bộ Băng Trên Trái Đất Tan Chảy Chỉ Trong Một Đêm?",
+  "next_hook": "Bình luận kịch bản Trái Đất cực đoan tiếp theo bạn muốn tụi mình giả lập 3D nhé!",
+  "beats": [
+    {
+      "id": "b01",
+      "kicker": "GIẢ LẬP 3D · KHOẢNH KHẮC ĐẦU TIÊN",
+      "headline": "Hơn Chín Mươi Phần Trăm Băng Hành Tinh Nằm Trên Đất Liền",
+      "stat": "NAM CỰC: ~58 M | GREENLAND: ~7,4 M",
+      "sfx_cue": "ice_crack",
+      "narration": "Chỉ trong một đêm, nếu toàn bộ băng trên Trái Đất đồng loạt tan chảy, băng trôi ngoài biển vốn đã nằm trong nước nên không đổi mực nước nhiều. Thế nhưng những bức tường băng khổng lồ trên đất liền tại Nam Cực và Greenland lại chứa khối lượng nước ngọt đủ để nhấn chìm cả bản đồ thế giới.",
+      "bob_script": "scenes/b01_ice_sheet_calving.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b02",
+      "kicker": "MỰC NƯỚC BIỂN +66 MÉT · SÓNG TRÀN",
+      "headline": "Bức Tường Nước Sáu Mươi Sáu Mét Nuốt Chửng Đường Ven Biển",
+      "stat": "DÂNG +66 M (216 FT)",
+      "sfx_cue": "ocean_roar",
+      "narration": "Nam Cực đóng góp khoảng năm mươi tám mét, Greenland thêm hơn bảy phẩy bốn mét, cùng sông băng trên núi góp gần nửa mét nữa. Cộng lại, mực nước đại dương sẽ dâng cao khoảng sáu mươi sáu mét, tương đương tòa nhà hơn hai mươi tầng lao thẳng qua mọi tuyến cao tốc ven biển.",
+      "bob_script": "scenes/b02_coastal_highway_surge.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b03",
+      "kicker": "CÁC SIÊU ĐÔ THỊ CHÌM DƯỚI BIỂN",
+      "headline": "Những Hẻm Núi Nhà Chọc Trời Biến Thành Vịnh Biển Xanh Thẳm",
+      "stat": "TP.HCM · MIAMI · TOKYO · LONDON",
+      "sfx_cue": "ocean_roar",
+      "narration": "Hàng loạt trung tâm kinh tế lớn nhất nhân loại như Miami, New York, London, Amsterdam, Tokyo và Thượng Hải sẽ ngập sâu dưới mặt sóng. Tại Việt Nam, toàn bộ vùng đồng bằng sông Cửu Long cùng phần lớn Thành phố Hồ Chí Minh đều biến mất, nhường chỗ cho những vịnh biển mênh mông len lỏi giữa các tòa tháp kính.",
+      "bob_script": "scenes/b03_flooded_skyscraper_canyon.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b04",
+      "kicker": "ĐỨT GÃY DÒNG HẢI LƯU · AMOC",
+      "headline": "Băng Chảy Làm Suy Yếu Băng Chuyền Nhiệt Đại Tây Dương",
+      "stat": "GULF STREAM SUY GIẢM MẠNH",
+      "sfx_cue": "space_pulse",
+      "narration": "Đằng sau cơn hồng thủy là một cú sốc âm thầm nhưng đáng sợ không kém ngoài đại dương. Khối nước ngọt khổng lồ đổ vào Bắc Đại Tây Dương làm nước bề mặt nhẹ đi và khó chìm xuống, khiến dòng hải lưu nóng Gulf Stream cùng hệ tuần hoàn AMOC suy yếu nghiêm trọng, kéo theo khí hậu châu Âu và gió mùa toàn cầu đảo lộn.",
+      "bob_script": "scenes/b04_amoc_thermal_globe.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b05",
+      "kicker": "THẾ GIỚI DƯỚI ĐÁY ĐẠI DƯƠNG MỚI",
+      "headline": "Những Cảng Biển Và Công Trình Lịch Sử Ngủ Yên Dưới Tia Nắng Xanh",
+      "stat": "ĐỘ SÂU MỚI: 20 – 66 M",
+      "sfx_cue": "ocean_roar",
+      "narration": "Chỉ sau vài ngày khi cơn sóng dữ lắng xuống, những bến cảng sầm uất, cây cầu đá và tượng đài ven bờ năm xưa trở thành rạn đá nhân tạo lặng lẽ. Ánh sáng mặt trời xuyên qua làn nước ngọc bích tạo nên những dải nắng huyền ảo phủ lên một nền văn minh vừa chìm vào lòng biển.",
+      "bob_script": "scenes/b05_submerged_harbor_sunrays.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b06",
+      "kicker": "HIỆU ỨNG ALBEDO · SIÊU BÃO ẨM",
+      "headline": "Mất Tấm Gương Phản Xạ Băng, Bầu Trời Bùng Nổ Siêu Bão",
+      "stat": "ALBEDO: 0,85 → 0,06",
+      "sfx_cue": "firestorm_wind",
+      "narration": "Khi lớp băng trắng phản xạ phần lớn ánh nắng biến mất, đại dương tối màu hấp thụ nhiệt mạnh hơn gấp nhiều lần. Hiệu ứng phản xạ giảm đột ngột đẩy nhiệt độ tăng vọt, hơi nước bốc lên dày đặc nuôi sống những tầng mây giông sẫm đen, sấm chớp dữ dội và mưa xối xả khắp các dải ven bờ mới.",
+      "bob_script": "scenes/b06_humid_superstorm_deck.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b07",
+      "kicker": "TÁI THIẾT TRÊN MẶT NƯỚC · ĐÔ THỊ NỔI",
+      "headline": "Nhân Loại Di Dời Lên Các Cụm Đô Thị Nổi Năng Lượng Mặt Trời",
+      "stat": "KỶ NGUYÊN THÍCH NGHI MỚI",
+      "sfx_cue": "space_pulse",
+      "narration": "Diện tích đất sống thu hẹp buộc hàng tỷ người phải di chuyển lên vùng cao nguyên hoặc kiến tạo ngay trên đại dương. Những mái vòm sinh thái nối liền bằng cầu pin mặt trời sẽ dần thắp sáng khi hoàng hôn buông xuống, mở ra một cách sống hoàn toàn mới trên hành tinh nhiều nước hơn bao giờ hết.",
+      "bob_script": "scenes/b07_floating_ocean_city.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b08",
+      "kicker": "BẢN ĐỒ TRÁI ĐẤT MỚI TỪ QUỸ ĐẠO",
+      "headline": "Hành Tinh Không Còn Hai Chỏm Băng Trắng Nhìn Từ Vũ Trụ",
+      "stat": "BỜ BIỂN VẼ LẠI HOÀN TOÀN",
+      "sfx_cue": "space_pulse",
+      "narration": "Nếu phóng mắt từ quỹ đạo xuống Trái Đất mới, bạn sẽ gần như không còn thấy hai chỏm băng trắng xóa ở hai cực nữa. Greenland và Nam Cực để lộ nền đá sẫm màu cùng những vịnh nước nông màu ngọc lam, ôm lấy các lục địa bị xé nhỏ và vẽ lại hoàn toàn đường bờ biển của hành tinh xanh.",
+      "bob_script": "scenes/b08_reshaped_earth_orbit.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    },
+    {
+      "id": "b09",
+      "kicker": "THÔNG ĐIỆP TỪ ĐẠI DƯƠNG",
+      "headline": "Hai Chỏm Băng Vẫn Đang Giữ Cho Bờ Biển Của Chúng Ta Bình Yên",
+      "stat": "BẢO VỆ TRÁI ĐẤT NGAY HÔM NAY",
+      "sfx_cue": "space_pulse",
+      "narration": "May mắn là kịch bản tan băng trong một đêm là điều không thể xảy ra về mặt vật lý, nhưng ngay cả mức dâng vài chục phân thôi cũng đã đủ đe dọa hàng triệu mái nhà ven biển. Mỗi tấm băng ở hai cực vẫn đang lặng lẽ giữ cân bằng cho khí hậu của chúng ta mỗi ngày. Nếu thích giả lập này, bạn hãy thả tim, đăng ký kênh và bình luận kịch bản tiếp theo muốn xem nhé!",
+      "bob_script": "scenes/b09_hopeful_ocean_horizon.pipe",
+      "raytrace": true,
+      "spp": 10,
+      "bob_fps": 14
+    }
+  ]
+}

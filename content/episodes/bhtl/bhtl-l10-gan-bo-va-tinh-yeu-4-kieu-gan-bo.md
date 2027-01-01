@@ -406,7 +406,7 @@ nodes:
 headline: THỜI THƠ ẤU KHÔNG PHẢI BẢN ÁN CHUNG THÂN!
 kicker: CHƯƠNG 04 · CHRIS FRALEY (2002) & EARNED SECURITY
 stamp: "CÓ THỂ ĐỔI!"
-stamp_tone: sage
+stamp_tone: teal
 pause_after: 0.44
 ```visual
 scene: QuoteCard
@@ -445,7 +445,7 @@ headline: TÓM LƯỢC 3 ĐIỀU ĐÁNG GIỮ LẠI
 kicker: BỨC TRANH TOÀN CẢNH
 pause_after: 0.42
 ```visual
-scene: SummaryBoardV3
+scene: ConceptDiagram
 title: "3 CHÌA KHÓA HIỂU VỀ GẮN BÓ & TÌNH YÊU"
 items:
   - num: "01"

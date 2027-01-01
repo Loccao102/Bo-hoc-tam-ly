@@ -37,9 +37,16 @@ def emit_progress(stage: str, pct: int, msg: str = "") -> None:
 
 
 def run(cmd: list[str], cwd: Path | None = None) -> None:
-    print("+", subprocess.list2cmdline([str(x) for x in cmd]), flush=True)
+    cmd_strs = [str(x) for x in cmd]
+    if (
+        any("remotion-cli.js" in s for s in cmd_strs)
+        and ("render" in cmd_strs or "still" in cmd_strs)
+        and not any(s.startswith("--timeout") for s in cmd_strs)
+    ):
+        cmd_strs.append("--timeout=90000")
+    print("+", subprocess.list2cmdline(cmd_strs), flush=True)
     env = {**__import__("os").environ, "PYTHONUNBUFFERED": "1", "PYTHONUTF8": "1"}
-    subprocess.run([str(x) for x in cmd], cwd=str(cwd or ROOT), env=env, check=True)
+    subprocess.run(cmd_strs, cwd=str(cwd or ROOT), env=env, check=True)
 
 
 def run_remotion_render(base_cmd: list, concurrency: int, cwd: Path) -> None:

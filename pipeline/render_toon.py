@@ -67,6 +67,8 @@ VALID_SHOTS = {
     "geo_real_map",
     "sport_tactical_pitch",
     "sport_hero_stage",
+    # V7 First-Person Legend Animated Action Cinema
+    "football_action",
 }
 MAX_SHOT_OVERLAP_RATIO = 0.40
 VALID_TRANSITIONS = {"cut", "whip_left", "whip_right", "pop_zoom", "flash", "iris"}
@@ -188,6 +190,8 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
             errors.append(f"[{bid}] shot='sport_tactical_pitch' requires sportPitch object.")
         if shot == "sport_hero_stage" and not isinstance(b.get("sportHero"), dict):
             errors.append(f"[{bid}] shot='sport_hero_stage' requires sportHero object.")
+        if shot == "football_action" and not isinstance(b.get("footballAction"), dict):
+            errors.append(f"[{bid}] shot='football_action' requires footballAction object.")
 
         sfx = str(b.get("sfx") or "none")
         if sfx not in VALID_SFX:
@@ -223,9 +227,20 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
 
         # Check cast presets
         actors = b.get("actors") or []
-        has_special_cast = any(isinstance(b.get(k), dict) for k in ("splitVs", "pipHost", "chapterCard", "chalkboard", "timeline", "relationGraph", "chartHost", "archiveDesk", "tribunal", "chase", "thought", "scaleMetaphor", "tvNews", "geoRealMap", "sportPitch", "sportHero")) or isinstance(b.get("panels"), list) or bool(b.get("customScene")) or bool(b.get("crowdPreset")) or bool(b.get("peepholeLabel"))
+        has_special_cast = any(isinstance(b.get(k), dict) for k in ("splitVs", "pipHost", "chapterCard", "chalkboard", "timeline", "relationGraph", "chartHost", "archiveDesk", "tribunal", "chase", "thought", "scaleMetaphor", "tvNews", "geoRealMap", "sportPitch", "sportHero", "footballAction")) or isinstance(b.get("panels"), list) or bool(b.get("customScene")) or bool(b.get("crowdPreset")) or bool(b.get("peepholeLabel"))
         if not actors and not map_spec and not has_special_cast:
             warnings.append(f"[{bid}] Beat has neither actors[] nor map.")
+        if isinstance(b.get("footballAction"), dict):
+            fa = b["footballAction"]
+            for pk in ("heroPreset", "keeperPreset", "partnerPreset"):
+                pv = str(fa.get(pk) or "")
+                if known_presets and pv and pv not in known_presets:
+                    errors.append(f"[{bid} footballAction.{pk}] Unknown cast preset '{pv}'")
+            for list_k in ("defenderPresets", "supportPresets"):
+                for pv in (fa.get(list_k) or []):
+                    pvs = str(pv or "")
+                    if known_presets and pvs and pvs not in known_presets:
+                        errors.append(f"[{bid} footballAction.{list_k}] Unknown cast preset '{pvs}'")
         for ai, act in enumerate(actors):
             preset = str(act.get("preset") or "")
             if known_presets and preset not in known_presets:
@@ -255,8 +270,13 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
     if fmt == "short" and not final_beat.get("longLinkText"):
         errors.append(f"[{final_beat.get('id', 'final')}] Short bundle final beat must include 'longLinkText' driving viewers to Long Hub.")
 
-    # Anti-repetition Gate: 0 adjacent duplicate shots
-    shot_seq = [str(b.get("shot") or ("map_pip" if b.get("map") else "wide_stage")) for b in beats]
+    # Anti-repetition Gate: 0 adjacent duplicate shots (key football_action strictly by mode!)
+    shot_seq = [
+        f"football_action:{(b.get('footballAction') or {}).get('mode')}"
+        if (b.get("shot") == "football_action" and isinstance(b.get("footballAction"), dict))
+        else str(b.get("shot") or ("map_pip" if b.get("map") else "wide_stage"))
+        for b in beats
+    ]
     for i in range(1, len(shot_seq)):
         if shot_seq[i] == shot_seq[i - 1]:
             errors.append(f"[{beats[i].get('id', f'b{i+1:02d}')}] Adjacent duplicate shot '{shot_seq[i]}' (must vary camera framing!).")
@@ -264,7 +284,7 @@ def qa_validate_bundle(bundle: dict, toon_path: Path, compare_path: Path | None 
     # Long-form pacing & bespoke scene check
     if fmt == "long":
         custom_count = sum(1 for b in beats if str(b.get("shot") or "") == "custom_scene")
-        if custom_count < 2:
+        if custom_count < 2 and not bool(bundle.get("legendMode")):
             warnings.append(f"Long bundle has only {custom_count} custom_scene beat(s); target >= 2 bespoke scenes per Long episode.")
         avg_sec = (sum(int(b.get("durationFrames") or 270) for b in beats) / max(1, len(beats))) / FPS
         if avg_sec > 15.0:
@@ -683,6 +703,14 @@ def write_publish_meta(
             f"Hiểu trọn bản đồ {topic} chỉ trong {mins} phút (hoạt hình)",
         ]
         pinned = f"Bạn nghĩ trong 10 năm tới {topic} có bị thay thế không? Để lại góc nhìn ở bình luận nhé!"
+    elif channel == "vn-sport":
+        hot_titles = [
+            default_title,
+            f"Tự sự {topic}: Góc khuất phía sau ánh hào quang sân cỏ",
+            f"Đêm định mệnh của {topic} — câu chuyện bằng hoạt hình ({mins} phút)",
+            f"Khoảnh khắc khiến cả thế giới bóng đá nín thở vì {topic}",
+        ]
+        pinned = f"Khoảnh khắc nào trong sự nghiệp của {topic} khiến bạn nhớ mãi không quên? Bình luận chia sẻ cùng Sa Bàn 90' nhé!"
     else:
         hot_titles = [
             default_title,
@@ -1279,7 +1307,8 @@ def main() -> None:
     ap.add_argument("--skip-tts", action="store_true", help="Reuse existing narration_toon.wav or render silent preview")
     ap.add_argument("--no-cache", action="store_true", help="Ignore per-beat SHA256 TTS cache and re-synthesize all beats")
     ap.add_argument("--no-sfx", action="store_true", help="Skip procedural beat SFX mixing")
-    ap.add_argument("--no-shorts", action="store_true", help="For Long episodes, skip auto-slicing & rendering companion 9:16 Shorts into outputs/shorts/")
+    ap.add_argument("--with-shorts", action="store_true", help="Opt-in: auto-slice & render companion 9:16 Shorts after Long render (disabled by default so Long passes QA first)")
+    ap.add_argument("--no-shorts", action="store_true", help="For Long episodes, skip auto-slicing & rendering companion 9:16 Shorts into outputs/shorts/ (kept for CLI compatibility)")
     ap.add_argument("--still-frames", help="Comma-separated frame indices to render preview PNG stills instead of MP4")
     ap.add_argument("--out", help="Custom output MP4 path")
     ap.add_argument("--force", action="store_true", help="Override active multi-machine lock or already-published block")
@@ -1345,19 +1374,31 @@ def main() -> None:
 def _execute_toon_render(args: argparse.Namespace, bundle: dict, ep_dir: Path, toon_path: Path, _checkin: dict) -> None:
     # 2. Build Audio + Lip-Sync + Props (channel-aware energetic voice cadence for vn-sport!)
     ch = str(bundle.get("channel") or "")
-    eff_speed = args.speed if args.speed is not None else (1.16 if ch == "vn-sport" else 1.09)
-    eff_pitch = args.pitch if args.pitch is not None else (1.02 if ch == "vn-sport" else 1.015)
+    eff_voice_mode = str(bundle.get("voiceMode") or args.voice_mode)
+    eff_voice = str(bundle.get("defaultVoice") or args.voice)
+    if args.speed is not None:
+        eff_speed = args.speed
+    elif eff_voice_mode == "multi":
+        eff_speed = 1.0
+    else:
+        eff_speed = 1.16 if ch == "vn-sport" else 1.09
+    if args.pitch is not None:
+        eff_pitch = args.pitch
+    elif eff_voice_mode == "multi":
+        eff_pitch = 1.0
+    else:
+        eff_pitch = 1.02 if ch == "vn-sport" else 1.015
     render_bundle, props_path = build_render_bundle(
         bundle=bundle,
         ep_dir=ep_dir,
         skip_tts=args.skip_tts,
         no_sfx=args.no_sfx,
-        voice_name=args.voice,
+        voice_name=eff_voice,
         speed=eff_speed,
         pitch=eff_pitch,
         temperature=args.temperature,
         precision=args.precision,
-        voice_mode=args.voice_mode,
+        voice_mode=eff_voice_mode,
         no_cache=args.no_cache,
     )
 
@@ -1428,8 +1469,8 @@ def _execute_toon_render(args: argparse.Namespace, bundle: dict, ep_dir: Path, t
         _checkin["new_status"] = "qa_review"
         _checkin["note"] = f"ToonEngine rendered {out_mp4.name} ({size_mb:.1f} MB)"
 
-    # Unified 1-Command Factory: Long Toon -> Auto Companion 9:16 Shorts in outputs/shorts/
-    if render_bundle.get("format") == "long" and not args.no_shorts:
+    # Unified 1-Command Factory: Long Toon -> Auto Companion 9:16 Shorts (opt-in only so Long passes QA first!)
+    if render_bundle.get("format") == "long" and args.with_shorts and not args.no_shorts:
         print(f"[PROGRESS stage=shorts pct=78] Slicing & rendering companion 9:16 Shorts -> {out_dir / 'shorts'}...", flush=True)
         slice_script = PIPELINE_DIR / "slice_long_to_shorts.py"
         slice_cmd = [

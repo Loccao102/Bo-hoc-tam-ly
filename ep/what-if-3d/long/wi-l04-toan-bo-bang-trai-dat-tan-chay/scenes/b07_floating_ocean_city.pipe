@@ -1,0 +1,58 @@
+# WI-L04 Beat 07 (16:9): Futuristic modular floating ocean habitat domes & solar bridges glowing warmly at dusk over calm rippled water
+smooth(28)
+world(top="#142342", horizon="#d98c5c", bottom="#18273a", strength=1.12, fog=0.011, fog_height=16, fog_color="#8a6c68")
+u = frame / max(1, frames)
+t_mv = ease(u, "smooth")
+
+# Tranquil indigo-to-golden-coral dusk sky with subtle twilight stars (extra wide, zero edge seams!)
+sky_bg = load("quad_uv.obj") | scale(136.0, 1.0, 56.0) | move(0.0, 42.0, 16.5) | mat("neon", texture="sky_dusk_gold_indigo.jpg", emission=1.12, roughness=1.0)
+
+# Calm dusk ocean reflecting the warm glowing habitat domes & twilight horizon
+sea = box(96.0, 88.0, 0.5, at=(0.0, 18.0, -0.25)) | mat("water", color="#122b3e", depth=2.8, shader="ripple", scale=3.6, bump=3.6)
+
+# Modular hexagonal floating habitat platforms with warm luminous geodesic domes & perimeter deck lights
+def _pod(name, x, y, r, dh) = [
+  inst(polygon(6, r, 0.72, z0=-0.18) | mat("concrete", color="#334155", roughness=0.58), at=(x, y, 0.0), name=name + "_base"),
+  inst(polygon(6, r * 0.90, 0.24, z0=0.52) | mat("steel", color="#cbd5e1", roughness=0.35), at=(x, y, 0.0), name=name + "_deck"),
+  inst(sphere(r * 0.66, segs=24, rings=16) | scale(1.0, 1.0, dh / (r * 0.66)) | cut(box(r * 2, r * 2, r * 2, at=(0, 0, -r))) | mat("glass", texture="hex_dome_tex.jpg", emissive="#fbbf24", emission=0.88, roughness=0.14, clearcoat=0.85), at=(x, y, 0.72), name=name + "_dome"),
+  inst(torus(r * 0.78, 0.06, segs=32) | mat("neon", color="#fde68a", emission=4.6), at=(x, y, 0.76), name=name + "_ring")
+]
+
+_pod("hub", 0.0, 11.5, 4.4, 2.85)
+_pod("w1", -7.8, 7.6, 2.9, 1.95)
+_pod("e1", 7.8, 7.9, 2.9, 1.95)
+_pod("w2", -9.2, 16.5, 3.1, 2.05)
+_pod("e2", 9.0, 16.8, 3.0, 2.00)
+_pod("n1", 0.0, 21.8, 3.3, 2.20)
+
+# Connecting solar-panel causeway bridges spanning cleanly between floating hexagonal pods
+def _bridge(name, ax, ay, bx, by, ang, ln) = [
+  inst(box(ln, 1.65, 0.28, at=(0, 0, 0.68)) | rot(0, 0, ang) | mat("steel", color="#cbd5e1", roughness=0.36), at=((ax+bx)*0.5, (ay+by)*0.5, 0.0), name=name + "_s"),
+  inst(load("quad_xy_uv.obj") | scale(ln * 0.92, 1.25, 1.0) | rot(0, 0, ang) | move(0, 0, 0.84) | mat("glass", texture="solar_panel_tex.jpg", roughness=0.14, clearcoat=0.88), at=((ax+bx)*0.5, (ay+by)*0.5, 0.0), name=name + "_p"),
+  inst(box(ln * 0.92, 0.08, 0.09, at=(0, -0.78, 0.88)) | rot(0, 0, ang) | mat("neon", color="#fed7aa", emission=4.2), at=((ax+bx)*0.5, (ay+by)*0.5, 0.0), name=name + "_l1"),
+  inst(box(ln * 0.92, 0.08, 0.09, at=(0, 0.78, 0.88)) | rot(0, 0, ang) | mat("neon", color="#fed7aa", emission=4.2), at=((ax+bx)*0.5, (ay+by)*0.5, 0.0), name=name + "_l2")
+]
+
+_bridge("bw1", -7.8, 7.6, 0.0, 11.5, 26.5, 7.2)
+_bridge("be1", 7.8, 7.9, 0.0, 11.5, -24.8, 7.2)
+_bridge("bw2", -9.2, 16.5, 0.0, 11.5, -28.5, 8.6)
+_bridge("be2", 9.0, 16.8, 0.0, 11.5, 30.5, 8.6)
+_bridge("bn1", 0.0, 11.5, 0.0, 21.8, 90.0, 7.8)
+
+# Slender offshore wind turbines spinning slowly behind the floating city
+def _turbine(name, x, y, ang) = [
+  inst(cyl(0.14, 7.2, z0=-0.2, segs=12) | mat("paint", color="#e2e8f0", roughness=0.32), at=(x, y, 0.0), name=name + "_m"),
+  inst(join(
+    box(0.18, 0.14, 2.35, at=(0, 0, 1.15)),
+    box(0.18, 0.14, 2.35, at=(0, 0, 1.15)) | rot(0, 120, 0),
+    box(0.18, 0.14, 2.35, at=(0, 0, 1.15)) | rot(0, 240, 0)
+  ) | rot(0, ang, 0) | move(0, -0.22, 6.9) | mat("paint", color="#f8fafc", roughness=0.28), at=(x, y, 0.0), name=name + "_b")
+]
+_turbine("wt1", -14.5, 22.0, lerp(0, 110, u))
+_turbine("wt2", 14.2, 23.0, lerp(35, 145, u))
+
+camera((lerp(-3.2, 2.2, t_mv), lerp(-9.8, -8.2, t_mv), lerp(5.2, 4.6, t_mv)), (0.0, 12.6, 1.85), fov=50)
+light("sun", dir=(0.24, 0.90, -0.26), power=5.2, color="#fdba74")
+light("area", at=(-8.0, -4.0, 10.0), look=(0.0, 12.0, 1.6), size=12.0, power=2000, color="#93c5fd")
+light("point", at=[(0.0, 11.5, 2.6), (-7.8, 7.6, 2.0), (7.8, 7.9, 2.0), (0.0, 21.8, 2.2)], power=1200, color="#fbbf24", radius=1.2)
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.06, spp=10, bounces=5)

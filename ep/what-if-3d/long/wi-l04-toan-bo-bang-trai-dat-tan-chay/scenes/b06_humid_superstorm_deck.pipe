@@ -1,0 +1,57 @@
+# WI-L04 Beat 06 (16:9): Bumpy displaced dark storm cumulus cloud deck illuminated dramatically from inside by branching lightning & rain shafts
+smooth(36)
+world(top="#050a14", horizon="#182738", bottom="#050c14", strength=0.68, fog=0.005, fog_height=18, fog_color="#121e2c")
+u = frame / max(1, frames)
+t_mv = ease(u, "smooth")
+
+# Brooding dark storm-slate sky backdrop (zero whiteout!)
+sky_bg = load("quad_uv.obj") | scale(116.0, 1.0, 52.0) | move(0.0, 36.0, 10.5) | mat("neon", texture="sky_superstorm_16x9.jpg", emission=0.88, roughness=1.0)
+
+# Dark storm-churned ocean below
+sea = box(106.0, 82.0, 0.5, at=(0.0, 16.0, -2.8)) | mat("water", color="#071926", depth=2.8, shader="ripple", scale=2.4, bump=13.5)
+
+# Layered displaced billowing dark storm cumulonimbus cloud decks (ZERO smooth pillow spheres!)
+deck_top = load("storm_anvil_deck.obj") | move(0.0, 2.0, 3.6) | mat("snow", color="#243244", subsurface=0.45, sss_radius=0.35, roughness=0.92)
+deck_a = load("cloud_deck_a.obj") | scale(1.65, 1.35, 1.55) | rot(0, 0, 14) | move(-6.2, 12.2, 5.9) | mat("snow", color="#314358", subsurface=0.52, sss_radius=0.42, roughness=0.90)
+deck_b = load("cloud_deck_b.obj") | scale(1.75, 1.40, 1.55) | rot(0, 0, 162) | move(6.4, 14.2, 5.6) | mat("snow", color="#263648", subsurface=0.48, sss_radius=0.38, roughness=0.92)
+
+# Razor-sharp branching 3D lightning bolt bursting down from dark cloud belly to the sea!
+bolt_main = tube([
+    (0.8, 13.5, 8.2),
+    (0.1, 13.3, 6.4),
+    (1.1, 13.1, 4.9),
+    (0.2, 13.0, 3.3),
+    (0.95, 12.9, 1.8),
+    (-0.15, 12.8, 0.1),
+    (0.35, 12.7, -2.7)
+], r=[0.068, 0.075, 0.064, 0.060, 0.050, 0.044, 0.036]) | mat("neon", color="#e0f2fe", emission=6.8)
+
+bolt_fork1 = tube([
+    (1.1, 13.1, 4.9),
+    (2.3, 13.0, 3.8),
+    (2.9, 12.9, 2.4),
+    (3.7, 12.8, 1.1)
+], r=[0.038, 0.028, 0.020, 0.011]) | mat("neon", color="#bae6fd", emission=5.2)
+
+bolt_fork2 = tube([
+    (0.2, 13.0, 3.3),
+    (-1.2, 12.9, 2.2),
+    (-2.0, 12.8, 0.9),
+    (-2.8, 12.7, -0.4)
+], r=[0.034, 0.025, 0.018, 0.010]) | mat("neon", color="#c4b5fd", emission=4.8)
+
+# Soft vertical feathered rain shaft curtains sweeping down under the storm anvil
+rshaft1 = load("quad_uv.obj") | scale(14.0, 1.0, 12.0) | move(-5.4, 17.0, 2.2) | mat("snow", texture="rain_shaft_rgba.png", roughness=0.95)
+rshaft2 = load("quad_uv.obj") | scale(15.0, 1.0, 12.5) | move(5.8, 19.2, 2.2) | mat("snow", texture="rain_shaft_rgba.png", roughness=0.95)
+
+# Subtle native Bob rain streaks (low fog so storm clouds & bolt stay ultra-crisp!)
+rain(amount=0.45, size=0.95, wind=(0.35, 0.10, 0.0), fog=0.01, wet=0.65)
+
+camera((lerp(-1.0, 0.8, t_mv), lerp(-8.8, -7.2, t_mv), lerp(1.4, 1.9, t_mv)), (0.2, 14.5, 3.2), fov=54)
+light("sun", dir=(-0.35, 0.70, -0.60), power=1.8, color="#64748b")
+# Balanced dramatic lightning illumination carving deep contrast into dark storm cloud bellies
+light("point", at=(0.5, 11.4, 5.2), power=1650, color="#bae6fd", radius=1.0)
+light("point", at=(0.2, 11.8, 1.6), power=850, color="#e0f2fe", radius=0.7)
+light("point", at=(-4.8, 11.8, 5.2), power=680, color="#93c5fd", radius=1.6)
+light("area", at=(0.0, 5.5, 0.2), look=(0.0, 13.5, 6.2), size=14.0, power=980, color="#60a5fa")
+render(ground=false, tonemap="aces", bloom=0.34, lens=0.08, spp=10, bounces=5)

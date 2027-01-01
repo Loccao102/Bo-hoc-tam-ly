@@ -1,0 +1,35 @@
+# WI-L04 Beat 01 (16:9): Massive fractured Antarctica/Greenland glacier wall collapsing into dark polar sea with mist spray & overcast Arctic light
+smooth(28)
+world(top="#213245", horizon="#8fa6ba", bottom="#182736", strength=1.18, fog=0.012, fog_height=16, fog_color="#7c93a8")
+u = frame / max(1, frames)
+
+# Wide overcast Arctic sky backdrop (exact UV, zero tiling)
+sky_bg = load("quad_uv.obj") | scale(76.0, 1.0, 38.0) | move(0.0, 32.0, 12.5) | mat("neon", texture="sky_arctic_overcast.jpg", emission=1.10, roughness=1.0)
+
+# Dark icy polar ocean with rippling glacial chop
+sea = box(86.0, 62.0, 0.5, at=(0.0, 10.0, -0.25)) | mat("water", color="#0c2635", depth=3.2, shader="ripple", scale=2.8, bump=9.5)
+
+# Towering fractured glacier cliff wall with sapphire crevices & snow rim
+wall = load("glacier_wall.obj") | scale(1.18, 1.05, 1.12) | move(-0.6, 13.8, -0.2) | mat("snow", texture="ice_albedo.jpg", bump_tex="ice_bump.jpg", bump=1.15, subsurface=0.45, sss_radius=0.35, roughness=0.42, clearcoat=0.25)
+
+# Dramatic cleaved ice slabs plunging into the polar sea right from the calving notch
+t_fall = ease(u, "smooth")
+slab_a = load("calving_slab_a.obj") | scale(1.18) | rot(lerp(8, 34, t_fall), lerp(-10, -26, t_fall), 18) | move(2.2, 10.2, lerp(4.8, 1.95, t_fall)) | mat("snow", texture="ice_albedo.jpg", bump_tex="ice_bump.jpg", bump=0.95, subsurface=0.48, sss_radius=0.32, roughness=0.36, clearcoat=0.32)
+slab_b = load("calving_slab_b.obj") | scale(1.12) | rot(lerp(-14, 28, t_fall), lerp(12, 32, t_fall), -28) | move(4.6, 9.5, lerp(3.4, 0.95, t_fall)) | mat("snow", texture="ice_albedo.jpg", bump_tex="ice_bump.jpg", bump=0.90, subsurface=0.42, sss_radius=0.28, roughness=0.38, clearcoat=0.28)
+slab_c = load("calving_slab_b.obj") | scale(0.75) | rot(22, -16, 48) | move(0.6, 9.4, lerp(2.2, 0.55, t_fall)) | mat("snow", texture="ice_albedo.jpg", roughness=0.40)
+
+# Floating angular glacial icebergs and brash ice across foreground sea
+berg1 = load("iceberg_floe.obj") | scale(1.65, 1.35, 1.45) | rot(4, -3, 24) | move(-5.8, 4.6, 0.08) | mat("snow", texture="ice_albedo.jpg", bump_tex="ice_bump.jpg", bump=0.80, subsurface=0.36, roughness=0.44)
+berg2 = load("iceberg_floe.obj") | scale(1.15, 1.0, 0.95) | rot(-3, 5, -52) | move(6.2, 4.0, 0.02) | mat("snow", texture="ice_albedo.jpg", bump_tex="ice_bump.jpg", bump=0.75, subsurface=0.34, roughness=0.45)
+berg3 = load("iceberg_floe.obj") | scale(0.75, 0.72, 0.68) | rot(2, -4, 118) | move(-1.9, 2.2, -0.02) | mat("snow", texture="ice_albedo.jpg", roughness=0.42)
+berg4 = load("iceberg_floe.obj") | scale(0.55, 0.58, 0.55) | rot(-4, 2, -18) | move(3.2, 1.6, -0.04) | mat("snow", texture="ice_albedo.jpg", roughness=0.42)
+
+# Soft feathered calving spray mist plumes (zero jagged borders)
+mist1 = load("quad_uv.obj") | scale(8.5, 1.0, 3.6) | move(2.3, 8.9, lerp(1.2, 1.65, t_fall)) | mat("snow", texture="mist_veil_rgba.png", color="#e0f2fe", roughness=0.95)
+mist2 = load("quad_uv.obj") | scale(10.5, 1.0, 2.6) | move(1.5, 7.6, 0.78) | mat("snow", texture="mist_veil_rgba.png", color="#dbeafe", roughness=0.96)
+mist3 = load("quad_uv.obj") | scale(13.5, 1.0, 2.6) | move(-4.6, 10.6, 0.95) | mat("snow", texture="mist_veil_rgba.png", color="#cbd5e1", roughness=0.96)
+
+camera((lerp(-1.2, 0.4, t_fall), lerp(-8.2, -7.0, t_fall), lerp(2.15, 2.38, t_fall)), (0.6, 13.0, 3.35), fov=52)
+light("sun", dir=(0.64, 0.46, -0.60), power=5.8, color="#e6f0fb")
+light("area", at=(-8.0, -4.0, 10.0), look=(0.5, 12.0, 3.2), size=12.0, power=2600, color="#93c5fd")
+render(ground=false, tonemap="aces", bloom=0.16, lens=0.06, spp=10, bounces=5)

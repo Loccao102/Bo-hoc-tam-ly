@@ -31,7 +31,14 @@ export type ToonAction =
   | "freekick_stance"
   | "trophy_lift"
   | "coach_tactic"
-  | "knee_slide";
+  | "knee_slide"
+  | "dribble_sprint"
+  | "shoot_strike"
+  | "slide_tackle"
+  | "keeper_dive"
+  | "clutch_knee_down"
+  | "crutches_walk"
+  | "lie_bed";
 
 export type ToonHat =
   | "none"
@@ -68,7 +75,11 @@ export type ToonProp =
   | "ucl_trophy"
   | "whistle"
   | "compass"
-  | "magnifying_glass";
+  | "magnifying_glass"
+  | "crutch"
+  | "rag_ball"
+  | "world_cup_trophy"
+  | "clipboard";
 
 export interface ChubbyStickConfig {
   id?: string;
@@ -131,8 +142,15 @@ export interface ChubbyStickConfig {
     | "cr7_noodle_2017"
     | "bald_shiny"
     | "messi_short"
-    | "faker_bowl";
+    | "faker_bowl"
+    | "r9_cascao_2002"
+    | "r9_buzz"
+    | "zidane_monk_bald";
   shoulderTowel?: boolean;
+  /** Medical knee bandage wrap for injury/rehab stages */
+  kneeBandage?: "none" | "right" | "left" | "both";
+  /** Barefoot skin toes instead of cleats/shoes (childhood street football!) */
+  barefoot?: boolean;
   /** Sports kit / jersey personalization */
   jerseyNumber?: string;
   jerseyName?: string;
@@ -605,6 +623,62 @@ const CartoonProp: React.FC<{
     );
   }
 
+  if (prop === "crutch") {
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y})`}>
+        {/* Underarm crutch shaft to floor */}
+        <line x1={-6} y1={-34} x2={4} y2={92} stroke={inkColor} strokeWidth={10} strokeLinecap="round" />
+        <line x1={-6} y1={-34} x2={4} y2={92} stroke="#CBD5E1" strokeWidth={5} strokeLinecap="round" />
+        {/* Underarm pad & handgrip */}
+        <rect x={-22} y={-40} width={32} height={11} rx={5.5} fill="#475569" stroke={inkColor} strokeWidth={3.2} />
+        <line x1={-10} y1={4} x2={8} y2={4} stroke="#1E293B" strokeWidth={7} strokeLinecap="round" />
+        {/* Rubber floor tip */}
+        <rect x={-1} y={87} width={11} height={10} rx={3} fill="#18181B" stroke={inkColor} strokeWidth={2.5} />
+      </g>
+    );
+  }
+
+  if (prop === "rag_ball") {
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y + 4})`}>
+        <circle cx={0} cy={0} r={16} fill="#D6C5A3" stroke={inkColor} strokeWidth={3.8} />
+        <path d="M -11 -7 Q 0 -1 11 -9 M -12 4 Q 0 11 12 3 M -4 -14 Q 2 0 -5 14" fill="none" stroke="#78350F" strokeWidth={2.6} />
+        <path d="M 4 -12 L 10 -4 L 4 2" fill="none" stroke="#B91C1C" strokeWidth={2.2} strokeDasharray="3 2" />
+      </g>
+    );
+  }
+
+  if (prop === "world_cup_trophy") {
+    const glint = 0.72 + Math.sin(frame * 0.25) * 0.28;
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 34})`}>
+        {/* Green malachite base rings */}
+        <path d="M -15 32 L -12 20 L 12 20 L 15 32 Z" fill="#F59E0B" stroke={inkColor} strokeWidth={3.8} strokeLinejoin="round" />
+        <rect x={-13} y={24} width={26} height={4} fill="#15803D" />
+        <rect x={-12} y={17} width={24} height={4} fill="#15803D" />
+        {/* Sculpted golden figures & globe */}
+        <path d="M -10 17 C -14 2, -16 -6, -12 -16 C -10 -24, 10 -24, 12 -16 C 16 -6, 14 2, 10 17 Z" fill="#FBBF24" stroke={inkColor} strokeWidth={4} strokeLinejoin="round" />
+        <circle cx={0} cy={-16} r={12.5} fill="#FDE047" stroke={inkColor} strokeWidth={3.6} />
+        <path d="M -8 -18 Q 0 -12 8 -19 M -5 -9 Q 0 -15 6 -8" fill="none" stroke="#B45309" strokeWidth={2} />
+        <path d="M 18 -24 L 20 -18 L 26 -16 L 20 -14 L 18 -8 L 16 -14 L 10 -16 L 16 -18 Z" fill="#FEF08A" opacity={glint} />
+      </g>
+    );
+  }
+
+  if (prop === "clipboard") {
+    return (
+      <g transform={`translate(${hand.x}, ${hand.y - 14}) rotate(-8)`}>
+        <rect x={-20} y={-26} width={40} height={52} rx={4} fill="#78350F" stroke={inkColor} strokeWidth={4} />
+        <rect x={-15} y={-20} width={30} height={41} rx={2} fill="#FFFDF7" stroke={inkColor} strokeWidth={2} />
+        <rect x={-8} y={-30} width={16} height={8} rx={2} fill="#94A3B8" stroke={inkColor} strokeWidth={2.6} />
+        <line x1={-10} y1={-10} x2={10} y2={-10} stroke="#0284C7" strokeWidth={2.6} />
+        <line x1={-10} y1={-2} x2={10} y2={-2} stroke="#94A3B8" strokeWidth={2.4} />
+        <line x1={-10} y1={6} x2={6} y2={6} stroke="#94A3B8" strokeWidth={2.4} />
+        <path d="M -10 14 L -6 17 L 0 11" fill="none" stroke="#DC2626" strokeWidth={2.5} strokeLinecap="round" />
+      </g>
+    );
+  }
+
   // pointer (aims outward away from face/glasses toward board or photo!)
   return (
     <g transform={`translate(${hand.x}, ${hand.y}) rotate(36)`}>
@@ -748,6 +822,8 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
     jowls = false,
     hairStyle = "none",
     shoulderTowel = false,
+    kneeBandage = "none",
+    barefoot = false,
     jerseyNumber,
     jerseyName,
     jerseyStripes = "none",
@@ -915,10 +991,70 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
     rightFoot = { x: -26, y: 0 };
     leftHand = { x: -shoulderW - 42, y: -96 };
     rightHand = { x: shoulderW + 42, y: -102 };
+  } else if (action === "dribble_sprint") {
+    const sp = frame * 0.42 + seed;
+    const stride = Math.sin(sp);
+    bodyTilt = 16;
+    bodyY += Math.abs(stride) * -7;
+    leftFoot = { x: -stride * 34, y: Math.min(0, stride * 12) };
+    rightFoot = { x: stride * 36 + 10, y: Math.min(0, -stride * 16) };
+    leftHand = { x: -shoulderW - 14 + stride * 24, y: -74 - stride * 8 };
+    rightHand = { x: shoulderW + 22 - stride * 24, y: -66 + stride * 8 };
+  } else if (action === "shoot_strike") {
+    const kickP = Math.sin(Math.min(Math.PI, (frame % 48) * 0.14));
+    bodyTilt = -12 + kickP * 18;
+    dynHeadTilt += 6;
+    leftFoot = { x: -hipW - 10, y: 0 };
+    rightFoot = { x: 24 + kickP * 38, y: -8 - kickP * 36 };
+    leftHand = { x: -shoulderW - 38, y: -88 };
+    rightHand = { x: shoulderW + 30, y: -64 };
+  } else if (action === "slide_tackle") {
+    bodyY += 46;
+    bodyTilt = -66;
+    dynHeadTilt += 32;
+    leftFoot = { x: 16, y: -12 };
+    rightFoot = { x: 74, y: -14 };
+    leftHand = { x: -shoulderW - 22, y: -18 };
+    rightHand = { x: shoulderW + 24, y: -48 };
+  } else if (action === "keeper_dive") {
+    jumpLift = 28;
+    bodyY -= jumpLift;
+    bodyTilt = 78;
+    dynHeadTilt += -18;
+    leftFoot = { x: -24, y: 4 };
+    rightFoot = { x: 14, y: -10 };
+    leftHand = { x: -16, y: -168 };
+    rightHand = { x: 26, y: -176 };
+    squashY = 1.08;
+    squashX = 0.93;
+  } else if (action === "clutch_knee_down") {
+    bodyY += 40;
+    bodyTilt = 28;
+    dynHeadTilt += 18;
+    leftFoot = { x: -42, y: -6 };
+    rightFoot = { x: 22, y: -8 };
+    leftHand = { x: 14, y: -22 };
+    rightHand = { x: 26, y: -18 };
+  } else if (action === "crutches_walk") {
+    const cw = Math.sin(frame * 0.14 + seed);
+    bodyTilt = 6;
+    bodyY += Math.abs(cw) * -4;
+    leftFoot = { x: -hipW - 4, y: 0 };
+    rightFoot = { x: hipW + 10 + cw * 10, y: -12 };
+    leftHand = { x: -shoulderW - 18, y: -60 };
+    rightHand = { x: shoulderW + 22, y: -56 };
+  } else if (action === "lie_bed") {
+    bodyY += 26;
+    bodyTilt = -84;
+    dynHeadTilt += 14;
+    leftFoot = { x: -14, y: -2 };
+    rightFoot = { x: 12, y: -4 };
+    leftHand = { x: -shoulderW - 6, y: -42 };
+    rightHand = { x: shoulderW + 6, y: -46 };
   }
 
   // Resolve 360-degree character view angle cleanly before torso geometry
-  const isMoving = action === "walk" || action === "run";
+  const isMoving = action === "walk" || action === "run" || action === "dribble_sprint" || action === "crutches_walk";
   const resolvedView: ToonCharacterView = headView ?? (isMoving ? "side" : "front");
   const isBackView = resolvedView === "back";
   const isSideView = resolvedView === "side";
@@ -956,9 +1092,9 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
     blinkCycle >= 91 && blinkCycle <= 94 && mood !== "shocked" && mood !== "sweat_panic";
 
   const activePropHand =
-    action === "trophy_lift" && (prop === "ucl_trophy" || prop === "golden_ball")
+    action === "trophy_lift" && (prop === "ucl_trophy" || prop === "golden_ball" || prop === "world_cup_trophy")
       ? { x: 0, y: -214 }
-      : action === "coach_tactic" && prop === "tactics_board"
+      : (action === "coach_tactic" && (prop === "tactics_board" || prop === "clipboard"))
       ? lArmIK.end
       : propHand === "left"
       ? lArmIK.end
@@ -1050,9 +1186,25 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
               strokeLinecap="round"
             />
           )}
-          <ellipse cx={lLegIK.end.x + 6} cy={lLegIK.end.y + 1} rx={13} ry={7.5} fill={shoeColor} stroke={inkColor} strokeWidth={4.2} />
-          {isJersey && (
-            <line x1={lLegIK.end.x - 1} y1={lLegIK.end.y + 8} x2={lLegIK.end.x + 12} y2={lLegIK.end.y + 8} stroke="#FFFFFF" strokeWidth={2.6} strokeDasharray="3 3" />
+          {(kneeBandage === "left" || kneeBandage === "both") && (
+            <g transform={`translate(${lLegIK.mid.x}, ${lLegIK.mid.y})`}>
+              <rect x={-11} y={-9} width={22} height={18} rx={5} fill="#F8FAFC" stroke={inkColor} strokeWidth={3} />
+              <line x1={-8} y1={-2} x2={8} y2={2} stroke="#CBD5E1" strokeWidth={2} />
+              <path d="M -3 0 L 3 0 M 0 -3 L 0 3" stroke="#EF4444" strokeWidth={2.2} strokeLinecap="round" />
+            </g>
+          )}
+          {barefoot ? (
+            <g>
+              <ellipse cx={lLegIK.end.x + 6} cy={lLegIK.end.y + 1} rx={12} ry={6} fill={skinColor} stroke={inkColor} strokeWidth={3.6} />
+              <line x1={lLegIK.end.x + 11} y1={lLegIK.end.y - 2} x2={lLegIK.end.x + 14} y2={lLegIK.end.y + 2} stroke={inkColor} strokeWidth={2} />
+            </g>
+          ) : (
+            <>
+              <ellipse cx={lLegIK.end.x + 6} cy={lLegIK.end.y + 1} rx={13} ry={7.5} fill={shoeColor} stroke={inkColor} strokeWidth={4.2} />
+              {isJersey && (
+                <line x1={lLegIK.end.x - 1} y1={lLegIK.end.y + 8} x2={lLegIK.end.x + 12} y2={lLegIK.end.y + 8} stroke="#FFFFFF" strokeWidth={2.6} strokeDasharray="3 3" />
+              )}
+            </>
           )}
         </g>
 
@@ -1069,9 +1221,25 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
               strokeLinecap="round"
             />
           )}
-          <ellipse cx={rLegIK.end.x + 7} cy={rLegIK.end.y + 1} rx={13.5} ry={7.5} fill={shoeColor} stroke={inkColor} strokeWidth={4.2} />
-          {isJersey && (
-            <line x1={rLegIK.end.x} y1={rLegIK.end.y + 8} x2={rLegIK.end.x + 13} y2={rLegIK.end.y + 8} stroke="#FFFFFF" strokeWidth={2.6} strokeDasharray="3 3" />
+          {(kneeBandage === "right" || kneeBandage === "both") && (
+            <g transform={`translate(${rLegIK.mid.x}, ${rLegIK.mid.y})`}>
+              <rect x={-11} y={-9} width={22} height={18} rx={5} fill="#F8FAFC" stroke={inkColor} strokeWidth={3} />
+              <line x1={-8} y1={-2} x2={8} y2={2} stroke="#CBD5E1" strokeWidth={2} />
+              <path d="M -3 0 L 3 0 M 0 -3 L 0 3" stroke="#EF4444" strokeWidth={2.2} strokeLinecap="round" />
+            </g>
+          )}
+          {barefoot ? (
+            <g>
+              <ellipse cx={rLegIK.end.x + 7} cy={rLegIK.end.y + 1} rx={12.5} ry={6} fill={skinColor} stroke={inkColor} strokeWidth={3.6} />
+              <line x1={rLegIK.end.x + 12} y1={rLegIK.end.y - 2} x2={rLegIK.end.x + 15} y2={rLegIK.end.y + 2} stroke={inkColor} strokeWidth={2} />
+            </g>
+          ) : (
+            <>
+              <ellipse cx={rLegIK.end.x + 7} cy={rLegIK.end.y + 1} rx={13.5} ry={7.5} fill={shoeColor} stroke={inkColor} strokeWidth={4.2} />
+              {isJersey && (
+                <line x1={rLegIK.end.x} y1={rLegIK.end.y + 8} x2={rLegIK.end.x + 13} y2={rLegIK.end.y + 8} stroke="#FFFFFF" strokeWidth={2.6} strokeDasharray="3 3" />
+              )}
+            </>
           )}
         </g>
 
@@ -1850,6 +2018,42 @@ export const ChubbyStickRig: React.FC<ChubbyStickRigProps> = ({
                 strokeLinejoin="round"
               />
               <path d="M -18 -36 Q 4 -44 24 -34" fill="none" stroke="#FFFFFF" strokeWidth={3.2} strokeLinecap="round" opacity={0.26} />
+            </g>
+          )}
+
+          {hairStyle === "r9_cascao_2002" && !isBackView && (
+            <g>
+              {/* Iconic 2002 Ronaldo "Cascão" shaved crown with unmistakable front dark wedge! */}
+              <path d="M -26 -30 Q -12 -38 2 -34" fill="none" stroke="#FFFFFF" strokeWidth={4} strokeLinecap="round" opacity={0.48} />
+              <path
+                d="M -22 -18 C -20 -34, -8 -42, 0 -42 C 8 -42, 20 -34, 22 -18 C 12 -22, -12 -22, -22 -18 Z"
+                fill="#1A1411"
+                stroke={inkColor}
+                strokeWidth={3.2}
+                strokeLinejoin="round"
+              />
+              {/* Tiny comb sheen across the famous triangle forelock */}
+              <path d="M -12 -28 Q 0 -33 12 -28" fill="none" stroke="#57534E" strokeWidth={2.2} strokeLinecap="round" opacity={0.7} />
+            </g>
+          )}
+
+          {hairStyle === "r9_buzz" && !isBackView && (
+            <g>
+              <path
+                d="M -41 -14 C -40 -40, -20 -49, 0 -49 C 20 -49, 40 -40, 41 -14 C 24 -25, -24 -25, -41 -14 Z"
+                fill="#292524"
+                stroke={inkColor}
+                strokeWidth={3}
+                opacity={0.78}
+              />
+            </g>
+          )}
+
+          {hairStyle === "zidane_monk_bald" && !isBackView && (
+            <g>
+              <path d="M -45 -4 C -46 -18, -40 -26, -30 -24 L -32 -8 Z" fill="#3F3F46" stroke={inkColor} strokeWidth={2.8} />
+              <path d="M 45 -4 C 46 -18, 40 -26, 30 -24 L 32 -8 Z" fill="#3F3F46" stroke={inkColor} strokeWidth={2.8} />
+              <path d="M -20 -29 Q -6 -36 10 -31" fill="none" stroke="#FFFFFF" strokeWidth={5.5} strokeLinecap="round" opacity={0.78} />
             </g>
           )}
 
